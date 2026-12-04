@@ -4,6 +4,9 @@ additionalTitle: Aspose एपीआई संदर्भ
 keywords: "Aspose Finance, Aspose xbrl, Aspose ixbrl, Aspose ofx, Aspose.Finance for.net"
 description: यह विभिन्न प्रोग्रामिंग भाषाओं का उपयोग करके एक्सबीआरएल, आईएक्सबीआरएल, ओएफएक्स जैसे वित्त संबंधी प्रारूपों में हेरफेर करने के लिए बेहतर प्रदर्शन और उपयोग में आसानी प्रदान करता है।
 type: docs
+layout: family
+family: finance
+family_translated: [net]
 weight: 10
 url: /hi/
 ---

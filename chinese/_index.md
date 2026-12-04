@@ -4,6 +4,9 @@ additionalTitle: Aspose API 参考
 keywords: "Aspose Finance, Aspose xbrl, Aspose ixbrl, Aspose ofx, Aspose.Finance for.net"
 description: 它提供了更好的性能和易用性来使用各种编程语言来处理与金融相关的格式，例如 XBRL、iXBRL、OFX。
 type: docs
+layout: family
+family: finance
+family_translated: [net]
 weight: 10
 url: /zh/
 ---

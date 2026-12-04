@@ -4,6 +4,9 @@ additionalTitle: Aspose API 참조
 keywords: "Aspose Finance, Aspose xbrl, Aspose ixbrl, Aspose ofx, Aspose.Finance for.net"
 description: 다양한 프로그래밍 언어를 사용하여 XBRL, iXBRL, OFX와 같은 재무 관련 형식을 조작하는 데 훨씬 더 나은 성능과 사용 편의성을 제공합니다.
 type: docs
+layout: family
+family: finance
+family_translated: [net]
 weight: 10
 url: /ko/
 ---
