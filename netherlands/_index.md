@@ -4,6 +4,9 @@ additionalTitle: Aspose API-referenties
 keywords: "Aspose Finance, Aspose xbrl, Aspose ixbrl, Aspose ofx, Aspose.Finance for.net"
 description: Het biedt veel betere prestaties en gebruiksgemak voor het manipuleren van financiële formaten, zoals XBRL, iXBRL, OFX met behulp van verschillende programmeertalen.
 type: docs
+layout: family
+family: finance
+family_translated: [net, python-net]
 weight: 10
 url: /nl/
 ---
