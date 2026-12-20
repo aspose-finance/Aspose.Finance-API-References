@@ -1,14 +1,14 @@
 ---
-title: SecurityId
-second_title: Référence de l'API Aspose.Finance pour .NET
-description: Les titres doivent être identifiés de manière cohérente pour permettre aux applications clientes de préparer des rapports dinvestissement précis sur tous les comptes dinvestissement des utilisateurs même dans plusieurs IF. À lheure actuelle ni le nom du titre ni son symbole ne sont normalisés. Par conséquent OFX utilise des numéros CUSIP un 9 digit alphanumeric identifiant pour identifier les titres. Les numéros CUSIP sont disponibles pour la grande majorité des titres négociés aujourdhui y compris ceux sans symboles tels que les obligations. Pour un titre qui na pas de CUSIP une institution financière doit suivre la procédure standard dattribution dun CUSIP en sutilisant ellemême comme émetteur pour éviter tout conflit avec tout autre CUSIP.
+title: "SecurityId"
+second_title: "Référence de l'API Aspose.Finance pour .NET"
+description: "Les titres doivent être identifiés de manière cohérente afin de permettre aux applications clientes de préparer des rapports d'investissement précis pour tous les comptes d'investissement des utilisateurs, même dans plusieurs institutions financières. À ce jour, ni le nom d'un titre ni son symbole ne sont normalisés. Par conséquent, OFX utilise les numéros CUSIP, un identifiant alphanumérique unique de 9 caractères, pour identifier les titres. Les numéros CUSIP sont disponibles pour la grande majorité des titres négociés aujourd'hui, y compris ceux qui n'ont pas de symbole comme les obligations. Pour un titre qui ne possède pas de CUSIP, une institution financière doit suivre la procédure standard consistant à attribuer un CUSIP en s'utilisant comme émetteur afin d'éviter tout conflit avec un autre CUSIP."
 type: docs
-weight: 5200
+weight: 5230
 url: /fr/net/aspose.finance.ofx/securityid/
 ---
 ## SecurityId class
 
-Les titres doivent être identifiés de manière cohérente pour permettre aux applications clientes de préparer des rapports d'investissement précis sur tous les comptes d'investissement des utilisateurs, même dans plusieurs IF. À l'heure actuelle, ni le nom du titre ni son symbole ne sont normalisés. Par conséquent, OFX utilise des numéros CUSIP (un 9 -digit alphanumeric identifiant) pour identifier les titres. Les numéros CUSIP sont disponibles pour la grande majorité des titres négociés aujourd'hui, y compris ceux sans symboles tels que les obligations. Pour un titre qui n'a pas de CUSIP, une institution financière doit suivre la procédure standard d'attribution d'un CUSIP en s'utilisant elle-même comme émetteur pour éviter tout conflit avec tout autre CUSIP.
+Les titres doivent être identifiés de manière cohérente afin de permettre aux applications clientes de préparer des rapports d'investissement précis pour tous les comptes d'investissement des utilisateurs, même dans plusieurs institutions financières. À ce jour, ni le nom d’un titre ni son symbole ne sont standardisés. Par conséquent, OFX utilise les numéros CUSIP (un identifiant alphanumérique unique à 9 caractères) pour identifier les titres. Les numéros CUSIP sont disponibles pour la grande majorité des titres négociés aujourd'hui, y compris ceux qui n'ont pas de symbole comme les obligations. Pour un titre qui ne possède pas de CUSIP, une institution financière doit suivre la procédure standard consistant à attribuer un CUSIP en s'utilisant comme émetteur afin d'éviter tout conflit avec un autre CUSIP.
 
 ```csharp
 public class SecurityId
@@ -16,20 +16,20 @@ public class SecurityId
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [SecurityId](securityid)() | Initialise une nouvelle instance de[`SecurityId`](../securityid) classe. |
+| [SecurityId](securityid)() | Initialise une nouvelle instance de la classe [`SecurityId`](../securityid). |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [UniqueId](../../aspose.finance.ofx/securityid/uniqueid) { get; set; } | Obtient ou définit l'identifiant unique de la sécurité. CUSIP pour les FI américains. |
-| [UniqueIdType](../../aspose.finance.ofx/securityid/uniqueidtype) { get; set; } | Obtient ou définit le nom de la norme utilisée pour identifier la sécurité, c'est-à-dire « CUSIP » pour les FI aux États-Unis. |
+| [UniqueId](../../aspose.finance.ofx/securityid/uniqueid) { get; set; } | Obtient ou définit l'identifiant unique du titre. CUSIP pour les institutions financières américaines. |
+| [UniqueIdType](../../aspose.finance.ofx/securityid/uniqueidtype) { get; set; } | Obtient ou définit le nom de la norme utilisée pour identifier le titre, c’est‑à‑dire « CUSIP » pour les institutions financières aux États‑Unis. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* Assemblée [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NE PAS MODIFIER : généré par xmldocmd pour Aspose.Finance.dll -->
