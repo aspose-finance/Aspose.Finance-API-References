@@ -1,7 +1,7 @@
 ---
-title: Withdrawals
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Withdrawalsaspose.finance.ofx.investment/withdrawals 类的新实例。
+title: "Withdrawals"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Withdrawalsaspose.finance.ofx.investment/withdrawals 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/withdrawals/withdrawals/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/withdrawals/withdrawals/
 public Withdrawals()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Withdrawals](../../withdrawals)
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)

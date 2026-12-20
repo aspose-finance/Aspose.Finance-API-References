@@ -1,7 +1,7 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置利息信息的日期和时间。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置利息信息的日期和时间。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loaninteresttype/dateasof/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loaninteresttype/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInterestType](../../loaninteresttype)
 * namespace [Aspose.Finance.Ofx](../../loaninteresttype)

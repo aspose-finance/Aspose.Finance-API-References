@@ -1,20 +1,20 @@
 ---
-title: "隐藏"
+title: "Hidden"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置此 fact 是否隐藏。"
+description: "获取或设置此事实是否隐藏。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.inline/inlinefact/hidden/
 ---
 ## InlineFact.Hidden property
 
-获取或设置此 fact 是否隐藏。
+获取或设置此事实是否隐藏。
 
 ```csharp
 public bool Hidden { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFact](../../inlinefact)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)

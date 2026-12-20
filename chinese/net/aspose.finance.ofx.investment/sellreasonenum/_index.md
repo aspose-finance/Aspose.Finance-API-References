@@ -22,7 +22,7 @@ public enum SellReasonEnum
 | MATURITY | `1` | 该债务已到期。 |
 | SELL | `2` | 该债务已被出售。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

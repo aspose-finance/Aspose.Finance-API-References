@@ -1,7 +1,7 @@
 ---
-title: FootnoteLinks
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 XBRL 实例中 FootnoteLinkaspose.finance.xbrl/footnotelink 对象的集合。
+title: "FootnoteLinks"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 XBRL 实例中 FootnoteLinkaspose.finance.xbrl/footnotelink 对象的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/footnotelinks/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/footnotelinks/
 public List<FootnoteLink> FootnoteLinks { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FootnoteLink](../../footnotelink)
 * class [XbrlInstance](../../xbrlinstance)

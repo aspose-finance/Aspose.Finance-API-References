@@ -31,7 +31,7 @@ public class WireRequest : AbstractWireRequest
 | [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wirerequest/wirebeneficiary) { get; set; } | 获取或设置 [`WireBeneficiary`](./wirebeneficiary)。 |
 | [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wirerequest/wiredestinationbank) { get; set; } | 获取或设置 [`WireDestinationBank`](./wiredestinationbank)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireRequest](../abstractwirerequest)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)

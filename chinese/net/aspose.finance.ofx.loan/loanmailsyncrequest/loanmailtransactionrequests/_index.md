@@ -1,7 +1,7 @@
 ---
-title: LoanMailTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanMailTransactionRequestaspose.finance.ofx.loan/loanmailtransactionrequest 的集合。
+title: "LoanMailTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanMailTransactionRequestaspose.finance.ofx.loan/loanmailtransactionrequest 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequ
 public List<LoanMailTransactionRequest> LoanMailTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanMailTransactionRequest](../../loanmailtransactionrequest)
 * class [LoanMailSyncRequest](../../loanmailsyncrequest)

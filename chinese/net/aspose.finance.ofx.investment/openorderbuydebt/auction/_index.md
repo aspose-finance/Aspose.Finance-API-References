@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderbuydebt/auction/
 public bool Auction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderBuyDebt](../../openorderbuydebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderbuydebt)

@@ -23,7 +23,7 @@ public class ArcroleType
 | [Id](../../aspose.finance.xbrl/arcroletype/id) { get; set; } | 获取 [`ArcroleType`](../arcroletype) 中的 id。 |
 | [UsedOns](../../aspose.finance.xbrl/arcroletype/usedons) { get; set; } | 获取在 [`ArcroleType`](../arcroletype) 中用于引用的 from 集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

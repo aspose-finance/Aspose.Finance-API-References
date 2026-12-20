@@ -26,7 +26,7 @@ public class ImageRequest
 | --- | --- |
 | [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref) { get; set; } | 获取或设置图像标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
 * assembly [Aspose.Finance](../../)

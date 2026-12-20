@@ -1,7 +1,7 @@
 ---
-title: ConfirmationMessage
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置确认消息。
+title: "ConfirmationMessage"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置确认消息。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/confirmationmessage/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/confirmationmessage/
 public string ConfirmationMessage { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireResponse](../../wireresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)

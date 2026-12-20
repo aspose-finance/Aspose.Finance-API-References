@@ -1,14 +1,14 @@
 ---
-title: GetNamedItem
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取指定名称的属性。
+title: "GetNamedItem"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取按名称指定的属性。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/getnameditem/
 ---
 ## NamedNodeMap.GetNamedItem method
 
-获取指定名称的属性。
+获取按名称指定的属性。
 
 ```csharp
 public Attr GetNamedItem(string name)
@@ -22,7 +22,7 @@ public Attr GetNamedItem(string name)
 
 具有该名称的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

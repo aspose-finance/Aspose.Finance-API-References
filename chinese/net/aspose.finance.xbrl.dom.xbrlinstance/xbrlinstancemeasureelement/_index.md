@@ -19,7 +19,7 @@ public class XbrlInstanceMeasureElement : XbrlInstanceElement
 | 名称 | 描述 |
 | --- | --- |
 | [Attributes](../../aspose.finance.xbrl.dom/element/attributes) { get; } | 获取元素的属性。 |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基准 URI，如果实现无法获取绝对 URI，则返回 null。 |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基 URI，若实现无法获取绝对 URI，则返回 null。 |
 | [ChildElements](../../aspose.finance.xbrl.dom/element/childelements) { get; } | 获取元素的子元素。 |
 | [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | 获取子节点。 |
 | [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | 获取此节点的第一个子节点。如果不存在此类节点，则返回 null。 |
@@ -45,16 +45,16 @@ public class XbrlInstanceMeasureElement : XbrlInstanceElement
 | [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | 将节点 newChild 添加到此节点子节点列表的末尾。 |
 | [GetAttribute](../../aspose.finance.xbrl.dom/element/getattribute)(string) | 按名称获取属性值。 |
 | [GetAttributeNS](../../aspose.finance.xbrl.dom/element/getattributens)(string, string) | 按本地名称和命名空间 URI 获取属性值。 |
-| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute)(string) | 当此元素上指定了具有给定名称的属性或该属性具有默认值时返回 true，否则返回 false。 |
-| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens)(string, string) | 当此元素上指定了具有给定本地名称和命名空间 URI 的属性或该属性具有默认值时返回 true，否则返回 false。 |
-| [RemoveAttribute](../../aspose.finance.xbrl.dom/element/removeattribute)(string) | 按名称删除属性。 |
-| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens)(string, string) | 按本地名称和命名空间 URI 删除属性。 |
+| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute)(string) | 当在此元素上指定了具有给定名称的属性或该属性具有默认值时返回 true，否则返回 false。 |
+| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens)(string, string) | 当在此元素上指定了具有给定本地名称和命名空间 URI 的属性或该属性具有默认值时返回 true，否则返回 false。 |
+| [RemoveAttribute](../../aspose.finance.xbrl.dom/element/removeattribute)(string) | 按名称移除属性。 |
+| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens)(string, string) | 按本地名称和命名空间 URI 移除属性。 |
 | [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | 从子节点列表中移除由 old child 指示的子节点。 |
 | [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | 在子节点列表中用 new child 替换子节点 old child，并返回旧的子节点。 |
 | [SetAttribute](../../aspose.finance.xbrl.dom/element/setattribute)(string, string) | 添加新属性。如果元素中已存在具有该名称的属性，则其值将更改为 value 参数的值。 |
 | [SetAttributeNS](../../aspose.finance.xbrl.dom/element/setattributens)(string, string, string) | 添加新属性。如果元素上已存在具有相同本地名称和命名空间 URI 的属性，则其前缀将更改为 qualifiedName 的前缀部分，且其值将更改为 value 参数的值。 |
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstanceElement](../xbrlinstanceelement)
 * namespace [Aspose.Finance.Xbrl.Dom.XbrlInstance](../../aspose.finance.xbrl.dom.xbrlinstance)

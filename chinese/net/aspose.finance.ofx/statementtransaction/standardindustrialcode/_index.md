@@ -1,7 +1,7 @@
 ---
-title: StandardIndustrialCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置标准行业代码。
+title: "StandardIndustrialCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置标准行业代码。"
 type: docs
 weight: 200
 url: /zh/net/aspose.finance.ofx/statementtransaction/standardindustrialcode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/standardindustrialcode/
 public string StandardIndustrialCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransaction](../../statementtransaction)
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)

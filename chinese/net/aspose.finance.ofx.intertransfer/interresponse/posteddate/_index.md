@@ -1,7 +1,7 @@
 ---
-title: PostedDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置转账的实际日期。
+title: "PostedDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置转账的实际日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.intertransfer/interresponse/posteddate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/interresponse/posteddate/
 public string PostedDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterResponse](../../interresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)

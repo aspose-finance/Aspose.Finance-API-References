@@ -1,7 +1,7 @@
 ---
-title: StocksBonds
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StocksBondsaspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds。
+title: "StocksBonds"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StocksBondsaspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds/
 public StocksBonds StocksBonds { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StocksBonds](../../stocksbonds)
 * class [Tax1099B_V100](../../tax1099b_v100)

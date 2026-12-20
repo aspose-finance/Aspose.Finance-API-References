@@ -1,20 +1,20 @@
 ---
-title: LinkbaseRefCollection
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取模式中的 LinkbaseRefCollectionaspose.finance.xbrl/schemaref/linkbaserefcollection。
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 LinkbaseRefCollectionaspose.finance.xbrl/schemaref/linkbaserefcollection 在 schema 中。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/schemaref/linkbaserefcollection/
 ---
 ## SchemaRef.LinkbaseRefCollection property
 
-获取模式中的 `LinkbaseRefCollection`。
+获取 `LinkbaseRefCollection` 在 schema 中。
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRefCollection](../../linkbaserefcollection)
 * class [SchemaRef](../../schemaref)

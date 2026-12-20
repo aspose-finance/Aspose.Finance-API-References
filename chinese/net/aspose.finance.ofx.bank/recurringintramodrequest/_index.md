@@ -25,11 +25,11 @@ public class RecurringIntraModRequest : AbstractRecurringIntraRequest
 | 名称 | 描述 |
 | --- | --- |
 | [IntraRequest](../../aspose.finance.ofx.bank/recurringintramodrequest/intrarequest) { get; set; } | 获取或设置 [`IntraRequest`](./intrarequest)。 |
-| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending) { get; set; } | 获取或设置待修改标志。 |
+| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending) { get; set; } | 获取或设置修改待处理标志。 |
 | [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 | [RecurringServerId](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid) { get; set; } | 获取或设置服务器分配给被修改模型的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

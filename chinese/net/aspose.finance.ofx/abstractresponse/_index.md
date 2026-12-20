@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractresponse/
 public abstract class AbstractResponse
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

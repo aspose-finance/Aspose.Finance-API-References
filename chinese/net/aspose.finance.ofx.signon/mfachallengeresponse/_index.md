@@ -26,7 +26,7 @@ public class MFAChallengeResponse
 | --- | --- |
 | [MFAChallenges](../../aspose.finance.ofx.signon/mfachallengeresponse/mfachallenges) { get; set; } | 获取或设置 [`MFAChallenge`](../mfachallenge) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

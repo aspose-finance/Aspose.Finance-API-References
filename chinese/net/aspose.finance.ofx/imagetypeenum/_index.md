@@ -1,14 +1,14 @@
 ---
 title: "ImageTypeEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "图像类型 enum。"
+description: "图像类型枚举。"
 type: docs
 weight: 2340
 url: /zh/net/aspose.finance.ofx/imagetypeenum/
 ---
 ## ImageTypeEnum enumeration
 
-图像类型 enum。
+图像类型枚举。
 
 ```csharp
 public enum ImageTypeEnum
@@ -22,7 +22,7 @@ public enum ImageTypeEnum
 | TRANSACTION | `1` | 该图像是交易图像（例如支票图像）。 |
 | TAX | `2` | 该图像是税务图像。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

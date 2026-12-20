@@ -1,20 +1,20 @@
 ---
-title: ImageRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器指定的用于图像请求的唯一标识符。
+title: "ImageRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器指定的用于图像请求期间的图像唯一标识符。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/imagedata/imageref/
 ---
 ## ImageData.ImageRef property
 
-获取或设置服务器指定的用于图像请求的唯一标识符。
+获取或设置服务器指定的用于图像请求期间的图像唯一标识符。
 
 ```csharp
 public string ImageRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageData](../../imagedata)
 * namespace [Aspose.Finance.Ofx](../../imagedata)

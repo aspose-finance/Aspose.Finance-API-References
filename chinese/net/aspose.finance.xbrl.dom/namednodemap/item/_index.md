@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定名称的属性。
+title: "Item"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定名称的属性。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/item/
@@ -22,7 +22,7 @@ public Attr this[string name] { get; }
 
 具有该名称的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)
@@ -47,7 +47,7 @@ public Attr this[int index] { get; }
 
 指定索引处的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

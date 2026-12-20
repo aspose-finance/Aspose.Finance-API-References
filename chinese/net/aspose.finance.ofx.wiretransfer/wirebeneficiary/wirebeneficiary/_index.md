@@ -1,7 +1,7 @@
 ---
-title: WireBeneficiary
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 WireBeneficiaryaspose.finance.ofx.wiretransfer/wirebeneficiary 类的新实例。
+title: "WireBeneficiary"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 WireBeneficiaryaspose.finance.ofx.wiretransfer/wirebeneficiary 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/wirebeneficiary/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/wirebeneficiary/
 public WireBeneficiary()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireBeneficiary](../../wirebeneficiary)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)

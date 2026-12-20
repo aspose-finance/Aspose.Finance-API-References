@@ -25,9 +25,9 @@ public class AccountInfoResponse
 | 名称 | 描述 |
 | --- | --- |
 | [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | 获取或设置 [`AccountInfo`](../accountinfo) 的集合。 |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | 获取或设置服务器上账户信息上次更新的日期和时间。 |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | 获取或设置服务器上账户信息的最后更新时间。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

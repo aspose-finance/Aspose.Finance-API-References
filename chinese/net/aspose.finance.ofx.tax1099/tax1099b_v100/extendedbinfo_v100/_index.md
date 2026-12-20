@@ -1,7 +1,7 @@
 ---
-title: ExtendedBInfo_V100
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ExtendedBInfo_V100aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100。
+title: "ExtendedBInfo_V100"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ExtendedBInfo_V100aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100/
 public ExtendedBInfo_V100 ExtendedBInfo_V100 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedBInfo_V100](../../extendedbinfo_v100)
 * class [Tax1099B_V100](../../tax1099b_v100)

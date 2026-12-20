@@ -1,14 +1,14 @@
 ---
 title: "FrequencyEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "频率类型 enum。"
+description: "频率类型枚举。"
 type: docs
 weight: 2250
 url: /zh/net/aspose.finance.ofx/frequencyenum/
 ---
 ## FrequencyEnum enumeration
 
-频率类型 enum。
+频率类型枚举。
 
 ```csharp
 public enum FrequencyEnum
@@ -22,13 +22,13 @@ public enum FrequencyEnum
 | BIWEEKLY | `1` | 每两周 |
 | TWICEMONTHLY | `2` | 每月两次 |
 | MONTHLY | `3` | 每月 |
-| FOURWEEKS | `4` | 每四周一次 |
+| FOURWEEKS | `4` | 每四周 |
 | BIMONTHLY | `5` | 每两个月 |
 | QUARTERLY | `6` | 每季度 |
 | SEMIANNUALLY | `7` | 每半年 |
 | ANNUALLY | `8` | 每年 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

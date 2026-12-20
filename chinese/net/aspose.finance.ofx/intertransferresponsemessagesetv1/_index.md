@@ -1,14 +1,14 @@
 ---
 title: "InterTransferResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Interbank Transfer response messages set version 1 类。"
+description: "跨行转账响应消息集版本 1 类。"
 type: docs
 weight: 2610
 url: /zh/net/aspose.finance.ofx/intertransferresponsemessagesetv1/
 ---
 ## InterTransferResponseMessageSetV1 class
 
-Interbank Transfer response messages set version 1 类。
+跨行转账响应消息集版本 1 类。
 
 ```csharp
 public class InterTransferResponseMessageSetV1 : AbstractResponseMessageSet
@@ -29,7 +29,7 @@ public class InterTransferResponseMessageSetV1 : AbstractResponseMessageSet
 | [RecurringInterSyncResponses](../../aspose.finance.ofx/intertransferresponsemessagesetv1/recurringintersyncresponses) { get; set; } | 获取或设置 [`RecurringInterSyncResponse`](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse) 的集合。 |
 | [RecurringInterTransactionResponses](../../aspose.finance.ofx/intertransferresponsemessagesetv1/recurringintertransactionresponses) { get; set; } | 获取或设置 [`RecurringInterTransactionResponse`](../../aspose.finance.ofx.intertransfer/recurringintertransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

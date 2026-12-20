@@ -1,7 +1,7 @@
 ---
-title: TotalEmployeeContribution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置员工总供款。
+title: "TotalEmployeeContribution"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置员工总供款。"
 type: docs
 weight: 240
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/totalemployeecontribution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/totalemployeecontribution/
 public string TotalEmployeeContribution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099R_V100](../../tax1099r_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)

@@ -1,7 +1,7 @@
 ---
-title: JournalFund
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 JournalFundaspose.finance.ofx.investment/journalfund 类的新实例。
+title: "JournalFund"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 JournalFundaspose.finance.ofx.investment/journalfund 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/journalfund/journalfund/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/journalfund/journalfund/
 public JournalFund()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [JournalFund](../../journalfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../journalfund)

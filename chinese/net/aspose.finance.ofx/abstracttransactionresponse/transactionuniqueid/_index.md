@@ -1,20 +1,20 @@
 ---
-title: 交易唯一标识
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置客户端分配的此事务的全局唯一标识符。
+title: "TransactionUniqueId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此事务的客户端分配的全局唯一标识符。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/
 ---
 ## AbstractTransactionResponse.TransactionUniqueId property
 
-获取或设置客户端分配的此事务的全局唯一标识符。
+获取或设置此事务的客户端分配的全局唯一标识符。
 
 ```csharp
 public string TransactionUniqueId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx](../../abstracttransactionresponse)

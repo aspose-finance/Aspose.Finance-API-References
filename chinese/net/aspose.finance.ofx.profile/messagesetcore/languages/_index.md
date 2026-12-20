@@ -1,5 +1,5 @@
 ---
-title: "Languages"
+title: "语言"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置支持的语言。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetcore/languages/
 public List<LanguageEnum> Languages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [LanguageEnum](../../../aspose.finance.ofx/languageenum)
 * class [MessageSetCore](../../messagesetcore)

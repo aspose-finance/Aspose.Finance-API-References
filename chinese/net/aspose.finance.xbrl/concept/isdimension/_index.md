@@ -1,7 +1,7 @@
 ---
-title: IsDimension
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取它是否为维度概念。
+title: "IsDimension"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取它是否为维度概念。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/concept/isdimension/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/concept/isdimension/
 public bool IsDimension { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

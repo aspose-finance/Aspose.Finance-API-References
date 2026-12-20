@@ -1,20 +1,20 @@
 ---
 title: "Discount"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 Discountaspose.finance.ofx/invoice/discount."
+description: "获取或设置 Discountaspose.finance.ofx/invoice/discount。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/invoice/discount/
 ---
 ## Invoice.Discount property
 
-获取或设置 `Discount`.
+获取或设置 `Discount`。
 
 ```csharp
 public Discount Discount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Discount](../../discount)
 * class [Invoice](../../invoice)

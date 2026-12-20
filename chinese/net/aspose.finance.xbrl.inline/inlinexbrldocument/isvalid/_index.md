@@ -1,7 +1,7 @@
 ---
-title: IsValid
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 检查此 inlince XBRL 文档是否有效。
+title: "IsValid"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "检查此 inlince XBRL 文档是否有效。"
 type: docs
 weight: 250
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/isvalid/
@@ -18,7 +18,7 @@ public bool IsValid()
 
 如果有效，返回 true；否则返回 false。
 
-### 另请参阅
+### 另请参见
 
 * class [InlineXbrlDocument](../../inlinexbrldocument)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)

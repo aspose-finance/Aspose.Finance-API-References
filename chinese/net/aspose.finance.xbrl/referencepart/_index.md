@@ -21,7 +21,7 @@ public class ReferencePart
 | [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | 获取或设置名称。 |
 | [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | 获取或设置该值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

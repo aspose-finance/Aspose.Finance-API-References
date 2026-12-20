@@ -18,7 +18,7 @@ public class InvestmentTransaction
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentTransaction](investmenttransaction)() | 初始化 [`InvestmentTransaction`](../investmenttransaction) 类的新实例。 |
+| [InvestmentTransaction](investmenttransaction)() | 初始化一个新的 [`InvestmentTransaction`](../investmenttransaction) 类实例。 |
 
 ## 属性
 
@@ -27,11 +27,11 @@ public class InvestmentTransaction
 | [FITransactionId](../../aspose.finance.ofx.investment/investmenttransaction/fitransactionid) { get; set; } | 获取或设置唯一的 FI 分配的交易 ID |
 | [Memo](../../aspose.finance.ofx.investment/investmenttransaction/memo) { get; set; } | 获取或设置有关交易的其他信息。 |
 | [ReversalFITransactionId](../../aspose.finance.ofx.investment/investmenttransaction/reversalfitransactionid) { get; set; } | 获取或设置冲销交易 ID。 |
-| [ServerId](../../aspose.finance.ofx.investment/investmenttransaction/serverid) { get; set; } | 获取或设置服务器分配的交易 ID。 |
+| [ServerId](../../aspose.finance.ofx.investment/investmenttransaction/serverid) { get; set; } | 获取或设置服务器分配的交易 ID. |
 | [SettleDate](../../aspose.finance.ofx.investment/investmenttransaction/settledate) { get; set; } | 获取或设置结算日期；对于股票拆分，为执行日期。 |
-| [TradeDate](../../aspose.finance.ofx.investment/investmenttransaction/tradedate) { get; set; } | 获取或设置交易日期，对于股票拆分，为记录日。 |
+| [TradeDate](../../aspose.finance.ofx.investment/investmenttransaction/tradedate) { get; set; } | 获取或设置交易日期，股票拆分时为记录日。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: LoanClosing
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanClosingaspose.finance.ofx.loan/loanclosing 类的新实例。
+title: "LoanClosing"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanClosingaspose.finance.ofx.loan/loanclosing 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/loanclosing/loanclosing/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanclosing/loanclosing/
 public LoanClosing()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanClosing](../../loanclosing)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)

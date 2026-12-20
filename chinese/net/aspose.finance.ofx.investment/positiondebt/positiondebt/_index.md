@@ -1,7 +1,7 @@
 ---
-title: PositionDebt
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PositionDebtaspose.finance.ofx.investment/positiondebt 类的新实例。
+title: "PositionDebt"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PositionDebtaspose.finance.ofx.investment/positiondebt 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/positiondebt/positiondebt/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positiondebt/positiondebt/
 public PositionDebt()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionDebt](../../positiondebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../positiondebt)

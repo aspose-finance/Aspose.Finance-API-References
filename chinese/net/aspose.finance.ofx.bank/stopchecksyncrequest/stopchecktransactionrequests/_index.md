@@ -1,7 +1,7 @@
 ---
-title: StopCheckTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StopCheckTransactionRequestaspose.finance.ofx.bank/stopchecktransactionrequest 的集合.
+title: "StopCheckTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StopCheckTransactionRequestaspose.finance.ofx.bank/stopchecktransactionrequest 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.bank/stopchecksyncrequest/stopchecktransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecksyncrequest/stopchecktransactionre
 public List<StopCheckTransactionRequest> StopCheckTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckTransactionRequest](../../stopchecktransactionrequest)
 * class [StopCheckSyncRequest](../../stopchecksyncrequest)

@@ -18,7 +18,7 @@ public class PaymentSyncRequest : AbstractSyncRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentSyncRequest](paymentsyncrequest)() | 初始化一个新的 [`PaymentSyncRequest`](../paymentsyncrequest) 类的实例。 |
+| [PaymentSyncRequest](paymentsyncrequest)() | 初始化 [`PaymentSyncRequest`](../paymentsyncrequest) 类的新实例。 |
 
 ## 属性
 
@@ -32,7 +32,7 @@ public class PaymentSyncRequest : AbstractSyncRequest
 | [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | 获取或设置令牌。 |
 | [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 获取或设置是否仅请求当前令牌而不包括历史记录。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

@@ -1,20 +1,20 @@
 ---
-title: SubAccountTo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置证券或现金转入的子账户。
+title: "SubAccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置证券或现金转入子账户。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/journalsecurity/subaccountto/
 ---
 ## JournalSecurity.SubAccountTo property
 
-获取或设置证券或现金转入的子账户。
+获取或设置证券或现金转入子账户。
 
 ```csharp
 public SubAccountEnum SubAccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SubAccountEnum](../../subaccountenum)
 * class [JournalSecurity](../../journalsecurity)

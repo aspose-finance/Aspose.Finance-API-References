@@ -27,7 +27,7 @@ public class PresentmentMailResponse
 | [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 | [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom) { get; set; } | 获取或设置 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的来源。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

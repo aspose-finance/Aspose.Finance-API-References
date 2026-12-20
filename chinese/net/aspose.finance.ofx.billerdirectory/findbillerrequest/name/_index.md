@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/name/
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

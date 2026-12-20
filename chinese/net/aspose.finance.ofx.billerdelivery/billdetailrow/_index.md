@@ -26,7 +26,7 @@ public class BillDetailRow
 | --- | --- |
 | [Types](../../aspose.finance.ofx.billerdelivery/billdetailrow/types) { get; set; } | 获取或设置 [`MessageType`](../../aspose.finance.ofx/messagetype) 或 [`CharType`](../../aspose.finance.ofx/chartype) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

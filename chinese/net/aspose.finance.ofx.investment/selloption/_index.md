@@ -1,14 +1,14 @@
 ---
 title: "SellOption"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资卖出期权类."
+description: "投资卖出期权类。"
 type: docs
 weight: 3510
 url: /zh/net/aspose.finance.ofx.investment/selloption/
 ---
 ## SellOption class
 
-投资卖出期权类.
+投资卖出期权类。
 
 ```csharp
 public class SellOption : AbstractInvestmentSellTransaction
@@ -31,7 +31,7 @@ public class SellOption : AbstractInvestmentSellTransaction
 | [Secured](../../aspose.finance.ofx.investment/selloption/secured) { get; set; } | 获取或设置 期权的担保方式。 |
 | [SharePerContract](../../aspose.finance.ofx.investment/selloption/sharepercontract) { get; set; } | 获取或设置每份合约的股份数量。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -1,7 +1,7 @@
 ---
-title: IncludePending
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否包含待处理交易标志
+title: "IncludePending"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否包含待处理交易标志"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/statementrequest/includepending/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementrequest/includepending/
 public bool IncludePending { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementRequest](../../statementrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)

@@ -1,7 +1,7 @@
 ---
-title: BusinessNameAccountHeld
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此账户关联的可选 Does Business As 名称。
+title: "BusinessNameAccountHeld"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置与此账户关联的可选 “Does Business As” 名称。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/presentmentnameaddress/businessnameaccountheld/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentnameaddress/businessnameaccountheld/
 public string BusinessNameAccountHeld { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentNameAddress](../../presentmentnameaddress)
 * namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)

@@ -1,7 +1,7 @@
 ---
-title: StateWages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置州工资、小费等。
+title: "StateWages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置州工资、小费等。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.taxw2/stateinfo/statewages/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/stateinfo/statewages/
 public string StateWages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateInfo](../../stateinfo)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)

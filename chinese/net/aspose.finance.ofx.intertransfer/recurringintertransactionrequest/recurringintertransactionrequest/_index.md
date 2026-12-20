@@ -1,7 +1,7 @@
 ---
-title: RecurringInterTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringInterTransactionRequestaspose.finance.ofx.intertransfer/recurringintertransactionrequest 类的新实例。
+title: "RecurringInterTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringInterTransactionRequestaspose.finance.ofx.intertransfer/recurringintertransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/recurringintertransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/r
 public RecurringInterTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterTransactionRequest](../../recurringintertransactionrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionrequest)

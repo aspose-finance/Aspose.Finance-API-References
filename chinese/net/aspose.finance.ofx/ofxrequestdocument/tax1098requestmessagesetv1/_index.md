@@ -1,7 +1,7 @@
 ---
-title: Tax1098RequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Tax1098RequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1。
+title: "Tax1098RequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Tax1098RequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1/
 public Tax1098RequestMessageSetV1 Tax1098RequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098RequestMessageSetV1](../../tax1098requestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

@@ -18,7 +18,7 @@ public void Add(Element node)
 | --- | --- | --- |
 | node | 元素 |  |
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * class [ElementList](../../elementlist)

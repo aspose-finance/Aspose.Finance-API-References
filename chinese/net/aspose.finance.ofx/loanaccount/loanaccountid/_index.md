@@ -1,7 +1,7 @@
 ---
-title: LoanAccountId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户 ID。
+title: "LoanAccountId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户 ID。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loanaccount/loanaccountid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanaccount/loanaccountid/
 public string LoanAccountId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanAccount](../../loanaccount)
 * namespace [Aspose.Finance.Ofx](../../loanaccount)

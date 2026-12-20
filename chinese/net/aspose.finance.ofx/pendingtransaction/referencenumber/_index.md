@@ -1,20 +1,20 @@
 ---
-title: ReferenceNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易的参考编号（如果有）。
+title: "ReferenceNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易的参考编号（如果有）。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/pendingtransaction/referencenumber/
 ---
 ## PendingTransaction.ReferenceNumber property
 
-获取或设置交易的参考号（如果有）。
+获取或设置交易的参考编号（如果有）。
 
 ```csharp
 public string ReferenceNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PendingTransaction](../../pendingtransaction)
 * namespace [Aspose.Finance.Ofx](../../pendingtransaction)

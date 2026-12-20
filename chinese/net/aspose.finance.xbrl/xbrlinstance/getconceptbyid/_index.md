@@ -1,7 +1,7 @@
 ---
-title: GetConceptById
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 ID 的概念。
+title: "GetConceptById"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 ID 的概念。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/getconceptbyid/
@@ -22,7 +22,7 @@ public Concept GetConceptById(string conceptId)
 
 该概念。
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [XbrlInstance](../../xbrlinstance)

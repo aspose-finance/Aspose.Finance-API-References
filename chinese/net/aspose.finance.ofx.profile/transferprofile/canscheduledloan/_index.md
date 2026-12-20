@@ -1,7 +1,7 @@
 ---
-title: CanScheduledLoan
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持贷款的计划转账。
+title: "CanScheduledLoan"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持贷款的计划转账。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/canscheduledloan/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/canscheduledloan/
 public bool CanScheduledLoan { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

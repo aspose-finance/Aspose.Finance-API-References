@@ -26,19 +26,19 @@ public class Investment401k
 | --- | --- |
 | [BrokerContactInformation](../../aspose.finance.ofx.investment/investment401k/brokercontactinformation) { get; set; } | 获取或设置经纪人联系人姓名，以及任何可用的联系信息，例如电话号码。 |
 | [ContributionInformation](../../aspose.finance.ofx.investment/investment401k/contributioninformation) { get; set; } | 获取或设置 [`ContributionSecurity`](../contributionsecurity) 的集合。 |
-| [CurrentVestPercent](../../aspose.finance.ofx.investment/investment401k/currentvestpercent) { get; set; } | 获取或设置截至当前日期已归属的雇主缴费估计百分比。 |
+| [CurrentVestPercent](../../aspose.finance.ofx.investment/investment401k/currentvestpercent) { get; set; } | 获取或设置截至当前日期已归属的雇主贡献估计百分比。 |
 | [DeferPercentAfterTax](../../aspose.finance.ofx.investment/investment401k/deferpercentaftertax) { get; set; } | 获取或设置税后递延的员工工资百分比。 |
 | [DeferPercentPreTax](../../aspose.finance.ofx.investment/investment401k/deferpercentpretax) { get; set; } | 获取或设置税前递延的员工工资百分比。 |
 | [EmployerContactInformation](../../aspose.finance.ofx.investment/investment401k/employercontactinformation) { get; set; } | 获取或设置雇主联系人姓名，以及任何可用的联系信息，例如电话号码。 |
-| [EmployerName](../../aspose.finance.ofx.investment/investment401k/employername) { get; set; } | 获取或设置雇主名称。 |
-| [Investment401kSummary](../../aspose.finance.ofx.investment/investment401k/investment401ksummary) { get; set; } | 获取或设置[`Investment401kSummary`](./investment401ksummary)。 |
-| [LoanInfos](../../aspose.finance.ofx.investment/investment401k/loaninfos) { get; set; } | 获取或设置[`LoanInfo`](../loaninfo)的集合。 |
-| [MatchInfo](../../aspose.finance.ofx.investment/investment401k/matchinfo) { get; set; } | 获取或设置[`MatchInfo`](./matchinfo)。 |
+| [EmployerName](../../aspose.finance.ofx.investment/investment401k/employername) { get; set; } | 获取或设置雇主的名称。 |
+| [Investment401kSummary](../../aspose.finance.ofx.investment/investment401k/investment401ksummary) { get; set; } | 获取或设置 [`Investment401kSummary`](./investment401ksummary)。 |
+| [LoanInfos](../../aspose.finance.ofx.investment/investment401k/loaninfos) { get; set; } | 获取或设置 [`LoanInfo`](../loaninfo) 的集合。 |
+| [MatchInfo](../../aspose.finance.ofx.investment/investment401k/matchinfo) { get; set; } | 获取或设置 [`MatchInfo`](./matchinfo)。 |
 | [PlanId](../../aspose.finance.ofx.investment/investment401k/planid) { get; set; } | 获取或设置计划编号。 |
 | [PlanJoinDate](../../aspose.finance.ofx.investment/investment401k/planjoindate) { get; set; } | 获取或设置员工加入计划的日期。 |
-| [VestInfos](../../aspose.finance.ofx.investment/investment401k/vestinfos) { get; set; } | 获取或设置[`VestInfo`](../vestinfo)的集合。 |
+| [VestInfos](../../aspose.finance.ofx.investment/investment401k/vestinfos) { get; set; } | 获取或设置 [`VestInfo`](../vestinfo) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: LoanId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此贷款的标识符。
+title: "贷款编号"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此贷款的标识符。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanid/
 public string LoanId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

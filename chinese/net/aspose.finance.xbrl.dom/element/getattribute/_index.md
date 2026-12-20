@@ -1,7 +1,7 @@
 ---
-title: GetAttribute
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 按名称获取属性值。
+title: "GetAttribute"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "按名称获取属性值。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl.dom/element/getattribute/
@@ -22,7 +22,7 @@ public string GetAttribute(string name)
 
 属性的值。
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

@@ -1,5 +1,5 @@
 ---
-title: "Request"
+title: "请求"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 RecurringPaymentRequestaspose.finance.ofx.billpay/recurringpaymentrequest 或 RecurringPaymentModRequestaspose.finance.ofx.billpay/recurringpaymentmodrequest 或 RecurringPaymentCancelRequestaspose.finance.ofx.billpay/recurringpaymentcancelrequest。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/reque
 public AbstractRecurringPaymentRequest Request { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringPaymentRequest](../../abstractrecurringpaymentrequest)
 * class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest)

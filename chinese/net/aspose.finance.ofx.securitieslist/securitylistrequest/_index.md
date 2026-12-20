@@ -26,7 +26,7 @@ public class SecurityListRequest
 | --- | --- |
 | [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests) { get; set; } | 获取或设置 [`SecurityRequest`](../securityrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

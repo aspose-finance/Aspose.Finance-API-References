@@ -1,20 +1,20 @@
 ---
-title: MailSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置以下集合 MailSyncRequestaspose.finance.ofx.email/mailsyncrequest。
+title: "MailSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MailSyncRequestaspose.finance.ofx.email/mailsyncrequest 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/emailrequestmessagesetv1/mailsyncrequests/
 ---
 ## EmailRequestMessageSetV1.MailSyncRequests property
 
-获取或设置以下集合 [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest)。
+获取或设置 [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest) 的集合。
 
 ```csharp
 public List<MailSyncRequest> MailSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MailSyncRequest](../../../aspose.finance.ofx.email/mailsyncrequest)
 * class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)

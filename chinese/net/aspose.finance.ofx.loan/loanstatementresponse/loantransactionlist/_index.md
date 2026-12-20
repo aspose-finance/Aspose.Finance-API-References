@@ -1,7 +1,7 @@
 ---
-title: LoanTransactionList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanTransactionListaspose.finance.ofx.loan/loanstatementresponse/loantransactionlist。
+title: "LoanTransactionList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanTransactionListaspose.finance.ofx.loan/loanstatementresponse/loantransactionlist。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist/
 public LoanTransactionList LoanTransactionList { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanTransactionList](../../loantransactionlist)
 * class [LoanStatementResponse](../../loanstatementresponse)

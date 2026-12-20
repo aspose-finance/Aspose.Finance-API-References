@@ -20,7 +20,7 @@ public abstract class AbstractSecurityInfo
 | --- | --- |
 | [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | 获取或设置 [`GeneralSecurityInfo`](../generalsecurityinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

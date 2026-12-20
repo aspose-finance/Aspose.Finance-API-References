@@ -1,5 +1,5 @@
 ---
-title: "地址3"
+title: "Address3"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置地址行 3。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrollrequest/address3/
 public string Address3 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollRequest](../../enrollrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)

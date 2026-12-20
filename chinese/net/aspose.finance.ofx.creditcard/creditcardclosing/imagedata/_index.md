@@ -1,7 +1,7 @@
 ---
-title: 图像数据
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ImageDataaspose.finance.ofx.creditcard/creditcardclosing/imagedata。
+title: "ImageData"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ImageDataaspose.finance.ofx.creditcard/creditcardclosing/imagedata。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/imagedata/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/imagedata/
 public ImageData ImageData { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageData](../../../aspose.finance.ofx/imagedata)
 * class [CreditCardClosing](../../creditcardclosing)

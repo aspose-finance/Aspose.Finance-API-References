@@ -1,7 +1,7 @@
 ---
-title: ServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置作为通信主题的付款的交易 ID。
+title: "ServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置作为通信主题的付款的交易 ID。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billpay/paymentmailresponse/serverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentmailresponse/serverid/
 public string ServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentMailResponse](../../paymentmailresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailresponse)

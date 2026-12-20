@@ -1,7 +1,7 @@
 ---
-title: ChildSchemas
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取子模式。
+title: "ChildSchemas"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取子模式。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/schemaref/childschemas/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/schemaref/childschemas/
 public List<SchemaRef> ChildSchemas { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../../schemaref)
 * namespace [Aspose.Finance.Xbrl](../../schemaref)

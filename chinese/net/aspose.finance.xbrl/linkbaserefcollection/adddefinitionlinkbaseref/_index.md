@@ -1,7 +1,7 @@
 ---
-title: AddDefinitionLinkbaseRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 将 DefinitionLinkbaseRefaspose.finance.xbrl/definitionlinkbaseref 添加到集合中。
+title: "AddDefinitionLinkbaseRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "将 DefinitionLinkbaseRefaspose.finance.xbrl/definitionlinkbaseref 添加到集合中。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/adddefinitionlinkbaseref/
@@ -18,7 +18,7 @@ public void AddDefinitionLinkbaseRef(string href)
 | --- | --- | --- |
 | href | String | 定义链接库 href。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRefCollection](../../linkbaserefcollection)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)

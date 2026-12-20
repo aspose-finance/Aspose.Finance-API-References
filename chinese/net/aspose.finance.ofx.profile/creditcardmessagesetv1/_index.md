@@ -1,14 +1,14 @@
 ---
 title: "CreditcardMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "信用卡消息集版本1"
+description: "信用卡消息集第 1 版"
 type: docs
 weight: 4470
 url: /zh/net/aspose.finance.ofx.profile/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 class
 
-信用卡消息集版本1
+信用卡消息集第 1 版
 
 ```csharp
 public class CreditcardMessageSetV1 : AbstractMessageSetVersion
@@ -18,7 +18,7 @@ public class CreditcardMessageSetV1 : AbstractMessageSetVersion
 
 | 名称 | 描述 |
 | --- | --- |
-| [CreditcardMessageSetV1](creditcardmessagesetv1)() | 初始化 [`CreditcardMessageSetV1`](../creditcardmessagesetv1) 类的新实例。 |
+| [CreditcardMessageSetV1](creditcardmessagesetv1)() | 初始化一个新的 [`CreditcardMessageSetV1`](../creditcardmessagesetv1) 类的实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class CreditcardMessageSetV1 : AbstractMessageSetVersion
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 | [PendingAvailable](../../aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable) { get; set; } | 获取或设置待处理交易下载支持标志，默认值为 false。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,7 +1,7 @@
 ---
-title: DimensionMemberList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取在情景中定义的维度成员列表。
+title: "DimensionMemberList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取在情景中定义的维度成员列表。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/contextsenario/dimensionmemberlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/contextsenario/dimensionmemberlist/
 public List<DimensionMember> DimensionMemberList { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DimensionMember](../../dimensionmember)
 * class [ContextSenario](../../contextsenario)

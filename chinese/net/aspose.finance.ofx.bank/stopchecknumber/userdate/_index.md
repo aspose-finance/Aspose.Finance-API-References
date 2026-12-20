@@ -1,20 +1,20 @@
 ---
-title: UserDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置支票上的日期。
+title: "UserDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置支票日期。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/userdate/
 ---
 ## StopCheckNumber.UserDate property
 
-获取或设置支票上的日期。
+获取或设置支票日期。
 
 ```csharp
 public string UserDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckNumber](../../stopchecknumber)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)

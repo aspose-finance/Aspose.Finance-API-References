@@ -1,7 +1,7 @@
 ---
-title: RecipientAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecipientAddressaspose.finance.ofx.tax1099/recipientaddress 类的新实例。
+title: "RecipientAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecipientAddressaspose.finance.ofx.tax1099/recipientaddress 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/recipientaddress/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/recipientaddress/
 public RecipientAddress()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

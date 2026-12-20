@@ -1,7 +1,7 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前利率的日期和时间。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前利率的日期和时间。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loanratetype/dateasof/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanratetype/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanRateType](../../loanratetype)
 * namespace [Aspose.Finance.Ofx](../../loanratetype)

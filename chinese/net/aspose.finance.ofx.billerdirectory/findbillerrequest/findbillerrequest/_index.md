@@ -1,7 +1,7 @@
 ---
-title: FindBillerRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 FindBillerRequestaspose.finance.ofx.billerdirectory/findbillerrequest 类的新实例。
+title: "FindBillerRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 FindBillerRequestaspose.finance.ofx.billerdirectory/findbillerrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/findbillerrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/findbillerrequ
 public FindBillerRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

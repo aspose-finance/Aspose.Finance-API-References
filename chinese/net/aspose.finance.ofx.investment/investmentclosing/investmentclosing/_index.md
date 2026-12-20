@@ -1,7 +1,7 @@
 ---
-title: InvestmentClosing
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentClosingaspose.finance.ofx.investment/investmentclosing 类的新实例。
+title: "InvestmentClosing"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentClosingaspose.finance.ofx.investment/investmentclosing 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentclosing/investmentclosing/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentclosing/investmentclosing/
 public InvestmentClosing()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentClosing](../../investmentclosing)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)

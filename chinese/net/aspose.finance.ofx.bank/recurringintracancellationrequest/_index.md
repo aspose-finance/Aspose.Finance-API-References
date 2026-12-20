@@ -27,7 +27,7 @@ public class RecurringIntraCancellationRequest : AbstractRecurringIntraRequest
 | [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending) { get; set; } | 获取或设置取消待处理标志。如果为是，服务器应取消所有待处理和未生成的转账。如果为否，服务器仅应取消模型（以及未生成的转账）。 |
 | [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationrequest/recurringserverid) { get; set; } | 获取或设置服务器分配给被取消模型的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

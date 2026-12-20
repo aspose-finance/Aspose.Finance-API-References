@@ -1,7 +1,7 @@
 ---
-title: SecurityListResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置证券列表响应。
+title: "SecurityListResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置证券列表响应。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylistresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securitylisttransactionresponse/s
 public string SecurityListResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListTransactionResponse](../../securitylisttransactionresponse)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse)

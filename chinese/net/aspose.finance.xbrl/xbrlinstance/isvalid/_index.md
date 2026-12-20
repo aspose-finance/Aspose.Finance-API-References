@@ -1,7 +1,7 @@
 ---
-title: IsValid
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 检查此 XBRL 实例是否有效。
+title: "IsValid"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "检查此 XBRL 实例是否有效。"
 type: docs
 weight: 240
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/isvalid/
@@ -18,7 +18,7 @@ public bool IsValid()
 
 如果有效，返回 true；否则返回 false。
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstance](../../xbrlinstance)
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)

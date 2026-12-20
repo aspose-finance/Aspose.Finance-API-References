@@ -1,5 +1,5 @@
 ---
-title: "Count"
+title: "计数"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "此集合中 XBRL 实例的数量。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstancecollection/count/
 public int Count { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstanceCollection](../../xbrlinstancecollection)
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)

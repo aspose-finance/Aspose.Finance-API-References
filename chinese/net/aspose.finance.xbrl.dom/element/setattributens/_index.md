@@ -1,7 +1,7 @@
 ---
-title: SetAttributeNS
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 添加一个新属性。如果元素上已经存在具有相同本地名称和命名空间 URI 的属性，则其前缀将更改为 qualifiedName 的前缀部分，且其值将更改为 value 参数。
+title: "SetAttributeNS"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "添加一个新属性。如果元素上已经存在具有相同本地名称和命名空间 URI 的属性，则其前缀将更改为 qualifiedName 的前缀部分，且其值将更改为 value 参数。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.xbrl.dom/element/setattributens/
@@ -20,7 +20,7 @@ public void SetAttributeNS(string namespaceURI, string qualifiedName, string val
 | qualifiedName | String | 属性的限定名称。 |
 | value | String | 属性的值。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

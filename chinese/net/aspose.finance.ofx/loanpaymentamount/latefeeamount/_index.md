@@ -1,7 +1,7 @@
 ---
-title: 滞纳金金额
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置滞纳金。
+title: "LateFeeAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置滞纳金。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 public string LateFeeAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanPaymentAmount](../../loanpaymentamount)
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)

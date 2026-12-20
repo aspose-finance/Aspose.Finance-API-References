@@ -1,20 +1,20 @@
 ---
-title: SignonRealm
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置与此消息集一起使用的登录域。
+title: "SignonRealm"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此消息集使用的登录域。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/signonrealm/
 ---
 ## MessageSetCore.SignonRealm property
 
-获取或设置与此消息集一起使用的登录域。
+获取或设置此消息集使用的登录域。
 
 ```csharp
 public string SignonRealm { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetCore](../../messagesetcore)
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)

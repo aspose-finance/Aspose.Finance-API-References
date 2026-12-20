@@ -1,7 +1,7 @@
 ---
-title: CreditCardAccountInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 CreditCardAccountInfoaspose.finance.ofx/creditcardaccountinfo 类的一个新实例。
+title: "CreditCardAccountInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 CreditCardAccountInfoaspose.finance.ofx/creditcardaccountinfo 类的一个新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/creditcardaccountinfo/creditcardaccountinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditcardaccountinfo/creditcardaccountinfo/
 public CreditCardAccountInfo()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardAccountInfo](../../creditcardaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)

@@ -1,7 +1,7 @@
 ---
-title: 购买类型
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置购买类型。
+title: "BuyType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置购买类型。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/openorderbuystock/buytype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderbuystock/buytype/
 public BuyEnum BuyType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [BuyEnum](../../buyenum)
 * class [OpenOrderBuyStock](../../openorderbuystock)

@@ -1,20 +1,20 @@
 ---
-title: CreditcardMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessagesetv1 类的新实例。
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/creditcardmessagesetv1/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 constructor
 
-初始化 [`CreditcardMessageSetV1`](../../creditcardmessagesetv1) 类的新实例。
+初始化一个新的 [`CreditcardMessageSetV1`](../../creditcardmessagesetv1) 类实例。
 
 ```csharp
 public CreditcardMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)

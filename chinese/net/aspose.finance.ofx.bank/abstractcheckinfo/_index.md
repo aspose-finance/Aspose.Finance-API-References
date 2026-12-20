@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/abstractcheckinfo/
 public abstract class AbstractCheckInfo
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

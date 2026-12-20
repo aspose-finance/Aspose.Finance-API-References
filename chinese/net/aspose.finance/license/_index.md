@@ -1,14 +1,14 @@
 ---
 title: "许可证"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "提供对组件进行授权的方法。"
+description: "提供用于授权组件的方法。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance/license/
 ---
 ## License class
 
-提供对组件进行授权的方法。
+提供用于授权组件的方法。
 
 ```csharp
 public class License
@@ -51,7 +51,7 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance](../../aspose.finance)
 * assembly [Aspose.Finance](../../)

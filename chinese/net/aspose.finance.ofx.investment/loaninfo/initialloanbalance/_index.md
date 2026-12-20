@@ -1,7 +1,7 @@
 ---
-title: InitialLoanBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置初始贷款余额。
+title: "初始贷款余额"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置初始贷款余额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/initialloanbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/initialloanbalance/
 public string InitialLoanBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

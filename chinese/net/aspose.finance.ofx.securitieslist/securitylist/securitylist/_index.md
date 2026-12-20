@@ -1,7 +1,7 @@
 ---
-title: SecurityList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SecurityListaspose.finance.ofx.securitieslist/securitylist 类的新实例。
+title: "SecurityList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SecurityListaspose.finance.ofx.securitieslist/securitylist 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.securitieslist/securitylist/securitylist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securitylist/securitylist/
 public SecurityList()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityList](../../securitylist)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylist)

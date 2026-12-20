@@ -1,7 +1,7 @@
 ---
-title: 开户日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置对账单的起始日期。
+title: "OpenDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置对账单的起始日期。"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/opendate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/opendate/
 public string OpenDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

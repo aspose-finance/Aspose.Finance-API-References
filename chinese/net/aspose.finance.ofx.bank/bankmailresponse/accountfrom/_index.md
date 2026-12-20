@@ -1,7 +1,7 @@
 ---
-title: 账户来源
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 的来源。
+title: "账户来源"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 的来源。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/bankmailresponse/accountfrom/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/bankmailresponse/accountfrom/
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
 * class [BankMailResponse](../../bankmailresponse)

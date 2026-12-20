@@ -1,7 +1,7 @@
 ---
-title: PresentmentDlvMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1 类的新实例。
+title: "PresentmentDlvMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentDlvMessageSetV1 aspose.finance.ofx.profile/presentmentdlvmessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdl
 public PresentmentDlvMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessagesetv1)

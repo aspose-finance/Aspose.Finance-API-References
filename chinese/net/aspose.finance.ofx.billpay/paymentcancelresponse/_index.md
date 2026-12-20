@@ -18,7 +18,7 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentCancelResponse](paymentcancelresponse)() | 初始化一个新的 [`PaymentCancelResponse`](../paymentcancelresponse) 类的实例。 |
+| [PaymentCancelResponse](paymentcancelresponse)() | 初始化 [`PaymentCancelResponse`](../paymentcancelresponse) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | 获取或设置服务器分配给付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentResponse](../abstractpaymentresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

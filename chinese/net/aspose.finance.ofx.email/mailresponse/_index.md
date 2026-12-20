@@ -26,7 +26,7 @@ public class MailResponse
 | --- | --- |
 | [Mail](../../aspose.finance.ofx.email/mailresponse/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)

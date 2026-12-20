@@ -1,7 +1,7 @@
 ---
-title: ExtBankDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription 类的新实例。
+title: "ExtBankDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescripti
 public ExtBankDescription()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

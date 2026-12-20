@@ -21,7 +21,7 @@ public enum UnitType
 | Measure | `0` | 度量类型。 |
 | Divide | `1` | 除法类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

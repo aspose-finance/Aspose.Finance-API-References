@@ -1,7 +1,7 @@
 ---
-title: DaysWith
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在处理日期之前提取资金的天数。
+title: "DaysWith"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在处理日期之前提取资金的天数"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/dayswith/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/dayswith/
 public string DaysWith { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

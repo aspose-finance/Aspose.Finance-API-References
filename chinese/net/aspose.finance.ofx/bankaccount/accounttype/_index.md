@@ -1,7 +1,7 @@
 ---
-title: AccountType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户类型
+title: "AccountType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户类型"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/bankaccount/accounttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccount/accounttype/
 public AccountEnum AccountType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [AccountEnum](../../accountenum)
 * class [BankAccount](../../bankaccount)

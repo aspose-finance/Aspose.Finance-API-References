@@ -1,14 +1,14 @@
 ---
 title: "AbstractTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "所有交易请求相关类的抽象基类。"
+description: "交易请求相关类的抽象基类。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx/abstracttransactionrequest/
 ---
 ## AbstractTransactionRequest class
 
-所有交易请求相关类的抽象基类。
+交易请求相关类的抽象基类。
 
 ```csharp
 public class AbstractTransactionRequest : AbstractRequest
@@ -22,7 +22,7 @@ public class AbstractTransactionRequest : AbstractRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequest](../abstractrequest)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

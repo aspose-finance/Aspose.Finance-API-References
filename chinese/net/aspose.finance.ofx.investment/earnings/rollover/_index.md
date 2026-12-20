@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/earnings/rollover/
 public string Rollover { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)

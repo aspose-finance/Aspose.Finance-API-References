@@ -1,7 +1,7 @@
 ---
-title: BankAccountInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BankAccountInfoaspose.finance.ofx/bankaccountinfo 类的新实例。
+title: "BankAccountInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BankAccountInfoaspose.finance.ofx/bankaccountinfo 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/bankaccountinfo/bankaccountinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccountinfo/bankaccountinfo/
 public BankAccountInfo()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccountInfo](../../bankaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../bankaccountinfo)

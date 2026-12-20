@@ -1,7 +1,7 @@
 ---
 title: "Phone"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置收款人电话号码。"
+description: "获取或设置收款人的电话号码。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/payee/phone/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/payee/phone/
 public string Phone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../payee)
 * namespace [Aspose.Finance.Ofx](../../payee)

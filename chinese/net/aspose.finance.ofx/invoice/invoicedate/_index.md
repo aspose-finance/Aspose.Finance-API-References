@@ -1,20 +1,20 @@
 ---
-title: InvoiceDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置发票的适用日期。
+title: "InvoiceDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于应用发票的日期。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/invoice/invoicedate/
 ---
 ## Invoice.InvoiceDate property
 
-获取或设置发票的适用日期。
+获取或设置用于应用发票的日期。
 
 ```csharp
 public string InvoiceDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Invoice](../../invoice)
 * namespace [Aspose.Finance.Ofx](../../invoice)

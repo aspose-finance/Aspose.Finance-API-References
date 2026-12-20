@@ -33,9 +33,9 @@ public class Investment401kBalance
 | [PreTax](../../aspose.finance.ofx.investment/investment401kbalance/pretax) { get; set; } | 获取或设置使用税前员工缴款购买的所有证券的当前价值 |
 | [ProfitSharing](../../aspose.finance.ofx.investment/investment401kbalance/profitsharing) { get; set; } | 获取或设置使用雇主利润分享缴款购买的所有证券的当前价值 |
 | [Rollover](../../aspose.finance.ofx.investment/investment401kbalance/rollover) { get; set; } | 获取或设置使用转存缴款购买的所有证券的当前价值。 |
-| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | 获取或设置使用全部缴款购买的所有证券的当前价值。 |
+| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | 获取或设置使用所有缴款购买的所有证券的当前价值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -22,7 +22,7 @@ public enum AmortizationType
 | ADJUSTED | `1` | 调整后摊销 |
 | PROJECTED | `2` | 预计摊销 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

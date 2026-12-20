@@ -26,7 +26,7 @@ public class EmailMessageSet : AbstractMessageSet
 | --- | --- |
 | [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1) { get; set; } | 获取或设置 [`EmailMessageSetV1`](./emailmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

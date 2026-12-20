@@ -29,7 +29,7 @@ public class StateTaxWithheldAggregate
 | [PayerStateId](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid) { get; set; } | 获取或设置付款人的州身份证号码。 |
 | [StateDistribution](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution) { get; set; } | 获取或设置州分配。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

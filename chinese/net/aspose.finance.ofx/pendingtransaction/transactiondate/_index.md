@@ -1,7 +1,7 @@
 ---
-title: 交易日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易发起的日期。
+title: "TransactionDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易发起的日期。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx/pendingtransaction/transactiondate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/pendingtransaction/transactiondate/
 public string TransactionDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PendingTransaction](../../pendingtransaction)
 * namespace [Aspose.Finance.Ofx](../../pendingtransaction)

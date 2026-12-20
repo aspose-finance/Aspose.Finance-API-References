@@ -1,7 +1,7 @@
 ---
-title: RecurringServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器分配给被修改模型的 ID。
+title: "RecurringServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器分配给被修改模型的 ID。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurring
 public string RecurringServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterModRequest](../../recurringintermodrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)

@@ -1,20 +1,20 @@
 ---
-title: PeriodType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置概念的 period type。
+title: "PeriodType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置概念的期间类型。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl/concept/periodtype/
 ---
 ## Concept.PeriodType property
 
-获取或设置概念的 period type。
+获取或设置概念的期间类型。
 
 ```csharp
 public ElementPeriodType PeriodType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ElementPeriodType](../../elementperiodtype)
 * class [Concept](../../concept)

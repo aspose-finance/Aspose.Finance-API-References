@@ -1,7 +1,7 @@
 ---
-title: StateDistribution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置州分配。
+title: "StateDistribution"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置州分配。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribut
 public string StateDistribution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)

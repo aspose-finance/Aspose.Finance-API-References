@@ -1,7 +1,7 @@
 ---
-title: UserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置客户的用户 ID。
+title: "UserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置客户的用户 ID。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/presentmentaccount/userid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentaccount/userid/
 public string UserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccount](../../presentmentaccount)
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)

@@ -8,7 +8,7 @@ url: /zh/net/aspose.finance.xbrl/referencearc/
 ---
 ## ReferenceArc class
 
-此类是一个具有 Arc 类型的 [`Xlink`](../xlink)。它将概念与参考资源连接起来。
+此类是具有 Arc 类型的 [`Xlink`](../xlink)。它将概念与参考资源连接起来。
 
 ```csharp
 public class ReferenceArc : Arc
@@ -20,23 +20,23 @@ public class ReferenceArc : Arc
 | --- | --- |
 | [Actuate](../../aspose.finance.xbrl/arc/actuate) { get; set; } | 获取或设置弧的 actuate。 |
 | [Arcrole](../../aspose.finance.xbrl/arc/arcrole) { get; set; } | 获取或设置弧的 arcrole。 |
-| [From](../../aspose.finance.xbrl/arc/from) { get; set; } | 获取或设置弧的 from 标签。 |
+| [From](../../aspose.finance.xbrl/arc/from) { get; set; } | 获取或设置弧的 from label。 |
 | [Order](../../aspose.finance.xbrl/arc/order) { get; set; } | 获取或设置弧的顺序。 |
 | [Priority](../../aspose.finance.xbrl/arc/priority) { get; set; } | 获取或设置弧的优先级。 |
-| [Show](../../aspose.finance.xbrl/arc/show) { get; set; } | 获取或设置弧的 show。 |
+| [Show](../../aspose.finance.xbrl/arc/show) { get; set; } | 获取或设置弧的显示方式。 |
 | [Title](../../aspose.finance.xbrl/arc/title) { get; set; } | 获取或设置弧的标题。 |
-| [To](../../aspose.finance.xbrl/arc/to) { get; set; } | 获取或设置弧的 to 标签。 |
+| [To](../../aspose.finance.xbrl/arc/to) { get; set; } | 获取或设置弧的目标标签。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
-| [Use](../../aspose.finance.xbrl/arc/use) { get; set; } | 获取或设置弧的 arc use。 |
+| [Use](../../aspose.finance.xbrl/arc/use) { get; set; } | 获取或设置弧的使用方式。 |
 
 ## 方法
 
 | 名称 | 描述 |
 | --- | --- |
-| [GetFromLocs](../../aspose.finance.xbrl/referencearc/getfromlocs)() | 获取 [`ReferenceArc`](../referencearc) 中的 [`Loc`](../loc) 集合。 |
-| [GetToRefereces](../../aspose.finance.xbrl/referencearc/gettorefereces)() | 获取 [`ReferenceArc`](../referencearc) 中的 [`Reference`](../reference) 集合。 |
+| [GetFromLocs](../../aspose.finance.xbrl/referencearc/getfromlocs)() | 获取在 [`ReferenceArc`](../referencearc) 中来自 [`Loc`](../loc) 的集合。 |
+| [GetToRefereces](../../aspose.finance.xbrl/referencearc/gettorefereces)() | 获取在 [`ReferenceArc`](../referencearc) 中指向 [`Reference`](../reference) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../arc)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

@@ -1,7 +1,7 @@
 ---
-title: PaymentMailSyncResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentMailSyncResponseaspose.finance.ofx.billpay/paymentmailsyncresponse 的集合。
+title: "PaymentMailSyncResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentMailSyncResponseaspose.finance.ofx.billpay/paymentmailsyncresponse 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncrespo
 public List<PaymentMailSyncResponse> PaymentMailSyncResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentMailSyncResponse](../../../aspose.finance.ofx.billpay/paymentmailsyncresponse)
 * class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)

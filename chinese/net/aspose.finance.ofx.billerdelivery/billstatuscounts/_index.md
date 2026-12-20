@@ -18,7 +18,7 @@ public class BillStatusCounts
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillStatusCounts](billstatuscounts)() | 初始化[`BillStatusCounts`](../billstatuscounts)类的新实例。 |
+| [BillStatusCounts](billstatuscounts)() | 初始化 [`BillStatusCounts`](../billstatuscounts) 类的新实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class BillStatusCounts
 | [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode) { get; set; } | 获取或设置账单状态代码。 |
 | [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count) { get; set; } | 获取或设置具有给定账单状态代码的账单数量。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

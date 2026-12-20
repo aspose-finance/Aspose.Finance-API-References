@@ -1,7 +1,7 @@
 ---
-title: GetRoleTypeByURI
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 uri 的 RoleType。
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 uri 的 RoleType。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.xbrl/schemaref/getroletypebyuri/
@@ -16,13 +16,13 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| roleTypeUri | String | The role type uri. |
+| roleTypeUri | String | 角色类型 uri。 |
 
 ### 返回值
 
-The RoleType.
+RoleType。
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * class [SchemaRef](../../schemaref)

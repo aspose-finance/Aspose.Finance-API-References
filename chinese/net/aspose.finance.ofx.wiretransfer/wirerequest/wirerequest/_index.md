@@ -1,7 +1,7 @@
 ---
-title: WireRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 WireRequestaspose.finance.ofx.wiretransfer/wirerequest 类的新实例。
+title: "WireRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 WireRequestaspose.finance.ofx.wiretransfer/wirerequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.wiretransfer/wirerequest/wirerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirerequest/wirerequest/
 public WireRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireRequest](../../wirerequest)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)

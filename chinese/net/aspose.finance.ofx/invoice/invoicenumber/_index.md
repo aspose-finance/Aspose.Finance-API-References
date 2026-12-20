@@ -1,7 +1,7 @@
 ---
-title: InvoiceNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置与付款关联的发票号码。
+title: "InvoiceNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置与付款关联的发票号码。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/invoice/invoicenumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/invoice/invoicenumber/
 public string InvoiceNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Invoice](../../invoice)
 * namespace [Aspose.Finance.Ofx](../../invoice)

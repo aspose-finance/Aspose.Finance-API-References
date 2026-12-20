@@ -23,7 +23,7 @@ public abstract class AbstractTaxForm1099
 | [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | 获取或设置此表单的税务年度。 |
 | [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | 获取或设置表单是否作废。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

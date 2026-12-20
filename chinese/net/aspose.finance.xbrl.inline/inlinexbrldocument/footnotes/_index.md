@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/footnotes/
 public List<InlineFootnote> Footnotes { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFootnote](../../inlinefootnote)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

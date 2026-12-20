@@ -18,9 +18,9 @@ public abstract class AbstractPayeeResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | 获取或设置服务器分配给此收款人记录的记录 ID。 |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | 获取或设置 服务器分配的 此收款人记录 的记录 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

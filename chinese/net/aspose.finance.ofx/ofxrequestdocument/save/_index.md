@@ -16,10 +16,10 @@ public void Save(string fileName, OfxVersionEnum ofxVersion)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 已创建文件的名称。 |
+| fileName | String | 创建的文件名。 |
 | ofxVersion | OfxVersionEnum | ofx 版本。 |
 
-### 另请参阅
+### 另请参见
 
 * enum [OfxVersionEnum](../../ofxversionenum)
 * class [OfxRequestDocument](../../ofxrequestdocument)
@@ -38,10 +38,10 @@ public void Save(string fileName, SaveOptions saveOptions)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 已创建文件的名称。 |
+| fileName | String | 创建的文件名。 |
 | saveOptions | SaveOptions | 保存选项。 |
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../saveoptions)
 * class [OfxRequestDocument](../../ofxrequestdocument)

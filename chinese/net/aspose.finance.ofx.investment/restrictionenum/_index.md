@@ -22,7 +22,7 @@ public enum RestrictionEnum
 | MINUNITS | `1` | 最小单位 |
 | NONE | `2` | None |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: AccountInfoTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest 的集合。
+title: "AccountInfoTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransaction
 public List<AccountInfoTransactionRequest> AccountInfoTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfoTransactionRequest](../../../aspose.finance.ofx.signup/accountinfotransactionrequest)
 * class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)

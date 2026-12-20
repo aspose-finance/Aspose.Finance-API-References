@@ -1,5 +1,5 @@
 ---
-title: "ElementList"
+title: "元素列表"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "元素列表。"
 type: docs
@@ -28,7 +28,7 @@ public class ElementList : IEnumerable<Element>
 | [Add](../../aspose.finance.xbrl.dom/elementlist/add)(Element) | 将元素添加到列表末尾。 |
 | [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator)() | 返回一个遍历列表的枚举器。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)

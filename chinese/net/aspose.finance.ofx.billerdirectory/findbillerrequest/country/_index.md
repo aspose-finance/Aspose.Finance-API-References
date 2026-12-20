@@ -1,7 +1,7 @@
 ---
 title: "国家"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置账单方的国家代码。ISO/DIS-3166 3 字母国家代码标准。"
+description: "获取或设置账单方的国家代码。ISO/DIS-3166 3字母国家代码标准。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
 public string Country { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

@@ -1,14 +1,14 @@
 ---
 title: "LoanMailResponse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "贷款电子邮件响应类。"
+description: "贷款邮件响应类。"
 type: docs
 weight: 3870
 url: /zh/net/aspose.finance.ofx.loan/loanmailresponse/
 ---
 ## LoanMailResponse class
 
-贷款电子邮件响应类。
+贷款邮件响应类。
 
 ```csharp
 public class LoanMailResponse
@@ -27,7 +27,7 @@ public class LoanMailResponse
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailresponse/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 | [Mail](../../aspose.finance.ofx.loan/loanmailresponse/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

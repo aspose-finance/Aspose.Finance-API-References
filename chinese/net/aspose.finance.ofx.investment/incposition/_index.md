@@ -18,16 +18,16 @@ public class IncPosition
 
 | 名称 | 描述 |
 | --- | --- |
-| [IncPosition](incposition)() | 初始化 [`IncPosition`](../incposition) 类的新实例。 |
+| [IncPosition](incposition)() | 初始化一个新的 [`IncPosition`](../incposition) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof) { get; set; } | 获取或设置应下发职位的日期。 |
-| [Include](../../aspose.finance.ofx.investment/incposition/include) { get; set; } | 获取或设置是否在报表下载中包含职位。 |
+| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof) { get; set; } | 获取或设置应下发仓位的日期。 |
+| [Include](../../aspose.finance.ofx.investment/incposition/include) { get; set; } | 获取或设置是否在报表下载中包含仓位。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

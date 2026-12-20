@@ -1,14 +1,14 @@
 ---
 title: "BankResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Bank response messages set version 1 类。"
+description: "Bank 响应消息集版本 1 类。"
 type: docs
 weight: 810
 url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 class
 
-Bank response messages set version 1 类。
+Bank 响应消息集版本 1 类。
 
 ```csharp
 public class BankResponseMessageSetV1 : AbstractResponseMessageSet
@@ -18,7 +18,7 @@ public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | 初始化一个新的 [`BankResponseMessageSetV1`](../bankresponsemessagesetv1) 类实例。 |
+| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | 初始化 [`BankResponseMessageSetV1`](../bankresponsemessagesetv1) 类的新实例。 |
 
 ## 属性
 
@@ -35,7 +35,7 @@ public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 | [StopCheckSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses) { get; set; } | 获取或设置 [`StopCheckSyncResponse`](../../aspose.finance.ofx.bank/stopchecksyncresponse) 的集合。 |
 | [StopCheckTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses) { get; set; } | 获取或设置 [`StopCheckTransactionResponse`](../../aspose.finance.ofx.bank/stopchecktransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

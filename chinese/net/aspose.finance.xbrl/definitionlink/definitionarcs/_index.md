@@ -1,7 +1,7 @@
 ---
-title: DefinitionArcs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 DefinitionArcaspose.finance.xbrl/definitionarc 的集合。
+title: "DefinitionArcs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 DefinitionArcaspose.finance.xbrl/definitionarc 的集合。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/definitionlink/definitionarcs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/definitionlink/definitionarcs/
 public List<DefinitionArc> DefinitionArcs { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DefinitionArc](../../definitionarc)
 * class [DefinitionLink](../../definitionlink)

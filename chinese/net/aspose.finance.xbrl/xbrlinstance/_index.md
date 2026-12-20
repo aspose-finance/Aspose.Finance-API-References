@@ -1,14 +1,14 @@
 ---
 title: "XbrlInstance"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "XBRL 实例是根元素带有 xbrl 标记的 XML 片段。XBRL 实例包含业务报告事实，每个事实对应其支持的 DTS 中定义的 Concept./concept。XBRL 实例还包含上下文和单位，提供解释实例中事实所需的附加信息。"
+description: "XBRL 实例是根元素带有 xbrl 标记的 XML 片段。XBRL 实例包含业务报告事实，每个事实对应于其支持的 DTS 中定义的 Concept./concept。XBRL 实例还包含提供解释实例中事实所需的附加信息的上下文和单位。"
 type: docs
 weight: 8250
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/
 ---
 ## XbrlInstance class
 
-XBRL 实例是根元素带有 xbrl 标记的 XML 片段。XBRL 实例包含业务报告事实，每个事实对应其支持的 DTS 中定义的 [`Concept`](../concept)。XBRL 实例还包含上下文和单位，提供解释实例中事实所需的附加信息。
+XBRL 实例是根元素带有 xbrl 标记的 XML 片段。XBRL 实例包含业务报告事实，每个事实对应于其支持的 DTS 中定义的 [`Concept`](../concept)。XBRL 实例还包含提供解释实例中事实所需的附加信息的上下文和单位。
 
 ```csharp
 public class XbrlInstance
@@ -36,12 +36,12 @@ public class XbrlInstance
 | 名称 | 描述 |
 | --- | --- |
 | [CreateElement](../../aspose.finance.xbrl/xbrlinstance/createelement)(string, string, string) | 创建一个新元素。 |
-| [GetAllLinkbaseRefCollections](../../aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections)() | 获取 XBRL 实例中的所有 linkbase 引用集合以及模式引用。 |
+| [GetAllLinkbaseRefCollections](../../aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections)() | 获取 XBRL 实例中的所有 linkbase 引用集合和模式引用。 |
 | [GetArcroleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri)(string) | 获取具有指定 uri 的 ArcroleType。 |
 | [GetConceptById](../../aspose.finance.xbrl/xbrlinstance/getconceptbyid)(string) | 获取具有指定 ID 的概念。 |
 | [GetConceptByLoc](../../aspose.finance.xbrl/xbrlinstance/getconceptbyloc)(Loc) | 通过定位器获取概念。 |
 | [GetConceptByName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyname)(string) | 获取具有指定名称的概念。 |
-| [GetConceptByUriAndName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname)(string, string) | 获取具有指定 URI 和名称的概念。 |
+| [GetConceptByUriAndName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname)(string, string) | 获取具有指定 uri 和名称的概念。 |
 | [GetContextById](../../aspose.finance.xbrl/xbrlinstance/getcontextbyid)(string) | 获取具有指定 id 的上下文。 |
 | [GetPresentationLinks](../../aspose.finance.xbrl/xbrlinstance/getpresentationlinks)(string, string) | 获取 XBRL 实例中的呈现链接。 |
 | [GetRoleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getroletypebyuri)(string) | 获取具有指定 uri 的 RoleType。 |
@@ -49,7 +49,7 @@ public class XbrlInstance
 | [IsValid](../../aspose.finance.xbrl/xbrlinstance/isvalid)() | 检查此 XBRL 实例是否有效。 |
 | [Validate](../../aspose.finance.xbrl/xbrlinstance/validate)() | 验证此 XBRL 实例。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

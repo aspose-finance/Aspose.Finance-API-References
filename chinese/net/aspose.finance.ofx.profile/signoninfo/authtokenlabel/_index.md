@@ -1,7 +1,7 @@
 ---
-title: AuthTokenLabel
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AUTHTOKEN 的文本标签。
+title: "AuthTokenLabel"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AUTHTOKEN 的文本标签。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.profile/signoninfo/authtokenlabel/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/authtokenlabel/
 public string AuthTokenLabel { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

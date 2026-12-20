@@ -1,7 +1,7 @@
 ---
-title: ReferenceServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款的引用（如果它是由付款生成的）。
+title: "ReferenceServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款的引用（如果它是由付款生成的）。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.billpay/paymentresponse/referenceserverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentresponse/referenceserverid/
 public string ReferenceServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentResponse](../../paymentresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)

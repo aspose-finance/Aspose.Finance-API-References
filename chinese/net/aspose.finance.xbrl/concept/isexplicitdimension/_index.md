@@ -1,7 +1,7 @@
 ---
-title: IsExplicitDimension
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取它是否为显式维度概念。
+title: "IsExplicitDimension"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取它是否为显式维度概念。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl/concept/isexplicitdimension/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/concept/isexplicitdimension/
 public bool IsExplicitDimension { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

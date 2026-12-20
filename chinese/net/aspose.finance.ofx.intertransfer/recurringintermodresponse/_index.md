@@ -25,11 +25,11 @@ public class RecurringInterModResponse : AbstractRecurringInterResponse
 | 名称 | 描述 |
 | --- | --- |
 | [InterResponse](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse) { get; set; } | 获取或设置 [`InterResponse`](./interresponse)。 |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending) { get; set; } | 获取或设置修改挂起标志。如果为 Yes，客户端请求服务器修改挂起和未来的转账。如果为 No，客户端未请求服务器修改挂起和未来的转账。 |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending) { get; set; } | 获取或设置修改待处理标志。如果客户端请求服务器修改待处理和未来的转账，则为 Yes；如果客户端未请求服务器修改待处理和未来的转账，则为 No。 |
 | [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 | [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | 获取或设置此模型的服务器分配 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringInterResponse](../abstractrecurringinterresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

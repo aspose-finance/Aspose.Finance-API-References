@@ -1,7 +1,7 @@
 ---
-title: Income
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Incomeaspose.finance.ofx.investment/income 类的新实例。
+title: "收入"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Incomeaspose.finance.ofx.investment/income 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/income/income/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/income/income/
 public Income()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Income](../../income)
 * namespace [Aspose.Finance.Ofx.Investment](../../income)

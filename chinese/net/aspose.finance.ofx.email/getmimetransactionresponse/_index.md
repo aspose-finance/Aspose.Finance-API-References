@@ -1,14 +1,14 @@
 ---
 title: "GetMimeTransactionResponse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "MIME get transaction 响应类。"
+description: "MIME 获取事务响应类。"
 type: docs
 weight: 2150
 url: /zh/net/aspose.finance.ofx.email/getmimetransactionresponse/
 ---
 ## GetMimeTransactionResponse class
 
-MIME get transaction 响应类。
+MIME 获取事务响应类。
 
 ```csharp
 public class GetMimeTransactionResponse : AbstractTransactionResponse
@@ -28,9 +28,9 @@ public class GetMimeTransactionResponse : AbstractTransactionResponse
 | [GetMimeResponse](../../aspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse) { get; set; } | 获取或设置 [`GetMimeResponse`](./getmimeresponse)。 |
 | [OfxExtension](../../aspose.finance.ofx.email/getmimetransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/payee/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../payee)
 * namespace [Aspose.Finance.Ofx](../../payee)

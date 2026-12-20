@@ -1,7 +1,7 @@
 ---
-title: CurrentLoanBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前贷款本金余额。
+title: "当前贷款余额"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前贷款本金余额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/currentloanbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/currentloanbalance/
 public string CurrentLoanBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

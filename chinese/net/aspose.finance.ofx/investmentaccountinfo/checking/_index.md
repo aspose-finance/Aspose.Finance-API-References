@@ -1,5 +1,5 @@
 ---
-title: "支票"
+title: "Checking"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置账户是否具有支票写入权限。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentaccountinfo/checking/
 public bool Checking { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentAccountInfo](../../investmentaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)

@@ -1,7 +1,7 @@
 ---
-title: CreditcardResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 CreditcardResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/creditcardresponsemessagesetv1。
+title: "CreditcardResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 CreditcardResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/creditcardresponsemessagesetv1。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/ofxresponsedocument/creditcardresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxresponsedocument/creditcardresponsemessageset
 public CreditcardResponseMessageSetV1 CreditcardResponseMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditcardResponseMessageSetV1](../../creditcardresponsemessagesetv1)
 * class [OfxResponseDocument](../../ofxresponsedocument)

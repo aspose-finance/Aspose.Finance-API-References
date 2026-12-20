@@ -18,18 +18,18 @@ public class InvestmentStatementEndRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentStatementEndRequest](investmentstatementendrequest)() | 初始化[`InvestmentStatementEndRequest`](../investmentstatementendrequest)类的新实例。 |
+| [InvestmentStatementEndRequest](investmentstatementendrequest)() | 初始化 [`InvestmentStatementEndRequest`](../investmentstatementendrequest) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate) { get; set; } | 获取或设置报表结算信息的结束日期。 |
-| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含结算报表图像的数据。 |
+| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate) { get; set; } | 获取或设置对账单关闭信息的结束日期。 |
+| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含关闭对账单图像的数据。 |
 | [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom) { get; set; } | 获取或设置 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 的来源。 |
-| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate) { get; set; } | 获取或设置报表结算信息的开始日期。 |
+| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate) { get; set; } | 获取或设置对账单关闭信息的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

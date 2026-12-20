@@ -1,14 +1,14 @@
 ---
-title: GetLabel
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 从 Label 链接获取概念的标签。
+title: "GetLabel"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "从标签链接获取概念的标签。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.xbrl/concept/getlabel/
 ---
 ## Concept.GetLabel method
 
-从 Label 链接获取概念的标签。
+从标签链接获取概念的标签。
 
 ```csharp
 public string GetLabel(string preferredLabel)
@@ -22,7 +22,7 @@ public string GetLabel(string preferredLabel)
 
 概念标签。
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

@@ -1,7 +1,7 @@
 ---
-title: PresentmentMailSyncResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse 的集合。
+title: "PresentmentMailSyncResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse 的集合。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentm
 public List<PresentmentMailSyncResponse> PresentmentMailSyncResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentMailSyncResponse](../../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse)
 * class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)

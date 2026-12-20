@@ -32,11 +32,11 @@ public class PresentmentNameAddress
 | [Country](../../aspose.finance.ofx/presentmentnameaddress/country) { get; set; } | 获取或设置客户的国家。来自 ISO/DIS-3166 的 3 字母国家代码。 |
 | [DayPhone](../../aspose.finance.ofx/presentmentnameaddress/dayphone) { get; set; } | 获取或设置客户的白天电话号码。 |
 | [EveningPhone](../../aspose.finance.ofx/presentmentnameaddress/eveningphone) { get; set; } | 获取或设置客户的晚上电话号码。 |
-| [NameAccountHeld](../../aspose.finance.ofx/presentmentnameaddress/nameaccountheld) { get; set; } | 获取或设置客户在账户上显示的名称。 |
+| [NameAccountHeld](../../aspose.finance.ofx/presentmentnameaddress/nameaccountheld) { get; set; } | 获取或设置客户在账户上显示的姓名。 |
 | [PostalCode](../../aspose.finance.ofx/presentmentnameaddress/postalcode) { get; set; } | 获取或设置客户的邮政编码。 |
-| [State](../../aspose.finance.ofx/presentmentnameaddress/state) { get; set; } | 获取或设置客户的州/省。 |
+| [State](../../aspose.finance.ofx/presentmentnameaddress/state) { get; set; } | 获取或设置客户的州/省份。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

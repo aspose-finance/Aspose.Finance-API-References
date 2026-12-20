@@ -1,14 +1,14 @@
 ---
 title: "ServiceChange"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "服务变更类。"
+description: "服务更改类。"
 type: docs
 weight: 5680
 url: /zh/net/aspose.finance.ofx.signup/servicechange/
 ---
 ## ServiceChange class
 
-服务变更类。
+服务更改类。
 
 ```csharp
 public class ServiceChange : AbstractServiceAction
@@ -25,9 +25,9 @@ public class ServiceChange : AbstractServiceAction
 | 名称 | 描述 |
 | --- | --- |
 | [AccountFrom](../../aspose.finance.ofx.signup/servicechange/accountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的来源。 |
-| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的目标。 |
+| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractServiceAction](../abstractserviceaction)
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)

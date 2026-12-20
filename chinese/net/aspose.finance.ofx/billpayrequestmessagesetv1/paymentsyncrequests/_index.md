@@ -1,7 +1,7 @@
 ---
-title: PaymentSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest 的集合。
+title: "PaymentSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest 的集合。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests/
 public List<PaymentSyncRequest> PaymentSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentSyncRequest](../../../aspose.finance.ofx.billpay/paymentsyncrequest)
 * class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)

@@ -1,5 +1,5 @@
 ---
-title: "Response"
+title: "响应"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse 或 RecurringIntraModResponseaspose.finance.ofx.bank/recurringintramodresponse 或 RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintratransactionresponse/response/
 public AbstractRecurringIntraResponse Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraResponse](../../abstractrecurringintraresponse)
 * class [RecurringIntraTransactionResponse](../../recurringintratransactionresponse)

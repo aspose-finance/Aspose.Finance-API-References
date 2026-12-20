@@ -1,7 +1,7 @@
 ---
-title: OfxRequestDocument
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument 类的新实例。
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 public OfxRequestDocument()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxRequestDocument](../../ofxrequestdocument)
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
@@ -34,7 +34,7 @@ public OfxRequestDocument(string fileName)
 | --- | --- | --- |
 | fileName | String | ofx 文件名。 |
 
-### 另请参阅
+### 另请参见
 
 * class [OfxRequestDocument](../../ofxrequestdocument)
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
@@ -55,7 +55,7 @@ public OfxRequestDocument(string fileName, LoadOptions options)
 | fileName | String | ofx 文件名。 |
 | options | LoadOptions | 加载选项。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LoadOptions](../../loadoptions)
 * class [OfxRequestDocument](../../ofxrequestdocument)

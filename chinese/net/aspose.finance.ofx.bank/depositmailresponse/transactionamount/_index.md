@@ -1,7 +1,7 @@
 ---
-title: TransactionAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置存款金额。
+title: "TransactionAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置存款金额。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.bank/depositmailresponse/transactionamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/depositmailresponse/transactionamount/
 public string TransactionAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DepositMailResponse](../../depositmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)

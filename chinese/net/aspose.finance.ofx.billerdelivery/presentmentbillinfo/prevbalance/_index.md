@@ -1,20 +1,20 @@
 ---
-title: PrevBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置截至上个期间的账户余额。
+title: "PrevBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户截至上期的余额。"
 type: docs
 weight: 210
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/prevbalance/
 ---
 ## PresentmentBillInfo.PrevBalance property
 
-获取或设置截至上个期间的账户余额。
+获取或设置账户截至上期的余额。
 
 ```csharp
 public string PrevBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

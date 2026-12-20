@@ -1,7 +1,7 @@
 ---
 title: "BANKID"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置银行ID。路由ABA号码或S.W.I.F.T.号码。"
+description: "获取或设置银行 ID。路由 ABA 编号或 S.W.I.F.T. 编号。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/bankid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/bankid/
 public string BANKID { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

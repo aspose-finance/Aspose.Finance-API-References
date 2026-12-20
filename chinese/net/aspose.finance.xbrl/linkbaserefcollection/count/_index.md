@@ -1,5 +1,5 @@
 ---
-title: "Count"
+title: "计数"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "此集合中 linkbase 引用的数量。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/count/
 public int Count { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRefCollection](../../linkbaserefcollection)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)

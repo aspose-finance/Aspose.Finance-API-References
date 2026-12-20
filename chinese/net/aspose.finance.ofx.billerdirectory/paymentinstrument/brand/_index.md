@@ -1,5 +1,5 @@
 ---
-title: "品牌"
+title: "Brand"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置给定支付类型的接受品牌。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/paymentinstrument/brand/
 public string Brand { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInstrument](../../paymentinstrument)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)

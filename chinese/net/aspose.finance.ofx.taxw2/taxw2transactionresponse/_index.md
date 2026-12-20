@@ -18,7 +18,7 @@ public class TaxW2TransactionResponse : AbstractTransactionResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [TaxW2TransactionResponse](taxw2transactionresponse)() | 初始化 [`TaxW2TransactionResponse`](../taxw2transactionresponse) 类的新实例。 |
+| [TaxW2TransactionResponse](taxw2transactionresponse)() | 初始化一个新的 [`TaxW2TransactionResponse`](../taxw2transactionresponse) 类实例。 |
 
 ## 属性
 
@@ -27,9 +27,9 @@ public class TaxW2TransactionResponse : AbstractTransactionResponse
 | [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | 获取或设置在事务响应中回显的数据 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
 | [TaxW2Response](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response) { get; set; } | 获取或设置 [`TaxW2Response`](./taxw2response)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)

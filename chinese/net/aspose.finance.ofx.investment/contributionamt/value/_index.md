@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/contributionamt/value/
 public string Value { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContributionAmt](../../contributionamt)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)

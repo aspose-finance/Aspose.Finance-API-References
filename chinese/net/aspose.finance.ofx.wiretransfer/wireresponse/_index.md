@@ -37,7 +37,7 @@ public class WireResponse : AbstractWireResponse
 | [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary) { get; set; } | 获取或设置 [`WireBeneficiary`](./wirebeneficiary)。 |
 | [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank) { get; set; } | 获取或设置 [`WireDestinationBank`](./wiredestinationbank)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireResponse](../abstractwireresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)

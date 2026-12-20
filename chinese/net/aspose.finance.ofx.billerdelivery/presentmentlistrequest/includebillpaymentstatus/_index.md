@@ -1,7 +1,7 @@
 ---
-title: IncludeBillPaymentStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置指示应包含账单付款状态的标志。
+title: "包含账单支付状态"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置指示应包含账单付款状态的标志。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillpaymentstatus/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebil
 public bool IncludeBillPaymentStatus { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

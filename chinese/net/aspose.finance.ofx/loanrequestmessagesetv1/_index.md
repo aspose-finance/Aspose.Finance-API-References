@@ -30,7 +30,7 @@ public class LoanRequestMessageSetV1 : AbstractRequestMessageSet
 | [LoanStatementEndTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementendtransactionrequests) { get; set; } | 获取或设置 [`LoanStatementEndTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest) 的集合。 |
 | [LoanStatementTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementtransactionrequests) { get; set; } | 获取或设置 [`LoanStatementTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementtransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

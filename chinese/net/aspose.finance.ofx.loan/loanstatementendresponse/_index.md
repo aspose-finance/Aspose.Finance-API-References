@@ -28,7 +28,7 @@ public class LoanStatementEndResponse
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 | [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | 获取或设置 [`LoanClosing`](../loanclosing) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

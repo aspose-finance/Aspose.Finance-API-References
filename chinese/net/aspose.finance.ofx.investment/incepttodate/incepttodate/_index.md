@@ -1,7 +1,7 @@
 ---
-title: InceptToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InceptToDateaspose.finance.ofx.investment/incepttodate 类的新实例。
+title: "InceptToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InceptToDateaspose.finance.ofx.investment/incepttodate 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/incepttodate/incepttodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/incepttodate/incepttodate/
 public InceptToDate()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InceptToDate](../../incepttodate)
 * namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)

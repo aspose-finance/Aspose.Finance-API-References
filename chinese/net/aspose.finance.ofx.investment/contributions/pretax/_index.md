@@ -1,20 +1,20 @@
 ---
-title: PreTax
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置税前贡献。
+title: "PreTax"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置税前捐款。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/contributions/pretax/
 ---
 ## Contributions.PreTax property
 
-获取或设置税前贡献。
+获取或设置税前捐款。
 
 ```csharp
 public string PreTax { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

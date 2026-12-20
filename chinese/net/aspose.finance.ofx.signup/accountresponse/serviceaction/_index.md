@@ -1,7 +1,7 @@
 ---
-title: ServiceAction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ServiceAddaspose.finance.ofx.signup/serviceadd、ServiceChangeaspose.finance.ofx.signup/servicechange 或 ServiceDeleteaspose.finance.ofx.signup/servicedelete。
+title: "ServiceAction"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ServiceAddaspose.finance.ofx.signup/serviceadd 或 ServiceChangeaspose.finance.ofx.signup/servicechange 或 ServiceDeleteaspose.finance.ofx.signup/servicedelete。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signup/accountresponse/serviceaction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accountresponse/serviceaction/
 public AbstractServiceAction ServiceAction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractServiceAction](../../abstractserviceaction)
 * class [AccountResponse](../../accountresponse)

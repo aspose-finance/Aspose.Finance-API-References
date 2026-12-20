@@ -1,7 +1,7 @@
 ---
-title: 贷款利息年度累计
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置截至今年已支付的总利息。
+title: "LoanInterestYearToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置截至今年已支付的总利息。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/
 public string LoanInterestYearToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInterestType](../../loaninteresttype)
 * namespace [Aspose.Finance.Ofx](../../loaninteresttype)

@@ -1,20 +1,20 @@
 ---
 title: "Id"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 inline fact 的 id。"
+description: "获取或设置 inline 事实的 id。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl.inline/inlinefact/id/
 ---
 ## InlineFact.Id property
 
-获取或设置 inline fact 的 id。
+获取或设置 inline 事实的 id。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFact](../../inlinefact)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)

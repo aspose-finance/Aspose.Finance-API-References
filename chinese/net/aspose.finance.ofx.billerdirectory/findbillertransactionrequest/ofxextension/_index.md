@@ -1,7 +1,7 @@
 ---
-title: OfxExtension
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 OfxExtensionTypeaspose.finance.ofx/ofxextensiontype。
+title: "OfxExtension"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 OfxExtensionTypeaspose.finance.ofx/ofxextensiontype。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofx
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
 * class [FindBillerTransactionRequest](../../findbillertransactionrequest)

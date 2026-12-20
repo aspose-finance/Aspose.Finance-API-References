@@ -1,7 +1,7 @@
 ---
-title: ServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此转账的服务器 ID。
+title: "ServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此转账的服务器 ID。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/serverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/serverid/
 public string ServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireResponse](../../wireresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)

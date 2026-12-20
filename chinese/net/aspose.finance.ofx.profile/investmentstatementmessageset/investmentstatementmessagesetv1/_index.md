@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1。
+title: "InvestmentStatementMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessageset/investment
 public InvestmentStatementMessageSetV1 InvestmentStatementMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
 * class [InvestmentStatementMessageSet](../../investmentstatementmessageset)

@@ -24,9 +24,9 @@ public class ExtBankDescription
 
 | 名称 | 描述 |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.wiretransfer/extbankdescription/address1) { get; set; } | 获取或设置银行的地址行 1。 |
-| [Address2](../../aspose.finance.ofx.wiretransfer/extbankdescription/address2) { get; set; } | 获取或设置银行的地址行 2。 |
-| [Address3](../../aspose.finance.ofx.wiretransfer/extbankdescription/address3) { get; set; } | 获取或设置银行的地址行 3。 |
+| [Address1](../../aspose.finance.ofx.wiretransfer/extbankdescription/address1) { get; set; } | 获取或设置银行的地址第 1 行。 |
+| [Address2](../../aspose.finance.ofx.wiretransfer/extbankdescription/address2) { get; set; } | 获取或设置银行的地址第 2 行。 |
+| [Address3](../../aspose.finance.ofx.wiretransfer/extbankdescription/address3) { get; set; } | 获取或设置银行的地址第 3 行。 |
 | [BANKID](../../aspose.finance.ofx.wiretransfer/extbankdescription/bankid) { get; set; } | 获取或设置银行 ID。路由：ABA 号码或 S.W.I.F.T. 号码。 |
 | [City](../../aspose.finance.ofx.wiretransfer/extbankdescription/city) { get; set; } | 获取或设置银行的城市。 |
 | [Country](../../aspose.finance.ofx.wiretransfer/extbankdescription/country) { get; set; } | 获取或设置银行的国家。来自 ISO/DIS-3166 的 3 字母国家代码。 |
@@ -35,7 +35,7 @@ public class ExtBankDescription
 | [PostalCode](../../aspose.finance.ofx.wiretransfer/extbankdescription/postalcode) { get; set; } | 获取或设置银行的邮政编码。 |
 | [State](../../aspose.finance.ofx.wiretransfer/extbankdescription/state) { get; set; } | 获取或设置银行的州或省份。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)

@@ -18,18 +18,18 @@ public class RecurringPaymentRequest : AbstractRecurringPaymentRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [RecurringPaymentRequest](recurringpaymentrequest)() | 初始化一个新的 [`RecurringPaymentRequest`](../recurringpaymentrequest) 类实例。 |
+| [RecurringPaymentRequest](recurringpaymentrequest)() | 初始化[`RecurringPaymentRequest`](../recurringpaymentrequest)类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount) { get; set; } | 获取或设置最终付款的金额。 |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount) { get; set; } | 获取或设置初始付款的金额。 |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount) { get; set; } | 获取或设置 最终付款 的金额。 |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount) { get; set; } | 获取或设置 初始付款 的金额。 |
 | [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo) { get; set; } | 获取或设置 [`PaymentInfo`](./paymentinfo)。 |
 | [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

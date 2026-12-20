@@ -18,16 +18,16 @@ public class ContributionAmt
 
 | 名称 | 描述 |
 | --- | --- |
-| [ContributionAmt](contributionamt)() | 初始化 [`ContributionAmt`](../contributionamt) 类的新实例。 |
+| [ContributionAmt](contributionamt)() | 初始化一个新的 [`ContributionAmt`](../contributionamt) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | 获取或设置贡献金额类型。 |
+| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | 获取或设置捐款金额类型。 |
 | [Value](../../aspose.finance.ofx.investment/contributionamt/value) { get; set; } | 获取或设置该值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: InterCancellationResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse 类的新实例。
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercancellationresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercan
 public InterCancellationResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterCancellationResponse](../../intercancellationresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse)

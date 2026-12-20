@@ -1,20 +1,20 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置单位价格的截至日期。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置单位价格的基准日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof/
 ---
 ## GeneralSecurityInfo.DateAsOf property
 
-获取或设置单位价格的截至日期。
+获取或设置单位价格的基准日期。
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralSecurityInfo](../../generalsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)

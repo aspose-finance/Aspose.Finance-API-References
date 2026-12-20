@@ -1,20 +1,20 @@
 ---
-title: 结束日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置报表结算信息的结束日期。
+title: "EndDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置对账单关闭信息的结束日期。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.loan/loanstatementendrequest/enddate/
 ---
 ## LoanStatementEndRequest.EndDate property
 
-获取或设置报表结算信息的结束日期。
+获取或设置对账单关闭信息的结束日期。
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementEndRequest](../../loanstatementendrequest)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest)

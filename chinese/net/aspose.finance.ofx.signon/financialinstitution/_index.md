@@ -27,7 +27,7 @@ public class FinancialInstitution
 | [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid) { get; set; } | 获取或设置金融机构 ID（在组织内唯一） |
 | [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization) { get; set; } | 获取或设置定义此 FI 名称空间的组织。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

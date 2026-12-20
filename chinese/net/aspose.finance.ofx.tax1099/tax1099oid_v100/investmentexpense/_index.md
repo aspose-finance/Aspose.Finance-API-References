@@ -1,7 +1,7 @@
 ---
-title: InvestmentExpense
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置投资费用。
+title: "InvestmentExpense"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置投资费用。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/investmentexpense/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/investmentexpense/
 public string InvestmentExpense { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099OID_V100](../../tax1099oid_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)

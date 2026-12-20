@@ -18,7 +18,7 @@ public class PaymentCancelRequest : AbstractPaymentRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentCancelRequest](paymentcancelrequest)() | 初始化 [`PaymentCancelRequest`](../paymentcancelrequest) 类的新实例。 |
+| [PaymentCancelRequest](paymentcancelrequest)() | 初始化[`PaymentCancelRequest`](../paymentcancelrequest)类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class PaymentCancelRequest : AbstractPaymentRequest
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.billpay/paymentcancelrequest/serverid) { get; set; } | 获取或设置服务器分配给被取消付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentRequest](../abstractpaymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

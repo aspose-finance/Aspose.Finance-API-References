@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractrequestmessageset/
 public abstract class AbstractRequestMessageSet : AbstractTopLevelMessageSet
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

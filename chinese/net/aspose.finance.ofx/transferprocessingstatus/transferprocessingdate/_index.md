@@ -1,7 +1,7 @@
 ---
-title: TransferProcessingDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置转账处理日期。
+title: "TransferProcessingDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置转账处理日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/
 public string TransferProcessingDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProcessingStatus](../../transferprocessingstatus)
 * namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)

@@ -1,7 +1,7 @@
 ---
-title: PresentmentAccount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentAccountaspose.finance.ofx/presentmentaccount 类的新实例。
+title: "PresentmentAccount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentAccountaspose.finance.ofx/presentmentaccount 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/presentmentaccount/presentmentaccount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentaccount/presentmentaccount/
 public PresentmentAccount()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccount](../../presentmentaccount)
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)

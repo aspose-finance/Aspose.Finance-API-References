@@ -1,7 +1,7 @@
 ---
-title: StopCheckFee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置默认的停止检查费用
+title: "StopCheckFee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置默认的停止检查费用"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee/
 public string StopCheckFee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckProfile](../../stopcheckprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)

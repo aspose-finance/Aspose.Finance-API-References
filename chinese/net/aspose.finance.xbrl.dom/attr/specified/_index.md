@@ -1,20 +1,20 @@
 ---
 title: "已指定"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "如果此属性在实例文档中被显式赋值则为 true，否则为 false。"
+description: "如果在实例文档中显式为此属性赋值则为 true，否则为 false。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl.dom/attr/specified/
 ---
 ## Attr.Specified property
 
-如果此属性在实例文档中显式赋值则为 true，否则为 false。
+如果此属性在实例文档中被显式赋值则为 true，否则为 false。
 
 ```csharp
 public bool Specified { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)

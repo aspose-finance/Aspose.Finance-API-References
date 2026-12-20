@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/others/
 public List<Other> Others { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Other](../../other)
 * class [TaxW2_V200](../../taxw2_v200)

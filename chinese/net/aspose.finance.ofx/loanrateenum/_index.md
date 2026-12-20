@@ -22,7 +22,7 @@ public enum LoanRateEnum
 | FLOATING | `1` | 浮动利率 |
 | ARM | `2` | 可调利率抵押贷款 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

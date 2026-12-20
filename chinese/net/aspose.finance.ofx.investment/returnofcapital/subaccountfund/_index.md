@@ -1,7 +1,7 @@
 ---
-title: SubAccountFund
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易资金的来源或去向。
+title: "SubAccountFund"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易资金的来源或去向。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/returnofcapital/subaccountfund/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/returnofcapital/subaccountfund/
 public SubAccountEnum SubAccountFund { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SubAccountEnum](../../subaccountenum)
 * class [ReturnOfCapital](../../returnofcapital)

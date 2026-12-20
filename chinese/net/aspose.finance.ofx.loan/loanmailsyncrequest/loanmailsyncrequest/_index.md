@@ -1,7 +1,7 @@
 ---
-title: LoanMailSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest 类的新实例。
+title: "LoanMailSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailsyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailsyncrequest/
 public LoanMailSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanMailSyncRequest](../../loanmailsyncrequest)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest)

@@ -1,7 +1,7 @@
 ---
-title: StatementEndRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 StatementEndRequestaspose.finance.ofx.bank/statementendrequest 类的新实例。
+title: "StatementEndRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 StatementEndRequestaspose.finance.ofx.bank/statementendrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/statementendrequest/statementendrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementendrequest/statementendrequest/
 public StatementEndRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementEndRequest](../../statementendrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)

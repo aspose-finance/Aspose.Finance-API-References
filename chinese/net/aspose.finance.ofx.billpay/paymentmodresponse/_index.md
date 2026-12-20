@@ -18,7 +18,7 @@ public class PaymentModResponse : AbstractPaymentResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentModResponse](paymentmodresponse)() | 初始化一个新的 [`PaymentModResponse`](../paymentmodresponse) 类的实例。 |
+| [PaymentModResponse](paymentmodresponse)() | 初始化 [`PaymentModResponse`](../paymentmodresponse) 类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class PaymentModResponse : AbstractPaymentResponse
 | [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentprocessingstatus) { get; set; } | 获取或设置 [`PaymentProcessingStatus`](./paymentprocessingstatus)。 |
 | [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | 获取或设置服务器分配给付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentResponse](../abstractpaymentresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

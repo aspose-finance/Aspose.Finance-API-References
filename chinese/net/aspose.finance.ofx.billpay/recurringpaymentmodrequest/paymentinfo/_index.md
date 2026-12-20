@@ -1,20 +1,20 @@
 ---
-title: PaymentInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentInfoaspose.finance.ofx.billpay/recurringpaymentmodrequest/paymentinfo。
+title: "PaymentInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentInfoaspose.finance.ofx.billpay/recurringpaymentmodrequest/paymentinfo。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/paymentinfo/
 ---
 ## RecurringPaymentModRequest.PaymentInfo property
 
-获取或设置 `PaymentInfo`。
+获取或设置 `PaymentInfo`.
 
 ```csharp
 public PaymentInfo PaymentInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInfo](../../paymentinfo)
 * class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)

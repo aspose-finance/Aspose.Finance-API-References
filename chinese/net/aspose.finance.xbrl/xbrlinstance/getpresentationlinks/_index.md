@@ -1,7 +1,7 @@
 ---
-title: GetPresentationLinks
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 XBRL 实例中的呈现链接。
+title: "GetPresentationLinks"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 XBRL 实例中的呈现链接。"
 type: docs
 weight: 210
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/getpresentationlinks/
@@ -17,13 +17,13 @@ public List<PresentationLink> GetPresentationLinks(string roleURI, string arcrol
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | roleURI | String | 演示链接角色 URI。 |
-| arcroleURI | String | 演示链接 arcrole URI。 |
+| arcroleURI | String | 演示链接的 arcrole URI |
 
 ### 返回值
 
-具有角色 URI 和 arcrole URI 的演示链接。
+具有角色 URI 和 arcrole URI 的演示链接
 
-### 另请参阅
+### 另请参见
 
 * class [PresentationLink](../../presentationlink)
 * class [XbrlInstance](../../xbrlinstance)

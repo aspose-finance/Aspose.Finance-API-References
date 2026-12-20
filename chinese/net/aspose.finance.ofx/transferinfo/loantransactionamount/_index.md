@@ -1,7 +1,7 @@
 ---
-title: LoanTransactionAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount。
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/transferinfo/loantransactionamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/transferinfo/loantransactionamount/
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanTransactionAmount](../../loantransactionamount)
 * class [TransferInfo](../../transferinfo)

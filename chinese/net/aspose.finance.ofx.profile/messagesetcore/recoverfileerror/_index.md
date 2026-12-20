@@ -1,7 +1,7 @@
 ---
-title: RecoverFileError
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否支持基于文件的错误恢复。
+title: "恢复文件错误"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否支持基于文件的错误恢复。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/recoverfileerror/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetcore/recoverfileerror/
 public bool RecoverFileError { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetCore](../../messagesetcore)
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)

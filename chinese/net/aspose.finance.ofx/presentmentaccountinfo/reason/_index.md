@@ -1,5 +1,5 @@
 ---
-title: "Reason"
+title: "原因"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置拒绝原因。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentaccountinfo/reason/
 public string Reason { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccountInfo](../../presentmentaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)

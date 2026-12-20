@@ -18,7 +18,7 @@ public class Tax1099OID_V100 : AbstractTaxForm1099
 
 | 名称 | 描述 |
 | --- | --- |
-| [Tax1099OID_V100](tax1099oid_v100)() | 初始化一个新的 [`Tax1099OID_V100`](../tax1099oid_v100) 类实例。 |
+| [Tax1099OID_V100](tax1099oid_v100)() | 初始化 [`Tax1099OID_V100`](../tax1099oid_v100) 类的新实例。 |
 
 ## 属性
 
@@ -36,20 +36,20 @@ public class Tax1099OID_V100 : AbstractTaxForm1099
 | [OriginalIssueDiscount](../../aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscount) { get; set; } | 获取或设置原始发行折扣。 |
 | [OriginalIssueDiscountOnUSTreasury](../../aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscountonustreasury) { get; set; } | 获取或设置美国国债的原始发行折扣。 |
 | [OtherPeriodicInterest](../../aspose.finance.ofx.tax1099/tax1099oid_v100/otherperiodicinterest) { get; set; } | 获取或设置其他定期利息。 |
-| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099oid_v100/payeraddress) { get; set; } | 获取或设置 [`PayerAddress`](./payeraddress)。 |
+| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099oid_v100/payeraddress) { get; set; } | 获取或设置[`PayerAddress`](./payeraddress)。 |
 | [PayerId](../../aspose.finance.ofx.tax1099/tax1099oid_v100/payerid) { get; set; } | 获取或设置付款人的联邦识别号。 |
 | [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaccount) { get; set; } | 获取或设置收款人的账户号码。 |
-| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress) { get; set; } | 获取或设置 [`RecipientAddress`](./recipientaddress)。 |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099oid_v100/recipientid) { get; set; } | 获取或设置收款人的识别号码。 |
+| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress) { get; set; } | 获取或设置[`RecipientAddress`](./recipientaddress)。 |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099oid_v100/recipientid) { get; set; } | 获取或设置收款人的身份证号码。 |
 | [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid) { get; set; } | 获取或设置主机服务器分配给表单的 ID。 |
-| [StateCode](../../aspose.finance.ofx.tax1099/tax1099oid_v100/statecode) { get; set; } | 获取或设置两字符邮政编码缩写。 |
+| [StateCode](../../aspose.finance.ofx.tax1099/tax1099oid_v100/statecode) { get; set; } | 获取或设置 2 位字符的邮政编码缩写。 |
 | [StateIdNumber](../../aspose.finance.ofx.tax1099/tax1099oid_v100/stateidnumber) { get; set; } | 获取或设置付款人的州识别号码。 |
 | [StateTaxWithheld](../../aspose.finance.ofx.tax1099/tax1099oid_v100/statetaxwithheld) { get; set; } | 获取或设置已预扣的州所得税。 |
 | [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | 获取或设置此表单的税务年度。 |
 | [TINNotification](../../aspose.finance.ofx.tax1099/tax1099oid_v100/tinnotification) { get; set; } | 获取或设置第二个 TIN 通知。 |
 | [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | 获取或设置表单是否作废。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxForm1099](../abstracttaxform1099)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)

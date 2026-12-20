@@ -18,7 +18,7 @@ public class ExtendedPaymentInvoice
 
 | 名称 | 描述 |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | 初始化一个新的 [`ExtendedPaymentInvoice`](../extendedpaymentinvoice) 类的实例。 |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | 初始化 [`ExtendedPaymentInvoice`](../extendedpaymentinvoice) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class ExtendedPaymentInvoice
 | --- | --- |
 | [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | 获取或设置 [`Invoice`](../../aspose.finance.ofx/invoice) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

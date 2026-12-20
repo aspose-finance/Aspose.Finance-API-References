@@ -1,7 +1,7 @@
 ---
-title: AmortizationTransactionList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 AmortizationTransactionListaspose.finance.ofx.loan/amortizationtransactionlist 类的新实例。
+title: "AmortizationTransactionList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 AmortizationTransactionListaspose.finance.ofx.loan/amortizationtransactionlist 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactionlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtra
 public AmortizationTransactionList()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransactionList](../../amortizationtransactionlist)
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionlist)

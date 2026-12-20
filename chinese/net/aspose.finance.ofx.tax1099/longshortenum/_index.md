@@ -22,7 +22,7 @@ public enum LongShortEnum
 | SHORT | `1` | Short |
 | QUAL5YEAR | `2` | Qual5Year |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

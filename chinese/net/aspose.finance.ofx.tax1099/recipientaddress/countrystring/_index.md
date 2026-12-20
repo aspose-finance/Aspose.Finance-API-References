@@ -1,7 +1,7 @@
 ---
-title: CountryString
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收件人国家（如果不是美国，请勿缩写）。
+title: "CountryString"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收件人国家，如果不是美国，请勿缩写。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/countrystring/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/countrystring/
 public string CountryString { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

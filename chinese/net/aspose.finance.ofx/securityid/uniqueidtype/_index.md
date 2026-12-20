@@ -1,7 +1,7 @@
 ---
-title: UniqueIdType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用于标识证券的标准名称，例如美国金融机构使用的 CUSIP.
+title: "UniqueIdType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于标识证券的标准名称，例如美国金融机构使用的 CUSIP。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/securityid/uniqueidtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/securityid/uniqueidtype/
 public string UniqueIdType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityId](../../securityid)
 * namespace [Aspose.Finance.Ofx](../../securityid)

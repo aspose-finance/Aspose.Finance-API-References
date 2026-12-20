@@ -1,7 +1,7 @@
 ---
-title: GetMimeResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 GetMimeResponseaspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse。
+title: "GetMimeResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 GetMimeResponseaspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse
 public GetMimeResponse GetMimeResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GetMimeResponse](../../getmimeresponse)
 * class [GetMimeTransactionResponse](../../getmimetransactionresponse)

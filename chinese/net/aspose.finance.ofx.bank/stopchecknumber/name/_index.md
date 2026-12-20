@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/name/
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckNumber](../../stopchecknumber)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)

@@ -1,20 +1,20 @@
 ---
-title: FinalAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置最终付款的金额。
+title: "FinalAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 最终付款 的金额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount/
 ---
 ## RecurringPaymentModResponse.FinalAmount property
 
-获取或设置最终付款的金额。
+获取或设置 最终付款 的金额。
 
 ```csharp
 public string FinalAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)

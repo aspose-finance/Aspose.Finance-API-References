@@ -1,7 +1,7 @@
 ---
-title: ArcroleType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置弧角色类型。
+title: "ArcroleType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置弧角色类型。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/arcrolereference/arcroletype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arcrolereference/arcroletype/
 public ArcroleType ArcroleType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ArcroleType](../../arcroletype)
 * class [ArcroleReference](../../arcrolereference)

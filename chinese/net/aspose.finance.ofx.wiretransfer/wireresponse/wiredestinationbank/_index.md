@@ -1,7 +1,7 @@
 ---
-title: WireDestinationBank
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 WireDestinationBankaspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank。
+title: "WireDestinationBank"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 WireDestinationBankaspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank/
 public WireDestinationBank WireDestinationBank { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireDestinationBank](../../wiredestinationbank)
 * class [WireResponse](../../wireresponse)

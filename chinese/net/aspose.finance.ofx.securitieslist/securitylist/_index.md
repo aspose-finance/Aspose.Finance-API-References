@@ -24,9 +24,9 @@ public class SecurityList
 
 | 名称 | 描述 |
 | --- | --- |
-| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos) { get; set; } | 获取或设置 [`MutualFundInfo`](../mutualfundinfo) 或 [`StockInfo`](../stockinfo) 或 [`OptionInfo`](../optioninfo) 或 [`DebtInfo`](../debtinfo) 或 [`OtherInfo`](../otherinfo) 的集合. |
+| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos) { get; set; } | 获取或设置 [`MutualFundInfo`](../mutualfundinfo) 或 [`StockInfo`](../stockinfo) 或 [`OptionInfo`](../optioninfo) 或 [`DebtInfo`](../debtinfo) 或 [`OtherInfo`](../otherinfo) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

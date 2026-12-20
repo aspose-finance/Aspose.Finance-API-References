@@ -1,7 +1,7 @@
 ---
-title: PaymentInstruction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款指示。
+title: "付款指示"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款指示。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/paymentinstruction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wireresponse/paymentinstruction/
 public string PaymentInstruction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireResponse](../../wireresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)

@@ -25,11 +25,11 @@ public class LocalInfo
 | 名称 | 描述 |
 | --- | --- |
 | [Locality](../../aspose.finance.ofx.taxw2/localinfo/locality) { get; set; } | 获取或设置地区名称。 |
-| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate) { get; set; } | 获取或设置与此地区关联的两个字符的州代码。 |
+| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate) { get; set; } | 获取或设置与此地区关联的两字符状态。 |
 | [LocalTaxWithheld](../../aspose.finance.ofx.taxw2/localinfo/localtaxwithheld) { get; set; } | 获取或设置当地预扣税。 |
 | [LocalWages](../../aspose.finance.ofx.taxw2/localinfo/localwages) { get; set; } | 获取或设置当地工资、小费等。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)

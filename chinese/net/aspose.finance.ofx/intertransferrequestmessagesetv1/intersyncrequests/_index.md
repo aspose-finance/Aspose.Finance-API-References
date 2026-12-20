@@ -1,7 +1,7 @@
 ---
-title: InterSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest 的集合。
+title: "InterSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncreques
 public List<InterSyncRequest> InterSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterSyncRequest](../../../aspose.finance.ofx.intertransfer/intersyncrequest)
 * class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1)

@@ -24,11 +24,11 @@ public class InterModResponse : AbstractInterResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | 获取或设置服务器分配给正在修改的转账的 ID。 |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | 获取或设置服务器分配给被修改传输的 ID。 |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 | [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus) { get; set; } | 获取或设置 [`TransferProcessingStatus`](./transferprocessingstatus)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInterResponse](../abstractinterresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

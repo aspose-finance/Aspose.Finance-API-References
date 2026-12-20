@@ -1,7 +1,7 @@
 ---
 title: "Order"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric 的顺序。"
+description: "获取或设置 InlineNonnumeric aspose.finance.xbrl.inline/inlinenonnumeric 的顺序。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/order/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/order/
 public decimal Order { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineNonnumeric](../../inlinenonnumeric)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)

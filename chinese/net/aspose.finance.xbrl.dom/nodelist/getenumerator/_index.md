@@ -1,7 +1,7 @@
 ---
-title: GetEnumerator
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 返回一个遍历列表的枚举器。
+title: "GetEnumerator"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "返回一个遍历列表的枚举器。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.dom/nodelist/getenumerator/
@@ -18,7 +18,7 @@ public IEnumerator<Node> GetEnumerator()
 
 可用于遍历列表的枚举器。
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * class [NodeList](../../nodelist)

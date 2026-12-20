@@ -1,20 +1,20 @@
 ---
-title: 账户来源
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount、CreditCardAccountaspose.finance.ofx/creditcardaccount、InvestmentAccountaspose.finance.ofx/investmentaccount 或 PresentmentAccountaspose.finance.ofx/presentmentaccount 的来源。
+title: "账户来源"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 或 InvestmentAccountaspose.finance.ofx/investmentaccount 或 PresentmentAccountaspose.finance.ofx/presentmentaccount 的来源。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signup/servicechange/accountfrom/
 ---
 ## ServiceChange.AccountFrom property
 
-获取或设置 [`BankAccount`](../../../aspose.finance.ofx/bankaccount)、[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount)、[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) 的来源。
+获取或设置 [`BankAccount`](../../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) 的来源。
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
 * class [ServiceChange](../../servicechange)

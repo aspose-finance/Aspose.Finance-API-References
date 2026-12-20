@@ -21,7 +21,7 @@ public enum OptionSellEnum
 | SELLTOOPEN | `0` | 卖出开仓 |
 | SELLTOCLOSE | `1` | 卖出平仓 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/processing_instruction_node/
 public const ushort PROCESSING_INSTRUCTION_NODE;
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

@@ -1,7 +1,7 @@
 ---
-title: 到期日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置转账发送的日期。
+title: "DateDue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置转账发送的日期。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/transferinfo/datedue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/transferinfo/datedue/
 public string DateDue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferInfo](../../transferinfo)
 * namespace [Aspose.Finance.Ofx](../../transferinfo)

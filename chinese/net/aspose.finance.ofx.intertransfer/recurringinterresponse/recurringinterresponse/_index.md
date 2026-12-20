@@ -1,7 +1,7 @@
 ---
-title: RecurringInterResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringInterResponseaspose.finance.ofx.intertransfer/recurringinterresponse 类的新实例。
+title: "RecurringInterResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringInterResponseaspose.finance.ofx.intertransfer/recurringinterresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringinterresponse/recurringinterresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringinterresponse/recurringin
 public RecurringInterResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterResponse](../../recurringinterresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringinterresponse)

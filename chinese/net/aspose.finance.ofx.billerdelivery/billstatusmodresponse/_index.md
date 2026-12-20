@@ -28,7 +28,7 @@ public class BillStatusModResponse
 | [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billpaymentstatus) { get; set; } | 获取或设置 [`BillPaymentstatus`](./billpaymentstatus)。 |
 | [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus) { get; set; } | 获取或设置 [`BillStatus`](./billstatus)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

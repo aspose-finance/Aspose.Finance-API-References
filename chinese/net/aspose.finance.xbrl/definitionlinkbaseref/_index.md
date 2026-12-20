@@ -1,14 +1,14 @@
 ---
 title: "DefinitionLinkbaseRef"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类用于定义链接库引用。"
+description: "此类用于定义 linkbase 引用。"
 type: docs
 weight: 6640
 url: /zh/net/aspose.finance.xbrl/definitionlinkbaseref/
 ---
 ## DefinitionLinkbaseRef class
 
-此类用于定义链接库引用。
+此类用于定义 linkbase 引用。
 
 ```csharp
 public class DefinitionLinkbaseRef : LinkbaseRef
@@ -25,11 +25,11 @@ public class DefinitionLinkbaseRef : LinkbaseRef
 | [Links](../../aspose.finance.xbrl/definitionlinkbaseref/links) { get; } | 获取 [`DefinitionLink`](../definitionlink) 的集合。 |
 | [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | 获取或设置简单链接的 role。 |
 | [RoleReferences](../../aspose.finance.xbrl/linkbaseref/rolereferences) { get; set; } | 获取或设置链接库中 [`RoleReference`](../rolereference) 对象的集合。 |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置简单链接的 show 属性。 |
-| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置简单链接的 title。 |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置 simple link 的显示属性。 |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置 simple link 的标题。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRef](../linkbaseref)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

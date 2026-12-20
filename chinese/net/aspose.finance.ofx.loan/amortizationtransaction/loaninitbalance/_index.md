@@ -1,7 +1,7 @@
 ---
-title: LoanInitBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款前的期初余额。
+title: "LoanInitBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款前的期初余额。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance/
 public string LoanInitBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransaction](../../amortizationtransaction)
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)

@@ -1,7 +1,7 @@
 ---
-title: SecurityInfos
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo、StockInfoaspose.finance.ofx.securitieslist/stockinfo、OptionInfoaspose.finance.ofx.securitieslist/optioninfo、DebtInfoaspose.finance.ofx.securitieslist/debtinfo 或 OtherInfoaspose.finance.ofx.securitieslist/otherinfo 的集合。
+title: "SecurityInfos"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo、StockInfoaspose.finance.ofx.securitieslist/stockinfo、OptionInfoaspose.finance.ofx.securitieslist/optioninfo、DebtInfoaspose.finance.ofx.securitieslist/debtinfo 或 OtherInfoaspose.finance.ofx.securitieslist/otherinfo 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.securitieslist/securitylist/securityinfos/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securitylist/securityinfos/
 public List<AbstractSecurityInfo> SecurityInfos { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSecurityInfo](../../abstractsecurityinfo)
 * class [SecurityList](../../securitylist)

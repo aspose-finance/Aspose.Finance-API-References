@@ -1,7 +1,7 @@
 ---
-title: ClientUserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置标识 OFX 用户的唯一 ID。
+title: "ClientUserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置标识 OFX 用户的唯一 ID。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/clientuserid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/clientuserid/
 public string ClientUserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

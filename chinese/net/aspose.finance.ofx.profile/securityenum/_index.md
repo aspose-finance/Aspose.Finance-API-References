@@ -18,10 +18,10 @@ public enum SecurityEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| NONE | `0` | 不要使用任何应用程序级别的安全。 |
-| TYPE1 | `1` | 使用类型 1 的应用程序级别安全。 |
+| NONE | `0` | 不要使用任何应用程序级别的安全性。 |
+| TYPE1 | `1` | 使用类型 1 的应用程序级别安全性。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
 title: "ContextPeriod"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Context./context 的期间。"
+description: "Context 的期间。/context。"
 type: docs
 weight: 6590
 url: /zh/net/aspose.finance.xbrl/contextperiod/
@@ -26,12 +26,12 @@ public class ContextPeriod
 
 | 名称 | 描述 |
 | --- | --- |
-| [InstantDate](../../aspose.finance.xbrl/contextperiod/instantdate) { get; set; } | 获取或设置期间瞬时日期。 |
-| [PeriodEndDate](../../aspose.finance.xbrl/contextperiod/periodenddate) { get; set; } | 获取或设置期间结束日期。 |
-| [PeriodStartDate](../../aspose.finance.xbrl/contextperiod/periodstartdate) { get; set; } | 获取或设置期间开始日期。 |
+| [InstantDate](../../aspose.finance.xbrl/contextperiod/instantdate) { get; set; } | 获取或设置期间的瞬时日期。 |
+| [PeriodEndDate](../../aspose.finance.xbrl/contextperiod/periodenddate) { get; set; } | 获取或设置期间的结束日期。 |
+| [PeriodStartDate](../../aspose.finance.xbrl/contextperiod/periodstartdate) { get; set; } | 获取或设置期间的开始日期。 |
 | [PeriodType](../../aspose.finance.xbrl/contextperiod/periodtype) { get; set; } | 获取或设置上下文期间类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

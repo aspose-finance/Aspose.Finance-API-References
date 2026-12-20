@@ -1,7 +1,7 @@
 ---
-title: RecipientName1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收件人第 1 行的名称。
+title: "RecipientName1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收件人第 1 行的名称。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/recipientname1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/recipientname1/
 public string RecipientName1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

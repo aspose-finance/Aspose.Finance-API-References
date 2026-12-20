@@ -1,7 +1,7 @@
 ---
-title: OriginalIssueDiscount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置原始发行折扣。
+title: "OriginalIssueDiscount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置原始发行折扣。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscount/
 public string OriginalIssueDiscount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099OID_V100](../../tax1099oid_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)

@@ -1,7 +1,7 @@
 ---
-title: VestInfos
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 VestInfoaspose.finance.ofx.investment/vestinfo 的集合。
+title: "VestInfos"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 VestInfoaspose.finance.ofx.investment/vestinfo 的集合。"
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.ofx.investment/investment401k/vestinfos/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401k/vestinfos/
 public List<VestInfo> VestInfos { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [VestInfo](../../vestinfo)
 * class [Investment401k](../../investment401k)

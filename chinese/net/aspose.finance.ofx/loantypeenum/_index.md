@@ -18,12 +18,12 @@ public enum LoanTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| FIXED | `0` | 按固定间隔进行的付款，也称为“分期付款”。 |
+| FIXED | `0` | 按固定间隔进行的付款，也称为“分期”。 |
 | REVOLVE | `1` | 循环期限 |
 | OPEN | `2` | 开放式贷款，例如信用额度、房屋净值信用额度等。 |
 | COMBO | `3` | 上述组合 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

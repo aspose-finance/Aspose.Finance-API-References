@@ -1,7 +1,7 @@
 ---
-title: MFAChallengeAnswers
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer 的集合。
+title: "MFAChallengeAnswers"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer 的集合。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/mfachallengeanswers/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/mfachallengeanswers/
 public List<MFAChallengeAnswer> MFAChallengeAnswers { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MFAChallengeAnswer](../../mfachallengeanswer)
 * class [SignonRequest](../../signonrequest)

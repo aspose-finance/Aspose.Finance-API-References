@@ -24,11 +24,11 @@ public class Tax1098Response
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098response/accountnumber) { get; set; } | 获取或设置借款人的账号，如果与 SSN 不同。 |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098response/accountnumber) { get; set; } | 获取或设置借款人的账户号码（如果与社会安全号不同）。 |
 | [SSN](../../aspose.finance.ofx.tax1098/tax1098response/ssn) { get; set; } | 获取或设置借款人的社会安全号码。 |
 | [TAX1098s](../../aspose.finance.ofx.tax1098/tax1098response/tax1098s) { get; set; } | 获取或设置 [`Tax1098_V100`](../tax1098_v100) 或 [`Tax1098T_V100`](../tax1098t_v100) 或 [`Tax1098E_V100`](../tax1098e_v100) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
 * assembly [Aspose.Finance](../../)

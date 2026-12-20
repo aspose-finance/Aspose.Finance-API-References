@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/abstracttax1098/
 public abstract class AbstractTax1098
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
 * assembly [Aspose.Finance](../../)

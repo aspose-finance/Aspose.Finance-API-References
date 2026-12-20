@@ -1,7 +1,7 @@
 ---
 title: "Mail"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 Mailaspose.finance.ofx.bank/checkmailresponse/mail。"
+description: "获取或设置 Mailaspose.finance.ofx.bank/checkmailresponse/mail."
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.bank/checkmailresponse/mail/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/checkmailresponse/mail/
 public Mail Mail { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../../aspose.finance.ofx/mail)
 * class [CheckMailResponse](../../checkmailresponse)

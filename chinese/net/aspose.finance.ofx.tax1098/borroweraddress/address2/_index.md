@@ -1,5 +1,5 @@
 ---
-title: "地址2"
+title: "Address2"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置借款人地址第 2 行。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/borroweraddress/address2/
 public string Address2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BorrowerAddress](../../borroweraddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)

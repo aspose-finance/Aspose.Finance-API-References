@@ -1,7 +1,7 @@
 ---
-title: IncludeTransactionImage
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否包含交易图像信息。
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否包含交易图像信息。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includetra
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardStatementRequest](../../creditcardstatementrequest)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)

@@ -1,7 +1,7 @@
 ---
-title: CurSym
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置货币标识符。
+title: "CurSym"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置货币标识符。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/currency/cursym/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/currency/cursym/
 public CurrencyEnum CurSym { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CurrencyEnum](../../currencyenum)
 * class [Currency](../../currency)

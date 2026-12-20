@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/facts/
 public List<Fact> Facts { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Fact](../../fact)
 * class [XbrlInstance](../../xbrlinstance)

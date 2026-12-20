@@ -1,7 +1,7 @@
 ---
-title: BalanceAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前贷款本金余额
+title: "BalanceAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前贷款本金余额"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/principalbalancetype/balanceamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/principalbalancetype/balanceamount/
 public string BalanceAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PrincipalBalanceType](../../principalbalancetype)
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)

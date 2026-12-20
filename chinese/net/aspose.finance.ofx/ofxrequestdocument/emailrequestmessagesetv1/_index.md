@@ -1,7 +1,7 @@
 ---
-title: EmailRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 EmailRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1。
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 EmailRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1/
 public EmailRequestMessageSetV1 EmailRequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

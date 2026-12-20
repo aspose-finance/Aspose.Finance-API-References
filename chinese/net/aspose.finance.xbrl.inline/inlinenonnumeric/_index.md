@@ -19,12 +19,12 @@ public class InlineNonnumeric : InlineFact
 | 名称 | 描述 |
 | --- | --- |
 | [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref) { get; set; } | 获取或设置指向 [`Context`](../../aspose.finance.xbrl/context) 的 [`InlineNonnumeric`](../inlinenonnumeric) 的引用。 |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的延续引用 ID。 |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的 continuation reference id。 |
 | [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape) { get; set; } | 获取或设置它是否已转义。 |
 | [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的格式。 |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | 获取或设置此 fact 是否隐藏。 |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | 获取或设置 inline fact 的 id。 |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | 获取或设置 inline fact 的限定名称。 |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | 获取或设置此事实是否隐藏。 |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | 获取或设置 inline 事实的 id。 |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | 获取或设置 inline 事实的限定名称。 |
 | [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的顺序。 |
 | [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept) { get; } | 获取 [`InlineNonnumeric`](../inlinenonnumeric) 的概念。 |
 | [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement) { get; } | 获取 [`InlineNonnumeric`](../inlinenonnumeric) 的概念。 |
@@ -32,7 +32,7 @@ public class InlineNonnumeric : InlineFact
 | [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的元组引用 ID。 |
 | [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value) { get; set; } | 获取或设置 [`InlineNonnumeric`](../inlinenonnumeric) 的值。 |
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFact](../inlinefact)
 * namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)

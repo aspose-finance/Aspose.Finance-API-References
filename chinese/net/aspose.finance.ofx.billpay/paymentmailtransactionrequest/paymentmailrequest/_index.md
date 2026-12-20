@@ -1,7 +1,7 @@
 ---
-title: PaymentMailRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentMailRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmailrequest。
+title: "PaymentMailRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentMailRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmailrequest。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmailrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmai
 public PaymentMailRequest PaymentMailRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentMailRequest](../../paymentmailrequest)
 * class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest)

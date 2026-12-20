@@ -16,15 +16,15 @@ public enum ContributionAmtTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| PRETAXCONTRIBAMT | `0` | 分配给此证券的每位新员工税前固定贡献金额。 |
-| AFTERTAXCONTRIBAMT | `1` | 分配给此证券的每位新员工税前固定贡献金额。 |
-| MATCHCONTRIBAMT | `2` | 分配给此证券的每位新雇主匹配固定贡献金额。 |
-| PROFITSHARINGCONTRIBAMT | `3` | 分配给此证券的每位新雇主利润分享固定贡献金额。 |
-| ROLLOVERCONTRIBAMT | `4` | 分配给此证券的新滚存固定贡献金额。 |
-| OTHERVESTAMT | `5` | 分配给此证券的每位新其他雇主固定贡献金额。 |
-| OTHERNONVESTAMT | `6` | 分配给此证券的每位新其他员工固定贡献金额。 |
+| PRETAXCONTRIBAMT | `0` | 为此证券分配的每位新员工税前固定贡献金额。 |
+| AFTERTAXCONTRIBAMT | `1` | 为此证券分配的每位新员工税前固定贡献金额。 |
+| MATCHCONTRIBAMT | `2` | 为此证券分配的每位新雇主匹配固定贡献金额。 |
+| PROFITSHARINGCONTRIBAMT | `3` | 为此证券分配的每位新雇主利润分享固定贡献金额。 |
+| ROLLOVERCONTRIBAMT | `4` | 为此证券分配的新滚存贡献的固定金额。 |
+| OTHERVESTAMT | `5` | 为此证券分配的每位新其他雇主固定贡献金额。 |
+| OTHERNONVESTAMT | `6` | 为此证券分配的每位新其他员工固定贡献金额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

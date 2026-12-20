@@ -1,7 +1,7 @@
 ---
-title: AuctionDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置拍卖日期。
+title: "AuctionDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置拍卖日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/openorderbuydebt/auctiondate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderbuydebt/auctiondate/
 public string AuctionDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderBuyDebt](../../openorderbuydebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderbuydebt)

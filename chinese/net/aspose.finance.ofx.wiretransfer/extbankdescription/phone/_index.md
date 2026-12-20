@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/phone/
 public string Phone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

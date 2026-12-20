@@ -1,14 +1,14 @@
 ---
 title: "WireTransferResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "电汇响应消息集 版本 1 类。"
+description: "电汇响应消息集版本 1 类。"
 type: docs
 weight: 6480
 url: /zh/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/
 ---
 ## WireTransferResponseMessageSetV1 class
 
-电汇响应消息集 版本 1 类。
+电汇响应消息集版本 1 类。
 
 ```csharp
 public class WireTransferResponseMessageSetV1 : AbstractResponseMessageSet
@@ -27,7 +27,7 @@ public class WireTransferResponseMessageSetV1 : AbstractResponseMessageSet
 | [WireSyncResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses) { get; set; } | 获取或设置 [`WireSyncResponse`](../../aspose.finance.ofx.wiretransfer/wiresyncresponse) 的集合。 |
 | [WireTransactionResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses) { get; set; } | 获取或设置 [`WireTransactionResponse`](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

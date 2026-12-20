@@ -1,14 +1,14 @@
 ---
 title: "AbstractSyncRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "所有同步请求相关类的抽象基类"
+description: "同步请求相关类的抽象基类"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/abstractsyncrequest/
 ---
 ## AbstractSyncRequest class
 
-所有同步请求相关类的抽象基类
+同步请求相关类的抽象基类
 
 ```csharp
 public abstract class AbstractSyncRequest : AbstractRequest
@@ -23,7 +23,7 @@ public abstract class AbstractSyncRequest : AbstractRequest
 | [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | 获取或设置令牌。 |
 | [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 获取或设置是否仅请求当前令牌而不包括历史记录。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequest](../abstractrequest)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

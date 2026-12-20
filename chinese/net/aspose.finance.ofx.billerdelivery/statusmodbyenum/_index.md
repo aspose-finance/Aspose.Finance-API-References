@@ -18,16 +18,16 @@ public enum StatusModByEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| BILLPUBLISHERSR | `0` | 代表支付提供商的服务代表。 |
-| PMTPROVIDER | `1` | 支付提供商。 |
-| PMTPROVIDERSR | `2` | 代表支付提供商的服务代表。 |
+| BILLPUBLISHERSR | `0` | 代表付款提供商的服务代表。 |
+| PMTPROVIDER | `1` | 付款提供商。 |
+| PMTPROVIDERSR | `2` | 代表付款提供商的服务代表。 |
 | BILLER | `3` | 账单方。 |
 | BILLERSR | `4` | 代表账单方的服务代表。 |
 | CUSTOMER | `5` | 客户。 |
 | CUSTAGENT | `6` | 代表客户的自动化软件代理。 |
 | BILLPUBLISHER | `7` | 账单发布者。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

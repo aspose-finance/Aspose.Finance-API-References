@@ -27,9 +27,9 @@ public class Tax1099TransactionResponse : AbstractTransactionResponse
 | [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | 获取或设置在事务响应中回显的数据 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
 | [Tax1099Response](../../aspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response) { get; set; } | 获取或设置 [`Tax1099Response`](./tax1099response)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)

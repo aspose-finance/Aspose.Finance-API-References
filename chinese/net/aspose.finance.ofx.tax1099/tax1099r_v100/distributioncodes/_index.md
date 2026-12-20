@@ -1,7 +1,7 @@
 ---
-title: DistributionCodes
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置分配代码。
+title: "DistributionCodes"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置分配代码。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/distributioncodes/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/distributioncodes/
 public List<string> DistributionCodes { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099R_V100](../../tax1099r_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)

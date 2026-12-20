@@ -24,10 +24,10 @@ public class RecurringIntraCancellationResponse : AbstractRecurringIntraResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending) { get; set; } | 获取或设置取消挂起标志。如果为 Yes，则表示客户端请求服务器取消所有挂起和未生成的转账。如果为 No，则表示客户端请求服务器仅取消未生成的转账。 |
+| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending) { get; set; } | 获取或设置取消待处理标志。如果客户端请求服务器取消所有待处理和未生成的传输，则为 Yes；如果客户端请求服务器仅取消未生成的传输，则为 No。 |
 | [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid) { get; set; } | 获取或设置服务器分配给被取消模型的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraResponse](../abstractrecurringintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

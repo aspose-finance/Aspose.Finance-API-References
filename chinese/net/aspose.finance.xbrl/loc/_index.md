@@ -1,14 +1,14 @@
 ---
 title: "Loc"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类是具有 Locator 类型的 Xlink./xlink。"
+description: "此类是一个 Xlink./xlink，具有 Locator 类型。"
 type: docs
 weight: 7880
 url: /zh/net/aspose.finance.xbrl/loc/
 ---
 ## Loc class
 
-此类是具有 Locator 类型的 [`Xlink`](../xlink)。
+此类是一个 [`Xlink`](../xlink)，具有 Locator 类型。
 
 ```csharp
 public class Loc : Locator
@@ -30,7 +30,7 @@ public class Loc : Locator
 | [Title](../../aspose.finance.xbrl/locator/title) { get; set; } | 获取或设置定位器的标题。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Locator](../locator)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

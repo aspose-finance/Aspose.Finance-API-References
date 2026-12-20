@@ -18,17 +18,17 @@ public class Tax1098Request
 
 | 名称 | 描述 |
 | --- | --- |
-| [Tax1098Request](tax1098request)() | 初始化一个新的 [`Tax1098Request`](../tax1098request) 类实例。 |
+| [Tax1098Request](tax1098request)() | 初始化 [`Tax1098Request`](../tax1098request) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098request/accountnumber) { get; set; } | 获取或设置借款人的账号，如果与 SSN 不同。 |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098request/accountnumber) { get; set; } | 获取或设置借款人的账户号码（如果与社会安全号不同）。 |
 | [SSN](../../aspose.finance.ofx.tax1098/tax1098request/ssn) { get; set; } | 获取或设置借款人的社会安全号码。 |
-| [TaxYears](../../aspose.finance.ofx.tax1098/tax1098request/taxyears) { get; set; } | 获取或设置所请求表单的税务年份。 |
+| [TaxYears](../../aspose.finance.ofx.tax1098/tax1098request/taxyears) { get; set; } | 获取或设置所请求表单的税务年度。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
 * assembly [Aspose.Finance](../../)

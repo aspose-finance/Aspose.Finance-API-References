@@ -1,7 +1,7 @@
 ---
-title: LocalTaxWithheldAggregate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LocalTaxWithheldAggregateaspose.finance.ofx.tax1099/localtaxwithheldaggregate 类的新实例。
+title: "LocalTaxWithheldAggregate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LocalTaxWithheldAggregateaspose.finance.ofx.tax1099/localtaxwithheldaggregate 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localtaxwithheldaggregate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localtaxwithhe
 public LocalTaxWithheldAggregate()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)

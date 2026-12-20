@@ -1,20 +1,20 @@
 ---
-title: PayeeAccount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置与收款人关联的用户账户号码。
+title: "收款人账户"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置与收款人关联的用户账号。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.billpay/paymentinfo/payeeaccount/
 ---
 ## PaymentInfo.PayeeAccount property
 
-获取或设置与收款人关联的用户账户号码。
+获取或设置与收款人关联的用户账号。
 
 ```csharp
 public string PayeeAccount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInfo](../../paymentinfo)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)

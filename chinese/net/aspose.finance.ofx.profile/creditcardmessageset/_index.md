@@ -18,7 +18,7 @@ public class CreditcardMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [CreditcardMessageSet](creditcardmessageset)() | 初始化 [`CreditcardMessageSet`](../creditcardmessageset) 类的新实例。 |
+| [CreditcardMessageSet](creditcardmessageset)() | 初始化一个新的 [`CreditcardMessageSet`](../creditcardmessageset) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class CreditcardMessageSet : AbstractMessageSet
 | --- | --- |
 | [CreditcardMessageSetV1](../../aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1) { get; set; } | 获取或设置 [`CreditcardMessageSetV1`](./creditcardmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

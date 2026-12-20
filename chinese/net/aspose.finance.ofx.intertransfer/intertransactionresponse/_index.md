@@ -28,9 +28,9 @@ public class InterTransactionResponse : AbstractTransactionResponse
 | [OfxExtension](../../aspose.finance.ofx.intertransfer/intertransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Response](../../aspose.finance.ofx.intertransfer/intertransactionresponse/response) { get; set; } | 获取或设置 [`InterResponse`](../interresponse) 或 [`InterModResponse`](../intermodresponse) 或 [`InterCancellationResponse`](../intercancellationresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

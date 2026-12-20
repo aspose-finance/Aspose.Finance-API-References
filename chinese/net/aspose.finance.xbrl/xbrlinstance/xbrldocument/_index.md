@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取包含此实例的 XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument。
+title: "XbrlDocument"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取包含此实例的 XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/xbrldocument/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/xbrldocument/
 public XbrlDocument XbrlDocument { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlDocument](../../xbrldocument)
 * class [XbrlInstance](../../xbrlinstance)

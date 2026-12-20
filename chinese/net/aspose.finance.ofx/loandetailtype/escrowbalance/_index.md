@@ -1,7 +1,7 @@
 ---
-title: EscrowBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置托管中的总金额。
+title: "EscrowBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置托管中的总金额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loandetailtype/escrowbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loandetailtype/escrowbalance/
 public string EscrowBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanDetailType](../../loandetailtype)
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)

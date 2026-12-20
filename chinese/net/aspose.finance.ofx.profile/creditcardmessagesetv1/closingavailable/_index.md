@@ -1,7 +1,7 @@
 ---
-title: ClosingAvailable
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否提供结算报表信息。
+title: "ClosingAvailable"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否提供结算报表信息。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/
 public bool ClosingAvailable { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)

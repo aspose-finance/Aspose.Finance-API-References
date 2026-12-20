@@ -1,7 +1,7 @@
 ---
-title: PresentmentDirProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDirProfileaspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile。
+title: "PresentmentDirProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDirProfileaspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdi
 public PresentmentDirProfile PresentmentDirProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDirProfile](../../presentmentdirprofile)
 * class [PresentmentDirMessageSetV1](../../presentmentdirmessagesetv1)

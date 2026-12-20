@@ -1,7 +1,7 @@
 ---
-title: ThirdPartySickPay
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置第三方病假工资。
+title: "ThirdPartySickPay"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置第三方病假工资。"
 type: docs
 weight: 200
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/thirdpartysickpay/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/thirdpartysickpay/
 public bool ThirdPartySickPay { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2_V200](../../taxw2_v200)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)

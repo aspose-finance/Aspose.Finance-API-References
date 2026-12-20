@@ -1,20 +1,20 @@
 ---
 title: "名称"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置自定义元素的用户友好显示名称"
+description: "获取或设置自定义元素的友好显示名称"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/ofxelementtype/name/
 ---
 ## OfxElementType.Name property
 
-获取或设置自定义元素的用户友好显示名称
+获取或设置自定义元素的友好显示名称
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxElementType](../../ofxelementtype)
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)

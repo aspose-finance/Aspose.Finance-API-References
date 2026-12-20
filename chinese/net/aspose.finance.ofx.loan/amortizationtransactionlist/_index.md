@@ -28,7 +28,7 @@ public class AmortizationTransactionList
 | [EndDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/enddate) { get; set; } | 获取或设置交易数据的结束日期。 |
 | [StartDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/startdate) { get; set; } | 获取或设置交易数据的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

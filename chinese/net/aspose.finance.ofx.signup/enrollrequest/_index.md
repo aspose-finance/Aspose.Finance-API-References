@@ -18,7 +18,7 @@ public class EnrollRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [EnrollRequest](enrollrequest)() | 初始化 [`EnrollRequest`](../enrollrequest) 类的新实例。 |
+| [EnrollRequest](enrollrequest)() | 初始化一个新的 [`EnrollRequest`](../enrollrequest) 类实例。 |
 
 ## 属性
 
@@ -38,12 +38,12 @@ public class EnrollRequest
 | [LastName](../../aspose.finance.ofx.signup/enrollrequest/lastname) { get; set; } | 获取或设置用户的姓。 |
 | [MiddleName](../../aspose.finance.ofx.signup/enrollrequest/middlename) { get; set; } | 获取或设置用户的中间名。 |
 | [PostalCode](../../aspose.finance.ofx.signup/enrollrequest/postalcode) { get; set; } | 获取或设置邮政编码 |
-| [SecurityName](../../aspose.finance.ofx.signup/enrollrequest/securityname) { get; set; } | 获取或设置母亲的娘家姓或等效信息。 |
-| [State](../../aspose.finance.ofx.signup/enrollrequest/state) { get; set; } | 获取或设置州或省。 |
+| [SecurityName](../../aspose.finance.ofx.signup/enrollrequest/securityname) { get; set; } | 获取或设置母亲的婚前姓氏或等效信息。 |
+| [State](../../aspose.finance.ofx.signup/enrollrequest/state) { get; set; } | 获取或设置州或省份。 |
 | [TaxId](../../aspose.finance.ofx.signup/enrollrequest/taxid) { get; set; } | 获取或设置用于税务目的的 ID（例如 SSN），可能与用户 ID 相同。 |
-| [UserId](../../aspose.finance.ofx.signup/enrollrequest/userid) { get; set; } | 获取或设置实际用户 ID（如果已知），或者在用户可以选择时设置首选用户 ID。 |
+| [UserId](../../aspose.finance.ofx.signup/enrollrequest/userid) { get; set; } | 获取或设置实际用户 ID（如果已知），或在用户可选择时的首选用户 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

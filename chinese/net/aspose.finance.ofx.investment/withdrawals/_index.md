@@ -1,14 +1,14 @@
 ---
 title: "Withdrawals"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "401k 取款类，此包括贷款取款。"
+description: "401k 取款类，包括贷款取款。"
 type: docs
 weight: 3610
 url: /zh/net/aspose.finance.ofx.investment/withdrawals/
 ---
 ## Withdrawals class
 
-401(k) 取款类，包括贷款取款。
+401(k) 提取类，包括贷款提取。
 
 ```csharp
 public class Withdrawals
@@ -30,10 +30,10 @@ public class Withdrawals
 | [OtherVest](../../aspose.finance.ofx.investment/withdrawals/othervest) { get; set; } | 获取或设置其他归属取款。 |
 | [PreTax](../../aspose.finance.ofx.investment/withdrawals/pretax) { get; set; } | 获取或设置税前取款。 |
 | [ProfitSharing](../../aspose.finance.ofx.investment/withdrawals/profitsharing) { get; set; } | 获取或设置利润分享取款。 |
-| [Rollover](../../aspose.finance.ofx.investment/withdrawals/rollover) { get; set; } | 获取或设置滚存取款。 |
-| [Total](../../aspose.finance.ofx.investment/withdrawals/total) { get; set; } | 获取或设置所有基金来源的取款总额。 |
+| [Rollover](../../aspose.finance.ofx.investment/withdrawals/rollover) { get; set; } | 获取或设置转存取款。 |
+| [Total](../../aspose.finance.ofx.investment/withdrawals/total) { get; set; } | 获取或设置来自所有基金来源的取款总额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -1,20 +1,20 @@
 ---
-title: 目标账户
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 或 LoanAccountaspose.finance.ofx/loanaccount 的目标。
+title: "AccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount、CreditCardAccountaspose.finance.ofx/creditcardaccount 或 LoanAccountaspose.finance.ofx/loanaccount 的 to。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/transferinfo/accountto/
 ---
 ## TransferInfo.AccountTo property
 
-获取或设置 [`BankAccount`](../../bankaccount) 或 [`CreditCardAccount`](../../creditcardaccount) 或 [`LoanAccount`](../../loanaccount) 的目标。
+获取或设置 [`BankAccount`](../../bankaccount)、[`CreditCardAccount`](../../creditcardaccount) 或 [`LoanAccount`](../../loanaccount) 的 to。
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../abstractaccount)
 * class [TransferInfo](../../transferinfo)

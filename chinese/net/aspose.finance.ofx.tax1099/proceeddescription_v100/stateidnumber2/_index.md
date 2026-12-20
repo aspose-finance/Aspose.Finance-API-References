@@ -1,20 +1,20 @@
 ---
-title: StateIdNumber2
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款人的州 ID 编号第 2 行。
+title: "StateIdNumber2"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款人州身份证号码第 2 行。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/stateidnumber2/
 ---
 ## ProceedDescription_V100.StateIdNumber2 property
 
-获取或设置付款人的州身份证号码，第2行。
+获取或设置付款人的州身份证号码，第 2 行。
 
 ```csharp
 public string StateIdNumber2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedDescription_V100](../../proceeddescription_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)

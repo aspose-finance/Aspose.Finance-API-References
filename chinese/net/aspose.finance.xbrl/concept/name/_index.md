@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/concept/name/
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

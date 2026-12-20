@@ -1,7 +1,7 @@
 ---
-title: StudentSocialSecurityNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置学生的社会保障号码。
+title: "StudentSocialSecurityNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 students 社会安全号码."
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumbe
 public string StudentSocialSecurityNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098T_V100](../../tax1098t_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)

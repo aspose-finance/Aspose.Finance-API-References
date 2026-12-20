@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinetuple/facts/
 ---
 ## InlineTuple.Facts property
 
-获取或设置 [`InlineTuple`](../../inlinetuple) 的子事实集合。
+获取或设置[`InlineTuple`](../../inlinetuple)的子事实集合。
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFact](../../inlinefact)
 * class [InlineTuple](../../inlinetuple)

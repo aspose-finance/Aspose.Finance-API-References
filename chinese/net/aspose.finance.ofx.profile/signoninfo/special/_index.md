@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/special/
 public bool Special { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

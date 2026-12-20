@@ -1,7 +1,7 @@
 ---
-title: DocumentElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 这是一个便利属性，允许直接访问文档的子节点，即文档元素。
+title: "文档元素"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "这是一个便利属性，允许直接访问文档的子节点，即文档元素。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl.dom/document/documentelement/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/document/documentelement/
 public Element DocumentElement { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * class [Document](../../document)

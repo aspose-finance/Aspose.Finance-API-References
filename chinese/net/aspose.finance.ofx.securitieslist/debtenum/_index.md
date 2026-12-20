@@ -18,10 +18,10 @@ public enum DebtEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| COUPON | `0` | Coupon |
+| COUPON | `0` | 票息 |
 | ZERO | `1` | 零息票 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

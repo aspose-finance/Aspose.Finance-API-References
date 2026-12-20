@@ -22,7 +22,7 @@ public class ContextValidationError : ValidationError
 | [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | 获取错误信息。 |
 | [Object](../../aspose.finance.xbrl.validator/contextvalidationerror/object) { get; } | 获取具有验证错误的 [`Context`](../../aspose.finance.xbrl/context) 对象。 |
 
-### 另请参阅
+### 另请参见
 
 * class [ValidationError](../validationerror)
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)

@@ -1,5 +1,5 @@
 ---
-title: "单位"
+title: "Units"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 XBRL 实例中 Unitaspose.finance.xbrl/unit 对象的集合。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/units/
 public List<Unit> Units { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Unit](../../unit)
 * class [XbrlInstance](../../xbrlinstance)

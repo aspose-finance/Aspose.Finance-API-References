@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraSyncResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse 的集合。
+title: "RecurringIntraSyncResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse 的集合。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncrespo
 public List<RecurringIntraSyncResponse> RecurringIntraSyncResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraSyncResponse](../../../aspose.finance.ofx.bank/recurringintrasyncresponse)
 * class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)

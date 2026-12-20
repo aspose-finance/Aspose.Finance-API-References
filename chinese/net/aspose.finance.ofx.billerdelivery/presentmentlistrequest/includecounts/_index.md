@@ -1,7 +1,7 @@
 ---
-title: IncludeCounts
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否包含计数。
+title: "IncludeCounts"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否包含计数。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includecounts/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includecou
 public bool IncludeCounts { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

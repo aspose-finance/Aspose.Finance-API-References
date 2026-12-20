@@ -1,7 +1,7 @@
 ---
-title: GetContinuationChainByContinuationReference
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 根据 continuation reference 获取延续链。
+title: "GetContinuationChainByContinuationReference"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "根据 continuation reference 获取延续链。"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontinuationchainbycontinuationreference/
@@ -23,7 +23,7 @@ public List<InlineContinuation> GetContinuationChainByContinuationReference(
 
 续接链。
 
-### 另请参阅
+### 另请参见
 
 * class [InlineContinuation](../../inlinecontinuation)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

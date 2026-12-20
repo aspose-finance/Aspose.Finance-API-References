@@ -1,20 +1,20 @@
 ---
-title: RecurringInstructions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecurringInstructionsaspose.finance.ofx.bank/recurringintrarequest/recurringinstructions。
+title: "RecurringInstructions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecurringInstructionsaspose.finance.ofx.bank/recurringintrarequest/recurringinstructions。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/recurringintrarequest/recurringinstructions/
 ---
 ## RecurringIntraRequest.RecurringInstructions property
 
-获取或设置 `RecurringInstructions`。
+获取或设置 `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
 * class [RecurringIntraRequest](../../recurringintrarequest)

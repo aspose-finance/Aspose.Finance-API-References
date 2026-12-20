@@ -1,7 +1,7 @@
 ---
-title: TransferProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 TransferProfileaspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile。
+title: "TransferProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 TransferProfileaspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofil
 public TransferProfile TransferProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * class [InterTransferMessageSetV1](../../intertransfermessagesetv1)

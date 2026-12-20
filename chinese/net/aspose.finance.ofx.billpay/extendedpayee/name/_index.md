@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/extendedpayee/name/
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedPayee](../../extendedpayee)
 * namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)

@@ -1,7 +1,7 @@
 ---
-title: ImageRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ImageRequestaspose.finance.ofx.image/imagerequest 类的新实例。
+title: "ImageRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ImageRequestaspose.finance.ofx.image/imagerequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.image/imagerequest/imagerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.image/imagerequest/imagerequest/
 public ImageRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageRequest](../../imagerequest)
 * namespace [Aspose.Finance.Ofx.Image](../../imagerequest)

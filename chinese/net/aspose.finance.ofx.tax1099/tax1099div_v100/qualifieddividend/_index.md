@@ -1,7 +1,7 @@
 ---
-title: QualifiedDividend
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置合格股息。
+title: "QualifiedDividend"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置合格股息。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/qualifieddividend/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/qualifieddividend/
 public string QualifiedDividend { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099DIV_V100](../../tax1099div_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)

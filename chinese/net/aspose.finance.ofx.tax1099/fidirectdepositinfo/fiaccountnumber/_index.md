@@ -1,7 +1,7 @@
 ---
-title: FIAccountNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户号码。
+title: "FIAccountNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户号码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber/
 public string FIAccountNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FIDirectDepositInfo](../../fidirectdepositinfo)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)

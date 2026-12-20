@@ -1,7 +1,7 @@
 ---
-title: CreatedDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置消息创建的时间。
+title: "CreatedDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置消息创建的时间。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/mail/createddate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/mail/createddate/
 public string CreatedDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../mail)
 * namespace [Aspose.Finance.Ofx](../../mail)

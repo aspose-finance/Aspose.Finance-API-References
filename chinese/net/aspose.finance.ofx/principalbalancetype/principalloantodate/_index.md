@@ -1,7 +1,7 @@
 ---
-title: PrincipalLoanToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置截至目前已支付的贷款本金总额。
+title: "PrincipalLoanToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置截至目前已支付的贷款本金总额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/principalbalancetype/principalloantodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/principalbalancetype/principalloantodate/
 public string PrincipalLoanToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PrincipalBalanceType](../../principalbalancetype)
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)

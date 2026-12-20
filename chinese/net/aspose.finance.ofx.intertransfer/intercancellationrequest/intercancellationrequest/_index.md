@@ -1,7 +1,7 @@
 ---
-title: InterCancellationRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest 类的新实例。
+title: "InterCancellationRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/intercancellationrequest/intercancellationrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/intercancellationrequest/intercanc
 public InterCancellationRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterCancellationRequest](../../intercancellationrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest)

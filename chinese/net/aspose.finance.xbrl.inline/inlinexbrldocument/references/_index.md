@@ -1,7 +1,7 @@
 ---
 title: "引用"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取内联 XBRL 文档中的 InlineReferencesaspose.finance.xbrl.inline/inlinereferences。"
+description: "获取内联 XBRL 文档中的 InlineReferences aspose.finance.xbrl.inline/inlinereferences。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/references/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/references/
 public InlineReferences References { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineReferences](../../inlinereferences)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

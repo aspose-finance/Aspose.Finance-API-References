@@ -18,7 +18,7 @@ public class Tax1098TransactionRequest : AbstractTransactionRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [Tax1098TransactionRequest](tax1098transactionrequest)() | 初始化一个新的 [`Tax1098TransactionRequest`](../tax1098transactionrequest) 类实例。 |
+| [Tax1098TransactionRequest](tax1098transactionrequest)() | 初始化一个新的 [`Tax1098TransactionRequest`](../tax1098transactionrequest) 类的实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class Tax1098TransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)

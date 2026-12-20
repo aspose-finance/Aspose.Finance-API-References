@@ -1,20 +1,20 @@
 ---
 title: "Id"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置元素的标识符。请参阅 HTML 4.01 中的 id 属性定义。"
+description: "获取或设置 元素的 identifier。参见 HTML 4.01 中 id 属性的定义。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.dom.html/htmlelement/id/
 ---
 ## HTMLElement.Id property
 
-获取或设置元素的标识符。请参阅 HTML 4.01 中的 id 属性定义。
+获取或设置元素的标识符。参见 HTML 4.01 中的 id 属性定义。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [HTMLElement](../../htmlelement)
 * namespace [Aspose.Finance.Xbrl.Dom.Html](../../htmlelement)

@@ -1,7 +1,7 @@
 ---
-title: AccessToken
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用于身份验证的带外安排令牌。
+title: "AccessToken"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于身份验证的带外安排令牌。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/accesstoken/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/accesstoken/
 public string AccessToken { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

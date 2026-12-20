@@ -1,14 +1,14 @@
 ---
 title: "PresentmentDeliveryRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账单方交付请求消息集第 1 版类。"
+description: "账单方交付请求消息集第1版类。"
 type: docs
 weight: 4310
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/
 ---
 ## PresentmentDeliveryRequestMessageSetV1 class
 
-账单方交付请求消息集第 1 版类。
+账单方交付请求消息集第1版类。
 
 ```csharp
 public class PresentmentDeliveryRequestMessageSetV1 : AbstractRequestMessageSet
@@ -33,7 +33,7 @@ public class PresentmentDeliveryRequestMessageSetV1 : AbstractRequestMessageSet
 | [PresentmentMailTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailtransactionrequests) { get; set; } | 获取或设置 [`PresentmentMailTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest) 的集合。 |
 | [PresentmentNotifyTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentnotifytransactionrequests) { get; set; } | 获取或设置 [`PresentmentNotifyTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

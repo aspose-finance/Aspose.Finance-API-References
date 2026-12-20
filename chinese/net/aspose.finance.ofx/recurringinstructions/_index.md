@@ -27,7 +27,7 @@ public class RecurringInstructions
 | [Frequency](../../aspose.finance.ofx/recurringinstructions/frequency) { get; set; } | 获取或设置频率。 |
 | [InstructionsNumber](../../aspose.finance.ofx/recurringinstructions/instructionsnumber) { get; set; } | 获取或设置指令的数量。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

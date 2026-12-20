@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取集合中指定索引处的 SchemaRefaspose.finance.xbrl/schemaref 项。
+title: "Item"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取集合中指定索引处的 SchemaRefaspose.finance.xbrl/schemaref 项。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/schemarefcollection/item/
@@ -22,7 +22,7 @@ public SchemaRef this[int index] { get; }
 
 指定索引处的元素。
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../../schemaref)
 * class [SchemaRefCollection](../../schemarefcollection)

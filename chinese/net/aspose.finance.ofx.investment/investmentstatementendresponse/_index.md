@@ -28,7 +28,7 @@ public class InvestmentStatementEndResponse
 | [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentaccountfrom) { get; set; } | 获取或设置 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 的来源。 |
 | [InvestmentClosings](../../aspose.finance.ofx.investment/investmentstatementendresponse/investmentclosings) { get; set; } | 获取或设置 [`InvestmentClosing`](../investmentclosing) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

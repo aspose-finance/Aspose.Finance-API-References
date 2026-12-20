@@ -1,7 +1,7 @@
 ---
-title: SaleDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置出售描述。
+title: "出售描述"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置出售描述。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/saledescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/saledescription/
 public string SaleDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedDescription_V100](../../proceeddescription_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)

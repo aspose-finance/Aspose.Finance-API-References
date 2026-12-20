@@ -1,7 +1,7 @@
 ---
-title: TransferAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置转账金额
+title: "转账金额"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置转账金额"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/transferinfo/transferamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/transferinfo/transferamount/
 public string TransferAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferInfo](../../transferinfo)
 * namespace [Aspose.Finance.Ofx](../../transferinfo)

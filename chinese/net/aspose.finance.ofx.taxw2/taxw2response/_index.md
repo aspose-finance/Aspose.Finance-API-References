@@ -18,16 +18,16 @@ public class TaxW2Response
 
 | 名称 | 描述 |
 | --- | --- |
-| [TaxW2Response](taxw2response)() | 初始化 [`TaxW2Response`](../taxw2response) 类的新实例。 |
+| [TaxW2Response](taxw2response)() | 初始化一个新的 [`TaxW2Response`](../taxw2response) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [SSN](../../aspose.finance.ofx.taxw2/taxw2response/ssn) { get; set; } | 获取或设置员工的社会安全号码。 |
+| [SSN](../../aspose.finance.ofx.taxw2/taxw2response/ssn) { get; set; } | 获取或设置雇员的社会保障号码。 |
 | [TAXW2s](../../aspose.finance.ofx.taxw2/taxw2response/taxw2s) { get; set; } | 获取或设置 [`TaxW2_V100`](../taxw2_v100) 或 [`TaxW2_V200`](../taxw2_v200) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)

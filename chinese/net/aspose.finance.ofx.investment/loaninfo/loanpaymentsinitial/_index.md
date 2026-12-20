@@ -1,7 +1,7 @@
 ---
-title: LoanPaymentsInitial
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置初始贷款付款次数。
+title: "初始贷款付款"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置初始贷款付款次数。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial/
 public string LoanPaymentsInitial { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

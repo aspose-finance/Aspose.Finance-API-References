@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinereferences/id/
 ---
 ## InlineReferences.Id property
 
-获取或设置 [`InlineReferences`](../../inlinereferences) 的 id。
+获取或设置[`InlineReferences`](../../inlinereferences)的 id。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineReferences](../../inlinereferences)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)

@@ -20,10 +20,10 @@ public enum StockEnum
 | --- | --- | --- |
 | COMMON | `0` | Common |
 | PREFERRED | `1` | Preferred |
-| CONVERTIBLE | `2` | Convertible |
+| CONVERTIBLE | `2` | 可转换 |
 | OTHER | `3` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

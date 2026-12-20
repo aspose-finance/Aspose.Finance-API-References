@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementEndRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendrequest 类的新实例。
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementendrequest/investmentstatementendrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementendrequest/investm
 public InvestmentStatementEndRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementEndRequest](../../investmentstatementendrequest)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendrequest)

@@ -1,14 +1,14 @@
 ---
 title: "PositionOther"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资持仓其他类."
+description: "投资持仓其他类。"
 type: docs
 weight: 3410
 url: /zh/net/aspose.finance.ofx.investment/positionother/
 ---
 ## PositionOther class
 
-投资持仓其他类.
+投资持仓其他类。
 
 ```csharp
 public class PositionOther : AbstractPositionBase
@@ -26,7 +26,7 @@ public class PositionOther : AbstractPositionBase
 | --- | --- |
 | [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | 获取或设置 [`InvestmentPosition`](../abstractpositionbase/investmentposition)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPositionBase](../abstractpositionbase)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

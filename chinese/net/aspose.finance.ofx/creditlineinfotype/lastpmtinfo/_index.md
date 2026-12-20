@@ -1,7 +1,7 @@
 ---
-title: LastPmtInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype。
+title: "LastPmtInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/creditlineinfotype/lastpmtinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditlineinfotype/lastpmtinfo/
 public LastPmtInfoType LastPmtInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LastPmtInfoType](../../lastpmtinfotype)
 * class [CreditLineInfoType](../../creditlineinfotype)

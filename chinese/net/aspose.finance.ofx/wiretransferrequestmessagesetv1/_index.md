@@ -1,14 +1,14 @@
 ---
 title: "WireTransferRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "电汇请求消息集 版本 1 类。"
+description: "电汇请求消息集版本 1 类。"
 type: docs
 weight: 6470
 url: /zh/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/
 ---
 ## WireTransferRequestMessageSetV1 class
 
-电汇请求消息集 版本 1 类。
+电汇请求消息集版本 1 类。
 
 ```csharp
 public class WireTransferRequestMessageSetV1 : AbstractRequestMessageSet
@@ -27,7 +27,7 @@ public class WireTransferRequestMessageSetV1 : AbstractRequestMessageSet
 | [WireSyncRequests](../../aspose.finance.ofx/wiretransferrequestmessagesetv1/wiresyncrequests) { get; set; } | 获取或设置 [`WireSyncRequest`](../../aspose.finance.ofx.wiretransfer/wiresyncrequest) 的集合。 |
 | [WireTransactionRequests](../../aspose.finance.ofx/wiretransferrequestmessagesetv1/wiretransactionrequests) { get; set; } | 获取或设置 [`WireTransactionRequest`](../../aspose.finance.ofx.wiretransfer/wiretransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

@@ -27,7 +27,7 @@ public class BuyDebt : AbstractInvestmentBuyTransaction
 | [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | 获取或设置累计利息。 |
 | [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 获取或设置 [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

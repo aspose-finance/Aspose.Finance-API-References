@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentnameaddress/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentNameAddress](../../presentmentnameaddress)
 * namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)

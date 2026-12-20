@@ -1,7 +1,7 @@
 ---
-title: CheckSupport
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置支票图像信息。
+title: "CheckSupport"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置支票图像信息。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/imagedata/checksupport/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/imagedata/checksupport/
 public CheckSupportEnum CheckSupport { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CheckSupportEnum](../../checksupportenum)
 * class [ImageData](../../imagedata)

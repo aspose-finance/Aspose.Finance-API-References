@@ -1,14 +1,14 @@
 ---
 title: "PositionMutualFund"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资持仓债券类."
+description: "投资持仓债务类。"
 type: docs
 weight: 3390
 url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/
 ---
 ## PositionMutualFund class
 
-投资持仓债券类.
+投资持仓债务类。
 
 ```csharp
 public class PositionMutualFund : AbstractPositionBase
@@ -28,9 +28,9 @@ public class PositionMutualFund : AbstractPositionBase
 | [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain) { get; set; } | 获取或设置是否再投资资本收益。 |
 | [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend) { get; set; } | 获取或设置是否再投资股息。 |
 | [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet) { get; set; } | 获取或设置 FI 的街道名称中的单位。 |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | 获取或直接设置用户名称中的单位。 |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | 获取或设置直接在用户名称中的单位。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPositionBase](../abstractpositionbase)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

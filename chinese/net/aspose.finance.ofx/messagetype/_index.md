@@ -18,7 +18,7 @@ public class MessageType : AbstractStringType
 
 | 名称 | 描述 |
 | --- | --- |
-| [MessageType](messagetype)() | 初始化 [`MessageType`](../messagetype) 类的新实例。 |
+| [MessageType](messagetype)() | 初始化一个新的 [`MessageType`](../messagetype) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class MessageType : AbstractStringType
 | --- | --- |
 | [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | 获取或设置字符串值。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractStringType](../abstractstringtype)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

@@ -1,20 +1,20 @@
 ---
 title: "Id"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置事实的 id。"
+description: "获取或设置 fact 的 id。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/fact/id/
 ---
 ## Fact.Id property
 
-获取或设置事实的 id。
+获取或设置 fact 的 id。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Fact](../../fact)
 * namespace [Aspose.Finance.Xbrl](../../fact)

@@ -1,7 +1,7 @@
 ---
-title: RecipientAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecipientAddressaspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress。
+title: "RecipientAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecipientAddressaspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress/
 public RecipientAddress RecipientAddress { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * class [Tax1099OID_V100](../../tax1099oid_v100)

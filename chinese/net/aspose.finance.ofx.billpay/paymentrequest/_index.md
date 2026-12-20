@@ -26,7 +26,7 @@ public class PaymentRequest : AbstractPaymentRequest
 | --- | --- |
 | [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | 获取或设置 [`PaymentInfo`](./paymentinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentRequest](../abstractpaymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

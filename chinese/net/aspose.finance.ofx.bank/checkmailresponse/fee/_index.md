@@ -1,20 +1,20 @@
 ---
-title: "Fee"
+title: "费用"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置因非充足资金（NSF）收取的费用。"
+description: "获取或设置因 NSF 收取的费用。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.bank/checkmailresponse/fee/
 ---
 ## CheckMailResponse.Fee property
 
-获取或设置因非充足资金（NSF）收取的费用。
+获取或设置因 NSF 收取的费用。
 
 ```csharp
 public string Fee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CheckMailResponse](../../checkmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)

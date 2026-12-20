@@ -1,7 +1,7 @@
 ---
-title: SaveLinkbasesToDesticationFolder
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否将本地 linkbase 文件复制到保存文件夹。
+title: "SaveLinkbasesToDesticationFolder"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否将本地 linkbase 文件复制到保存文件夹。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/
 public bool SaveLinkbasesToDesticationFolder { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../saveoptions)
 * namespace [Aspose.Finance.Xbrl](../../saveoptions)

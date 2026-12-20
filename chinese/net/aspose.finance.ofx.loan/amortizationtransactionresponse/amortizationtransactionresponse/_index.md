@@ -1,7 +1,7 @@
 ---
-title: AmortizationTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse 类的新实例。
+title: "AmortizationTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizationtransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizatio
 public AmortizationTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransactionResponse](../../amortizationtransactionresponse)
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse)

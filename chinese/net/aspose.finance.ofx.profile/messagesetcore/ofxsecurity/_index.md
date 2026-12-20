@@ -1,7 +1,7 @@
 ---
-title: OfxSecurity
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此消息集所需的安全级别。
+title: "OfxSecurity"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此消息集所需的安全级别。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/ofxsecurity/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetcore/ofxsecurity/
 public SecurityEnum OfxSecurity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SecurityEnum](../../securityenum)
 * class [MessageSetCore](../../messagesetcore)

@@ -19,7 +19,7 @@ public virtual string Substring(int offset, int count)
 | 偏移量 | Int32 | 偏移量。 |
 | 计数 | Int32 | 计数。 |
 
-### 另请参阅
+### 另请参见
 
 * class [CharacterData](../../characterdata)
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)

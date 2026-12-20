@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/context/period/
 public ContextPeriod Period { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextPeriod](../../contextperiod)
 * class [Context](../../context)

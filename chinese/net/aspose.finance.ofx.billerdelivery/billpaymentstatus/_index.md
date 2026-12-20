@@ -27,9 +27,9 @@ public class BillPaymentStatus
 | [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatuscode) { get; set; } | 获取或设置账单付款状态代码。 |
 | [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate) { get; set; } | 获取或设置状态生效的日期/时间。 |
 | [ServerID](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/serverid) { get; set; } | 获取或设置针对该账单的付款的服务器事务 ID。 |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/statusmodifiedby) { get; set; } | 获取或设置状态的修改者。服务器不需要存储此信息。 |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billpaymentstatus/statusmodifiedby) { get; set; } | 获取或设置被修改的状态。服务器不需要存储此信息。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

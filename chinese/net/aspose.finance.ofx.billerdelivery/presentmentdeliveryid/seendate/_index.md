@@ -1,7 +1,7 @@
 ---
-title: SeenDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单向请求方客户端提供的日期和时间。
+title: "SeenDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单向请求者的客户端提供的日期和时间。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/
 public string SeenDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDeliveryId](../../presentmentdeliveryid)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)

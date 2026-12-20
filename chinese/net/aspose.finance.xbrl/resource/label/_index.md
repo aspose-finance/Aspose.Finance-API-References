@@ -1,20 +1,20 @@
 ---
 title: "Label"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置资源的 label。"
+description: "获取或设置资源的标签。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/resource/label/
 ---
 ## Resource.Label property
 
-获取或设置资源的 label。
+获取或设置资源的标签。
 
 ```csharp
 public string Label { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Resource](../../resource)
 * namespace [Aspose.Finance.Xbrl](../../resource)

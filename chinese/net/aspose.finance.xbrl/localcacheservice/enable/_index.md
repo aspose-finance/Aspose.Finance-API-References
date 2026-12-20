@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/localcacheservice/enable/
 public static bool Enable { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalCacheService](../../localcacheservice)
 * namespace [Aspose.Finance.Xbrl](../../localcacheservice)

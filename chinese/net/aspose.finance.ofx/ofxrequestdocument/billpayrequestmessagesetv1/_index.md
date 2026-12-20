@@ -1,7 +1,7 @@
 ---
-title: BillPayRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillPayRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1。
+title: "BillPayRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillPayRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1/
 public BillPayRequestMessageSetV1 BillPayRequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

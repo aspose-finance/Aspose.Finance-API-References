@@ -18,7 +18,7 @@ public class AccountRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountRequest](accountrequest)() | 初始化 [`AccountRequest`](../accountrequest) 类的新实例。 |
+| [AccountRequest](accountrequest)() | 初始化一个新的 [`AccountRequest`](../accountrequest) 类实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class AccountRequest
 | [Service](../../aspose.finance.ofx.signup/accountrequest/service) { get; set; } | 获取或设置要添加/更改/删除的服务。 |
 | [ServiceAction](../../aspose.finance.ofx.signup/accountrequest/serviceaction) { get; set; } | 获取或设置 [`ServiceAdd`](../serviceadd) 或 [`ServiceChange`](../servicechange) 或 [`ServiceDelete`](../servicedelete)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

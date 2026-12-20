@@ -1,7 +1,7 @@
 ---
-title: PositionStock
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PositionStockaspose.finance.ofx.investment/positionstock 类的新实例。
+title: "PositionStock"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PositionStockaspose.finance.ofx.investment/positionstock 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/positionstock/positionstock/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positionstock/positionstock/
 public PositionStock()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionStock](../../positionstock)
 * namespace [Aspose.Finance.Ofx.Investment](../../positionstock)

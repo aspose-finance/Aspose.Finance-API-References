@@ -1,7 +1,7 @@
 ---
-title: Status
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Statusaspose.finance.ofx/status 类的新实例。
+title: "Status"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Statusaspose.finance.ofx/status 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/status/status/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/status/status/
 public Status()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Status](../../status)
 * namespace [Aspose.Finance.Ofx](../../status)

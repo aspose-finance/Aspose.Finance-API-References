@@ -1,7 +1,7 @@
 ---
-title: EscrowPmi
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在托管中预留的 PMI 金额。
+title: "EscrowPmi"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在托管中预留的 PMI 金额。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/escrowamount/escrowpmi/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/escrowamount/escrowpmi/
 public string EscrowPmi { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowAmount](../../escrowamount)
 * namespace [Aspose.Finance.Ofx](../../escrowamount)

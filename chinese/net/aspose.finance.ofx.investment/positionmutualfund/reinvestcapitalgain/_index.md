@@ -1,7 +1,7 @@
 ---
-title: ReinvestCapitalGain
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否再投资资本收益。
+title: "ReinvestCapitalGain"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否再投资资本收益。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgai
 public bool ReinvestCapitalGain { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionMutualFund](../../positionmutualfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)

@@ -24,10 +24,10 @@ public class PresentmentDetailRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype) { get; set; } | 获取或设置账单详细表的类型。 |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype) { get; set; } | 获取或设置账单详情表的类型。 |
 | [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid) { get; set; } | 获取或设置对账单标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

@@ -18,7 +18,7 @@ public class ProfileTransactionResponse : AbstractTransactionResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [ProfileTransactionResponse](profiletransactionresponse)() | 初始化一个新的 [`ProfileTransactionResponse`](../profiletransactionresponse) 类实例。 |
+| [ProfileTransactionResponse](profiletransactionresponse)() | 初始化 [`ProfileTransactionResponse`](../profiletransactionresponse) 类的新实例。 |
 
 ## 属性
 
@@ -28,9 +28,9 @@ public class ProfileTransactionResponse : AbstractTransactionResponse
 | [OfxExtension](../../aspose.finance.ofx.profile/profiletransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [ProfileResponse](../../aspose.finance.ofx.profile/profiletransactionresponse/profileresponse) { get; set; } | 获取或设置 [`ProfileResponse`](./profileresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

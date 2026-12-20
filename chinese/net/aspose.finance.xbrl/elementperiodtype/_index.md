@@ -22,7 +22,7 @@ public enum ElementPeriodType
 | Instant | `1` | 瞬时期间类型。 |
 | Duration | `2` | 持续期间类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

@@ -18,7 +18,7 @@ public class BillStatus
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillStatus](billstatus)() | 初始化一个新的 [`BillStatus`](../billstatus) 类实例。 |
+| [BillStatus](billstatus)() | 初始化 [`BillStatus`](../billstatus) 类的新实例。 |
 
 ## 属性
 
@@ -26,9 +26,9 @@ public class BillStatus
 | --- | --- |
 | [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode) { get; set; } | 获取或设置账单状态代码。 |
 | [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate) { get; set; } | 获取或设置状态生效的日期/时间。 |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby) { get; set; } | 获取或设置状态的修改者。服务器不需要存储此信息。 |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby) { get; set; } | 获取或设置被修改的状态。服务器不需要存储此信息。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

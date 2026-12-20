@@ -1,7 +1,7 @@
 ---
-title: BuyMutualFund
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BuyMutualFundaspose.finance.ofx.investment/buymutualfund 类的新实例。
+title: "BuyMutualFund"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BuyMutualFundaspose.finance.ofx.investment/buymutualfund 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/buymutualfund/buymutualfund/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/buymutualfund/buymutualfund/
 public BuyMutualFund()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BuyMutualFund](../../buymutualfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../buymutualfund)

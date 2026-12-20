@@ -1,7 +1,7 @@
 ---
-title: LoanResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/loanresponsemessagesetv1。
+title: "LoanResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/loanresponsemessagesetv1。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/ofxresponsedocument/loanresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxresponsedocument/loanresponsemessagesetv1/
 public LoanResponseMessageSetV1 LoanResponseMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
 * class [OfxResponseDocument](../../ofxresponsedocument)

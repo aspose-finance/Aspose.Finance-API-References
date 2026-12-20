@@ -1,20 +1,20 @@
 ---
-title: AdjustmentNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置与付款关联的调整编号。
+title: "AdjustmentNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置与付款关联的调整编号"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/adjustment/adjustmentnumber/
 ---
 ## Adjustment.AdjustmentNumber property
 
-获取或设置与付款关联的调整编号。
+获取或设置与付款关联的调整编号
 
 ```csharp
 public string AdjustmentNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Adjustment](../../adjustment)
 * namespace [Aspose.Finance.Ofx](../../adjustment)

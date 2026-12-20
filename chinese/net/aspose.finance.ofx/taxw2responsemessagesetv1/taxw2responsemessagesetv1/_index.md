@@ -1,7 +1,7 @@
 ---
-title: TaxW2ResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 TaxW2ResponseMessageSetV1aspose.finance.ofx/taxw2responsemessagesetv1 类的新实例。
+title: "TaxW2ResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 TaxW2ResponseMessageSetV1aspose.finance.ofx/taxw2responsemessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2responsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2responsemessagese
 public TaxW2ResponseMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2ResponseMessageSetV1](../../taxw2responsemessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1)

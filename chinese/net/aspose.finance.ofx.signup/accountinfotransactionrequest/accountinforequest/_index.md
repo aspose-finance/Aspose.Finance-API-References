@@ -1,7 +1,7 @@
 ---
-title: AccountInfoRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountInfoRequestaspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest。
+title: "AccountInfoRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountInfoRequestaspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinfo
 public AccountInfoRequest AccountInfoRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfoRequest](../../../aspose.finance.ofx/accountinforequest)
 * class [AccountInfoTransactionRequest](../../accountinfotransactionrequest)

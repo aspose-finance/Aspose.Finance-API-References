@@ -1,20 +1,20 @@
 ---
-title: SecurityListResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 SecurityListResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/securitylistresponsemessagesetv1.
+title: "SecurityListResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 SecurityListResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/securitylistresponsemessagesetv1。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx/ofxresponsedocument/securitylistresponsemessagesetv1/
 ---
 ## OfxResponseDocument.SecurityListResponseMessageSetV1 property
 
-获取或设置 `SecurityListResponseMessageSetV1`.
+获取或设置 `SecurityListResponseMessageSetV1`。
 
 ```csharp
 public SecurityListResponseMessageSetV1 SecurityListResponseMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
 * class [OfxResponseDocument](../../ofxresponsedocument)

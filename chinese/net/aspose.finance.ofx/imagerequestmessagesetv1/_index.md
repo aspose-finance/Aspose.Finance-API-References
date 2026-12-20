@@ -1,14 +1,14 @@
 ---
 title: "ImageRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Image request messages set version 1 类。"
+description: "图像请求消息集版本 1 类。"
 type: docs
 weight: 2330
 url: /zh/net/aspose.finance.ofx/imagerequestmessagesetv1/
 ---
 ## ImageRequestMessageSetV1 class
 
-Image request messages set version 1 类。
+图像请求消息集版本 1 类。
 
 ```csharp
 public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
@@ -26,7 +26,7 @@ public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 | --- | --- |
 | [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests) { get; set; } | 获取或设置 [`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

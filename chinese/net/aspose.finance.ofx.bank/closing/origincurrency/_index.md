@@ -1,20 +1,20 @@
 ---
-title: OriginCurrency
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Origin Currencyaspose.finance.ofx.bank/closing/currency.
+title: "OriginCurrency"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Origin Currencyaspose.finance.ofx.bank/closing/currency。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.bank/closing/origincurrency/
 ---
 ## Closing.OriginCurrency property
 
-获取或设置 Origin [`Currency`](../currency)。
+获取或设置原始 [`Currency`](../currency)。
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Currency](../../../aspose.finance.ofx/currency)
 * class [Closing](../../closing)

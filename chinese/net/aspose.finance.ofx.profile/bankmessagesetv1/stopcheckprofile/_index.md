@@ -1,7 +1,7 @@
 ---
-title: StopCheckProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StopCheckProfileaspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile。
+title: "StopCheckProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StopCheckProfileaspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile/
 public StopCheckProfile StopCheckProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckProfile](../../stopcheckprofile)
 * class [BankMessageSetV1](../../bankmessagesetv1)

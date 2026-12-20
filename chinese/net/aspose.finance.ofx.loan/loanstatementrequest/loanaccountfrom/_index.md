@@ -1,7 +1,7 @@
 ---
-title: LoanAccountFrom
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanAccountaspose.finance.ofx/loanaccount 的来源。
+title: "LoanAccountFrom"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanAccountaspose.finance.ofx/loanaccount 的来源。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/
 public LoanAccount LoanAccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanAccount](../../../aspose.finance.ofx/loanaccount)
 * class [LoanStatementRequest](../../loanstatementrequest)

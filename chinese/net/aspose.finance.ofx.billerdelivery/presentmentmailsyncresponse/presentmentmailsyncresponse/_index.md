@@ -1,7 +1,7 @@
 ---
-title: PresentmentMailSyncResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse 类的新实例。
+title: "PresentmentMailSyncResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailsyncresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/prese
 public PresentmentMailSyncResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentMailSyncResponse](../../presentmentmailsyncresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncresponse)

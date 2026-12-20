@@ -1,20 +1,20 @@
 ---
-title: ProfitSharing
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置利润分享贡献。
+title: "ProfitSharing"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置利润分享捐款。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.investment/contributions/profitsharing/
 ---
 ## Contributions.ProfitSharing property
 
-获取或设置利润分享贡献。
+获取或设置利润分享捐款。
 
 ```csharp
 public string ProfitSharing { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

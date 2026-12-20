@@ -1,7 +1,7 @@
 ---
-title: MaturityDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置债务到期日。
+title: "MaturityDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置债务到期日。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/maturitydate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/maturitydate/
 public string MaturityDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DebtInfo](../../debtinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)

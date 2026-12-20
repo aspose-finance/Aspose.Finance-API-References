@@ -1,7 +1,7 @@
 ---
-title: InterTransferRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InterTransferRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1。
+title: "InterTransferRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InterTransferRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagese
 public InterTransferRequestMessageSetV1 InterTransferRequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

@@ -1,7 +1,7 @@
 ---
-title: DepositsAndCredits
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置包括利息在内的存款和贷记总额.
+title: "DepositsAndCredits"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置包括利息在内的存款和贷记总额。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.bank/closing/depositsandcredits/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/closing/depositsandcredits/
 public string DepositsAndCredits { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

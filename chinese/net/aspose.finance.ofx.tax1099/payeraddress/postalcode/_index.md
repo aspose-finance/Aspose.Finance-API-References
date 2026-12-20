@@ -1,20 +1,20 @@
 ---
-title: 邮政编码
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款人邮政编码。
+title: "邮政编码"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款人的邮政编码。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.tax1099/payeraddress/postalcode/
 ---
 ## PayerAddress.PostalCode property
 
-获取或设置付款人邮政编码。
+获取或设置付款人的邮政编码。
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayerAddress](../../payeraddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)

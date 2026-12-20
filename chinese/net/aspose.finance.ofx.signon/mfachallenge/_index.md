@@ -24,10 +24,10 @@ public class MFAChallenge
 
 | 名称 | 描述 |
 | --- | --- |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallenge/mfaphraseid) { get; set; } | 获取或设置挑战问题的标识符。它应对该挑战问题唯一，但对用户或会话不必唯一。 |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallenge/mfaphraseid) { get; set; } | 获取或设置挑战问题的标识符。它应对该挑战问题唯一，但对用户或会话不唯一。 |
 | [MFAPhraseLabel](../../aspose.finance.ofx.signon/mfachallenge/mfaphraselabel) { get; set; } | 获取或设置文本挑战问题。此问题应尽可能适合向用户显示。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

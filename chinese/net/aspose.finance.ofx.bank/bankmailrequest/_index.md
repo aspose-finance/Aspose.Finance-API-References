@@ -27,7 +27,7 @@ public class BankMailRequest
 | [AccountFrom](../../aspose.finance.ofx.bank/bankmailrequest/accountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 的来源。 |
 | [Mail](../../aspose.finance.ofx.bank/bankmailrequest/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

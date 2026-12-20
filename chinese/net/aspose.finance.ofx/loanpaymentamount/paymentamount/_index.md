@@ -1,7 +1,7 @@
 ---
-title: PaymentAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下一个贷款付款金额。
+title: "PaymentAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下一个贷款付款金额。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/loanpaymentamount/paymentamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanpaymentamount/paymentamount/
 public string PaymentAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanPaymentAmount](../../loanpaymentamount)
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)

@@ -1,7 +1,7 @@
 ---
-title: 呈现组账户信息交易响应
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse 的集合。
+title: "PresentmentGroupAccountInfoTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses/
@@ -15,7 +15,7 @@ public List<PresentmentGroupAccountInfoTransactionResponse>
     PresentmentGroupAccountInfoTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentGroupAccountInfoTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse)
 * class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)

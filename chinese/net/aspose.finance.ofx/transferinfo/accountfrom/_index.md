@@ -1,20 +1,20 @@
 ---
-title: 账户来源
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 或 LoanAccountaspose.finance.ofx/loanaccount 的来源。
+title: "账户来源"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount、CreditCardAccountaspose.finance.ofx/creditcardaccount 或 LoanAccountaspose.finance.ofx/loanaccount 的 from。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/transferinfo/accountfrom/
 ---
 ## TransferInfo.AccountFrom property
 
-获取或设置 [`BankAccount`](../../bankaccount) 或 [`CreditCardAccount`](../../creditcardaccount) 或 [`LoanAccount`](../../loanaccount) 的来源。
+获取或设置 [`BankAccount`](../../bankaccount)、[`CreditCardAccount`](../../creditcardaccount) 或 [`LoanAccount`](../../loanaccount) 的 from。
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../abstractaccount)
 * class [TransferInfo](../../transferinfo)

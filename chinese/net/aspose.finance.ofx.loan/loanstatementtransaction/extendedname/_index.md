@@ -1,7 +1,7 @@
 ---
-title: ExtendedName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收款人的扩展名称或交易描述。
+title: "ExtendedName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收款人的扩展名称或交易描述。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/extendedname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/extendedname/
 public string ExtendedName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementTransaction](../../loanstatementtransaction)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)

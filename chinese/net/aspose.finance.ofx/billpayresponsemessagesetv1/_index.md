@@ -1,14 +1,14 @@
 ---
 title: "BillPayResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Bill pay response messages set version 1 类。"
+description: "账单支付响应消息集版本 1 类。"
 type: docs
 weight: 1390
 url: /zh/net/aspose.finance.ofx/billpayresponsemessagesetv1/
 ---
 ## BillPayResponseMessageSetV1 class
 
-Bill pay response messages set version 1 类。
+账单支付响应消息集版本 1 类。
 
 ```csharp
 public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
@@ -18,7 +18,7 @@ public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | 初始化 [`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1) 类的新实例。 |
+| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | 初始化一个新的 [`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -34,7 +34,7 @@ public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
 | [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses) { get; set; } | 获取或设置 [`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse) 的集合。 |
 | [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses) { get; set; } | 获取或设置 [`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.validator/validationerror/message/
 public string Message { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ValidationError](../../validationerror)
 * namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)

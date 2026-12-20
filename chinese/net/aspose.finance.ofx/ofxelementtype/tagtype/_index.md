@@ -1,7 +1,7 @@
 ---
-title: 标签类型
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 任意已定义的 OFX 类型（日期、金额等）或用于定义字母或数字字段的标准格式。
+title: "TagType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 任意已定义的 OFX 类型（日期、金额等）或用于定义字母或数字字段的标准格式。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/ofxelementtype/tagtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxelementtype/tagtype/
 public string TagType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxElementType](../../ofxelementtype)
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)

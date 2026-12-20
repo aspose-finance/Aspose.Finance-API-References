@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractsyncresponse/token/
 public string Token { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncResponse](../../abstractsyncresponse)
 * namespace [Aspose.Finance.Ofx](../../abstractsyncresponse)

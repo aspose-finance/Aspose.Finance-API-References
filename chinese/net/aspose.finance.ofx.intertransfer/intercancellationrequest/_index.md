@@ -1,14 +1,14 @@
 ---
 title: "InterCancellationRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "跨行转账取消请求类。"
+description: "银行间转账取消请求类。"
 type: docs
 weight: 2400
 url: /zh/net/aspose.finance.ofx.intertransfer/intercancellationrequest/
 ---
 ## InterCancellationRequest class
 
-跨行转账取消请求类。
+银行间转账取消请求类。
 
 ```csharp
 public class InterCancellationRequest : AbstractInterRequest
@@ -26,7 +26,7 @@ public class InterCancellationRequest : AbstractInterRequest
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationrequest/serverid) { get; set; } | 获取或设置要取消的转账 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInterRequest](../abstractinterrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

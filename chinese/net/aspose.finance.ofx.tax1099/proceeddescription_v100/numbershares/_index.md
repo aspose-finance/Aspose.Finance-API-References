@@ -1,7 +1,7 @@
 ---
-title: NumberShares
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置股份数量。
+title: "NumberShares"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置股份数量。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/numbershares/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/numbershares/
 public string NumberShares { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedDescription_V100](../../proceeddescription_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)

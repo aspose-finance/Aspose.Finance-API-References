@@ -1,7 +1,7 @@
 ---
-title: ExplicitMemberConcept
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果它是显式维度成员，则获取成员概念。
+title: "ExplicitMemberConcept"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果它是显式维度成员，则获取成员概念。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/dimensionmember/explicitmemberconcept/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/dimensionmember/explicitmemberconcept/
 public Concept ExplicitMemberConcept { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [DimensionMember](../../dimensionmember)

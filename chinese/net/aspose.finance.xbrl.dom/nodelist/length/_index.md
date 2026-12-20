@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/nodelist/length/
 public int Length { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [NodeList](../../nodelist)
 * namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)

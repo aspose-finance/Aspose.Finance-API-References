@@ -1,7 +1,7 @@
 ---
-title: LoanId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易是由于贷款或贷款偿还以及具体是哪笔贷款。仅适用于 401k 账户。
+title: "贷款编号"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易是由于贷款或贷款偿还以及具体是哪笔贷款。仅适用于 401k 账户。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.investment/investmentsell/loanid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentsell/loanid/
 public string LoanId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentSell](../../investmentsell)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)

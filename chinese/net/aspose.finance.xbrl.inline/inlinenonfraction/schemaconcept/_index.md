@@ -1,7 +1,7 @@
 ---
-title: SchemaConcept
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的概念。
+title: "SchemaConcept"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的概念。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept/
 public Concept SchemaConcept { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../../aspose.finance.xbrl/concept)
 * class [InlineNonfraction](../../inlinenonfraction)

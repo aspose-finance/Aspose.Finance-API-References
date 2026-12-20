@@ -28,9 +28,9 @@ public class PresentmentDetailTransactionResponse : AbstractTransactionResponse
 | [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [PresentmentDetailResponse](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse) { get; set; } | 获取或设置 [`PresentmentDetailResponse`](./presentmentdetailresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)

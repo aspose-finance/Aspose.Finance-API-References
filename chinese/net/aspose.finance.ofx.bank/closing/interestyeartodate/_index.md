@@ -1,7 +1,7 @@
 ---
-title: 截至今年的利息
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户截至目前已支付的利息。
+title: "InterestYearToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户截至目前已支付的利息。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.bank/closing/interestyeartodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/closing/interestyeartodate/
 public string InterestYearToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

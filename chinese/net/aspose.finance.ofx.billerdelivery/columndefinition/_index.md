@@ -27,7 +27,7 @@ public class ColumnDefinition
 | [ColumnName](../../aspose.finance.ofx.billerdelivery/columndefinition/columnname) { get; set; } | 获取或设置列名。 |
 | [ColumnType](../../aspose.finance.ofx.billerdelivery/columndefinition/columntype) { get; set; } | 获取或设置列类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

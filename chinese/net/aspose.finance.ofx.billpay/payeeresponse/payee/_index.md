@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/payee/
 public Payee Payee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../../aspose.finance.ofx/payee)
 * class [PayeeResponse](../../payeeresponse)

@@ -1,7 +1,7 @@
 ---
-title: MedicareWages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置医疗保险工资和小费。
+title: "MedicareWages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置医疗保险工资和小费。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/medicarewages/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/medicarewages/
 public string MedicareWages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2_V100](../../taxw2_v100)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100)

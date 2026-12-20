@@ -1,21 +1,21 @@
 ---
-title: InvestmentStatementTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest 的集合。
+title: "InvestmentStatementTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest 的集合."
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementTransactionRequests property
 
-获取或设置 [`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest) 的集合。
+获取或设置 [`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest) 的集合.
 
 ```csharp
 public List<InvestmentStatementTransactionRequest> 
     InvestmentStatementTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest)
 * class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)

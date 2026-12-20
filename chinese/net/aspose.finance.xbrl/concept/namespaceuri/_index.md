@@ -1,7 +1,7 @@
 ---
-title: NamespaceUri
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取概念的命名空间 URI。
+title: "命名空间URI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取概念的命名空间 URI。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl/concept/namespaceuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/concept/namespaceuri/
 public string NamespaceUri { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

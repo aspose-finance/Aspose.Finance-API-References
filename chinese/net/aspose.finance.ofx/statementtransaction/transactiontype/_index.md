@@ -1,7 +1,7 @@
 ---
-title: TransactionType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易类型。
+title: "TransactionType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易类型。"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.ofx/statementtransaction/transactiontype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/transactiontype/
 public TransactionEnum TransactionType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [TransactionEnum](../../transactionenum)
 * class [StatementTransaction](../../statementtransaction)

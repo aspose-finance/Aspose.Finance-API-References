@@ -1,7 +1,7 @@
 ---
-title: ContributionPcts
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ContributionPctaspose.finance.ofx.investment/contributionpct 的集合。
+title: "ContributionPcts"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ContributionPctaspose.finance.ofx.investment/contributionpct 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/contributionsecurity/contributionpcts/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/contributionsecurity/contributionpcts
 public List<ContributionPct> ContributionPcts { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContributionPct](../../contributionpct)
 * class [ContributionSecurity](../../contributionsecurity)

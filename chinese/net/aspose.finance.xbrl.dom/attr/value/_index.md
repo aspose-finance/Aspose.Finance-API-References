@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/attr/value/
 public string Value { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)

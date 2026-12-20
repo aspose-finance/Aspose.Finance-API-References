@@ -18,18 +18,18 @@ public class PayeeRequest : AbstractPayeeRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PayeeRequest](payeerequest)() | 初始化 [`PayeeRequest`](../payeerequest) 类的新实例。 |
+| [PayeeRequest](payeerequest)() | 初始化一个新的 [`PayeeRequest`](../payeerequest) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | 获取或设置目的地 [`BankAccount`](../../aspose.finance.ofx/bankaccount)，在使用转账付款的国家中指定。 |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | 获取或设置 目的地 [`BankAccount`](../../aspose.finance.ofx/bankaccount)，在使用转账付款的国家中指定。 |
 | [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee) { get; set; } | 获取或设置完整的 !:Common.Payee 信息。 |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | 获取或设置收款人的集合用户账户号码。 |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | 获取或设置集合用户与收款人的账户号码。 |
 | [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid) { get; set; } | 获取或设置服务器分配的收款人标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPayeeRequest](../abstractpayeerequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

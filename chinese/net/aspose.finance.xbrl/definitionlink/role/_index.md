@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/definitionlink/role/
 public string Role { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DefinitionLink](../../definitionlink)
 * namespace [Aspose.Finance.Xbrl](../../definitionlink)

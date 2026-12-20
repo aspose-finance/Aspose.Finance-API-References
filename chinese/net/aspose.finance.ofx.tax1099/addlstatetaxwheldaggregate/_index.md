@@ -1,14 +1,14 @@
 ---
 title: "AddlStateTaxWheldAggregate"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "可选的州预扣税类，用于处理一个或多个州的预扣税声明。"
+description: "可选的州预扣税类，处理一个或多个州的预扣税声明。"
 type: docs
 weight: 5910
 url: /zh/net/aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/
 ---
 ## AddlStateTaxWheldAggregate class
 
-可选的州预扣税类，用于处理一个或多个州的预扣税声明。
+可选的州预扣税类，处理一个或多个州的预扣税声明。
 
 ```csharp
 public class AddlStateTaxWheldAggregate
@@ -28,7 +28,7 @@ public class AddlStateTaxWheldAggregate
 | [StateIdNumber](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/stateidnumber) { get; set; } | 获取或设置付款人的州身份证号码。 |
 | [StateTaxWithheld](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statetaxwithheld) { get; set; } | 获取或设置已预扣的州所得税。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

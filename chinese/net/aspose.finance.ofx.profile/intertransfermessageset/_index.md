@@ -18,7 +18,7 @@ public class InterTransferMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [InterTransferMessageSet](intertransfermessageset)() | 初始化 [`InterTransferMessageSet`](../intertransfermessageset) 类的新实例。 |
+| [InterTransferMessageSet](intertransfermessageset)() | 初始化一个新的 [`InterTransferMessageSet`](../intertransfermessageset) 类的实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class InterTransferMessageSet : AbstractMessageSet
 | --- | --- |
 | [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | 获取或设置 [`InterTransferMessageSetV1`](./intertransfermessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -22,7 +22,7 @@ public enum DurationEnum
 | GOODTILCANCEL | `1` | 有效至取消 |
 | IMMEDIATE | `2` | 立即 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

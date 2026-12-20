@@ -1,7 +1,7 @@
 ---
-title: InvestmentOpenOrderList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentOpenOrderListaspose.finance.ofx.investment/investmentopenorderlist 类的新实例。
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentOpenOrderListaspose.finance.ofx.investment/investmentopenorderlist 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentopenorderlist/investmentopenorderlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentopenorderlist/investmentope
 public InvestmentOpenOrderList()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentOpenOrderList](../../investmentopenorderlist)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentopenorderlist)

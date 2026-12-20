@@ -25,14 +25,14 @@ public class EscrowBalance
 | 名称 | 描述 |
 | --- | --- |
 | [BalanceAmount](../../aspose.finance.ofx.loan/escrowbalance/balanceamount) { get; set; } | 获取或设置托管中的总金额。 |
-| [DateAsOf](../../aspose.finance.ofx.loan/escrowbalance/dateasof) { get; set; } | 获取或设置托管余额的日期 |
-| [EscrowFeesBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowfeesbalance) { get; set; } | 获取或设置托管中的费用余额。 |
-| [EscrowInsuranceBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance) { get; set; } | 获取或设置托管中的保险余额。 |
-| [EscrowOtherBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowotherbalance) { get; set; } | 获取或设置托管中的其他金额余额。 |
-| [EscrowPMIBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowpmibalance) { get; set; } | 获取或设置托管中的 PMI 余额。 |
-| [EscrowTaxBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance) { get; set; } | 获取或设置托管中的税款余额。 |
+| [DateAsOf](../../aspose.finance.ofx.loan/escrowbalance/dateasof) { get; set; } | 获取或设置托管余额的日期。 |
+| [EscrowFeesBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowfeesbalance) { get; set; } | 获取或设置托管中费用的余额。 |
+| [EscrowInsuranceBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance) { get; set; } | 获取或设置托管中保险的余额。 |
+| [EscrowOtherBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowotherbalance) { get; set; } | 获取或设置托管中其他金额的余额。 |
+| [EscrowPMIBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowpmibalance) { get; set; } | 获取或设置托管中 PMI 的余额。 |
+| [EscrowTaxBalance](../../aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance) { get; set; } | 获取或设置托管中税款的余额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

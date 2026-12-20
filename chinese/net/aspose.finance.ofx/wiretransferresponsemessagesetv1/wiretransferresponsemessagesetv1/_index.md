@@ -1,7 +1,7 @@
 ---
-title: WireTransferResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 WireTransferResponseMessageSetV1aspose.finance.ofx/wiretransferresponsemessagesetv1 类的新实例。
+title: "WireTransferResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 WireTransferResponseMessageSetV1aspose.finance.ofx/wiretransferresponsemessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransferresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransferres
 public WireTransferResponseMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1)

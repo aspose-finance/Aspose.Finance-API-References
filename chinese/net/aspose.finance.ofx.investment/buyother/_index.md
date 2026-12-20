@@ -26,7 +26,7 @@ public class BuyOther : AbstractInvestmentBuyTransaction
 | --- | --- |
 | [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 获取或设置 [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

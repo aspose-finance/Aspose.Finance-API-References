@@ -1,7 +1,7 @@
 ---
-title: PositionType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置头寸类型。
+title: "PositionType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置头寸类型。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.investment/investmentposition/positiontype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/positiontype/
 public PositionTypeEnum PositionType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [PositionTypeEnum](../../positiontypeenum)
 * class [InvestmentPosition](../../investmentposition)

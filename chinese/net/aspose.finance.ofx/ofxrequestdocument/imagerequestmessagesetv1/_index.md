@@ -1,7 +1,7 @@
 ---
-title: ImageRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ImageRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1。
+title: "ImageRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ImageRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1/
 public ImageRequestMessageSetV1 ImageRequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageRequestMessageSetV1](../../imagerequestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

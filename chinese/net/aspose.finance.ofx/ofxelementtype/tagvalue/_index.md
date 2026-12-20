@@ -1,20 +1,20 @@
 ---
-title: 标签值
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置自定义元素数据值。
+title: "TagValue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置自定义元素的数据值。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/ofxelementtype/tagvalue/
 ---
 ## OfxElementType.TagValue property
 
-获取或设置自定义元素数据值。
+获取或设置自定义元素的数据值。
 
 ```csharp
 public string TagValue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxElementType](../../ofxelementtype)
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)

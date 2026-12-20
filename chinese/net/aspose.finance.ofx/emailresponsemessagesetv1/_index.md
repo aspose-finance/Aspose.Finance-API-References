@@ -1,14 +1,14 @@
 ---
 title: "EmailResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Email response messages set version 1 类。"
+description: "电子邮件响应消息集版本 1 类。"
 type: docs
 weight: 2230
 url: /zh/net/aspose.finance.ofx/emailresponsemessagesetv1/
 ---
 ## EmailResponseMessageSetV1 class
 
-Email response messages set version 1 类。
+电子邮件响应消息集版本 1 类。
 
 ```csharp
 public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
@@ -28,7 +28,7 @@ public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
 | [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses) { get; set; } | 获取或设置[`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse)的集合。 |
 | [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses) { get; set; } | 获取或设置[`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse)的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

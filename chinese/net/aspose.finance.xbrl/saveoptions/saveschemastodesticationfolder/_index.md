@@ -1,7 +1,7 @@
 ---
-title: SaveSchemasToDesticationFolder
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否将本地 schema 文件复制到保存文件夹。
+title: "SaveSchemasToDesticationFolder"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否将本地 schema 文件复制到保存文件夹。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/
 public bool SaveSchemasToDesticationFolder { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../saveoptions)
 * namespace [Aspose.Finance.Xbrl](../../saveoptions)

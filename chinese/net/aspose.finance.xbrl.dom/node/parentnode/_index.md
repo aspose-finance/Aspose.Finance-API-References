@@ -1,7 +1,7 @@
 ---
-title: ParentNode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取父节点。
+title: "ParentNode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取父节点。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.xbrl.dom/node/parentnode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/parentnode/
 public Node ParentNode { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

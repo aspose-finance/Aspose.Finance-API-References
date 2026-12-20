@@ -1,7 +1,7 @@
 ---
-title: CanLoan
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持贷款转账。
+title: "CanLoan"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持贷款转账。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/canloan/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/canloan/
 public bool CanLoan { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

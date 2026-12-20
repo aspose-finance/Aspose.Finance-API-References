@@ -1,7 +1,7 @@
 ---
-title: IntraTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest 的集合。
+title: "IntraTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests
 public List<IntraTransactionRequest> IntraTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraTransactionRequest](../../../aspose.finance.ofx.bank/intratransactionrequest)
 * class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)

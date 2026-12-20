@@ -1,7 +1,7 @@
 ---
-title: TransferProcessingStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 TransferProcessingStatusaspose.finance.ofx.bank/intraresponse/transferprocessingstatus.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 TransferProcessingStatusaspose.finance.ofx.bank/intraresponse/transferprocessingstatus。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.bank/intraresponse/transferprocessingstatus/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intraresponse/transferprocessingstatus/
 public TransferProcessingStatus TransferProcessingStatus { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus)
 * class [IntraResponse](../../intraresponse)

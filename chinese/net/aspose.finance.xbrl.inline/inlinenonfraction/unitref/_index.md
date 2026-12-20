@@ -1,7 +1,7 @@
 ---
-title: UnitRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的 Unitaspose.finance.xbrl/unit 引用。
+title: "UnitRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的 Unitaspose.finance.xbrl/unit 引用。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/unitref/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/unitref/
 public Unit UnitRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Unit](../../../aspose.finance.xbrl/unit)
 * class [InlineNonfraction](../../inlinenonfraction)

@@ -18,7 +18,7 @@ public class PresentmentCounts
 
 | 名称 | 描述 |
 | --- | --- |
-| [PresentmentCounts](presentmentcounts)() | 初始化一个新的 [`PresentmentCounts`](../presentmentcounts) 类实例。 |
+| [PresentmentCounts](presentmentcounts)() | 初始化 [`PresentmentCounts`](../presentmentcounts) 类的新实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class PresentmentCounts
 | [BillPaymentStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billpaymentstatuscounts) { get; set; } | 获取或设置 [`BillPaymentStatusCounts`](../billpaymentstatuscounts) 的集合。 |
 | [BillStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts) { get; set; } | 获取或设置 [`BillStatusCounts`](../billstatuscounts) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

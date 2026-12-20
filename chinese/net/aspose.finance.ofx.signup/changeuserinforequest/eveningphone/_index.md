@@ -1,7 +1,7 @@
 ---
-title: 晚上电话
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置晚上电话号码。
+title: "晚上电话"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置晚上电话号码。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/eveningphone/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/eveningphone/
 public string EveningPhone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoRequest](../../changeuserinforequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)

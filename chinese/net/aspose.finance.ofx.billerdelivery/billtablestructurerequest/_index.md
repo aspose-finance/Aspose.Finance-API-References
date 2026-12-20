@@ -27,7 +27,7 @@ public class BillTableStructureRequest
 | [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype) { get; set; } | 获取或设置请求结构的表类型。 |
 | [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid) { get; set; } | 获取或设置对账单标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

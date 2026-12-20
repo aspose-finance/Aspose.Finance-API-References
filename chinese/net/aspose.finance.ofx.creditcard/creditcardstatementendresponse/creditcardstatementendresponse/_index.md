@@ -1,7 +1,7 @@
 ---
-title: CreditCardStatementEndResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 CreditCardStatementEndResponseaspose.finance.ofx.creditcard/creditcardstatementendresponse 类的新实例。
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 CreditCardStatementEndResponseaspose.finance.ofx.creditcard/creditcardstatementendresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardstatementendresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/credit
 public CreditCardStatementEndResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardStatementEndResponse](../../creditcardstatementendresponse)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendresponse)

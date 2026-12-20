@@ -1,7 +1,7 @@
 ---
-title: IsTypedDimension
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取它是否为类型化维度概念。
+title: "IsTypedDimension"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取它是否为类型化维度概念。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl/concept/istypeddimension/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/concept/istypeddimension/
 public bool IsTypedDimension { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * namespace [Aspose.Finance.Xbrl](../../concept)

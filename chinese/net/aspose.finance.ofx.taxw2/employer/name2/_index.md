@@ -1,7 +1,7 @@
 ---
 title: "Name2"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置雇主名称第 2 行。"
+description: "获取或设置雇主名称第2行。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.taxw2/employer/name2/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/employer/name2/
 public string Name2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Employer](../../employer)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employer)

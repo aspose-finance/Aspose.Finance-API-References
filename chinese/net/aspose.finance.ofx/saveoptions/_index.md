@@ -26,7 +26,7 @@ public class SaveOptions : IOConfig
 | --- | --- |
 | [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion) { get; set; } | 获取和设置保存文件的格式。 |
 
-### 另请参阅
+### 另请参见
 
 * class [IOConfig](../ioconfig)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

@@ -1,7 +1,7 @@
 ---
-title: ProcessingEndTime
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置处理结束的时间（当天）。
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置每天处理结束的时间。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime/
 public string ProcessingEndTime { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDlvProfile](../../presentmentdlvprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)

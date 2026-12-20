@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/referencelink/references/
 public List<Reference> References { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Reference](../../reference)
 * class [ReferenceLink](../../referencelink)

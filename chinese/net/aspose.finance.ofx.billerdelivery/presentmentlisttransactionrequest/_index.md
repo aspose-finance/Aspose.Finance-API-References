@@ -1,14 +1,14 @@
 ---
 title: "PresentmentListTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账单列表事务请求类。"
+description: "账单列表交易请求类。"
 type: docs
 weight: 1710
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/
 ---
 ## PresentmentListTransactionRequest class
 
-账单列表事务请求类。
+账单列表交易请求类。
 
 ```csharp
 public class PresentmentListTransactionRequest : AbstractTransactionRequest
@@ -32,7 +32,7 @@ public class PresentmentListTransactionRequest : AbstractTransactionRequest
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 | [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/userid) { get; set; } | 获取或设置用户 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)

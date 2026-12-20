@@ -1,7 +1,7 @@
 ---
-title: ServiceStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户的投资报表下载激活状态。
+title: "ServiceStatus"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户的投资报表下载激活状态。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/investmentaccountinfo/servicestatus/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentaccountinfo/servicestatus/
 public ServiceStatusEnum ServiceStatus { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ServiceStatusEnum](../../servicestatusenum)
 * class [InvestmentAccountInfo](../../investmentaccountinfo)

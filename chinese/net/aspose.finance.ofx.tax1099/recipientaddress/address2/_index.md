@@ -1,5 +1,5 @@
 ---
-title: "地址2"
+title: "Address2"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置收件人地址第 2 行。"
 type: docs
@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/address2/
 ---
 ## RecipientAddress.Address2 property
 
-获取或设置收件人地址，第 2 行。
+获取或设置收件人地址，第2行。
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

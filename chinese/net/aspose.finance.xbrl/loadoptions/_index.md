@@ -20,7 +20,7 @@ public class LoadOptions : IOConfig
 | --- | --- |
 | [LoadOptions](loadoptions)() | 默认构造函数。 |
 
-### 另请参阅
+### 另请参见
 
 * class [IOConfig](../ioconfig)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

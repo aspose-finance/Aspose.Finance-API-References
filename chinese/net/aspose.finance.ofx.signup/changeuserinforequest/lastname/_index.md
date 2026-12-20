@@ -1,7 +1,7 @@
 ---
-title: LastName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户的姓。
+title: "姓氏"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户的姓。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/lastname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/lastname/
 public string LastName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoRequest](../../changeuserinforequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)

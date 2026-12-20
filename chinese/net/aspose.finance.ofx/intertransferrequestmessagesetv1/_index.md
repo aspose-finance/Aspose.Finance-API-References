@@ -1,14 +1,14 @@
 ---
 title: "InterTransferRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Interbank Transfer request messages set version 1 类。"
+description: "跨行转账请求消息集版本 1 类。"
 type: docs
 weight: 2600
 url: /zh/net/aspose.finance.ofx/intertransferrequestmessagesetv1/
 ---
 ## InterTransferRequestMessageSetV1 class
 
-Interbank Transfer request messages set version 1 类。
+跨行转账请求消息集版本 1 类。
 
 ```csharp
 public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,7 +18,7 @@ public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1)() | 初始化 [`InterTransferRequestMessageSetV1`](../intertransferrequestmessagesetv1) 类的新实例。 |
+| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1)() | 初始化一个新的 [`InterTransferRequestMessageSetV1`](../intertransferrequestmessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
 | [RecurringInterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests) { get; set; } | 获取或设置 [`RecurringInterSyncRequest`](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest) 的集合。 |
 | [RecurringInterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests) { get; set; } | 获取或设置 [`RecurringInterTransactionRequest`](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

@@ -1,7 +1,7 @@
 ---
-title: PreTax
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置使用税前员工缴款购买的所有证券的当前价值
+title: "PreTax"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置使用税前员工缴款购买的所有证券的当前价值"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/pretax/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/pretax/
 public string PreTax { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Investment401kBalance](../../investment401kbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)

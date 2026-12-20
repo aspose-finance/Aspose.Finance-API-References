@@ -1,7 +1,7 @@
 ---
-title: 角色引用
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 linkbase 中 RoleReferenceaspose.finance.xbrl/rolereference 对象的集合。
+title: "RoleReferences"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 linkbase 中 RoleReferenceaspose.finance.xbrl/rolereference 对象的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/linkbaseref/rolereferences/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/linkbaseref/rolereferences/
 public List<RoleReference> RoleReferences { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleReference](../../rolereference)
 * class [LinkbaseRef](../../linkbaseref)

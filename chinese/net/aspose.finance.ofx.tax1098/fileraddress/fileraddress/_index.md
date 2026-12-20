@@ -1,20 +1,20 @@
 ---
-title: FilerAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 FilerAddressaspose.finance.ofx.tax1098/fileraddress 类的新实例。
+title: "FilerAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 FilerAddressaspose.finance.ofx.tax1098/fileraddress 类的新实例."
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.tax1098/fileraddress/fileraddress/
 ---
 ## FilerAddress constructor
 
-初始化 [`FilerAddress`](../../fileraddress) 类的新实例。
+初始化 [FilerAddress](../../fileraddress) 类的新实例.
 
 ```csharp
 public FilerAddress()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FilerAddress](../../fileraddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)

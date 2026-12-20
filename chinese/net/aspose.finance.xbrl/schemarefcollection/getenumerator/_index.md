@@ -1,7 +1,7 @@
 ---
-title: GetEnumerator
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 返回一个遍历集合的枚举器。
+title: "GetEnumerator"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "返回一个遍历集合的枚举器。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/schemarefcollection/getenumerator/
@@ -18,7 +18,7 @@ public IEnumerator<SchemaRef> GetEnumerator()
 
 可用于遍历集合的枚举器。
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../../schemaref)
 * class [SchemaRefCollection](../../schemarefcollection)

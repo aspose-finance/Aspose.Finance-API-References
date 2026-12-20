@@ -1,7 +1,7 @@
 ---
-title: MessageSetList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 MessageSetListaspose.finance.ofx.profile/messagesetlist 类的新实例。
+title: "MessageSetList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 MessageSetList aspose.finance.ofx.profile/messagesetlist 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/messagesetlist/messagesetlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetlist/messagesetlist/
 public MessageSetList()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetList](../../messagesetlist)
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)

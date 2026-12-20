@@ -1,5 +1,5 @@
 ---
-title: "调整"
+title: "Adjustment"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 Adjustmentaspose.finance.ofx/invoice/adjustment。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/invoice/adjustment/
 public Adjustment Adjustment { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Adjustment](../../adjustment)
 * class [Invoice](../../invoice)

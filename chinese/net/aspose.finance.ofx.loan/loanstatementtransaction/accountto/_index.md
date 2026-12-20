@@ -1,7 +1,7 @@
 ---
-title: 目标账户
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收款账户 BankAccountaspose.finance.ofx/bankaccount 或 LoanAccountaspose.finance.ofx/loanaccount。
+title: "AccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收款账户 BankAccountaspose.finance.ofx/bankaccount 或 LoanAccountaspose.finance.ofx/loanaccount。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
 * class [LoanStatementTransaction](../../loanstatementtransaction)

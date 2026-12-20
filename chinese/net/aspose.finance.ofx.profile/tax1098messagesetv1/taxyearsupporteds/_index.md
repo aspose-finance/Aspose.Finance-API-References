@@ -1,7 +1,7 @@
 ---
-title: 税务年度支持
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此服务器支持的 1098 下载年份。
+title: "TaxYearSupporteds"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此服务器支持的 1098 下载年份。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds/
 public List<string> TaxYearSupporteds { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098MessageSetV1](../../tax1098messagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../tax1098messagesetv1)

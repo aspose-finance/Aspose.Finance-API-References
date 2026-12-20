@@ -1,7 +1,7 @@
 ---
-title: TextContent
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此节点及其后代的文本内容。
+title: "TextContent"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此节点及其后代的文本内容。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.xbrl.dom/node/textcontent/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/textcontent/
 public virtual string TextContent { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

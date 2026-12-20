@@ -1,20 +1,20 @@
 ---
-title: "单位"
+title: "Units"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 单位。用于除股票拆分之外的基于证券的操作。股票、共同基金等的股份。债券的面值。期权的合约。"
+description: "获取或设置单位。用于除股票拆分之外的基于证券的操作。股票、共同基金等的股份。债券的面值。期权的合约。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.investment/reinvest/units/
 ---
 ## Reinvest.Units property
 
-获取或设置单位。用于除股票拆分之外的基于证券的操作。股票、共同基金等的股份。债券的面值。期权的合约。
+获取或设置单位。用于除股票拆分之外的证券相关操作。股票、共同基金等的股份。债券的面值。期权的合约数量。
 
 ```csharp
 public string Units { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Reinvest](../../reinvest)
 * namespace [Aspose.Finance.Ofx.Investment](../../reinvest)

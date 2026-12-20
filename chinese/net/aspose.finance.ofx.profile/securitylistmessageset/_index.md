@@ -18,7 +18,7 @@ public class SecurityListMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset)() | 初始化一个新的 [`SecurityListMessageSet`](../securitylistmessageset) 类实例。 |
+| [SecurityListMessageSet](securitylistmessageset)() | 初始化 [`SecurityListMessageSet`](../securitylistmessageset) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class SecurityListMessageSet : AbstractMessageSet
 | --- | --- |
 | [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | 获取或设置 [`SecurityListMessageSetV1`](./securitylistmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,7 +1,7 @@
 ---
-title: Investment401kSource
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此交易的现金来源。
+title: "Investment401kSource"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此交易的现金来源。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx/statementtransaction/investment401ksource/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/investment401ksource/
 public Investment401kSourceEnum Investment401kSource { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [Investment401kSourceEnum](../../investment401ksourceenum)
 * class [StatementTransaction](../../statementtransaction)

@@ -1,7 +1,7 @@
 ---
-title: UnitRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置对 Unitaspose.finance.xbrl/unit 的引用。
+title: "UnitRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置对 Unitaspose.finance.xbrl/unit 的引用。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl/item/unitref/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/unitref/
 public Unit UnitRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Unit](../../unit)
 * class [Item](../../item)

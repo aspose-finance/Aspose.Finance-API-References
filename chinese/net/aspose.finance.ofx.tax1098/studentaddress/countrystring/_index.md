@@ -1,7 +1,7 @@
 ---
-title: CountryString
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置学生地址国家。
+title: "CountryString"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置学生地址国家。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.tax1098/studentaddress/countrystring/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/studentaddress/countrystring/
 public string CountryString { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StudentAddress](../../studentaddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)

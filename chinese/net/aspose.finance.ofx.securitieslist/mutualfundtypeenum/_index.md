@@ -22,7 +22,7 @@ public enum MutualFundTypeEnum
 | CLOSEEND | `1` | 封闭式 |
 | OTHER | `2` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

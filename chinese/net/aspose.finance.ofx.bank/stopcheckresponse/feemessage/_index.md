@@ -1,7 +1,7 @@
 ---
-title: FeeMessage
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置费用的描述。
+title: "FeeMessage"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置费用的描述。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
 public string FeeMessage { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckResponse](../../stopcheckresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)

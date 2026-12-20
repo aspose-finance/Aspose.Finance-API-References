@@ -26,7 +26,7 @@ public class IntraCancellationRequest : AbstractIntraRequest
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.bank/intracancellationrequest/serverid) { get; set; } | 获取或设置用户想要取消的转账 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraRequest](../abstractintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

@@ -1,14 +1,14 @@
 ---
 title: "SignupResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "注册响应消息集第 1 版类。"
+description: "注册响应消息集第1版类。"
 type: docs
 weight: 5720
 url: /zh/net/aspose.finance.ofx/signupresponsemessagesetv1/
 ---
 ## SignupResponseMessageSetV1 class
 
-注册响应消息集第 1 版类。
+注册响应消息集第1版类。
 
 ```csharp
 public class SignupResponseMessageSetV1 : AbstractResponseMessageSet
@@ -18,7 +18,7 @@ public class SignupResponseMessageSetV1 : AbstractResponseMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [SignupResponseMessageSetV1](signupresponsemessagesetv1)() | 初始化 [`SignupResponseMessageSetV1`](../signupresponsemessagesetv1) 类的新实例。 |
+| [SignupResponseMessageSetV1](signupresponsemessagesetv1)() | 初始化一个新的实例 [`SignupResponseMessageSetV1`](../signupresponsemessagesetv1) 类。 |
 
 ## 属性
 
@@ -31,7 +31,7 @@ public class SignupResponseMessageSetV1 : AbstractResponseMessageSet
 | [ChangeUserInfoTransactionResponses](../../aspose.finance.ofx/signupresponsemessagesetv1/changeuserinfotransactionresponses) { get; set; } | 获取或设置 [`ChangeUserInfoTransactionResponse`](../../aspose.finance.ofx.signup/changeuserinfotransactionresponse) 的集合。 |
 | [EnrollTransactionResponses](../../aspose.finance.ofx/signupresponsemessagesetv1/enrolltransactionresponses) { get; set; } | 获取或设置 [`EnrollTransactionResponse`](../../aspose.finance.ofx.signup/enrolltransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

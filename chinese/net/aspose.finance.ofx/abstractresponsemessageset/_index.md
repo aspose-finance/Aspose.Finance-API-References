@@ -20,7 +20,7 @@ public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
 | --- | --- |
 | [AbstractResponseMessageSet](abstractresponsemessageset)() | 默认构造函数。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

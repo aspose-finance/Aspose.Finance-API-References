@@ -1,7 +1,7 @@
 ---
-title: KeyExpireTime
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 USERKEY 过期的日期和时间。
+title: "KeyExpireTime"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 USERKEY 过期的日期和时间。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.signon/signonresponse/keyexpiretime/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonresponse/keyexpiretime/
 public string KeyExpireTime { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonResponse](../../signonresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)

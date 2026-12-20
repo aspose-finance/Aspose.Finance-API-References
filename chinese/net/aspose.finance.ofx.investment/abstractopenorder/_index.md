@@ -20,7 +20,7 @@ public abstract class AbstractOpenOrder
 | --- | --- |
 | [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | 获取或设置 [`GeneralOpenOrder`](../generalopenorder)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

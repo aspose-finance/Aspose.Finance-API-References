@@ -18,12 +18,12 @@ public class RoleType
 
 | 名称 | 描述 |
 | --- | --- |
-| [Definition](../../aspose.finance.xbrl/roletype/definition) { get; set; } | 获取 [`RoleType`](../roletype) 中的定义。 |
-| [Id](../../aspose.finance.xbrl/roletype/id) { get; set; } | 获取 [`RoleType`](../roletype) 中的 ID。 |
-| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri) { get; set; } | 获取 [`RoleType`](../roletype) 中的角色 URI。 |
-| [UsedOns](../../aspose.finance.xbrl/roletype/usedons) { get; set; } | 获取在 [`RoleType`](../roletype) 中用于引用的 from 集合。 |
+| [Definition](../../aspose.finance.xbrl/roletype/definition) { get; set; } | 获取在[`RoleType`](../roletype)中的定义。 |
+| [Id](../../aspose.finance.xbrl/roletype/id) { get; set; } | 获取在[`RoleType`](../roletype)中的 ID。 |
+| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri) { get; set; } | 获取在[`RoleType`](../roletype)中的角色 URI。 |
+| [UsedOns](../../aspose.finance.xbrl/roletype/usedons) { get; set; } | 获取在[`RoleType`](../roletype)中用于引用的来源集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

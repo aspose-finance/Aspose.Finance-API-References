@@ -1,7 +1,7 @@
 ---
-title: 投资账户类型
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户的类型。
+title: "InvestmentAccountType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户的类型。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/
 public InvestmentAccountEnum InvestmentAccountType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [InvestmentAccountEnum](../../investmentaccountenum)
 * class [InvestmentAccountInfo](../../investmentaccountinfo)

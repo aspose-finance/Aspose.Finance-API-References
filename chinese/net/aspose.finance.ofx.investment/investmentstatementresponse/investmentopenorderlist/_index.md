@@ -1,7 +1,7 @@
 ---
-title: InvestmentOpenOrderList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentOpenOrderListaspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist。
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentOpenOrderListaspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmen
 public InvestmentOpenOrderList InvestmentOpenOrderList { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentOpenOrderList](../../investmentopenorderlist)
 * class [InvestmentStatementResponse](../../investmentstatementresponse)

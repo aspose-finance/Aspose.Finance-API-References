@@ -28,7 +28,7 @@ public class BuyOption : AbstractInvestmentBuyTransaction
 | [OptionBuyType](../../aspose.finance.ofx.investment/buyoption/optionbuytype) { get; set; } | 获取或设置期权买入类型。 |
 | [SharePerContract](../../aspose.finance.ofx.investment/buyoption/sharepercontract) { get; set; } | 获取或设置每份合约的股份数量。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

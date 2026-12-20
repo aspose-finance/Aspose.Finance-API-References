@@ -1,7 +1,7 @@
 ---
-title: PresentmentDeliveryId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid。
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentm
 public PresentmentDeliveryId PresentmentDeliveryId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDeliveryId](../../presentmentdeliveryid)
 * class [PresentmentNotifyRequest](../../presentmentnotifyrequest)

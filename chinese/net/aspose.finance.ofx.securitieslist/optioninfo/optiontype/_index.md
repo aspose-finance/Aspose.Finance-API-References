@@ -1,7 +1,7 @@
 ---
-title: OptionType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置期权类型。
+title: "OptionType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置期权类型。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.securitieslist/optioninfo/optiontype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/optioninfo/optiontype/
 public OptionTypeEnum OptionType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [OptionTypeEnum](../../optiontypeenum)
 * class [OptionInfo](../../optioninfo)

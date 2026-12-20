@@ -1,7 +1,7 @@
 ---
-title: SellStock
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SellStockaspose.finance.ofx.investment/sellstock 类的新实例。
+title: "SellStock"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SellStockaspose.finance.ofx.investment/sellstock 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/sellstock/sellstock/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/sellstock/sellstock/
 public SellStock()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SellStock](../../sellstock)
 * namespace [Aspose.Finance.Ofx.Investment](../../sellstock)

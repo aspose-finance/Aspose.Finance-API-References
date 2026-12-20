@@ -22,7 +22,7 @@ public enum ContextPeriodType
 | Instant | `1` | 瞬时期间类型。 |
 | Forever | `2` | 永久期间类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

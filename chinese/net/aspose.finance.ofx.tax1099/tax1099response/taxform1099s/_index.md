@@ -1,7 +1,7 @@
 ---
-title: TaxForm1099s
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Tax1099MISC_V100aspose.finance.ofx.tax1099/tax1099misc_v100 或 TAX1099R_V100 或 TAX1099B_V100 或 TAX1099INT_V100 或 TAX1099DIV_V100 或 TAX1099OID_V100 的集合。
+title: "TaxForm1099s"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Tax1099MISC_V100aspose.finance.ofx.tax1099/tax1099misc_v100 或 TAX1099R_V100 或 TAX1099B_V100 或 TAX1099INT_V100 或 TAX1099DIV_V100 或 TAX1099OID_V100 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099response/taxform1099s/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099response/taxform1099s/
 public List<AbstractTaxForm1099> TaxForm1099s { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxForm1099](../../abstracttaxform1099)
 * class [Tax1099Response](../../tax1099response)

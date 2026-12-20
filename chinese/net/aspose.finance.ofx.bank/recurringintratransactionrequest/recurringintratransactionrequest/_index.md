@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest 类的新实例。
+title: "RecurringIntraTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/recurringintratransactionrequest/recurringintratransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintratransactionrequest/recurringi
 public RecurringIntraTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionrequest)

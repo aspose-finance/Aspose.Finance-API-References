@@ -1,14 +1,14 @@
 ---
 title: "InvestmentStatementRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资报表请求类。"
+description: "Investment statement request 类。"
 type: docs
 weight: 3120
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementrequest/
 ---
 ## InvestmentStatementRequest class
 
-投资报表请求类。
+Investment statement request 类。
 
 ```csharp
 public class InvestmentStatementRequest
@@ -30,10 +30,10 @@ public class InvestmentStatementRequest
 | [IncludeOpenOrder](../../aspose.finance.ofx.investment/investmentstatementrequest/includeopenorder) { get; set; } | 获取或设置是否在响应中包含投资未完成订单。 |
 | [IncludeTransactionImage](../../aspose.finance.ofx.investment/investmentstatementrequest/includetransactionimage) { get; set; } | 获取或设置是否在响应中包含银行交易的图像信息。 |
 | [IncPosition](../../aspose.finance.ofx.investment/investmentstatementrequest/incposition) { get; set; } | 获取或设置 [`IncPosition`](./incposition)。 |
-| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction) { get; set; } | 获取或设置 [`IncTransaction`](./inctransaction)。 |
+| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction) { get; set; } | 获取或设置[`IncTransaction`](./inctransaction)。 |
 | [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementrequest/investmentaccountfrom) { get; set; } | 获取或设置 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 的来源。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

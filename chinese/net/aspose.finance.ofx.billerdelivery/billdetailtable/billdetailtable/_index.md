@@ -1,20 +1,20 @@
 ---
-title: BillDetailTable
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable 类的一个新实例。
+title: "BillDetailTable"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtable/
 ---
 ## BillDetailTable constructor
 
-初始化 [`BillDetailTable`](../../billdetailtable) 类的一个新实例。
+初始化 [`BillDetailTable`](../../billdetailtable) 类的新实例。
 
 ```csharp
 public BillDetailTable()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillDetailTable](../../billdetailtable)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)

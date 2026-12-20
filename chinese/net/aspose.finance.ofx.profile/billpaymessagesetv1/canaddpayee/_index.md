@@ -1,20 +1,20 @@
 ---
-title: CanAddPayee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户是否可以添加收款人。如果为 false，用户将被限制只能使用支付系统添加到用户收款人列表中的收款人。
+title: "CanAddPayee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户是否可以添加收款人。如果为 false，用户将被限制只能使用支付系统添加到用户收款人列表中的收款人。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee/
 ---
 ## BillPayMessageSetV1.CanAddPayee property
 
-获取或设置用户是否可以添加收款人。如果为 false，用户将被限制只能使用支付系统添加到用户的收款人列表中的收款人。
+获取或设置用户是否可以添加收款人。如果 false，用户被限制只能使用支付系统添加到用户的收款人列表中的收款人。
 
 ```csharp
 public bool CanAddPayee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSetV1](../../billpaymessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)

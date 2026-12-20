@@ -1,7 +1,7 @@
 ---
-title: TaxYear
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此表单的税务年度。
+title: "TaxYear"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此表单的税务年度。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear/
 public string TaxYear { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxForm1099](../../abstracttaxform1099)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)

@@ -1,20 +1,20 @@
 ---
 title: "Show"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置弧的 show。"
+description: "获取或设置弧的显示方式。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl/arc/show/
 ---
 ## Arc.Show property
 
-获取或设置弧的 show。
+获取或设置弧的显示方式。
 
 ```csharp
 public string Show { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../../arc)
 * namespace [Aspose.Finance.Xbrl](../../arc)

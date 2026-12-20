@@ -1,20 +1,20 @@
 ---
-title: FIName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置机构名称。
+title: "FIName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置机构的名称。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/finame/
 ---
 ## ProfileResponse.FIName property
 
-获取或设置机构名称。
+获取或设置机构的名称。
 
 ```csharp
 public string FIName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

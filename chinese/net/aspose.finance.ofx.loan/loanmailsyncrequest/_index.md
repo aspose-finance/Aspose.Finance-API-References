@@ -24,7 +24,7 @@ public class LoanMailSyncRequest : AbstractSyncRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [IncludeImages](../../aspose.finance.ofx.loan/loanmailsyncrequest/includeimages) { get; set; } | 如果客户端接受邮件正文中带有图像，则为 Yes；如果客户端不接受邮件正文中带有图像，则为 No。 |
+| [IncludeImages](../../aspose.finance.ofx.loan/loanmailsyncrequest/includeimages) { get; set; } | 如果客户端接受邮件正文中的图片，则为是；如果客户端不接受邮件正文中的图片，则为否。 |
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 | [LoanMailTransactionRequests](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequests) { get; set; } | 获取或设置 [`LoanMailTransactionRequest`](../loanmailtransactionrequest) 的集合。 |
 | [OfxExtension](../../aspose.finance.ofx.loan/loanmailsyncrequest/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
@@ -32,9 +32,9 @@ public class LoanMailSyncRequest : AbstractSyncRequest
 | [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | 如果是，则在客户端令牌过期时不处理请求。 |
 | [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | 获取或设置令牌。 |
 | [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 获取或设置是否仅请求当前令牌而不包括历史记录。 |
-| [UseHtml](../../aspose.finance.ofx.loan/loanmailsyncrequest/usehtml) { get; set; } | 如果客户端需要 HTML 响应，则为 Yes；如果客户端需要纯文本，则为 No。 |
+| [UseHtml](../../aspose.finance.ofx.loan/loanmailsyncrequest/usehtml) { get; set; } | 如果客户端需要 HTML 响应，则为是；如果客户端需要纯文本，则为否。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)

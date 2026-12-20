@@ -24,10 +24,10 @@ public class IntraModRequest : AbstractIntraRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid) { get; set; } | 获取或设置服务器分配给正在修改的转账的 ID。 |
+| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid) { get; set; } | 获取或设置服务器分配给被修改传输的 ID。 |
 | [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraRequest](../abstractintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

@@ -24,10 +24,10 @@ public class EmailProfile
 
 | 名称 | 描述 |
 | --- | --- |
-| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | 获取或设置是否支持通用银行电子邮件。 |
+| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | 获取或设置是否支持通用银行电子邮件 |
 | [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify) { get; set; } | 获取或设置服务器在同步响应中是否返回 !:DepositMailResponse 或 !:CheckMailResponse。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

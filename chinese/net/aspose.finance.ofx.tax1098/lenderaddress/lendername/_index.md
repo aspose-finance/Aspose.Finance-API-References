@@ -1,20 +1,20 @@
 ---
-title: LenderName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款人名称。
+title: "LenderName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷方的名称。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.tax1098/lenderaddress/lendername/
 ---
 ## LenderAddress.LenderName property
 
-获取或设置贷款人名称。
+获取或设置贷方的名称。
 
 ```csharp
 public string LenderName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LenderAddress](../../lenderaddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)

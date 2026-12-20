@@ -1,7 +1,7 @@
 ---
-title: RoleUri
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 RoleTypeaspose.finance.xbrl/roletype 中的角色 URI。
+title: "RoleUri"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 RoleTypeaspose.finance.xbrl/roletype 中的角色 URI。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/roletype/roleuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/roletype/roleuri/
 public Uri RoleUri { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * namespace [Aspose.Finance.Xbrl](../../roletype)

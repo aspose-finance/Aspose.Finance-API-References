@@ -1,7 +1,7 @@
 ---
-title: WebEnroll
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 WebEnrollaspose.finance.ofx.profile/signupmessagesetv1/webenroll。
+title: "WebEnroll"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 WebEnrollaspose.finance.ofx.profile/signupmessagesetv1/webenroll。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.profile/signupmessagesetv1/webenroll/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signupmessagesetv1/webenroll/
 public WebEnroll WebEnroll { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WebEnroll](../../webenroll)
 * class [SignupMessageSetV1](../../signupmessagesetv1)

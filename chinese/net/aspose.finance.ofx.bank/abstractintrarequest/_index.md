@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/abstractintrarequest/
 public abstract class AbstractIntraRequest
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

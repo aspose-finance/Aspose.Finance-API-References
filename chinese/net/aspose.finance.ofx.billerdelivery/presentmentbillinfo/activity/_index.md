@@ -1,20 +1,20 @@
 ---
-title: "Activity"
+title: "活动"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置自上个期间以来账户的净流入和流出。"
+description: "获取或设置自上期以来账户的净流入和流出。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/activity/
 ---
 ## PresentmentBillInfo.Activity property
 
-获取或设置自上个期间以来账户的净流入和流出。
+获取或设置自上期以来账户的净流入和流出。
 
 ```csharp
 public string Activity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

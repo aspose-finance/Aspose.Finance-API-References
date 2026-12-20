@@ -24,11 +24,11 @@ public class CreditCardStatementEndResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | 获取或设置 [`CreditCardAccount`](./creditcardaccount) 的来源。 |
-| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | 获取或设置 [`CreditCardClosing`](../creditcardclosing) 的集合。 |
+| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | 获取或设置[`CreditCardAccount`](./creditcardaccount) 的来源。 |
+| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | 获取或设置[`CreditCardClosing`](../creditcardclosing) 的集合。 |
 | [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency) { get; set; } | 获取或设置用于结算信息的默认货币。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
 * assembly [Aspose.Finance](../../)

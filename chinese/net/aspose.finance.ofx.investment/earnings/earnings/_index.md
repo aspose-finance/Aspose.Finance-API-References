@@ -1,7 +1,7 @@
 ---
-title: Earnings
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Earningsaspose.finance.ofx.investment/earnings 类的新实例。
+title: "Earnings"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Earningsaspose.finance.ofx.investment/earnings 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/earnings/earnings/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/earnings/earnings/
 public Earnings()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)

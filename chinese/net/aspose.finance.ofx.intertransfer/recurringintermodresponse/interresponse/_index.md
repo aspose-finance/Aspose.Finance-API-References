@@ -1,7 +1,7 @@
 ---
-title: InterResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InterResponseaspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse。
+title: "InterResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InterResponseaspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/interres
 public InterResponse InterResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterResponse](../../interresponse)
 * class [RecurringInterModResponse](../../recurringintermodresponse)

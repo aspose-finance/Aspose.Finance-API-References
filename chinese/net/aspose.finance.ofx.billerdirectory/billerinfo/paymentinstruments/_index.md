@@ -1,7 +1,7 @@
 ---
-title: PaymentInstruments
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument 的集合。
+title: "付款工具"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentInstrument aspose.finance.ofx.billerdirectory/paymentinstrument 的集合。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/
 public List<PaymentInstrument> PaymentInstruments { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInstrument](../../paymentinstrument)
 * class [BillerInfo](../../billerinfo)

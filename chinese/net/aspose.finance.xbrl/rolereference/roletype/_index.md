@@ -1,20 +1,20 @@
 ---
-title: RoleType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RoleTypeaspose.finance.xbrl/rolereference/roletype。
+title: "RoleType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RoleTypeaspose.finance.xbrl/rolereference/roletype"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/rolereference/roletype/
 ---
 ## RoleReference.RoleType property
 
-获取或设置 `RoleType`。
+获取或设置 `RoleType`
 
 ```csharp
 public RoleType RoleType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * class [RoleReference](../../rolereference)

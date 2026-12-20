@@ -1,7 +1,7 @@
 ---
-title: EscrowBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 EscrowBalanceaspose.finance.ofx.loan/loanclosing/escrowbalance。
+title: "EscrowBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 EscrowBalanceaspose.finance.ofx.loan/loanclosing/escrowbalance。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.loan/loanclosing/escrowbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanclosing/escrowbalance/
 public EscrowBalance EscrowBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowBalance](../../escrowbalance)
 * class [LoanClosing](../../loanclosing)

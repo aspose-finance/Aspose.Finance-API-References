@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/footnotelink/footnotes/
 public List<Footnote> Footnotes { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Footnote](../../footnote)
 * class [FootnoteLink](../../footnotelink)

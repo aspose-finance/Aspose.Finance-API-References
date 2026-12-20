@@ -1,5 +1,5 @@
 ---
-title: "调整"
+title: "Adjustment"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "调整类。"
 type: docs
@@ -18,7 +18,7 @@ public class Adjustment
 
 | 名称 | 描述 |
 | --- | --- |
-| [Adjustment](adjustment)() | 初始化 [`Adjustment`](../adjustment) 类的新实例。 |
+| [Adjustment](adjustment)() | 初始化一个新的 [`Adjustment`](../adjustment) 类的实例。 |
 
 ## 属性
 
@@ -26,10 +26,10 @@ public class Adjustment
 | --- | --- |
 | [AdjustmentAmount](../../aspose.finance.ofx/adjustment/adjustmentamount) { get; set; } | 获取或设置调整的金额。 |
 | [AdjustmentDate](../../aspose.finance.ofx/adjustment/adjustmentdate) { get; set; } | 获取或设置调整的日期。 |
-| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription) { get; set; } | 获取或设置调整的描述。 |
-| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber) { get; set; } | 获取或设置与付款关联的调整编号。 |
+| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription) { get; set; } | 获取或设置调整说明。 |
+| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber) { get; set; } | 获取或设置与付款关联的调整编号 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

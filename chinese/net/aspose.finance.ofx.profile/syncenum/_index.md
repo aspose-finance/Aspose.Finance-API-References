@@ -21,7 +21,7 @@ public enum SyncEnum
 | FULL | `0` | 完整同步功能 |
 | LITE | `1` | 轻量同步功能 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

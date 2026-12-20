@@ -1,20 +1,20 @@
 ---
-title: "总计"
+title: "Total"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置所有基金来源的取款总额。"
+description: "获取或设置来自所有基金来源的取款总额。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.investment/withdrawals/total/
 ---
 ## Withdrawals.Total property
 
-获取或设置所有基金来源的取款总额。
+获取或设置来自所有基金来源的取款总额。
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Withdrawals](../../withdrawals)
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)

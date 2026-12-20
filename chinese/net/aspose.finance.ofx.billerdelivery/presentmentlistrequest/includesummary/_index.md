@@ -1,7 +1,7 @@
 ---
-title: IncludeSummary
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否包含账单摘要。
+title: "IncludeSummary"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否包含账单摘要。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includesummary/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includesum
 public bool IncludeSummary { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

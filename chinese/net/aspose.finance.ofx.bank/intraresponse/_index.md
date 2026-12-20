@@ -32,7 +32,7 @@ public class IntraResponse : AbstractIntraResponse
 | [TransferProcessingStatus](../../aspose.finance.ofx.bank/intraresponse/transferprocessingstatus) { get; set; } | 获取或设置 [`TransferProcessingStatus`](./transferprocessingstatus)。 |
 | [TransferProjectDate](../../aspose.finance.ofx.bank/intraresponse/transferprojectdate) { get; set; } | 获取或设置转账的预计日期。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraResponse](../abstractintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

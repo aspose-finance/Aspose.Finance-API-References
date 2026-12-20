@@ -1,7 +1,7 @@
 ---
-title: Investment401k
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Investment401kaspose.finance.ofx.investment/investmentstatementresponse/investment401k。
+title: "Investment401k"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Investment401kaspose.finance.ofx.investment/investmentstatementresponse/investment401k。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investment401k/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmen
 public Investment401k Investment401k { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Investment401k](../../investment401k)
 * class [InvestmentStatementResponse](../../investmentstatementresponse)

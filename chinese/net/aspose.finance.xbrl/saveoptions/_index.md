@@ -28,7 +28,7 @@ public class SaveOptions : IOConfig
 | [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder) { get; set; } | 获取或设置是否将本地 linkbase 文件复制到保存文件夹。 |
 | [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder) { get; set; } | 获取或设置是否将本地 schema 文件复制到保存文件夹。 |
 
-### 另请参阅
+### 另请参见
 
 * class [IOConfig](../ioconfig)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

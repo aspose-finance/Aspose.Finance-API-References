@@ -19,12 +19,12 @@ public enum ElementSubstitutionGroup
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Unknown | `0` | 未知的替代组。 |
-| Item | `1` | 项替代组。 |
+| Item | `1` | 项目替代组。 |
 | Tuple | `2` | 元组替代组。 |
 | DimensionItem | `3` | 维度项替代组。 |
 | HypercubeItem | `4` | 超立方体项替代组。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

@@ -1,20 +1,20 @@
 ---
 title: "Include"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置是否包含交易的标志"
+description: "获取或设置是否包含交易标志"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/inctransaction/include/
 ---
 ## IncTransaction.Include property
 
-获取或设置是否包含交易的标志
+获取或设置是否包含交易标志
 
 ```csharp
 public bool Include { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncTransaction](../../inctransaction)
 * namespace [Aspose.Finance.Ofx](../../inctransaction)

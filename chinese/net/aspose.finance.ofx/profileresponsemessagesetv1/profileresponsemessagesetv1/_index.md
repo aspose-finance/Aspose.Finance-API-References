@@ -1,7 +1,7 @@
 ---
-title: ProfileResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ProfileResponseMessageSetV1aspose.finance.ofx/profileresponsemessagesetv1 类的新实例。
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ProfileResponseMessageSetV1aspose.finance.ofx/profileresponsemessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/profileresponsemessagesetv1/profileresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/profileresponsemessagesetv1/profileresponsemessa
 public ProfileResponseMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../profileresponsemessagesetv1)

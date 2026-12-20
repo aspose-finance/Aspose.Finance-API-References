@@ -1,7 +1,7 @@
 ---
-title: LoanStartDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款的开始日期。
+title: "LoanStartDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款的开始日期。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx/loanaccountinfo/loanstartdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanaccountinfo/loanstartdate/
 public string LoanStartDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanAccountInfo](../../loanaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../loanaccountinfo)

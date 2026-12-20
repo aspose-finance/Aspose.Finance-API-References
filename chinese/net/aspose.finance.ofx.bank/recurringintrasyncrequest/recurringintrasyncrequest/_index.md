@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringIntraSyncRequestaspose.finance.ofx.bank/recurringintrasyncrequest 类的新实例。
+title: "RecurringIntraSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringIntraSyncRequestaspose.finance.ofx.bank/recurringintrasyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintrasyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintrasyn
 public RecurringIntraSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)

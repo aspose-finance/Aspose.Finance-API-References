@@ -1,7 +1,7 @@
 ---
-title: AccountSyncResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountSyncResponseaspose.finance.ofx.signup/accountsyncresponse 的集合。
+title: "AccountSyncResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountSyncResponseaspose.finance.ofx.signup/accountsyncresponse 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/signupresponsemessagesetv1/accountsyncresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/signupresponsemessagesetv1/accountsyncresponses/
 public List<AccountSyncResponse> AccountSyncResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountSyncResponse](../../../aspose.finance.ofx.signup/accountsyncresponse)
 * class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)

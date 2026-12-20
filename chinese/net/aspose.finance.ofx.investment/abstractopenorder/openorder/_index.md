@@ -1,7 +1,7 @@
 ---
-title: 开放订单
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder。
+title: "OpenOrder"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/abstractopenorder/openorder/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/abstractopenorder/openorder/
 public GeneralOpenOrder OpenOrder { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralOpenOrder](../../generalopenorder)
 * class [AbstractOpenOrder](../../abstractopenorder)

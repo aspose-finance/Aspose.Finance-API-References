@@ -1,7 +1,7 @@
 ---
 title: "文档"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Document 表示整个内联 xbrl 文档。从概念上讲，它是文档树的根，并提供对文档数据的主要访问。"
+description: "Document 表示整个 inline xbrl 文档。从概念上讲，它是文档树的根，并提供对文档数据的主要访问。"
 type: docs
 weight: 6690
 url: /zh/net/aspose.finance.xbrl.dom/document/
@@ -24,7 +24,7 @@ public class Document : Node
 
 | 名称 | 描述 |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基准 URI，如果实现无法获取绝对 URI，则返回 null。 |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基 URI，若实现无法获取绝对 URI，则返回 null。 |
 | [CharacterSet](../../aspose.finance.xbrl.dom/document/characterset) { get; } | 获取文档的编码。 |
 | [ChildElements](../../aspose.finance.xbrl.dom/document/childelements) { get; } | 获取子元素。 |
 | [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | 获取子节点。 |
@@ -54,7 +54,7 @@ public class Document : Node
 | [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | 从子节点列表中移除由 old child 指示的子节点。 |
 | [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | 在子节点列表中用 new child 替换子节点 old child，并返回旧的子节点。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)

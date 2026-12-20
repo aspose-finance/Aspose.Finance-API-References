@@ -1,7 +1,7 @@
 ---
-title: InterestRateTransfer
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下载时生效的余额转账当前利率。
+title: "InterestRateTransfer"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下载时生效的余额转账当前利率。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratetransfer/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/interestr
 public string InterestRateTransfer { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardStatementResponse](../../creditcardstatementresponse)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)

@@ -1,7 +1,7 @@
 ---
 title: "Currency"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 Currencyaspose.finance.ofx.creditcard/creditcardclosing/currency。"
+description: "获取或设置货币aspose.finance.ofx.creditcard/creditcardclosing/currency."
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/currency/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/currency/
 public Currency Currency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Currency](../../../aspose.finance.ofx/currency)
 * class [CreditCardClosing](../../creditcardclosing)

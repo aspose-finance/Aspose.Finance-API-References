@@ -18,7 +18,7 @@ public class AmortizationRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest)() | 初始化一个新的实例 [`AmortizationRequest`](../amortizationrequest) 类。 |
+| [AmortizationRequest](amortizationrequest)() | 初始化 [`AmortizationRequest`](../amortizationrequest) 类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class AmortizationRequest
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 | [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | 获取或设置交易数据的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

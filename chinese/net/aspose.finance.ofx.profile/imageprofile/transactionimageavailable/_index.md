@@ -1,7 +1,7 @@
 ---
-title: TransactionImageAvailable
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否支持交易图像。
+title: "TransactionImageAvailable"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否支持交易图像。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/imageprofile/transactionimageavailable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/imageprofile/transactionimageavailable/
 public bool TransactionImageAvailable { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageProfile](../../imageprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)

@@ -1,7 +1,7 @@
 ---
-title: PinChangeRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PinChangeRequestaspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest.
+title: "PinChangeRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PinChangeRequestaspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest."
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequ
 public PinChangeRequest PinChangeRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PinChangeRequest](../../pinchangerequest)
 * class [PinChangeTransactionRequest](../../pinchangetransactionrequest)

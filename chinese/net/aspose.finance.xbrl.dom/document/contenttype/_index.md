@@ -1,7 +1,7 @@
 ---
-title: ContentType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取文档的内容类型。
+title: "ContentType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取文档的内容类型。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.dom/document/contenttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/document/contenttype/
 public string ContentType { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Document](../../document)
 * namespace [Aspose.Finance.Xbrl.Dom](../../document)

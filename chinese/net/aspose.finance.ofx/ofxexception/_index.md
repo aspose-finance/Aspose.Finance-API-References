@@ -20,7 +20,7 @@ public class OfxException : ApplicationException
 | --- | --- |
 | [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | 表示自定义异常代码。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

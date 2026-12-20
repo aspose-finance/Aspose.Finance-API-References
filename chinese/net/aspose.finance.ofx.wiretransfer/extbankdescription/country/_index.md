@@ -1,7 +1,7 @@
 ---
 title: "国家"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置银行的国家。来自 ISO/DIS-3166 的3字母国家代码。"
+description: "获取或设置银行的国家。来自 ISO/DIS-3166 的 3 字母国家代码。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/country/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/country/
 public string Country { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

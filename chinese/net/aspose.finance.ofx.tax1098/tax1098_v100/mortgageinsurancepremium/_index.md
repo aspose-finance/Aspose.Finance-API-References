@@ -1,20 +1,20 @@
 ---
-title: MortgageInsurancePremium
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置抵押贷款保险费。
+title: "MortgageInsurancePremium"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置抵押保险费。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098_v100/mortgageinsurancepremium/
 ---
 ## Tax1098_V100.MortgageInsurancePremium property
 
-获取或设置抵押贷款保险费。
+获取或设置抵押保险费。
 
 ```csharp
 public string MortgageInsurancePremium { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098_V100](../../tax1098_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)

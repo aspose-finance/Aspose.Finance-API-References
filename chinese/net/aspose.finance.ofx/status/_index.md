@@ -28,7 +28,7 @@ public class Status
 | [Message](../../aspose.finance.ofx/status/message) { get; set; } | 获取或设置来自 FI 的文本说明。 |
 | [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | 获取或设置错误的严重程度。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

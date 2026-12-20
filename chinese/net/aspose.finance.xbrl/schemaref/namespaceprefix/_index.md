@@ -1,7 +1,7 @@
 ---
-title: NamespacePrefix
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 XBRL 实例中模式的命名空间前缀。
+title: "NamespacePrefix"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 XBRL 实例中模式的命名空间前缀。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl/schemaref/namespaceprefix/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/schemaref/namespaceprefix/
 public string NamespacePrefix { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../../schemaref)
 * namespace [Aspose.Finance.Xbrl](../../schemaref)

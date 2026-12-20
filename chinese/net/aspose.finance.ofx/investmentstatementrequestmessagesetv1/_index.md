@@ -18,7 +18,7 @@ public class InvestmentStatementRequestMessageSetV1 : AbstractRequestMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentStatementRequestMessageSetV1](investmentstatementrequestmessagesetv1)() | 初始化 [`InvestmentStatementRequestMessageSetV1`](../investmentstatementrequestmessagesetv1) 类的新实例。 |
+| [InvestmentStatementRequestMessageSetV1](investmentstatementrequestmessagesetv1)() | 初始化一个新的 [`InvestmentStatementRequestMessageSetV1`](../investmentstatementrequestmessagesetv1) 类的实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class InvestmentStatementRequestMessageSetV1 : AbstractRequestMessageSet
 | [InvestmentStatementEndTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests) { get; set; } | 获取或设置 [`InvestmentStatementEndTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest) 的集合。 |
 | [InvestmentStatementTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests) { get; set; } | 获取或设置 [`InvestmentStatementTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

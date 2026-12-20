@@ -1,14 +1,14 @@
 ---
 title: "LoanMailTransactionResponse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "贷款电子邮件交易响应类。"
+description: "贷款邮件交易响应类。"
 type: docs
 weight: 3910
 url: /zh/net/aspose.finance.ofx.loan/loanmailtransactionresponse/
 ---
 ## LoanMailTransactionResponse class
 
-贷款电子邮件交易响应类。
+贷款邮件交易响应类。
 
 ```csharp
 public class LoanMailTransactionResponse : AbstractTransactionResponse
@@ -28,9 +28,9 @@ public class LoanMailTransactionResponse : AbstractTransactionResponse
 | [LoanMailResponse](../../aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailresponse) { get; set; } | 获取或设置 [`LoanMailResponse`](./loanmailresponse)。 |
 | [OfxExtension](../../aspose.finance.ofx.loan/loanmailtransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)

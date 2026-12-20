@@ -1,7 +1,7 @@
 ---
-title: PresentmentDlvProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvprofile。
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDlvProfile aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvprofile。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdl
 public PresentmentDlvProfile PresentmentDlvProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDlvProfile](../../presentmentdlvprofile)
 * class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)

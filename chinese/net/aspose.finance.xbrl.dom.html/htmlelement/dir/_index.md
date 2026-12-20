@@ -1,20 +1,20 @@
 ---
 title: "Dir"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置方向中性文本的基准方向以及表格的方向性。请参阅 HTML 4.01 中的 dir 属性定义。"
+description: "获取或设置方向中性的文本的基础方向以及表格的方向性。参见 HTML 4.01 中的 dir 属性定义。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl.dom.html/htmlelement/dir/
 ---
 ## HTMLElement.Dir property
 
-获取或设置方向中性文本的基准方向以及表格的方向性。请参阅 HTML 4.01 中的 dir 属性定义。
+获取或设置方向中性的文本的基础方向以及表格的方向性。参见 HTML 4.01 中的 dir 属性定义。
 
 ```csharp
 public string Dir { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [HTMLElement](../../htmlelement)
 * namespace [Aspose.Finance.Xbrl.Dom.Html](../../htmlelement)

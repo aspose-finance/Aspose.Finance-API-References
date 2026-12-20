@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/characterdata/data/
 public string Data { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CharacterData](../../characterdata)
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)

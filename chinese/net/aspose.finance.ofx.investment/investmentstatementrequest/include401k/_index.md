@@ -1,7 +1,7 @@
 ---
-title: Include401K
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否在响应中包含401k信息。
+title: "Include401K"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否在响应中包含 401k 信息。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementrequest/include401k/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementrequest/include401
 public bool Include401K { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementRequest](../../investmentstatementrequest)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)

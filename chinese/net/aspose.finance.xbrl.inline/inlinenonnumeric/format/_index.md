@@ -1,7 +1,7 @@
 ---
-title: Format
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric 的格式。
+title: "Format"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineNonnumeric aspose.finance.xbrl.inline/inlinenonnumeric 的格式。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/format/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/format/
 public XmlQualifiedName Format { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineNonnumeric](../../inlinenonnumeric)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)

@@ -1,7 +1,7 @@
 ---
-title: ServiceDelete
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ServiceDeleteaspose.finance.ofx.signup/servicedelete 类的新实例。
+title: "ServiceDelete"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ServiceDeleteaspose.finance.ofx.signup/servicedelete 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/servicedelete/servicedelete/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/servicedelete/servicedelete/
 public ServiceDelete()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ServiceDelete](../../servicedelete)
 * namespace [Aspose.Finance.Ofx.Signup](../../servicedelete)

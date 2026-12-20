@@ -1,20 +1,20 @@
 ---
-title: StateCode2
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置第二州预扣税第2行的邮政缩写。
+title: "州代码2"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置第二州预扣税第2行的邮政缩写。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.tax1099/proceeddescription_v100/statecode2/
 ---
 ## ProceedDescription_V100.StateCode2 property
 
-获取或设置第二州预扣税的邮政缩写，行 2。
+获取或设置第二州预扣税的邮政缩写，第 2 行。
 
 ```csharp
 public string StateCode2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedDescription_V100](../../proceeddescription_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)

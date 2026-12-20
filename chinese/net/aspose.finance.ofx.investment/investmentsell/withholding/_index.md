@@ -1,5 +1,5 @@
 ---
-title: "预扣税"
+title: "Withholding"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置联邦税预扣。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentsell/withholding/
 public string Withholding { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentSell](../../investmentsell)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)

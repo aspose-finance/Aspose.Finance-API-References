@@ -1,14 +1,14 @@
 ---
-title: RemoveAttributeNS
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 按本地名称和命名空间 URI 删除属性。
+title: "RemoveAttributeNS"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "按本地名称和命名空间 URI 移除属性。"
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.xbrl.dom/element/removeattributens/
 ---
 ## Element.RemoveAttributeNS method
 
-按本地名称和命名空间 URI 删除属性。
+按本地名称和命名空间 URI 移除属性。
 
 ```csharp
 public bool RemoveAttributeNS(string namespaceURI, string localName)
@@ -21,9 +21,9 @@ public bool RemoveAttributeNS(string namespaceURI, string localName)
 
 ### 返回值
 
-如果找到并删除属性则返回 True，否则返回 False。
+如果找到并删除属性则返回 true，否则返回 false。
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

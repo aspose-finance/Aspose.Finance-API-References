@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanmailrequest/mail/
 public Mail Mail { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../../aspose.finance.ofx/mail)
 * class [LoanMailRequest](../../loanmailrequest)

@@ -1,7 +1,7 @@
 ---
-title: GeneralOpenOrder
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder 类的新实例。
+title: "GeneralOpenOrder"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/generalopenorder/generalopenorder/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/generalopenorder/generalopenorder/
 public GeneralOpenOrder()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralOpenOrder](../../generalopenorder)
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)

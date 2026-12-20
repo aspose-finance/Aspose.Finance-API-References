@@ -18,18 +18,18 @@ public class LoanTransactionAmount
 
 | 名称 | 描述 |
 | --- | --- |
-| [LoanTransactionAmount](loantransactionamount)() | 初始化一个新的 [`LoanTransactionAmount`](../loantransactionamount) 类实例。 |
+| [LoanTransactionAmount](loantransactionamount)() | 初始化 [`LoanTransactionAmount`](../loantransactionamount) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
 | [EscrowAmount](../../aspose.finance.ofx/loantransactionamount/escrowamount) { get; set; } | 获取或设置抵押贷款的 !:Common.EscrowAmount。 |
-| [Insurance](../../aspose.finance.ofx/loantransactionamount/insurance) { get; set; } | 获取或设置贷款上的人寿、意外、健康保险。 |
+| [Insurance](../../aspose.finance.ofx/loantransactionamount/insurance) { get; set; } | 获取或设置贷款的寿险、意外险、健康保险。 |
 | [InterestAmount](../../aspose.finance.ofx/loantransactionamount/interestamount) { get; set; } | 获取或设置用于支付利息的金额。 |
 | [PrincipalAmount](../../aspose.finance.ofx/loantransactionamount/principalamount) { get; set; } | 获取或设置用于支付本金的金额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

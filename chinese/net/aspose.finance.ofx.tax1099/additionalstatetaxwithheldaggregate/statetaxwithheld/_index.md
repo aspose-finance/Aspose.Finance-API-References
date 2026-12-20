@@ -1,7 +1,7 @@
 ---
-title: StateTaxWithheld
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置已预扣的州税。
+title: "StateTaxWithheld"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置已预扣的州税。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stat
 public string StateTaxWithheld { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)

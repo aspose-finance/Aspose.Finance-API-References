@@ -1,7 +1,7 @@
 ---
-title: LoanPaymentAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanPaymentAmountaspose.finance.ofx/loanpaymentamount 类的新实例。
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanPaymentAmountaspose.finance.ofx/loanpaymentamount 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
 public LoanPaymentAmount()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanPaymentAmount](../../loanpaymentamount)
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)

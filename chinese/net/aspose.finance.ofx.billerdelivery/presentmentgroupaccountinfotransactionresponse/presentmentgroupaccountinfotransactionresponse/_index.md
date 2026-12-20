@@ -1,7 +1,7 @@
 ---
-title: PresentmentGroupAccountInfoTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse 类的新实例。
+title: "PresentmentGroupAccountInfoTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/presentmentgroupaccountinfotransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransa
 public PresentmentGroupAccountInfoTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentGroupAccountInfoTransactionResponse](../../presentmentgroupaccountinfotransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionresponse)

@@ -1,20 +1,20 @@
 ---
-title: LastName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置员工的姓。
+title: "姓氏"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置雇员姓。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.taxw2/employee/lastname/
 ---
 ## Employee.LastName property
 
-获取或设置员工的姓。
+获取或设置雇员姓。
 
 ```csharp
 public string LastName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Employee](../../employee)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employee)

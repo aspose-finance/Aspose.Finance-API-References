@@ -26,7 +26,7 @@ public class IntraRequest : AbstractIntraRequest
 | --- | --- |
 | [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraRequest](../abstractintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

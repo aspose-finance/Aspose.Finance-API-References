@@ -1,14 +1,14 @@
 ---
 title: "ExtendedBInfo_V100"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "在 1099B 经纪人摘要报告中通常出现的扩展 1099B 信息。"
+description: "扩展的 1099B 信息，通常出现在 1099B 经纪人摘要报告中。"
 type: docs
 weight: 5920
 url: /zh/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/
 ---
 ## ExtendedBInfo_V100 class
 
-在 1099B 经纪人摘要报告中通常出现的扩展 1099B 信息。
+扩展的 1099B 信息，通常出现在 1099B 经纪人摘要报告中。
 
 ```csharp
 public class ExtendedBInfo_V100
@@ -18,7 +18,7 @@ public class ExtendedBInfo_V100
 
 | 名称 | 描述 |
 | --- | --- |
-| [ExtendedBInfo_V100](extendedbinfo_v100)() | 初始化 [`ExtendedBInfo_V100`](../extendedbinfo_v100) 类的新实例。 |
+| [ExtendedBInfo_V100](extendedbinfo_v100)() | 初始化一个新的 [`ExtendedBInfo_V100`](../extendedbinfo_v100) 类的实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class ExtendedBInfo_V100
 | [ProceedDescription_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceeddescription_v100s) { get; set; } | 获取或设置 [`ProceedDescription_V100`](../proceeddescription_v100) 的集合。 |
 | [ProceedSummary_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s) { get; set; } | 获取或设置 [`ProceedSummary_V100`](../proceedsummary_v100) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

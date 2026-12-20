@@ -1,7 +1,7 @@
 ---
-title: Portion
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Portionaspose.finance.ofx.securitieslist/portion 类的新实例。
+title: "Portion"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Portionaspose.finance.ofx.securitieslist/portion 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.securitieslist/portion/portion/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/portion/portion/
 public Portion()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Portion](../../portion)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../portion)

@@ -20,7 +20,7 @@ public class AbstractInvestmentSellTransaction : AbstractInvestmentTransactionBa
 | --- | --- |
 | [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | 获取或设置 [`InvestmentSell`](./investmentsell)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

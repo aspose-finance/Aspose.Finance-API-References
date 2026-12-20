@@ -1,7 +1,7 @@
 ---
-title: BillTableStructureTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse 的集合。
+title: "BillTableStructureTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses/
@@ -15,7 +15,7 @@ public List<BillTableStructureTransactionResponse>
     BillTableStructureTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillTableStructureTransactionResponse](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse)
 * class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)

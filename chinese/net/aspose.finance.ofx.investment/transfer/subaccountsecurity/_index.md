@@ -1,7 +1,7 @@
 ---
-title: 子账户证券
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置证券的子账户类型。
+title: "SubAccountSecurity"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置证券的子账户类型。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.investment/transfer/subaccountsecurity/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/transfer/subaccountsecurity/
 public SubAccountEnum SubAccountSecurity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SubAccountEnum](../../subaccountenum)
 * class [Transfer](../../transfer)

@@ -1,7 +1,7 @@
 ---
-title: CanModificationTransfers
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否允许对转账进行修改。
+title: "CanModificationTransfers"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否允许对转账进行修改。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/canmodificationtransfers/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/canmodificationtransfers
 public bool CanModificationTransfers { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

@@ -1,7 +1,7 @@
 ---
-title: LoanStatementEndRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest。
+title: "LoanStatementEndRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstat
 public LoanStatementEndRequest LoanStatementEndRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementEndRequest](../../loanstatementendrequest)
 * class [LoanStatementEndTransactionRequest](../../loanstatementendtransactionrequest)

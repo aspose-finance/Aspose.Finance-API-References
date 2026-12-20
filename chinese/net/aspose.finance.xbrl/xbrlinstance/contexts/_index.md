@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/contexts/
 public List<Context> Contexts { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../context)
 * class [XbrlInstance](../../xbrlinstance)

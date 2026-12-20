@@ -1,7 +1,7 @@
 ---
-title: StateCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置州代码。
+title: "StateCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置州代码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.taxw2/stateinfo/statecode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/stateinfo/statecode/
 public string StateCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateInfo](../../stateinfo)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)

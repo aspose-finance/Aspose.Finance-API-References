@@ -1,14 +1,14 @@
 ---
 title: "HolderTypeEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账户持有人类型 enum。"
+description: "账户持有人类型枚举。"
 type: docs
 weight: 2270
 url: /zh/net/aspose.finance.ofx/holdertypeenum/
 ---
 ## HolderTypeEnum enumeration
 
-账户持有人类型 enum。
+账户持有人类型枚举。
 
 ```csharp
 public enum HolderTypeEnum
@@ -24,7 +24,7 @@ public enum HolderTypeEnum
 | TRUST | `3` | 信托账户 |
 | OTHER | `4` | 其他类型的账户关系 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

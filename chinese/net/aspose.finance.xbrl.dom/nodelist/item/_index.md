@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取列表中指定索引处的节点。
+title: "Item"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取列表中指定索引处的节点。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.dom/nodelist/item/
@@ -22,7 +22,7 @@ public Node this[int index] { get; }
 
 指定索引处的节点。
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * class [NodeList](../../nodelist)

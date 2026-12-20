@@ -1,7 +1,7 @@
 ---
-title: PurchasesAndAdvances
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置购买和现金预支的总额。
+title: "PurchasesAndAdvances"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置购买和现金预支的总额。"
 type: docs
 weight: 290
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/purchasesandadvances/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/purchasesandadvance
 public string PurchasesAndAdvances { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

@@ -18,22 +18,22 @@ public class Mail
 
 | 名称 | 描述 |
 | --- | --- |
-| [Mail](mail)() | 初始化一个新的 [`Mail`](../mail) 类实例。 |
+| [Mail](mail)() | 初始化 [`Mail`](../mail) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
 | [CreatedDate](../../aspose.finance.ofx/mail/createddate) { get; set; } | 获取或设置消息创建的时间。 |
-| [From](../../aspose.finance.ofx/mail/from) { get; set; } | 获取或设置消息的发送者。 |
+| [From](../../aspose.finance.ofx/mail/from) { get; set; } | 获取或设置消息的发件人。 |
 | [IncludeImages](../../aspose.finance.ofx/mail/includeimages) { get; set; } | 获取或设置是否在消息正文中包含图像。 |
-| [MessageBody](../../aspose.finance.ofx/mail/messagebody) { get; set; } | 获取或设置消息正文，可为 HTML 编码或纯文本。 |
+| [MessageBody](../../aspose.finance.ofx/mail/messagebody) { get; set; } | 获取或设置消息正文，HTML 编码或纯文本。 |
 | [Subject](../../aspose.finance.ofx/mail/subject) { get; set; } | 获取或设置消息主题（纯文本，不是 HTML）。 |
 | [To](../../aspose.finance.ofx/mail/to) { get; set; } | 获取或设置消息应发送给谁。 |
-| [UseHtml](../../aspose.finance.ofx/mail/usehtml) { get; set; } | HTML 格式文本为 True，纯文本为 False。 |
+| [UseHtml](../../aspose.finance.ofx/mail/usehtml) { get; set; } | HTML 格式文本为 True。纯文本为 False。 |
 | [UserId](../../aspose.finance.ofx/mail/userid) { get; set; } | 获取或设置用户标识。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

@@ -1,5 +1,5 @@
 ---
-title: "Restriction"
+title: "限制"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置订单的特殊限制。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/generalopenorder/restriction/
 public RestrictionEnum Restriction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [RestrictionEnum](../../restrictionenum)
 * class [GeneralOpenOrder](../../generalopenorder)

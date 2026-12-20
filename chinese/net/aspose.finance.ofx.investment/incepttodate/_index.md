@@ -1,7 +1,7 @@
 ---
 title: "InceptToDate"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "自创始以来的累计贡献"
+description: "自成立以来的累计贡献"
 type: docs
 weight: 2870
 url: /zh/net/aspose.finance.ofx.investment/incepttodate/
@@ -18,7 +18,7 @@ public class InceptToDate
 
 | 名称 | 描述 |
 | --- | --- |
-| [InceptToDate](incepttodate)() | 初始化一个新的 [`InceptToDate`](../incepttodate) 类实例。 |
+| [InceptToDate](incepttodate)() | 初始化 [`InceptToDate`](../incepttodate) 类的新实例。 |
 
 ## 属性
 
@@ -26,11 +26,11 @@ public class InceptToDate
 | --- | --- |
 | [Contributions](../../aspose.finance.ofx.investment/incepttodate/contributions) { get; set; } | 获取或设置 [`Contributions`](./contributions)。 |
 | [Earnings](../../aspose.finance.ofx.investment/incepttodate/earnings) { get; set; } | 获取或设置 [`Earnings`](./earnings)。 |
-| [EndDate](../../aspose.finance.ofx.investment/incepttodate/enddate) { get; set; } | 获取或设置创始至今信息的结束日期。 |
-| [StartDate](../../aspose.finance.ofx.investment/incepttodate/startdate) { get; set; } | 获取或设置此账户创始的开始日期。 |
+| [EndDate](../../aspose.finance.ofx.investment/incepttodate/enddate) { get; set; } | 获取或设置起始至结束信息的结束日期。 |
+| [StartDate](../../aspose.finance.ofx.investment/incepttodate/startdate) { get; set; } | 获取或设置此账户的起始日期。 |
 | [Withdrawals](../../aspose.finance.ofx.investment/incepttodate/withdrawals) { get; set; } | 获取或设置 [`Withdrawals`](./withdrawals)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

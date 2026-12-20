@@ -1,7 +1,7 @@
 ---
-title: TemporaryPassword
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置临时密码。
+title: "临时密码"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置临时密码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signup/enrollresponse/temporarypassword/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrollresponse/temporarypassword/
 public string TemporaryPassword { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollResponse](../../enrollresponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/studentaddress/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StudentAddress](../../studentaddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)

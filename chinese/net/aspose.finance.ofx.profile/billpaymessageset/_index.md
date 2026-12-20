@@ -26,7 +26,7 @@ public class BillPayMessageSet : AbstractMessageSet
 | --- | --- |
 | [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | 获取或设置 [`BillPayMessageSetV1`](./billpaymessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,7 +1,7 @@
 ---
-title: InterestAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MinPaymentDue 的金额（如果有），该金额反映贷款利息。仅在实现期间将贷款账户映射到 CREDITLINE 账户类型时返回。
+title: "InterestAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MinPaymentDue 的金额（如果有），该金额反映贷款的利息。仅在实现期间将贷款账户映射到 CREDITLINE 账户类型时返回。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/creditlineinfotype/interestamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditlineinfotype/interestamount/
 public string InterestAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditLineInfoType](../../creditlineinfotype)
 * namespace [Aspose.Finance.Ofx](../../creditlineinfotype)

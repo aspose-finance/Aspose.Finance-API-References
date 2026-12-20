@@ -1,7 +1,7 @@
 ---
-title: MinAmountDue
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置应付的最低付款金额。
+title: "MinAmountDue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置应付的最低付款金额。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/minamountdue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/minamountdue/
 public string MinAmountDue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

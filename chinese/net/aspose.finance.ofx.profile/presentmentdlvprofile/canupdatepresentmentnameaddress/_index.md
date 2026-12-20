@@ -1,7 +1,7 @@
 ---
-title: CanUpdatePresentmentNameAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持更新与特定账单关联的 PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress。
+title: "CanUpdatePresentmentNameAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持更新与特定账单关联的 PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentme
 public bool CanUpdatePresentmentNameAddress { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDlvProfile](../../presentmentdlvprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)

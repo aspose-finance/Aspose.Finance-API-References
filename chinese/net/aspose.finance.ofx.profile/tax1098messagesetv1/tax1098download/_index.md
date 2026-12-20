@@ -1,7 +1,7 @@
 ---
-title: Tax1098Download
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否支持 1098 税表下载。
+title: "Tax1098Download"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否支持 1098 税表下载。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download/
 public bool Tax1098Download { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098MessageSetV1](../../tax1098messagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../tax1098messagesetv1)

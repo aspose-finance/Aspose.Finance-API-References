@@ -25,10 +25,10 @@ public class StocksBonds
 | 名称 | 描述 |
 | --- | --- |
 | [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | 获取或设置股票、债券等的数量。 |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | 获取或设置总收益。 |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | 获取或设置扣除佣金和期权溢价后的总收益。 |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | 获取或设置毛收益。 |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | 获取或设置扣除佣金和期权溢价后的毛收益。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

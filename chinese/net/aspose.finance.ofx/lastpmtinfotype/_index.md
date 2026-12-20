@@ -18,7 +18,7 @@ public class LastPmtInfoType
 
 | 名称 | 描述 |
 | --- | --- |
-| [LastPmtInfoType](lastpmtinfotype)() | 初始化 [`LastPmtInfoType`](../lastpmtinfotype) 类的新实例。 |
+| [LastPmtInfoType](lastpmtinfotype)() | 初始化一个新的 [`LastPmtInfoType`](../lastpmtinfotype) 类的实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class LastPmtInfoType
 | [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount) { get; set; } | 获取或设置账户收到的付款金额。 |
 | [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate) { get; set; } | 获取或设置账户收到的最后付款日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

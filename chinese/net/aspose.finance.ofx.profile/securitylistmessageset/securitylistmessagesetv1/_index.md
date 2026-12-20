@@ -1,7 +1,7 @@
 ---
-title: SecurityListMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 SecurityListMessageSetV1aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1。
+title: "SecurityListMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 SecurityListMessageSetV1aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessa
 public SecurityListMessageSetV1 SecurityListMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListMessageSetV1](../../securitylistmessagesetv1)
 * class [SecurityListMessageSet](../../securitylistmessageset)

@@ -1,7 +1,7 @@
 ---
-title: BillRefInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单方定义的文本，以随付款一起用于账单方的应收账款对账。
+title: "BillRefInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置计费方定义的文本，以在付款时包含在计费方的应收账款对账中。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billrefinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billrefinfo/
 public string BillRefInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

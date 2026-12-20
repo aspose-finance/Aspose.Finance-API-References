@@ -1,20 +1,20 @@
 ---
-title: 截至今年的利息
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户截至目前已支付的利息。
+title: "InterestYearToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户截至目前已支付的利息"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/interestyeartodate/
 ---
 ## CreditCardClosing.InterestYearToDate property
 
-获取或设置账户截至目前已支付的利息。
+获取或设置账户截至目前已支付的利息
 
 ```csharp
 public string InterestYearToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

@@ -1,7 +1,7 @@
 ---
-title: CreateXbrlInstanceElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 创建一个 xbrl 实例元素。
+title: "CreateXbrlInstanceElement"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "创建一个 xbrl 实例元素。"
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrlinstanceelement/
@@ -21,9 +21,9 @@ public XbrlInstanceElement CreateXbrlInstanceElement(string name, string prefix 
 
 ### 返回值
 
-创建的 xbrl 实例元素。
+已创建的 xbrl 实例元素。
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstanceElement](../../../aspose.finance.xbrl.dom.xbrlinstance/xbrlinstanceelement)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

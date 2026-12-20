@@ -51,7 +51,7 @@ public class OfxResponseDocument
 | [Save](../../aspose.finance.ofx/ofxresponsedocument/save#save)(string, OfxVersionEnum) | 创建并将 OFX 文件保存到磁盘。 |
 | [Save](../../aspose.finance.ofx/ofxresponsedocument/save#save_1)(string, SaveOptions) | 创建并将 OFX 文件保存到磁盘。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

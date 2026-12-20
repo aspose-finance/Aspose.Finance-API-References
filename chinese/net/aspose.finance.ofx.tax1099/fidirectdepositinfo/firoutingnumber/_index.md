@@ -1,7 +1,7 @@
 ---
-title: FIRoutingNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置路由号码。
+title: "FIRoutingNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置路由号码。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/
 public string FIRoutingNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FIDirectDepositInfo](../../fidirectdepositinfo)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)

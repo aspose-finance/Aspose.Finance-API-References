@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/payee/
 public Payee Payee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../payee)
 * class [StatementTransaction](../../statementtransaction)

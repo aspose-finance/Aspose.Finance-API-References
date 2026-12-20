@@ -18,16 +18,16 @@ public class BillPubInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillPubInfo](billpubinfo)() | 初始化 [`BillPubInfo`](../billpubinfo) 类的新实例。 |
+| [BillPubInfo](billpubinfo)() | 初始化一个新的 [`BillPubInfo`](../billpubinfo) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | 获取或设置账单呈现服务提供商分配的账单 ID，该账单用于此付款。 |
-| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | 获取或设置与此收款人在服务提供商处关联的账单发布者名称，用于此付款。 |
+| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | 获取或设置由账单呈现服务提供商分配的账单 ID，此付款将应用于该账单。 |
+| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | 获取或设置在服务提供商处与此收款人关联的账单发布者名称，用于此付款。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

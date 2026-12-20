@@ -1,5 +1,5 @@
 ---
-title: "税金"
+title: "Taxes"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置交易的税费。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/taxes/
 public string Taxes { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

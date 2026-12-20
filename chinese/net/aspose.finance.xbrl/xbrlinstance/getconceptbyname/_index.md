@@ -1,7 +1,7 @@
 ---
-title: GetConceptByName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定名称的概念。
+title: "GetConceptByName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定名称的概念。"
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/getconceptbyname/
@@ -22,7 +22,7 @@ public Concept GetConceptByName(string conceptName)
 
 该概念。
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [XbrlInstance](../../xbrlinstance)

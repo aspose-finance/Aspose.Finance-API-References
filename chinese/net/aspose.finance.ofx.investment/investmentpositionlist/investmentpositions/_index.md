@@ -1,7 +1,7 @@
 ---
-title: InvestmentPositions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PositionMutualFundaspose.finance.ofx.investment/positionmutualfund 或 PositionStockaspose.finance.ofx.investment/positionstock 或 PositionDebtaspose.finance.ofx.investment/positiondebt 或 PositionOptionaspose.finance.ofx.investment/positionoption 或 PositionOtheraspose.finance.ofx.investment/positionother 的集合。
+title: "InvestmentPositions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PositionMutualFundaspose.finance.ofx.investment/positionmutualfund、PositionStockaspose.finance.ofx.investment/positionstock、PositionDebtaspose.finance.ofx.investment/positiondebt、PositionOptionaspose.finance.ofx.investment/positionoption 或 PositionOtheraspose.finance.ofx.investment/positionother 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/investmentpositionlist/investmentpositions/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentpositionlist/investmentposi
 public List<AbstractPositionBase> InvestmentPositions { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPositionBase](../../abstractpositionbase)
 * class [InvestmentPositionList](../../investmentpositionlist)

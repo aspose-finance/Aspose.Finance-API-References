@@ -18,7 +18,7 @@ public class PaymentMailResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentMailResponse](paymentmailresponse)() | 初始化一个新的 [`PaymentMailResponse`](../paymentmailresponse) 类实例。 |
+| [PaymentMailResponse](paymentmailresponse)() | 初始化[`PaymentMailResponse`](../paymentmailresponse)类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class PaymentMailResponse
 | [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo) { get; set; } | 获取或设置 [`PaymentInfo`](./paymentinfo)。 |
 | [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid) { get; set; } | 获取或设置作为通信主题的付款的交易 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

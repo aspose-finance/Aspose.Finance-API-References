@@ -1,20 +1,20 @@
 ---
-title: UserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置指定用户的请求账户信息
+title: "UserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置指定用户的请求账户信息。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest.UserId property
 
-获取或设置指定用户的请求账户信息
+获取或设置指定用户的请求账户信息。
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentGroupAccountInfoTransactionRequest](../../presentmentgroupaccountinfotransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)

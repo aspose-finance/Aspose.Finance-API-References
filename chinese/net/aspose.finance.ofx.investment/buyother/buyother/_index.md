@@ -1,7 +1,7 @@
 ---
-title: BuyOther
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BuyOtheraspose.finance.ofx.investment/buyother 类的新实例。
+title: "BuyOther"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BuyOtheraspose.finance.ofx.investment/buyother 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/buyother/buyother/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/buyother/buyother/
 public BuyOther()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BuyOther](../../buyother)
 * namespace [Aspose.Finance.Ofx.Investment](../../buyother)

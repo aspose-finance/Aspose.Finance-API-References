@@ -1,7 +1,7 @@
 ---
-title: TotalFees
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置所有费用的总额。
+title: "TotalFees"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置所有费用的总额。"
 type: docs
 weight: 200
 url: /zh/net/aspose.finance.ofx.bank/closing/totalfees/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/closing/totalfees/
 public string TotalFees { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

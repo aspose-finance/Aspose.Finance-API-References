@@ -1,20 +1,20 @@
 ---
-title: ChallengeTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse.
+title: "ChallengeTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse/
 ---
 ## SignonResponseMessageSetV1.ChallengeTransactionResponse property
 
-获取或设置 [`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse) 的集合.
+获取或设置 [`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse)。
 
 ```csharp
 public ChallengeTransactionResponse ChallengeTransactionResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChallengeTransactionResponse](../../../aspose.finance.ofx.signon/challengetransactionresponse)
 * class [SignonResponseMessageSetV1](../../signonresponsemessagesetv1)

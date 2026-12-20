@@ -1,7 +1,7 @@
 ---
-title: LoanStatementTransactions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction 的集合。
+title: "LoanStatementTransactions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactio
 public List<LoanStatementTransaction> LoanStatementTransactions { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementTransaction](../../loanstatementtransaction)
 * class [LoanTransactionList](../../loantransactionlist)

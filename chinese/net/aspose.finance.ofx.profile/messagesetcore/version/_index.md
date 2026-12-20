@@ -1,20 +1,20 @@
 ---
 title: "Version"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置消息集的版本号。"
+description: "获取或设置消息集合的版本号。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/version/
 ---
 ## MessageSetCore.Version property
 
-获取或设置消息集的版本号。
+获取或设置消息集合的版本号。
 
 ```csharp
 public string Version { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetCore](../../messagesetcore)
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)

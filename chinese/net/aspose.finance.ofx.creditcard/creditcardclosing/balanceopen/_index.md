@@ -1,20 +1,20 @@
 ---
-title: BalanceOpen
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置期初对账单余额。
+title: "BalanceOpen"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置开启对账单余额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/balanceopen/
 ---
 ## CreditCardClosing.BalanceOpen property
 
-获取或设置期初对账单余额。
+获取或设置开启对账单余额。
 
 ```csharp
 public string BalanceOpen { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

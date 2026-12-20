@@ -1,7 +1,7 @@
 ---
-title: ForeignCountry
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置外国或美国属地。
+title: "ForeignCountry"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置外国或美国属地。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099int_v100/foreigncountry/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099int_v100/foreigncountry/
 public string ForeignCountry { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099INT_V100](../../tax1099int_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)

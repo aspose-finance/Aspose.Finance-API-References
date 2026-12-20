@@ -1,7 +1,7 @@
 ---
-title: ContributionPct
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ContributionPctaspose.finance.ofx.investment/contributionpct 类的新实例。
+title: "ContributionPct"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ContributionPctaspose.finance.ofx.investment/contributionpct 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/contributionpct/contributionpct/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/contributionpct/contributionpct/
 public ContributionPct()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContributionPct](../../contributionpct)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)

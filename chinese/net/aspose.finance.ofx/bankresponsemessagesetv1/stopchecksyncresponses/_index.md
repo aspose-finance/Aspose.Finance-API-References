@@ -1,7 +1,7 @@
 ---
-title: StopCheckSyncResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StopCheckSyncResponseaspose.finance.ofx.bank/stopchecksyncresponse 的集合。
+title: "StopCheckSyncResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StopCheckSyncResponseaspose.finance.ofx.bank/stopchecksyncresponse 的集合。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses/
 public List<StopCheckSyncResponse> StopCheckSyncResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckSyncResponse](../../../aspose.finance.ofx.bank/stopchecksyncresponse)
 * class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)

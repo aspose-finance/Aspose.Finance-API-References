@@ -1,5 +1,5 @@
 ---
-title: "Memo"
+title: "备注"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置用户给收款人的备注。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentinfo/memo/
 public string Memo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInfo](../../paymentinfo)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)

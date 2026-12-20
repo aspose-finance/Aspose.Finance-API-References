@@ -1,14 +1,14 @@
 ---
-title: GetNamedItemNS
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取由本地名称和命名空间 URI 指定的属性。
+title: "GetNamedItemNS"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取按本地名称和命名空间 URI 指定的属性。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/getnameditemns/
 ---
 ## NamedNodeMap.GetNamedItemNS method
 
-获取由本地名称和命名空间 URI 指定的属性。
+获取按本地名称和命名空间 URI 指定的属性。
 
 ```csharp
 public Attr GetNamedItemNS(string namespaceUri, string localName)
@@ -23,7 +23,7 @@ public Attr GetNamedItemNS(string namespaceUri, string localName)
 
 具有命名空间 URI 和本地名称的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

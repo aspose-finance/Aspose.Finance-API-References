@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx.tax1098/lenderaddress/address1/
 ---
 ## LenderAddress.Address1 property
 
-获取或设置贷款人地址，第1行。
+获取或设置贷方地址，第 1 行。
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LenderAddress](../../lenderaddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)

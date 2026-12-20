@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/contexts/
 public List<Context> Contexts { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../../aspose.finance.xbrl/context)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

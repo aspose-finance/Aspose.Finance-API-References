@@ -26,7 +26,7 @@ public class SignonMessageSet : AbstractMessageSet
 | --- | --- |
 | [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | 获取或设置 [`SignonMessageSetV1`](./signonmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

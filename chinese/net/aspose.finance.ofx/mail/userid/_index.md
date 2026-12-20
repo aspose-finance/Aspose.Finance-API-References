@@ -1,7 +1,7 @@
 ---
-title: UserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户标识。
+title: "UserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户标识。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/mail/userid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/mail/userid/
 public string UserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../mail)
 * namespace [Aspose.Finance.Ofx](../../mail)

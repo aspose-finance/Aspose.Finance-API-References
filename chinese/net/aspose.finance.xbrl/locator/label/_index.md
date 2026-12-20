@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/locator/label/
 public string Label { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Locator](../../locator)
 * namespace [Aspose.Finance.Xbrl](../../locator)

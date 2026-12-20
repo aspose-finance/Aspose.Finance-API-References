@@ -1,7 +1,7 @@
 ---
-title: NameLocality
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置地区名称。
+title: "NameLocality"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置地区名称。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/namelocality/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/namelocality/
 public string NameLocality { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)

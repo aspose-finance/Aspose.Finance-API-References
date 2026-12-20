@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/footnotelink/id/
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FootnoteLink](../../footnotelink)
 * namespace [Aspose.Finance.Xbrl](../../footnotelink)

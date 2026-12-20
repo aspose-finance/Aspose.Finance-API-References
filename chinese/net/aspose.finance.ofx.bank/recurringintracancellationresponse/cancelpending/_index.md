@@ -1,20 +1,20 @@
 ---
-title: CancelPending
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置取消挂起标志。如果为 Yes，则表示客户端请求服务器取消所有挂起和未生成的转账。如果为 No，则表示客户端请求服务器仅取消未生成的转账。
+title: "CancelPending"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置取消待处理标志。如果客户端请求服务器取消所有待处理和未生成的传输，则为 Yes；如果客户端请求服务器仅取消未生成的传输，则为 No。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending/
 ---
 ## RecurringIntraCancellationResponse.CancelPending property
 
-获取或设置取消挂起标志。如果为 Yes，则表示客户端请求服务器取消所有挂起和未生成的转账。如果为 No，则表示客户端请求服务器仅取消未生成的转账。
+获取或设置取消待处理标志。如果客户端请求服务器取消所有待处理和未生成的传输，则为 Yes；如果客户端请求服务器仅取消未生成的传输，则为 No。
 
 ```csharp
 public bool CancelPending { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)

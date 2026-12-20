@@ -1,7 +1,7 @@
 ---
-title: GetFromLocs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 PresentationArcaspose.finance.xbrl/presentationarc 中的 Locaspose.finance.xbrl/loc 的集合。
+title: "GetFromLocs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 PresentationArcaspose.finance.xbrl/presentationarc 中的 Locaspose.finance.xbrl/loc 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/presentationarc/getfromlocs/
@@ -16,9 +16,9 @@ public List<Loc> GetFromLocs()
 
 ### 返回值
 
-来自 [`Loc`](../../loc) 的集合。
+获取 [`Loc`](../../loc) 的集合。
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * class [PresentationArc](../../presentationarc)

@@ -1,20 +1,20 @@
 ---
-title: PresentmentAccountFrom
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentAccountaspose.finance.ofx/presentmentaccount 的来源。
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentAccountaspose.finance.ofx/presentmentaccount 的来源。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom/
 ---
 ## PresentmentDeliveryId.PresentmentAccountFrom property
 
-获取或设置 [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) 的来源。
+获取或设置 [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) 的 from。
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
 * class [PresentmentDeliveryId](../../presentmentdeliveryid)

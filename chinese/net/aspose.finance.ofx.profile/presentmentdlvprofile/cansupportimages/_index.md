@@ -1,20 +1,20 @@
 ---
-title: CanSupportImages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持以 multipart MIME 方式交付图像。
+title: "CanSupportImages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持将图像作为 multipart MIME 进行传递。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/
 ---
 ## PresentmentDlvProfile.CanSupportImages property
 
-获取或设置是否支持以 multipart MIME 方式交付图像。
+获取或设置是否支持将图像作为 multipart MIME 进行传递。
 
 ```csharp
 public bool CanSupportImages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDlvProfile](../../presentmentdlvprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)

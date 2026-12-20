@@ -23,7 +23,7 @@ public enum CharTypeEnum
 | ALPHAORNUMERIC | `2` | 密码可以包含字母或数字字符（或两者兼有）。 |
 | ALPHAANDNUMERIC | `3` | 密码必须同时包含字母和数字字符。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

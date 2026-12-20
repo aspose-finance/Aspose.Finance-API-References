@@ -1,7 +1,7 @@
 ---
-title: UserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户标识字符串。
+title: "UserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户标识字符串。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signon/pinchangeresponse/userid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/pinchangeresponse/userid/
 public string UserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PinChangeResponse](../../pinchangeresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangeresponse)

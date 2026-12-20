@@ -1,7 +1,7 @@
 ---
-title: PreTax
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置税前取款。
+title: "PreTax"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置税前取款。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/withdrawals/pretax/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/withdrawals/pretax/
 public string PreTax { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Withdrawals](../../withdrawals)
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)

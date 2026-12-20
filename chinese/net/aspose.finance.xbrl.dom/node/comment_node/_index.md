@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/comment_node/
 public const ushort COMMENT_NODE;
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

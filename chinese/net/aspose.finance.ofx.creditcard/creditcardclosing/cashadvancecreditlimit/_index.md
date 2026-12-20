@@ -1,7 +1,7 @@
 ---
-title: CashAdvanceCreditLimit
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前现金预支信用额度。
+title: "CashAdvanceCreditLimit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前现金预支信用额度。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/cashadvancecreditlimit/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/cashadvancecreditli
 public string CashAdvanceCreditLimit { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

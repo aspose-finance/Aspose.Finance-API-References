@@ -1,7 +1,7 @@
 ---
-title: RecurringInterTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecurringInterTransactionRequestaspose.finance.ofx.intertransfer/recurringintertransactionrequest 的集合。
+title: "RecurringInterTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecurringInterTransactionRequestaspose.finance.ofx.intertransfer/recurringintertransactionrequest 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintert
 public List<RecurringInterTransactionRequest> RecurringInterTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterTransactionRequest](../../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest)
 * class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1)

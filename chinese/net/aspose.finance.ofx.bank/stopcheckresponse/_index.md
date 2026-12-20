@@ -30,7 +30,7 @@ public class StopCheckResponse
 | [FeeMessage](../../aspose.finance.ofx.bank/stopcheckresponse/feemessage) { get; set; } | 获取或设置费用的描述。 |
 | [StopCheckNumbers](../../aspose.finance.ofx.bank/stopcheckresponse/stopchecknumbers) { get; set; } | 获取或设置 [`StopCheckNumber`](../stopchecknumber) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

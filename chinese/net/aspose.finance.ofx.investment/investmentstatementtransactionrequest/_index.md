@@ -1,14 +1,14 @@
 ---
 title: "InvestmentStatementTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资报表交易请求类"
+description: "Investment statement transaction request 类"
 type: docs
 weight: 3140
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementtransactionrequest/
 ---
 ## InvestmentStatementTransactionRequest class
 
-投资报表交易请求类
+Investment statement transaction request 类
 
 ```csharp
 public class InvestmentStatementTransactionRequest : AbstractTransactionRequest
@@ -30,7 +30,7 @@ public class InvestmentStatementTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

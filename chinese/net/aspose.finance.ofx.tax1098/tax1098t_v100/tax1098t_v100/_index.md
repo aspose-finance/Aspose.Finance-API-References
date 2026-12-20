@@ -1,20 +1,20 @@
 ---
-title: Tax1098T_V100
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Tax1098T_V100aspose.finance.ofx.tax1098/tax1098t_v100 类的新实例。
+title: "Tax1098T_V100"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Tax1098T_V100aspose.finance.ofx.tax1098/tax1098t_v100 类的新实例."
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/tax1098t_v100/
 ---
 ## Tax1098T_V100 constructor
 
-初始化 [`Tax1098T_V100`](../../tax1098t_v100) 类的新实例。
+初始化 [Tax1098T_V100](../../tax1098t_v100) 类的新实例.
 
 ```csharp
 public Tax1098T_V100()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098T_V100](../../tax1098t_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)

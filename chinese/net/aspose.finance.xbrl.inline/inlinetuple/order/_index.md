@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinetuple/order/
 ---
 ## InlineTuple.Order property
 
-获取或设置 [`InlineTuple`](../../inlinetuple) 的顺序。
+获取或设置[`InlineTuple`](../../inlinetuple)的顺序。
 
 ```csharp
 public decimal Order { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineTuple](../../inlinetuple)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)

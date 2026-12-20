@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/currency/
 public Currency Currency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Currency](../../../aspose.finance.ofx/currency)
 * class [StopCheckNumber](../../stopchecknumber)

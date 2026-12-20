@@ -1,7 +1,7 @@
 ---
-title: SchemaRefs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 SchemaRef 集合。
+title: "SchemaRefs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 SchemaRef 集合。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/schemarefs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/schemarefs/
 public SchemaRefCollection SchemaRefs { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRefCollection](../../schemarefcollection)
 * class [XbrlInstance](../../xbrlinstance)

@@ -1,14 +1,14 @@
 ---
 title: "Tax1099ResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "税务 1099 响应消息集 版本 1 类。"
+description: "税务 1099 响应消息集版本 1 类。"
 type: docs
 weight: 6130
 url: /zh/net/aspose.finance.ofx/tax1099responsemessagesetv1/
 ---
 ## Tax1099ResponseMessageSetV1 class
 
-税务 1099 响应消息集 版本 1 类。
+税务 1099 响应消息集版本 1 类。
 
 ```csharp
 public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
@@ -26,7 +26,7 @@ public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
 | --- | --- |
 | [Tax1099TransactionResponses](../../aspose.finance.ofx/tax1099responsemessagesetv1/tax1099transactionresponses) { get; set; } | 获取或设置 [`Tax1099TransactionResponse`](../../aspose.finance.ofx.tax1099/tax1099transactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

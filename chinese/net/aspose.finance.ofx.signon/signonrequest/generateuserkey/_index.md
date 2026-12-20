@@ -1,7 +1,7 @@
 ---
-title: GenerateUserKey
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置请求服务器是否返回用于未来使用的 USERKEY。
+title: "GenerateUserKey"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置请求服务器是否返回用于后续使用的 USERKEY。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/generateuserkey/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/generateuserkey/
 public bool GenerateUserKey { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

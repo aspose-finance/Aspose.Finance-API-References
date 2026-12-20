@@ -1,5 +1,5 @@
 ---
-title: "比例"
+title: "Scale"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的比例。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/scale/
 public int Scale { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineNonfraction](../../inlinenonfraction)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)

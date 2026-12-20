@@ -1,14 +1,14 @@
 ---
 title: "Currency"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Currency 类。"
+description: "货币类。"
 type: docs
 weight: 2090
 url: /zh/net/aspose.finance.ofx/currency/
 ---
 ## Currency class
 
-Currency 类。
+货币类。
 
 ```csharp
 public class Currency
@@ -27,7 +27,7 @@ public class Currency
 | [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | 获取或设置比率（十进制表示）。 |
 | [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | 获取或设置货币标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

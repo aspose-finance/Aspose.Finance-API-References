@@ -1,7 +1,7 @@
 ---
-title: MarketValue
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此头寸的市场价值。
+title: "MarketValue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此头寸的市场价值。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.investment/investmentposition/marketvalue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/marketvalue/
 public string MarketValue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentPosition](../../investmentposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)

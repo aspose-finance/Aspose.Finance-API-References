@@ -1,7 +1,7 @@
 ---
-title: GroupId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置组内用户的请求账户信息。
+title: "GroupId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置组内用户的请求账户信息。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/groupid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransa
 public string GroupId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentGroupAccountInfoTransactionRequest](../../presentmentgroupaccountinfotransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)

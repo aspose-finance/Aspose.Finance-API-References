@@ -1,7 +1,7 @@
 ---
-title: StopCheckSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest 类的新实例。
+title: "StopCheckSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/stopchecksyncrequest/stopchecksyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecksyncrequest/stopchecksyncrequest/
 public StopCheckSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckSyncRequest](../../stopchecksyncrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecksyncrequest)

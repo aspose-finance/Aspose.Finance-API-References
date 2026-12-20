@@ -1,14 +1,14 @@
 ---
 title: "ArcUse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "arc 用法枚举。"
+description: "弧使用枚举。"
 type: docs
 weight: 6500
 url: /zh/net/aspose.finance.xbrl/arcuse/
 ---
 ## ArcUse enumeration
 
-arc 用法枚举。
+弧使用枚举。
 
 ```csharp
 public enum ArcUse
@@ -18,11 +18,11 @@ public enum ArcUse
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Unspecified | `0` | 此弧的用法尚未指定。 |
-| Optional | `1` | 此弧的用法是可选的。 |
-| Prohibited | `2` | 此弧的用法被禁止。 |
+| Unspecified | `0` | 此弧的使用方式未指定。 |
+| Optional | `1` | 此弧的使用方式是可选的。 |
+| Prohibited | `2` | 此弧的使用方式被禁止。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

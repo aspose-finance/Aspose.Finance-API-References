@@ -1,7 +1,7 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置余额日期。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置余额日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/ledgerbalance/dateasof/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ledgerbalance/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LedgerBalance](../../ledgerbalance)
 * namespace [Aspose.Finance.Ofx](../../ledgerbalance)

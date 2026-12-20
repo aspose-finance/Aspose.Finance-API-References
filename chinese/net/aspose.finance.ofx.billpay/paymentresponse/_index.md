@@ -33,7 +33,7 @@ public class PaymentResponse : AbstractPaymentResponse
 | [ReferenceServerId](../../aspose.finance.ofx.billpay/paymentresponse/referenceserverid) { get; set; } | 获取或设置付款的引用（如果它是由付款生成的）。 |
 | [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | 获取或设置服务器分配给付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentResponse](../abstractpaymentresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

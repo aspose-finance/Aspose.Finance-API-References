@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/match/
 public string Match { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Investment401kBalance](../../investment401kbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)

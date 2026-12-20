@@ -1,7 +1,7 @@
 ---
-title: WireSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest 的集合。
+title: "WireSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiresyncrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiresyncrequests
 public List<WireSyncRequest> WireSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireSyncRequest](../../../aspose.finance.ofx.wiretransfer/wiresyncrequest)
 * class [WireTransferRequestMessageSetV1](../../wiretransferrequestmessagesetv1)

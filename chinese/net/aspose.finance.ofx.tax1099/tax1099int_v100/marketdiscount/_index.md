@@ -1,7 +1,7 @@
 ---
-title: MarketDiscount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置市场折扣。
+title: "MarketDiscount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置市场折扣。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099int_v100/marketdiscount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099int_v100/marketdiscount/
 public string MarketDiscount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099INT_V100](../../tax1099int_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)

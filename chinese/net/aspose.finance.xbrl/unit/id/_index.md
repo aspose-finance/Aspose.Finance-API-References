@@ -1,20 +1,20 @@
 ---
 title: "Id"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置单位 ID。"
+description: "获取或设置 unit id。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/unit/id/
 ---
 ## Unit.Id property
 
-获取或设置单位 ID。
+获取或设置 unit id。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Unit](../../unit)
 * namespace [Aspose.Finance.Xbrl](../../unit)

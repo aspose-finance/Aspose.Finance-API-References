@@ -1,7 +1,7 @@
 ---
-title: NilSpecified
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此项是否为 nil。
+title: "NilSpecified"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此项是否为 nil。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl/item/nilspecified/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/nilspecified/
 public bool NilSpecified { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Item](../../item)
 * namespace [Aspose.Finance.Xbrl](../../item)

@@ -1,7 +1,7 @@
 ---
-title: CashBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 401k 账户可用的现金余额。
+title: "CashBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 401k 账户可用的现金余额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/cashbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/cashbalance/
 public string CashBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Investment401kBalance](../../investment401kbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)

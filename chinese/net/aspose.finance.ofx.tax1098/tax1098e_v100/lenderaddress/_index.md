@@ -1,7 +1,7 @@
 ---
-title: LenderAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LenderAddressaspose.finance.ofx.tax1098/tax1098e_v100/lenderaddress。
+title: "LenderAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LenderAddressaspose.finance.ofx.tax1098/tax1098e_v100/lenderaddress."
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098e_v100/lenderaddress/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098e_v100/lenderaddress/
 public LenderAddress LenderAddress { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LenderAddress](../../lenderaddress)
 * class [Tax1098E_V100](../../tax1098e_v100)

@@ -1,14 +1,14 @@
 ---
 title: "SignonMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "登录消息集第 1 版。"
+description: "版本 1 的登录消息集。"
 type: docs
 weight: 4810
 url: /zh/net/aspose.finance.ofx.profile/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 class
 
-登录消息集第 1 版。
+版本 1 的登录消息集。
 
 ```csharp
 public class SignonMessageSetV1 : AbstractMessageSetVersion
@@ -18,7 +18,7 @@ public class SignonMessageSetV1 : AbstractMessageSetVersion
 
 | 名称 | 描述 |
 | --- | --- |
-| [SignonMessageSetV1](signonmessagesetv1)() | 初始化一个 [`SignonMessageSetV1`](../signonmessagesetv1) 类的新实例。 |
+| [SignonMessageSetV1](signonmessagesetv1)() | 初始化 [`SignonMessageSetV1`](../signonmessagesetv1) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class SignonMessageSetV1 : AbstractMessageSetVersion
 | --- | --- |
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

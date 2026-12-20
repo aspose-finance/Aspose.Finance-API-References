@@ -1,7 +1,7 @@
 ---
-title: InvestmentMailTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentMailTransactionRequestaspose.finance.ofx.investment/investmentmailtransactionrequest 类的新实例。
+title: "InvestmentMailTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentMailTransactionRequestaspose.finance.ofx.investment/investmentmailtransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentmailtransactionrequest/investmentmailtransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentmailtransactionrequest/inve
 public InvestmentMailTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentMailTransactionRequest](../../investmentmailtransactionrequest)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionrequest)

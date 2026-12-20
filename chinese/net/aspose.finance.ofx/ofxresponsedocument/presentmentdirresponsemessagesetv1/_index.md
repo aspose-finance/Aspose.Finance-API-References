@@ -1,20 +1,20 @@
 ---
-title: PresentmentDirResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDirResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdirresponsemessagesetv1.
+title: "PresentmentDirResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDirResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdirresponsemessagesetv1。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/ofxresponsedocument/presentmentdirresponsemessagesetv1/
 ---
 ## OfxResponseDocument.PresentmentDirResponseMessageSetV1 property
 
-获取或设置 `PresentmentDirResponseMessageSetV1`.
+获取或设置 `PresentmentDirResponseMessageSetV1`。
 
 ```csharp
 public PresentmentDirResponseMessageSetV1 PresentmentDirResponseMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDirResponseMessageSetV1](../../presentmentdirresponsemessagesetv1)
 * class [OfxResponseDocument](../../ofxresponsedocument)

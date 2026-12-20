@@ -1,7 +1,7 @@
 ---
-title: 开始日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置要包含账单的最早日期。
+title: "StartDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置要包含账单的最早日期。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/startdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/startdate/
 public string StartDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

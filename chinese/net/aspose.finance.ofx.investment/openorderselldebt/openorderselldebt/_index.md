@@ -1,7 +1,7 @@
 ---
-title: OpenOrderSellDebt
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 OpenOrderSellDebtaspose.finance.ofx.investment/openorderselldebt 类的新实例。
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 OpenOrderSellDebtaspose.finance.ofx.investment/openorderselldebt 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/openorderselldebt/openorderselldebt/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderselldebt/openorderselldebt/
 public OpenOrderSellDebt()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderSellDebt](../../openorderselldebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderselldebt)

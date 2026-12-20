@@ -1,7 +1,7 @@
 ---
-title: ChallengeResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ChallengeResponseaspose.finance.ofx.signon/challengetransactionresponse/challengeresponse。
+title: "ChallengeResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ChallengeResponseaspose.finance.ofx.signon/challengetransactionresponse/challengeresponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/challengetransactionresponse/challengeresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/challengetransactionresponse/challengeres
 public ChallengeResponse ChallengeResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChallengeResponse](../../challengeresponse)
 * class [ChallengeTransactionResponse](../../challengetransactionresponse)

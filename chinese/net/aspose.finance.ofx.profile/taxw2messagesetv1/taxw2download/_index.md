@@ -1,7 +1,7 @@
 ---
-title: TaxW2Download
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否支持 W2 税表下载。
+title: "TaxW2Download"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否支持 W2 税表下载。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download/
 public bool TaxW2Download { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2MessageSetV1](../../taxw2messagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)

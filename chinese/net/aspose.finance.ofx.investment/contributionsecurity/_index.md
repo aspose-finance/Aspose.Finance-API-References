@@ -18,7 +18,7 @@ public class ContributionSecurity
 
 | 名称 | 描述 |
 | --- | --- |
-| [ContributionSecurity](contributionsecurity)() | 初始化 [`ContributionSecurity`](../contributionsecurity) 类的新实例。 |
+| [ContributionSecurity](contributionsecurity)() | 初始化一个新的 [`ContributionSecurity`](../contributionsecurity) 类实例。 |
 
 ## 属性
 
@@ -26,10 +26,10 @@ public class ContributionSecurity
 | --- | --- |
 | [ContributionAmts](../../aspose.finance.ofx.investment/contributionsecurity/contributionamts) { get; set; } | 获取或设置 [`ContributionAmt`](../contributionamt) 的集合。 |
 | [ContributionPcts](../../aspose.finance.ofx.investment/contributionsecurity/contributionpcts) { get; set; } | 获取或设置 [`ContributionPct`](../contributionpct) 的集合。 |
-| [ContributionType](../../aspose.finance.ofx.investment/contributionsecurity/contributiontype) { get; set; } | 获取或设置当前捐款分配是百分比还是金额。 |
+| [ContributionType](../../aspose.finance.ofx.investment/contributionsecurity/contributiontype) { get; set; } | 获取或设置当前的缴款分配是百分比还是金额。 |
 | [SecurityId](../../aspose.finance.ofx.investment/contributionsecurity/securityid) { get; set; } | 获取或设置 [`SecurityId`](./securityid)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

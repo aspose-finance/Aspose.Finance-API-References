@@ -1,20 +1,20 @@
 ---
-title: ProfileRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ProfileRequestaspose.finance.ofx.profile/profilerequest 类的新实例。
+title: "ProfileRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ProfileRequestaspose.finance.ofx.profile/profilerequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/profilerequest/profilerequest/
 ---
 ## ProfileRequest constructor
 
-初始化 [`ProfileRequest`](../../profilerequest) 类的新实例。
+初始化一个新的 [`ProfileRequest`](../../profilerequest) 类实例。
 
 ```csharp
 public ProfileRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileRequest](../../profilerequest)
 * namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)

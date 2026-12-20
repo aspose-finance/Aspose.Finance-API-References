@@ -1,7 +1,7 @@
 ---
-title: LoanPayment
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款付款。
+title: "贷款付款"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款付款。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx/loanaccountinfo/loanpayment/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanaccountinfo/loanpayment/
 public LoanPaymentAmount LoanPayment { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanPaymentAmount](../../loanpaymentamount)
 * class [LoanAccountInfo](../../loanaccountinfo)

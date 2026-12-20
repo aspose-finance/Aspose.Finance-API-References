@@ -1,5 +1,5 @@
 ---
-title: "地址2"
+title: "Address2"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置地址行 2。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/address2/
 public string Address2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoResponse](../../changeuserinforesponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)

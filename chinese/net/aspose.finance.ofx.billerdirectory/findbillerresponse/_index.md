@@ -25,9 +25,9 @@ public class FindBillerResponse
 | 名称 | 描述 |
 | --- | --- |
 | [BillerInfos](../../aspose.finance.ofx.billerdirectory/findbillerresponse/billerinfos) { get; set; } | 获取或设置 [`BillerInfo`](../billerinfo) 的集合。 |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate) { get; set; } | 获取或设置目录中条目最近一次添加或修改的日期和时间，无论是否是此响应的一部分。 |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate) { get; set; } | 获取或设置目录中条目最近添加或修改的日期和时间，无论是否是此响应的一部分。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)

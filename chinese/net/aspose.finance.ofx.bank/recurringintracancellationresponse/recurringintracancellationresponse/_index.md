@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraCancellationResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse 类的新实例。
+title: "RecurringIntraCancellationResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringintracancellationresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurrin
 public RecurringIntraCancellationResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)

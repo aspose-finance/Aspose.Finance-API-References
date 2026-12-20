@@ -28,7 +28,7 @@ public class BuyMutualFund : AbstractInvestmentBuyTransaction
 | [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 获取或设置 [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy)。 |
 | [RelateFITransactionID](../../aspose.finance.ofx.investment/buymutualfund/relatefitransactionid) { get; set; } | 获取或设置 与共同基金交换相关的交易。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

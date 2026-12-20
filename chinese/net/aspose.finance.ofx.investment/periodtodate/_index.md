@@ -1,14 +1,14 @@
 ---
 title: "PeriodToDate"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "截至本期的累计贡献."
+description: "截至本期的累计贡献。"
 type: docs
 weight: 3370
 url: /zh/net/aspose.finance.ofx.investment/periodtodate/
 ---
 ## PeriodToDate class
 
-截至本期的累计贡献.
+截至本期的累计贡献。
 
 ```csharp
 public class PeriodToDate
@@ -30,7 +30,7 @@ public class PeriodToDate
 | [StartDate](../../aspose.finance.ofx.investment/periodtodate/startdate) { get; set; } | 获取或设置当前期间的开始日期 |
 | [Withdrawals](../../aspose.finance.ofx.investment/periodtodate/withdrawals) { get; set; } |  |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

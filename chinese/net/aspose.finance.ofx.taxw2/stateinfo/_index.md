@@ -24,12 +24,12 @@ public class StateInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | 获取或设置雇主的州 ID。 |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | 获取或设置雇主州 ID。 |
 | [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | 获取或设置州代码。 |
 | [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | 获取或设置已预扣的州所得税。 |
 | [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | 获取或设置州工资、小费等。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)

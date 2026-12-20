@@ -1,7 +1,7 @@
 ---
-title: LoanPrincipal
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款偿还中本金的金额。仅适用于 401k 账户。
+title: "贷款本金"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款偿还中本金的金额。仅适用于 401k 账户。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.investment/investmentbuy/loanprincipal/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/loanprincipal/
 public string LoanPrincipal { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

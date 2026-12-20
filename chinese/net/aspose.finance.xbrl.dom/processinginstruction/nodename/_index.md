@@ -1,7 +1,7 @@
 ---
-title: NodeName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此处理指令的名称。
+title: "NodeName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此处理指令的名称。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.dom/processinginstruction/nodename/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/processinginstruction/nodename/
 public override string NodeName { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProcessingInstruction](../../processinginstruction)
 * namespace [Aspose.Finance.Xbrl.Dom](../../processinginstruction)

@@ -1,20 +1,20 @@
 ---
-title: RewardInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RewardInfoTypeaspose.finance.ofx/rewardinfotype。
+title: "RewardInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RewardInfoTypeaspose.finance.ofx/rewardinfotype."
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo/
 ---
 ## CreditCardStatementResponse.RewardInfo property
 
-获取或设置 [`RewardInfoType`](../../../aspose.finance.ofx/rewardinfotype)。
+获取或设置 [`RewardInfoType`](../../../aspose.finance.ofx/rewardinfotype).
 
 ```csharp
 public RewardInfoType RewardInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RewardInfoType](../../../aspose.finance.ofx/rewardinfotype)
 * class [CreditCardStatementResponse](../../creditcardstatementresponse)

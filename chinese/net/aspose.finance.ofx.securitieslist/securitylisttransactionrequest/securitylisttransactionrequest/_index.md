@@ -1,7 +1,7 @@
 ---
-title: SecurityListTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest 类的新实例。
+title: "SecurityListTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylisttransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/se
 public SecurityListTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListTransactionRequest](../../securitylisttransactionrequest)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest)

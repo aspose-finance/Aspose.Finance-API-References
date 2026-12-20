@@ -1,7 +1,7 @@
 ---
-title: HolderInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 HolderInfoTypeaspose.finance.ofx/holderinfotype。
+title: "HolderInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 HolderInfoTypeaspose.finance.ofx/holderinfotype。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/accountinfo/holderinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/accountinfo/holderinfo/
 public HolderInfoType HolderInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [HolderInfoType](../../holderinfotype)
 * class [AccountInfo](../../accountinfo)

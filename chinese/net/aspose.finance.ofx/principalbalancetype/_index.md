@@ -27,9 +27,9 @@ public class PrincipalBalanceType
 | [BalanceAmount](../../aspose.finance.ofx/principalbalancetype/balanceamount) { get; set; } | 获取或设置当前贷款本金余额 |
 | [DateAsOf](../../aspose.finance.ofx/principalbalancetype/dateasof) { get; set; } | 获取或设置当前贷款余额的日期和时间。 |
 | [PrincipalLoanToDate](../../aspose.finance.ofx/principalbalancetype/principalloantodate) { get; set; } | 获取或设置截至目前已支付的贷款本金总额。 |
-| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate) { get; set; } | 获取或设置截至本年度已支付的本金总额。 |
+| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate) { get; set; } | 获取或设置截至今年已支付的本金总额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

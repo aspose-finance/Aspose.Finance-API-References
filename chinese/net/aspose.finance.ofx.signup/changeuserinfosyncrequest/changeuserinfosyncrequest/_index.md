@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ChangeUserInfoSyncRequestaspose.finance.ofx.signup/changeuserinfosyncrequest 类的新实例。
+title: "ChangeUserInfoSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ChangeUserInfoSyncRequestaspose.finance.ofx.signup/changeuserinfosyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/changeuserinfosyncrequest/changeuserinfosyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinfosyncrequest/changeuserinfos
 public ChangeUserInfoSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoSyncRequest](../../changeuserinfosyncrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncrequest)

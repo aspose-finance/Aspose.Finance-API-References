@@ -1,7 +1,7 @@
 ---
-title: LoanDetail
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanDetailTypeaspose.finance.ofx/loandetailtype。
+title: "LoanDetail"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanDetailTypeaspose.finance.ofx/loandetailtype。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/creditlineinfotype/loandetail/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditlineinfotype/loandetail/
 public LoanDetailType LoanDetail { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanDetailType](../../loandetailtype)
 * class [CreditLineInfoType](../../creditlineinfotype)

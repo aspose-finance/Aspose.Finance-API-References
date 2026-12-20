@@ -1,7 +1,7 @@
 ---
-title: UserId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置其账单数据被返回的用户。
+title: "UserId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置其账单数据被返回的用户。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/
 public string UserId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListResponse](../../presentmentlistresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)

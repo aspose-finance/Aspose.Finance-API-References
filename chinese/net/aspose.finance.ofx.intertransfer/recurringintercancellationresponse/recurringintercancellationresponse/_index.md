@@ -1,7 +1,7 @@
 ---
-title: RecurringInterCancellationResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringInterCancellationResponseaspose.finance.ofx.intertransfer/recurringintercancellationresponse 类的新实例。
+title: "RecurringInterCancellationResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringInterCancellationResponseaspose.finance.ofx.intertransfer/recurringintercancellationresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/recurringintercancellationresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse
 public RecurringInterCancellationResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterCancellationResponse](../../recurringintercancellationresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationresponse)

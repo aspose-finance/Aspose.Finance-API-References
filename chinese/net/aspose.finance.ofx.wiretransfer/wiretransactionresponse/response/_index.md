@@ -1,5 +1,5 @@
 ---
-title: "Response"
+title: "响应"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 WireResponseaspose.finance.ofx.wiretransfer/wireresponse 或 WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/response/
 public AbstractWireResponse Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireResponse](../../abstractwireresponse)
 * class [WireTransactionResponse](../../wiretransactionresponse)

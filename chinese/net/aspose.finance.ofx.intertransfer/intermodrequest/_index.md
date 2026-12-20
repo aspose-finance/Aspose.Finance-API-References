@@ -24,10 +24,10 @@ public class InterModRequest : AbstractInterRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | 获取或设置服务器分配给正在修改的转账的 ID。 |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | 获取或设置服务器分配给被修改传输的 ID。 |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInterRequest](../abstractinterrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

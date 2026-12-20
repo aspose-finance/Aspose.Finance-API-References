@@ -1,7 +1,7 @@
 ---
-title: SyncMode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置同步模式。
+title: "SyncMode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置同步模式。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/syncmode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetcore/syncmode/
 public SyncEnum SyncMode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SyncEnum](../../syncenum)
 * class [MessageSetCore](../../messagesetcore)

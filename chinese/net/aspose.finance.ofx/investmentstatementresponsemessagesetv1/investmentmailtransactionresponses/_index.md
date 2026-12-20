@@ -1,7 +1,7 @@
 ---
-title: InvestmentMailTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse 的集合。
+title: "InvestmentMailTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentmailtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investme
 public List<InvestmentMailTransactionResponse> InvestmentMailTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentMailTransactionResponse](../../../aspose.finance.ofx.investment/investmentmailtransactionresponse)
 * class [InvestmentStatementResponseMessageSetV1](../../investmentstatementresponsemessagesetv1)

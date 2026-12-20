@@ -1,7 +1,7 @@
 ---
-title: BankAccountTo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount 的 to。
+title: "BankAccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount 的 to。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto/
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccount](../../../aspose.finance.ofx/bankaccount)
 * class [WireBeneficiary](../../wirebeneficiary)

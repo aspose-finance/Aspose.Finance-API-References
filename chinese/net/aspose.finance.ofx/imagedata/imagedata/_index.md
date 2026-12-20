@@ -1,7 +1,7 @@
 ---
-title: 图像数据
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ImageDataaspose.finance.ofx/imagedata 类的新实例。
+title: "ImageData"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ImageDataaspose.finance.ofx/imagedata 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/imagedata/imagedata/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/imagedata/imagedata/
 public ImageData()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageData](../../imagedata)
 * namespace [Aspose.Finance.Ofx](../../imagedata)

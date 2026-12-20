@@ -1,14 +1,14 @@
 ---
 title: "InterTransferMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "跨行转账消息集版本1。"
+description: "跨行转账消息集第 1 版。"
 type: docs
 weight: 4560
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/
 ---
 ## InterTransferMessageSetV1 class
 
-跨行转账消息集版本1。
+跨行转账消息集第 1 版。
 
 ```csharp
 public class InterTransferMessageSetV1 : AbstractMessageSetVersion
@@ -31,7 +31,7 @@ public class InterTransferMessageSetV1 : AbstractMessageSetVersion
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 | [TransferProfile](../../aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile) { get; set; } | 获取或设置 [`TransferProfile`](./transferprofile)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,20 +1,20 @@
 ---
-title: EscrowPMIBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置托管中的 PMI 余额。
+title: "EscrowPMIBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置托管中 PMI 的余额。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.loan/escrowbalance/escrowpmibalance/
 ---
 ## EscrowBalance.EscrowPMIBalance property
 
-获取或设置托管中的 PMI 余额。
+获取或设置托管中 PMI 的余额。
 
 ```csharp
 public string EscrowPMIBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowBalance](../../escrowbalance)
 * namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)

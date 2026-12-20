@@ -1,7 +1,7 @@
 ---
-title: OptionAction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置期权操作类型。
+title: "选项操作"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置期权操作类型。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/closureoption/optionaction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/closureoption/optionaction/
 public OptionActionEnum OptionAction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [OptionActionEnum](../../optionactionenum)
 * class [ClosureOption](../../closureoption)

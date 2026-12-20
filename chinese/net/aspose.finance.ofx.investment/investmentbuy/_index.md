@@ -1,14 +1,14 @@
 ---
 title: "InvestmentBuy"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资买入交易类。"
+description: "Investment buy transaction 类。"
 type: docs
 weight: 2950
 url: /zh/net/aspose.finance.ofx.investment/investmentbuy/
 ---
 ## InvestmentBuy class
 
-投资买入交易类。
+Investment buy transaction 类。
 
 ```csharp
 public class InvestmentBuy : AbstractInvestmentTransaction
@@ -25,8 +25,8 @@ public class InvestmentBuy : AbstractInvestmentTransaction
 | 名称 | 描述 |
 | --- | --- |
 | [Commission](../../aspose.finance.ofx.investment/investmentbuy/commission) { get; set; } | 获取或设置交易佣金。 |
-| [Currency](../../aspose.finance.ofx.investment/investmentbuy/currency) { get; set; } | 获取或设置[`Currency`](./currency)。 |
-| [Fees](../../aspose.finance.ofx.investment/investmentbuy/fees) { get; set; } | 获取或设置适用于交易的费用。 |
+| [Currency](../../aspose.finance.ofx.investment/investmentbuy/currency) { get; set; } | 获取或设置 [`Currency`](./currency)。 |
+| [Fees](../../aspose.finance.ofx.investment/investmentbuy/fees) { get; set; } | 获取或设置交易适用的费用。 |
 | [Investment401kSource](../../aspose.finance.ofx.investment/investmentbuy/investment401ksource) { get; set; } | 获取或设置此交易的资金来源。 |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | 获取或设置 [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)。 |
 | [Load](../../aspose.finance.ofx.investment/investmentbuy/load) { get; set; } | 获取或设置交易的负载。 |
@@ -42,10 +42,10 @@ public class InvestmentBuy : AbstractInvestmentTransaction
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/investmentbuy/subaccountsecurity) { get; set; } | 获取或设置该证券的子账户类型 |
 | [Taxes](../../aspose.finance.ofx.investment/investmentbuy/taxes) { get; set; } | 获取或设置交易的税费。 |
 | [Total](../../aspose.finance.ofx.investment/investmentbuy/total) { get; set; } | 获取或设置交易总额。 |
-| [UnitPrice](../../aspose.finance.ofx.investment/investmentbuy/unitprice) { get; set; } | 获取或设置每个常用报价单位的价格。不包括加价/折价。股票、共同基金等的股价。债券的面值百分比。期权的每股（而非合约）价格。 |
-| [Units](../../aspose.finance.ofx.investment/investmentbuy/units) { get; set; } | 获取或设置单位。用于除股票拆分之外的基于证券的操作。股票、共同基金等的股份。债券的面值。期权的合约。 |
+| [UnitPrice](../../aspose.finance.ofx.investment/investmentbuy/unitprice) { get; set; } | 获取或设置常用报价单位的价格。不包括加价/折扣。股票、共同基金等的股价。债券的面值百分比。期权的每股（而非每合约）价格。 |
+| [Units](../../aspose.finance.ofx.investment/investmentbuy/units) { get; set; } | 获取或设置单位。用于除股票拆分之外的证券相关操作。股票、共同基金等的股份。债券的面值。期权的合约数量。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -1,7 +1,7 @@
 ---
-title: AppendChild
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 将节点 newChild 添加到此节点子节点列表的末尾。
+title: "AppendChild"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "将节点 newChild 添加到此节点子节点列表的末尾。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.xbrl.dom/node/appendchild/
@@ -18,7 +18,7 @@ public Node AppendChild(Node node)
 | --- | --- | --- |
 | node | 节点 |  |
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

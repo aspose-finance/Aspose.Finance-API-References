@@ -1,7 +1,7 @@
 ---
-title: InvestmentPosition
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentPositionaspose.finance.ofx.investment/investmentposition 类的新实例。
+title: "投资头寸"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentPositionaspose.finance.ofx.investment/investmentposition 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentposition/investmentposition/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/investmentposition
 public InvestmentPosition()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentPosition](../../investmentposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)

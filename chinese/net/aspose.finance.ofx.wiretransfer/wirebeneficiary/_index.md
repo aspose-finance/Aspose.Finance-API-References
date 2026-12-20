@@ -18,7 +18,7 @@ public class WireBeneficiary
 
 | 名称 | 描述 |
 | --- | --- |
-| [WireBeneficiary](wirebeneficiary)() | 初始化一个新的 [`WireBeneficiary`](../wirebeneficiary) 类实例。 |
+| [WireBeneficiary](wirebeneficiary)() | 初始化 [`WireBeneficiary`](../wirebeneficiary) 类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class WireBeneficiary
 | [Memo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/memo) { get; set; } | 获取或设置受益人的信息。 |
 | [Name](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/name) { get; set; } | 获取或设置受益人的名称。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)

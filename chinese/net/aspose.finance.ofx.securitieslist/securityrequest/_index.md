@@ -18,17 +18,17 @@ public class SecurityRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [SecurityRequest](securityrequest)() | 初始化一个新的 [`SecurityRequest`](../securityrequest) 类的实例。 |
+| [SecurityRequest](securityrequest)() | 初始化 [`SecurityRequest`](../securityrequest) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | 获取或设置证券的 FI 特定 ID。 |
+| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | 获取或设置该证券的 FI 特定 ID。 |
 | [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid) { get; set; } | 获取或设置 [`SecurityId`](./securityid)。 |
 | [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker) { get; set; } | 获取或设置股票代码。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

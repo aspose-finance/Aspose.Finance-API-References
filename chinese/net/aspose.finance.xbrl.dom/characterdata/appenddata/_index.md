@@ -1,7 +1,7 @@
 ---
-title: AppendData
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 将字符串追加到节点字符数据的末尾。
+title: "AppendData"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "将字符串追加到节点字符数据的末尾。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.dom/characterdata/appenddata/
@@ -18,7 +18,7 @@ public virtual void AppendData(string data)
 | --- | --- | --- |
 | value | String | 内容数据。 |
 
-### 另请参阅
+### 另请参见
 
 * class [CharacterData](../../characterdata)
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)

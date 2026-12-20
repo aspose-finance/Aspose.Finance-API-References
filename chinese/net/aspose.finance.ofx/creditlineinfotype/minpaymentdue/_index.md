@@ -1,7 +1,7 @@
 ---
-title: MinPaymentDue
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置最低应付金额。
+title: "MinPaymentDue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置最低应付金额。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/creditlineinfotype/minpaymentdue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditlineinfotype/minpaymentdue/
 public string MinPaymentDue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditLineInfoType](../../creditlineinfotype)
 * namespace [Aspose.Finance.Ofx](../../creditlineinfotype)

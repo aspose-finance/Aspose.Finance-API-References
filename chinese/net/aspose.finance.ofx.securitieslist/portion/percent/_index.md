@@ -1,20 +1,20 @@
 ---
 title: "Percent"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置基金中属于此资产类别的比例。"
+description: "获取或设置基金中属于此资产类别的百分比。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.securitieslist/portion/percent/
 ---
 ## Portion.Percent property
 
-获取或设置基金中属于此资产类别的比例。
+获取或设置基金中属于此资产类别的百分比。
 
 ```csharp
 public string Percent { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Portion](../../portion)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../portion)

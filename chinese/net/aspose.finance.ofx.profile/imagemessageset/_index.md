@@ -26,7 +26,7 @@ public class ImageMessageSet : AbstractMessageSet
 | --- | --- |
 | [ImageMessageSetV1](../../aspose.finance.ofx.profile/imagemessageset/imagemessagesetv1) { get; set; } | 获取或设置 [`ImageMessageSetV1`](./imagemessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

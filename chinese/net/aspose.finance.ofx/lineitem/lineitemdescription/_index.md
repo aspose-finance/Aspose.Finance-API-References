@@ -1,7 +1,7 @@
 ---
-title: LineItemDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置行项目的描述。
+title: "LineItemDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置行项目的描述。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/lineitem/lineitemdescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/lineitem/lineitemdescription/
 public string LineItemDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LineItem](../../lineitem)
 * namespace [Aspose.Finance.Ofx](../../lineitem)

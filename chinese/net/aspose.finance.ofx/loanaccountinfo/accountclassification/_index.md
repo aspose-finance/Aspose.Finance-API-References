@@ -1,7 +1,7 @@
 ---
-title: AccountClassification
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户分类。
+title: "AccountClassification"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户分类。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loanaccountinfo/accountclassification/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanaccountinfo/accountclassification/
 public AccountClassificationEnum AccountClassification { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [AccountClassificationEnum](../../accountclassificationenum)
 * class [LoanAccountInfo](../../loanaccountinfo)

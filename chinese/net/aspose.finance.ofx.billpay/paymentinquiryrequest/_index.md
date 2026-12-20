@@ -18,15 +18,15 @@ public class PaymentInquiryRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentInquiryRequest](paymentinquiryrequest)() | 初始化一个新的 [`PaymentInquiryRequest`](../paymentinquiryrequest) 类实例。 |
+| [PaymentInquiryRequest](paymentinquiryrequest)() | 初始化[`PaymentInquiryRequest`](../paymentinquiryrequest)类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid) { get; set; } | 获取或设置服务器分配给被查询付款的 ID。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid) { get; set; } | 获取或设置服务器分配给被查询付款的ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

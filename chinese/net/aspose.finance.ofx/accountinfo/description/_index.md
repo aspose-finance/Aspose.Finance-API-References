@@ -1,20 +1,20 @@
 ---
 title: "描述"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置账户的描述。"
+description: "获取或设置账户的描述"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/accountinfo/description/
 ---
 ## AccountInfo.Description property
 
-获取或设置账户的描述。
+获取或设置账户的描述
 
 ```csharp
 public string Description { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfo](../../accountinfo)
 * namespace [Aspose.Finance.Ofx](../../accountinfo)

@@ -1,20 +1,20 @@
 ---
-title: StopCheckSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest 的集合。
+title: "StopCheckSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest 的集合。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests/
 ---
 ## BankRequestMessageSetV1.StopCheckSyncRequests property
 
-获取或设置 [`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest) 的集合。
+获取或设置集合的 [`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest)。
 
 ```csharp
 public List<StopCheckSyncRequest> StopCheckSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckSyncRequest](../../../aspose.finance.ofx.bank/stopchecksyncrequest)
 * class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)

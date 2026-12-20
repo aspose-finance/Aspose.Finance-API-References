@@ -1,7 +1,7 @@
 ---
-title: CurrencyRate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置十进制表示的比率。
+title: "CurrencyRate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置十进制表示的比率。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/currency/currencyrate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/currency/currencyrate/
 public string CurrencyRate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Currency](../../currency)
 * namespace [Aspose.Finance.Ofx](../../currency)

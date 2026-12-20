@@ -18,11 +18,11 @@ public class PresentationLink
 
 | 名称 | 描述 |
 | --- | --- |
-| [Locators](../../aspose.finance.xbrl/presentationlink/locators) { get; } | 获取 [`Loc`](../loc) 的集合。 |
-| [PresentationArcs](../../aspose.finance.xbrl/presentationlink/presentationarcs) { get; } | 获取 [`PresentationArc`](../presentationarc) 的集合。 |
+| [Locators](../../aspose.finance.xbrl/presentationlink/locators) { get; } | 获取[`Loc`](../loc)的集合。 |
+| [PresentationArcs](../../aspose.finance.xbrl/presentationlink/presentationarcs) { get; } | 获取[`PresentationArc`](../presentationarc)的集合。 |
 | [Role](../../aspose.finance.xbrl/presentationlink/role) { get; set; } | 获取或设置角色。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

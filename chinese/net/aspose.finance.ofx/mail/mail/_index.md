@@ -1,7 +1,7 @@
 ---
-title: Mail
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Mailaspose.finance.ofx/mail 类的新实例。
+title: "Mail"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Mailaspose.finance.ofx/mail 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/mail/mail/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/mail/mail/
 public Mail()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../mail)
 * namespace [Aspose.Finance.Ofx](../../mail)

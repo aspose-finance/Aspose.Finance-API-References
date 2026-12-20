@@ -24,10 +24,10 @@ public class Other
 
 | 名称 | 描述 |
 | --- | --- |
-| [OtherAmount](../../aspose.finance.ofx.taxw2/other/otheramount) { get; set; } | 获取或设置第 14 框的美元金额。 |
-| [OtherDescription](../../aspose.finance.ofx.taxw2/other/otherdescription) { get; set; } | 获取或设置第 14 框的描述。 |
+| [OtherAmount](../../aspose.finance.ofx.taxw2/other/otheramount) { get; set; } | 获取或设置 Box 14 条目的美元金额。 |
+| [OtherDescription](../../aspose.finance.ofx.taxw2/other/otherdescription) { get; set; } | 获取或设置 Box 14 条目描述。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)

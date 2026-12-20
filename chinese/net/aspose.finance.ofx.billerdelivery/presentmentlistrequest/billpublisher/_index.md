@@ -1,20 +1,20 @@
 ---
-title: BillPublisher
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单发布者的官方标准名称。
+title: "BillPublisher"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 bill publisher 的官方标准名称。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpublisher/
 ---
 ## PresentmentListRequest.BillPublisher property
 
-获取或设置账单发布者的官方标准名称。
+获取或设置 bill publisher 的官方标准名称。
 
 ```csharp
 public string BillPublisher { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

@@ -1,7 +1,7 @@
 ---
-title: ReturnOfCapital
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital 类的新实例。
+title: "ReturnOfCapital"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/returnofcapital/returnofcapital/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/returnofcapital/returnofcapital/
 public ReturnOfCapital()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ReturnOfCapital](../../returnofcapital)
 * namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)

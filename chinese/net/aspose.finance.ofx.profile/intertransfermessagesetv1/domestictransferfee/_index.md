@@ -1,7 +1,7 @@
 ---
-title: DomesticTransferFee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置国内跨行转账的标准费用。
+title: "DomesticTransferFee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置国内跨行转账的标准费用。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransferfee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransf
 public string DomesticTransferFee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)

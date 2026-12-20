@@ -1,20 +1,20 @@
 ---
-title: BankMailSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BankMailSyncRequestaspose.finance.ofx.bank/bankmailsyncrequest 类的新实例.
+title: "BankMailSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BankMailSyncRequestaspose.finance.ofx.bank/bankmailsyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/bankmailsyncrequest/bankmailsyncrequest/
 ---
 ## BankMailSyncRequest constructor
 
-初始化 [`BankMailSyncRequest`](../../bankmailsyncrequest) 类的新实例.
+初始化 [`BankMailSyncRequest`](../../bankmailsyncrequest) 类的新实例。
 
 ```csharp
 public BankMailSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankMailSyncRequest](../../bankmailsyncrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)

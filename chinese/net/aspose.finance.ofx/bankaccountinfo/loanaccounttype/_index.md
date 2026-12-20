@@ -1,7 +1,7 @@
 ---
-title: LoanAccountType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款账户类型
+title: "LoanAccountType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款账户类型"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/bankaccountinfo/loanaccounttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccountinfo/loanaccounttype/
 public LoanAccountEnum LoanAccountType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [LoanAccountEnum](../../loanaccountenum)
 * class [BankAccountInfo](../../bankaccountinfo)

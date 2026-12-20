@@ -1,7 +1,7 @@
 ---
-title: StatementImage
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StatementImageaspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage。
+title: "StatementImage"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StatementImageaspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage。"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimag
 public StatementImage StatementImage { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementImage](../../statementimage)
 * class [PresentmentBillInfo](../../presentmentbillinfo)

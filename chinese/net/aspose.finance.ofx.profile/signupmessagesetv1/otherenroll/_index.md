@@ -1,7 +1,7 @@
 ---
-title: OtherEnroll
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 OtherEnrollaspose.finance.ofx.profile/signupmessagesetv1/otherenroll。
+title: "OtherEnroll"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 OtherEnrollaspose.finance.ofx.profile/signupmessagesetv1/otherenroll。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.profile/signupmessagesetv1/otherenroll/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signupmessagesetv1/otherenroll/
 public OtherEnroll OtherEnroll { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OtherEnroll](../../otherenroll)
 * class [SignupMessageSetV1](../../signupmessagesetv1)

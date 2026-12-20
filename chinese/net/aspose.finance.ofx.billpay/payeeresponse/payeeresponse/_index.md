@@ -1,7 +1,7 @@
 ---
-title: PayeeResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PayeeResponseaspose.finance.ofx.billpay/payeeresponse 类的新实例。
+title: "PayeeResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PayeeResponseaspose.finance.ofx.billpay/payeeresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/payeeresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/payeeresponse/
 public PayeeResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayeeResponse](../../payeeresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeeresponse)

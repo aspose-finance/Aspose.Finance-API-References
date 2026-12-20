@@ -1,20 +1,20 @@
 ---
 title: "Include"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置是否在报表下载中包含职位。"
+description: "获取或设置是否在报表下载中包含仓位。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/incposition/include/
 ---
 ## IncPosition.Include property
 
-获取或设置是否在报表下载中包含职位。
+获取或设置是否在报表下载中包含仓位。
 
 ```csharp
 public bool Include { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncPosition](../../incposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../incposition)

@@ -1,14 +1,14 @@
 ---
 title: "IncTransaction"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Include transactions 类"
+description: "包含交易类"
 type: docs
 weight: 2350
 url: /zh/net/aspose.finance.ofx/inctransaction/
 ---
 ## IncTransaction class
 
-Include transactions 类
+包含交易类
 
 ```csharp
 public class IncTransaction
@@ -25,10 +25,10 @@ public class IncTransaction
 | 名称 | 描述 |
 | --- | --- |
 | [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | 获取或设置请求的对账单结束日期 |
-| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | 获取或设置是否包含交易的标志 |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | 获取或设置是否包含交易标志 |
 | [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | 获取或设置请求的对账单开始日期 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

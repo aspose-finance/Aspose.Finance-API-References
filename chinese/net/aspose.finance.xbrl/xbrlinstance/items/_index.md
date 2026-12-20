@@ -1,5 +1,5 @@
 ---
-title: "项"
+title: "Items"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取 XBRL 实例中 Itemaspose.finance.xbrl/item 对象的集合。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/items/
 public List<Item> Items { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Item](../../item)
 * class [XbrlInstance](../../xbrlinstance)

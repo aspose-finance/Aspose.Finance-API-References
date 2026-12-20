@@ -1,20 +1,20 @@
 ---
-title: BillTableStructureRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillTableStructureRequestaspose.finance.ofx.billerdelivery/billtablestructurerequest 类的一个新实例。
+title: "BillTableStructureRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillTableStructureRequestaspose.finance.ofx.billerdelivery/billtablestructurerequest 类的新实例."
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billtablestructurerequest/
 ---
 ## BillTableStructureRequest constructor
 
-初始化 [`BillTableStructureRequest`](../../billtablestructurerequest) 类的一个新实例。
+初始化 [`BillTableStructureRequest`](../../billtablestructurerequest) 类的新实例.
 
 ```csharp
 public BillTableStructureRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillTableStructureRequest](../../billtablestructurerequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest)

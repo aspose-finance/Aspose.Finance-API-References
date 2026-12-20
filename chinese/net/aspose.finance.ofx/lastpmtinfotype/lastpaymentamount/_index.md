@@ -1,7 +1,7 @@
 ---
-title: LastPaymentAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户收到的付款金额。
+title: "LastPaymentAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户收到的付款金额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/
 public string LastPaymentAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LastPmtInfoType](../../lastpmtinfotype)
 * namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)

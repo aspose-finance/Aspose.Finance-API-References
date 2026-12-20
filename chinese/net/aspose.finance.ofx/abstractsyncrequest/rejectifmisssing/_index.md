@@ -1,7 +1,7 @@
 ---
-title: RejectIfMisssing
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果是，则在客户端令牌过期时不处理请求.
+title: "RejectIfMisssing"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果是，则在客户端令牌过期时不处理请求。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/
 public bool RejectIfMisssing { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)

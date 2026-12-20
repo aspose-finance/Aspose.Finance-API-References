@@ -1,20 +1,20 @@
 ---
-title: OtherNonvest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置其他非归属贡献。
+title: "OtherNonvest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置其他非归属捐款。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/contributions/othernonvest/
 ---
 ## Contributions.OtherNonvest property
 
-获取或设置其他非归属贡献。
+获取或设置其他非归属捐款。
 
 ```csharp
 public string OtherNonvest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

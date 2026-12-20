@@ -1,7 +1,7 @@
 ---
-title: IncludeJanuaryMarch
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否包括一月和三月的金额。
+title: "IncludeJanuaryMarch"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否包括一月和三月的金额。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch/
 public bool IncludeJanuaryMarch { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098T_V100](../../tax1098t_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)

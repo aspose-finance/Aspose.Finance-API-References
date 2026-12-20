@@ -1,5 +1,5 @@
 ---
-title: "Priority"
+title: "优先级"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置弧的优先级。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arc/priority/
 public int Priority { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../../arc)
 * namespace [Aspose.Finance.Xbrl](../../arc)

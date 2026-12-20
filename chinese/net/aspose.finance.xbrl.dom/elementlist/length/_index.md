@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/elementlist/length/
 public int Length { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ElementList](../../elementlist)
 * namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)

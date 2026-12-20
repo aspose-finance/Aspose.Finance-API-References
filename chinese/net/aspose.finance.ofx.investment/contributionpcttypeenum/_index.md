@@ -18,15 +18,15 @@ public enum ContributionPctTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| PRETAXCONTRIBPCT | `0` | 每位新员工税前贡献分配给此证券的比例 |
-| AFTERTAXCONTRIBPCT | `1` | 每位新员工税后贡献分配给此证券的比例。 |
-| MATCHCONTRIBPCT | `2` | 每位新雇主匹配贡献分配给此证券的比例 |
-| PROFITSHARINGCONTRIBPCT | `3` | 每位新雇主利润分享贡献分配给此证券的比例。 |
-| ROLLOVERCONTRIBPCT | `4` | 新转入贡献分配给此证券的比例。 |
-| OTHERVESTPCT | `5` | 每位新其他雇主贡献分配给此证券的比例。 |
-| OTHERNONVESTPCT | `6` | 每位新其他员工贡献分配给此证券的比例。 |
+| PRETAXCONTRIBPCT | `0` | 每位新员工税前贡献分配给此证券的百分比 |
+| AFTERTAXCONTRIBPCT | `1` | 每位新员工税后贡献分配给此证券的百分比。 |
+| MATCHCONTRIBPCT | `2` | 每位新雇主匹配贡献分配给此证券的百分比 |
+| PROFITSHARINGCONTRIBPCT | `3` | 每位新雇主利润分享贡献分配给此证券的百分比。 |
+| ROLLOVERCONTRIBPCT | `4` | 新滚存贡献分配给此证券的百分比。 |
+| OTHERVESTPCT | `5` | 每位新其他雇主贡献分配给此证券的百分比。 |
+| OTHERNONVESTPCT | `6` | 每位新其他员工贡献分配给此证券的百分比。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

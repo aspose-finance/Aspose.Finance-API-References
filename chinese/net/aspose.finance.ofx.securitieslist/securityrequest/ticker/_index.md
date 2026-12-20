@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securityrequest/ticker/
 public string Ticker { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityRequest](../../securityrequest)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)

@@ -26,7 +26,7 @@ public class SignupMessageSet : AbstractMessageSet
 | --- | --- |
 | [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | 获取或设置 [`SignupMessageSetV1`](./signupmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

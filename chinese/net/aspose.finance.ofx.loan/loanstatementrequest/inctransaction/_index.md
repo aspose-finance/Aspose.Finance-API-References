@@ -1,7 +1,7 @@
 ---
-title: IncTransaction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction。
+title: "IncTransaction"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.loan/loanstatementrequest/inctransaction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementrequest/inctransaction/
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
 * class [LoanStatementRequest](../../loanstatementrequest)

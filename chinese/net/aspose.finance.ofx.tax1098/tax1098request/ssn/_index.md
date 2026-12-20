@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098request/ssn/
 public string SSN { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098Request](../../tax1098request)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098request)

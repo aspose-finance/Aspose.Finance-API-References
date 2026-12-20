@@ -1,7 +1,7 @@
 ---
-title: 单价
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置单价。
+title: "UnitPrice"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置单价。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.investment/investmentposition/unitprice/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/unitprice/
 public string UnitPrice { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentPosition](../../investmentposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)

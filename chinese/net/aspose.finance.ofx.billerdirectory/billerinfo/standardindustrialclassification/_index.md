@@ -1,7 +1,7 @@
 ---
-title: StandardIndustrialClassification
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单人的标准行业分类代码。
+title: "标准行业分类"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单人的标准行业分类代码。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/standardindustrialclassification/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/standardindustrialcla
 public string StandardIndustrialClassification { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillerInfo](../../billerinfo)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)

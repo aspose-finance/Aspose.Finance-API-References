@@ -1,7 +1,7 @@
 ---
-title: CheckNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置支票号码。
+title: "CheckNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置支票号码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/checkmailresponse/checknumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/checkmailresponse/checknumber/
 public string CheckNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CheckMailResponse](../../checkmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)

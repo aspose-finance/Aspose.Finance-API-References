@@ -1,7 +1,7 @@
 ---
-title: AggregateProfit
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置累计盈亏。
+title: "AggregateProfit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置累计盈亏。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/aggregateprofit/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/aggregateprofit/
 public string AggregateProfit { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099B_V100](../../tax1099b_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)

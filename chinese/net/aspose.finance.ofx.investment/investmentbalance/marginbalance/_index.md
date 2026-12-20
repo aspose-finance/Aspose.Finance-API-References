@@ -1,7 +1,7 @@
 ---
-title: MarginBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置保证金余额。正余额表示现金余额为正，负余额表示客户已借入资金。
+title: "MarginBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置保证金余额。正余额表示现金余额为正，负余额表示客户已借入资金。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/investmentbalance/marginbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbalance/marginbalance/
 public string MarginBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBalance](../../investmentbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)

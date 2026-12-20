@@ -1,7 +1,7 @@
 ---
-title: PreTax
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置税前收益。
+title: "PreTax"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置税前收益。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/earnings/pretax/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/earnings/pretax/
 public string PreTax { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)

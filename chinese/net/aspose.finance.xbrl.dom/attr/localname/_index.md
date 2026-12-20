@@ -1,7 +1,7 @@
 ---
-title: 本地名称
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取属性的本地名称。
+title: "本地名称"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取属性的本地名称。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl.dom/attr/localname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/attr/localname/
 public string LocalName { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)

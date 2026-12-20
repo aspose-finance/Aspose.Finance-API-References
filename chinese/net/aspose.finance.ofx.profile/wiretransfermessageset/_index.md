@@ -18,7 +18,7 @@ public class WireTransferMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [WireTransferMessageSet](wiretransfermessageset)() | 初始化 [`WireTransferMessageSet`](../wiretransfermessageset) 类的新实例。 |
+| [WireTransferMessageSet](wiretransfermessageset)() | 初始化一个新的 [`WireTransferMessageSet`](../wiretransfermessageset) 类的实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class WireTransferMessageSet : AbstractMessageSet
 | --- | --- |
 | [WireTransferMessageSetV1](../../aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1) { get; set; } | 获取或设置 [`WireTransferMessageSetV1`](./wiretransfermessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,7 +1,7 @@
 ---
-title: LineItem
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LineItemaspose.finance.ofx/lineitem 类的新实例。
+title: "LineItem"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LineItemaspose.finance.ofx/lineitem 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/lineitem/lineitem/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/lineitem/lineitem/
 public LineItem()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LineItem](../../lineitem)
 * namespace [Aspose.Finance.Ofx](../../lineitem)

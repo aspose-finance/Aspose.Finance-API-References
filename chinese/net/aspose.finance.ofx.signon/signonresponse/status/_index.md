@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx.signon/signonresponse/status/
 ---
 ## SignonResponse.Status property
 
-获取或设置 `Status`.
+获取或设置 `Status`。
 
 ```csharp
 public Status Status { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Status](../../../aspose.finance.ofx/status)
 * class [SignonResponse](../../signonresponse)

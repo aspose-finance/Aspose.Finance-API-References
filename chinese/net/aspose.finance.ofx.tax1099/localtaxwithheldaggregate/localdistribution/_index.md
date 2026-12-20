@@ -1,7 +1,7 @@
 ---
-title: LocalDistribution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置本地分配。
+title: "LocalDistribution"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置本地分配。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribut
 public string LocalDistribution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)

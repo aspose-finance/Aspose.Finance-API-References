@@ -1,7 +1,7 @@
 ---
-title: RewardInfoType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RewardInfoTypeaspose.finance.ofx/rewardinfotype 类的新实例。
+title: "RewardInfoType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RewardInfoTypeaspose.finance.ofx/rewardinfotype 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/rewardinfotype/rewardinfotype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/rewardinfotype/rewardinfotype/
 public RewardInfoType()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RewardInfoType](../../rewardinfotype)
 * namespace [Aspose.Finance.Ofx](../../rewardinfotype)

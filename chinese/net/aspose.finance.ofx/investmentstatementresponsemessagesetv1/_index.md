@@ -18,7 +18,7 @@ public class InvestmentStatementResponseMessageSetV1 : AbstractResponseMessageSe
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentStatementResponseMessageSetV1](investmentstatementresponsemessagesetv1)() | 初始化 [`InvestmentStatementResponseMessageSetV1`](../investmentstatementresponsemessagesetv1) 类的新实例。 |
+| [InvestmentStatementResponseMessageSetV1](investmentstatementresponsemessagesetv1)() | 初始化一个新的 [`InvestmentStatementResponseMessageSetV1`](../investmentstatementresponsemessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class InvestmentStatementResponseMessageSetV1 : AbstractResponseMessageSe
 | [InvestmentStatementEndTransactionResponses](../../aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementendtransactionresponses) { get; set; } | 获取或设置 [`InvestmentStatementEndTransactionResponse`](../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse) 的集合。 |
 | [InvestmentStatementTransactionResponses](../../aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementtransactionresponses) { get; set; } | 获取或设置 [`InvestmentStatementTransactionResponse`](../../aspose.finance.ofx.investment/investmentstatementtransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

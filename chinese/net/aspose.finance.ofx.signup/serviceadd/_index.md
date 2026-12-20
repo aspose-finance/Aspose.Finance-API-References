@@ -18,15 +18,15 @@ public class ServiceAdd : AbstractServiceAction
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServiceAdd](serviceadd)() | 初始化 [`ServiceAdd`](../serviceadd) 类的新实例。 |
+| [ServiceAdd](serviceadd)() | 初始化一个新的 [`ServiceAdd`](../serviceadd) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的目标。 |
+| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractServiceAction](../abstractserviceaction)
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)

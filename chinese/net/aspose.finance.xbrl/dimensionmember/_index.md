@@ -1,7 +1,7 @@
 ---
 title: "DimensionMember"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "该类表示维度成员。它定义于 https//www.xbrl.org/specification/dimensions/rec-2012-01-25/dimensions-rec-2006-09-18corrected-errata-2012-01-25-clean.html。"
+description: "该类表示维度成员。它定义在 https//www.xbrl.org/specification/dimensions/rec-2012-01-25/dimensions-rec-2006-09-18corrected-errata-2012-01-25-clean.html。"
 type: docs
 weight: 6650
 url: /zh/net/aspose.finance.xbrl/dimensionmember/
@@ -18,8 +18,8 @@ public class DimensionMember
 
 | 名称 | 描述 |
 | --- | --- |
-| [DimensionMember](dimensionmember#constructor)(Concept, Concept) | 初始化一个显式的 [`DimensionMember`](../dimensionmember) 类实例。 |
-| [DimensionMember](dimensionmember#constructor_1)(Concept, Element) | 初始化一个类型化的 [`DimensionMember`](../dimensionmember) 类实例。 |
+| [DimensionMember](dimensionmember#constructor)(Concept, Concept) | 初始化显式 [`DimensionMember`](../dimensionmember) 类的新实例。 |
+| [DimensionMember](dimensionmember#constructor_1)(Concept, Element) | 初始化类型化 [`DimensionMember`](../dimensionmember) 类的新实例。 |
 
 ## 属性
 
@@ -30,7 +30,7 @@ public class DimensionMember
 | [IsExplicit](../../aspose.finance.xbrl/dimensionmember/isexplicit) { get; } | 获取此维度成员是否为显式。 |
 | [TypedMemberElement](../../aspose.finance.xbrl/dimensionmember/typedmemberelement) { get; } | 如果它是类型化维度成员，则获取成员元素。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

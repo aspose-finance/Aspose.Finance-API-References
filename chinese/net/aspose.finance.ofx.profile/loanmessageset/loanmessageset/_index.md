@@ -1,7 +1,7 @@
 ---
-title: LoanMessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanMessageSetaspose.finance.ofx.profile/loanmessageset 类的新实例。
+title: "LoanMessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanMessageSetaspose.finance.ofx.profile/loanmessageset 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/loanmessageset/loanmessageset/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/loanmessageset/loanmessageset/
 public LoanMessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanMessageSet](../../loanmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../loanmessageset)

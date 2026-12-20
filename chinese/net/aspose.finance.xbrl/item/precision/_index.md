@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/precision/
 public int Precision { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Item](../../item)
 * namespace [Aspose.Finance.Xbrl](../../item)

@@ -1,20 +1,20 @@
 ---
-title: TransactionAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易金额。
+title: "TransactionAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易金额."
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/pendingtransaction/transactionamount/
 ---
 ## PendingTransaction.TransactionAmount property
 
-获取或设置交易金额。
+获取或设置交易金额.
 
 ```csharp
 public string TransactionAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PendingTransaction](../../pendingtransaction)
 * namespace [Aspose.Finance.Ofx](../../pendingtransaction)

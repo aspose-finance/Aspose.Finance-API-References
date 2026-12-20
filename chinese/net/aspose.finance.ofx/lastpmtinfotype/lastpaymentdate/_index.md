@@ -1,7 +1,7 @@
 ---
-title: LastPaymentDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户收到的最后付款日期。
+title: "LastPaymentDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户收到的最后付款日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/
 public string LastPaymentDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LastPmtInfoType](../../lastpmtinfotype)
 * namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)

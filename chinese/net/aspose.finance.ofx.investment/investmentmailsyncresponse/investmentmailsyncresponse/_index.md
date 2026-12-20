@@ -1,7 +1,7 @@
 ---
-title: InvestmentMailSyncResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentMailSyncResponseaspose.finance.ofx.investment/investmentmailsyncresponse 类的新实例。
+title: "InvestmentMailSyncResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentMailSyncResponseaspose.finance.ofx.investment/investmentmailsyncresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentmailsyncresponse/investmentmailsyncresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentmailsyncresponse/investment
 public InvestmentMailSyncResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentMailSyncResponse](../../investmentmailsyncresponse)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse)

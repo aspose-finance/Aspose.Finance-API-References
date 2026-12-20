@@ -1,7 +1,7 @@
 ---
-title: Tax1099TransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest 类的新实例。
+title: "Tax1099TransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099transactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099transac
 public Tax1099TransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099TransactionRequest](../../tax1099transactionrequest)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099transactionrequest)

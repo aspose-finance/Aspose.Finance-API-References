@@ -1,14 +1,14 @@
 ---
 title: "LoanMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "贷款消息集版本1。"
+description: "贷款消息集第 1 版。"
 type: docs
 weight: 4600
 url: /zh/net/aspose.finance.ofx.profile/loanmessagesetv1/
 ---
 ## LoanMessageSetV1 class
 
-贷款消息集版本1。
+贷款消息集第 1 版。
 
 ```csharp
 public class LoanMessageSetV1 : AbstractMessageSetVersion
@@ -18,7 +18,7 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 
 | 名称 | 描述 |
 | --- | --- |
-| [LoanMessageSetV1](loanmessagesetv1)() | 初始化 [`LoanMessageSetV1`](../loanmessagesetv1) 类的新实例。 |
+| [LoanMessageSetV1](loanmessagesetv1)() | 初始化一个新的 [`LoanMessageSetV1`](../loanmessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -31,7 +31,7 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 | [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload) { get; set; } | 获取或设置是否可以下载贷款报表交易。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

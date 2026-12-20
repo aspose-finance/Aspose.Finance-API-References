@@ -1,20 +1,20 @@
 ---
-title: 开始日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此账户创始的开始日期。
+title: "StartDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此账户的起始日期。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/incepttodate/startdate/
 ---
 ## InceptToDate.StartDate property
 
-获取或设置此账户创始的开始日期。
+获取或设置此账户的起始日期。
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InceptToDate](../../incepttodate)
 * namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)

@@ -1,20 +1,20 @@
 ---
-title: ProfileUpdateDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置客户端上次收到配置文件更新的日期和时间。
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置客户端上次收到配置更新的日期和时间。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/profilerequest/profileupdatedate/
 ---
 ## ProfileRequest.ProfileUpdateDate property
 
-获取或设置客户端上次收到配置文件更新的日期和时间。
+获取或设置客户端上次收到配置更新的日期和时间。
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileRequest](../../profilerequest)
 * namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)

@@ -19,10 +19,10 @@ public enum SaveFormat
 | XBRL | `1` | 表示一个 Xbrl 文件。 |
 | IXBRL | `2` | 表示一个 iXbrl 文件。 |
 | XLSX | `3` | 表示一个 xlsx 文件。 |
-| SEC_XLSX_REPORT | `4` | 表示一个 xlsx 格式的 sec 报告 |
-| SEC_HTML_REPORT | `5` | 表示一个 html 格式的 sec 报告 |
+| SEC_XLSX_REPORT | `4` | 表示一个使用 xlsx 格式的 sec 报告 |
+| SEC_HTML_REPORT | `5` | 表示一个使用 html 格式的 sec 报告 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

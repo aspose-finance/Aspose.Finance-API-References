@@ -24,9 +24,9 @@ public class MessageSetList
 
 | 名称 | 描述 |
 | --- | --- |
-| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | 获取或设置基于 [`AbstractMessageSet`](../abstractmessageset) 的消息集集合。 |
+| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | 获取或设置基于 [`AbstractMessageSet`](../abstractmessageset) 的消息集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

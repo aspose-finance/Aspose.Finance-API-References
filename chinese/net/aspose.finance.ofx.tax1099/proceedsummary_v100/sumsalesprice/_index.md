@@ -1,20 +1,20 @@
 ---
-title: SumSalesPrice
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置销售价格。此为本摘要中报告的所有销售的总价。
+title: "SumSalesPrice"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置销售价格。这是本汇总中报告的所有销售的总价格。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.tax1099/proceedsummary_v100/sumsalesprice/
 ---
 ## ProceedSummary_V100.SumSalesPrice property
 
-获取或设置销售价格。此为本摘要中报告的所有销售的总价。
+获取或设置销售价格。这是本汇总中报告的所有销售的总价格。
 
 ```csharp
 public string SumSalesPrice { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedSummary_V100](../../proceedsummary_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)

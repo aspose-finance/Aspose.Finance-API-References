@@ -27,9 +27,9 @@ public class CreditCardStatementRequest
 | [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom) { get; set; } | 获取或设置 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 的来源。 |
 | [IncludePending](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending) { get; set; } | 获取或设置是否包含待处理交易标志； |
 | [IncludeTransactionImage](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage) { get; set; } | 获取或设置是否包含交易图像信息。 |
-| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction) { get; set; } | 获取或设置 [`IncTransaction`](./inctransaction)。 |
+| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction) { get; set; } | 获取或设置[`IncTransaction`](./inctransaction)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
 * assembly [Aspose.Finance](../../)

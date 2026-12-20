@@ -1,14 +1,14 @@
 ---
 title: "AccountInfoTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账户信息事务请求类。"
+description: "账户信息交易请求类。"
 type: docs
 weight: 5490
 url: /zh/net/aspose.finance.ofx.signup/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest class
 
-账户信息事务请求类。
+账户信息交易请求类。
 
 ```csharp
 public class AccountInfoTransactionRequest : AbstractTransactionRequest
@@ -18,7 +18,7 @@ public class AccountInfoTransactionRequest : AbstractTransactionRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountInfoTransactionRequest](accountinfotransactionrequest)() | 初始化 [`AccountInfoTransactionRequest`](../accountinfotransactionrequest) 类的新实例。 |
+| [AccountInfoTransactionRequest](accountinfotransactionrequest)() | 初始化一个新的 [`AccountInfoTransactionRequest`](../accountinfotransactionrequest) 类实例。 |
 
 ## 属性
 
@@ -30,7 +30,7 @@ public class AccountInfoTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)

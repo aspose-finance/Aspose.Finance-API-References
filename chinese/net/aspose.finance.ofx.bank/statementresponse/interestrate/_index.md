@@ -1,7 +1,7 @@
 ---
-title: InterestRate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下载时生效的当前利率。
+title: "InterestRate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下载时生效的当前利率。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.bank/statementresponse/interestrate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementresponse/interestrate/
 public string InterestRate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementResponse](../../statementresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)

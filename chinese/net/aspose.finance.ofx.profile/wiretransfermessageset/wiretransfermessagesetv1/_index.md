@@ -1,7 +1,7 @@
 ---
-title: WireTransferMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 WireTransferMessageSetV1aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1。
+title: "WireTransferMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 WireTransferMessageSetV1aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessa
 public WireTransferMessageSetV1 WireTransferMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
 * class [WireTransferMessageSet](../../wiretransfermessageset)

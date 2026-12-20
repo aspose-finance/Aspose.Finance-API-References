@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentStatementResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse/investmentstatementresponse。
+title: "InvestmentStatementResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentStatementResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse/investmentstatementresponse."
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementtransactionresponse/investmentstatementresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementtransactionrespons
 public InvestmentStatementResponse InvestmentStatementResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementResponse](../../investmentstatementresponse)
 * class [InvestmentStatementTransactionResponse](../../investmentstatementtransactionresponse)

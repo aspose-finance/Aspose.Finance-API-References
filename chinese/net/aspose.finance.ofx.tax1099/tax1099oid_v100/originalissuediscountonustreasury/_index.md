@@ -1,7 +1,7 @@
 ---
-title: OriginalIssueDiscountOnUSTreasury
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置美国国债的原始发行折扣。
+title: "OriginalIssueDiscountOnUSTreasury"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置美国国债的原始发行折扣。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscountonustreasury/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscountonu
 public string OriginalIssueDiscountOnUSTreasury { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099OID_V100](../../tax1099oid_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)

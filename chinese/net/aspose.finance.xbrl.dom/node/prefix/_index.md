@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/prefix/
 public virtual string Prefix { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

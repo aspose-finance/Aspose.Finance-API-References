@@ -1,7 +1,7 @@
 ---
-title: PaymentDueDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款到期日。
+title: "PaymentDueDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款到期日。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx/creditlineinfotype/paymentduedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditlineinfotype/paymentduedate/
 public string PaymentDueDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditLineInfoType](../../creditlineinfotype)
 * namespace [Aspose.Finance.Ofx](../../creditlineinfotype)

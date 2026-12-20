@@ -1,14 +1,14 @@
 ---
 title: "ReturnOfCapital"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "资本回报类."
+description: "资本返还类。"
 type: docs
 weight: 3470
 url: /zh/net/aspose.finance.ofx.investment/returnofcapital/
 ---
 ## ReturnOfCapital class
 
-资本回报类.
+资本返还类。
 
 ```csharp
 public class ReturnOfCapital : AbstractInvestmentTransaction
@@ -18,13 +18,13 @@ public class ReturnOfCapital : AbstractInvestmentTransaction
 
 | 名称 | 描述 |
 | --- | --- |
-| [ReturnOfCapital](returnofcapital)() | 初始化 [`ReturnOfCapital`](../returnofcapital) 类的新实例。 |
+| [ReturnOfCapital](returnofcapital)() | 初始化一个新的 [`ReturnOfCapital`](../returnofcapital) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/returnofcapital/currency) { get; set; } | 获取或设置[`Currency`](./currency)。 |
+| [Currency](../../aspose.finance.ofx.investment/returnofcapital/currency) { get; set; } | 获取或设置 [`Currency`](./currency)。 |
 | [Investment401kSource](../../aspose.finance.ofx.investment/returnofcapital/investment401ksource) { get; set; } | 获取或设置此交易的资金来源。 |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | 获取或设置 [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)。 |
 | [OriginCurrency](../../aspose.finance.ofx.investment/returnofcapital/origincurrency) { get; set; } | 获取或设置来源 [`Currency`](./currency)。 |
@@ -33,7 +33,7 @@ public class ReturnOfCapital : AbstractInvestmentTransaction
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/returnofcapital/subaccountsecurity) { get; set; } | 获取或设置证券的子账户类型。 |
 | [Total](../../aspose.finance.ofx.investment/returnofcapital/total) { get; set; } | 获取或设置交易总额。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

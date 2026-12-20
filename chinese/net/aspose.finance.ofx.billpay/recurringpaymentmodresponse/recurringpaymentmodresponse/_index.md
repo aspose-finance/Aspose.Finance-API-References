@@ -1,7 +1,7 @@
 ---
-title: RecurringPaymentModResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringPaymentModResponseaspose.finance.ofx.billpay/recurringpaymentmodresponse 类的新实例。
+title: "RecurringPaymentModResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringPaymentModResponseaspose.finance.ofx.billpay/recurringpaymentmodresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringpaymentmodresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringpay
 public RecurringPaymentModResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)

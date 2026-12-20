@@ -1,7 +1,7 @@
 ---
-title: TableName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单明细表的名称。
+title: "TableName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单明细表的名称。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billerdelivery/billdetailtable/tablename/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billdetailtable/tablename/
 public string TableName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillDetailTable](../../billdetailtable)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)

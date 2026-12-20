@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/locator/href/
 public string Href { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Locator](../../locator)
 * namespace [Aspose.Finance.Xbrl](../../locator)

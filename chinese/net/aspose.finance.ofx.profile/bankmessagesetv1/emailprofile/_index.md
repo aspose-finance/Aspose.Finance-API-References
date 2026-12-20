@@ -1,7 +1,7 @@
 ---
-title: EmailProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 EmailProfileaspose.finance.ofx.profile/bankmessagesetv1/emailprofile。
+title: "EmailProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 EmailProfileaspose.finance.ofx.profile/bankmessagesetv1/emailprofile。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/bankmessagesetv1/emailprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/bankmessagesetv1/emailprofile/
 public EmailProfile EmailProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EmailProfile](../../emailprofile)
 * class [BankMessageSetV1](../../bankmessagesetv1)

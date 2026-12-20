@@ -1,7 +1,7 @@
 ---
 title: "AbstractInvestmentTransaction"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "抽象基类，表示与买卖无关的投资交易类。"
+description: "抽象基类，表示与投资交易（非买卖）相关的类。"
 type: docs
 weight: 2640
 url: /zh/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/
@@ -20,7 +20,7 @@ public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
 | --- | --- |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | 获取或设置 [`InvestmentTransaction`](./investmenttransaction)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

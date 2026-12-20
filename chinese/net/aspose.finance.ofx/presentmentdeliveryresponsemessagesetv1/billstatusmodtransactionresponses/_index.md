@@ -1,7 +1,7 @@
 ---
-title: BillStatusModTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse 的集合。
+title: "BillStatusModTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstat
 public List<BillStatusModTransactionResponse> BillStatusModTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillStatusModTransactionResponse](../../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse)
 * class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)

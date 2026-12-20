@@ -1,7 +1,7 @@
 ---
-title: ExtendedPayee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ExtendedPayeeaspose.finance.ofx.billpay/extendedpayee。
+title: "ExtendedPayee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ExtendedPayeeaspose.finance.ofx.billpay/extendedpayee。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/extendedpayee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/extendedpayee/
 public ExtendedPayee ExtendedPayee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedPayee](../../extendedpayee)
 * class [PayeeResponse](../../payeeresponse)

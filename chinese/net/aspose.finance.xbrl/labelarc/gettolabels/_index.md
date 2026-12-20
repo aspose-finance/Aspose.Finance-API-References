@@ -1,7 +1,7 @@
 ---
-title: GetToLabels
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取到 Labelaspose.finance.xbrl/label 在 LabelArcaspose.finance.xbrl/labelarc 中的集合。
+title: "GetToLabels"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取到 Labelaspose.finance.xbrl/label 在 LabelArcaspose.finance.xbrl/labelarc 中的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/labelarc/gettolabels/
@@ -18,7 +18,7 @@ public List<Label> GetToLabels()
 
 到 [`Label`](../../label) 的集合。
 
-### 另请参阅
+### 另请参见
 
 * class [Label](../../label)
 * class [LabelArc](../../labelarc)

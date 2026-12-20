@@ -1,20 +1,20 @@
 ---
-title: "To"
+title: "至"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置弧的 to 标签。"
+description: "获取或设置弧的目标标签。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl/arc/to/
 ---
 ## Arc.To property
 
-获取或设置弧的 to 标签。
+获取或设置弧的目标标签。
 
 ```csharp
 public string To { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../../arc)
 * namespace [Aspose.Finance.Xbrl](../../arc)

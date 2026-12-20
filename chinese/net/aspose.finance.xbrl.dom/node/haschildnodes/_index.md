@@ -1,7 +1,7 @@
 ---
-title: HasChildNodes
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此节点是否有任何子节点。
+title: "HasChildNodes"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此节点是否有任何子节点。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.dom/node/haschildnodes/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/haschildnodes/
 public bool HasChildNodes { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

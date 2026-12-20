@@ -1,7 +1,7 @@
 ---
-title: 作物保险收益
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置作物保险收益。
+title: "作物保险收益"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置作物保险收益。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/cropinsuranceproceed/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/cropinsuranceproceed/
 public string CropInsuranceProceed { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099MISC_V100](../../tax1099misc_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)

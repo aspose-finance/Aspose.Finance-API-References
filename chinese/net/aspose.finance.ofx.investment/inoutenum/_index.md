@@ -18,10 +18,10 @@ public enum InOutEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| IN | `0` | In |
-| OUT | `1` | Out |
+| IN | `0` | 输入 |
+| OUT | `1` | 输出 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

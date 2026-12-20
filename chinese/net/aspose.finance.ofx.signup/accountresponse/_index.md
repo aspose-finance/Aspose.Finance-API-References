@@ -28,7 +28,7 @@ public class AccountResponse
 | [ServiceAction](../../aspose.finance.ofx.signup/accountresponse/serviceaction) { get; set; } | 获取或设置 [`ServiceAdd`](../serviceadd) 或 [`ServiceChange`](../servicechange) 或 [`ServiceDelete`](../servicedelete)。 |
 | [ServiceStatus](../../aspose.finance.ofx.signup/accountresponse/servicestatus) { get; set; } | 获取或设置服务状态。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

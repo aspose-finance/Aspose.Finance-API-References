@@ -1,7 +1,7 @@
 ---
-title: AccountKey
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置校验和。
+title: "AccountKey"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置校验和。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/bankaccount/accountkey/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccount/accountkey/
 public string AccountKey { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccount](../../bankaccount)
 * namespace [Aspose.Finance.Ofx](../../bankaccount)

@@ -28,9 +28,9 @@ public class PaymentTransactionResponse : AbstractTransactionResponse
 | [OfxExtension](../../aspose.finance.ofx.billpay/paymenttransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Response](../../aspose.finance.ofx.billpay/paymenttransactionresponse/response) { get; set; } | 获取或设置 [`PaymentResponse`](../paymentresponse) 或 [`PaymentModResponse`](../paymentmodresponse) 或 [`PaymentCancelResponse`](../paymentcancelresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

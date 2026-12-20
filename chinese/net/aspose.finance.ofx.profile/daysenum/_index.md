@@ -26,7 +26,7 @@ public enum DaysEnum
 | SATURDAY | `5` | 星期六 |
 | SUNDAY | `6` | 星期日 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

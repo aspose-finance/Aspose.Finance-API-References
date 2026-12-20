@@ -18,10 +18,10 @@ public enum ExtendedPaymentForEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | 个人 |
-| BUSINESS | `1` | 企业 |
+| INDIVIDUAL | `0` | Individual |
+| BUSINESS | `1` | Business |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

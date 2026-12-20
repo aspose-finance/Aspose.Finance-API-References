@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arcroletype/definition/
 public string Definition { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ArcroleType](../../arcroletype)
 * namespace [Aspose.Finance.Xbrl](../../arcroletype)

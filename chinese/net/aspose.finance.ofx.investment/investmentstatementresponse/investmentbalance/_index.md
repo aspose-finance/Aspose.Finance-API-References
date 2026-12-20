@@ -1,7 +1,7 @@
 ---
-title: InvestmentBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentBalanceaspose.finance.ofx.investment/investmentstatementresponse/investmentbalance。
+title: "InvestmentBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentBalanceaspose.finance.ofx.investment/investmentstatementresponse/investmentbalance。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmen
 public InvestmentBalance InvestmentBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBalance](../../investmentbalance)
 * class [InvestmentStatementResponse](../../investmentstatementresponse)
