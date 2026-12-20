@@ -1,14 +1,14 @@
 ---
-title: PresentmentGroupAccountInfoTransactionRequest
-second_title: Référence de l'API Aspose.Finance pour .NET
-description: Classe de demande de transaction dinformations de compte de groupe. Cette classe spécifie si le client demande des informations de compte pour un seul utilisateur ou un groupe dutilisateurs.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "Référence de l'API Aspose.Finance pour .NET"
+description: "Classe de requête de transaction d'informations de compte de groupe. Cette classe précise si le client demande des informations de compte pour un seul utilisateur ou pour un groupe d'utilisateurs."
 type: docs
 weight: 1670
 url: /fr/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest class
 
-Classe de demande de transaction d'informations de compte de groupe. Cette classe spécifie si le client demande des informations de compte pour un seul utilisateur ou un groupe d'utilisateurs.
+Classe de requête de transaction d'informations de compte de groupe. Cette classe précise si le client demande des informations de compte pour un seul utilisateur ou pour un groupe d'utilisateurs.
 
 ```csharp
 public class PresentmentGroupAccountInfoTransactionRequest : AbstractTransactionRequest
@@ -16,26 +16,26 @@ public class PresentmentGroupAccountInfoTransactionRequest : AbstractTransaction
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [PresentmentGroupAccountInfoTransactionRequest](presentmentgroupaccountinfotransactionrequest)() | Initialise une nouvelle instance de[`PresentmentGroupAccountInfoTransactionRequest`](../presentmentgroupaccountinfotransactionrequest) classe. |
+| [PresentmentGroupAccountInfoTransactionRequest](presentmentgroupaccountinfotransactionrequest)() | Initialise une nouvelle instance de la classe [`PresentmentGroupAccountInfoTransactionRequest`](../presentmentgroupaccountinfotransactionrequest). |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [AccountInfoRequest](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest) { get; set; } | Obtient ou définit le[`AccountInfoRequest`](./accountinforequest) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Obtient ou définit les données à renvoyer dans la transaction response |
-| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/groupid) { get; set; } | Obtient ou définit les demandes d'informations de compte pour les utilisateurs du groupe. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/ofxextension) { get; set; } | Obtient ou définit le[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Obtient ou définit le numéro d'autorisation de transaction. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Obtient ou définit l'ID global unique attribué par le client pour cette transaction |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid) { get; set; } | Obtient ou définit les demandes d'informations de compte pour l'utilisateur spécifié |
+| [AccountInfoRequest](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest) { get; set; } | Obtient ou définit le [`AccountInfoRequest`](./accountinforequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Obtient ou définit les données à renvoyer dans la réponse de transaction |
+| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/groupid) { get; set; } | Obtient ou définit les informations de compte de la requête pour les utilisateurs du groupe. |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/ofxextension) { get; set; } | Obtient ou définit le [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Obtient ou définit le numéro d'autorisation de la transaction. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Obtient ou définit l'ID globalement unique attribué par le client pour cette transaction |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid) { get; set; } | Obtient ou définit les informations de compte de la requête pour l'utilisateur spécifié |
 
-### Voir également
+### Voir aussi
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
-* espace de noms [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
-* Assemblée [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NE PAS MODIFIER : généré par xmldocmd pour Aspose.Finance.dll -->

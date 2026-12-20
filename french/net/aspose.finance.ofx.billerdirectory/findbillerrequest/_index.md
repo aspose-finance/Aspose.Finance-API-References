@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest
-second_title: Référence de l'API Aspose.Finance pour .NET
-description: Rechercher la classe de demande de facturation.
+title: "FindBillerRequest"
+second_title: "Référence de l'API Aspose.Finance pour .NET"
+description: "Classe de requête de recherche de facturier."
 type: docs
 weight: 1860
 url: /fr/net/aspose.finance.ofx.billerdirectory/findbillerrequest/
 ---
 ## FindBillerRequest class
 
-Rechercher la classe de demande de facturation.
+Classe de requête de recherche de facturier.
 
 ```csharp
 public class FindBillerRequest
@@ -16,31 +16,31 @@ public class FindBillerRequest
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [FindBillerRequest](findbillerrequest)() | Initialise une nouvelle instance de[`FindBillerRequest`](../findbillerrequest) classe. |
+| [FindBillerRequest](findbillerrequest)() | Initialise une nouvelle instance de la classe [`FindBillerRequest`](../findbillerrequest). |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | Obtient ou définit la ligne d'adresse 1. de l'émetteur de la facture. |
-| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | Obtient ou définit la ligne d'adresse 2. de l'émetteur de la facture. |
-| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | Obtient ou définit la ligne d'adresse de l'émetteur de factures 3. |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | Obtient ou définit l'ID de cet émetteur de factures chez cet éditeur de factures. |
-| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | Obtient ou définit la ville de l'émetteur de factures. |
-| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | Obtient ou définit le code postal du client, pour permettre au serveur de filtrer les facturiers qui ne font pas affaire dans la zone du client |
-| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | Obtient ou définit le code pays de l'émetteur de la facture. Norme de code de pays à 3 lettres ISO/DIS-3166. |
+| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | Obtient ou définit la ligne d'adresse 1 du facturier. |
+| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | Obtient ou définit la ligne d'adresse 2 du facturier. |
+| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | Obtient ou définit la ligne d'adresse 3 du facturier. |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | Obtient ou définit l'ID de ce facturier chez cet éditeur de factures. |
+| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | Obtient ou définit la ville du facturier. |
+| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | Obtient ou définit le code postal du client, afin de permettre au serveur de filtrer les facturiers qui n'opèrent pas dans la zone du client |
+| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | Obtient ou définit le code pays du facturier. Norme de code pays à 3 lettres ISO/DIS-3166. |
 | [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | Vrai si le client souhaite que les images (logos) soient renvoyées. |
-| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | Obtient ou définit le nom de l'émetteur de factures. |
-| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | Obtient ou définit le code postal de l'émetteur de la facture. |
-| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | Obtient ou définit le code industriel standard du fournisseur. |
+| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | Obtient ou définit le nom du facturier. |
+| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | Obtient ou définit le code postal du facturier. |
+| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | Obtient ou définit le code d'industrie standard du facturier. |
 | [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | Obtient ou définit l'état du facturier. |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | Obtient ou définit la date et l'heure de la dernière modification de toute entrée de facturation, comme indiqué par le serveur lors de la requête précédente. |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | Obtient ou définit la date et l'heure de la dernière modification de toute entrée de facturier telle que rapportée par le serveur lors de la requête précédente. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
-* Assemblée [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NE PAS MODIFIER : généré par xmldocmd pour Aspose.Finance.dll -->
