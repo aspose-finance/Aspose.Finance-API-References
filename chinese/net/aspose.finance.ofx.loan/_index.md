@@ -21,19 +21,19 @@ url: /zh/net/aspose.finance.ofx.loan/
 | [EscrowBalance](./escrowbalance) | 托管余额类。 |
 | [EstimatedPayoff](./estimatedpayoff) | 估计偿付余额类。 |
 | [LoanClosing](./loanclosing) | 贷款账户使用 LoanClosing 类来描述报表结算信息。 |
-| [LoanMailRequest](./loanmailrequest) | 贷款电子邮件请求类。 |
-| [LoanMailResponse](./loanmailresponse) | 贷款电子邮件响应类。 |
+| [LoanMailRequest](./loanmailrequest) | 贷款邮件请求类。 |
+| [LoanMailResponse](./loanmailresponse) | 贷款邮件响应类。 |
 | [LoanMailSyncRequest](./loanmailsyncrequest) | 贷款邮件同步请求类。 |
 | [LoanMailSyncResponse](./loanmailsyncresponse) | 贷款邮件同步响应类。 |
-| [LoanMailTransactionRequest](./loanmailtransactionrequest) | 贷款电子邮件交易请求类。 |
-| [LoanMailTransactionResponse](./loanmailtransactionresponse) | 贷款电子邮件交易响应类。 |
+| [LoanMailTransactionRequest](./loanmailtransactionrequest) | 贷款邮件交易请求类。 |
+| [LoanMailTransactionResponse](./loanmailtransactionresponse) | 贷款邮件交易响应类。 |
 | [LoanStatementEndRequest](./loanstatementendrequest) | 贷款结算报表请求类。 |
 | [LoanStatementEndResponse](./loanstatementendresponse) | 贷款结算报表响应类。 |
 | [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | 贷款结算报表交易请求类。 |
 | [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | 贷款结算报表交易响应类。 |
 | [LoanStatementRequest](./loanstatementrequest) | 贷款下载请求类。 |
 | [LoanStatementResponse](./loanstatementresponse) | 贷款下载请求类。 |
-| [LoanStatementTransaction](./loanstatementtransaction) | 此类描述单个交易。它标识交易的类型和发布日期。该类还可以提供额外信息，以帮助客户识别交易：支票号码、名称、备注和图像。 |
+| [LoanStatementTransaction](./loanstatementtransaction) | 此类描述单个交易。它标识交易类型及其入账日期。该类还可以提供额外信息，以帮助客户识别交易：支票号码、名称、备注和图像。 |
 | [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | 贷款下载交易请求类。 |
 | [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | 贷款下载交易响应类。 |
 | [LoanTransactionList](./loantransactionlist) | 贷款报表交易数据集合类。 |

@@ -12,7 +12,7 @@ url: /zh/net/aspose.finance/
 
 | 类 | 描述 |
 | --- | --- |
-| [License](./license) | 提供对组件进行授权的方法。 |
-| [Metered](./metered) | 提供设置计量密钥的方法。 |
+| [License](./license) | 提供用于授权组件的方法。 |
+| [Metered](./metered) | 提供用于设置计量密钥的方法。 |
 
 <!-- 请勿编辑：由 xmldocmd 为 Aspose.Finance.dll 生成 -->

@@ -12,7 +12,7 @@ url: /zh/net/aspose.finance.ofx.signon/
 
 | 类 | 描述 |
 | --- | --- |
-| [ChallengeRequest](./challengerequest) | 挑战请求类。挑战请求是 Type 1 应用层安全的第一步。本质上，它向服务器请求一些随机数据。挑战响应提供服务器生成的随机数据，是 Type 1 安全的第二步。 |
+| [ChallengeRequest](./challengerequest) | 挑战请求类。挑战请求是 Type 1 应用层安全的第一步。本质上，它向服务器请求一些随机数据。挑战响应提供该服务器生成的随机数据，是 Type 1 安全的第二步。 |
 | [ChallengeResponse](./challengeresponse) | 挑战响应类。 |
 | [ChallengeTransactionRequest](./challengetransactionrequest) | 挑战交易请求类。 |
 | [ChallengeTransactionResponse](./challengetransactionresponse) | 挑战交易响应类。 |

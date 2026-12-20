@@ -19,7 +19,7 @@ url: /zh/net/aspose.finance.xbrl.validator/
 | [InlineRelationshipError](./inlinerelationshiperror) |  |
 | [InlineValidationError](./inlinevalidationerror) |  |
 | [SchemaRefValidationError](./schemarefvalidationerror) | 该类用于 Arc 验证相关错误。 |
-| [ValidationError](./validationerror) | 此类是验证相关错误的基类。 |
+| [ValidationError](./validationerror) | 此类用于验证相关错误的基类。 |
 ## 枚举
 
 | 枚举 | 描述 |
