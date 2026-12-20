@@ -1,7 +1,7 @@
 ---
-title: RewardBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下载时的当前奖励余额。
+title: "RewardBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下载时的当前奖励余额。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/rewardinfotype/rewardbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/rewardinfotype/rewardbalance/
 public string RewardBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RewardInfoType](../../rewardinfotype)
 * namespace [Aspose.Finance.Ofx](../../rewardinfotype)

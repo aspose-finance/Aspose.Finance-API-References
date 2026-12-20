@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/element/prefix/
 public override string Prefix { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

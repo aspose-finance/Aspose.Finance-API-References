@@ -1,20 +1,20 @@
 ---
-title: PeriodToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置期间截至目前的缴款。
+title: "PeriodToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置期间截至目前的贡献。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/investment401ksummary/periodtodate/
 ---
 ## Investment401kSummary.PeriodToDate property
 
-获取或设置期间截至目前的缴款。
+获取或设置期间截至目前的贡献。
 
 ```csharp
 public PeriodToDate PeriodToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PeriodToDate](../../periodtodate)
 * class [Investment401kSummary](../../investment401ksummary)

@@ -25,9 +25,9 @@ public class InvestmentClosing
 | 名称 | 描述 |
 | --- | --- |
 | [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid) { get; set; } | 获取或设置此对账单的唯一标识符。 |
-| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata) { get; set; } | 获取或设置[`ImageData`](./imagedata)。 |
+| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata) { get; set; } | 获取或设置 [`ImageData`](./imagedata)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

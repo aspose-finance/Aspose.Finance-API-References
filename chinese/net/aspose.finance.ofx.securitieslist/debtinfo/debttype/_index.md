@@ -1,7 +1,7 @@
 ---
-title: DebtType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置债务类型。
+title: "DebtType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置债务类型。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/debttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/debttype/
 public DebtEnum DebtType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [DebtEnum](../../debtenum)
 * class [DebtInfo](../../debtinfo)

@@ -1,7 +1,7 @@
 ---
-title: AccountId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户标识符。
+title: "AccountId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户标识符。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/bankaccount/accountid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccount/accountid/
 public string AccountId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccount](../../bankaccount)
 * namespace [Aspose.Finance.Ofx](../../bankaccount)

@@ -1,7 +1,7 @@
 ---
-title: BillId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置给定账单方的账单。
+title: "BillId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置给定账单方的账单。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/
 public string BillId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDeliveryId](../../presentmentdeliveryid)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)

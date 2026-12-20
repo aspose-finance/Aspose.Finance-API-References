@@ -28,7 +28,7 @@ public class ChallengeResponse
 | [Nonce](../../aspose.finance.ofx.signon/challengeresponse/nonce) { get; set; } | 获取或设置服务器生成的随机数据。 |
 | [UserId](../../aspose.finance.ofx.signon/challengeresponse/userid) { get; set; } | 获取或设置用户标识字符串。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

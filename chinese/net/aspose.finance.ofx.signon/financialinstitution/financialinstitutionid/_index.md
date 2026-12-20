@@ -1,7 +1,7 @@
 ---
-title: FinancialInstitutionId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 在组织内唯一的 Financial Institution ID
+title: "FinancialInstitutionId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在 Organization 中唯一的 Financial Institution ID"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/financialinstitution/financialinstitution
 public string FinancialInstitutionId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FinancialInstitution](../../financialinstitution)
 * namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)

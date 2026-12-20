@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/employer/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Employer](../../employer)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employer)

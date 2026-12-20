@@ -1,14 +1,14 @@
 ---
 title: "BankRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Bank request messages set version 1 类。"
+description: "Bank 请求消息集版本 1 类。"
 type: docs
 weight: 800
 url: /zh/net/aspose.finance.ofx/bankrequestmessagesetv1/
 ---
 ## BankRequestMessageSetV1 class
 
-Bank request messages set version 1 类。
+Bank 请求消息集版本 1 类。
 
 ```csharp
 public class BankRequestMessageSetV1 : AbstractRequestMessageSet
@@ -35,7 +35,7 @@ public class BankRequestMessageSetV1 : AbstractRequestMessageSet
 | [StopCheckSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests) { get; set; } | 获取或设置 [`StopCheckSyncRequest`](../../aspose.finance.ofx.bank/stopchecksyncrequest) 的集合。 |
 | [StopCheckTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests) { get; set; } | 获取或设置 [`StopCheckTransactionRequest`](../../aspose.finance.ofx.bank/stopchecktransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

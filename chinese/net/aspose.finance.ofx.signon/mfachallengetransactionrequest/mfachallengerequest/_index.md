@@ -1,7 +1,7 @@
 ---
-title: MFAChallengeRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest.
+title: "MFAChallengeRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest."
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallen
 public MFAChallengeRequest MFAChallengeRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MFAChallengeRequest](../../mfachallengerequest)
 * class [MFAChallengeTransactionRequest](../../mfachallengetransactionrequest)

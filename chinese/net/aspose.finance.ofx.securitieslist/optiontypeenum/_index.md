@@ -18,10 +18,10 @@ public enum OptionTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| CALL | `0` | Call |
-| PUT | `1` | Put |
+| CALL | `0` | 调用 |
+| PUT | `1` | 卖出 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

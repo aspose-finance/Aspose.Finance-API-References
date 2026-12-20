@@ -1,7 +1,7 @@
 ---
-title: TransferProcessingCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置转账处理代码。
+title: "TransferProcessingCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置转账处理代码。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/
 public TransferStatusEnum TransferProcessingCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [TransferStatusEnum](../../transferstatusenum)
 * class [TransferProcessingStatus](../../transferprocessingstatus)

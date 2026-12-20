@@ -1,7 +1,7 @@
 ---
-title: CanModificationModels
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否允许对模型进行修改。
+title: "CanModificationModels"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否允许对模型进行修改。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
 public bool CanModificationModels { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

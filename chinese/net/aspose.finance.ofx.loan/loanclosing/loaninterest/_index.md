@@ -1,7 +1,7 @@
 ---
-title: LoanInterest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanInterestTypeaspose.finance.ofx/loaninteresttype。
+title: "LoanInterest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanInterestTypeaspose.finance.ofx/loaninteresttype。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.loan/loanclosing/loaninterest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanclosing/loaninterest/
 public LoanInterestType LoanInterest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInterestType](../../../aspose.finance.ofx/loaninteresttype)
 * class [LoanClosing](../../loanclosing)

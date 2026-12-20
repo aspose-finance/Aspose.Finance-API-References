@@ -1,20 +1,20 @@
 ---
-title: "State"
+title: "状态"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置州或省。"
+description: "获取或设置州或省份。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/state/
 ---
 ## ChangeUserInfoResponse.State property
 
-获取或设置州或省。
+获取或设置州或省份。
 
 ```csharp
 public string State { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoResponse](../../changeuserinforesponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)

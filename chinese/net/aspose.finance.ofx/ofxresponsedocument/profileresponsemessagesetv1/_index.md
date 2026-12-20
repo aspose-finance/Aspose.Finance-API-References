@@ -1,20 +1,20 @@
 ---
-title: ProfileResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ProfileResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/profileresponsemessagesetv1。
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ProfileResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/profileresponsemessagesetv1。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx/ofxresponsedocument/profileresponsemessagesetv1/
 ---
 ## OfxResponseDocument.ProfileResponseMessageSetV1 property
 
-获取或设置 `ProfileResponseMessageSetV1`.
+获取或设置 `ProfileResponseMessageSetV1`。
 
 ```csharp
 public ProfileResponseMessageSetV1 ProfileResponseMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
 * class [OfxResponseDocument](../../ofxresponsedocument)

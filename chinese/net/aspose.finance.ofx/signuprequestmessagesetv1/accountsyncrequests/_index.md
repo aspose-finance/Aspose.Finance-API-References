@@ -1,7 +1,7 @@
 ---
-title: AccountSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest 的集合。
+title: "AccountSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests/
 public List<AccountSyncRequest> AccountSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountSyncRequest](../../../aspose.finance.ofx.signup/accountsyncrequest)
 * class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)

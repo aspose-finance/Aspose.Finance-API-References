@@ -1,7 +1,7 @@
 ---
-title: GetUnitById
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 id 的单元。
+title: "GetUnitById"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 id 的单元。"
 type: docs
 weight: 230
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/getunitbyid/
@@ -16,13 +16,13 @@ public Unit GetUnitById(string id)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | 单位 ID |
+| id | String | 单元 ID |
 
 ### 返回值
 
-该单位。
+该单元。
 
-### 另请参阅
+### 另请参见
 
 * class [Unit](../../unit)
 * class [XbrlInstance](../../xbrlinstance)

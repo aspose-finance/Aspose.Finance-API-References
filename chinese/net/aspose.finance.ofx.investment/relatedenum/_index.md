@@ -23,7 +23,7 @@ public enum RelatedEnum
 | NONE | `2` | None |
 | OTHER | `3` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

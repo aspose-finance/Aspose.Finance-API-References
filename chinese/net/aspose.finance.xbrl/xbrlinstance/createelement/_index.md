@@ -1,7 +1,7 @@
 ---
-title: CreateElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 创建一个新元素。
+title: "CreateElement"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "创建一个新元素。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/createelement/
@@ -24,7 +24,7 @@ public Element CreateElement(string namespaceUri, string name, string prefix = n
 
 元素。
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../../aspose.finance.xbrl.dom/element)
 * class [XbrlInstance](../../xbrlinstance)

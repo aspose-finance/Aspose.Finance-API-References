@@ -1,7 +1,7 @@
 ---
-title: SettleDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置股票拆分执行日期的结算日期。
+title: "SettleDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置股票拆分执行日期的结算日期。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/investmenttransaction/settledate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmenttransaction/settledate/
 public string SettleDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentTransaction](../../investmenttransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)

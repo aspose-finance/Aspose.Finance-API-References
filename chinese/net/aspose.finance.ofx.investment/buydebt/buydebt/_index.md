@@ -1,7 +1,7 @@
 ---
-title: BuyDebt
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BuyDebtaspose.finance.ofx.investment/buydebt 类的新实例。
+title: "BuyDebt"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BuyDebtaspose.finance.ofx.investment/buydebt 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/buydebt/buydebt/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/buydebt/buydebt/
 public BuyDebt()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BuyDebt](../../buydebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../buydebt)

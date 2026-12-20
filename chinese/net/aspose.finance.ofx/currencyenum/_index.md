@@ -8,7 +8,7 @@ url: /zh/net/aspose.finance.ofx/currencyenum/
 ---
 ## CurrencyEnum enumeration
 
-货币标识符 enum，基于 ISO-4217。
+货币标识符枚举，基于 ISO-4217。
 
 ```csharp
 public enum CurrencyEnum
@@ -22,8 +22,8 @@ public enum CurrencyEnum
 | AFN | `1` | 阿富汗阿富汗尼 |
 | ALL | `2` | 阿尔巴尼亚列克 |
 | AMD | `3` | 亚美尼亚德拉姆 |
-| ANG | `4` | 荷兰安的列斯盾 |
-| AOA | `5` | 安哥拉克瓦查 |
+| ANG | `4` | 荷属安的列斯盾 |
+| AOA | `5` | 安哥拉宽扎 |
 | ARS | `6` | 阿根廷比索 |
 | AUD | `7` | 澳大利亚元 |
 | AWG | `8` | 阿鲁巴弗罗林 |
@@ -76,7 +76,7 @@ public enum CurrencyEnum
 | HRK | `55` | 克罗地亚库纳 |
 | HTG | `56` | 海地古德 |
 | HUF | `57` | 匈牙利福林 |
-| IDR | `58` | 印度尼西亚盾 |
+| IDR | `58` | 印尼盾 |
 | ILS | `59` | 以色列新谢克尔 |
 | INR | `60` | 印度卢比 |
 | IQD | `61` | 伊拉克第纳尔 |
@@ -99,14 +99,14 @@ public enum CurrencyEnum
 | LKR | `78` | 斯里兰卡卢比 |
 | LRD | `79` | 利比里亚元 |
 | LSL | `80` | 莱索托洛蒂 |
-| LTL | `81` | 立陶宛里塔斯 |
+| LTL | `81` | 立陶宛立特 |
 | LVL | `82` | 拉脱维亚拉特 |
 | LYD | `83` | 利比亚第纳尔 |
 | MAD | `84` | 摩洛哥迪拉姆 |
 | MDL | `85` | 摩尔多瓦列伊 |
 | MGF | `86` | 马达加斯加阿里亚里 |
 | MKD | `87` | 马其顿第纳尔 |
-| MMK | `88` | 缅元 |
+| MMK | `88` | 缅甸克亚特 |
 | MNT | `89` | 蒙古图格里克 |
 | MOP | `90` | 澳门币 |
 | MRO | `91` | 毛里塔尼亚乌吉亚 |
@@ -123,7 +123,7 @@ public enum CurrencyEnum
 | NPR | `102` | 尼泊尔卢比 |
 | NZD | `103` | 新西兰元 |
 | OMR | `104` | 阿曼里亚尔 |
-| PAB | `105` | 巴拿马巴波亚 |
+| PAB | `105` | 巴拿马巴尔博亚 |
 | PEN | `106` | 秘鲁新索尔 |
 | PGK | `107` | 巴布亚新几内亚基纳 |
 | PHP | `108` | 菲律宾比索 |
@@ -140,7 +140,7 @@ public enum CurrencyEnum
 | SDG | `119` | 苏丹镑 |
 | SEK | `120` | 瑞典克朗 |
 | SGD | `121` | 新加坡元 |
-| SHP | `122` | 圣赫勒拿磅 |
+| SHP | `122` | 圣赫勒拿镑 |
 | SLL | `123` | 塞拉利昂利昂 |
 | SOS | `124` | 索马里先令 |
 | SRD | `125` | 苏里南元 |
@@ -166,21 +166,21 @@ public enum CurrencyEnum
 | VND | `145` | 越南盾 |
 | VUV | `146` | 瓦努阿图瓦图 |
 | WST | `147` | 萨摩亚塔拉 |
-| XAF | `148` | CFA 法郎（BEAC） |
+| XAF | `148` | BEAC 法郎 |
 | XAG | `149` | 银（1盎司） |
 | XAU | `150` | 金（1盎司） |
 | XCD | `151` | 东加勒比元 |
 | XDR | `152` | 特别提款权 |
-| XOF | `153` | CFA 法郎（BCEAO） |
-| XPD | `154` | 钯（1盎司） |
-| XPF | `155` | CFP 法郎 |
-| XPT | `156` | 白金（1盎司） |
+| XOF | `153` | BCEAO 法郎 |
+| XPD | `154` | 钯金（1盎司） |
+| XPF | `155` | 太平洋法郎 |
+| XPT | `156` | 铂金（1盎司） |
 | YER | `157` | 也门里亚尔 |
 | ZAR | `158` | 南非兰特 |
 | ZWL | `159` | 津巴布韦元 |
 | ZMW | `160` | 赞比亚克瓦查 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

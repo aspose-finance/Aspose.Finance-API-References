@@ -1,7 +1,7 @@
 ---
-title: PaymentInquiryTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse 的集合。
+title: "PaymentInquiryTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransa
 public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInquiryTransactionResponse](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse)
 * class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)

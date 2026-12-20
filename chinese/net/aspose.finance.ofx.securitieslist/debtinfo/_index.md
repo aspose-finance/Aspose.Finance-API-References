@@ -18,7 +18,7 @@ public class DebtInfo : AbstractSecurityInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [DebtInfo](debtinfo)() | 初始化一个新的 [`DebtInfo`](../debtinfo) 类实例。 |
+| [DebtInfo](debtinfo)() | 初始化 [`DebtInfo`](../debtinfo) 类的新实例。 |
 
 ## 属性
 
@@ -39,7 +39,7 @@ public class DebtInfo : AbstractSecurityInfo
 | [YieldToCall](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtocall) { get; set; } | 获取或设置下次赎回收益率。 |
 | [YieldToMaturity](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity) { get; set; } | 获取或设置到期收益率。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)

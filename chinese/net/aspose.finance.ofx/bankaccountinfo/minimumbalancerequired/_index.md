@@ -1,7 +1,7 @@
 ---
-title: MinimumBalanceRequired
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置为避免服务费所需的最低余额。
+title: "MinimumBalanceRequired"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置为避免服务费所需的最低余额。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/bankaccountinfo/minimumbalancerequired/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccountinfo/minimumbalancerequired/
 public string MinimumBalanceRequired { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccountInfo](../../bankaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../bankaccountinfo)

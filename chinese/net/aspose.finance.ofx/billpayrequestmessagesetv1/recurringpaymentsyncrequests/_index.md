@@ -1,7 +1,7 @@
 ---
-title: RecurringPaymentSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecurringPaymentSyncRequestaspose.finance.ofx.billpay/recurringpaymentsyncrequest 的集合。
+title: "RecurringPaymentSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecurringPaymentSyncRequestaspose.finance.ofx.billpay/recurringpaymentsyncrequest 的集合。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncr
 public List<RecurringPaymentSyncRequest> RecurringPaymentSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentSyncRequest](../../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest)
 * class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)

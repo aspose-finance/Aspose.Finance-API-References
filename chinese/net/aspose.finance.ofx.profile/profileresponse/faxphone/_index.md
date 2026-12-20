@@ -1,7 +1,7 @@
 ---
-title: 传真电话
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置传真号码。
+title: "FaxPhone"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置传真号码。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/faxphone/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/profileresponse/faxphone/
 public string FaxPhone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

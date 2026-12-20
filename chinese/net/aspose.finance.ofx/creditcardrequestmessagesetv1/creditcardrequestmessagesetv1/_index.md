@@ -1,7 +1,7 @@
 ---
-title: CreditcardRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 CreditcardRequestMessageSetV1aspose.finance.ofx/creditcardrequestmessagesetv1 类的新实例。
+title: "CreditcardRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 CreditcardRequestMessageSetV1aspose.finance.ofx/creditcardrequestmessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardrequestm
 public CreditcardRequestMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1)

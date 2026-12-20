@@ -1,7 +1,7 @@
 ---
-title: OwnerDocument
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取与此节点关联的文档对象。
+title: "OwnerDocument"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取与此节点关联的文档对象。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.xbrl.dom/node/ownerdocument/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/ownerdocument/
 public Document OwnerDocument { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Document](../../document)
 * class [Node](../../node)

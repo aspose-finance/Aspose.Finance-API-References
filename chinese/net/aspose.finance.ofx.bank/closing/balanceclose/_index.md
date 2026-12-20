@@ -1,20 +1,20 @@
 ---
-title: 期末余额
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置结算对账单余额。
+title: "BalanceClose"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置关闭对账单余额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/closing/balanceclose/
 ---
 ## Closing.BalanceClose property
 
-获取或设置结算对账单余额。
+获取或设置关闭对账单余额。
 
 ```csharp
 public string BalanceClose { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

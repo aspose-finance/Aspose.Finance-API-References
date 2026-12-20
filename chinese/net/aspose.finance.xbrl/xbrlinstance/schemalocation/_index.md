@@ -1,7 +1,7 @@
 ---
-title: SchemaLocation
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置模式位置
+title: "SchemaLocation"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置模式位置"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/schemalocation/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/schemalocation/
 public string SchemaLocation { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstance](../../xbrlinstance)
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)

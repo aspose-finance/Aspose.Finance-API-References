@@ -1,5 +1,5 @@
 ---
-title: "Spaces"
+title: "空格"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置是否允许在这些字符之外使用空格。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/spaces/
 public bool Spaces { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

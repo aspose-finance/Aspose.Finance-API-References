@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/profit/
 public string Profit { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099B_V100](../../tax1099b_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)

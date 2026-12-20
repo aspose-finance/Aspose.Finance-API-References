@@ -1,7 +1,7 @@
 ---
-title: PresentmentNotifyTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentNotifyTransactionRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest 的集合。
+title: "PresentmentNotifyTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentNotifyTransactionRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest 的集合。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentnotifytransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentme
 public List<PresentmentNotifyTransactionRequest> PresentmentNotifyTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentNotifyTransactionRequest](../../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest)
 * class [PresentmentDeliveryRequestMessageSetV1](../../presentmentdeliveryrequestmessagesetv1)

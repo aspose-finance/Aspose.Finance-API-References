@@ -18,7 +18,7 @@ public class LoanTransactionList
 
 | 名称 | 描述 |
 | --- | --- |
-| [LoanTransactionList](loantransactionlist)() | 初始化一个新的实例 [`LoanTransactionList`](../loantransactionlist) 类。 |
+| [LoanTransactionList](loantransactionlist)() | 初始化 [`LoanTransactionList`](../loantransactionlist) 类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class LoanTransactionList
 | [LoanStatementTransactions](../../aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions) { get; set; } | 获取或设置 [`LoanStatementTransaction`](../loanstatementtransaction) 的集合。 |
 | [StartDate](../../aspose.finance.ofx.loan/loantransactionlist/startdate) { get; set; } | 获取或设置交易数据的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

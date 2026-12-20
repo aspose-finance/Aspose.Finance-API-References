@@ -1,14 +1,14 @@
 ---
 title: "EmailRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Email request messages set version 1 类。"
+description: "电子邮件请求消息集版本 1 类。"
 type: docs
 weight: 2220
 url: /zh/net/aspose.finance.ofx/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 class
 
-Email request messages set version 1 类。
+电子邮件请求消息集版本 1 类。
 
 ```csharp
 public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
@@ -28,7 +28,7 @@ public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
 | [MailSyncRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailsyncrequests) { get; set; } | 获取或设置 [`MailSyncRequest`](../../aspose.finance.ofx.email/mailsyncrequest) 的集合。 |
 | [MailTransactionRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailtransactionrequests) { get; set; } | 获取或设置 [`MailTransactionRequest`](../../aspose.finance.ofx.email/mailtransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

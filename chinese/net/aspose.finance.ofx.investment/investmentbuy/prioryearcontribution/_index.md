@@ -1,7 +1,7 @@
 ---
-title: PriorYearContribution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此购买是否使用了 401k 账户的上一年度贡献。
+title: "前一年贡献"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此购买是否使用了 401k 账户的前一年贡献。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.investment/investmentbuy/prioryearcontribution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/prioryearcontribution/
 public bool PriorYearContribution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

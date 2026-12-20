@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/closureoption/gain/
 public string Gain { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ClosureOption](../../closureoption)
 * namespace [Aspose.Finance.Ofx.Investment](../../closureoption)

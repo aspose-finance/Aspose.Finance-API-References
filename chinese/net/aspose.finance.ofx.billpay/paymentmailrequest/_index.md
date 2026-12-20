@@ -18,7 +18,7 @@ public class PaymentMailRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentMailRequest](paymentmailrequest)() | 初始化 [`PaymentMailRequest`](../paymentmailrequest) 类的新实例。 |
+| [PaymentMailRequest](paymentmailrequest)() | 初始化[`PaymentMailRequest`](../paymentmailrequest)类的新实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class PaymentMailRequest
 | [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailrequest/paymentinfo) { get; set; } | 获取或设置 [`PaymentInfo`](./paymentinfo)。 |
 | [ServerId](../../aspose.finance.ofx.billpay/paymentmailrequest/serverid) { get; set; } | 获取或设置作为通信主题的付款的交易 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

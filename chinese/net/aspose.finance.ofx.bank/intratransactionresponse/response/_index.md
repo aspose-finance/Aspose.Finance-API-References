@@ -1,5 +1,5 @@
 ---
-title: "Response"
+title: "响应"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 IntraResponseaspose.finance.ofx.bank/intraresponse 或 IntraModResponseaspose.finance.ofx.bank/intramodresponse 或 IntraCancellationResponseaspose.finance.ofx.bank/intracancellationresponse。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intratransactionresponse/response/
 public AbstractIntraResponse Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraResponse](../../abstractintraresponse)
 * class [IntraTransactionResponse](../../intratransactionresponse)

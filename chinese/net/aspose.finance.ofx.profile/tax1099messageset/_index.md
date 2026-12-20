@@ -18,7 +18,7 @@ public class Tax1099MessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [Tax1099MessageSet](tax1099messageset)() | 初始化一个 [`Tax1099MessageSet`](../tax1099messageset) 类的新实例。 |
+| [Tax1099MessageSet](tax1099messageset)() | 初始化 [`Tax1099MessageSet`](../tax1099messageset) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class Tax1099MessageSet : AbstractMessageSet
 | --- | --- |
 | [Tax1099MessageSetV1](../../aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1) { get; set; } | 获取或设置 [`Tax1099MessageSetV1`](./tax1099messagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

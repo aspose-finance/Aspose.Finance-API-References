@@ -24,10 +24,10 @@ public class LineItem
 
 | 名称 | 描述 |
 | --- | --- |
-| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount) { get; set; } | 获取或设置该行项目的金额。 |
+| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount) { get; set; } | 获取或设置行项目的金额。 |
 | [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription) { get; set; } | 获取或设置行项目的描述。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: CouponFrequency
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置票息频率。
+title: "CouponFrequency"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置票息频率。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/couponfrequency/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/couponfrequency/
 public CouponFrequencyEnum CouponFrequency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CouponFrequencyEnum](../../couponfrequencyenum)
 * class [DebtInfo](../../debtinfo)

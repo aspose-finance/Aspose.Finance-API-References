@@ -1,14 +1,14 @@
 ---
 title: "Earnings"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "401k 收益类。这是市场价值的变动。它包括股息/利息和资本增值——已实现和未实现的。"
+description: "401k 收益类。这是市值变动。它包括股息/利息和资本增值——已实现和未实现。"
 type: docs
 weight: 2830
 url: /zh/net/aspose.finance.ofx.investment/earnings/
 ---
 ## Earnings class
 
-401(k) 收益类。这是市值变动。包括股息/利息以及已实现和未实现的资本收益。
+401(k) 收益类。这是市值变动，包括股息/利息以及已实现和未实现的资本增益。
 
 ```csharp
 public class Earnings
@@ -33,7 +33,7 @@ public class Earnings
 | [Rollover](../../aspose.finance.ofx.investment/earnings/rollover) { get; set; } | 获取或设置滚存收益。 |
 | [Total](../../aspose.finance.ofx.investment/earnings/total) { get; set; } | 获取或设置所有基金来源的收益总和。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

@@ -18,7 +18,7 @@ public class ArcroleReference : SimpleLink
 
 | 名称 | 描述 |
 | --- | --- |
-| [ArcroleReference](arcrolereference)(ArcroleType) | 初始化 [`ArcroleReference`](../arcrolereference) 类的新实例。 |
+| [ArcroleReference](arcrolereference)(ArcroleType) | 初始化一个[`ArcroleReference`](../arcrolereference)类的新实例。 |
 
 ## 属性
 
@@ -30,11 +30,11 @@ public class ArcroleReference : SimpleLink
 | [ArcroleUri](../../aspose.finance.xbrl/arcrolereference/arcroleuri) { get; } | 获取 arcrole URI。 |
 | [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | 获取或设置简单链接的 href URI。 |
 | [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | 获取或设置简单链接的 role。 |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置简单链接的 show 属性。 |
-| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置简单链接的 title。 |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置 simple link 的显示属性。 |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置 simple link 的标题。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [SimpleLink](../simplelink)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

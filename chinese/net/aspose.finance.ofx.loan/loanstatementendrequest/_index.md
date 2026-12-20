@@ -24,11 +24,11 @@ public class LoanStatementEndRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | 获取或设置报表结算信息的结束日期。 |
+| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | 获取或设置对账单关闭信息的结束日期。 |
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
-| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | 获取或设置报表结算信息的开始日期。 |
+| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | 获取或设置对账单关闭信息的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

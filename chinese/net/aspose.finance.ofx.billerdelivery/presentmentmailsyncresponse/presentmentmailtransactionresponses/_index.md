@@ -1,7 +1,7 @@
 ---
-title: 呈现邮件交易响应
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentMailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse 的集合。
+title: "PresentmentMailTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentMailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/prese
 public List<PresentmentMailTransactionResponse> PresentmentMailTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentMailTransactionResponse](../../presentmentmailtransactionresponse)
 * class [PresentmentMailSyncResponse](../../presentmentmailsyncresponse)

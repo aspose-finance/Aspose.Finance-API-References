@@ -25,9 +25,9 @@ public class SellStock : AbstractInvestmentSellTransaction
 | 名称 | 描述 |
 | --- | --- |
 | [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | 获取或设置 [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell)。 |
-| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype) { get; set; } | 获取或设置卖出类型。 |
+| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype) { get; set; } | 获取或设置出售类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -1,7 +1,7 @@
 ---
-title: PaymentInquiryRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentInquiryRequestaspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest。
+title: "PaymentInquiryRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentInquiryRequestaspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentinquirytransactionrequest/payment
 public PaymentInquiryRequest PaymentInquiryRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInquiryRequest](../../paymentinquiryrequest)
 * class [PaymentInquiryTransactionRequest](../../paymentinquirytransactionrequest)

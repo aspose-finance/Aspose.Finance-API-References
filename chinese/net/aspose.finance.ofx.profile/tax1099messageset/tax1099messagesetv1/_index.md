@@ -1,7 +1,7 @@
 ---
-title: Tax1099MessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Tax1099MessageSetV1aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1。
+title: "Tax1099MessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Tax1099MessageSetV1aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1/
 public Tax1099MessageSetV1 Tax1099MessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099MessageSetV1](../../tax1099messagesetv1)
 * class [Tax1099MessageSet](../../tax1099messageset)

@@ -1,5 +1,5 @@
 ---
-title: "Fee"
+title: "费用"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置止付支票的费用。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopcheckresponse/fee/
 public string Fee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckResponse](../../stopcheckresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)

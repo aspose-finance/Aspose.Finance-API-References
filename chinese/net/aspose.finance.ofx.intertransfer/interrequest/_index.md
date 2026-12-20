@@ -26,7 +26,7 @@ public class InterRequest : AbstractInterRequest
 | --- | --- |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInterRequest](../abstractinterrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

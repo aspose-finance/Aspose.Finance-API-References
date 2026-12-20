@@ -25,9 +25,9 @@ public class BillPaymentStatusCounts
 | 名称 | 描述 |
 | --- | --- |
 | [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpaymentstatuscode) { get; set; } | 获取或设置账单付款状态代码。 |
-| [Count](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/count) { get; set; } | 获取或设置具有给定账单支付状态代码的账单计数。 |
+| [Count](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/count) { get; set; } | 获取或设置具有给定账单付款状态代码的账单数量。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

@@ -1,14 +1,14 @@
 ---
-title: "单位"
+title: "Unit"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类用于指定对 Numeric Item 进行计量的单位。"
+description: "此类用于指定对数值项进行测量的单位。"
 type: docs
 weight: 8110
 url: /zh/net/aspose.finance.xbrl/unit/
 ---
 ## Unit class
 
-此类用于指定对 Numeric Item 进行计量的单位。
+此类用于指定对数值项进行测量的单位。
 
 ```csharp
 public class Unit
@@ -24,13 +24,13 @@ public class Unit
 
 | 名称 | 描述 |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/unit/id) { get; set; } | 获取或设置单位 ID。 |
-| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames) { get; } | 获取度量限定名称的集合，当单位类型为 Measure 时使用。 |
-| [Type](../../aspose.finance.xbrl/unit/type) { get; set; } | 获取或设置单位类型。 |
-| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames) { get; set; } | 获取分母限定名称的集合，当单位类型为 Divide 时使用。 |
-| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames) { get; } | 获取分子限定名称的集合，当单位类型为 Divide 时使用。 |
+| [Id](../../aspose.finance.xbrl/unit/id) { get; set; } | 获取或设置 unit id。 |
+| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames) { get; } | 获取度量限定名称的集合，当 unit type 为 Measure 时使用。 |
+| [Type](../../aspose.finance.xbrl/unit/type) { get; set; } | 获取或设置 unit type。 |
+| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames) { get; set; } | 获取分母限定名称的集合，当 unit type 为 Divide 时使用。 |
+| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames) { get; } | 获取分子限定名称的集合，当 unit type 为 Divide 时使用。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

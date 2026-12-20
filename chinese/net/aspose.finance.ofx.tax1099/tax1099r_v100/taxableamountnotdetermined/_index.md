@@ -1,7 +1,7 @@
 ---
-title: TaxableAmountNotDetermined
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置未确定的应税金额
+title: "TaxableAmountNotDetermined"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置未确定的应税金额"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/taxableamountnotdetermined/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/taxableamountnotdetermined
 public bool TaxableAmountNotDetermined { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099R_V100](../../tax1099r_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)

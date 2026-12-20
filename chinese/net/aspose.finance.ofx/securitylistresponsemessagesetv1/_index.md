@@ -1,14 +1,14 @@
 ---
 title: "SecurityListResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "证券列表响应消息集第 1 版类。"
+description: "证券列表响应消息集第1版类。"
 type: docs
 weight: 5250
 url: /zh/net/aspose.finance.ofx/securitylistresponsemessagesetv1/
 ---
 ## SecurityListResponseMessageSetV1 class
 
-证券列表响应消息集第 1 版类。
+证券列表响应消息集第1版类。
 
 ```csharp
 public class SecurityListResponseMessageSetV1 : AbstractResponseMessageSet
@@ -27,7 +27,7 @@ public class SecurityListResponseMessageSetV1 : AbstractResponseMessageSet
 | [SecurityList](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist) { get; set; } | 获取或设置 [`SecurityList`](../../aspose.finance.ofx.securitieslist/securitylist)。 |
 | [SecurityListTransactionResponses](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses) { get; set; } | 获取或设置 [`SecurityListTransactionResponse`](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

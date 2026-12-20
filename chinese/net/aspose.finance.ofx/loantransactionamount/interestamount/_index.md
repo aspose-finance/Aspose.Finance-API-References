@@ -1,7 +1,7 @@
 ---
-title: InterestAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用于支付利息的金额。
+title: "InterestAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于支付利息的金额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/loantransactionamount/interestamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loantransactionamount/interestamount/
 public string InterestAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanTransactionAmount](../../loantransactionamount)
 * namespace [Aspose.Finance.Ofx](../../loantransactionamount)

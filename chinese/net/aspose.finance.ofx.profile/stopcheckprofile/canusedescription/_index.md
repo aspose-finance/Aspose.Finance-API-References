@@ -1,7 +1,7 @@
 ---
-title: CanUseDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否可以按描述停止。
+title: "CanUseDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否可以按描述停止。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/canusedescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/canusedescription/
 public bool CanUseDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckProfile](../../stopcheckprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)

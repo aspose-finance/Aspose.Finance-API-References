@@ -1,7 +1,7 @@
 ---
-title: OfxElementType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 OfxElementTypeaspose.finance.ofx/ofxelementtype 类的新实例。
+title: "OfxElementType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 OfxElementTypeaspose.finance.ofx/ofxelementtype 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
 public OfxElementType()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxElementType](../../ofxelementtype)
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)

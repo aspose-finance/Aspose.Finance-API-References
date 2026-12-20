@@ -1,7 +1,7 @@
 ---
-title: Employee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Employeeaspose.finance.ofx.taxw2/employee 类的新实例。
+title: "Employee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Employeeaspose.finance.ofx.taxw2/employee 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.taxw2/employee/employee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/employee/employee/
 public Employee()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Employee](../../employee)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employee)

@@ -1,7 +1,7 @@
 ---
-title: BillStatusModTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse 类的新实例。
+title: "BillStatusModTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodtransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/
 public BillStatusModTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillStatusModTransactionResponse](../../billstatusmodtransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse)

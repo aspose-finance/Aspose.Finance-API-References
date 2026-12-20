@@ -1,20 +1,20 @@
 ---
-title: RecurringPaymentTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest 的集合。
+title: "RecurringPaymentTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymenttransactionrequests/
 ---
 ## RecurringPaymentSyncRequest.RecurringPaymentTransactionRequests property
 
-获取或设置[`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest)的集合。
+获取或设置 [`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest) 的集合.
 
 ```csharp
 public List<RecurringPaymentTransactionRequest> RecurringPaymentTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest)
 * class [RecurringPaymentSyncRequest](../../recurringpaymentsyncrequest)

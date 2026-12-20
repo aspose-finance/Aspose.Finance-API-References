@@ -1,7 +1,7 @@
 ---
-title: 再投资
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Reinvestaspose.finance.ofx.investment/reinvest 类的新实例。
+title: "再投资"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Reinvestaspose.finance.ofx.investment/reinvest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/reinvest/reinvest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/reinvest/reinvest/
 public Reinvest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Reinvest](../../reinvest)
 * namespace [Aspose.Finance.Ofx.Investment](../../reinvest)

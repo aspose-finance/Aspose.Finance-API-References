@@ -1,7 +1,7 @@
 ---
-title: EnrollTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 EnrollTransactionResponseaspose.finance.ofx.signup/enrolltransactionresponse 的集合。
+title: "EnrollTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 EnrollTransactionResponseaspose.finance.ofx.signup/enrolltransactionresponse 的集合。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/signupresponsemessagesetv1/enrolltransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/signupresponsemessagesetv1/enrolltransactionresp
 public List<EnrollTransactionResponse> EnrollTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollTransactionResponse](../../../aspose.finance.ofx.signup/enrolltransactionresponse)
 * class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)

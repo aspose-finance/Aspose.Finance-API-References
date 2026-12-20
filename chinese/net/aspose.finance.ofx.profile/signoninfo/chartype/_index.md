@@ -1,20 +1,20 @@
 ---
-title: CharType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置密码允许的字符类型。
+title: "CharType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置密码中允许的字符类型。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.profile/signoninfo/chartype/
 ---
 ## SignonInfo.CharType property
 
-获取或设置密码允许的字符类型。
+获取或设置密码中允许的字符类型。
 
 ```csharp
 public CharTypeEnum CharType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CharTypeEnum](../../chartypeenum)
 * class [SignonInfo](../../signoninfo)

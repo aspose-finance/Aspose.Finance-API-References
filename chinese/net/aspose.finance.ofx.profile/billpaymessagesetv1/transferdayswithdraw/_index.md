@@ -1,20 +1,20 @@
 ---
-title: TransferDaysWithdraw
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在处理日期之前从转账付款中提取资金的天数。
+title: "TransferDaysWithdraw"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在处理日期之前用于转账付款的资金提取天数。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw/
 ---
 ## BillPayMessageSetV1.TransferDaysWithdraw property
 
-获取或设置在处理日期之前从转账付款中提取资金的天数。
+获取或设置在处理日期之前用于转账付款的资金提取天数。
 
 ```csharp
 public string TransferDaysWithdraw { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSetV1](../../billpaymessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)

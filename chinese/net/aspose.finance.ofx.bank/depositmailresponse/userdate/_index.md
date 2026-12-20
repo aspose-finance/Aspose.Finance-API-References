@@ -1,7 +1,7 @@
 ---
-title: UserDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置存款的客户日期。
+title: "UserDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置存款的客户日期。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.bank/depositmailresponse/userdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/depositmailresponse/userdate/
 public string UserDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DepositMailResponse](../../depositmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)

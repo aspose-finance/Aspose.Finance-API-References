@@ -1,20 +1,20 @@
 ---
-title: StateCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置两字符邮政编码缩写。
+title: "StateCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 2 位字符的邮政编码缩写。"
 type: docs
 weight: 220
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/statecode/
 ---
 ## Tax1099DIV_V100.StateCode property
 
-获取或设置两字符邮政编码缩写。
+获取或设置 2 位字符的邮政编码缩写。
 
 ```csharp
 public string StateCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099DIV_V100](../../tax1099div_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)

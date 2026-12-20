@@ -1,20 +1,20 @@
 ---
-title: StockBondGross
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置总收益。
+title: "StockBondGross"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置毛收益。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondgross/
 ---
 ## StocksBonds.StockBondGross property
 
-获取或设置总收益。
+获取或设置毛收益。
 
 ```csharp
 public bool StockBondGross { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StocksBonds](../../stocksbonds)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)

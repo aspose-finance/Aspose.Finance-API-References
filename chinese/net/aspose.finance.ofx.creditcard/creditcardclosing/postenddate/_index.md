@@ -1,20 +1,20 @@
 ---
-title: PostEndDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此报表的交易数据结束日期。
+title: "PostEndDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此对账单的交易数据结束日期。"
 type: docs
 weight: 270
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/postenddate/
 ---
 ## CreditCardClosing.PostEndDate property
 
-获取或设置此报表的交易数据结束日期。
+获取或设置此对账单的交易数据结束日期。
 
 ```csharp
 public string PostEndDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

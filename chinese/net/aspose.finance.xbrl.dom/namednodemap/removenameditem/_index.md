@@ -1,14 +1,14 @@
 ---
-title: RemoveNamedItem
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 移除指定名称的属性。
+title: "RemoveNamedItem"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "移除按名称指定的属性。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
 ---
 ## NamedNodeMap.RemoveNamedItem method
 
-移除指定名称的属性。
+移除按名称指定的属性。
 
 ```csharp
 public Attr RemoveNamedItem(string name)
@@ -22,7 +22,7 @@ public Attr RemoveNamedItem(string name)
 
 已删除的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

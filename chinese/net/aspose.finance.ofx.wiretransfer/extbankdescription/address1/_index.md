@@ -1,20 +1,20 @@
 ---
 title: "Address1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置银行的地址第1行。"
+description: "获取或设置银行的地址第 1 行。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/address1/
 ---
 ## ExtBankDescription.Address1 property
 
-获取或设置银行的地址行 1。
+获取或设置银行的地址第 1 行。
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

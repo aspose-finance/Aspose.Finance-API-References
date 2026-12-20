@@ -1,7 +1,7 @@
 ---
-title: CanRecurringLoan
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持贷款的定期转账。
+title: "CanRecurringLoan"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持贷款的定期转账。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/canrecurringloan/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/canrecurringloan/
 public bool CanRecurringLoan { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

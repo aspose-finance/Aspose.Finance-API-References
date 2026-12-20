@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractstringtype/value/
 public string Value { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractStringType](../../abstractstringtype)
 * namespace [Aspose.Finance.Ofx](../../abstractstringtype)

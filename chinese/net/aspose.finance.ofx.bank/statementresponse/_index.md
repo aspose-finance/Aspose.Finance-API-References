@@ -35,7 +35,7 @@ public class StatementResponse
 | [MarketingInformation](../../aspose.finance.ofx.bank/statementresponse/marketinginformation) { get; set; } | 获取或设置营销信息。 |
 | [PendingTransactionList](../../aspose.finance.ofx.bank/statementresponse/pendingtransactionlist) { get; set; } | 获取或设置 [`PendingTransactionList`](./pendingtransactionlist) 的来源。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

@@ -1,14 +1,14 @@
 ---
 title: "LoanMailTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "贷款电子邮件交易请求类。"
+description: "贷款邮件交易请求类。"
 type: docs
 weight: 3900
 url: /zh/net/aspose.finance.ofx.loan/loanmailtransactionrequest/
 ---
 ## LoanMailTransactionRequest class
 
-贷款电子邮件交易请求类。
+贷款邮件交易请求类。
 
 ```csharp
 public class LoanMailTransactionRequest : AbstractTransactionRequest
@@ -30,7 +30,7 @@ public class LoanMailTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)

@@ -1,7 +1,7 @@
 ---
-title: AuthTokenFirst
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否要求客户端在首次登录时发送 AUTHTOKEN。
+title: "AuthTokenFirst"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否要求客户端在首次登录时发送 AUTHTOKEN。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/signoninfo/authtokenfirst/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/authtokenfirst/
 public bool AuthTokenFirst { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

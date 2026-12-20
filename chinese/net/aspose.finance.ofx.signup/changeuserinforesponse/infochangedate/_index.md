@@ -1,7 +1,7 @@
 ---
-title: 信息更改日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置更新的日期和时间。
+title: "信息更改日期"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置更新的日期和时间。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/infochangedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/infochangedate/
 public string InfoChangeDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoResponse](../../changeuserinforesponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)

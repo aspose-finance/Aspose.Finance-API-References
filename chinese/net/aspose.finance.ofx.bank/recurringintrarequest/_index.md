@@ -27,7 +27,7 @@ public class RecurringIntraRequest : AbstractRecurringIntraRequest
 | [IntraRequest](../../aspose.finance.ofx.bank/recurringintrarequest/intrarequest) { get; set; } | 获取或设置 [`IntraRequest`](./intrarequest)。 |
 | [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintrarequest/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

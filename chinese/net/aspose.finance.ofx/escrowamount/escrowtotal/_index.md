@@ -1,7 +1,7 @@
 ---
-title: EscrowTotal
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置适用于托管的付款总额。
+title: "EscrowTotal"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置适用于托管的付款总额。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/escrowamount/escrowtotal/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/escrowamount/escrowtotal/
 public string EscrowTotal { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowAmount](../../escrowamount)
 * namespace [Aspose.Finance.Ofx](../../escrowamount)

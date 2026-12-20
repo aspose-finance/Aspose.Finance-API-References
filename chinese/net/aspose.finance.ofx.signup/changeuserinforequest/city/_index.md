@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoRequest](../../changeuserinforequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)

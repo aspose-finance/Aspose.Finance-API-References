@@ -1,7 +1,7 @@
 ---
-title: NodeName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取文档的节点名称。
+title: "NodeName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取文档的节点名称。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl.dom/document/nodename/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/document/nodename/
 public override string NodeName { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Document](../../document)
 * namespace [Aspose.Finance.Xbrl.Dom](../../document)

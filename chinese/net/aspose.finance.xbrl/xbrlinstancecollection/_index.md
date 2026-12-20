@@ -19,7 +19,7 @@ public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 | 名称 | 描述 |
 | --- | --- |
 | [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count) { get; } | 此集合中 XBRL 实例的数量。 |
-| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | 获取并设置集合中指定索引处的 [`XbrlInstance`](../xbrlinstance) 项目。 |
+| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | 获取或设置集合中指定索引处的 [`XbrlInstance`](../xbrlinstance) 项目。 |
 | [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument) { get; } | 获取包含此 XBRL 实例集合的 [`XbrlDocument`](./xbrldocument)。 |
 
 ## 方法
@@ -29,7 +29,7 @@ public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 | [Add](../../aspose.finance.xbrl/xbrlinstancecollection/add)() | 向集合中添加一个 [`XbrlInstance`](../xbrlinstance)。 |
 | [GetEnumerator](../../aspose.finance.xbrl/xbrlinstancecollection/getenumerator)() | 返回一个遍历集合的枚举器。 |
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstance](../xbrlinstance)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

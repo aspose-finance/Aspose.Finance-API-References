@@ -30,9 +30,9 @@ public class PresentmentGroupAccountInfoTransactionRequest : AbstractTransaction
 | [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid) { get; set; } | 获取或设置指定用户的请求账户信息 |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid) { get; set; } | 获取或设置指定用户的请求账户信息。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)

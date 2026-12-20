@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.email/getmimerequest/url/
 public string Url { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GetMimeRequest](../../getmimerequest)
 * namespace [Aspose.Finance.Ofx.Email](../../getmimerequest)

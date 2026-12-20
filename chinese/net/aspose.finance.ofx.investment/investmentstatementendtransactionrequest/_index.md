@@ -1,14 +1,14 @@
 ---
 title: "InvestmentStatementEndTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资结算报表交易请求类。"
+description: "Investment closing statement transaction request 类。"
 type: docs
 weight: 3100
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/
 ---
 ## InvestmentStatementEndTransactionRequest class
 
-投资结算报表交易请求类。
+Investment closing statement transaction request 类。
 
 ```csharp
 public class InvestmentStatementEndTransactionRequest : AbstractTransactionRequest
@@ -18,7 +18,7 @@ public class InvestmentStatementEndTransactionRequest : AbstractTransactionReque
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentStatementEndTransactionRequest](investmentstatementendtransactionrequest)() | 初始化一个新的 [`InvestmentStatementEndTransactionRequest`](../investmentstatementendtransactionrequest) 类实例。 |
+| [InvestmentStatementEndTransactionRequest](investmentstatementendtransactionrequest)() | 初始化 [`InvestmentStatementEndTransactionRequest`](../investmentstatementendtransactionrequest) 类的新实例。 |
 
 ## 属性
 
@@ -30,7 +30,7 @@ public class InvestmentStatementEndTransactionRequest : AbstractTransactionReque
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -18,7 +18,7 @@ public class LedgerBalance
 
 | 名称 | 描述 |
 | --- | --- |
-| [LedgerBalance](ledgerbalance)() | 初始化 [`LedgerBalance`](../ledgerbalance) 类的新实例。 |
+| [LedgerBalance](ledgerbalance)() | 初始化一个新的 [`LedgerBalance`](../ledgerbalance) 类实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class LedgerBalance
 | [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount) { get; set; } | 获取或设置账本余额金额。 |
 | [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof) { get; set; } | 获取或设置余额日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

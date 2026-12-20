@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementendresponse/closings/
 public List<Closing> Closings { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * class [StatementEndResponse](../../statementendresponse)

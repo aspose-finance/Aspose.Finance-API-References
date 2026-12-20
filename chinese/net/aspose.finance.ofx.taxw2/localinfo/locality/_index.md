@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/localinfo/locality/
 public string Locality { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalInfo](../../localinfo)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)

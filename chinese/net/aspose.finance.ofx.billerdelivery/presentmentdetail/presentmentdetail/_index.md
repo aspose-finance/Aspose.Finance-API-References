@@ -1,20 +1,20 @@
 ---
-title: PresentmentDetail
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail 类的一个新实例。
+title: "PresentmentDetail"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentdetail/
 ---
 ## PresentmentDetail constructor
 
-初始化 [`PresentmentDetail`](../../presentmentdetail) 类的一个新实例。
+初始化 [`PresentmentDetail`](../../presentmentdetail) 类的新实例。
 
 ```csharp
 public PresentmentDetail()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDetail](../../presentmentdetail)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)

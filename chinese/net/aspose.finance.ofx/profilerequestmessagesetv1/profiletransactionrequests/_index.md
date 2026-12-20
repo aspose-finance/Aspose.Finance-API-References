@@ -1,7 +1,7 @@
 ---
-title: ProfileTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest 的集合。
+title: "ProfileTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionreq
 public List<ProfileTransactionRequest> ProfileTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileTransactionRequest](../../../aspose.finance.ofx.profile/profiletransactionrequest)
 * class [ProfileRequestMessageSetV1](../../profilerequestmessagesetv1)

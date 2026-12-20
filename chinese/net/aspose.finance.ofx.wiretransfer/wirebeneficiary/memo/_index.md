@@ -1,5 +1,5 @@
 ---
-title: "Memo"
+title: "备注"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置受益人的信息。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/memo/
 public string Memo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireBeneficiary](../../wirebeneficiary)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)

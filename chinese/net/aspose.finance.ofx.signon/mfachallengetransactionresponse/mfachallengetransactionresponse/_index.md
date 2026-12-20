@@ -1,7 +1,7 @@
 ---
-title: MFAChallengeTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 MFAChallengeTransactionResponseaspose.finance.ofx.signon/mfachallengetransactionresponse 类的新实例。
+title: "MFAChallengeTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 MFAChallengeTransactionResponseaspose.finance.ofx.signon/mfachallengetransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signon/mfachallengetransactionresponse/mfachallengetransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/mfachallengetransactionresponse/mfachalle
 public MFAChallengeTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MFAChallengeTransactionResponse](../../mfachallengetransactionresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionresponse)

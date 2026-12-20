@@ -1,14 +1,14 @@
 ---
 title: "LocalCacheService"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类是用于模式和链接库外部文件的本地缓存服务。"
+description: "此类是用于模式和 linkbase 外部文件的本地缓存服务。"
 type: docs
 weight: 7890
 url: /zh/net/aspose.finance.xbrl/localcacheservice/
 ---
 ## LocalCacheService class
 
-此类是用于模式和链接库外部文件的本地缓存服务。
+此类是用于模式和 linkbase 外部文件的本地缓存服务。
 
 ```csharp
 public static class LocalCacheService
@@ -26,7 +26,7 @@ public static class LocalCacheService
 | --- | --- |
 | static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice)(string) | 启用服务。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

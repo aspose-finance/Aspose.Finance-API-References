@@ -1,7 +1,7 @@
 ---
-title: RelateFITransactionID
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置相关交易的 ID。
+title: "关联FI交易ID"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置相关交易的 ID。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/closureoption/relatefitransactionid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/closureoption/relatefitransactionid/
 public string RelateFITransactionID { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ClosureOption](../../closureoption)
 * namespace [Aspose.Finance.Ofx.Investment](../../closureoption)

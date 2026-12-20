@@ -1,7 +1,7 @@
 ---
-title: IncludeImages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否在消息正文中包含图像。
+title: "IncludeImages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否在消息正文中包含图像。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/mail/includeimages/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/mail/includeimages/
 public bool IncludeImages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../mail)
 * namespace [Aspose.Finance.Ofx](../../mail)

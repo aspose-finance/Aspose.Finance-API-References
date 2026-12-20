@@ -18,7 +18,7 @@ public class FIDirectDepositInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [FIDirectDepositInfo](fidirectdepositinfo)() | 初始化一个新的 [`FIDirectDepositInfo`](../fidirectdepositinfo) 类实例。 |
+| [FIDirectDepositInfo](fidirectdepositinfo)() | 初始化 [`FIDirectDepositInfo`](../fidirectdepositinfo) 类的新实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class FIDirectDepositInfo
 | [FINameDirectDeposit](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit) { get; set; } | 获取或设置金融机构的名称。 |
 | [FIRoutingNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber) { get; set; } | 获取或设置路由号码。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

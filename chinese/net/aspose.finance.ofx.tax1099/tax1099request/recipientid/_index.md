@@ -1,7 +1,7 @@
 ---
-title: RecipientId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收件人的 ID。
+title: "RecipientId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收件人的 ID。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099request/recipientid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099request/recipientid/
 public string RecipientId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099Request](../../tax1099request)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099request)

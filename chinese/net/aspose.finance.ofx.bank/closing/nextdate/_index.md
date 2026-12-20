@@ -1,20 +1,20 @@
 ---
-title: NextDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下一个对账单的结算日期。
+title: "NextDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下一份对账单的结算日期。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.bank/closing/nextdate/
 ---
 ## Closing.NextDate property
 
-获取或设置下一个对账单的结算日期。
+获取或设置下一份对账单的结算日期。
 
 ```csharp
 public string NextDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

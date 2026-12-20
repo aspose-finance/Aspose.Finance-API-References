@@ -1,20 +1,20 @@
 ---
-title: UnitsUser
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户名称中的单位，直接。
+title: "UnitsUser"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户名称中直接的单位。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/unitsuser/
 ---
 ## PositionMutualFund.UnitsUser property
 
-获取或直接设置用户名称中的单位。
+获取或设置直接在用户名称中的单位。
 
 ```csharp
 public string UnitsUser { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionMutualFund](../../positionmutualfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)

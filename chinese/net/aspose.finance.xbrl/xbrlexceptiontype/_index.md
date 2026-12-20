@@ -20,7 +20,7 @@ public enum XbrlExceptionType
 | --- | --- | --- |
 | InvalidData | `0` | 无效的数据。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

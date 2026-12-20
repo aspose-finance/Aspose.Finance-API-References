@@ -28,13 +28,13 @@ public class PayerAddress
 | [Address2](../../aspose.finance.ofx.tax1099/payeraddress/address2) { get; set; } | 获取或设置付款人地址，第 2 行。 |
 | [Address3](../../aspose.finance.ofx.tax1099/payeraddress/address3) { get; set; } | 获取或设置付款人地址，第 3 行。 |
 | [City](../../aspose.finance.ofx.tax1099/payeraddress/city) { get; set; } | 获取或设置付款人城市。 |
-| [PayerName1](../../aspose.finance.ofx.tax1099/payeraddress/payername1) { get; set; } | 获取或设置付款人名称，第 1 行。 |
-| [PayerName2](../../aspose.finance.ofx.tax1099/payeraddress/payername2) { get; set; } | 获取或设置付款人名称，第 2 行。 |
-| [Phone](../../aspose.finance.ofx.tax1099/payeraddress/phone) { get; set; } | 获取或设置付款人电话号码。 |
-| [PostalCode](../../aspose.finance.ofx.tax1099/payeraddress/postalcode) { get; set; } | 获取或设置付款人邮政编码。 |
-| [State](../../aspose.finance.ofx.tax1099/payeraddress/state) { get; set; } | 获取或设置付款人所在州。 |
+| [PayerName1](../../aspose.finance.ofx.tax1099/payeraddress/payername1) { get; set; } | 获取或设置付款人的名称，第 1 行。 |
+| [PayerName2](../../aspose.finance.ofx.tax1099/payeraddress/payername2) { get; set; } | 获取或设置付款人的名称，第 2 行。 |
+| [Phone](../../aspose.finance.ofx.tax1099/payeraddress/phone) { get; set; } | 获取或设置付款人的电话号码。 |
+| [PostalCode](../../aspose.finance.ofx.tax1099/payeraddress/postalcode) { get; set; } | 获取或设置付款人的邮政编码。 |
+| [State](../../aspose.finance.ofx.tax1099/payeraddress/state) { get; set; } | 获取或设置付款人的州。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

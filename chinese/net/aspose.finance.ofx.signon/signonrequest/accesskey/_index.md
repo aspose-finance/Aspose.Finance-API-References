@@ -1,7 +1,7 @@
 ---
-title: AccessKey
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在 prevous signon response 中收到的 access key value，如果是首次登录或 FI 未发送则不发送。
+title: "AccessKey"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在先前登录响应中收到的访问密钥值，如果是首次登录或金融机构未发送，则不发送。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/accesskey/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/accesskey/
 public string AccessKey { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

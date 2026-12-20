@@ -1,7 +1,7 @@
 ---
-title: CouponRate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置最近一次赎回日期的债券票息率。
+title: "CouponRate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置最近一次赎回日期的债券票息率。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/couponrate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/couponrate/
 public string CouponRate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DebtInfo](../../debtinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrollrequest/address1/
 public string Address1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollRequest](../../enrollrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)

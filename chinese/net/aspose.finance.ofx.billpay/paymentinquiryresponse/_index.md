@@ -26,9 +26,9 @@ public class PaymentInquiryResponse
 | --- | --- |
 | [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber) { get; set; } | 获取或设置服务器分配给此付款的支票号码。 |
 | [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | 获取或设置 [`PaymentProcessingStatus`](./paymentprocessingstatus)。 |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | 获取或设置服务器分配给被查询付款的 ID。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | 获取或设置服务器分配给被查询付款的ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

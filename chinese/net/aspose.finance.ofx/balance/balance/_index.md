@@ -1,7 +1,7 @@
 ---
-title: 余额
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Balanceaspose.finance.ofx/balance 类的新实例。
+title: "余额"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Balanceaspose.finance.ofx/balance 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/balance/balance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/balance/balance/
 public Balance()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Balance](../../balance)
 * namespace [Aspose.Finance.Ofx](../../balance)

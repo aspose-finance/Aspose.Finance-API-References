@@ -1,20 +1,20 @@
 ---
-title: "隐藏"
+title: "Hidden"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置此 footnote 是否隐藏。"
+description: "获取或设置此脚注是否隐藏。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.inline/inlinefootnote/hidden/
 ---
 ## InlineFootnote.Hidden property
 
-获取或设置此 footnote 是否隐藏。
+获取或设置此脚注是否隐藏。
 
 ```csharp
 public bool Hidden { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFootnote](../../inlinefootnote)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)

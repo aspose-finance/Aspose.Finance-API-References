@@ -26,7 +26,7 @@ public class TaxW2MessageSet : AbstractMessageSet
 | --- | --- |
 | [TaxW2MessageSetV1](../../aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1) { get; set; } | 获取或设置 [`TaxW2MessageSetV1`](./taxw2messagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

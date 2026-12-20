@@ -1,7 +1,7 @@
 ---
-title: InternationalTransferFee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置国际跨行转账的标准费用。
+title: "InternationalTransferFee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置国际跨行转账的标准费用。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/internationaltransferfee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/internationalt
 public string InternationalTransferFee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)

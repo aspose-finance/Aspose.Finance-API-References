@@ -1,20 +1,20 @@
 ---
-title: TransferSource
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果账户被设为内部或跨行转账的来源，则为是，否则为否。
+title: "TransferSource"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果账户被设为内部或跨行转账的来源，则为是，否则为否。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx/bankaccountinfo/transfersource/
 ---
 ## BankAccountInfo.TransferSource property
 
-如果账户被启用为内部银行或跨行转账的来源，则为是；否则为否。
+如果账户被启用为内部或跨行转账的发送方，则为是，否则为否。
 
 ```csharp
 public bool TransferSource { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccountInfo](../../bankaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../bankaccountinfo)

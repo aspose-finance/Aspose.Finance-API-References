@@ -1,7 +1,7 @@
 ---
-title: PresentmentDetailResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDetailResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse。
+title: "PresentmentDetailResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDetailResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrespo
 public PresentmentDetailResponse PresentmentDetailResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDetailResponse](../../presentmentdetailresponse)
 * class [PresentmentDetailTransactionResponse](../../presentmentdetailtransactionresponse)

@@ -1,7 +1,7 @@
 ---
-title: TypeDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置证券类型的描述。
+title: "TypeDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置证券类型的描述。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.securitieslist/otherinfo/typedescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/otherinfo/typedescription/
 public string TypeDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OtherInfo](../../otherinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo)

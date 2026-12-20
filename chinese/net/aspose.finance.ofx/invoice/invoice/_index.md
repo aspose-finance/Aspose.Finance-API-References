@@ -1,20 +1,20 @@
 ---
-title: Invoice
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Invoiceaspose.finance.ofx/invoice 类的新实例.
+title: "Invoice"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Invoiceaspose.finance.ofx/invoice 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/invoice/invoice/
 ---
 ## Invoice constructor
 
-初始化 [`Invoice`](../../invoice) 类的新实例.
+初始化 [`Invoice`](../../invoice) 类的新实例。
 
 ```csharp
 public Invoice()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Invoice](../../invoice)
 * namespace [Aspose.Finance.Ofx](../../invoice)

@@ -1,7 +1,7 @@
 ---
-title: ParentElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取该元素的父元素。
+title: "ParentElement"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取该元素的父元素。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl.dom/element/parentelement/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/element/parentelement/
 public Element ParentElement { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

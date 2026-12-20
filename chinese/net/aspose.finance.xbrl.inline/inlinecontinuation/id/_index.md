@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinecontinuation/id/
 ---
 ## InlineContinuation.Id property
 
-获取或设置 [`InlineContinuation`](../../inlinecontinuation) 的 id。
+获取或设置[`InlineContinuation`](../../inlinecontinuation)的 id。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineContinuation](../../inlinecontinuation)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)

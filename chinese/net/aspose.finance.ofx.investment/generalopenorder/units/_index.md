@@ -1,20 +1,20 @@
 ---
-title: "单位"
+title: "Units"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置此未平仓订单对应的证券数量。"
+description: "获取或设置未平仓订单对应的证券数量。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.investment/generalopenorder/units/
 ---
 ## GeneralOpenOrder.Units property
 
-获取或设置此未平仓订单对应的证券数量。
+获取或设置未平仓订单对应的证券数量。
 
 ```csharp
 public string Units { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralOpenOrder](../../generalopenorder)
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)

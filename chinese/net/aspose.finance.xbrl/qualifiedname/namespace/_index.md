@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/qualifiedname/namespace/
 public string Namespace { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [QualifiedName](../../qualifiedname)
 * namespace [Aspose.Finance.Xbrl](../../qualifiedname)

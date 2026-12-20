@@ -1,20 +1,20 @@
 ---
-title: RoleTypes
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取模式中 RoleTypeaspose.finance.xbrl/roletype 对象的集合。
+title: "RoleTypes"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取在 schema 中的 RoleTypeaspose.finance.xbrl/roletype 对象集合。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl/schemaref/roletypes/
 ---
 ## SchemaRef.RoleTypes property
 
-获取模式中 [`RoleType`](../../roletype) 对象的集合。
+获取在 schema 中的 [`RoleType`](../../roletype) 对象集合。
 
 ```csharp
 public List<RoleType> RoleTypes { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * class [SchemaRef](../../schemaref)

@@ -26,7 +26,7 @@ public class WireCancellationResponse : AbstractWireResponse
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationresponse/serverid) { get; set; } | 获取或设置要取消的转账 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireResponse](../abstractwireresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)

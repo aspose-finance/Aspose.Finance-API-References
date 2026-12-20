@@ -25,11 +25,11 @@ public class StatementEndRequest
 | 名称 | 描述 |
 | --- | --- |
 | [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 的来源。 |
-| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate) { get; set; } | 获取或设置报表结算信息的结束日期。 |
-| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含结算报表图像的数据。 |
-| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate) { get; set; } | 获取或设置报表结算信息的开始日期。 |
+| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate) { get; set; } | 获取或设置对账单关闭信息的结束日期。 |
+| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含关闭对账单图像的数据。 |
+| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate) { get; set; } | 获取或设置对账单关闭信息的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

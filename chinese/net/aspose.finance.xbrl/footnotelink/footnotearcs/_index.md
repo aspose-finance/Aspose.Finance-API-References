@@ -1,7 +1,7 @@
 ---
-title: FootnoteArcs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 FootnoteArcaspose.finance.xbrl/footnotearc 的集合。
+title: "FootnoteArcs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 FootnoteArcaspose.finance.xbrl/footnotearc 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/footnotelink/footnotearcs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/footnotelink/footnotearcs/
 public List<FootnoteArc> FootnoteArcs { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FootnoteArc](../../footnotearc)
 * class [FootnoteLink](../../footnotelink)

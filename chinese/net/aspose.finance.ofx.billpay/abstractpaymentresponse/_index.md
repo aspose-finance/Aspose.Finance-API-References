@@ -20,7 +20,7 @@ public abstract class AbstractPaymentResponse
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | 获取或设置服务器分配给付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

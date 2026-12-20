@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/roletype/definition/
 public string Definition { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * namespace [Aspose.Finance.Xbrl](../../roletype)

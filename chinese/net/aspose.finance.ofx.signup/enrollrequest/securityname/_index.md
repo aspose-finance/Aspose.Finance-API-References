@@ -1,20 +1,20 @@
 ---
-title: SecurityName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置母亲的娘家姓或等效信息。
+title: "SecurityName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置母亲的娘家姓或等效信息。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx.signup/enrollrequest/securityname/
 ---
 ## EnrollRequest.SecurityName property
 
-获取或设置母亲的娘家姓或等效信息。
+获取或设置母亲的婚前姓氏或等效信息。
 
 ```csharp
 public string SecurityName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollRequest](../../enrollrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)

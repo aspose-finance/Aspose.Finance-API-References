@@ -1,7 +1,7 @@
 ---
-title: PayerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款人的联邦识别号码。
+title: "PayerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款人的联邦识别号码。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/payerid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/payerid/
 public string PayerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099DIV_V100](../../tax1099div_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)

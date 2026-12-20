@@ -1,7 +1,7 @@
 ---
-title: StockBondAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置股票、债券等的金额。
+title: "StockBondAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置股票、债券等的金额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/
 public string StockBondAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StocksBonds](../../stocksbonds)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)

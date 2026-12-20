@@ -1,7 +1,7 @@
 ---
-title: RemoveChild
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 从子节点列表中移除由 old child 指示的子节点。
+title: "RemoveChild"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "从子节点列表中移除由 old child 指示的子节点。"
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.xbrl.dom/node/removechild/
@@ -18,7 +18,7 @@ public void RemoveChild(Node node)
 | --- | --- | --- |
 | node | 节点 | 旧的子节点。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

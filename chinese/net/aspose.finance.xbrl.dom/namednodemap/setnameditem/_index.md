@@ -1,7 +1,7 @@
 ---
-title: SetNamedItem
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 使用其 nodeName 属性添加节点。如果映射中已存在具有该名称的节点，则会被新节点替换。用自身替换节点没有任何效果。
+title: "SetNamedItem"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "使用其 nodeName 属性添加节点。如果映射中已经存在具有该名称的节点，则会被新节点替换。用自身替换节点没有任何效果。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/setnameditem/
@@ -16,13 +16,13 @@ public Attr SetNamedItem(Attr item)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| item | 属性 | 属性。 |
+| item | Attr | 属性。 |
 
 ### 返回值
 
 属性
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

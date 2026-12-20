@@ -1,20 +1,20 @@
 ---
-title: MessageSetList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist。
+title: "MessageSetList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist."
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
 ---
 ## ProfileResponse.MessageSetList property
 
-获取或设置 `MessageSetList`。
+获取或设置 `MessageSetList`.
 
 ```csharp
 public MessageSetList MessageSetList { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetList](../../messagesetlist)
 * class [ProfileResponse](../../profileresponse)

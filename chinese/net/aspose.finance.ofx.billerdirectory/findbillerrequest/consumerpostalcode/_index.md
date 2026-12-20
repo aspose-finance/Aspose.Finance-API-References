@@ -1,7 +1,7 @@
 ---
-title: ConsumerPostalCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置客户的邮政编码，以便服务器过滤掉不在客户所在地区开展业务的账单人。
+title: "ConsumerPostalCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置客户的邮政编码，以便服务器过滤掉不在客户所在地区开展业务的账单人。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostal
 public string ConsumerPostalCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

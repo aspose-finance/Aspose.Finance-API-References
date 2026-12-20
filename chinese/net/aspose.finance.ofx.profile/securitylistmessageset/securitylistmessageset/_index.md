@@ -1,7 +1,7 @@
 ---
-title: SecurityListMessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SecurityListMessageSetaspose.finance.ofx.profile/securitylistmessageset 类的新实例。
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SecurityListMessageSetaspose.finance.ofx.profile/securitylistmessageset 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessageset/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessa
 public SecurityListMessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListMessageSet](../../securitylistmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../securitylistmessageset)

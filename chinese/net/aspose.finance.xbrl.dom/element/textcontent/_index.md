@@ -1,7 +1,7 @@
 ---
-title: TextContent
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取元素的文本内容。
+title: "TextContent"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取元素的文本内容。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl.dom/element/textcontent/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/element/textcontent/
 public override string TextContent { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

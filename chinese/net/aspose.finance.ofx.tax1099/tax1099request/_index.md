@@ -26,9 +26,9 @@ public class Tax1099Request
 | --- | --- |
 | [AccountNumber](../../aspose.finance.ofx.tax1099/tax1099request/accountnumber) { get; set; } | 获取或设置收件人的账户号码。 |
 | [RecipientId](../../aspose.finance.ofx.tax1099/tax1099request/recipientid) { get; set; } | 获取或设置收件人的 ID。 |
-| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears) { get; set; } | 获取或设置所请求表单的税务年份。 |
+| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears) { get; set; } | 获取或设置所请求表单的税务年度。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

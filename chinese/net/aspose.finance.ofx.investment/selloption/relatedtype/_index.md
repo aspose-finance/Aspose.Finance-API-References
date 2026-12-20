@@ -1,7 +1,7 @@
 ---
-title: RelatedType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 相关的期权交易类型。
+title: "RelatedType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 相关的期权交易类型。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/selloption/relatedtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/selloption/relatedtype/
 public RelatedEnum RelatedType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [RelatedEnum](../../relatedenum)
 * class [SellOption](../../selloption)

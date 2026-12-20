@@ -1,7 +1,7 @@
 ---
-title: PresentmentCounts
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts。
+title: "PresentmentCounts"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentme
 public PresentmentCounts PresentmentCounts { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentCounts](../../presentmentcounts)
 * class [PresentmentListResponse](../../presentmentlistresponse)

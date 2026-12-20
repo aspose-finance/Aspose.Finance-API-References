@@ -1,20 +1,20 @@
 ---
-title: LoanMailSyncRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest 的集合.
+title: "LoanMailSyncRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/loanrequestmessagesetv1/loanmailsyncrequests/
 ---
 ## LoanRequestMessageSetV1.LoanMailSyncRequests property
 
-获取或设置 [`LoanMailSyncRequest`](../../../aspose.finance.ofx.loan/loanmailsyncrequest) 的集合.
+获取或设置 [`LoanMailSyncRequest`](../../../aspose.finance.ofx.loan/loanmailsyncrequest) 的集合。
 
 ```csharp
 public List<LoanMailSyncRequest> LoanMailSyncRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanMailSyncRequest](../../../aspose.finance.ofx.loan/loanmailsyncrequest)
 * class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)

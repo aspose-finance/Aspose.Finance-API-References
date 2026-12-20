@@ -1,5 +1,5 @@
 ---
-title: "State"
+title: "状态"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置银行的州或省份。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/extbankdescription/state/
 public string State { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtBankDescription](../../extbankdescription)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)

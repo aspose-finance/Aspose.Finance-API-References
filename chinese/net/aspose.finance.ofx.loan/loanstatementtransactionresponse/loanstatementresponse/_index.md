@@ -1,20 +1,20 @@
 ---
-title: LoanStatementResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanStatementResponseaspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse.
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanStatementResponseaspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse/
 ---
 ## LoanStatementTransactionResponse.LoanStatementResponse property
 
-获取或设置 `LoanStatementResponse`.
+获取或设置 `LoanStatementResponse`。
 
 ```csharp
 public LoanStatementResponse LoanStatementResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementResponse](../../loanstatementresponse)
 * class [LoanStatementTransactionResponse](../../loanstatementtransactionresponse)

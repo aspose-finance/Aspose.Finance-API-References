@@ -28,7 +28,7 @@ public class LocalTaxWithheldAggregate
 | [LocalDistribution](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution) { get; set; } | 获取或设置本地分配。 |
 | [NameLocality](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/namelocality) { get; set; } | 获取或设置地区名称。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

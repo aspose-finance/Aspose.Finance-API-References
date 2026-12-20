@@ -29,9 +29,9 @@ public class LoanStatementResponse
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 | [LoanTransactionList](../../aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist) { get; set; } | 获取或设置 [`LoanTransactionList`](./loantransactionlist)。 |
 | [MarketingInformation](../../aspose.finance.ofx.loan/loanstatementresponse/marketinginformation) { get; set; } | 获取或设置营销信息。 |
-| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance) { get; set; } | 获取或设置 [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype)。 |
+| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance) { get; set; } | 获取或设置 [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype). |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

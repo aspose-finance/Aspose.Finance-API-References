@@ -1,14 +1,14 @@
 ---
 title: "余额"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "多个响应允许金融机构在响应中（例如银行对账单下载）发送任意集合的余额信息。金融机构可能希望发送有关未清余额、付款日期、利率等信息。"
+description: "多个响应允许金融机构（FIs）在响应中发送任意集合的余额信息，例如银行对账单下载。金融机构可能希望发送有关未结余额、付款日期、利率等信息。"
 type: docs
 weight: 230
 url: /zh/net/aspose.finance.ofx/balance/
 ---
 ## Balance class
 
-多个响应允许金融机构（FIs）在响应中发送任意集合的余额信息，例如银行对账单下载。金融机构可能希望发送未结余额、付款日期、利率等信息。
+多个响应允许金融机构在响应中发送任意集合的余额信息，例如银行对账单下载。金融机构可能希望发送关于未结余额、付款日期、利率等信息。
 
 ```csharp
 public class Balance
@@ -31,7 +31,7 @@ public class Balance
 | [Name](../../aspose.finance.ofx/balance/name) { get; set; } | 获取或设置余额名称 |
 | [Value](../../aspose.finance.ofx/balance/value) { get; set; } | 获取或设置余额值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

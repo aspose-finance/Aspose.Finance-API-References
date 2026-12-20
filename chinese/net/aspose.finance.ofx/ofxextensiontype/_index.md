@@ -18,7 +18,7 @@ public class OfxExtensionType
 
 | 名称 | 描述 |
 | --- | --- |
-| [OfxExtensionType](ofxextensiontype)() | 初始化 [`OfxExtensionType`](../ofxextensiontype) 类的新实例。 |
+| [OfxExtensionType](ofxextensiontype)() | 初始化一个新的 [`OfxExtensionType`](../ofxextensiontype) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class OfxExtensionType
 | --- | --- |
 | [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements) { get; set; } | 获取或设置 [`OfxElementType`](../ofxelementtype) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

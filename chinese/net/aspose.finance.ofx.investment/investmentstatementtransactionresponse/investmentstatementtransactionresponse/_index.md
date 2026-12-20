@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse 类的新实例。
+title: "InvestmentStatementTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementtransactionresponse/investmentstatementtransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementtransactionrespons
 public InvestmentStatementTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementTransactionResponse](../../investmentstatementtransactionresponse)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionresponse)

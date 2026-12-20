@@ -24,7 +24,7 @@ public class ProfileMessageSetV1 : AbstractMessageSetVersion
 | --- | --- |
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

@@ -1,14 +1,14 @@
 ---
 title: "BankMessageSet"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "用于银行业务的消息集。"
+description: "银行业务的消息集。"
 type: docs
 weight: 4390
 url: /zh/net/aspose.finance.ofx.profile/bankmessageset/
 ---
 ## BankMessageSet class
 
-用于银行业务的消息集。
+银行业务的消息集。
 
 ```csharp
 public class BankMessageSet : AbstractMessageSet
@@ -26,7 +26,7 @@ public class BankMessageSet : AbstractMessageSet
 | --- | --- |
 | [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | 获取或设置 [`BankMessageSetV1`](./bankmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

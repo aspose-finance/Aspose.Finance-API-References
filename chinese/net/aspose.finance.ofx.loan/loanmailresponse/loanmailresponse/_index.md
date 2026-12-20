@@ -1,7 +1,7 @@
 ---
-title: LoanMailResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanMailResponseaspose.finance.ofx.loan/loanmailresponse 类的新实例。
+title: "LoanMailResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanMailResponseaspose.finance.ofx.loan/loanmailresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/loanmailresponse/loanmailresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanmailresponse/loanmailresponse/
 public LoanMailResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanMailResponse](../../loanmailresponse)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanmailresponse)

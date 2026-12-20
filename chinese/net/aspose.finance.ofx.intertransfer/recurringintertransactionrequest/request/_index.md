@@ -1,5 +1,5 @@
 ---
-title: "Request"
+title: "请求"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 RecurringInterRequestaspose.finance.ofx.intertransfer/recurringinterrequest 或 RecurringInterModRequestaspose.finance.ofx.intertransfer/recurringintermodrequest 或 RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/r
 public AbstractRecurringInterRequest Request { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringInterRequest](../../abstractrecurringinterrequest)
 * class [RecurringInterTransactionRequest](../../recurringintertransactionrequest)

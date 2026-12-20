@@ -1,7 +1,7 @@
 ---
-title: PaymentProcessingStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PaymentProcessingStatusaspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus。
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PaymentProcessingStatusaspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus/
 public PaymentProcessingStatus PaymentProcessingStatus { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentProcessingStatus](../../paymentprocessingstatus)
 * class [PaymentResponse](../../paymentresponse)

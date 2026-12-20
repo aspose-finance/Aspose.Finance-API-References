@@ -1,7 +1,7 @@
 ---
-title: ImageRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置图像标识符。
+title: "ImageRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置图像标识符。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.image/imagerequest/imageref/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.image/imagerequest/imageref/
 public string ImageRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageRequest](../../imagerequest)
 * namespace [Aspose.Finance.Ofx.Image](../../imagerequest)

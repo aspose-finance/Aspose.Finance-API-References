@@ -1,20 +1,20 @@
 ---
-title: MinUnits
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: Gets or sets the minimum number of units that must be filled for the order.
+title: "最小单位"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置订单必须完成的最小单位数量。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.investment/generalopenorder/minunits/
 ---
 ## GeneralOpenOrder.MinUnits property
 
-Gets or sets the minimum number of units that must be filled for the order.
+获取或设置订单必须完成的最小单位数量。
 
 ```csharp
 public string MinUnits { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralOpenOrder](../../generalopenorder)
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)

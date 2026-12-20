@@ -1,7 +1,7 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置给定余额的生效日期。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置给定余额的生效日期。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/balance/dateasof/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/balance/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Balance](../../balance)
 * namespace [Aspose.Finance.Ofx](../../balance)

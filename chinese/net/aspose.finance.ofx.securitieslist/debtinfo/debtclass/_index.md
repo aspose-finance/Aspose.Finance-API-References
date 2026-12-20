@@ -1,7 +1,7 @@
 ---
-title: DebtClass
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置债务的分类。
+title: "DebtClass"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置债务的分类。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/debtclass/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/debtclass/
 public DebtClassEnum DebtClass { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [DebtClassEnum](../../debtclassenum)
 * class [DebtInfo](../../debtinfo)

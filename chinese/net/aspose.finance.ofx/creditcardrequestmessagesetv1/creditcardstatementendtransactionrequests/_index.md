@@ -1,7 +1,7 @@
 ---
-title: CreditCardStatementEndTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 CreditCardStatementEndTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest 的集合。
+title: "CreditCardStatementEndTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 CreditCardStatementEndTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementendtransactionrequests/
@@ -15,7 +15,7 @@ public List<CreditCardStatementEndTransactionRequest>
     CreditCardStatementEndTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardStatementEndTransactionRequest](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest)
 * class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)

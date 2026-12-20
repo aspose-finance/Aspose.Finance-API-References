@@ -26,12 +26,12 @@ public class AmortizationTransaction
 | --- | --- |
 | [AmortizationType](../../aspose.finance.ofx.loan/amortizationtransaction/amortizationtype) { get; set; } | 获取或设置摊销类型。 |
 | [LoanInitBalance](../../aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance) { get; set; } | 获取或设置付款前的期初余额。 |
-| [LoanRate](../../aspose.finance.ofx.loan/amortizationtransaction/loanrate) { get; set; } | 获取或设置 [`LoanRateType`](../../aspose.finance.ofx/loanratetype)。 |
-| [LoanTransactionAmount](../../aspose.finance.ofx.loan/amortizationtransaction/loantransactionamount) { get; set; } | 获取或设置 [`LoanTransactionAmount`](./loantransactionamount)。 |
+| [LoanRate](../../aspose.finance.ofx.loan/amortizationtransaction/loanrate) { get; set; } | 获取或设置 [`LoanRateType`](../../aspose.finance.ofx/loanratetype). |
+| [LoanTransactionAmount](../../aspose.finance.ofx.loan/amortizationtransaction/loantransactionamount) { get; set; } | 获取或设置 [`LoanTransactionAmount`](./loantransactionamount). |
 | [PaymentNumber](../../aspose.finance.ofx.loan/amortizationtransaction/paymentnumber) { get; set; } | 获取或设置贷款付款编号。 |
-| [PrincipalBalance](../../aspose.finance.ofx.loan/amortizationtransaction/principalbalance) { get; set; } | 获取或设置 [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype)。 |
+| [PrincipalBalance](../../aspose.finance.ofx.loan/amortizationtransaction/principalbalance) { get; set; } | 获取或设置 [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype). |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

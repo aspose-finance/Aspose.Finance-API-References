@@ -1,14 +1,14 @@
 ---
 title: "SignonResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "登录响应消息集第 1 版类。"
+description: "登录响应消息集第1版类。"
 type: docs
 weight: 5470
 url: /zh/net/aspose.finance.ofx/signonresponsemessagesetv1/
 ---
 ## SignonResponseMessageSetV1 class
 
-登录响应消息集第 1 版类。
+登录响应消息集第1版类。
 
 ```csharp
 public class SignonResponseMessageSetV1 : AbstractResponseMessageSet
@@ -28,7 +28,7 @@ public class SignonResponseMessageSetV1 : AbstractResponseMessageSet
 | [PinChangeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/pinchangetransactionresponse) { get; set; } | 获取或设置 [`PinChangeTransactionResponse`](../../aspose.finance.ofx.signon/pinchangetransactionresponse)。 |
 | [SignonResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/signonresponse) { get; set; } | 获取或设置 [`SignonResponse`](../../aspose.finance.ofx.signon/signonresponse)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

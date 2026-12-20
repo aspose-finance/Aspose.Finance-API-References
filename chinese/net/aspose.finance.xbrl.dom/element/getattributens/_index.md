@@ -1,7 +1,7 @@
 ---
-title: GetAttributeNS
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 按本地名称和命名空间 URI 获取属性值。
+title: "GetAttributeNS"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "按本地名称和命名空间 URI 获取属性值。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.xbrl.dom/element/getattributens/
@@ -23,7 +23,7 @@ public string GetAttributeNS(string namespaceURI, string localName)
 
 属性的值。
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

@@ -1,7 +1,7 @@
 ---
-title: ModelWindow
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置模型窗口，即在系统实例化之前，循环交易计划处理的天数。
+title: "ModelWindow"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置模型窗口——在系统实例化时，循环交易被安排处理之前的天数。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/modelwindow/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/modelwindow/
 public string ModelWindow { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

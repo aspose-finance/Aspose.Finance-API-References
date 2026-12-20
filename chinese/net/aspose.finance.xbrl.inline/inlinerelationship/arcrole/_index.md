@@ -1,20 +1,20 @@
 ---
 title: "Arcrole"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship 的 arcrole。"
+description: "获取或设置 InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship 的弧角色。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.inline/inlinerelationship/arcrole/
 ---
 ## InlineRelationship.Arcrole property
 
-获取或设置 [`InlineRelationship`](../../inlinerelationship) 的 arcrole。
+获取或设置 [`InlineRelationship`](../../inlinerelationship) 的弧角色。
 
 ```csharp
 public string Arcrole { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineRelationship](../../inlinerelationship)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)

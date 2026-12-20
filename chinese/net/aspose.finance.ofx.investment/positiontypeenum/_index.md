@@ -18,10 +18,10 @@ public enum PositionTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| LONG | `0` | 期权的持有者，其他全部为多头。 |
-| SHORT | `1` | 期权的写入者，其他全部为空头。 |
+| LONG | `0` | 期权持有者，其他全部为多头。 |
+| SHORT | `1` | 期权的 Writer，其他全部为 Short。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

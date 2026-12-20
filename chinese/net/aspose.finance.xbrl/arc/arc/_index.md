@@ -1,7 +1,7 @@
 ---
-title: Arc
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Arcaspose.finance.xbrl/arc 类的新实例。
+title: "Arc"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Arcaspose.finance.xbrl/arc 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/arc/arc/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arc/arc/
 public Arc()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../../arc)
 * namespace [Aspose.Finance.Xbrl](../../arc)

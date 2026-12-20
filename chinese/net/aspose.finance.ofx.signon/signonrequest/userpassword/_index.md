@@ -1,7 +1,7 @@
 ---
-title: UserPassword
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器上的用户密码。
+title: "UserPassword"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器上的用户密码。"
 type: docs
 weight: 200
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/userpassword/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/userpassword/
 public string UserPassword { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

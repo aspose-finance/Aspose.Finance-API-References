@@ -1,7 +1,7 @@
 ---
-title: DimensionConcept
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取维度概念。
+title: "DimensionConcept"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取维度概念。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
 public Concept DimensionConcept { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [DimensionMember](../../dimensionmember)

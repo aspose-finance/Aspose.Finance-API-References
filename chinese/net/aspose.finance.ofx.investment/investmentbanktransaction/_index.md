@@ -25,9 +25,9 @@ public class InvestmentBankTransaction
 | 名称 | 描述 |
 | --- | --- |
 | [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction) { get; set; } | 获取或设置 [`StatementTransaction`](./statementtransaction)。 |
-| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | 获取或设置 与交易资金关联的子账户。 |
+| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | 获取或设置与交易资金关联的子账户。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

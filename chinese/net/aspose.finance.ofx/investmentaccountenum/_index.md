@@ -1,14 +1,14 @@
 ---
 title: "InvestmentAccountEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资账户类型 enum。"
+description: "投资账户类型枚举。"
 type: docs
 weight: 3650
 url: /zh/net/aspose.finance.ofx/investmentaccountenum/
 ---
 ## InvestmentAccountEnum enumeration
 
-投资账户类型 enum。
+投资账户类型枚举。
 
 ```csharp
 public enum InvestmentAccountEnum
@@ -23,7 +23,7 @@ public enum InvestmentAccountEnum
 | TRUST | `2` | 信托账户。 |
 | CORPORATE | `3` | 企业账户。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

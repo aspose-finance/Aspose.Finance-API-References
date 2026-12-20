@@ -27,7 +27,7 @@ public class ImageProfile
 | [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | 获取或设置服务器是否支持结算单图像。 |
 | [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | 获取或设置服务器是否支持交易图像。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

@@ -1,20 +1,20 @@
 ---
-title: InitialAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置初始付款的金额。
+title: "InitialAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 初始付款 的金额。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount/
 ---
 ## RecurringPaymentRequest.InitialAmount property
 
-获取或设置初始付款的金额。
+获取或设置 初始付款 的金额。
 
 ```csharp
 public string InitialAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentRequest](../../recurringpaymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentrequest)

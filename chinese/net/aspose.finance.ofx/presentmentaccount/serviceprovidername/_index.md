@@ -1,7 +1,7 @@
 ---
-title: ServiceProviderName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务提供商名称。
+title: "ServiceProviderName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务提供商名称。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/presentmentaccount/serviceprovidername/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentaccount/serviceprovidername/
 public string ServiceProviderName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccount](../../presentmentaccount)
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)

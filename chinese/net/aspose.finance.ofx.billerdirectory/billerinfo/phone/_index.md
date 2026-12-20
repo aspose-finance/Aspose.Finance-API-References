@@ -1,7 +1,7 @@
 ---
 title: "Phone"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置账单人的电话号码以供客户信息使用；如果存在用于电子账单信息的专用号码，请使用该号码。"
+description: "获取或设置账单人的电话号码用于客户信息；如果存在用于电子账单信息的专用号码，请使用该号码。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/phone/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/phone/
 public string Phone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillerInfo](../../billerinfo)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)

@@ -1,7 +1,7 @@
 ---
-title: AddReferenceLinkbaseRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 将 ReferenceLinkbaseRefaspose.finance.xbrl/referencelinkbaseref 添加到集合中。
+title: "AddReferenceLinkbaseRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "将 ReferenceLinkbaseRefaspose.finance.xbrl/referencelinkbaseref 添加到集合中。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/addreferencelinkbaseref/
@@ -16,9 +16,9 @@ public void AddReferenceLinkbaseRef(string href)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| href | String | 引用链接库 href。 |
+| href | String | 引用链接库的 href。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRefCollection](../../linkbaserefcollection)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)

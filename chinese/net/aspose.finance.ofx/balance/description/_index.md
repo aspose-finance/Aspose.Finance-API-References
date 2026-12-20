@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/balance/description/
 public string Description { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Balance](../../balance)
 * namespace [Aspose.Finance.Ofx](../../balance)

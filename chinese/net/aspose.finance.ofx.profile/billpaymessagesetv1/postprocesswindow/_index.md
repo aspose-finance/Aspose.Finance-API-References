@@ -1,20 +1,20 @@
 ---
-title: PostProcessWindow
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易处理后可进行状态查询的天数。
+title: "PostProcessWindow"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易处理后可查询状态的天数。"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/postprocesswindow/
 ---
 ## BillPayMessageSetV1.PostProcessWindow property
 
-获取或设置交易处理后可进行状态查询的天数。
+获取或设置交易处理后可查询状态的天数。
 
 ```csharp
 public string PostProcessWindow { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSetV1](../../billpaymessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)

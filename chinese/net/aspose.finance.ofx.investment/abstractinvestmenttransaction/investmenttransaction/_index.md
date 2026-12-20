@@ -1,7 +1,7 @@
 ---
-title: InvestmentTransaction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction。
+title: "InvestmentTransaction"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/investm
 public InvestmentTransaction InvestmentTransaction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentTransaction](../../investmenttransaction)
 * class [AbstractInvestmentTransaction](../../abstractinvestmenttransaction)

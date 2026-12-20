@@ -1,7 +1,7 @@
 ---
-title: SwitchAll
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否切换整个持仓。
+title: "SwitchAll"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否切换整个持仓。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/openorderswitchmutualfund/switchall/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderswitchmutualfund/switchall/
 public bool SwitchAll { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderSwitchMutualFund](../../openorderswitchmutualfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund)

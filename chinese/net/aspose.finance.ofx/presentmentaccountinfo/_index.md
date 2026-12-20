@@ -28,7 +28,7 @@ public class PresentmentAccountInfo : AbstractAccountInfo
 | [Reason](../../aspose.finance.ofx/presentmentaccountinfo/reason) { get; set; } | 获取或设置拒绝原因。 |
 | [ServiceStatus](../../aspose.finance.ofx/presentmentaccountinfo/servicestatus) { get; set; } | 获取或设置此账户的账单呈现服务状态。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccountInfo](../abstractaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

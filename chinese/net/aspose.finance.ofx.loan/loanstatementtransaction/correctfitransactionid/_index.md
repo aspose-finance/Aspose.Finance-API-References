@@ -1,7 +1,7 @@
 ---
-title: CorrectFITransactionId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置已更正的交易 ID。如果存在，则为先前发送的交易的 FITransactionId，该交易被此记录更正。
+title: "CorrectFITransactionId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置更正的交易 ID。如果存在，则为先前发送的、由此记录更正的交易的 FITransactionId。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loanstatementtransaction/correctfitransacti
 public string CorrectFITransactionId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementTransaction](../../loanstatementtransaction)
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)

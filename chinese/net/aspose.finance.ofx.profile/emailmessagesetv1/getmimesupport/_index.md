@@ -1,7 +1,7 @@
 ---
-title: GetMimeSupport
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持 GetMimeRequestaspose.finance.ofx.email/getmimerequest。
+title: "GetMimeSupport"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持 GetMimeRequestaspose.finance.ofx.email/getmimerequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/
 public bool GetMimeSupport { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EmailMessageSetV1](../../emailmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)

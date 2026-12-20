@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/abstractpayeerequest/
 public abstract class AbstractPayeeRequest
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

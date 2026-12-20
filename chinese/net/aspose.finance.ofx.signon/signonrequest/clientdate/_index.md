@@ -1,7 +1,7 @@
 ---
-title: ClientDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置来自客户端计算机的请求日期和时间。
+title: "ClientDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置来自客户端计算机的请求日期和时间。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/clientdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/clientdate/
 public string ClientDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

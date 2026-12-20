@@ -8,7 +8,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstancecollection/add/
 ---
 ## XbrlInstanceCollection.Add method
 
-向集合中添加 [`XbrlInstance`](../../xbrlinstance)。
+向集合中添加 [`XbrlInstance`](../../xbrlinstance) 。
 
 ```csharp
 public int Add()
@@ -18,7 +18,7 @@ public int Add()
 
 [`XbrlInstance`](../../xbrlinstance) object index.
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstanceCollection](../../xbrlinstancecollection)
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)

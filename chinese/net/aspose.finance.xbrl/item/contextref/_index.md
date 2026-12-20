@@ -1,7 +1,7 @@
 ---
-title: ContextRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置对 Contextaspose.finance.xbrl/context 的引用。
+title: "ContextRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置对 Contextaspose.finance.xbrl/context 的引用。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/item/contextref/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/contextref/
 public Context ContextRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../context)
 * class [Item](../../item)

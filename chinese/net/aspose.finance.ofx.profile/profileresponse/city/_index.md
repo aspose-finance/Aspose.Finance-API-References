@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/profileresponse/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

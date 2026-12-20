@@ -1,7 +1,7 @@
 ---
-title: Context
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Contextaspose.finance.xbrl/context 类的新实例。
+title: "上下文"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Contextaspose.finance.xbrl/context 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/context/context/
@@ -19,7 +19,7 @@ public Context(ContextPeriod period, ContextEntity entity)
 | period | ContextPeriod | 上下文期间。 |
 | entity | ContextEntity | 上下文实体。 |
 
-### 另请参阅
+### 另请参见
 
 * class [ContextPeriod](../../contextperiod)
 * class [ContextEntity](../../contextentity)

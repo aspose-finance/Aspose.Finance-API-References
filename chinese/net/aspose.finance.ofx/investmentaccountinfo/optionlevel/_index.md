@@ -1,7 +1,7 @@
 ---
-title: 选项级别
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置期权交易权限的文本描述。
+title: "OptionLevel"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置期权交易权限的文本描述。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/investmentaccountinfo/optionlevel/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentaccountinfo/optionlevel/
 public string OptionLevel { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentAccountInfo](../../investmentaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)

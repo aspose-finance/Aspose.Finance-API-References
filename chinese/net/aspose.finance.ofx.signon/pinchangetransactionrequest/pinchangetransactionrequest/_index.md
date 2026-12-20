@@ -1,20 +1,20 @@
 ---
-title: PinChangeTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest 类的新实例。
+title: "PinChangeTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest 类的新实例."
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangetransactionrequest/
 ---
 ## PinChangeTransactionRequest constructor
 
-初始化 [`PinChangeTransactionRequest`](../../pinchangetransactionrequest) 类的新实例。
+初始化 [`PinChangeTransactionRequest`](../../pinchangetransactionrequest) 类的新实例.
 
 ```csharp
 public PinChangeTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PinChangeTransactionRequest](../../pinchangetransactionrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest)

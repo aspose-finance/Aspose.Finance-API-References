@@ -1,7 +1,7 @@
 ---
-title: StateInfos
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StateInfoaspose.finance.ofx.taxw2/stateinfo 的集合。
+title: "StateInfos"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StateInfoaspose.finance.ofx.taxw2/stateinfo 的集合。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/stateinfos/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/stateinfos/
 public List<StateInfo> StateInfos { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateInfo](../../stateinfo)
 * class [TaxW2_V100](../../taxw2_v100)

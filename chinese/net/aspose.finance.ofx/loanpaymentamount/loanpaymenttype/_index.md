@@ -1,7 +1,7 @@
 ---
-title: LoanPaymentType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款类型。
+title: "LoanPaymentType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款类型。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/loanpaymentamount/loanpaymenttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanpaymentamount/loanpaymenttype/
 public LoanPaymentEnum LoanPaymentType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [LoanPaymentEnum](../../loanpaymentenum)
 * class [LoanPaymentAmount](../../loanpaymentamount)

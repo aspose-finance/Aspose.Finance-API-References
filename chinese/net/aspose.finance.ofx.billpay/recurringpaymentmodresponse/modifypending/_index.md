@@ -1,7 +1,7 @@
 ---
-title: ModifyPending
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果客户端请求服务器修改待处理和未来的付款，则为 True；如果客户端未请求服务器修改待处理和未来的付款，则为 False。
+title: "ModifyPending"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果客户端请求服务器修改待处理和未来的付款，则为 True；如果客户端未请求服务器修改待处理和未来的付款，则为 False。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypendin
 public bool ModifyPending { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)

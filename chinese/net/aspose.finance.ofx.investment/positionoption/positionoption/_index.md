@@ -1,7 +1,7 @@
 ---
-title: PositionOption
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PositionOptionaspose.finance.ofx.investment/positionoption 类的新实例。
+title: "PositionOption"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PositionOptionaspose.finance.ofx.investment/positionoption 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/positionoption/positionoption/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positionoption/positionoption/
 public PositionOption()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionOption](../../positionoption)
 * namespace [Aspose.Finance.Ofx.Investment](../../positionoption)

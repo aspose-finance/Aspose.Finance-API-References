@@ -1,7 +1,7 @@
 ---
-title: ContextRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的 Contextaspose.finance.xbrl/context 引用。
+title: "ContextRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction 的 Contextaspose.finance.xbrl/context 引用。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/contextref/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonfraction/contextref/
 public Context ContextRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../../aspose.finance.xbrl/context)
 * class [InlineNonfraction](../../inlinenonfraction)

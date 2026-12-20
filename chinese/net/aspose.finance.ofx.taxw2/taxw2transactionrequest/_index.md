@@ -18,7 +18,7 @@ public class TaxW2TransactionRequest : AbstractTransactionRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [TaxW2TransactionRequest](taxw2transactionrequest)() | 初始化 [`TaxW2TransactionRequest`](../taxw2transactionrequest) 类的新实例。 |
+| [TaxW2TransactionRequest](taxw2transactionrequest)() | 初始化一个新的 [`TaxW2TransactionRequest`](../taxw2transactionrequest) 类实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class TaxW2TransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)

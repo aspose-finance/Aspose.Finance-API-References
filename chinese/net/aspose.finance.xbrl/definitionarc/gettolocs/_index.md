@@ -1,7 +1,7 @@
 ---
-title: GetToLocs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取到 Locaspose.finance.xbrl/loc 在 DefinitionArcaspose.finance.xbrl/definitionarc 中的集合。
+title: "GetToLocs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取到 Locaspose.finance.xbrl/loc 在 DefinitionArcaspose.finance.xbrl/definitionarc 中的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/definitionarc/gettolocs/
@@ -18,7 +18,7 @@ public List<Loc> GetToLocs()
 
 到 [`Loc`](../../loc) 的集合。
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * class [DefinitionArc](../../definitionarc)

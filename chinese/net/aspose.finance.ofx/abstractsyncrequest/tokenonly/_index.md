@@ -1,7 +1,7 @@
 ---
-title: 仅令牌
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否仅请求当前令牌而不包括历史记录。
+title: "TokenOnly"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否仅请求当前令牌而不包括历史记录。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/abstractsyncrequest/tokenonly/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractsyncrequest/tokenonly/
 public bool TokenOnly { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)

@@ -1,7 +1,7 @@
 ---
-title: NamespaceUri
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 XBRL 实例中模式的命名空间 URI。
+title: "命名空间URI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 XBRL 实例中模式的命名空间 URI。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl/schemaref/namespaceuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/schemaref/namespaceuri/
 public string NamespaceUri { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../../schemaref)
 * namespace [Aspose.Finance.Xbrl](../../schemaref)

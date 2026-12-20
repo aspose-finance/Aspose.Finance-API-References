@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/ticker/
 public string Ticker { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralSecurityInfo](../../generalsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)

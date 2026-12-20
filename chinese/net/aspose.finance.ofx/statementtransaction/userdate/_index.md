@@ -1,20 +1,20 @@
 ---
-title: UserDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户发起交易的日期（如果已知）。
+title: "UserDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户发起交易的日期（如果已知）。"
 type: docs
 weight: 230
 url: /zh/net/aspose.finance.ofx/statementtransaction/userdate/
 ---
 ## StatementTransaction.UserDate property
 
-获取或设置用户发起交易的日期（如果已知）。
+获取或设置用户发起交易的日期（如果已知）.
 
 ```csharp
 public string UserDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransaction](../../statementtransaction)
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)

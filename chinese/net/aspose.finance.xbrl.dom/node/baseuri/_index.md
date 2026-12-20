@@ -1,20 +1,20 @@
 ---
-title: BaseURI
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此节点的绝对基础 URI，如果实现无法获取绝对 URI，则返回 null。
+title: "BaseURI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此节点的绝对基础 URI，如果实现无法获取绝对 URI，则返回 null。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.dom/node/baseuri/
 ---
 ## Node.BaseURI property
 
-获取此节点的绝对基准 URI，如果实现无法获取绝对 URI，则返回 null。
+获取此节点的绝对基 URI，若实现无法获取绝对 URI，则返回 null。
 
 ```csharp
 public virtual string BaseURI { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

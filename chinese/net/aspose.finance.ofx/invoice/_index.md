@@ -26,14 +26,14 @@ public class Invoice
 | --- | --- |
 | [Adjustment](../../aspose.finance.ofx/invoice/adjustment) { get; set; } | 获取或设置 [`Adjustment`](./adjustment)。 |
 | [Discount](../../aspose.finance.ofx/invoice/discount) { get; set; } | 获取或设置 [`Discount`](./discount)。 |
-| [InvoiceDate](../../aspose.finance.ofx/invoice/invoicedate) { get; set; } | 获取或设置发票的适用日期。 |
+| [InvoiceDate](../../aspose.finance.ofx/invoice/invoicedate) { get; set; } | 获取或设置用于应用发票的日期。 |
 | [InvoiceDescription](../../aspose.finance.ofx/invoice/invoicedescription) { get; set; } | 获取或设置发票描述。 |
 | [InvoiceNumber](../../aspose.finance.ofx/invoice/invoicenumber) { get; set; } | 获取或设置与付款关联的发票号码。 |
-| [InvoicePaidAmount](../../aspose.finance.ofx/invoice/invoicepaidamount) { get; set; } | 获取或设置正在付款的发票金额 |
-| [InvoiceTotalAmount](../../aspose.finance.ofx/invoice/invoicetotalamount) { get; set; } | 获取或设置发票的总金额。 |
-| [LineItems](../../aspose.finance.ofx/invoice/lineitems) { get; set; } | 获取或设置[`LineItem`](../lineitem)的集合。 |
+| [InvoicePaidAmount](../../aspose.finance.ofx/invoice/invoicepaidamount) { get; set; } | 获取或设置已付款的发票金额 |
+| [InvoiceTotalAmount](../../aspose.finance.ofx/invoice/invoicetotalamount) { get; set; } | 获取或设置发票总金额。 |
+| [LineItems](../../aspose.finance.ofx/invoice/lineitems) { get; set; } | 获取或设置 [`LineItem`](../lineitem) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: RecurringPaymentTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse 类的新实例。
+title: "RecurringPaymentTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/recurringpaymenttransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/recu
 public RecurringPaymentTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse)

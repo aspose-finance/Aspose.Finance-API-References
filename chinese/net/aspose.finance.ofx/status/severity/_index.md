@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/status/severity/
 public SeverityEnum Severity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SeverityEnum](../../severityenum)
 * class [Status](../../status)

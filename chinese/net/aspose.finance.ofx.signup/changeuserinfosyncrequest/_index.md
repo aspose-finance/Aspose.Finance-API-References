@@ -18,7 +18,7 @@ public class ChangeUserInfoSyncRequest : AbstractSyncRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [ChangeUserInfoSyncRequest](changeuserinfosyncrequest)() | 初始化 [`ChangeUserInfoSyncRequest`](../changeuserinfosyncrequest) 类的新实例。 |
+| [ChangeUserInfoSyncRequest](changeuserinfosyncrequest)() | 初始化一个新的 [`ChangeUserInfoSyncRequest`](../changeuserinfosyncrequest) 类实例。 |
 
 ## 属性
 
@@ -31,7 +31,7 @@ public class ChangeUserInfoSyncRequest : AbstractSyncRequest
 | [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | 获取或设置令牌。 |
 | [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 获取或设置是否仅请求当前令牌而不包括历史记录。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)

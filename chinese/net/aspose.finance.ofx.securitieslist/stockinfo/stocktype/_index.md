@@ -1,7 +1,7 @@
 ---
-title: StockType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置股票类型
+title: "StockType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置股票类型"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.securitieslist/stockinfo/stocktype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/stockinfo/stocktype/
 public StockEnum StockType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [StockEnum](../../stockenum)
 * class [StockInfo](../../stockinfo)

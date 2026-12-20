@@ -1,7 +1,7 @@
 ---
-title: ForeignAccountTaxComplianceAct
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置《外国账户税务合规法案》。
+title: "ForeignAccountTaxComplianceAct"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置《外国账户税务合规法案》。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/foreignaccounttaxcomplianceact/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/foreignaccounttaxcompli
 public bool ForeignAccountTaxComplianceAct { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099MISC_V100](../../tax1099misc_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)

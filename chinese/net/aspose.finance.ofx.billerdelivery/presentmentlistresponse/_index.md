@@ -24,14 +24,14 @@ public class PresentmentListResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | 获取或设置账单发布者的官方标准名称。 |
-| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | 获取或设置下次请求的起始日期。 |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | 获取或设置 bill publisher 的官方标准名称。 |
+| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | 获取或设置用于下次请求的起始日期。 |
 | [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos) { get; set; } | 获取或设置 [`PresentmentBillInfo`](../presentmentbillinfo) 的集合。 |
 | [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts) { get; set; } | 获取或设置 [`PresentmentCounts`](./presentmentcounts)。 |
-| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate) { get; set; } | 获取或设置返回账单的起始日期。 |
+| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate) { get; set; } | 获取或设置返回的账单的起始日期。 |
 | [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid) { get; set; } | 获取或设置其账单数据被返回的用户。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

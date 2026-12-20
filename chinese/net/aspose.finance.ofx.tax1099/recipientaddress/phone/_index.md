@@ -1,5 +1,5 @@
 ---
-title: "电话"
+title: "PHONE"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置收件人电话号码。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/phone/
 public string PHONE { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

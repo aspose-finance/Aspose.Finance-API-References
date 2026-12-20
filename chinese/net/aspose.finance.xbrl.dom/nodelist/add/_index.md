@@ -1,14 +1,14 @@
 ---
 title: "Add"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "将节点添加到列表末尾。"
+description: "将节点添加到列表的末尾。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.dom/nodelist/add/
 ---
 ## NodeList.Add method
 
-将节点添加到列表末尾。
+将节点添加到列表的末尾。
 
 ```csharp
 public void Add(Node node)
@@ -18,7 +18,7 @@ public void Add(Node node)
 | --- | --- | --- |
 | node | 节点 |  |
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * class [NodeList](../../nodelist)

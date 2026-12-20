@@ -1,20 +1,20 @@
 ---
-title: AdjustmentDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置调整的描述。
+title: "AdjustmentDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置调整说明。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/adjustment/adjustmentdescription/
 ---
 ## Adjustment.AdjustmentDescription property
 
-获取或设置调整的描述。
+获取或设置调整说明。
 
 ```csharp
 public string AdjustmentDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Adjustment](../../adjustment)
 * namespace [Aspose.Finance.Ofx](../../adjustment)

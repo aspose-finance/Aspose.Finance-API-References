@@ -1,7 +1,7 @@
 ---
-title: LoanRate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款年利率。
+title: "贷款利率"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款年利率。"
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanrate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanrate/
 public string LoanRate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

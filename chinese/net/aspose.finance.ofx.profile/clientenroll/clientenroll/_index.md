@@ -1,7 +1,7 @@
 ---
-title: ClientEnroll
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ClientEnrollaspose.finance.ofx.profile/clientenroll 类的新实例。
+title: "ClientEnroll"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ClientEnrollaspose.finance.ofx.profile/clientenroll 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/clientenroll/clientenroll/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/clientenroll/clientenroll/
 public ClientEnroll()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ClientEnroll](../../clientenroll)
 * namespace [Aspose.Finance.Ofx.Profile](../../clientenroll)

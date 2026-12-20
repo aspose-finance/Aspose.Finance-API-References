@@ -1,7 +1,7 @@
 ---
-title: DocumentURI
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取文档的 URI。
+title: "文档URI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取文档的 URI。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl.dom/document/documenturi/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/document/documenturi/
 public string DocumentURI { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Document](../../document)
 * namespace [Aspose.Finance.Xbrl.Dom](../../document)

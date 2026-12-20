@@ -1,20 +1,20 @@
 ---
-title: StopCheckResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StopCheckResponseaspose.finance.ofx.bank/stopchecktransactionresponse/stopcheckresponse.
+title: "StopCheckResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StopCheckResponseaspose.finance.ofx.bank/stopchecktransactionresponse/stopcheckresponse."
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopcheckresponse/
 ---
 ## StopCheckTransactionResponse.StopCheckResponse property
 
-获取或设置 `StopCheckResponse`。
+获取或设置 `StopCheckResponse`.
 
 ```csharp
 public StopCheckResponse StopCheckResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckResponse](../../stopcheckresponse)
 * class [StopCheckTransactionResponse](../../stopchecktransactionresponse)

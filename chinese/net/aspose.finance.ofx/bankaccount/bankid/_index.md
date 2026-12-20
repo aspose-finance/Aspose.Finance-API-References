@@ -1,7 +1,7 @@
 ---
-title: BankId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置银行标识符。
+title: "BankId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置银行标识符。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/bankaccount/bankid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccount/bankid/
 public string BankId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccount](../../bankaccount)
 * namespace [Aspose.Finance.Ofx](../../bankaccount)

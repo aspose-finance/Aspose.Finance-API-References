@@ -1,7 +1,7 @@
 ---
-title: 金融机构交易编号
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此对账单的唯一标识符。
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此对账单的唯一标识符。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/financialinstitutiontransactionid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/financialinstitutio
 public string FinancialInstitutionTransactionId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

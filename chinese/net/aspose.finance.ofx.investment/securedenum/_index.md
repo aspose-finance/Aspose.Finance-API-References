@@ -18,10 +18,10 @@ public enum SecuredEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| NAKED | `0` | 裸露 |
-| COVERED | `1` | 已覆盖 |
+| NAKED | `0` | Naked |
+| COVERED | `1` | Covered |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

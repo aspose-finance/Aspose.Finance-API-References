@@ -1,7 +1,7 @@
 ---
-title: CanNotify
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器在同步响应中返回 DepositMailResponse 或 CheckMailResponse 的方式。
+title: "CanNotify"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器在同步响应中是否返回 DepositMailResponse 或 CheckMailResponse。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/emailprofile/cannotify/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/emailprofile/cannotify/
 public bool CanNotify { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EmailProfile](../../emailprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../emailprofile)

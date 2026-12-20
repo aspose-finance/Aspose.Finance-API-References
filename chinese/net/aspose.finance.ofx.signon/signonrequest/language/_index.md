@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/language/
 public LanguageEnum Language { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [LanguageEnum](../../../aspose.finance.ofx/languageenum)
 * class [SignonRequest](../../signonrequest)

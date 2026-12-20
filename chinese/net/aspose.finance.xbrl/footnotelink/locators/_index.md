@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/footnotelink/locators/
 public List<Loc> Locators { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * class [FootnoteLink](../../footnotelink)

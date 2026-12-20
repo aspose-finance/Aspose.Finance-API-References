@@ -1,14 +1,14 @@
 ---
 title: "Xlink"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "XBRL 中各种链接的抽象类，例如简单链接、扩展链接等。"
+description: "抽象类，用于 XBRL 中的各种链接，例如简单链接、扩展链接等。"
 type: docs
 weight: 8270
 url: /zh/net/aspose.finance.xbrl/xlink/
 ---
 ## Xlink class
 
-XBRL 中各种链接的抽象类，例如 simple link、extend link 等。
+XBRL 中各种链接（如简单链接、扩展链接等）的抽象类。
 
 ```csharp
 public abstract class Xlink
@@ -20,7 +20,7 @@ public abstract class Xlink
 | --- | --- |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

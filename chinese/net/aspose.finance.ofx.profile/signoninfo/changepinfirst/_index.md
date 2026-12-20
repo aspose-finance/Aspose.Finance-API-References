@@ -1,7 +1,7 @@
 ---
-title: ChangePinFirst
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否要求客户端在首次登录时更改用户密码。
+title: "ChangePinFirst"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否要求客户端在首次登录时更改用户密码。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.profile/signoninfo/changepinfirst/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/changepinfirst/
 public bool ChangePinFirst { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

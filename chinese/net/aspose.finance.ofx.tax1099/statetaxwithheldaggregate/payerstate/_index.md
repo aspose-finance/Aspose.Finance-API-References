@@ -1,7 +1,7 @@
 ---
-title: PayerState
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款人的州代码。
+title: "PayerState"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款人的州代码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate/
 public string PayerState { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)

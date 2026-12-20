@@ -1,7 +1,7 @@
 ---
-title: ColumnType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置列类型。
+title: "ColumnType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置列类型。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/columndefinition/columntype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/columndefinition/columntype/
 public string ColumnType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ColumnDefinition](../../columndefinition)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)

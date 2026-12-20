@@ -1,14 +1,14 @@
 ---
 title: "GetMimeTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "MIME get transaction 请求类。"
+description: "MIME 获取事务请求类。"
 type: docs
 weight: 2140
 url: /zh/net/aspose.finance.ofx.email/getmimetransactionrequest/
 ---
 ## GetMimeTransactionRequest class
 
-MIME get transaction 请求类。
+MIME 获取事务请求类。
 
 ```csharp
 public class GetMimeTransactionRequest : AbstractTransactionRequest
@@ -18,7 +18,7 @@ public class GetMimeTransactionRequest : AbstractTransactionRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [GetMimeTransactionRequest](getmimetransactionrequest)() | 初始化 [`GetMimeTransactionRequest`](../getmimetransactionrequest) 类的新实例。 |
+| [GetMimeTransactionRequest](getmimetransactionrequest)() | 初始化一个新的 [`GetMimeTransactionRequest`](../getmimetransactionrequest) 类的实例。 |
 
 ## 属性
 
@@ -30,7 +30,7 @@ public class GetMimeTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)

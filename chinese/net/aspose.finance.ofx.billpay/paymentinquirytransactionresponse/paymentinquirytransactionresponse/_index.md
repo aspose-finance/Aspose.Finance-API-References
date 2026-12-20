@@ -1,7 +1,7 @@
 ---
-title: PaymentInquiryTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse 类的新实例。
+title: "PaymentInquiryTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquirytransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymen
 public PaymentInquiryTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInquiryTransactionResponse](../../paymentinquirytransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)

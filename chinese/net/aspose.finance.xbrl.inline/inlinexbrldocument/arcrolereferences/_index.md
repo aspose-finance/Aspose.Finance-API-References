@@ -1,7 +1,7 @@
 ---
-title: ArcroleReferences
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 inline XBRL 文档中 ArcroleReferenceaspose.finance.xbrl/arcrolereference 的集合。
+title: "ArcroleReferences"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 inline XBRL 文档中 ArcroleReferenceaspose.finance.xbrl/arcrolereference 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences/
 public List<ArcroleReference> ArcroleReferences { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ArcroleReference](../../../aspose.finance.xbrl/arcrolereference)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

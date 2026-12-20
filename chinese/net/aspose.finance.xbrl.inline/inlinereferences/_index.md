@@ -21,10 +21,10 @@ public class InlineReferences
 | [Id](../../aspose.finance.xbrl.inline/inlinereferences/id) { get; set; } | 获取或设置 [`InlineReferences`](../inlinereferences) 的 ID。 |
 | [LinkbaseRefCollection](../../aspose.finance.xbrl.inline/inlinereferences/linkbaserefcollection) { get; } | 获取位于 [`InlineReferences`](../inlinereferences) 中的 [`LinkbaseRefCollection`](./linkbaserefcollection)。 |
 | [LinkbaseRefs](../../aspose.finance.xbrl.inline/inlinereferences/linkbaserefs) { get; } | 获取位于 [`InlineReferences`](../inlinereferences) 中的 [`LinkbaseRef`](../../aspose.finance.xbrl/linkbaseref) 集合。 |
-| [SchemaRefs](../../aspose.finance.xbrl.inline/inlinereferences/schemarefs) { get; set; } | 获取位于 [`InlineReferences`](../inlinereferences) 中的 SchemaRef 集合 |
+| [SchemaRefs](../../aspose.finance.xbrl.inline/inlinereferences/schemarefs) { get; set; } | 获取位于 [`InlineReferences`](../inlinereferences) 中的 SchemaRef 集合。 |
 | [TargetId](../../aspose.finance.xbrl.inline/inlinereferences/targetid) { get; set; } | 获取或设置 [`InlineReferences`](../inlinereferences) 的目标 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
 * assembly [Aspose.Finance](../../)

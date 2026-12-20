@@ -1,20 +1,20 @@
 ---
-title: InvalidAccountTypes
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置不支持的账户类型集合。
+title: "InvalidAccountTypes"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置不受支持的账户类型集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/
 ---
 ## BankMessageSetV1.InvalidAccountTypes property
 
-获取或设置不支持的账户类型集合。
+获取或设置不受支持的账户类型集合。
 
 ```csharp
 public List<AccountEnum> InvalidAccountTypes { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [AccountEnum](../../../aspose.finance.ofx/accountenum)
 * class [BankMessageSetV1](../../bankmessagesetv1)

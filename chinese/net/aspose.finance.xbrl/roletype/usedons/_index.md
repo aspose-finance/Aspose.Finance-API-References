@@ -1,20 +1,20 @@
 ---
-title: UsedOns
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 RoleTypeaspose.finance.xbrl/roletype 中的已使用引用集合。
+title: "UsedOns"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 RoleTypeaspose.finance.xbrl/roletype 中的 used on 引用集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/roletype/usedons/
 ---
 ## RoleType.UsedOns property
 
-获取 [`RoleType`](../../roletype) 中的已使用引用集合。
+获取 [`RoleType`](../../roletype) 中的 used on 引用集合。
 
 ```csharp
 public List<string> UsedOns { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * namespace [Aspose.Finance.Xbrl](../../roletype)

@@ -1,20 +1,20 @@
 ---
-title: BuyPower
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置买入能力。
+title: "BuyPower"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置购买力。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/investmentbalance/buypower/
 ---
 ## InvestmentBalance.BuyPower property
 
-获取或设置买入能力。
+获取或设置购买力。
 
 ```csharp
 public string BuyPower { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBalance](../../investmentbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)

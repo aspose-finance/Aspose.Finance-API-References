@@ -1,7 +1,7 @@
 ---
-title: PresentmentListRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlistrequest 类的新实例。
+title: "PresentmentListRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlistrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/presentmentlistrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/presentmen
 public PresentmentListRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListRequest](../../presentmentlistrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)

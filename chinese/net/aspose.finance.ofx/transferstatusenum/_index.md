@@ -24,7 +24,7 @@ public enum TransferStatusEnum
 | CANCELEDON | `3` | 用户已取消付款 |
 | FAILEDON | `4` | 因未指明的原因无法进行转账 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

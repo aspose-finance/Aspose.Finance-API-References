@@ -1,14 +1,14 @@
 ---
 title: "CreditcardRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Creditcard request messages set version 1 类。"
+description: "信用卡请求消息集版本 1 类。"
 type: docs
 weight: 2070
 url: /zh/net/aspose.finance.ofx/creditcardrequestmessagesetv1/
 ---
 ## CreditcardRequestMessageSetV1 class
 
-Creditcard request messages set version 1 类。
+信用卡请求消息集版本 1 类。
 
 ```csharp
 public class CreditcardRequestMessageSetV1 : AbstractRequestMessageSet
@@ -27,7 +27,7 @@ public class CreditcardRequestMessageSetV1 : AbstractRequestMessageSet
 | [CreditCardStatementEndTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementendtransactionrequests) { get; set; } | 获取或设置 [`CreditCardStatementEndTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest) 的集合。 |
 | [CreditCardStatementTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementtransactionrequests) { get; set; } | 获取或设置 [`CreditCardStatementTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

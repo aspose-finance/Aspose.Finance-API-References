@@ -1,20 +1,20 @@
 ---
-title: ForeignTaxPaid
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置已缴纳的外国税。
+title: "ForeignTaxPaid"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置已缴纳的外国税款。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099div_v100/foreigntaxpaid/
 ---
 ## Tax1099DIV_V100.ForeignTaxPaid property
 
-获取或设置已缴纳的外国税。
+获取或设置已缴纳的外国税款。
 
 ```csharp
 public string ForeignTaxPaid { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099DIV_V100](../../tax1099div_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)

@@ -22,7 +22,7 @@ public enum ServiceStatusEnum
 | PEND | `1` | 已请求，但尚未可用 |
 | ACTIVE | `2` | 使用中 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

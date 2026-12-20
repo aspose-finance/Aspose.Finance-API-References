@@ -1,7 +1,7 @@
 ---
-title: 收入类型
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置投资收入类型。
+title: "IncomeType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置投资收入类型。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/reinvest/incometype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/reinvest/incometype/
 public IncomeEnum IncomeType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [IncomeEnum](../../incomeenum)
 * class [Reinvest](../../reinvest)

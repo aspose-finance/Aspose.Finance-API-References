@@ -1,7 +1,7 @@
 ---
-title: DiscountDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置折扣描述。
+title: "DiscountDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置折扣描述。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/discount/discountdescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/discount/discountdescription/
 public string DiscountDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Discount](../../discount)
 * namespace [Aspose.Finance.Ofx](../../discount)

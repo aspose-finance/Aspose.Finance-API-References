@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse 类的新实例。
+title: "RecurringIntraResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/recurringintraresponse/recurringintraresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintraresponse/recurringintrarespon
 public RecurringIntraResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraResponse](../../recurringintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintraresponse)

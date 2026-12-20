@@ -1,7 +1,7 @@
 ---
-title: ReferenceNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置参考编号。服务器可以生成参考编号或检查转账。
+title: "ReferenceNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置参考编号。服务器可以生成参考编号或检查转账。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.intertransfer/interresponse/referencenumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/interresponse/referencenumber/
 public string ReferenceNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterResponse](../../interresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)

@@ -1,7 +1,7 @@
 ---
-title: PrincipalBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前贷款本金余额。
+title: "本金余额"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前贷款本金余额。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/loandetailtype/principalbalance/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loandetailtype/principalbalance/
 public string PrincipalBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanDetailType](../../loandetailtype)
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)

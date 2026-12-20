@@ -23,7 +23,7 @@ public enum ServiceEnum
 | INVSVC | `2` | 投资服务。 |
 | PRESSVC | `3` | 账单呈现服务。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

@@ -1,20 +1,20 @@
 ---
-title: AuthToken
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置仅此登录会话所需的身份验证令牌。凭据以带外方式提供给用户。
+title: "AuthToken"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置仅此登录会话所需的身份验证令牌。凭证通过带外方式提供给用户。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/authtoken/
 ---
 ## SignonRequest.AuthToken property
 
-获取或设置仅此登录会话所需的身份验证令牌。凭据以带外方式提供给用户。
+获取或设置仅此登录会话所需的身份验证令牌。凭证通过带外方式提供给用户。
 
 ```csharp
 public string AuthToken { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

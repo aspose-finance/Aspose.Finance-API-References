@@ -1,20 +1,20 @@
 ---
-title: LoanRate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanRateTypeaspose.finance.ofx/loanratetype.
+title: "贷款利率"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanRateTypeaspose.finance.ofx/loanratetype。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.loan/amortizationtransaction/loanrate/
 ---
 ## AmortizationTransaction.LoanRate property
 
-获取或设置 [`LoanRateType`](../../../aspose.finance.ofx/loanratetype)。
+获取或设置 [`LoanRateType`](../../../aspose.finance.ofx/loanratetype) 。
 
 ```csharp
 public LoanRateType LoanRate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanRateType](../../../aspose.finance.ofx/loanratetype)
 * class [AmortizationTransaction](../../amortizationtransaction)

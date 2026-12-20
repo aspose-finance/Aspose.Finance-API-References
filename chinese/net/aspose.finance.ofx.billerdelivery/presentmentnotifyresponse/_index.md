@@ -1,14 +1,14 @@
 ---
 title: "PresentmentNotifyResponse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投递通知响应类。"
+description: "递送通知响应类。"
 type: docs
 weight: 1800
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/
 ---
 ## PresentmentNotifyResponse class
 
-投递通知响应类。
+递送通知响应类。
 
 ```csharp
 public class PresentmentNotifyResponse
@@ -18,7 +18,7 @@ public class PresentmentNotifyResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PresentmentNotifyResponse](presentmentnotifyresponse)() | 初始化一个新的 [`PresentmentNotifyResponse`](../presentmentnotifyresponse) 类实例。 |
+| [PresentmentNotifyResponse](presentmentnotifyresponse)() | 初始化 [`PresentmentNotifyResponse`](../presentmentnotifyresponse) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class PresentmentNotifyResponse
 | --- | --- |
 | [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid) { get; set; } | 获取或设置 [`PresentmentDeliveryId`](./presentmentdeliveryid)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

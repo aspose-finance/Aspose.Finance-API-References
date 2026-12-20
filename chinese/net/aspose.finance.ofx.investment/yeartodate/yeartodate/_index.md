@@ -1,7 +1,7 @@
 ---
-title: YearToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 YearToDateaspose.finance.ofx.investment/yeartodate 类的新实例。
+title: "年度累计"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 YearToDateaspose.finance.ofx.investment/yeartodate 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 public YearToDate()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [YearToDate](../../yeartodate)
 * namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)

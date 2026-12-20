@@ -1,20 +1,20 @@
 ---
-title: SignonMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化一个新的 SignonMessageSetV1aspose.finance.ofx.profile/signonmessagesetv1 类的实例。
+title: "SignonMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化一个新的实例，类型为 SignonMessageSetV1aspose.finance.ofx.profile/signonmessagesetv1 类。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/signonmessagesetv1/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 constructor
 
-初始化一个新的 [`SignonMessageSetV1`](../../signonmessagesetv1) 类的实例。
+初始化一个新的实例，类型为 [`SignonMessageSetV1`](../../signonmessagesetv1) 类。
 
 ```csharp
 public SignonMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonMessageSetV1](../../signonmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../signonmessagesetv1)

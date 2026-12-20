@@ -1,20 +1,20 @@
 ---
-title: LoanRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 LoanRequestMessageSetV1aspose.finance.ofx/loanrequestmessagesetv1 类的新实例.
+title: "LoanRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 LoanRequestMessageSetV1aspose.finance.ofx/loanrequestmessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/loanrequestmessagesetv1/loanrequestmessagesetv1/
 ---
 ## LoanRequestMessageSetV1 constructor
 
-初始化 [`LoanRequestMessageSetV1`](../../loanrequestmessagesetv1) 类的新实例.
+初始化 [`LoanRequestMessageSetV1`](../../loanrequestmessagesetv1) 类的新实例。
 
 ```csharp
 public LoanRequestMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../loanrequestmessagesetv1)

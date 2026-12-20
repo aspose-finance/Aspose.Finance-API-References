@@ -1,7 +1,7 @@
 ---
-title: IncludeImages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果客户端希望返回图像徽标，则为 true。
+title: "IncludeImages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果客户端希望返回图像徽标，则为 true。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages/
 public bool IncludeImages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

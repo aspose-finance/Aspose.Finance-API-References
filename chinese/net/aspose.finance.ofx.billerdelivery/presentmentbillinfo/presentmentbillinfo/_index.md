@@ -1,7 +1,7 @@
 ---
-title: PresentmentBillInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentBillInfoaspose.finance.ofx.billerdelivery/presentmentbillinfo 类的新实例。
+title: "PresentmentBillInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentBillInfoaspose.finance.ofx.billerdelivery/presentmentbillinfo 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentbillinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentbi
 public PresentmentBillInfo()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

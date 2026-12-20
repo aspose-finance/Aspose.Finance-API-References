@@ -1,14 +1,14 @@
 ---
 title: "ExtendedPayment"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "该类为收款人提供在多个发票上应用付款的信息。它的结构支持对发票数据进行电子处理，并允许指定多个发票以及每个发票的多行项目。"
+description: "该类向收款人提供在多个发票上应用付款的信息。它的结构支持对发票数据的电子处理，并允许指定多个发票以及每个发票的多行项目。"
 type: docs
 weight: 910
 url: /zh/net/aspose.finance.ofx.billpay/extendedpayment/
 ---
 ## ExtendedPayment class
 
-该类为收款人提供跨多张发票应用付款的信息。它的结构支持对发票数据进行电子处理，并允许指定多张发票以及每张发票的多行项目。
+此类为收款人提供跨多张发票应用付款的信息。它的结构支持对发票数据进行电子处理，并允许指定多张发票以及每张发票的多行项目。
 
 ```csharp
 public class ExtendedPayment
@@ -26,10 +26,10 @@ public class ExtendedPayment
 | --- | --- |
 | [ExtendedPaymentCheck](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentcheck) { get; set; } | 获取或设置此付款使用的支票号码。 |
 | [ExtendedPaymentDescription](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentdescription) { get; set; } | 获取或设置用于与付款沟通的自由文本。 |
-| [ExtendedPaymentFor](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentfor) { get; set; } | 获取或设置付款是针对个人账户还是企业账户。这使得付款处理器能够将付款汇至消费者或企业的相应地址。 |
+| [ExtendedPaymentFor](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentfor) { get; set; } | 获取或设置付款是针对个人账户还是企业账户。这允许付款处理器将款项汇至消费者或企业的相应地址。 |
 | [ExtendedPaymentInvoice](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice) { get; set; } | 获取或设置 [`ExtendedPaymentInvoice`](./extendedpaymentinvoice)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: OtherNonvest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置其他未归属收益。
+title: "OtherNonvest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置其他未归属收益。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/earnings/othernonvest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/earnings/othernonvest/
 public string OtherNonvest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)

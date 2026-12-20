@@ -1,7 +1,7 @@
 ---
-title: 开始日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易数据的开始日期。
+title: "StartDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易数据的开始日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/banktransactionlist/startdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/banktransactionlist/startdate/
 public string StartDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankTransactionList](../../banktransactionlist)
 * namespace [Aspose.Finance.Ofx](../../banktransactionlist)

@@ -1,7 +1,7 @@
 ---
-title: CancelPending
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置取消待处理标志。如果是，服务器应取消所有待处理和未生成的转账。如果否，服务器应仅取消 modeland 和未生成的转账。
+title: "CancelPending"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置取消待处理标志。如果是，服务器应取消所有待处理和未生成的转账。如果否，服务器应仅取消 modeland 未生成的转账。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpen
 public bool CancelPending { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraCancellationRequest](../../recurringintracancellationrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationrequest)

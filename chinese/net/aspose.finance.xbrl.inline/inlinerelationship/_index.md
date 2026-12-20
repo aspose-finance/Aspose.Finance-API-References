@@ -18,13 +18,13 @@ public class InlineRelationship
 
 | 名称 | 描述 |
 | --- | --- |
-| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的 arcrole。 |
-| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的 from reference ids。 |
-| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的 link role。 |
-| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的 order。 |
-| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的 to reference ids。 |
+| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的弧角色。 |
+| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | 获取或设置 [`InlineRelationship`](../inlinerelationship) 的来源引用 ID。 |
+| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | 获取或设置[`InlineRelationship`](../inlinerelationship)的链接角色。 |
+| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | 获取或设置[`InlineRelationship`](../inlinerelationship)的顺序。 |
+| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | 获取或设置[`InlineRelationship`](../inlinerelationship)的目标引用 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
 * assembly [Aspose.Finance](../../)

@@ -19,11 +19,11 @@ public enum ServiceStatus2Enum
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | AVAIL | `0` | 可用 |
-| PEND | `1` | 待定 |
+| PEND | `1` | 待处理 |
 | ACTIVE | `2` | 活跃 |
 | REJECTED | `3` | 已拒绝 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

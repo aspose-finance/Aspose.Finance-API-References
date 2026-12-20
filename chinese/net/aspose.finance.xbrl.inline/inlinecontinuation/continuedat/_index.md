@@ -1,20 +1,20 @@
 ---
-title: ContinuedAt
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation 的 continuation reference id。
+title: "ContinuedAt"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation 的延续引用 id。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.inline/inlinecontinuation/continuedat/
 ---
 ## InlineContinuation.ContinuedAt property
 
-获取或设置 [`InlineContinuation`](../../inlinecontinuation) 的 continuation reference id。
+获取或设置[`InlineContinuation`](../../inlinecontinuation)的延续引用 id。
 
 ```csharp
 public string ContinuedAt { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineContinuation](../../inlinecontinuation)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)

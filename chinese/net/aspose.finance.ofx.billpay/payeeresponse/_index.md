@@ -24,13 +24,13 @@ public class PayeeResponse : AbstractPayeeResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeeresponse/bankaccountto) { get; set; } | 获取或设置目的地 [`BankAccount`](../../aspose.finance.ofx/bankaccount)，在使用转账付款的国家中指定。 |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeeresponse/bankaccountto) { get; set; } | 获取或设置 目的地 [`BankAccount`](../../aspose.finance.ofx/bankaccount)，在使用转账付款的国家中指定。 |
 | [ExtendedPayee](../../aspose.finance.ofx.billpay/payeeresponse/extendedpayee) { get; set; } | 获取或设置 [`ExtendedPayee`](../extendedpayee)。 |
-| [Payee](../../aspose.finance.ofx.billpay/payeeresponse/payee) { get; set; } | 获取或设置完整的 [`Payee`](./payee) 信息。 |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeeresponse/payeeaccounts) { get; set; } | 获取或设置与收款人关联的收款用户的账户号码。 |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | 获取或设置服务器分配给此收款人记录的记录 ID。 |
+| [Payee](../../aspose.finance.ofx.billpay/payeeresponse/payee) { get; set; } | 获取或设置 完整的 [`Payee`](./payee) 信息。 |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeeresponse/payeeaccounts) { get; set; } | 获取或设置 与收款人关联的 用户账户号码集合。 |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | 获取或设置 服务器分配的 此收款人记录 的记录 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPayeeResponse](../abstractpayeeresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

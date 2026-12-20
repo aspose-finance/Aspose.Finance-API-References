@@ -1,7 +1,7 @@
 ---
-title: InfinitePrecision
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此项是否具有无限精度。
+title: "InfinitePrecision"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此项是否具有无限精度。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl/item/infiniteprecision/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/infiniteprecision/
 public bool InfinitePrecision { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Item](../../item)
 * namespace [Aspose.Finance.Xbrl](../../item)

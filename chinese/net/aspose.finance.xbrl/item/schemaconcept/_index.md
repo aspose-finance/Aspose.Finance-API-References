@@ -1,7 +1,7 @@
 ---
-title: SchemaConcept
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取概念。
+title: "SchemaConcept"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取概念。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl/item/schemaconcept/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/item/schemaconcept/
 public Concept SchemaConcept { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [Item](../../item)

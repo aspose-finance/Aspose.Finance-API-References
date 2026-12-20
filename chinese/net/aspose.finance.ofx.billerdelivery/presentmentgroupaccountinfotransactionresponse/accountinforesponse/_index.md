@@ -1,7 +1,7 @@
 ---
-title: AccountInfoResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountInfoResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/accountinforesponse。
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountInfoResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/accountinforesponse。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/accountinforesponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransa
 public AccountInfoResponse AccountInfoResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse)
 * class [PresentmentGroupAccountInfoTransactionResponse](../../presentmentgroupaccountinfotransactionresponse)

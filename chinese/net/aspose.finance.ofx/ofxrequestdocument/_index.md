@@ -18,19 +18,19 @@ public class OfxRequestDocument
 
 | 名称 | 描述 |
 | --- | --- |
-| [OfxRequestDocument](ofxrequestdocument#constructor)() | 初始化一个[`OfxRequestDocument`](../ofxrequestdocument)类的新实例。 |
-| [OfxRequestDocument](ofxrequestdocument#constructor_1)(string) | 初始化一个[`OfxRequestDocument`](../ofxrequestdocument)类的新实例。 |
-| [OfxRequestDocument](ofxrequestdocument#constructor_2)(string, LoadOptions) | 初始化一个[`OfxRequestDocument`](../ofxrequestdocument)类的新实例。 |
+| [OfxRequestDocument](ofxrequestdocument#constructor)() | 初始化 [`OfxRequestDocument`](../ofxrequestdocument) 类的新实例。 |
+| [OfxRequestDocument](ofxrequestdocument#constructor_1)(string) | 初始化 [`OfxRequestDocument`](../ofxrequestdocument) 类的新实例。 |
+| [OfxRequestDocument](ofxrequestdocument#constructor_2)(string, LoadOptions) | 初始化 [`OfxRequestDocument`](../ofxrequestdocument) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1) { get; set; } | 获取或设置[`BankRequestMessageSetV1`](./bankrequestmessagesetv1)。 |
-| [BillPayRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1) { get; set; } | 获取或设置[`BillPayRequestMessageSetV1`](./billpayrequestmessagesetv1)。 |
-| [CreditcardRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1) { get; set; } | 获取或设置[`CreditcardRequestMessageSetV1`](./creditcardrequestmessagesetv1)。 |
-| [EmailRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1) { get; set; } | 获取或设置[`EmailRequestMessageSetV1`](./emailrequestmessagesetv1)。 |
-| [ImageRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1) { get; set; } | 获取或设置[`ImageRequestMessageSetV1`](./imagerequestmessagesetv1)。 |
+| [BankRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1) { get; set; } | 获取或设置 [`BankRequestMessageSetV1`](./bankrequestmessagesetv1)。 |
+| [BillPayRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1) { get; set; } | 获取或设置 [`BillPayRequestMessageSetV1`](./billpayrequestmessagesetv1)。 |
+| [CreditcardRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1) { get; set; } | 获取或设置 [`CreditcardRequestMessageSetV1`](./creditcardrequestmessagesetv1)。 |
+| [EmailRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1) { get; set; } | 获取或设置 [`EmailRequestMessageSetV1`](./emailrequestmessagesetv1)。 |
+| [ImageRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1) { get; set; } | 获取或设置 [`ImageRequestMessageSetV1`](./imagerequestmessagesetv1)。 |
 | [InterTransferRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1) { get; set; } | 获取或设置 [`InterTransferRequestMessageSetV1`](./intertransferrequestmessagesetv1)。 |
 | [InvestmentStatementRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1) { get; set; } | 获取或设置 [`InvestmentStatementRequestMessageSetV1`](./investmentstatementrequestmessagesetv1)。 |
 | [LoanRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/loanrequestmessagesetv1) { get; set; } | 获取或设置 [`LoanRequestMessageSetV1`](./loanrequestmessagesetv1)。 |
@@ -52,7 +52,7 @@ public class OfxRequestDocument
 | [Save](../../aspose.finance.ofx/ofxrequestdocument/save#save)(string, OfxVersionEnum) | 创建并将 OFX 文件保存到磁盘。 |
 | [Save](../../aspose.finance.ofx/ofxrequestdocument/save#save_1)(string, SaveOptions) | 创建并将 OFX 文件保存到磁盘。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

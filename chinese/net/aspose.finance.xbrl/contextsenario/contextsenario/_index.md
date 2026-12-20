@@ -1,7 +1,7 @@
 ---
-title: ContextSenario
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 默认构造函数。
+title: "ContextSenario"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "默认构造函数。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/contextsenario/contextsenario/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/contextsenario/contextsenario/
 public ContextSenario()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextSenario](../../contextsenario)
 * namespace [Aspose.Finance.Xbrl](../../contextsenario)

@@ -1,5 +1,5 @@
 ---
-title: "参考角色"
+title: "ReferenceRole"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "引用角色枚举。"
 type: docs
@@ -29,7 +29,7 @@ public enum ReferenceRole
 | Commentary | `8` | 具有角色 URI 为 http://www.xbrl.org/2003/role/commentaryRef 的引用。 |
 | Example | `9` | 具有角色 URI 为 http://www.xbrl.org/2003/role/exampleRef 的引用。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

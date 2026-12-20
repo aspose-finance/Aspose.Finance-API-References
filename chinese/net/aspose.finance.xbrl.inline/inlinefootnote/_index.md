@@ -18,15 +18,15 @@ public class InlineFootnote
 
 | 名称 | 描述 |
 | --- | --- |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 continuation reference id。 |
-| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 footnote role。 |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden) { get; set; } | 获取或设置此 footnote 是否隐藏。 |
-| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 id。 |
-| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 language。 |
-| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 text。 |
-| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title) { get; set; } | 获取或设置 [`InlineFootnote`](../inlinefootnote) 的 title。 |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的续接引用 ID。 |
+| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的脚注角色。 |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden) { get; set; } | 获取或设置此脚注是否隐藏。 |
+| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的 ID。 |
+| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的语言。 |
+| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的文本。 |
+| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title) { get; set; } | 获取或设置[`InlineFootnote`](../inlinefootnote)的标题。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: TaxId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用于税务目的的 ID，例如 SSN，可能与用户 ID 相同。
+title: "TaxId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于税务目的的 ID，例如 SSN，可能与用户 ID 相同。"
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.ofx.signup/enrollrequest/taxid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrollrequest/taxid/
 public string TaxId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollRequest](../../enrollrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)

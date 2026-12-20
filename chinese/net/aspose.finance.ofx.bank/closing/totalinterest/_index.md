@@ -1,7 +1,7 @@
 ---
-title: TotalInterest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置所有利息的总额。
+title: "TotalInterest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置所有利息的总额。"
 type: docs
 weight: 210
 url: /zh/net/aspose.finance.ofx.bank/closing/totalinterest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/closing/totalinterest/
 public string TotalInterest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

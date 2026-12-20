@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取集合中指定索引处的 LinkbaseRefaspose.finance.xbrl/linkbaseref 项。
+title: "Item"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取集合中指定索引处的 LinkbaseRefaspose.finance.xbrl/linkbaseref 项。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/item/
@@ -22,7 +22,7 @@ public LinkbaseRef this[int index] { get; }
 
 指定索引处的元素。
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRef](../../linkbaseref)
 * class [LinkbaseRefCollection](../../linkbaserefcollection)

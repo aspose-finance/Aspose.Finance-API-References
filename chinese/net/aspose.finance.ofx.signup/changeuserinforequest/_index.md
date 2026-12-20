@@ -36,9 +36,9 @@ public class ChangeUserInfoRequest
 | [LastName](../../aspose.finance.ofx.signup/changeuserinforequest/lastname) { get; set; } | 获取或设置用户的姓。 |
 | [MiddleName](../../aspose.finance.ofx.signup/changeuserinforequest/middlename) { get; set; } | 获取或设置用户的中间名。 |
 | [PostalCode](../../aspose.finance.ofx.signup/changeuserinforequest/postalcode) { get; set; } | 获取或设置邮政编码。 |
-| [State](../../aspose.finance.ofx.signup/changeuserinforequest/state) { get; set; } | 获取或设置州或省。 |
+| [State](../../aspose.finance.ofx.signup/changeuserinforequest/state) { get; set; } | 获取或设置州或省份。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

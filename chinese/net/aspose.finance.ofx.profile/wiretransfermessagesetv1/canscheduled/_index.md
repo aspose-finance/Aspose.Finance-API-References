@@ -1,7 +1,7 @@
 ---
-title: CanScheduled
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否支持计划转账。
+title: "CanScheduled"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否支持计划转账。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled/
 public bool CanScheduled { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)

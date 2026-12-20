@@ -1,5 +1,5 @@
 ---
-title: "单位"
+title: "Units"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置单位。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/units/
 public string Units { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentPosition](../../investmentposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)

@@ -1,14 +1,14 @@
 ---
-title: "银行交易列表"
+title: "BankTransactionList"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Statement transaction data collection 类。"
+description: "对账单交易数据集合类。"
 type: docs
 weight: 820
 url: /zh/net/aspose.finance.ofx/banktransactionlist/
 ---
 ## BankTransactionList class
 
-Statement transaction data collection 类。
+对账单交易数据集合类。
 
 ```csharp
 public class BankTransactionList
@@ -28,7 +28,7 @@ public class BankTransactionList
 | [StartDate](../../aspose.finance.ofx/banktransactionlist/startdate) { get; set; } | 获取或设置交易数据的开始日期。 |
 | [StatementTransactions](../../aspose.finance.ofx/banktransactionlist/statementtransactions) { get; set; } | 获取或设置 [`StatementTransaction`](../statementtransaction) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

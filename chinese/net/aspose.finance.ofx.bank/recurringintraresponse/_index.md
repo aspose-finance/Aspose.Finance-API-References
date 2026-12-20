@@ -28,7 +28,7 @@ public class RecurringIntraResponse : AbstractRecurringIntraResponse
 | [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintraresponse/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 | [RecurringServerId](../../aspose.finance.ofx.bank/recurringintraresponse/recurringserverid) { get; set; } | 获取或设置为此模型分配的服务器 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringIntraResponse](../abstractrecurringintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

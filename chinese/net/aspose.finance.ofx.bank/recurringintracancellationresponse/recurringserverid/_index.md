@@ -1,7 +1,7 @@
 ---
-title: RecurringServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器分配给被取消模型的 ID。
+title: "RecurringServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器分配给被取消模型的 ID。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurrin
 public string RecurringServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)

@@ -1,7 +1,7 @@
 ---
-title: ClosingImageAvailable
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器是否支持结算单图像。
+title: "ClosingImageAvailable"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器是否支持结算单图像。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
 public bool ClosingImageAvailable { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageProfile](../../imageprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)

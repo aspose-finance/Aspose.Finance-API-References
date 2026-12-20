@@ -1,20 +1,20 @@
 ---
-title: ProfileMessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ProfileMessageSetaspose.finance.ofx.profile/profilemessageset 类的新实例。
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ProfileMessageSetaspose.finance.ofx.profile/profilemessageset 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/profilemessageset/profilemessageset/
 ---
 ## ProfileMessageSet constructor
 
-初始化 [`ProfileMessageSet`](../../profilemessageset) 类的新实例。
+初始化一个新的 [`ProfileMessageSet`](../../profilemessageset) 类实例。
 
 ```csharp
 public ProfileMessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileMessageSet](../../profilemessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../profilemessageset)

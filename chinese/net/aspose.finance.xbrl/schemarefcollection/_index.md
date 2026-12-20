@@ -29,7 +29,7 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 | [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | 向集合中添加一个 [`SchemaRef`](../schemaref)。 |
 | [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator)() | 返回一个遍历集合的枚举器。 |
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRef](../schemaref)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

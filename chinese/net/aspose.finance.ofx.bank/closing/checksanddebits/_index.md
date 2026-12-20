@@ -1,7 +1,7 @@
 ---
-title: ChecksAndDebits
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置包括费用在内的支票和借记总额.
+title: "ChecksAndDebits"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置包括费用在内的支票和借记总额。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.bank/closing/checksanddebits/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/closing/checksanddebits/
 public string ChecksAndDebits { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Closing](../../closing)
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)

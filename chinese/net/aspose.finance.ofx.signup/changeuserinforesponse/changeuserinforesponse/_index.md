@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ChangeUserInfoResponseaspose.finance.ofx.signup/changeuserinforesponse 类的新实例。
+title: "ChangeUserInfoResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ChangeUserInfoResponseaspose.finance.ofx.signup/changeuserinforesponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/changeuserinforesponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/changeuserinforesp
 public ChangeUserInfoResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoResponse](../../changeuserinforesponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)

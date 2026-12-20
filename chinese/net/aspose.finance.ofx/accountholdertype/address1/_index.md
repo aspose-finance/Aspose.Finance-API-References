@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/accountholdertype/address1/
 public string Address1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountHolderType](../../accountholdertype)
 * namespace [Aspose.Finance.Ofx](../../accountholdertype)

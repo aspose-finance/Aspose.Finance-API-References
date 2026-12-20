@@ -1,7 +1,7 @@
 ---
-title: DetailAvailable
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否有结构化明细。
+title: "DetailAvailable"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否有结构化明细。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailab
 public bool DetailAvailable { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

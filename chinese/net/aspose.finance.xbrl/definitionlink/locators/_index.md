@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/definitionlink/locators/
 public List<Loc> Locators { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * class [DefinitionLink](../../definitionlink)

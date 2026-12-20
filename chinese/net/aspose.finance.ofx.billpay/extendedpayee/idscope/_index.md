@@ -1,7 +1,7 @@
 ---
-title: IdScope
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收款人 ID 的范围。
+title: "IdScope"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收款人 ID 的范围。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/extendedpayee/idscope/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/extendedpayee/idscope/
 public IdScopeEnum IdScope { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [IdScopeEnum](../../idscopeenum)
 * class [ExtendedPayee](../../extendedpayee)

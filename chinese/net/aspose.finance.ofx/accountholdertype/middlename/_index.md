@@ -1,7 +1,7 @@
 ---
-title: 中间名
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户的中间名。
+title: "中间名"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户的中间名。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx/accountholdertype/middlename/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/accountholdertype/middlename/
 public string MiddleName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountHolderType](../../accountholdertype)
 * namespace [Aspose.Finance.Ofx](../../accountholdertype)

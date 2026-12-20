@@ -26,7 +26,7 @@ public class InvestmentStatementMessageSet : AbstractMessageSet
 | --- | --- |
 | [InvestmentStatementMessageSetV1](../../aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1) { get; set; } | 获取或设置 [`InvestmentStatementMessageSetV1`](./investmentstatementmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

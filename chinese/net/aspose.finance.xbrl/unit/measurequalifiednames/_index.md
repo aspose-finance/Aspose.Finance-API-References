@@ -1,20 +1,20 @@
 ---
-title: MeasureQualifiedNames
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取度量限定名称的集合，当单元类型为 Measure 时使用。
+title: "MeasureQualifiedNames"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取度量限定名称的集合，当单位类型为 Measure 时使用。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/unit/measurequalifiednames/
 ---
 ## Unit.MeasureQualifiedNames property
 
-获取度量限定名称的集合，当单位类型为 Measure 时使用。
+获取度量限定名称的集合，当 unit type 为 Measure 时使用。
 
 ```csharp
 public List<QualifiedName> MeasureQualifiedNames { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [QualifiedName](../../qualifiedname)
 * class [Unit](../../unit)

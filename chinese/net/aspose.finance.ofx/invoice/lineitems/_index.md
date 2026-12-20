@@ -1,7 +1,7 @@
 ---
-title: LineItems
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LineItemaspose.finance.ofx/lineitem 的集合。
+title: "LineItems"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LineItemaspose.finance.ofx/lineitem 的集合。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx/invoice/lineitems/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/invoice/lineitems/
 public List<LineItem> LineItems { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LineItem](../../lineitem)
 * class [Invoice](../../invoice)

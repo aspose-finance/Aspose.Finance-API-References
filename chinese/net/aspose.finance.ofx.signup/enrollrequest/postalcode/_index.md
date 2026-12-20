@@ -1,7 +1,7 @@
 ---
-title: 邮政编码
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置邮政编码
+title: "邮政编码"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置邮政编码"
 type: docs
 weight: 150
 url: /zh/net/aspose.finance.ofx.signup/enrollrequest/postalcode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrollrequest/postalcode/
 public string PostalCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollRequest](../../enrollrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)

@@ -1,7 +1,7 @@
 ---
-title: AdjustmentDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置调整的日期。
+title: "AdjustmentDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置调整的日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/adjustment/adjustmentdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/adjustment/adjustmentdate/
 public string AdjustmentDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Adjustment](../../adjustment)
 * namespace [Aspose.Finance.Ofx](../../adjustment)

@@ -1,7 +1,7 @@
 ---
-title: BillTableStructureResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructureresponse 类的新实例。
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructureresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billtablestructureresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billta
 public BillTableStructureResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillTableStructureResponse](../../billtablestructureresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)

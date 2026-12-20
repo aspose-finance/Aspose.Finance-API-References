@@ -1,7 +1,7 @@
 ---
-title: ExtendedPayments
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment 的集合。
+title: "扩展付款"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment 的集合。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.billpay/paymentinfo/extendedpayments/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentinfo/extendedpayments/
 public List<ExtendedPayment> ExtendedPayments { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedPayment](../../extendedpayment)
 * class [PaymentInfo](../../paymentinfo)

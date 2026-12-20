@@ -1,7 +1,7 @@
 ---
-title: Loc
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Locaspose.finance.xbrl/loc 类的新实例。
+title: "Loc"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Locaspose.finance.xbrl/loc 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/loc/loc/
@@ -19,7 +19,7 @@ public Loc(string href, string label)
 | href | String | href URI。 |
 | label | String | 标签。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * namespace [Aspose.Finance.Xbrl](../../loc)

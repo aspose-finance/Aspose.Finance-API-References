@@ -16,9 +16,9 @@ public void Save(string fileName)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 已创建文件的名称。 |
+| fileName | String | 创建的文件名。 |
 
-### 另请参阅
+### 另请参见
 
 * class [InlineXbrlDocument](../../inlinexbrldocument)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
@@ -36,9 +36,9 @@ public void Save(Stream stream)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | 流 | 该流。 |
+| 流 | 流 | 流。 |
 
-### 另请参阅
+### 另请参见
 
 * class [InlineXbrlDocument](../../inlinexbrldocument)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
@@ -56,10 +56,10 @@ public void Save(string fileName, SaveOptions saveOptions)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 已创建文件的名称。 |
+| fileName | String | 创建的文件名。 |
 | saveOptions | SaveOptions | 保存选项。 |
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../../aspose.finance.xbrl/saveoptions)
 * class [InlineXbrlDocument](../../inlinexbrldocument)
@@ -78,10 +78,10 @@ public void Save(Stream stream, SaveOptions saveOptions)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 流 | 流 | 该流。 |
+| 流 | 流 | 流。 |
 | saveOptions | SaveOptions | 保存选项。 |
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../../aspose.finance.xbrl/saveoptions)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

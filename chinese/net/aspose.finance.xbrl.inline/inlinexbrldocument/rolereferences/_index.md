@@ -1,7 +1,7 @@
 ---
-title: 角色引用
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 inline XBRL 文档中 RoleReferenceaspose.finance.xbrl/rolereference 的集合
+title: "RoleReferences"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 inline XBRL 文档中 RoleReferenceaspose.finance.xbrl/rolereference 的集合。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences/
 public List<RoleReference> RoleReferences { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RoleReference](../../../aspose.finance.xbrl/rolereference)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

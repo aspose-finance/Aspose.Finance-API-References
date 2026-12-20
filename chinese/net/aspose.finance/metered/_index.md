@@ -1,14 +1,14 @@
 ---
 title: "计量"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "提供设置计量密钥的方法。"
+description: "提供用于设置计量密钥的方法。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance/metered/
 ---
 ## Metered class
 
-提供设置计量密钥的方法。
+提供用于设置计量密钥的方法。
 
 ```csharp
 public class Metered
@@ -52,7 +52,7 @@ Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance](../../aspose.finance)
 * assembly [Aspose.Finance](../../)

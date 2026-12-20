@@ -1,14 +1,14 @@
 ---
 title: "ProfileRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "个人资料请求消息集第 1 版类。"
+description: "个人资料请求消息集第1版类。"
 type: docs
 weight: 4960
 url: /zh/net/aspose.finance.ofx/profilerequestmessagesetv1/
 ---
 ## ProfileRequestMessageSetV1 class
 
-个人资料请求消息集第 1 版类。
+个人资料请求消息集第1版类。
 
 ```csharp
 public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,7 +18,7 @@ public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [ProfileRequestMessageSetV1](profilerequestmessagesetv1)() | 初始化 [`ProfileRequestMessageSetV1`](../profilerequestmessagesetv1) 类的新实例。 |
+| [ProfileRequestMessageSetV1](profilerequestmessagesetv1)() | 初始化一个新的 [`ProfileRequestMessageSetV1`](../profilerequestmessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
 | --- | --- |
 | [ProfileTransactionRequests](../../aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests) { get; set; } | 获取或设置 [`ProfileTransactionRequest`](../../aspose.finance.ofx.profile/profiletransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

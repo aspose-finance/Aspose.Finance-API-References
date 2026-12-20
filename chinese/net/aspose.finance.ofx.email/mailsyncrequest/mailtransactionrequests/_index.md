@@ -1,7 +1,7 @@
 ---
-title: MailTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest 的集合。
+title: "MailTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.email/mailsyncrequest/mailtransactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.email/mailsyncrequest/mailtransactionrequests/
 public List<MailTransactionRequest> MailTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MailTransactionRequest](../../mailtransactionrequest)
 * class [MailSyncRequest](../../mailsyncrequest)

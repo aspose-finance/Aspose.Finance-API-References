@@ -1,7 +1,7 @@
 ---
-title: Resource
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Resourceaspose.finance.xbrl/resource 类的新实例。
+title: "Resource"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Resourceaspose.finance.xbrl/resource 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/resource/resource/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/resource/resource/
 public Resource()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Resource](../../resource)
 * namespace [Aspose.Finance.Xbrl](../../resource)

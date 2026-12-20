@@ -1,7 +1,7 @@
 ---
-title: YieldToCall
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下次赎回收益率。
+title: "YieldToCall"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下次赎回收益率。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtocall/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtocall/
 public string YieldToCall { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DebtInfo](../../debtinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)

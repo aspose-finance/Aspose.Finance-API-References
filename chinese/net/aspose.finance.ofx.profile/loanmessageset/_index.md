@@ -18,7 +18,7 @@ public class LoanMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [LoanMessageSet](loanmessageset)() | 初始化 [`LoanMessageSet`](../loanmessageset) 类的新实例。 |
+| [LoanMessageSet](loanmessageset)() | 初始化一个新的 [`LoanMessageSet`](../loanmessageset) 类的实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class LoanMessageSet : AbstractMessageSet
 | --- | --- |
 | [LoanMessageSetV1](../../aspose.finance.ofx.profile/loanmessageset/loanmessagesetv1) { get; set; } | 获取或设置 [`LoanMessageSetV1`](./loanmessagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

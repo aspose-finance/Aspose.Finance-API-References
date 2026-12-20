@@ -1,7 +1,7 @@
 ---
-title: PaymentCancelRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PaymentCancelRequestaspose.finance.ofx.billpay/paymentcancelrequest 类的新实例。
+title: "PaymentCancelRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PaymentCancelRequestaspose.finance.ofx.billpay/paymentcancelrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/paymentcancelrequest/paymentcancelrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentcancelrequest/paymentcancelreques
 public PaymentCancelRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentCancelRequest](../../paymentcancelrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)

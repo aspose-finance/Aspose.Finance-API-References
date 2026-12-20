@@ -1,7 +1,7 @@
 ---
-title: MarginInterest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 MarginInterestaspose.finance.ofx.investment/margininterest 类的新实例。
+title: "MarginInterest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 MarginInterestaspose.finance.ofx.investment/margininterest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/margininterest/margininterest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/margininterest/margininterest/
 public MarginInterest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MarginInterest](../../margininterest)
 * namespace [Aspose.Finance.Ofx.Investment](../../margininterest)

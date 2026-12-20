@@ -25,9 +25,9 @@ public class PaymentModRequest : AbstractPaymentRequest
 | 名称 | 描述 |
 | --- | --- |
 | [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo) { get; set; } | 获取或设置 [`PaymentInfo`](./paymentinfo)。 |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid) { get; set; } | 获取或设置服务器分配给被修改付款的 ID。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid) { get; set; } | 获取或设置 服务器分配给被修改付款的 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentRequest](../abstractpaymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

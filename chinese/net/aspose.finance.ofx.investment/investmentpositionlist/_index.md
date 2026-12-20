@@ -1,14 +1,14 @@
 ---
 title: "InvestmentPositionList"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资持仓列表类。"
+description: "Investment position list 类。"
 type: docs
 weight: 3060
 url: /zh/net/aspose.finance.ofx.investment/investmentpositionlist/
 ---
 ## InvestmentPositionList class
 
-投资持仓列表类。
+Investment position list 类。
 
 ```csharp
 public class InvestmentPositionList
@@ -18,7 +18,7 @@ public class InvestmentPositionList
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentPositionList](investmentpositionlist)() | 初始化 [`InvestmentPositionList`](../investmentpositionlist) 类的新实例。 |
+| [InvestmentPositionList](investmentpositionlist)() | 初始化一个新的 [`InvestmentPositionList`](../investmentpositionlist) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class InvestmentPositionList
 | --- | --- |
 | [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions) { get; set; } | 获取或设置 [`PositionMutualFund`](../positionmutualfund) 或 [`PositionStock`](../positionstock) 或 [`PositionDebt`](../positiondebt) 或 [`PositionOption`](../positionoption) 或 [`PositionOther`](../positionother) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

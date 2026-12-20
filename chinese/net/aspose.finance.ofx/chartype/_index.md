@@ -1,14 +1,14 @@
 ---
 title: "CharType"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Char string type 类。"
+description: "字符字符串类型类。"
 type: docs
 weight: 1920
 url: /zh/net/aspose.finance.ofx/chartype/
 ---
 ## CharType class
 
-Char string type 类。
+字符字符串类型类。
 
 ```csharp
 public class CharType : AbstractStringType
@@ -26,7 +26,7 @@ public class CharType : AbstractStringType
 | --- | --- |
 | [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | 获取或设置字符串值。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractStringType](../abstractstringtype)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

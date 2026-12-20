@@ -1,20 +1,20 @@
 ---
-title: PrincipalYearToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置截至本年度已支付的本金总额。
+title: "PrincipalYearToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置截至今年已支付的本金总额。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/principalbalancetype/principalyeartodate/
 ---
 ## PrincipalBalanceType.PrincipalYearToDate property
 
-获取或设置截至本年度已支付的本金总额。
+获取或设置截至今年已支付的本金总额。
 
 ```csharp
 public string PrincipalYearToDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PrincipalBalanceType](../../principalbalancetype)
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)

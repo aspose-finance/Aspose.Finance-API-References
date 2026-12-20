@@ -20,9 +20,9 @@ public enum LoanPaymentEnum
 | --- | --- | --- |
 | INTONLY | `0` | 仅需支付利息。 |
 | PRNANDINT | `1` | 本金和利息已包含在设定的付款中。 |
-| PRNPLUSINT | `2` | 本金加累计应付利息。 |
+| PRNPLUSINT | `2` | 本金加应计利息。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

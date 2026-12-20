@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderBuyDebt"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "开放订单买入债券类."
+description: "开放订单买入债务类。"
 type: docs
 weight: 3230
 url: /zh/net/aspose.finance.ofx.investment/openorderbuydebt/
 ---
 ## OpenOrderBuyDebt class
 
-开放订单买入债券类.
+开放订单买入债务类。
 
 ```csharp
 public class OpenOrderBuyDebt : AbstractOpenOrder
@@ -28,7 +28,7 @@ public class OpenOrderBuyDebt : AbstractOpenOrder
 | [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate) { get; set; } | 获取或设置拍卖日期。 |
 | [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | 获取或设置 [`GeneralOpenOrder`](../generalopenorder)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractOpenOrder](../abstractopenorder)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -1,7 +1,7 @@
 ---
-title: StateIncome
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置州收入金额。
+title: "StateIncome"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置州收入金额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stat
 public string StateIncome { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)

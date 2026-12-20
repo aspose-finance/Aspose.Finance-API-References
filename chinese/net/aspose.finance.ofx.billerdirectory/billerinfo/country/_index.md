@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/country/
 ---
 ## BillerInfo.Country property
 
-获取或设置账单人的国家。来自 ISO/DIS-3166 的 3 字母国家代码。
+获取或设置账单人的国家。来自 ISO/DIS-3166 的 3 位字母国家代码。
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillerInfo](../../billerinfo)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)

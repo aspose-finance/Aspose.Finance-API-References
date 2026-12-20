@@ -27,9 +27,9 @@ public class StatementRequest
 | [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 的来源。 |
 | [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending) { get; set; } | 获取或设置是否包含待处理交易标志； |
 | [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage) { get; set; } | 获取或设置是否包含交易图像信息。 |
-| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction) { get; set; } | 获取或设置 [`IncTransaction`](./inctransaction)。 |
+| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction) { get; set; } | 获取或设置[`IncTransaction`](./inctransaction)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

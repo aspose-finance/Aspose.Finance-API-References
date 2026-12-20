@@ -1,14 +1,14 @@
 ---
 title: "InlineContinuation"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类用于内联 XBRL 文档中的 continuation。"
+description: "此类用于内联 XBRL 文档中的延续。"
 type: docs
 weight: 7700
 url: /zh/net/aspose.finance.xbrl.inline/inlinecontinuation/
 ---
 ## InlineContinuation class
 
-此类用于内联 XBRL 文档中的 continuation。
+此类用于内联 XBRL 文档中的延续。
 
 ```csharp
 public class InlineContinuation
@@ -22,7 +22,7 @@ public class InlineContinuation
 | [Id](../../aspose.finance.xbrl.inline/inlinecontinuation/id) { get; set; } | 获取或设置 [`InlineContinuation`](../inlinecontinuation) 的 ID。 |
 | [Value](../../aspose.finance.xbrl.inline/inlinecontinuation/value) { get; set; } | 获取或设置 [`InlineContinuation`](../inlinecontinuation) 的值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
 * assembly [Aspose.Finance](../../)

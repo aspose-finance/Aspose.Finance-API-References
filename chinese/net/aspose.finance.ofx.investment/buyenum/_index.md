@@ -1,14 +1,14 @@
 ---
 title: "BuyEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "购买类型枚举。"
+description: "买入类型枚举。"
 type: docs
 weight: 2690
 url: /zh/net/aspose.finance.ofx.investment/buyenum/
 ---
 ## BuyEnum enumeration
 
-购买类型枚举。
+买入类型枚举。
 
 ```csharp
 public enum BuyEnum
@@ -21,7 +21,7 @@ public enum BuyEnum
 | BUY | `0` | 买入 |
 | BUYTOCOVER | `1` | 买入平仓 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

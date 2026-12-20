@@ -1,7 +1,7 @@
 ---
-title: OpenOrderBuyStock
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 OpenOrderBuyStockaspose.finance.ofx.investment/openorderbuystock 类的新实例。
+title: "OpenOrderBuyStock"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 OpenOrderBuyStockaspose.finance.ofx.investment/openorderbuystock 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/openorderbuystock/openorderbuystock/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderbuystock/openorderbuystock/
 public OpenOrderBuyStock()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderBuyStock](../../openorderbuystock)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderbuystock)

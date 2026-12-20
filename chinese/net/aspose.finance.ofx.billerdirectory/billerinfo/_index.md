@@ -24,19 +24,19 @@ public class BillerInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountEditMask](../../aspose.finance.ofx.billerdirectory/billerinfo/accounteditmask) { get; set; } | 获取或设置描述账户号码格式的备用字符串。 |
-| [AccountFormat](../../aspose.finance.ofx.billerdirectory/billerinfo/accountformat) { get; set; } | 获取或设置描述账户号码格式的正则表达式。 |
+| [AccountEditMask](../../aspose.finance.ofx.billerdirectory/billerinfo/accounteditmask) { get; set; } | 获取或设置描述账号格式的备用字符串。 |
+| [AccountFormat](../../aspose.finance.ofx.billerdirectory/billerinfo/accountformat) { get; set; } | 获取或设置描述账号格式的正则表达式。 |
 | [Address1](../../aspose.finance.ofx.billerdirectory/billerinfo/address1) { get; set; } | 获取或设置账单人的地址第 1 行。 |
 | [Address2](../../aspose.finance.ofx.billerdirectory/billerinfo/address2) { get; set; } | 获取或设置账单人的地址第 2 行。 |
 | [Address3](../../aspose.finance.ofx.billerdirectory/billerinfo/address3) { get; set; } | 获取或设置账单人的地址第 3 行。 |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/billerinfo/billerid) { get; set; } | 获取或设置此账单方在该账单发布者处的 ID。 |
-| [BillerInfoUrl](../../aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl) { get; set; } | 获取或设置账单人希望客户在注册时了解的附加信息的人类可读描述的 URL。 |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/billerinfo/billerid) { get; set; } | 获取或设置此 biller 在此 bill publisher 处的 ID。 |
+| [BillerInfoUrl](../../aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl) { get; set; } | 获取或设置账单人希望客户在注册时了解的附加信息的可读描述 URL。 |
 | [BillPublisher](../../aspose.finance.ofx.billerdirectory/billerinfo/billpublisher) { get; set; } | 获取或设置账单发布者的官方标准名称。 |
 | [City](../../aspose.finance.ofx.billerdirectory/billerinfo/city) { get; set; } | 获取或设置账单人的城市。 |
-| [Country](../../aspose.finance.ofx.billerdirectory/billerinfo/country) { get; set; } | 获取或设置账单人的国家。来自 ISO/DIS-3166 的 3 字母国家代码。 |
-| [HelpMessage](../../aspose.finance.ofx.billerdirectory/billerinfo/helpmessage) { get; set; } | 获取或设置客户端可以显示的可读信息，以帮助客户输入其账户号码。 |
+| [Country](../../aspose.finance.ofx.billerdirectory/billerinfo/country) { get; set; } | 获取或设置账单人的国家。来自 ISO/DIS-3166 的 3 位字母国家代码。 |
+| [HelpMessage](../../aspose.finance.ofx.billerdirectory/billerinfo/helpmessage) { get; set; } | 获取或设置客户端可显示的可读信息，以帮助客户输入其账号。 |
 | [Logo](../../aspose.finance.ofx.billerdirectory/billerinfo/logo) { get; set; } | 获取或设置账单方徽标的 URL。 |
-| [Name](../../aspose.finance.ofx.billerdirectory/billerinfo/name) { get; set; } | 获取或设置账单方名称。 |
+| [Name](../../aspose.finance.ofx.billerdirectory/billerinfo/name) { get; set; } | 获取或设置 biller 的名称。 |
 | [PaymentInstruments](../../aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments) { get; set; } | 获取或设置 [`PaymentInstrument`](../paymentinstrument) 的集合。 |
 | [Phone](../../aspose.finance.ofx.billerdirectory/billerinfo/phone) { get; set; } | 获取或设置账单方的客户信息电话号码（如果存在用于电子账单信息的专用号码，请使用该号码）。 |
 | [PostalCode](../../aspose.finance.ofx.billerdirectory/billerinfo/postalcode) { get; set; } | 获取或设置账单方的邮政编码。 |
@@ -45,7 +45,7 @@ public class BillerInfo
 | [State](../../aspose.finance.ofx.billerdirectory/billerinfo/state) { get; set; } | 获取或设置账单方的州。 |
 | [Validate](../../aspose.finance.ofx.billerdirectory/billerinfo/validate) { get; set; } | 获取或设置用于验证的 URL。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)

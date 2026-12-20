@@ -1,7 +1,7 @@
 ---
-title: StatementEndResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StatementEndResponseaspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse。
+title: "StatementEndResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StatementEndResponseaspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementen
 public StatementEndResponse StatementEndResponse { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementEndResponse](../../statementendresponse)
 * class [StatementEndTransactionResponse](../../statementendtransactionresponse)

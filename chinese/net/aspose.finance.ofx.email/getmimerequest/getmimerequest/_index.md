@@ -1,7 +1,7 @@
 ---
-title: GetMimeRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 GetMimeRequestaspose.finance.ofx.email/getmimerequest 类的新实例。
+title: "GetMimeRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 GetMimeRequestaspose.finance.ofx.email/getmimerequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.email/getmimerequest/getmimerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.email/getmimerequest/getmimerequest/
 public GetMimeRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GetMimeRequest](../../getmimerequest)
 * namespace [Aspose.Finance.Ofx.Email](../../getmimerequest)

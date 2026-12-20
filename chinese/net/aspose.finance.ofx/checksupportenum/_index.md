@@ -1,14 +1,14 @@
 ---
 title: "CheckSupportEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "支票支持 enum。"
+description: "支票支持枚举。"
 type: docs
 weight: 1930
 url: /zh/net/aspose.finance.ofx/checksupportenum/
 ---
 ## CheckSupportEnum enumeration
 
-支票支持 enum。
+支票支持枚举。
 
 ```csharp
 public enum CheckSupportEnum
@@ -22,7 +22,7 @@ public enum CheckSupportEnum
 | BACKONLY | `1` | 图像包含支票的背面。 |
 | FRONTANDBACK | `2` | 图像同时包含支票的正面和背面。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

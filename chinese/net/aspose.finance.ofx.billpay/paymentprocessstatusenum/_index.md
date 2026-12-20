@@ -24,7 +24,7 @@ public enum PaymentProcessStatusEnum
 | NOFUNDSON | `3` | 资金不足，无法付款 |
 | FAILEDON | `4` | 因未指明的原因无法付款 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)

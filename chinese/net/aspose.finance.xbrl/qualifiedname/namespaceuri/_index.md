@@ -1,7 +1,7 @@
 ---
-title: NamespaceUri
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置限定名称的命名空间 URI。
+title: "命名空间URI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置限定名称的命名空间 URI。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/qualifiedname/namespaceuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/qualifiedname/namespaceuri/
 public string NamespaceUri { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [QualifiedName](../../qualifiedname)
 * namespace [Aspose.Finance.Xbrl](../../qualifiedname)

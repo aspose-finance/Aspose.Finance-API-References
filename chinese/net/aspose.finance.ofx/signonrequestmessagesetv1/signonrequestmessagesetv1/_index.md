@@ -1,7 +1,7 @@
 ---
-title: SignonRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SignonRequestMessageSetV1aspose.finance.ofx/signonrequestmessagesetv1 类的新实例。
+title: "SignonRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SignonRequestMessageSetV1aspose.finance.ofx/signonrequestmessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/signonrequestmessagesetv1/signonrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/signonrequestmessagesetv1/signonrequestmessagese
 public SignonRequestMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)

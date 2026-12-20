@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/amount/
 public string Amount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)

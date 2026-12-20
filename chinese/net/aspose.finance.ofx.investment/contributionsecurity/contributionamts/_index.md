@@ -1,7 +1,7 @@
 ---
-title: ContributionAmts
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ContributionAmtaspose.finance.ofx.investment/contributionamt 的集合。
+title: "ContributionAmts"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ContributionAmtaspose.finance.ofx.investment/contributionamt 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/contributionsecurity/contributionamts/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/contributionsecurity/contributionamts
 public List<ContributionAmt> ContributionAmts { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContributionAmt](../../contributionamt)
 * class [ContributionSecurity](../../contributionsecurity)

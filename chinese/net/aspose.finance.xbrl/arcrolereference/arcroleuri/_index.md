@@ -1,7 +1,7 @@
 ---
-title: ArcroleUri
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 arcrole URI。
+title: "ArcroleUri"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 arcrole URI。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
 public Uri ArcroleUri { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ArcroleReference](../../arcrolereference)
 * namespace [Aspose.Finance.Xbrl](../../arcrolereference)

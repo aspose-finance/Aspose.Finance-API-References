@@ -1,7 +1,7 @@
 ---
-title: PresentmentDetailTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentDetailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse 类的新实例。
+title: "PresentmentDetailTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentDetailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailtransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrespo
 public PresentmentDetailTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDetailTransactionResponse](../../presentmentdetailtransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionresponse)

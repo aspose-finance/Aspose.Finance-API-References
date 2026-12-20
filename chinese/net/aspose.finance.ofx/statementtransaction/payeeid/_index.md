@@ -1,7 +1,7 @@
 ---
-title: PayeeId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收款人标识符（如果可用）。
+title: "PayeeId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收款人标识符（如果可用）。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx/statementtransaction/payeeid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/payeeid/
 public string PayeeId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransaction](../../statementtransaction)
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)

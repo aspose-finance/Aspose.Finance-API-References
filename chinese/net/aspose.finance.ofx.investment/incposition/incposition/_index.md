@@ -1,7 +1,7 @@
 ---
-title: IncPosition
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 IncPositionaspose.finance.ofx.investment/incposition 类的新实例。
+title: "IncPosition"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 IncPositionaspose.finance.ofx.investment/incposition 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/incposition/incposition/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/incposition/incposition/
 public IncPosition()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncPosition](../../incposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../incposition)

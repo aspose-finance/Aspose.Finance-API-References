@@ -18,7 +18,7 @@ public class ClosureOption : AbstractInvestmentTransaction
 
 | 名称 | 描述 |
 | --- | --- |
-| [ClosureOption](closureoption)() | 初始化一个新的 [`ClosureOption`](../closureoption) 类实例。 |
+| [ClosureOption](closureoption)() | 初始化 [`ClosureOption`](../closureoption) 类的新实例。 |
 
 ## 属性
 
@@ -31,9 +31,9 @@ public class ClosureOption : AbstractInvestmentTransaction
 | [SecurityId](../../aspose.finance.ofx.investment/closureoption/securityid) { get; set; } | 获取或设置 [`SecurityId`](./securityid)。 |
 | [SharePerContract](../../aspose.finance.ofx.investment/closureoption/sharepercontract) { get; set; } | 获取或设置每份合约的股份数量。 |
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/closureoption/subaccountsecurity) { get; set; } | 获取或设置该证券的子账户类型 |
-| [Units](../../aspose.finance.ofx.investment/closureoption/units) { get; set; } | 获取或设置单位。用于除股票拆分之外的基于证券的操作。股票、共同基金等的股份。债券的面值。期权的合约。 |
+| [Units](../../aspose.finance.ofx.investment/closureoption/units) { get; set; } | 获取或设置单位。用于除股票拆分之外的证券相关操作。股票、共同基金等的股份。债券的面值。期权的合约数量。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

@@ -1,7 +1,7 @@
 ---
-title: BillPaymentStatusCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单付款状态代码。
+title: "BillPaymentStatusCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单付款状态代码。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpaymentstatuscode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpayme
 public BillPaymentStatusCodeEnum BillPaymentStatusCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [BillPaymentStatusCodeEnum](../../billpaymentstatuscodeenum)
 * class [BillPaymentStatusCounts](../../billpaymentstatuscounts)

@@ -1,7 +1,7 @@
 ---
-title: InvestmentBuy
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InvestmentBuyaspose.finance.ofx.investment/investmentbuy 类的新实例。
+title: "InvestmentBuy"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InvestmentBuyaspose.finance.ofx.investment/investmentbuy 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/investmentbuy/investmentbuy/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/investmentbuy/
 public InvestmentBuy()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

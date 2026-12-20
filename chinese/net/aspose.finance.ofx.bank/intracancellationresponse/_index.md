@@ -18,7 +18,7 @@ public class IntraCancellationResponse : AbstractIntraResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [IntraCancellationResponse](intracancellationresponse)() | 初始化一个新的 [`IntraCancellationResponse`](../intracancellationresponse) 类实例。 |
+| [IntraCancellationResponse](intracancellationresponse)() | 初始化 [`IntraCancellationResponse`](../intracancellationresponse) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class IntraCancellationResponse : AbstractIntraResponse
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid) { get; set; } | 获取或设置用户想要取消的转账 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraResponse](../abstractintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

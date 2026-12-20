@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinecontinuation/value/
 ---
 ## InlineContinuation.Value property
 
-获取或设置 [`InlineContinuation`](../../inlinecontinuation) 的值。
+获取或设置[`InlineContinuation`](../../inlinecontinuation)的值。
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineContinuation](../../inlinecontinuation)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)

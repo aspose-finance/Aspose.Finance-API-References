@@ -1,7 +1,7 @@
 ---
-title: TransferInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 TransferInfoaspose.finance.ofx.bank/intramodrequest/transferinfo。
+title: "TransferInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 TransferInfoaspose.finance.ofx.bank/intramodrequest/transferinfo。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/intramodrequest/transferinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intramodrequest/transferinfo/
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
 * class [IntraModRequest](../../intramodrequest)

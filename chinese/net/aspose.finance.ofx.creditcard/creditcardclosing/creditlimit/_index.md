@@ -1,7 +1,7 @@
 ---
-title: CreditLimit
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前信用额度。
+title: "CreditLimit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前信用额度。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/creditlimit/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/creditlimit/
 public string CreditLimit { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

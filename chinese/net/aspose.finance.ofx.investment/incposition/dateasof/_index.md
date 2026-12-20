@@ -1,20 +1,20 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置应下发职位的日期。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置应下发仓位的日期。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/incposition/dateasof/
 ---
 ## IncPosition.DateAsOf property
 
-获取或设置应下发职位的日期。
+获取或设置应下发仓位的日期。
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncPosition](../../incposition)
 * namespace [Aspose.Finance.Ofx.Investment](../../incposition)

@@ -25,7 +25,7 @@ public class OptionInfo : AbstractSecurityInfo
 | 名称 | 描述 |
 | --- | --- |
 | [AssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/assetclass) { get; set; } | 获取或设置资产类别。 |
-| [ExpireDate](../../aspose.finance.ofx.securitieslist/optioninfo/expiredate) { get; set; } | 获取或设置到期日。 |
+| [ExpireDate](../../aspose.finance.ofx.securitieslist/optioninfo/expiredate) { get; set; } | 获取或设置到期日期。 |
 | [FIAssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/fiassetclass) { get; set; } | 获取或设置包含 FI 定义的资产类别的文本字符串。 |
 | [OptionType](../../aspose.finance.ofx.securitieslist/optioninfo/optiontype) { get; set; } | 获取或设置期权类型。 |
 | [SecurityId](../../aspose.finance.ofx.securitieslist/optioninfo/securityid) { get; set; } | 获取或设置 [`SecurityId`](./securityid)。 |
@@ -33,7 +33,7 @@ public class OptionInfo : AbstractSecurityInfo
 | [SharePerContract](../../aspose.finance.ofx.securitieslist/optioninfo/sharepercontract) { get; set; } | 获取或设置每份合约的股份数。 |
 | [StrikePrice](../../aspose.finance.ofx.securitieslist/optioninfo/strikeprice) { get; set; } | 获取或设置行权价。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)

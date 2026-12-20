@@ -1,7 +1,7 @@
 ---
-title: SetLicense
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 为组件授权。
+title: "SetLicense"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "为组件授权。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance/license/setlicense/
@@ -66,7 +66,7 @@ license.setLicense("MyLicense.lic");
 
 可以是完整或简短的文件名，或嵌入资源的名称。使用空字符串切换到评估模式。
 
-### 另请参阅
+### 另请参见
 
 * class [License](../../license)
 * namespace [Aspose.Finance](../../license)
@@ -108,7 +108,7 @@ License license = new License();
 license.setLicense(myStream);
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [License](../../license)
 * namespace [Aspose.Finance](../../license)

@@ -1,7 +1,7 @@
 ---
-title: FICertificateId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置可选的服务器证书 ID。
+title: "FICertificateId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置可选的服务器证书 ID。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/challengerequest/ficertificateid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/challengerequest/ficertificateid/
 public string FICertificateId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChallengeRequest](../../challengerequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)

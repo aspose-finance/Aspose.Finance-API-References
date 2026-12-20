@@ -1,20 +1,20 @@
 ---
-title: SellReason
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置债务证券卖出产生的原因。
+title: "SellReason"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置生成债务证券卖出原因。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/selldebt/sellreason/
 ---
 ## SellDebt.SellReason property
 
-获取或设置债务证券卖出产生的原因。
+获取或设置生成债务证券卖出原因。
 
 ```csharp
 public SellReasonEnum SellReason { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SellReasonEnum](../../sellreasonenum)
 * class [SellDebt](../../selldebt)

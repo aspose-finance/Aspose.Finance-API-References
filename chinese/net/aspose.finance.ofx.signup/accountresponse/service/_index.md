@@ -1,5 +1,5 @@
 ---
-title: "Service"
+title: "服务"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置要添加/更改/删除的服务。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accountresponse/service/
 public ServiceEnum Service { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ServiceEnum](../../serviceenum)
 * class [AccountResponse](../../accountresponse)

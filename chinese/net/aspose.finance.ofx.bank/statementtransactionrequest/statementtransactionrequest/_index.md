@@ -1,7 +1,7 @@
 ---
-title: StatementTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest 类的新实例。
+title: "StatementTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/statementtransactionrequest/statementtransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementtransactionrequest/statementtransa
 public StatementTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransactionRequest](../../statementtransactionrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionrequest)

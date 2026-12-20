@@ -18,7 +18,7 @@ public class IOConfig
 | --- | --- |
 | [IOConfig](ioconfig)() | 默认构造函数。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

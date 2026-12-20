@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/simplelink/href/
 public string Href { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SimpleLink](../../simplelink)
 * namespace [Aspose.Finance.Xbrl](../../simplelink)

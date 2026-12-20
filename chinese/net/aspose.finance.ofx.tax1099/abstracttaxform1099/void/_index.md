@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/abstracttaxform1099/void/
 public bool Void { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxForm1099](../../abstracttaxform1099)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)

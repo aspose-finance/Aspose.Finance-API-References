@@ -1,7 +1,7 @@
 ---
-title: LocalWages
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置本地工资、小费等。
+title: "LocalWages"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置本地工资、小费等。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.taxw2/localinfo/localwages/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/localinfo/localwages/
 public string LocalWages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalInfo](../../localinfo)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)

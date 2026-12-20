@@ -1,7 +1,7 @@
 ---
-title: PaymentRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PaymentRequestaspose.finance.ofx.billpay/paymentrequest 类的新实例。
+title: "PaymentRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PaymentRequestaspose.finance.ofx.billpay/paymentrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/paymentrequest/paymentrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentrequest/paymentrequest/
 public PaymentRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentRequest](../../paymentrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentrequest)

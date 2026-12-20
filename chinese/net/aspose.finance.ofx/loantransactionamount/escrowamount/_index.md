@@ -1,7 +1,7 @@
 ---
-title: EscrowAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置抵押贷款的 Common.EscrowAmount。
+title: "EscrowAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置抵押贷款的 Common.EscrowAmount。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loantransactionamount/escrowamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loantransactionamount/escrowamount/
 public EscrowAmount EscrowAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowAmount](../../escrowamount)
 * class [LoanTransactionAmount](../../loantransactionamount)

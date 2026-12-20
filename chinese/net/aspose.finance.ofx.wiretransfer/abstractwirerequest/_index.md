@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/abstractwirerequest/
 public abstract class AbstractWireRequest
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)

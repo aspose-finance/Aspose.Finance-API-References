@@ -28,10 +28,10 @@ public class StockInfo : AbstractSecurityInfo
 | [FIAssetClass](../../aspose.finance.ofx.securitieslist/stockinfo/fiassetclass) { get; set; } | 获取或设置包含 FI 定义的资产类别的文本字符串。 |
 | [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | 获取或设置 [`GeneralSecurityInfo`](../generalsecurityinfo)。 |
 | [StockType](../../aspose.finance.ofx.securitieslist/stockinfo/stocktype) { get; set; } | 获取或设置股票类型 |
-| [Yield](../../aspose.finance.ofx.securitieslist/stockinfo/yield) { get; set; } | 获取或设置当前收益率，该收益率以股息形式表示为当前股价的比例。 |
+| [Yield](../../aspose.finance.ofx.securitieslist/stockinfo/yield) { get; set; } | 获取或设置当前收益率，收益率以股息占当前股价的比例表示。 |
 | [YieldAsOfDate](../../aspose.finance.ofx.securitieslist/stockinfo/yieldasofdate) { get; set; } | 获取或设置收益率值的截至日期。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)

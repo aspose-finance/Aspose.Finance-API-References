@@ -1,7 +1,7 @@
 ---
-title: ServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户想要取消的转账 ID。
+title: "ServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户想要取消的转账 ID。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/intracancellationrequest/serverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intracancellationrequest/serverid/
 public string ServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraCancellationRequest](../../intracancellationrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)

@@ -1,5 +1,5 @@
 ---
-title: "Min"
+title: "最小"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置密码的最小字符数。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/signoninfo/min/
 public string Min { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonInfo](../../signoninfo)
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)

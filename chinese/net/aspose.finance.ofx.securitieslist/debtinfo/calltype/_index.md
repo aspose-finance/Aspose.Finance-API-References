@@ -1,7 +1,7 @@
 ---
-title: CallType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下次赎回的类型。
+title: "CallType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下次赎回的类型。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/calltype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/calltype/
 public CallTypeEnum CallType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CallTypeEnum](../../calltypeenum)
 * class [DebtInfo](../../debtinfo)

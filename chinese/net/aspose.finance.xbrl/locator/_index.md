@@ -1,14 +1,14 @@
 ---
 title: "Locator"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "具有 Locator 类型的 Xlink 基础抽象类。"
+description: "Xlink 的具有 Locator 类型的基础抽象类。"
 type: docs
 weight: 7900
 url: /zh/net/aspose.finance.xbrl/locator/
 ---
 ## Locator class
 
-具有 Locator 类型的 Xlink 基础抽象类。
+Xlink 的具有 Locator 类型的基础抽象类。
 
 ```csharp
 public abstract class Locator : Xlink
@@ -30,7 +30,7 @@ public abstract class Locator : Xlink
 | [Title](../../aspose.finance.xbrl/locator/title) { get; set; } | 获取或设置定位器的标题。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Xlink](../xlink)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

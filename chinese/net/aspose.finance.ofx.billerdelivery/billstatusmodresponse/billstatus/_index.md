@@ -1,20 +1,20 @@
 ---
-title: BillStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillStatusaspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus。
+title: "BillStatus"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillStatusaspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus/
 ---
 ## BillStatusModResponse.BillStatus property
 
-获取或设置 `BillStatus`。
+获取或设置 `BillStatus`.
 
 ```csharp
 public BillStatus BillStatus { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillStatus](../../billstatus)
 * class [BillStatusModResponse](../../billstatusmodresponse)

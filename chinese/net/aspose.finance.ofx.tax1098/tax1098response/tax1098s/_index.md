@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098response/tax1098s/
 public List<AbstractTax1098> TAX1098s { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTax1098](../../abstracttax1098)
 * class [Tax1098Response](../../tax1098response)

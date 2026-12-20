@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/arc/title/
 public string Title { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Arc](../../arc)
 * namespace [Aspose.Finance.Xbrl](../../arc)

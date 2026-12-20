@@ -1,14 +1,14 @@
 ---
 title: "GetMimeRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "MIME get 请求类。"
+description: "MIME 获取请求类。"
 type: docs
 weight: 2120
 url: /zh/net/aspose.finance.ofx.email/getmimerequest/
 ---
 ## GetMimeRequest class
 
-MIME get 请求类。
+MIME 获取请求类。
 
 ```csharp
 public class GetMimeRequest
@@ -26,7 +26,7 @@ public class GetMimeRequest
 | --- | --- |
 | [Url](../../aspose.finance.ofx.email/getmimerequest/url) { get; set; } | 获取或设置 URL。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: StopCheckNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 StopCheckNumberaspose.finance.ofx.bank/stopchecknumber 类的新实例。
+title: "StopCheckNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 StopCheckNumberaspose.finance.ofx.bank/stopchecknumber 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/stopchecknumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/stopchecknumber/
 public StopCheckNumber()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckNumber](../../stopchecknumber)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)

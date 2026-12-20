@@ -1,7 +1,7 @@
 ---
-title: AutoPay
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否为此账户设置了自动付款。
+title: "AutoPay"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否为此账户设置了自动付款。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/autopay/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/autopay/
 public bool AutoPay { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

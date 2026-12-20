@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/accountinfo/phone/
 public string Phone { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfo](../../accountinfo)
 * namespace [Aspose.Finance.Ofx](../../accountinfo)

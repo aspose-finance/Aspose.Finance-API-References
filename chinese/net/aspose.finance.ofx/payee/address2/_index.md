@@ -1,20 +1,20 @@
 ---
-title: "地址2"
+title: "Address2"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置收款人地址第 2 行。"
+description: "获取或设置收款人地址第2行。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/payee/address2/
 ---
 ## Payee.Address2 property
 
-获取或设置收款人的地址第2行。
+获取或设置收款人的地址第 2 行。
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../payee)
 * namespace [Aspose.Finance.Ofx](../../payee)

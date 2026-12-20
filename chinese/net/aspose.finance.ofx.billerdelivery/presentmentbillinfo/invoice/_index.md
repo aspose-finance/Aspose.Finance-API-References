@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/invoice/
 public Invoice Invoice { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Invoice](../../../aspose.finance.ofx/invoice)
 * class [PresentmentBillInfo](../../presentmentbillinfo)

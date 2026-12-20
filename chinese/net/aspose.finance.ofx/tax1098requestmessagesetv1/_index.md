@@ -1,14 +1,14 @@
 ---
 title: "Tax1098RequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "税务 1098 请求消息集 版本 1 类。"
+description: "税务 1098 请求消息集版本 1 类。"
 type: docs
 weight: 5870
 url: /zh/net/aspose.finance.ofx/tax1098requestmessagesetv1/
 ---
 ## Tax1098RequestMessageSetV1 class
 
-税务 1098 请求消息集 版本 1 类。
+税务 1098 请求消息集版本 1 类。
 
 ```csharp
 public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
@@ -26,7 +26,7 @@ public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
 | --- | --- |
 | [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests) { get; set; } | 获取或设置 [`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

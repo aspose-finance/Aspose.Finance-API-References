@@ -36,13 +36,13 @@ public class Tax1099MISC_V100 : AbstractTaxForm1099
 | [NonemployeeCompensation](../../aspose.finance.ofx.tax1099/tax1099misc_v100/nonemployeecompensation) { get; set; } | 获取或设置非雇员补偿。 |
 | [OtherIncome](../../aspose.finance.ofx.tax1099/tax1099misc_v100/otherincome) { get; set; } | 获取或设置其他收入。 |
 | [Payer5KSales](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payer5ksales) { get; set; } | 获取或设置付款人向 a(recipient) 直接销售价值 $5,000 或以上的消费品用于转售。 |
-| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payeraddress) { get; set; } | 获取或设置 [`PayerAddress`](./payeraddress)。 |
+| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payeraddress) { get; set; } | 获取或设置[`PayerAddress`](./payeraddress)。 |
 | [PayerId](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payerid) { get; set; } | 获取或设置付款人的联邦识别号码。 |
 | [PayerState](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payerstate) { get; set; } | 获取或设置付款人的州代码。 |
 | [PayerStateId](../../aspose.finance.ofx.tax1099/tax1099misc_v100/payerstateid) { get; set; } | 获取或设置付款人的州身份证号码。 |
 | [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099misc_v100/recipientaccount) { get; set; } | 获取或设置收款人的账户号码。 |
-| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099misc_v100/recipientaddress) { get; set; } | 获取或设置 [`RecipientAddress`](./recipientaddress)。 |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099misc_v100/recipientid) { get; set; } | 获取或设置收款人的识别号码。 |
+| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099misc_v100/recipientaddress) { get; set; } | 获取或设置[`RecipientAddress`](./recipientaddress)。 |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099misc_v100/recipientid) { get; set; } | 获取或设置收款人的身份证号码。 |
 | [Rents](../../aspose.finance.ofx.tax1099/tax1099misc_v100/rents) { get; set; } | 获取或设置租金。 |
 | [Royalties](../../aspose.finance.ofx.tax1099/tax1099misc_v100/royalties) { get; set; } | 获取或设置版税。 |
 | [Section409ADeferrals](../../aspose.finance.ofx.tax1099/tax1099misc_v100/section409adeferrals) { get; set; } | 获取或设置第 409A 条的递延。 |
@@ -55,7 +55,7 @@ public class Tax1099MISC_V100 : AbstractTaxForm1099
 | [TINNotification](../../aspose.finance.ofx.tax1099/tax1099misc_v100/tinnotification) { get; set; } | 获取或设置第二个 TIN 通知。 |
 | [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | 获取或设置表单是否作废。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxForm1099](../abstracttaxform1099)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)

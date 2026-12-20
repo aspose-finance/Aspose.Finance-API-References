@@ -1,20 +1,20 @@
 ---
-title: BillerName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单方名称。
+title: "BillerName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 biller 的名称。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/presentmentaccount/billername/
 ---
 ## PresentmentAccount.BillerName property
 
-获取或设置账单方名称。
+获取或设置 biller 的名称。
 
 ```csharp
 public string BillerName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentAccount](../../presentmentaccount)
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)

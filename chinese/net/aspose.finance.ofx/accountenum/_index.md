@@ -1,14 +1,14 @@
 ---
 title: "AccountEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账户类型 enum。"
+description: "账户类型枚举。"
 type: docs
 weight: 160
 url: /zh/net/aspose.finance.ofx/accountenum/
 ---
 ## AccountEnum enumeration
 
-账户类型 enum。
+账户类型枚举。
 
 ```csharp
 public enum AccountEnum
@@ -24,7 +24,7 @@ public enum AccountEnum
 | CREDITLINE | `3` | 信用额度类型 |
 | CD | `4` | 存款证类型 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: InterRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InterRequestaspose.finance.ofx.intertransfer/interrequest 类的新实例。
+title: "InterRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InterRequestaspose.finance.ofx.intertransfer/interrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/interrequest/interrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/interrequest/interrequest/
 public InterRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterRequest](../../interrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../interrequest)

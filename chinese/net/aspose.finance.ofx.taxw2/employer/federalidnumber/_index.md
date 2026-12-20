@@ -1,7 +1,7 @@
 ---
-title: FederalIdNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置雇主联邦 ID 号码。
+title: "FederalIdNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置雇主联邦 ID 号码。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.taxw2/employer/federalidnumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/employer/federalidnumber/
 public string FederalIdNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Employer](../../employer)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employer)

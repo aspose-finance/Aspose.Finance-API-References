@@ -1,7 +1,7 @@
 ---
-title: ReinvestDividend
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否再投资股息。
+title: "ReinvestDividend"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否再投资股息。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/reinvestdividend/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positionmutualfund/reinvestdividend/
 public bool ReinvestDividend { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PositionMutualFund](../../positionmutualfund)
 * namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)

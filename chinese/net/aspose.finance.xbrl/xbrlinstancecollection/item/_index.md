@@ -1,14 +1,14 @@
 ---
-title: Item
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 在集合中获取和设置指定索引处的 XbrlInstanceaspose.finance.xbrl/xbrlinstance 项目。
+title: "Item"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取并设置 XbrlInstanceaspose.finance.xbrl/xbrlinstance 项目在集合中指定的索引处。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/xbrlinstancecollection/item/
 ---
 ## XbrlInstanceCollection indexer
 
-在集合中获取和设置指定索引处的 [`XbrlInstance`](../../xbrlinstance) 项目。
+获取并设置 [`XbrlInstance`](../../xbrlinstance) 项目在集合中指定的索引处。
 
 ```csharp
 public XbrlInstance this[int index] { get; set; }
@@ -22,7 +22,7 @@ public XbrlInstance this[int index] { get; set; }
 
 指定索引处的元素。
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstance](../../xbrlinstance)
 * class [XbrlInstanceCollection](../../xbrlinstancecollection)

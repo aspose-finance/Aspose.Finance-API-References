@@ -1,7 +1,7 @@
 ---
-title: 开始日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置本日历年的开始日期。
+title: "StartDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置本日历年的开始日期。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/yeartodate/startdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/yeartodate/startdate/
 public string StartDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [YearToDate](../../yeartodate)
 * namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)

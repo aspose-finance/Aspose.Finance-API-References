@@ -1,7 +1,7 @@
 ---
-title: CanUseRange
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否可以停止一系列检查。
+title: "CanUseRange"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否可以停止一系列检查。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/canuserange/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/stopcheckprofile/canuserange/
 public bool CanUseRange { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckProfile](../../stopcheckprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)

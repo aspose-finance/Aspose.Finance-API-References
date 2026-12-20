@@ -32,7 +32,7 @@ public class WireSyncRequest : AbstractSyncRequest
 | [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 获取或设置是否仅请求当前令牌而不包括历史记录。 |
 | [WireTransactionRequests](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests) { get; set; } | 获取或设置 [`WireTransactionRequest`](../wiretransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)

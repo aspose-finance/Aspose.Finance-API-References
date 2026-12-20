@@ -1,7 +1,7 @@
 ---
-title: PresentmentDetails
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail 的集合。
+title: "PresentmentDetails"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/present
 public List<PresentmentDetail> PresentmentDetails { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDetail](../../presentmentdetail)
 * class [PresentmentDetailResponse](../../presentmentdetailresponse)

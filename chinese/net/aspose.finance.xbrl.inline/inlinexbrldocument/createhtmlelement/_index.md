@@ -1,7 +1,7 @@
 ---
-title: CreateHtmlElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 创建一个 Html 元素。
+title: "CreateHtmlElement"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "创建一个 Html 元素。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement/
@@ -21,9 +21,9 @@ public HTMLElement CreateHtmlElement(string name, string prefix = null)
 
 ### 返回值
 
-创建的 Html 元素。
+已创建的 Html 元素。
 
-### 另请参阅
+### 另请参见
 
 * class [HTMLElement](../../../aspose.finance.xbrl.dom.html/htmlelement)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

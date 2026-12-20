@@ -1,7 +1,7 @@
 ---
-title: UserCredential2
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器要求的附加用户凭证。
+title: "UserCredential2"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器要求的附加用户凭证。"
 type: docs
 weight: 170
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/usercredential2/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/usercredential2/
 public string UserCredential2 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

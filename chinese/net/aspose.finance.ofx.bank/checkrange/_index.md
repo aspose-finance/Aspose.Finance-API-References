@@ -18,16 +18,16 @@ public class CheckRange : AbstractCheckInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [CheckRange](checkrange)() | 初始化 [`CheckRange`](../checkrange) 类的新实例。 |
+| [CheckRange](checkrange)() | 初始化一个新的 [`CheckRange`](../checkrange) 类的实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | 获取或设置要取消的结束支票号码；如果只需停止一张支票，则省略此项， |
+| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | 获取或设置要取消的结束支票号码；如果只取消一张支票，则省略此项， |
 | [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | 获取或设置要取消的起始支票号码。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractCheckInfo](../abstractcheckinfo)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

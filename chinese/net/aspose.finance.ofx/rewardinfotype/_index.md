@@ -26,9 +26,9 @@ public class RewardInfoType
 | --- | --- |
 | [Name](../../aspose.finance.ofx/rewardinfotype/name) { get; set; } | 获取或设置奖励计划的名称。 |
 | [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance) { get; set; } | 获取或设置下载时的当前奖励余额。 |
-| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | 获取或设置截至下载时的年度累计奖励金额。 |
+| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | 获取或设置截至下载时的年度累计已赚取奖励金额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

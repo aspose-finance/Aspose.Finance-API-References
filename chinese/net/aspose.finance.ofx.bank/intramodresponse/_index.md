@@ -18,17 +18,17 @@ public class IntraModResponse : AbstractIntraResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [IntraModResponse](intramodresponse)() | 初始化一个新的 [`IntraModResponse`](../intramodresponse) 类实例。 |
+| [IntraModResponse](intramodresponse)() | 初始化 [`IntraModResponse`](../intramodresponse) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid) { get; set; } | 获取或设置服务器分配给正在修改的转账的 ID。 |
+| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid) { get; set; } | 获取或设置服务器分配给被修改传输的 ID。 |
 | [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo) { get; set; } | 获取或设置 [`TransferInfo`](./transferinfo)。 |
 | [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus) { get; set; } | 获取或设置 [`TransferProcessingStatus`](./transferprocessingstatus)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractIntraResponse](../abstractintraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

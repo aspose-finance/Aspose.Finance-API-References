@@ -18,7 +18,7 @@ public class StopCheckNumber
 
 | 名称 | 描述 |
 | --- | --- |
-| [StopCheckNumber](stopchecknumber)() | 初始化 [`StopCheckNumber`](../stopchecknumber) 类的新实例。 |
+| [StopCheckNumber](stopchecknumber)() | 初始化一个新的 [`StopCheckNumber`](../stopchecknumber) 类的实例。 |
 
 ## 属性
 
@@ -27,13 +27,13 @@ public class StopCheckNumber
 | [CheckError](../../aspose.finance.ofx.bank/stopchecknumber/checkerror) { get; set; } | 获取或设置进一步的文本说明。 |
 | [CheckNumber](../../aspose.finance.ofx.bank/stopchecknumber/checknumber) { get; set; } | 获取或设置支票号码。 |
 | [CheckStatus](../../aspose.finance.ofx.bank/stopchecknumber/checkstatus) { get; set; } | 获取或设置单个停止支票请求的状态码。 |
-| [Currency](../../aspose.finance.ofx.bank/stopchecknumber/currency) { get; set; } | 获取或设置[`Currency`](./currency)。 |
+| [Currency](../../aspose.finance.ofx.bank/stopchecknumber/currency) { get; set; } | 获取或设置 [`Currency`](./currency)。 |
 | [Name](../../aspose.finance.ofx.bank/stopchecknumber/name) { get; set; } | 获取或设置收款人名称或描述 |
-| [OriginCurrency](../../aspose.finance.ofx.bank/stopchecknumber/origincurrency) { get; set; } | 获取或设置原始[`Currency`](./currency)。 |
+| [OriginCurrency](../../aspose.finance.ofx.bank/stopchecknumber/origincurrency) { get; set; } | 获取或设置来源[`Currency`](./currency)。 |
 | [TransactionAmount](../../aspose.finance.ofx.bank/stopchecknumber/transactionamount) { get; set; } | 获取或设置交易金额。 |
-| [UserDate](../../aspose.finance.ofx.bank/stopchecknumber/userdate) { get; set; } | 获取或设置支票上的日期。 |
+| [UserDate](../../aspose.finance.ofx.bank/stopchecknumber/userdate) { get; set; } | 获取或设置支票日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

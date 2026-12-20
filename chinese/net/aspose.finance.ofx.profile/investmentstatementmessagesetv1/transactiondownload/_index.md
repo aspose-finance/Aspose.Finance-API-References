@@ -1,7 +1,7 @@
 ---
-title: TransactionDownload
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 FI 服务器是否下载投资报表交易。
+title: "TransactionDownload"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FI 服务器是否下载投资报表交易。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/transactiondownload/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/transact
 public bool TransactionDownload { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)

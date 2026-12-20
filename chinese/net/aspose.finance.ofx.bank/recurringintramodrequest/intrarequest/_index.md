@@ -1,7 +1,7 @@
 ---
-title: IntraRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 IntraRequestaspose.finance.ofx.bank/recurringintramodrequest/intrarequest.
+title: "IntraRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 IntraRequestaspose.finance.ofx.bank/recurringintramodrequest/intrarequest."
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/recurringintramodrequest/intrarequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/recurringintramodrequest/intrarequest/
 public IntraRequest IntraRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraRequest](../../intrarequest)
 * class [RecurringIntraModRequest](../../recurringintramodrequest)

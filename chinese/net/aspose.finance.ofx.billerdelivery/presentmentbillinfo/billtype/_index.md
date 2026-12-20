@@ -1,7 +1,7 @@
 ---
-title: BillType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单类型。
+title: "账单类型"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单类型。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype/
 public BillTypeEnum BillType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [BillTypeEnum](../../billtypeenum)
 * class [PresentmentBillInfo](../../presentmentbillinfo)

@@ -30,7 +30,7 @@ public class LoanPaymentAmount
 | [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount) { get; set; } | 获取或设置下一个贷款付款金额。 |
 | [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate) { get; set; } | 获取或设置下一个付款到期日 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

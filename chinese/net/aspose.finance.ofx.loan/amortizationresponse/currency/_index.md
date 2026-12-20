@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/amortizationresponse/currency/
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
 * class [AmortizationResponse](../../amortizationresponse)

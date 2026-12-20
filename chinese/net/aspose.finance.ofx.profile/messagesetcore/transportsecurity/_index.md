@@ -1,7 +1,7 @@
 ---
-title: TransportSecurity
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置是否必须使用传输层安全。
+title: "TransportSecurity"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置是否必须使用传输层安全。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.profile/messagesetcore/transportsecurity/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/messagesetcore/transportsecurity/
 public bool TransportSecurity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MessageSetCore](../../messagesetcore)
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)

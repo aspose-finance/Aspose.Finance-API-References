@@ -18,7 +18,7 @@ public class BankMailTransactionRequest : AbstractTransactionRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankMailTransactionRequest](bankmailtransactionrequest)() | 初始化 [`BankMailTransactionRequest`](../bankmailtransactionrequest) 类的新实例。 |
+| [BankMailTransactionRequest](bankmailtransactionrequest)() | 初始化一个新的 [`BankMailTransactionRequest`](../bankmailtransactionrequest) 类的实例。 |
 
 ## 属性
 
@@ -30,7 +30,7 @@ public class BankMailTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

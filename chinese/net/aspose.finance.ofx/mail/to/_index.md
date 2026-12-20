@@ -1,5 +1,5 @@
 ---
-title: "To"
+title: "至"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置消息应发送给谁。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/mail/to/
 public string To { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Mail](../../mail)
 * namespace [Aspose.Finance.Ofx](../../mail)

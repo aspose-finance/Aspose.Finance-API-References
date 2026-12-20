@@ -1,7 +1,7 @@
 ---
-title: ArcroleReferences
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 linkbase 中 ArcroleReferenceaspose.finance.xbrl/arcrolereference 对象的集合。
+title: "ArcroleReferences"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 linkbase 中 ArcroleReferenceaspose.finance.xbrl/arcrolereference 对象的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/linkbaseref/arcrolereferences/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/linkbaseref/arcrolereferences/
 public List<ArcroleReference> ArcroleReferences { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ArcroleReference](../../arcrolereference)
 * class [LinkbaseRef](../../linkbaseref)

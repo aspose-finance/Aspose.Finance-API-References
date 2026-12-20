@@ -1,7 +1,7 @@
 ---
-title: PeriodToDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PeriodToDateaspose.finance.ofx.investment/periodtodate 类的新实例。
+title: "PeriodToDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PeriodToDateaspose.finance.ofx.investment/periodtodate 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/periodtodate/periodtodate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/periodtodate/periodtodate/
 public PeriodToDate()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PeriodToDate](../../periodtodate)
 * namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)

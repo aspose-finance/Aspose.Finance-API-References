@@ -1,7 +1,7 @@
 ---
-title: OtherNonvest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置使用 Other non-vesting Employer contributions 购买的所有证券的当前价值。
+title: "OtherNonvest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 使用 Other 非归属雇主供款购买的所有证券的当前价值。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/othernonvest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401kbalance/othernonvest/
 public string OtherNonvest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Investment401kBalance](../../investment401kbalance)
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)

@@ -1,7 +1,7 @@
 ---
-title: 本地名称
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此节点限定名称的本地部分。
+title: "本地名称"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此节点限定名称的本地部分。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl.dom/node/localname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/localname/
 public virtual string LocalName { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

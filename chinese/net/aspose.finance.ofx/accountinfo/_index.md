@@ -25,12 +25,12 @@ public class AccountInfo
 | 名称 | 描述 |
 | --- | --- |
 | [AccountInfos](../../aspose.finance.ofx/accountinfo/accountinfos) { get; set; } | 获取或设置 [`BankAccountInfo`](../bankaccountinfo) 或 [`LoanAccountInfo`](../loanaccountinfo) 或 [`CreditCardAccountInfo`](../creditcardaccountinfo) 或 [`BillPaymentAccountInfo`](../billpaymentaccountinfo) 或 [`InvestmentAccountInfo`](../investmentaccountinfo) 或 [`PresentmentAccountInfo`](../presentmentaccountinfo) 的集合。 |
-| [Description](../../aspose.finance.ofx/accountinfo/description) { get; set; } | 获取或设置账户的描述。 |
+| [Description](../../aspose.finance.ofx/accountinfo/description) { get; set; } | 获取或设置账户的描述 |
 | [HolderInfo](../../aspose.finance.ofx/accountinfo/holderinfo) { get; set; } | 获取或设置 [`HolderInfoType`](../holderinfotype)。 |
-| [Name](../../aspose.finance.ofx/accountinfo/name) { get; set; } | 获取或设置账户的名称/用户自定义昵称。 |
+| [Name](../../aspose.finance.ofx/accountinfo/name) { get; set; } | 获取或设置账户的名称/用户定义的昵称。 |
 | [Phone](../../aspose.finance.ofx/accountinfo/phone) { get; set; } | 获取或设置账户的电话号码。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

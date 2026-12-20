@@ -1,7 +1,7 @@
 ---
-title: 单价
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置证券的当前价格。
+title: "UnitPrice"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置证券的当前价格。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/unitprice/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/unitprice/
 public string UnitPrice { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralSecurityInfo](../../generalsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)

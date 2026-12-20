@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 使用 Duration 类型初始化 ContextPeriodaspose.finance.xbrl/contextperiod 类的新实例。
+title: "ContextPeriod"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ContextPeriodaspose.finance.xbrl/contextperiod 类的新实例，使用 Duration 类型。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/contextperiod/contextperiod/
 ---
 ## ContextPeriod(DateTime, DateTime) {#constructor_2}
 
-使用 Duration 类型初始化 [`ContextPeriod`](../../contextperiod) 类的新实例。
+初始化 [`ContextPeriod`](../../contextperiod) 类的新实例，使用 Duration 类型。
 
 ```csharp
 public ContextPeriod(DateTime startDate, DateTime endDate)
@@ -19,7 +19,7 @@ public ContextPeriod(DateTime startDate, DateTime endDate)
 | startDate | DateTime | 开始日期。 |
 | endDate | DateTime | 结束日期。 |
 
-### 另请参阅
+### 另请参见
 
 * class [ContextPeriod](../../contextperiod)
 * namespace [Aspose.Finance.Xbrl](../../contextperiod)
@@ -39,7 +39,7 @@ public ContextPeriod(DateTime instantDate)
 | --- | --- | --- |
 | instantDate | DateTime | 即时日期。 |
 
-### 另请参阅
+### 另请参见
 
 * class [ContextPeriod](../../contextperiod)
 * namespace [Aspose.Finance.Xbrl](../../contextperiod)
@@ -49,7 +49,7 @@ public ContextPeriod(DateTime instantDate)
 
 ## ContextPeriod(ContextPeriodType) {#constructor}
 
-初始化一个新的 [`ContextPeriod`](../../contextperiod) 类的实例。
+初始化 [`ContextPeriod`](../../contextperiod) 类的新实例。
 
 ```csharp
 public ContextPeriod(ContextPeriodType peroidType)
@@ -59,7 +59,7 @@ public ContextPeriod(ContextPeriodType peroidType)
 | --- | --- | --- |
 | peroidType | ContextPeriodType | 期间类型。 |
 
-### 另请参阅
+### 另请参见
 
 * enum [ContextPeriodType](../../contextperiodtype)
 * class [ContextPeriod](../../contextperiod)

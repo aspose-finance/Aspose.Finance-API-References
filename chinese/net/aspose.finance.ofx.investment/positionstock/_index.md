@@ -1,14 +1,14 @@
 ---
 title: "PositionStock"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投资持仓股票类."
+description: "投资持仓股票类。"
 type: docs
 weight: 3420
 url: /zh/net/aspose.finance.ofx.investment/positionstock/
 ---
 ## PositionStock class
 
-投资持仓股票类.
+投资持仓股票类。
 
 ```csharp
 public class PositionStock : AbstractPositionBase
@@ -27,9 +27,9 @@ public class PositionStock : AbstractPositionBase
 | [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | 获取或设置 [`InvestmentPosition`](../abstractpositionbase/investmentposition)。 |
 | [ReinvestDividend](../../aspose.finance.ofx.investment/positionstock/reinvestdividend) { get; set; } | 获取或设置是否再投资股息。 |
 | [UnitsStreet](../../aspose.finance.ofx.investment/positionstock/unitsstreet) { get; set; } | 获取或设置 FI 的街道名称中的单位。 |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser) { get; set; } | 获取或直接设置用户名称中的单位。 |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser) { get; set; } | 获取或设置直接在用户名称中的单位。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPositionBase](../abstractpositionbase)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

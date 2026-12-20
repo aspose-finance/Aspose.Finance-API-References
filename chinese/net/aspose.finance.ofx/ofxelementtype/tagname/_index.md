@@ -1,7 +1,7 @@
 ---
-title: 标签名称
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置自定义元素名称。
+title: "TagName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置自定义元素名称。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/ofxelementtype/tagname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxelementtype/tagname/
 public string TagName { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OfxElementType](../../ofxelementtype)
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)

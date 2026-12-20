@@ -1,5 +1,5 @@
 ---
-title: "Memo"
+title: "备注"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置备注。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/memo/
 public string Memo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralSecurityInfo](../../generalsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)

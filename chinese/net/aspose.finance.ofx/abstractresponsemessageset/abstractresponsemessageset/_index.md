@@ -1,7 +1,7 @@
 ---
-title: AbstractResponseMessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 默认构造函数。
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "默认构造函数。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/abstractresponsemessageset/abstractresponsemessageset/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractresponsemessageset/abstractresponsemessa
 public AbstractResponseMessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../abstractresponsemessageset)

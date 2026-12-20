@@ -1,20 +1,20 @@
 ---
-title: StateTaxWithheldAggregates
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate 的集合.
+title: "StateTaxWithheldAggregates"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate 的集合。"
 type: docs
 weight: 200
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/statetaxwithheldaggregates/
 ---
 ## Tax1099R_V100.StateTaxWithheldAggregates property
 
-获取或设置 [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) 的集合.
+获取或设置 [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) 的集合。
 
 ```csharp
 public List<StateTaxWithheldAggregate> StateTaxWithheldAggregates { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
 * class [Tax1099R_V100](../../tax1099r_v100)

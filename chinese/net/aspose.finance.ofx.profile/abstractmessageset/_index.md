@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/abstractmessageset/
 public abstract class AbstractMessageSet
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

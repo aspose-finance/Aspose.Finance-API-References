@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/markup/
 public string Markup { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

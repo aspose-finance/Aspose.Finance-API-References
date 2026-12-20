@@ -1,7 +1,7 @@
 ---
-title: BillTableStructureRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillTableStructureRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest。
+title: "BillTableStructureRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillTableStructureRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequ
 public BillTableStructureRequest BillTableStructureRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillTableStructureRequest](../../billtablestructurerequest)
 * class [BillTableStructureTransactionRequest](../../billtablestructuretransactionrequest)

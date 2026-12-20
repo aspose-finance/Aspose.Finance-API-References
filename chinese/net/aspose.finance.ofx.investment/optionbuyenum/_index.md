@@ -1,14 +1,14 @@
 ---
 title: "OptionBuyEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "期权购买类型枚举。"
+description: "期权买入类型枚举。"
 type: docs
 weight: 3350
 url: /zh/net/aspose.finance.ofx.investment/optionbuyenum/
 ---
 ## OptionBuyEnum enumeration
 
-期权购买类型枚举。
+期权买入类型枚举。
 
 ```csharp
 public enum OptionBuyEnum
@@ -21,7 +21,7 @@ public enum OptionBuyEnum
 | BUYTOOPEN | `0` | 买入开仓 |
 | BUYTOCLOSE | `1` | 买入平仓 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

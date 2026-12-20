@@ -1,14 +1,14 @@
 ---
-title: GetConceptByUriAndName
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 URI 和名称的概念。
+title: "GetConceptByUriAndName"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 uri 和名称的概念。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname/
 ---
 ## XbrlInstance.GetConceptByUriAndName method
 
-获取具有指定 URI 和名称的概念。
+获取具有指定 uri 和名称的概念。
 
 ```csharp
 public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
@@ -23,7 +23,7 @@ public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
 
 该概念。
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../concept)
 * class [XbrlInstance](../../xbrlinstance)

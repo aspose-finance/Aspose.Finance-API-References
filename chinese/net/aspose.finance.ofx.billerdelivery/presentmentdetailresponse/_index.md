@@ -26,7 +26,7 @@ public class PresentmentDetailResponse
 | --- | --- |
 | [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | 获取或设置 [`PresentmentDetail`](../presentmentdetail) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

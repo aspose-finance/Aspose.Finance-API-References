@@ -1,20 +1,20 @@
 ---
-title: PrimaryHolder
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AccountHolderTypeaspose.finance.ofx/accountholdertype 的主要属性。
+title: "PrimaryHolder"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AccountHolderTypeaspose.finance.ofx/accountholdertype 的主要持有人。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/holderinfotype/primaryholder/
 ---
 ## HolderInfoType.PrimaryHolder property
 
-获取或设置 [`AccountHolderType`](../../accountholdertype) 的主要属性。
+获取或设置 [`AccountHolderType`](../../accountholdertype) 的主要持有人。
 
 ```csharp
 public AccountHolderType PrimaryHolder { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountHolderType](../../accountholdertype)
 * class [HolderInfoType](../../holderinfotype)

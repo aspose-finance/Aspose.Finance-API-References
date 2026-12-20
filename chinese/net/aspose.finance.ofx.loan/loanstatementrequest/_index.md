@@ -18,17 +18,17 @@ public class LoanStatementRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [LoanStatementRequest](loanstatementrequest)() | 初始化一个新的实例 [`LoanStatementRequest`](../loanstatementrequest) 类。 |
+| [LoanStatementRequest](loanstatementrequest)() | 初始化 [`LoanStatementRequest`](../loanstatementrequest) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | 获取或设置是否包含交易图像的数据 |
-| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | 获取或设置 [`IncTransaction`](./inctransaction)。 |
+| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | 获取或设置是否包含交易图像数据。 |
+| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | 获取或设置[`IncTransaction`](./inctransaction)。 |
 | [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom) { get; set; } | 获取或设置 [`LoanAccount`](../../aspose.finance.ofx/loanaccount) 的来源。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

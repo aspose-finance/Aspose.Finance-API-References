@@ -1,5 +1,5 @@
 ---
-title: "Request"
+title: "请求"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 WireRequestaspose.finance.ofx.wiretransfer/wirerequest 或 WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/request/
 public AbstractWireRequest Request { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireRequest](../../abstractwirerequest)
 * class [WireTransactionRequest](../../wiretransactionrequest)

@@ -1,5 +1,5 @@
 ---
-title: "Attributes"
+title: "属性"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取元素的属性。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/element/attributes/
 public NamedNodeMap Attributes { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [NamedNodeMap](../../namednodemap)
 * class [Element](../../element)

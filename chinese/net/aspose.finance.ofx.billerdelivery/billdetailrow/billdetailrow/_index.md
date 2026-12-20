@@ -1,7 +1,7 @@
 ---
-title: BillDetailRow
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillDetailRowaspose.finance.ofx.billerdelivery/billdetailrow 类的新实例。
+title: "BillDetailRow"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillDetailRowaspose.finance.ofx.billerdelivery/billdetailrow 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billdetailrow/billdetailrow/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billdetailrow/billdetailrow/
 public BillDetailRow()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillDetailRow](../../billdetailrow)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailrow)

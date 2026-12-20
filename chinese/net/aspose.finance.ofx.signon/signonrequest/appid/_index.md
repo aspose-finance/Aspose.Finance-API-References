@@ -1,7 +1,7 @@
 ---
-title: AppId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置客户端应用程序的 ID
+title: "AppId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置客户端应用程序的 ID"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/appid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/appid/
 public string AppId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

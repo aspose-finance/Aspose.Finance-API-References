@@ -18,16 +18,16 @@ public class InvestmentAccount : AbstractAccount
 
 | 名称 | 描述 |
 | --- | --- |
-| [InvestmentAccount](investmentaccount)() | 初始化一个新的 [`InvestmentAccount`](../investmentaccount) 类实例。 |
+| [InvestmentAccount](investmentaccount)() | 初始化 [`InvestmentAccount`](../investmentaccount) 类的新实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/investmentaccount/accountid) { get; set; } | 获取或设置金融机构的账户号码。 |
-| [BrokerId](../../aspose.finance.ofx/investmentaccount/brokerid) { get; set; } | 获取或设置金融机构的唯一标识符。 |
+| [AccountId](../../aspose.finance.ofx/investmentaccount/accountid) { get; set; } | 获取或设置 FI 的账户号码。 |
+| [BrokerId](../../aspose.finance.ofx/investmentaccount/brokerid) { get; set; } | 获取或设置 FI 的唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../abstractaccount)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

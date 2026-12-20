@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/incepttodate/withdrawals/
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Withdrawals](../../withdrawals)
 * class [InceptToDate](../../incepttodate)

@@ -1,7 +1,7 @@
 ---
-title: ExtendedPaymentDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用于与付款沟通的自由文本。
+title: "ExtendedPaymentDescription"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用于与付款沟通的自由文本。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentdescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentdescripti
 public string ExtendedPaymentDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedPayment](../../extendedpayment)
 * namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)

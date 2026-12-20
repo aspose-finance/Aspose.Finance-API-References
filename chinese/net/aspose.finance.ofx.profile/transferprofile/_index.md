@@ -18,7 +18,7 @@ public class TransferProfile
 
 | 名称 | 描述 |
 | --- | --- |
-| [TransferProfile](transferprofile)() | 初始化一个新的 [`TransferProfile`](../transferprofile) 类实例。 |
+| [TransferProfile](transferprofile)() | 初始化 [`TransferProfile`](../transferprofile) 类的新实例。 |
 
 ## 属性
 
@@ -34,10 +34,10 @@ public class TransferProfile
 | [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | 获取或设置在处理日期之前提取资金的天数， |
 | [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | 获取或设置默认的付款天数。 |
 | [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | 获取或设置模型窗口，即在定期交易计划处理之前在系统中实例化的天数。 |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | 获取或设置一周中不进行处理的天数。 |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | 获取或设置不进行处理的星期几。 |
 | [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | 获取或设置当天处理结束的时间。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

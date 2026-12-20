@@ -1,7 +1,7 @@
 ---
-title: CreditCardStatementRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest。
+title: "CreditCardStatementRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest
 public CreditCardStatementRequest CreditCardStatementRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardStatementRequest](../../creditcardstatementrequest)
 * class [CreditCardStatementTransactionRequest](../../creditcardstatementtransactionrequest)

@@ -1,14 +1,14 @@
 ---
 title: "AdditionalStateTaxWithheldAggregate"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "当需要报告多个州时的州预扣税。"
+description: "当必须报告多个州时的州预扣税"
 type: docs
 weight: 5900
 url: /zh/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/
 ---
 ## AdditionalStateTaxWithheldAggregate class
 
-当需要报告多个州时的州预扣税。
+当必须报告多个州时的州预扣税
 
 ```csharp
 public class AdditionalStateTaxWithheldAggregate
@@ -18,7 +18,7 @@ public class AdditionalStateTaxWithheldAggregate
 
 | 名称 | 描述 |
 | --- | --- |
-| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate)() | 初始化一个新的 [`AdditionalStateTaxWithheldAggregate`](../additionalstatetaxwithheldaggregate) 类实例。 |
+| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate)() | 初始化 [`AdditionalStateTaxWithheldAggregate`](../additionalstatetaxwithheldaggregate) 类的新实例。 |
 
 ## 属性
 
@@ -29,7 +29,7 @@ public class AdditionalStateTaxWithheldAggregate
 | [StateIncome](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome) { get; set; } | 获取或设置州收入金额。 |
 | [StateTaxWithheld](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld) { get; set; } | 获取或设置已预扣的州税。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

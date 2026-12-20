@@ -1,7 +1,7 @@
 ---
-title: BankAccountTo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 在使用转账付款的国家中指定的目标 BankAccountaspose.finance.ofx/bankaccount
+title: "BankAccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 在使用转账付款的国家中指定的目标 BankAccountaspose.finance.ofx/bankaccount。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/bankaccountto/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeeresponse/bankaccountto/
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccount](../../../aspose.finance.ofx/bankaccount)
 * class [PayeeResponse](../../payeeresponse)

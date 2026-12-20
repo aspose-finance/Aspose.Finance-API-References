@@ -1,7 +1,7 @@
 ---
-title: YieldToMaturity
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置到期收益率。
+title: "YieldToMaturity"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置到期收益率。"
 type: docs
 weight: 140
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity/
 public string YieldToMaturity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DebtInfo](../../debtinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)

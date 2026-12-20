@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/challengeresponse/nonce/
 public string Nonce { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChallengeResponse](../../challengeresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)

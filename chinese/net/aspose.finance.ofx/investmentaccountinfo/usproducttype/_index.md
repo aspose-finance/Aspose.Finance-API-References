@@ -1,7 +1,7 @@
 ---
-title: 美国产品类型
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户的分类。
+title: "UsProductType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户的分类。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/investmentaccountinfo/usproducttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/investmentaccountinfo/usproducttype/
 public UsProductEnum UsProductType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [UsProductEnum](../../usproductenum)
 * class [InvestmentAccountInfo](../../investmentaccountinfo)

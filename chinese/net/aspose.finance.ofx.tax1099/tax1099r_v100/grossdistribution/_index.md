@@ -1,7 +1,7 @@
 ---
-title: GrossDistribution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置总分配额。
+title: "GrossDistribution"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置总分配额。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/grossdistribution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099r_v100/grossdistribution/
 public string GrossDistribution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099R_V100](../../tax1099r_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)

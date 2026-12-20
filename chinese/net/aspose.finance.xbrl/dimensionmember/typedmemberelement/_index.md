@@ -1,7 +1,7 @@
 ---
-title: TypedMemberElement
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果它是已键入维度成员，则获取成员元素。
+title: "TypedMemberElement"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取成员元素（如果它是已键入的维度成员）。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl/dimensionmember/typedmemberelement/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/dimensionmember/typedmemberelement/
 public Element TypedMemberElement { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../../aspose.finance.xbrl.dom/element)
 * class [DimensionMember](../../dimensionmember)

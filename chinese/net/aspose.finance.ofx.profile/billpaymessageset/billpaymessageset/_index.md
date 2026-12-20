@@ -1,7 +1,7 @@
 ---
-title: BillPayMessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillPayMessageSetaspose.finance.ofx.profile/billpaymessageset 类的新实例。
+title: "BillPayMessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillPayMessageSetaspose.finance.ofx.profile/billpaymessageset 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/billpaymessageset/billpaymessageset/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/billpaymessageset/billpaymessageset/
 public BillPayMessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSet](../../billpaymessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessageset)

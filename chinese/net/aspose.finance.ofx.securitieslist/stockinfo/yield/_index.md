@@ -1,20 +1,20 @@
 ---
-title: Yield
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置当前收益率，该收益率以股息形式表示为当前股价的比例。
+title: "Yield"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置当前收益率，收益率以股息占当前股价的比例表示。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.securitieslist/stockinfo/yield/
 ---
 ## StockInfo.Yield property
 
-获取或设置当前收益率，该收益率以股息形式表示为当前股价的比例。
+获取或设置当前收益率，收益率以股息占当前股价的比例表示。
 
 ```csharp
 public string Yield { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StockInfo](../../stockinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)

@@ -1,7 +1,7 @@
 ---
-title: ReferenceArcs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 ReferenceArcaspose.finance.xbrl/referencearc 的集合。
+title: "ReferenceArcs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 ReferenceArcaspose.finance.xbrl/referencearc 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/referencelink/referencearcs/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/referencelink/referencearcs/
 public List<ReferenceArc> ReferenceArcs { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ReferenceArc](../../referencearc)
 * class [ReferenceLink](../../referencelink)

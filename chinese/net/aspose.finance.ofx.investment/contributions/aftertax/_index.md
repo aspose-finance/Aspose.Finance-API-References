@@ -1,20 +1,20 @@
 ---
-title: AfterTax
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置税后贡献。
+title: "AfterTax"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置税后捐款。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/contributions/aftertax/
 ---
 ## Contributions.AfterTax property
 
-获取或设置税后贡献。
+获取或设置税后捐款。
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

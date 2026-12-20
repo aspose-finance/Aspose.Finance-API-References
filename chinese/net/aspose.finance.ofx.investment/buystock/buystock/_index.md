@@ -1,7 +1,7 @@
 ---
-title: BuyStock
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BuyStockaspose.finance.ofx.investment/buystock 类的新实例。
+title: "BuyStock"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BuyStockaspose.finance.ofx.investment/buystock 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/buystock/buystock/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/buystock/buystock/
 public BuyStock()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BuyStock](../../buystock)
 * namespace [Aspose.Finance.Ofx.Investment](../../buystock)

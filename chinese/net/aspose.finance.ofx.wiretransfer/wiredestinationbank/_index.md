@@ -1,7 +1,7 @@
 ---
 title: "WireDestinationBank"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "受益人银行类。"
+description: "Beneficiarys 银行类。"
 type: docs
 weight: 6400
 url: /zh/net/aspose.finance.ofx.wiretransfer/wiredestinationbank/
@@ -18,7 +18,7 @@ public class WireDestinationBank
 
 | 名称 | 描述 |
 | --- | --- |
-| [WireDestinationBank](wiredestinationbank)() | 初始化 [`WireDestinationBank`](../wiredestinationbank) 类的新实例。 |
+| [WireDestinationBank](wiredestinationbank)() | 初始化一个新的 [`WireDestinationBank`](../wiredestinationbank) 类实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class WireDestinationBank
 | --- | --- |
 | [ExtBankDescription](../../aspose.finance.ofx.wiretransfer/wiredestinationbank/extbankdescription) { get; set; } | 获取或设置 [`ExtBankDescription`](./extbankdescription)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)

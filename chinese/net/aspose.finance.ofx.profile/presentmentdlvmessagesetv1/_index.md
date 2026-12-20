@@ -1,14 +1,14 @@
 ---
 title: "PresentmentDlvMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账单方交付消息集第 1 版。"
+description: "版本 1 的账单交付消息集。"
 type: docs
 weight: 4680
 url: /zh/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/
 ---
 ## PresentmentDlvMessageSetV1 class
 
-账单方交付消息集第 1 版。
+版本 1 的账单交付消息集。
 
 ```csharp
 public class PresentmentDlvMessageSetV1 : AbstractMessageSetVersion
@@ -28,7 +28,7 @@ public class PresentmentDlvMessageSetV1 : AbstractMessageSetVersion
 | [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 获取或设置 [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)。 |
 | [PresentmentDlvProfile](../../aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvprofile) { get; set; } | 获取或设置 [`PresentmentDlvProfile`](./presentmentdlvprofile)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

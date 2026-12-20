@@ -1,5 +1,5 @@
 ---
-title: "雇主"
+title: "Employer"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "雇主信息类。"
 type: docs
@@ -35,7 +35,7 @@ public class Employer
 | [PostalCode](../../aspose.finance.ofx.taxw2/employer/postalcode) { get; set; } | 获取或设置雇主邮政编码。 |
 | [State](../../aspose.finance.ofx.taxw2/employer/state) { get; set; } | 获取或设置雇主州或省份。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)

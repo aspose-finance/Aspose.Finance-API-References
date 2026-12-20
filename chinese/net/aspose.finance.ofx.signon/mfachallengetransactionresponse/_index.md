@@ -28,9 +28,9 @@ public class MFAChallengeTransactionResponse : AbstractTransactionResponse
 | [MFAChallengeResponse](../../aspose.finance.ofx.signon/mfachallengetransactionresponse/mfachallengeresponse) { get; set; } | 获取或设置 [`MFAChallengeResponse`](./mfachallengeresponse)。 |
 | [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)

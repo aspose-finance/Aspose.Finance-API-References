@@ -1,7 +1,7 @@
 ---
-title: ProfileUpdateDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此在服务器上更新的时间。
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此在服务器上更新的时间。"
 type: docs
 weight: 130
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/profileupdatedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/profileresponse/profileupdatedate/
 public string ProfileUpdateDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

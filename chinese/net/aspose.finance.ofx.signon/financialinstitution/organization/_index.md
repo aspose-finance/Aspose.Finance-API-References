@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/financialinstitution/organization/
 public string Organization { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FinancialInstitution](../../financialinstitution)
 * namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)

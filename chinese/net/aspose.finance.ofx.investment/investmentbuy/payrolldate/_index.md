@@ -1,7 +1,7 @@
 ---
-title: PayrollDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此交易的资金通过工资扣除方式获得的日期（适用于 401k 账户）。
+title: "工资日期"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置通过工资扣除为 401k 账户获得的此交易资金的日期。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.investment/investmentbuy/payrolldate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentbuy/payrolldate/
 public string PayrollDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBuy](../../investmentbuy)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)

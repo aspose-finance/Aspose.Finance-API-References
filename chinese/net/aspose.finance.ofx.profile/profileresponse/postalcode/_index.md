@@ -1,20 +1,20 @@
 ---
-title: 邮政编码
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 FI 地址邮政编码。
+title: "邮政编码"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FI 地址的邮政编码。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/postalcode/
 ---
 ## ProfileResponse.PostalCode property
 
-获取或设置 FI 地址邮政编码。
+获取或设置 FI 地址的邮政编码。
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

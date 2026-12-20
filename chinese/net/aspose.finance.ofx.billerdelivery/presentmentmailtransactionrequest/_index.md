@@ -1,14 +1,14 @@
 ---
 title: "PresentmentMailTransactionRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账单呈现邮件事务请求类。"
+description: "账单呈现邮件交易请求类。"
 type: docs
 weight: 1770
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/
 ---
 ## PresentmentMailTransactionRequest class
 
-账单呈现邮件事务请求类。
+账单呈现邮件交易请求类。
 
 ```csharp
 public class PresentmentMailTransactionRequest : AbstractTransactionRequest
@@ -30,7 +30,7 @@ public class PresentmentMailTransactionRequest : AbstractTransactionRequest
 | [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 获取或设置事务授权号。 |
 | [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)

@@ -1,7 +1,7 @@
 ---
-title: StatementEndTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 StatementEndTransactionResponseaspose.finance.ofx.bank/statementendtransactionresponse 类的新实例。
+title: "StatementEndTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 StatementEndTransactionResponseaspose.finance.ofx.bank/statementendtransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementendtransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementen
 public StatementEndTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementEndTransactionResponse](../../statementendtransactionresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse)

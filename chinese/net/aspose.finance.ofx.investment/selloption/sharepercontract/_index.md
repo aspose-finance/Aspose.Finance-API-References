@@ -1,7 +1,7 @@
 ---
-title: SharePerContract
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置每份合约的股份数量。
+title: "SharePerContract"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置每份合约的股份数量。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.investment/selloption/sharepercontract/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/selloption/sharepercontract/
 public string SharePerContract { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SellOption](../../selloption)
 * namespace [Aspose.Finance.Ofx.Investment](../../selloption)

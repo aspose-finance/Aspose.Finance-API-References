@@ -1,7 +1,7 @@
 ---
-title: 客户端Cookie
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在事务响应中回显的数据
+title: "ClientCookie"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在事务响应中回显的数据"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/abstracttransactionresponse/clientcookie/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstracttransactionresponse/clientcookie/
 public string ClientCookie { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx](../../abstracttransactionresponse)

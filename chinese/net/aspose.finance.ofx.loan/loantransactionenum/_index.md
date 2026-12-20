@@ -18,16 +18,16 @@ public enum LoanTransactionEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| PAYMENT | `0` | 贷款付款 - 本金、利息和托管的总额 |
+| PAYMENT | `0` | 贷款付款 - 本金、利息、托管的总额 |
 | FEE | `1` | 贷款费用 |
-| LATE | `2` | 逾期费用 |
+| LATE | `2` | 滞纳费 |
 | INT | `3` | 计收的利息，计入贷款余额 |
 | ADVANCE | `4` | 现金预支，计入本金余额 |
 | XFER | `5` | 本金转入/转出至其他账户、贷款或活期存款账户 |
 | BALLOON | `6` | 气球金额的付款 |
 | OTHER | `7` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)

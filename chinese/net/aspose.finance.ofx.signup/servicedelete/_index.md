@@ -26,7 +26,7 @@ public class ServiceDelete : AbstractServiceAction
 | --- | --- |
 | [AccountFrom](../../aspose.finance.ofx.signup/servicedelete/accountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 或 [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) 或 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的来源。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractServiceAction](../abstractserviceaction)
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)

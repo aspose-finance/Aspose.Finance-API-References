@@ -19,9 +19,9 @@ public class CalculationLink
 | 名称 | 描述 |
 | --- | --- |
 | [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | 获取 [`CalculationArc`](../calculationarc) 的集合。 |
-| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | 获取 [`Loc`](../loc) 的集合。 |
+| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | 获取[`Loc`](../loc)的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

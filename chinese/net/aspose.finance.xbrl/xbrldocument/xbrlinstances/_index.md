@@ -1,20 +1,20 @@
 ---
-title: XbrlInstances
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 XBRL 实例集合。
+title: "XbrlInstances"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 XBRL 实例集合"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/xbrldocument/xbrlinstances/
 ---
 ## XbrlDocument.XbrlInstances property
 
-获取 XBRL 实例集合。
+获取 XBRL 实例集合
 
 ```csharp
 public XbrlInstanceCollection XbrlInstances { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstanceCollection](../../xbrlinstancecollection)
 * class [XbrlDocument](../../xbrldocument)

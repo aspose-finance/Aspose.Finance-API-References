@@ -20,10 +20,10 @@ public enum CheckStatusEnum
 | --- | --- | --- |
 | Status0 | `0` | 成功 |
 | Status1 | `1` | 已拒绝 |
-| Status100 | `2` | 支票未找到 |
-| Status101 | `3` | 支票已提交 |
+| Status100 | `2` | 未找到支票 |
+| Status101 | `3` | 支票已入账 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

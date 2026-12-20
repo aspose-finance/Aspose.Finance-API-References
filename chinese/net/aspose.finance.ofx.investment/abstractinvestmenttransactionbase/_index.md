@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/abstractinvestmenttransactionbase/
 public abstract class AbstractInvestmentTransactionBase
 ```
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

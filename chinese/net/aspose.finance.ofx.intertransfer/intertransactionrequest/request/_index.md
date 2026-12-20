@@ -1,5 +1,5 @@
 ---
-title: "Request"
+title: "请求"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 InterRequestaspose.finance.ofx.intertransfer/interrequest 或 InterModRequestaspose.finance.ofx.intertransfer/intermodrequest 或 InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/intertransactionrequest/request/
 public AbstractInterRequest Request { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInterRequest](../../abstractinterrequest)
 * class [InterTransactionRequest](../../intertransactionrequest)

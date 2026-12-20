@@ -1,7 +1,7 @@
 ---
-title: BankMailRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankMailRequestaspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest。
+title: "BankMailRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankMailRequestaspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest/
 public BankMailRequest BankMailRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankMailRequest](../../bankmailrequest)
 * class [BankMailTransactionRequest](../../bankmailtransactionrequest)

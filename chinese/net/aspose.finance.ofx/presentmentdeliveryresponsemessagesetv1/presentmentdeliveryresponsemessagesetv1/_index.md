@@ -1,7 +1,7 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1 类的新实例。
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdeliveryresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentm
 public PresentmentDeliveryResponseMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)

@@ -1,7 +1,7 @@
 ---
-title: PaymentProcessStatusCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置付款处理状态代码。
+title: "PaymentProcessStatusCode"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置付款处理状态代码。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessst
 public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [PaymentProcessStatusEnum](../../paymentprocessstatusenum)
 * class [PaymentProcessingStatus](../../paymentprocessingstatus)

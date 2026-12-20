@@ -1,7 +1,7 @@
 ---
-title: ServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器分配给付款的 ID。
+title: "ServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器分配给付款的 ID。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/
 public string ServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPaymentResponse](../../abstractpaymentresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../abstractpaymentresponse)

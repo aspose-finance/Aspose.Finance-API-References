@@ -22,7 +22,7 @@ public enum OfxVersionEnum
 | V1x | `1` | 1.x 版本，sgml 文件格式。 |
 | V2x | `2` | 2.x 版本，xml 文件格式。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

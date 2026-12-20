@@ -1,7 +1,7 @@
 ---
-title: AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AdditionalStateTaxWithheldAggregateaspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate。
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AdditionalStateTaxWithheldAggregate aspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithh
 public AdditionalStateTaxWithheldAggregate AdditionalStateTaxWithheldAggregate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
 * class [Tax1099MISC_V100](../../tax1099misc_v100)

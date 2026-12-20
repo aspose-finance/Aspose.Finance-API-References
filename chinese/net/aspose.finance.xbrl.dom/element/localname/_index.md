@@ -1,7 +1,7 @@
 ---
-title: 本地名称
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取元素的本地名称。
+title: "本地名称"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取元素的本地名称。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.dom/element/localname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/element/localname/
 public override string LocalName { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Element](../../element)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)

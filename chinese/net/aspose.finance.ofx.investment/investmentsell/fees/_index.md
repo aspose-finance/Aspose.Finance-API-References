@@ -1,20 +1,20 @@
 ---
-title: "费用"
+title: "Fees"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置适用于交易的费用。"
+description: "获取或设置交易适用的费用。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.investment/investmentsell/fees/
 ---
 ## InvestmentSell.Fees property
 
-获取或设置适用于交易的费用。
+获取或设置交易适用的费用。
 
 ```csharp
 public string Fees { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentSell](../../investmentsell)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)

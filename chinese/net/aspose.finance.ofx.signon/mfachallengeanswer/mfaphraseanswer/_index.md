@@ -1,7 +1,7 @@
 ---
-title: MFAPhraseAnswer
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置用户对挑战问题的答案。
+title: "MFAPhraseAnswer"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置用户对挑战问题的答案。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/
 public string MFAPhraseAnswer { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MFAChallengeAnswer](../../mfachallengeanswer)
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)

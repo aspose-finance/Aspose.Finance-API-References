@@ -1,7 +1,7 @@
 ---
-title: NodeValue
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 根据节点类型获取或设置此节点的值。
+title: "NodeValue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "根据节点类型获取或设置此节点的值。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.xbrl.dom/node/nodevalue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/nodevalue/
 public virtual string NodeValue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

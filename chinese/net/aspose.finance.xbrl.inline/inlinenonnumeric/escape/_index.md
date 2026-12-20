@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/escape/
 public bool Escape { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineNonnumeric](../../inlinenonnumeric)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)

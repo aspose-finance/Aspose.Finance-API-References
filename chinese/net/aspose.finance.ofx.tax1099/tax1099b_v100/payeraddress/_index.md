@@ -1,7 +1,7 @@
 ---
-title: PayerAddress
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PayerAddressaspose.finance.ofx.tax1099/tax1099b_v100/payeraddress。
+title: "PayerAddress"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PayerAddressaspose.finance.ofx.tax1099/tax1099b_v100/payeraddress。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress/
 public PayerAddress PayerAddress { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayerAddress](../../payeraddress)
 * class [Tax1099B_V100](../../tax1099b_v100)

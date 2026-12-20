@@ -1,7 +1,7 @@
 ---
-title: OtherVest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置其他已归属收益。
+title: "OtherVest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置其他已归属收益。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/earnings/othervest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/earnings/othervest/
 public string OtherVest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)

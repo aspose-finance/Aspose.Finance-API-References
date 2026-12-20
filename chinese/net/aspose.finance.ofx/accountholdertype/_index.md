@@ -33,13 +33,13 @@ public class AccountHolderType
 | [Email](../../aspose.finance.ofx/accountholdertype/email) { get; set; } | 获取或设置电子邮件地址。 |
 | [EveningPhone](../../aspose.finance.ofx/accountholdertype/eveningphone) { get; set; } | 获取或设置晚上电话号码。 |
 | [FirstName](../../aspose.finance.ofx/accountholdertype/firstname) { get; set; } | 获取或设置用户的名。 |
-| [HolderType](../../aspose.finance.ofx/accountholdertype/holdertype) { get; set; } | 获取或设置账户持有人类型。 |
+| [HolderType](../../aspose.finance.ofx/accountholdertype/holdertype) { get; set; } | 获取或设置账户持有人的类型。 |
 | [LastName](../../aspose.finance.ofx/accountholdertype/lastname) { get; set; } | 获取或设置用户的姓。 |
 | [MiddleName](../../aspose.finance.ofx/accountholdertype/middlename) { get; set; } | 获取或设置用户的中间名。 |
 | [PostalCode](../../aspose.finance.ofx/accountholdertype/postalcode) { get; set; } | 获取或设置邮政编码。 |
-| [State](../../aspose.finance.ofx/accountholdertype/state) { get; set; } | 获取或设置状态。 |
+| [State](../../aspose.finance.ofx/accountholdertype/state) { get; set; } | 获取或设置州。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

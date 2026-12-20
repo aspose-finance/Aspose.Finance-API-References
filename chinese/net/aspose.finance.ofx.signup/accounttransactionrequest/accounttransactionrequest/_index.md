@@ -1,7 +1,7 @@
 ---
-title: AccountTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest 类的新实例。
+title: "AccountTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/accounttransactionrequest/accounttransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accounttransactionrequest/accounttransact
 public AccountTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountTransactionRequest](../../accounttransactionrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/rewardinfotype/name/
 public string Name { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RewardInfoType](../../rewardinfotype)
 * namespace [Aspose.Finance.Ofx](../../rewardinfotype)

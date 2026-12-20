@@ -1,7 +1,7 @@
 ---
-title: BankMailResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BankMailResponseaspose.finance.ofx.bank/bankmailresponse 类的新实例。
+title: "BankMailResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BankMailResponseaspose.finance.ofx.bank/bankmailresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
 public BankMailResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankMailResponse](../../bankmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)

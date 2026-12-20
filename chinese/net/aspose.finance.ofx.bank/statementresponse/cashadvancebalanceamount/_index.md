@@ -1,7 +1,7 @@
 ---
-title: 现金预支余额金额
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下载时现金预支的当前余额金额。仅适用于 CREDITLINE 账户。
+title: "CashAdvanceBalanceAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下载时现金预支的当前余额金额。仅适用于 CREDITLINE 账户。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount/
 public string CashAdvanceBalanceAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementResponse](../../statementresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)

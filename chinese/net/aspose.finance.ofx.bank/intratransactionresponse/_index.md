@@ -18,7 +18,7 @@ public class IntraTransactionResponse : AbstractTransactionResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [IntraTransactionResponse](intratransactionresponse)() | 初始化一个新的 [`IntraTransactionResponse`](../intratransactionresponse) 类实例。 |
+| [IntraTransactionResponse](intratransactionresponse)() | 初始化 [`IntraTransactionResponse`](../intratransactionresponse) 类的新实例。 |
 
 ## 属性
 
@@ -28,9 +28,9 @@ public class IntraTransactionResponse : AbstractTransactionResponse
 | [OfxExtension](../../aspose.finance.ofx.bank/intratransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Response](../../aspose.finance.ofx.bank/intratransactionresponse/response) { get; set; } | 获取或设置 [`IntraResponse`](../intraresponse) 或 [`IntraModResponse`](../intramodresponse) 或 [`IntraCancellationResponse`](../intracancellationresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

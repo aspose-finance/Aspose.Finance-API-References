@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/footnote/language/
 public string Language { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Footnote](../../footnote)
 * namespace [Aspose.Finance.Xbrl](../../footnote)

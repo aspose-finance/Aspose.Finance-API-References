@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/restrict/
 public string Restrict { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillerInfo](../../billerinfo)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)

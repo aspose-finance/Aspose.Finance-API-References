@@ -1,14 +1,14 @@
 ---
 title: "LoanAccountEnum"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "贷款账户类型 enum。"
+description: "贷款账户类型枚举。"
 type: docs
 weight: 4040
 url: /zh/net/aspose.finance.ofx/loanaccountenum/
 ---
 ## LoanAccountEnum enumeration
 
-贷款账户类型 enum。
+贷款账户类型枚举。
 
 ```csharp
 public enum LoanAccountEnum
@@ -24,11 +24,11 @@ public enum LoanAccountEnum
 | COMMERCIAL | `3` | 商业贷款 |
 | STUDENT | `4` | 学生贷款 |
 | MILITARY | `5` | 军人贷款 |
-| SMB | `6` | 小企业贷款 |
+| SMB | `6` | 小型企业贷款 |
 | CONSTR | `7` | 建筑贷款 |
 | HOMEEQUITY | `8` | 房屋净值贷款 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

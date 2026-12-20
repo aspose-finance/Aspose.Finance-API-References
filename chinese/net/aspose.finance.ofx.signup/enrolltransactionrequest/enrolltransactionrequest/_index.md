@@ -1,7 +1,7 @@
 ---
-title: EnrollTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 EnrollTransactionRequestaspose.finance.ofx.signup/enrolltransactionrequest 类的新实例。
+title: "EnrollTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 EnrollTransactionRequestaspose.finance.ofx.signup/enrolltransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrolltransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrolltransactio
 public EnrollTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EnrollTransactionRequest](../../enrolltransactionrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest)

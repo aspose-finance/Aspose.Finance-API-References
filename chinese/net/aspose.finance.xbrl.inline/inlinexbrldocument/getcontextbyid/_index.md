@@ -1,7 +1,7 @@
 ---
-title: GetContextById
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 id 的上下文。
+title: "GetContextById"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 id 的上下文。"
 type: docs
 weight: 210
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontextbyid/
@@ -16,13 +16,13 @@ public Context GetContextById(string id)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | Context id |
+| id | String | 上下文 id |
 
 ### 返回值
 
-The context.
+上下文。
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../../aspose.finance.xbrl/context)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

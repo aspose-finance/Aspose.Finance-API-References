@@ -1,7 +1,7 @@
 ---
-title: BalanceType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置余额类型。
+title: "BalanceType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置余额类型。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/balance/balancetype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/balance/balancetype/
 public BalanceEnum BalanceType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [BalanceEnum](../../balanceenum)
 * class [Balance](../../balance)

@@ -1,7 +1,7 @@
 ---
-title: AccountSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest 类的新实例。
+title: "AccountSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/accountsyncrequest/accountsyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accountsyncrequest/accountsyncrequest/
 public AccountSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountSyncRequest](../../accountsyncrequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../accountsyncrequest)

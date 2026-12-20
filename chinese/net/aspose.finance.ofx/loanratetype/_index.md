@@ -28,7 +28,7 @@ public class LoanRateType
 | [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate) { get; set; } | 获取或设置当前贷款利率。 |
 | [RateType](../../aspose.finance.ofx/loanratetype/ratetype) { get; set; } | 获取或设置利率类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

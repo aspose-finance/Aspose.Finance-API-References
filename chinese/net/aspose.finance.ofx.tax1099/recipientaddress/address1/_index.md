@@ -1,7 +1,7 @@
 ---
 title: "Address1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置收件人地址第1行。"
+description: "获取或设置收件人地址第 1 行。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/address1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/recipientaddress/address1/
 public string Address1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecipientAddress](../../recipientaddress)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)

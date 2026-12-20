@@ -1,7 +1,7 @@
 ---
-title: InvestmentTransactionList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentTransactionListaspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist。
+title: "InvestmentTransactionList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentTransactionListaspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/investmen
 public InvestmentTransactionList InvestmentTransactionList { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentTransactionList](../../investmenttransactionlist)
 * class [InvestmentStatementResponse](../../investmentstatementresponse)

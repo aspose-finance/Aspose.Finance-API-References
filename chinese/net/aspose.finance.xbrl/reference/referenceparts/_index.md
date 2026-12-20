@@ -1,20 +1,20 @@
 ---
-title: ReferenceParts
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: Gets the collection of ReferencePartaspose.finance.xbrl/referencepart.
+title: "ReferenceParts"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取 ReferencePartaspose.finance.xbrl/referencepart 的集合。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/reference/referenceparts/
 ---
 ## Reference.ReferenceParts property
 
-Gets the collection of [`ReferencePart`](../../referencepart).
+获取 [`ReferencePart`](../../referencepart) 的集合。
 
 ```csharp
 public List<ReferencePart> ReferenceParts { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ReferencePart](../../referencepart)
 * class [Reference](../../reference)

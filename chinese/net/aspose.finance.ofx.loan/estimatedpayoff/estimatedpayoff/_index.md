@@ -1,7 +1,7 @@
 ---
-title: EstimatedPayoff
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 EstimatedPayoffaspose.finance.ofx.loan/estimatedpayoff 类的新实例。
+title: "EstimatedPayoff"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 EstimatedPayoffaspose.finance.ofx.loan/estimatedpayoff 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoff/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoff/
 public EstimatedPayoff()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EstimatedPayoff](../../estimatedpayoff)
 * namespace [Aspose.Finance.Ofx.Loan](../../estimatedpayoff)

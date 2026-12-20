@@ -22,14 +22,14 @@ public enum LoanFrequencyEnum
 | BIWEEKLY | `1` | 每两周 |
 | TWICEMONTHLY | `2` | 每月两次 |
 | MONTHLY | `3` | 每月 |
-| FOURWEEKS | `4` | 每四周一次 |
+| FOURWEEKS | `4` | 每四周 |
 | BIMONTHLY | `5` | 每两个月 |
 | QUARTERLY | `6` | 每季度 |
 | SEMIANNUALLY | `7` | 每半年 |
 | ANNUALLY | `8` | 每年 |
 | MATURITY | `9` | 付款仅在贷款到期时应付 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

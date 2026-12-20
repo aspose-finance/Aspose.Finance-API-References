@@ -26,7 +26,7 @@ public class Tax1098MessageSet : AbstractMessageSet
 | --- | --- |
 | [Tax1098MessageSetV1](../../aspose.finance.ofx.profile/tax1098messageset/tax1098messagesetv1) { get; set; } | 获取或设置 [`Tax1098MessageSetV1`](./tax1098messagesetv1)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

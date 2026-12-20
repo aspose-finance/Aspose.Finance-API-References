@@ -20,7 +20,7 @@ public enum OfxExceptionType
 | --- | --- | --- |
 | FileFormat | `0` | 文件格式相关异常。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

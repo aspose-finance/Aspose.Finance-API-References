@@ -1,7 +1,7 @@
 ---
-title: PinChangeRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PinChangeRequestaspose.finance.ofx.signon/pinchangerequest 类的新实例。
+title: "PinChangeRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PinChangeRequestaspose.finance.ofx.signon/pinchangerequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signon/pinchangerequest/pinchangerequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/pinchangerequest/pinchangerequest/
 public PinChangeRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PinChangeRequest](../../pinchangerequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)

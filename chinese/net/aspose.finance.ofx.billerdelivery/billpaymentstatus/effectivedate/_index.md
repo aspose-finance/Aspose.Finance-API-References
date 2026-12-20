@@ -1,7 +1,7 @@
 ---
-title: EffectiveDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置状态生效的日期/时间。
+title: "EffectiveDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置状态生效的日期/时间。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/
 public string EffectiveDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPaymentStatus](../../billpaymentstatus)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)

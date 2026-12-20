@@ -1,7 +1,7 @@
 ---
-title: ProfileResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ProfileResponseaspose.finance.ofx.profile/profileresponse 类的新实例。
+title: "ProfileResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ProfileResponseaspose.finance.ofx.profile/profileresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/profileresponse/profileresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/profileresponse/profileresponse/
 public ProfileResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProfileResponse](../../profileresponse)
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)

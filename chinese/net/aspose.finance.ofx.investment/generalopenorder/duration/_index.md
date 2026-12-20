@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/generalopenorder/duration/
 public DurationEnum Duration { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [DurationEnum](../../durationenum)
 * class [GeneralOpenOrder](../../generalopenorder)

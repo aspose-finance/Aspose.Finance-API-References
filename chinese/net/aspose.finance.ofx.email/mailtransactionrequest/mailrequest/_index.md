@@ -1,7 +1,7 @@
 ---
-title: MailRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MailRequestaspose.finance.ofx.email/mailtransactionrequest/mailrequest。
+title: "MailRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MailRequestaspose.finance.ofx.email/mailtransactionrequest/mailrequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.email/mailtransactionrequest/mailrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.email/mailtransactionrequest/mailrequest/
 public MailRequest MailRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MailRequest](../../mailrequest)
 * class [MailTransactionRequest](../../mailtransactionrequest)

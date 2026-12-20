@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/contextentity/identifier/
 public string Identifier { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextEntity](../../contextentity)
 * namespace [Aspose.Finance.Xbrl](../../contextentity)

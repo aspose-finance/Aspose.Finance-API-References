@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount/
 public string Amount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)

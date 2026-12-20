@@ -1,7 +1,7 @@
 ---
-title: EscrowOther
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置在托管中预留的其他金额。
+title: "EscrowOther"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置在托管中预留的其他金额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/escrowamount/escrowother/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/escrowamount/escrowother/
 public string EscrowOther { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [EscrowAmount](../../escrowamount)
 * namespace [Aspose.Finance.Ofx](../../escrowamount)

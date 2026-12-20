@@ -1,7 +1,7 @@
 ---
-title: PayeeDeleteResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse 类的新实例。
+title: "PayeeDeleteResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/payeedeleteresponse/payeedeleteresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeedeleteresponse/payeedeleteresponse/
 public PayeeDeleteResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayeeDeleteResponse](../../payeedeleteresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleteresponse)

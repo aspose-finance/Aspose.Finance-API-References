@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2response/taxw2s/
 public List<AbstractTaxW2> TAXW2s { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTaxW2](../../abstracttaxw2)
 * class [TaxW2Response](../../taxw2response)

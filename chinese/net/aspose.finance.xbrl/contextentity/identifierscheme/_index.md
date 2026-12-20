@@ -1,7 +1,7 @@
 ---
-title: IdentifierScheme
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置上下文实体标识符方案。
+title: "IdentifierScheme"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置上下文实体标识符方案。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/contextentity/identifierscheme/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/contextentity/identifierscheme/
 public string IdentifierScheme { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextEntity](../../contextentity)
 * namespace [Aspose.Finance.Xbrl](../../contextentity)

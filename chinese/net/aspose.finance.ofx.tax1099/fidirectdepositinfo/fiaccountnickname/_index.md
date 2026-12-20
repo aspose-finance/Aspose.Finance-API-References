@@ -1,7 +1,7 @@
 ---
-title: FIAccountNickname
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户昵称。
+title: "FIAccountNickname"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户昵称。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname/
 public string FIAccountNickname { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FIDirectDepositInfo](../../fidirectdepositinfo)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)

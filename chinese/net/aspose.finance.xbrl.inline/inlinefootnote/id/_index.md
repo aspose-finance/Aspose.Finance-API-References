@@ -1,20 +1,20 @@
 ---
 title: "Id"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置 InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote 的 id。"
+description: "获取或设置 InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote 的 ID。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.inline/inlinefootnote/id/
 ---
 ## InlineFootnote.Id property
 
-获取或设置 [`InlineFootnote`](../../inlinefootnote) 的 id。
+获取或设置 [`InlineFootnote`](../../inlinefootnote) 的 ID。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFootnote](../../inlinefootnote)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)

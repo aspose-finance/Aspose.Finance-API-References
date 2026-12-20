@@ -1,7 +1,7 @@
 ---
-title: GroupId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置组 ID。
+title: "GroupId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置组 ID。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/groupid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest
 public string GroupId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)

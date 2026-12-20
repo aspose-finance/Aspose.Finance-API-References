@@ -20,7 +20,7 @@ public class XbrlException : ApplicationException
 | --- | --- |
 | [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | 表示自定义异常代码。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

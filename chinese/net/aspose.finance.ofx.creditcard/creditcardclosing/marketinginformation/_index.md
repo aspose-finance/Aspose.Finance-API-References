@@ -1,7 +1,7 @@
 ---
-title: 营销信息
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置营销信息。
+title: "MarketingInformation"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置营销信息。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/marketinginformation/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/creditcardclosing/marketinginformatio
 public string MarketingInformation { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CreditCardClosing](../../creditcardclosing)
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)

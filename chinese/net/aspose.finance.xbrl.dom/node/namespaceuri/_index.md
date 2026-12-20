@@ -1,7 +1,7 @@
 ---
-title: NamespaceURI
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此节点的命名空间 URI。
+title: "NamespaceURI"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此节点的命名空间 URI。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl.dom/node/namespaceuri/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/namespaceuri/
 public virtual string NamespaceURI { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

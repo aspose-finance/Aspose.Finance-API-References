@@ -1,7 +1,7 @@
 ---
-title: StatementEndTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 StatementEndTransactionResponseaspose.finance.ofx.bank/statementendtransactionresponse 的集合。
+title: "StatementEndTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 StatementEndTransactionResponseaspose.finance.ofx.bank/statementendtransactionresponse 的集合。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/statementendtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankresponsemessagesetv1/statementendtransaction
 public List<StatementEndTransactionResponse> StatementEndTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementEndTransactionResponse](../../../aspose.finance.ofx.bank/statementendtransactionresponse)
 * class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)

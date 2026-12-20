@@ -19,11 +19,11 @@ public enum PaymentInstrumentEnum
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | CONCENTRATOR | `0` | 与账单方有业务协议的组织，用于向账单方发送资金和汇款通知。 |
-| CHECKINGACCOUNT | `1` | 美国活期存款账户的草稿 |
+| CHECKINGACCOUNT | `1` | 美国活期存款账户草稿 |
 | CREDITCARD | `2` | 使用信用卡网络进行授权/结算支付 |
 | ECOIN | `3` | 电子现金支付协议 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)

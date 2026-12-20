@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentsell/markdown/
 public string Markdown { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentSell](../../investmentsell)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)

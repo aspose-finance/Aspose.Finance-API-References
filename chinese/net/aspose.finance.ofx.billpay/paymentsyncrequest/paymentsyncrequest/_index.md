@@ -1,7 +1,7 @@
 ---
-title: PaymentSyncRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest 类的新实例。
+title: "PaymentSyncRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymentsyncrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymentsyncrequest/
 public PaymentSyncRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentSyncRequest](../../paymentsyncrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest)

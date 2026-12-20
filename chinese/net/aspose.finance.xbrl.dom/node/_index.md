@@ -18,7 +18,7 @@ public abstract class Node
 
 | 名称 | 描述 |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基准 URI，如果实现无法获取绝对 URI，则返回 null。 |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | 获取此节点的绝对基 URI，若实现无法获取绝对 URI，则返回 null。 |
 | [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | 获取子节点。 |
 | [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | 获取此节点的第一个子节点。如果不存在此类节点，则返回 null。 |
 | [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | 获取此节点是否有任何子节点。 |
@@ -54,7 +54,7 @@ public abstract class Node
 | const [PROCESSING_INSTRUCTION_NODE](../../aspose.finance.xbrl.dom/node/processing_instruction_node) | 处理指令节点类型。 |
 | const [TEXT_NODE](../../aspose.finance.xbrl.dom/node/text_node) | 文本节点类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
 * assembly [Aspose.Finance](../../)

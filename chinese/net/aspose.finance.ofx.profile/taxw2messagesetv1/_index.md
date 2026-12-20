@@ -1,14 +1,14 @@
 ---
 title: "TaxW2MessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "税务 W2 消息集第 1 版。"
+description: "版本 1 的税务 W2 消息集。"
 type: docs
 weight: 4910
 url: /zh/net/aspose.finance.ofx.profile/taxw2messagesetv1/
 ---
 ## TaxW2MessageSetV1 class
 
-税务 W2 消息集第 1 版。
+版本 1 的税务 W2 消息集。
 
 ```csharp
 public class TaxW2MessageSetV1 : AbstractMessageSetVersion
@@ -28,7 +28,7 @@ public class TaxW2MessageSetV1 : AbstractMessageSetVersion
 | [TaxW2Download](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download) { get; set; } | 获取或设置服务器是否支持 W2 税表下载。 |
 | [TaxYearSupporteds](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds) { get; set; } | 获取或设置此服务器支持 W2 下载的年份。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

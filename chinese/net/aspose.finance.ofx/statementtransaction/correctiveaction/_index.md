@@ -1,7 +1,7 @@
 ---
-title: CorrectiveAction
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置更正操作。
+title: "CorrectiveAction"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置更正操作。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/statementtransaction/correctiveaction/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/statementtransaction/correctiveaction/
 public CorrectiveActionEnum CorrectiveAction { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [CorrectiveActionEnum](../../correctiveactionenum)
 * class [StatementTransaction](../../statementtransaction)

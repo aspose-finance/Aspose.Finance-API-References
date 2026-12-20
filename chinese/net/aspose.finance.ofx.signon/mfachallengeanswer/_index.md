@@ -18,16 +18,16 @@ public class MFAChallengeAnswer
 
 | 名称 | 描述 |
 | --- | --- |
-| [MFAChallengeAnswer](mfachallengeanswer)() | 初始化 [`MFAChallengeAnswer`](../mfachallengeanswer) 类的新实例。 |
+| [MFAChallengeAnswer](mfachallengeanswer)() | 初始化一个新的 [`MFAChallengeAnswer`](../mfachallengeanswer) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
 | [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer) { get; set; } | 获取或设置用户对挑战问题的答案。 |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | 获取或设置挑战问题的标识符。它应对该挑战问题唯一，但对用户或会话不必唯一。 |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | 获取或设置挑战问题的标识符。它应对该挑战问题唯一，但对用户或会话不唯一。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

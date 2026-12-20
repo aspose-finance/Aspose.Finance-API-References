@@ -1,5 +1,5 @@
 ---
-title: "Count"
+title: "计数"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置具有给定账单状态代码的账单数量。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billstatuscounts/count/
 public string Count { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillStatusCounts](../../billstatuscounts)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts)

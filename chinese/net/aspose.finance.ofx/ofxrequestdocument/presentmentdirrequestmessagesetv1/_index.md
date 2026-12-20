@@ -1,7 +1,7 @@
 ---
-title: PresentmentDirRequestMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDirRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1。
+title: "PresentmentDirRequestMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDirRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessages
 public PresentmentDirRequestMessageSetV1 PresentmentDirRequestMessageSetV1 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1)
 * class [OfxRequestDocument](../../ofxrequestdocument)

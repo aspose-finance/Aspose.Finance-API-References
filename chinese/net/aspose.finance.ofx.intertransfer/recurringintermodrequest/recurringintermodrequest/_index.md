@@ -1,7 +1,7 @@
 ---
-title: RecurringInterModRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RecurringInterModRequestaspose.finance.ofx.intertransfer/recurringintermodrequest 类的新实例。
+title: "RecurringInterModRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RecurringInterModRequestaspose.finance.ofx.intertransfer/recurringintermodrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringintermodrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurring
 public RecurringInterModRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [RecurringInterModRequest](../../recurringintermodrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)

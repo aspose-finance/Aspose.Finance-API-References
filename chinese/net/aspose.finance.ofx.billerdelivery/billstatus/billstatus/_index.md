@@ -1,7 +1,7 @@
 ---
-title: BillStatus
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BillStatusaspose.finance.ofx.billerdelivery/billstatus 类的新实例。
+title: "BillStatus"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BillStatusaspose.finance.ofx.billerdelivery/billstatus 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdelivery/billstatus/billstatus/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/billstatus/billstatus/
 public BillStatus()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillStatus](../../billstatus)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatus)

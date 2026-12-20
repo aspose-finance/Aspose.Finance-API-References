@@ -1,7 +1,7 @@
 ---
-title: ReferenceServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置参考服务器 ID。如果响应是由循环转账模型生成的，则此 ID 引用该模型。
+title: "ReferenceServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置引用服务器 ID。如果响应是由循环转账模型生成的，则此 ID 引用该模型。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.bank/intraresponse/referenceserverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intraresponse/referenceserverid/
 public string ReferenceServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraResponse](../../intraresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)

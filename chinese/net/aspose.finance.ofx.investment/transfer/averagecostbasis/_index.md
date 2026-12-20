@@ -1,20 +1,20 @@
 ---
-title: AverageCostBasis
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此头寸的平均成本基础。
+title: "AverageCostBasis"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此头寸的平均成本基准。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/transfer/averagecostbasis/
 ---
 ## Transfer.AverageCostBasis property
 
-获取或设置此头寸的平均成本基础。
+获取或设置此头寸的平均成本基准。
 
 ```csharp
 public string AverageCostBasis { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Transfer](../../transfer)
 * namespace [Aspose.Finance.Ofx.Investment](../../transfer)

@@ -1,5 +1,5 @@
 ---
-title: "Logo"
+title: "徽标"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置账单人徽标的 URL。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/billerinfo/logo/
 public string Logo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillerInfo](../../billerinfo)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)

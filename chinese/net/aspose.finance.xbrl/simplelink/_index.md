@@ -1,14 +1,14 @@
 ---
 title: "SimpleLink"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "简单类型 Xlink。"
+description: "Xlink 简单类型。"
 type: docs
 weight: 8090
 url: /zh/net/aspose.finance.xbrl/simplelink/
 ---
 ## SimpleLink class
 
-简单类型 Xlink。
+Xlink 简单类型。
 
 ```csharp
 public abstract class SimpleLink : Xlink
@@ -28,11 +28,11 @@ public abstract class SimpleLink : Xlink
 | [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | 获取或设置简单链接的 arcrole。 |
 | [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | 获取或设置简单链接的 href URI。 |
 | [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | 获取或设置简单链接的 role。 |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置简单链接的 show 属性。 |
-| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置简单链接的 title。 |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | 获取或设置 simple link 的显示属性。 |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | 获取或设置 simple link 的标题。 |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | 获取链接类型。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Xlink](../xlink)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

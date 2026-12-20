@@ -1,7 +1,7 @@
 ---
-title: BankMailTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankMailTransactionResponseaspose.finance.ofx.bank/bankmailtransactionresponse 的集合。
+title: "BankMailTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankMailTransactionResponseaspose.finance.ofx.bank/bankmailtransactionresponse 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.bank/bankmailsyncresponse/bankmailtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/bankmailsyncresponse/bankmailtransactionres
 public List<BankMailTransactionResponse> BankMailTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankMailTransactionResponse](../../bankmailtransactionresponse)
 * class [BankMailSyncResponse](../../bankmailsyncresponse)

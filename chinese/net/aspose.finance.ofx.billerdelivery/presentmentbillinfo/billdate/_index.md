@@ -1,7 +1,7 @@
 ---
-title: BillDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账单日期。
+title: "BillDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账单日期。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate/
 public string BillDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

@@ -1,7 +1,7 @@
 ---
-title: SecurityListResponseMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SecurityListResponseMessageSetV1aspose.finance.ofx/securitylistresponsemessagesetv1 类的新实例。
+title: "SecurityListResponseMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SecurityListResponseMessageSetV1aspose.finance.ofx/securitylistresponsemessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylistresponsemessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylistres
 public SecurityListResponseMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
 * namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)

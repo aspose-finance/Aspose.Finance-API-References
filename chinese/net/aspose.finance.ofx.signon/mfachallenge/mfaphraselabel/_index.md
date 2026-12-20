@@ -1,7 +1,7 @@
 ---
-title: MFAPhraseLabel
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置文本挑战问题。此问题应尽可能适合向用户显示。
+title: "MFAPhraseLabel"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置文本挑战问题。此问题应尽可能适合向用户显示。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
 public string MFAPhraseLabel { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MFAChallenge](../../mfachallenge)
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)

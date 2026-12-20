@@ -1,7 +1,7 @@
 ---
-title: "Context"
+title: "上下文"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "此类包含实体、期间和情景，它们共同提供理解项目值的适当上下文。"
+description: "此类包含实体、期间和情景，它们共同提供理解项目值所需的适当上下文。"
 type: docs
 weight: 6570
 url: /zh/net/aspose.finance.xbrl/context/
@@ -29,7 +29,7 @@ public class Context
 | [Period](../../aspose.finance.xbrl/context/period) { get; set; } | 获取或设置上下文的期间。 |
 | [Scenario](../../aspose.finance.xbrl/context/scenario) { get; set; } | 获取或设置上下文的情景。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforequest/email/
 public string Email { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoRequest](../../changeuserinforequest)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)

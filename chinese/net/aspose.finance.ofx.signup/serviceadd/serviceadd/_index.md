@@ -1,7 +1,7 @@
 ---
-title: ServiceAdd
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ServiceAddaspose.finance.ofx.signup/serviceadd 类的新实例。
+title: "ServiceAdd"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ServiceAddaspose.finance.ofx.signup/serviceadd 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/serviceadd/serviceadd/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/serviceadd/serviceadd/
 public ServiceAdd()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ServiceAdd](../../serviceadd)
 * namespace [Aspose.Finance.Ofx.Signup](../../serviceadd)

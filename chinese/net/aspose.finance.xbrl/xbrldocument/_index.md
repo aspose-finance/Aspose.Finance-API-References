@@ -18,25 +18,25 @@ public class XbrlDocument
 
 | 名称 | 描述 |
 | --- | --- |
-| [XbrlDocument](xbrldocument#constructor)() | 初始化 XbrlDocument 类的新实例。 |
-| [XbrlDocument](xbrldocument#constructor_1)(string) | 初始化 XbrlDocument 类的新实例并打开文件。 |
-| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | 初始化 XbrlDocument 类的新实例并打开文件。 |
+| [XbrlDocument](xbrldocument#constructor)() | 初始化 XbrlDocument 类的新实例 |
+| [XbrlDocument](xbrldocument#constructor_1)(string) | 初始化 XbrlDocument 类的新实例并打开文件 |
+| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | 初始化 XbrlDocument 类的新实例并打开文件 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances) { get; } | 获取 XBRL 实例集合。 |
+| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances) { get; } | 获取 XBRL 实例集合 |
 
 ## 方法
 
 | 名称 | 描述 |
 | --- | --- |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_1)(string) | 创建并保存 XBRL 文件到磁盘。 |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save#save)(Stream, SaveOptions) | 将 XbrlDocument 保存到流。 |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_1)(string) | 创建并将 XBRL 文件保存到磁盘。 |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save)(Stream, SaveOptions) | 将 XbrlDocument 保存到流中。 |
 | [Save](../../aspose.finance.xbrl/xbrldocument/save#save_2)(string, SaveOptions) | 将 XbrlDocument 保存到磁盘。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

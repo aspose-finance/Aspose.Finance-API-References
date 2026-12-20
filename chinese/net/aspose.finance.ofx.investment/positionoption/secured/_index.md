@@ -1,5 +1,5 @@
 ---
-title: "Secured"
+title: "已担保"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置期权的担保方式。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/positionoption/secured/
 public SecuredEnum Secured { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SecuredEnum](../../securedenum)
 * class [PositionOption](../../positionoption)

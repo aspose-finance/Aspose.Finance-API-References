@@ -1,7 +1,7 @@
 ---
-title: LoanMaturityDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置预期的贷款结束日期。
+title: "LoanMaturityDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置预期的贷款结束日期。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/loandetailtype/loanmaturitydate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loandetailtype/loanmaturitydate/
 public string LoanMaturityDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanDetailType](../../loandetailtype)
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)

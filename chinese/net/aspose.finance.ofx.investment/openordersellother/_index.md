@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderSellOther"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "开放订单卖出其他类."
+description: "开放订单卖出其他类。"
 type: docs
 weight: 3310
 url: /zh/net/aspose.finance.ofx.investment/openordersellother/
 ---
 ## OpenOrderSellOther class
 
-开放订单卖出其他类.
+开放订单卖出其他类。
 
 ```csharp
 public class OpenOrderSellOther : AbstractOpenOrder
@@ -25,9 +25,9 @@ public class OpenOrderSellOther : AbstractOpenOrder
 | 名称 | 描述 |
 | --- | --- |
 | [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | 获取或设置 [`GeneralOpenOrder`](../generalopenorder)。 |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellother/unittype) { get; set; } | 获取或设置单位的含义。 |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellother/unittype) { get; set; } | 获取或设置单位表示的含义。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractOpenOrder](../abstractopenorder)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

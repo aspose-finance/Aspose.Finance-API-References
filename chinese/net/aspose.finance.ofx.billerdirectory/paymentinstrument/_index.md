@@ -18,7 +18,7 @@ public class PaymentInstrument
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentInstrument](paymentinstrument)() | 初始化一个新的 [`PaymentInstrument`](../paymentinstrument) 类的实例。 |
+| [PaymentInstrument](paymentinstrument)() | 初始化一个新的 [`PaymentInstrument`](../paymentinstrument) 类实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class PaymentInstrument
 | [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand) { get; set; } | 获取或设置给定支付类型的接受品牌。 |
 | [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype) { get; set; } | 获取或设置支付类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: TransactionAmount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易金额。
+title: "TransactionAmount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易金额。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/transactionamount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/stopchecknumber/transactionamount/
 public string TransactionAmount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StopCheckNumber](../../stopchecknumber)
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)

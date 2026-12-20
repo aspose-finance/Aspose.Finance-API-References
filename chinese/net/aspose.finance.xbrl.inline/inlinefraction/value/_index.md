@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinefraction/value/
 public string Value { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineFraction](../../inlinefraction)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)

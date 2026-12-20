@@ -1,7 +1,7 @@
 ---
-title: FIId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此证券的 FI ID 编号。
+title: "FIId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此证券的 FI ID 编号。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid/
 public string FIId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GeneralSecurityInfo](../../generalsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)

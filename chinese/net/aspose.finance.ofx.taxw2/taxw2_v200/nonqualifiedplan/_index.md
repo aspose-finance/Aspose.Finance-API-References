@@ -1,7 +1,7 @@
 ---
-title: NonqualifiedPlan
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置非合格计划。
+title: "NonqualifiedPlan"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置非合格计划。"
 type: docs
 weight: 120
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/nonqualifiedplan/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/nonqualifiedplan/
 public string NonqualifiedPlan { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2_V200](../../taxw2_v200)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)

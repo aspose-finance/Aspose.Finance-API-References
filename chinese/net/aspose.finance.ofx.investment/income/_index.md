@@ -1,5 +1,5 @@
 ---
-title: "Income"
+title: "收入"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "投资收入类。"
 type: docs
@@ -18,13 +18,13 @@ public class Income : AbstractInvestmentTransaction
 
 | 名称 | 描述 |
 | --- | --- |
-| [Income](income)() | 初始化 [`Income`](../income) 类的新实例。 |
+| [Income](income)() | 初始化一个新的 [`Income`](../income) 类实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/income/currency) { get; set; } | 获取或设置[`Currency`](./currency)。 |
+| [Currency](../../aspose.finance.ofx.investment/income/currency) { get; set; } | 获取或设置 [`Currency`](./currency)。 |
 | [IncomeType](../../aspose.finance.ofx.investment/income/incometype) { get; set; } | 获取或设置投资收入类型。 |
 | [Investment401kSource](../../aspose.finance.ofx.investment/income/investment401ksource) { get; set; } | 获取或设置此交易的资金来源。 |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | 获取或设置 [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)。 |
@@ -36,7 +36,7 @@ public class Income : AbstractInvestmentTransaction
 | [Total](../../aspose.finance.ofx.investment/income/total) { get; set; } | 获取或设置交易总额。 |
 | [Withholding](../../aspose.finance.ofx.investment/income/withholding) { get; set; } | 获取或设置联邦税预扣。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)

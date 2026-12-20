@@ -1,7 +1,7 @@
 ---
-title: DueDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置发生的日期。
+title: "到期日期"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置发生的日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.wiretransfer/wirerequest/duedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirerequest/duedate/
 public string DueDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireRequest](../../wirerequest)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)

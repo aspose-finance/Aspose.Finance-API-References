@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/abstractsyncrequest/refresh/
 public bool Refresh { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSyncRequest](../../abstractsyncrequest)
 * namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)

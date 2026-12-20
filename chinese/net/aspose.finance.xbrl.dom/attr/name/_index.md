@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/attr/name/
 public string Name { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)

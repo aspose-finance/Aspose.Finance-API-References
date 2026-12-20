@@ -1,14 +1,14 @@
 ---
 title: "OtherEnroll"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "其他一些注册过程"
+description: "其他注册流程"
 type: docs
 weight: 4630
 url: /zh/net/aspose.finance.ofx.profile/otherenroll/
 ---
 ## OtherEnroll class
 
-其他一些注册过程
+其他注册流程
 
 ```csharp
 public class OtherEnroll
@@ -24,9 +24,9 @@ public class OtherEnroll
 
 | 名称 | 描述 |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | 获取或设置向消费者说明下一步操作的消息。 |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | 获取或设置给消费者的下一步操作消息。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

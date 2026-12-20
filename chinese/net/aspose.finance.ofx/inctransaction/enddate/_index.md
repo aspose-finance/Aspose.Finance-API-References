@@ -1,7 +1,7 @@
 ---
-title: 结束日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置请求的对账单结束日期
+title: "EndDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置请求的对账单结束日期"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/inctransaction/enddate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/inctransaction/enddate/
 public string EndDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IncTransaction](../../inctransaction)
 * namespace [Aspose.Finance.Ofx](../../inctransaction)

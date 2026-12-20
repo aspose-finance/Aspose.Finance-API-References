@@ -1,7 +1,7 @@
 ---
-title: DomesticTransferFee
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置国内电汇的标准费用。
+title: "DomesticTransferFee"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置国内电汇的标准费用。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransfe
 public string DomesticTransferFee { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)

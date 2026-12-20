@@ -1,7 +1,7 @@
 ---
-title: AdvancedEIC
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置预付 EIC 金额。
+title: "AdvancedEIC"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置预付 EIC 金额。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/advancedeic/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v200/advancedeic/
 public string AdvancedEIC { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2_V200](../../taxw2_v200)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)

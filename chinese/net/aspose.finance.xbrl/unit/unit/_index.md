@@ -1,7 +1,7 @@
 ---
-title: 单位
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Unitaspose.finance.xbrl/unit 类的新实例。
+title: "Unit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Unitaspose.finance.xbrl/unit 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/unit/unit/
@@ -16,9 +16,9 @@ public Unit(UnitType type)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| type | UnitType | 单元类型。 |
+| type | UnitType | 单位类型。 |
 
-### 另请参阅
+### 另请参见
 
 * enum [UnitType](../../unittype)
 * class [Unit](../../unit)

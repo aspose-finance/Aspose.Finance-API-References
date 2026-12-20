@@ -1,20 +1,20 @@
 ---
-title: ProfileUpdateDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此金融机构支持的任何服务的个人资料信息上次更新的日期和时间。
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此金融机构支持的任何服务的个人资料信息最近更新时间的日期和时间。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.signon/signonresponse/profileupdatedate/
 ---
 ## SignonResponse.ProfileUpdateDate property
 
-获取或设置此金融机构支持的任何服务的个人资料信息上次更新的日期和时间。
+获取或设置此金融机构支持的任何服务的个人资料信息最近更新时间的日期和时间。
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonResponse](../../signonresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)

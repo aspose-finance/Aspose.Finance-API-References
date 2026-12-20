@@ -1,7 +1,7 @@
 ---
-title: SecurityId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 SecurityIdaspose.finance.ofx.investment/returnofcapital/securityid。
+title: "SecurityId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 SecurityIdaspose.finance.ofx.investment/returnofcapital/securityid。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/returnofcapital/securityid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/returnofcapital/securityid/
 public SecurityId SecurityId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityId](../../../aspose.finance.ofx/securityid)
 * class [ReturnOfCapital](../../returnofcapital)

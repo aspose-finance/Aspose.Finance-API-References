@@ -1,7 +1,7 @@
 ---
-title: 验证错误
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取验证错误的集合。
+title: "ValidationErrors"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取验证错误的集合。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.xbrl/xbrlinstance/validationerrors/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/validationerrors/
 public List<ValidationError> ValidationErrors { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror)
 * class [XbrlInstance](../../xbrlinstance)

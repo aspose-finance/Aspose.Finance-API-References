@@ -1,20 +1,20 @@
 ---
-title: "State"
+title: "状态"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置学生地址州。"
+description: "获取或设置学生地址的州。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1098/studentaddress/state/
 ---
 ## StudentAddress.State property
 
-获取或设置学生地址州。
+获取或设置学生地址的州。
 
 ```csharp
 public string State { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StudentAddress](../../studentaddress)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)

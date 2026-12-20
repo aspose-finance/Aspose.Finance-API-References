@@ -28,7 +28,7 @@ public class PresentmentDeliveryId
 | [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom) { get; set; } | 获取或设置 [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) 的来源。 |
 | [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate) { get; set; } | 获取或设置账单向请求方客户端提供的日期和时间。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

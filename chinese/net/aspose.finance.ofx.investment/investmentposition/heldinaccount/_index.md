@@ -1,7 +1,7 @@
 ---
-title: HeldinAccount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置子账户类型。
+title: "HeldinAccount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置子账户类型。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/investmentposition/heldinaccount/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentposition/heldinaccount/
 public SubAccountEnum HeldinAccount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [SubAccountEnum](../../subaccountenum)
 * class [InvestmentPosition](../../investmentposition)

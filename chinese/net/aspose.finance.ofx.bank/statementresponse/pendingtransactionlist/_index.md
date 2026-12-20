@@ -1,20 +1,20 @@
 ---
-title: PendingTransactionList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PendingTransactionListaspose.finance.ofx.bank/statementresponse/pendingtransactionlist 的来源。
+title: "PendingTransactionList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PendingTransactionListaspose.finance.ofx.bank/statementresponse/pendingtransactionlist 的 from。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.bank/statementresponse/pendingtransactionlist/
 ---
 ## StatementResponse.PendingTransactionList property
 
-获取或设置 `PendingTransactionList` 的来源。
+获取或设置 `PendingTransactionList` 的来源.
 
 ```csharp
 public PendingTransactionList PendingTransactionList { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PendingTransactionList](../../../aspose.finance.ofx/pendingtransactionlist)
 * class [StatementResponse](../../statementresponse)

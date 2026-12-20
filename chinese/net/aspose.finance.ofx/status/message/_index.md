@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/status/message/
 public string Message { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Status](../../status)
 * namespace [Aspose.Finance.Ofx](../../status)

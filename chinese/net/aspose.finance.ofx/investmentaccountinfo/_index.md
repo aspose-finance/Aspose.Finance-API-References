@@ -25,13 +25,13 @@ public class InvestmentAccountInfo : AbstractAccountInfo
 | 名称 | 描述 |
 | --- | --- |
 | [Checking](../../aspose.finance.ofx/investmentaccountinfo/checking) { get; set; } | 获取或设置账户是否具有支票写入权限。 |
-| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom) { get; set; } | 获取或设置[`InvestmentAccount`](../investmentaccount) 的来源。 |
+| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom) { get; set; } | 获取或设置[`InvestmentAccount`](../investmentaccount)的形式。 |
 | [InvestmentAccountType](../../aspose.finance.ofx/investmentaccountinfo/investmentaccounttype) { get; set; } | 获取或设置账户的类型。 |
 | [OptionLevel](../../aspose.finance.ofx/investmentaccountinfo/optionlevel) { get; set; } | 获取或设置期权交易权限的文本描述。 |
 | [ServiceStatus](../../aspose.finance.ofx/investmentaccountinfo/servicestatus) { get; set; } | 获取或设置账户的投资报表下载激活状态。 |
 | [UsProductType](../../aspose.finance.ofx/investmentaccountinfo/usproducttype) { get; set; } | 获取或设置账户的分类。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccountInfo](../abstractaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

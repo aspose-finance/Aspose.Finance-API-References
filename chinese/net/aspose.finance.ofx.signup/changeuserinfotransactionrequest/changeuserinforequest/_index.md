@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest。
+title: "ChangeUserInfoRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeus
 public ChangeUserInfoRequest ChangeUserInfoRequest { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoRequest](../../changeuserinforequest)
 * class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest)

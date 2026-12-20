@@ -1,14 +1,14 @@
 ---
 title: "Portion"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "具有特定资产分类的共同基金份额。"
+description: "具有特定资产分类的共同基金部分。"
 type: docs
 weight: 5150
 url: /zh/net/aspose.finance.ofx.securitieslist/portion/
 ---
 ## Portion class
 
-具有特定资产分类的共同基金份额。
+具有特定资产分类的共同基金部分。
 
 ```csharp
 public class Portion
@@ -25,9 +25,9 @@ public class Portion
 | 名称 | 描述 |
 | --- | --- |
 | [AssetClass](../../aspose.finance.ofx.securitieslist/portion/assetclass) { get; set; } | 获取或设置资产类别。 |
-| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent) { get; set; } | 获取或设置基金中属于此资产类别的比例。 |
+| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent) { get; set; } | 获取或设置基金中属于此资产类别的百分比。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

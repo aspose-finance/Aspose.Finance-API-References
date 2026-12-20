@@ -1,7 +1,7 @@
 ---
-title: AccountInfoTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 AccountInfoTransactionResponseaspose.finance.ofx.signup/accountinfotransactionresponse 类的新实例。
+title: "AccountInfoTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 AccountInfoTransactionResponseaspose.finance.ofx.signup/accountinfotransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signup/accountinfotransactionresponse/accountinfotransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/accountinfotransactionresponse/accountinf
 public AccountInfoTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountInfoTransactionResponse](../../accountinfotransactionresponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse)

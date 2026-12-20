@@ -27,7 +27,7 @@ public class RecurringInterRequest : AbstractRecurringInterRequest
 | [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest) { get; set; } | 获取或设置 [`InterRequest`](./interrequest)。 |
 | [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions) { get; set; } | 获取或设置 [`RecurringInstructions`](./recurringinstructions)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)

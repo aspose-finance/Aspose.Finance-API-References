@@ -19,10 +19,10 @@ public enum ClientRoutingEnum
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | NONE | `0` | 客户端无法执行任何路由。所有 URL 必须相同。所有消息集共享单一登录域。 |
-| SERVICE | `1` | 客户端可以执行有限的路由。 |
-| MSGSET | `2` | 客户端可以在消息集层面进行路由。每个消息集可以拥有不同的 URL 和/或登录域。 |
+| SERVICE | `1` | 客户端可以执行有限路由。 |
+| MSGSET | `2` | 客户端可以在消息集级别进行路由。每个消息集可以拥有不同的 URL 和/或登录域。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

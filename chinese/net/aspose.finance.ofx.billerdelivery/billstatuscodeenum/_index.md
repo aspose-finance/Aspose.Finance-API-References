@@ -18,14 +18,14 @@ public enum BillStatusCodeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| WITHDRAWN | `0` | 开票方或发布者不再希望显示此账单。 |
-| UNDELIVERABLE | `1` | 尝试及时向消费者交付此账单的操作已失败。此状态通常不在向消费者展示账单时使用。然而，使用此状态的通知涵盖了许多有用的情况。 |
+| WITHDRAWN | `0` | 账单发行者或发布者不再希望显示此账单。 |
+| UNDELIVERABLE | `1` | 及时向消费者递送此账单的尝试已失败。此状态通常不在向消费者展示账单时使用。然而，使用此状态的通知涵盖了许多有用的情况。 |
 | NEW | `2` | 服务器尚未将账单发送给客户端或客户端代理。这是账单的初始状态码。 |
 | DELIVERED | `3` | 服务器已将账单发送给客户端或客户端代理。 |
-| VIEWED | `4` | 客户已查看账单。表示之前的状态为 DELIVERED。 |
-| RETIRED | `5` | 客户不再希望查看此账单。表示之前的状态为 DELIVERED。 |
+| VIEWED | `4` | 客户已查看账单。表示之前的状态为 DELIVERED。 |
+| RETIRED | `5` | 客户不再希望查看此账单。表示之前的状态为 DELIVERED。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

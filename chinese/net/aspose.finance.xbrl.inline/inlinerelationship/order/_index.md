@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinerelationship/order/
 public decimal Order { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineRelationship](../../inlinerelationship)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)

@@ -1,7 +1,7 @@
 ---
-title: AmortizationTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse 的集合。
+title: "AmortizationTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransaction
 public List<AmortizationTransactionResponse> AmortizationTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransactionResponse](../../../aspose.finance.ofx.loan/amortizationtransactionresponse)
 * class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)

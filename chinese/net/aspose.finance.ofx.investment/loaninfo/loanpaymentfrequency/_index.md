@@ -1,7 +1,7 @@
 ---
-title: LoanPaymentFrequency
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款还款频率。
+title: "贷款付款频率"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款还款频率。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency/
 public InvestmentFrequencyEnum LoanPaymentFrequency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [InvestmentFrequencyEnum](../../../aspose.finance.ofx/investmentfrequencyenum)
 * class [LoanInfo](../../loaninfo)

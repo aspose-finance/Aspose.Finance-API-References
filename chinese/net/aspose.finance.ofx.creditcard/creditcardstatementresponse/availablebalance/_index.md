@@ -1,20 +1,20 @@
 ---
-title: AvailableBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AvailableBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance 的来源。
+title: "AvailableBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AvailableBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance 的来源."
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance/
 ---
 ## CreditCardStatementResponse.AvailableBalance property
 
-获取或设置 `AvailableBalance` 的来源。
+获取或设置 `AvailableBalance` 的来源.
 
 ```csharp
 public AvailableBalance AvailableBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AvailableBalance](../../../aspose.finance.ofx/availablebalance)
 * class [CreditCardStatementResponse](../../creditcardstatementresponse)

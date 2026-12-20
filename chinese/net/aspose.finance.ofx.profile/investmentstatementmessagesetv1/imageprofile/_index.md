@@ -1,7 +1,7 @@
 ---
-title: ImageProfile
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ImageProfileaspose.finance.ofx.profile/investmentstatementmessagesetv1/imageprofile。
+title: "ImageProfile"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ImageProfileaspose.finance.ofx.profile/investmentstatementmessagesetv1/imageprofile。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/imageprofile/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/imagepro
 public ImageProfile ImageProfile { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageProfile](../../imageprofile)
 * class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)

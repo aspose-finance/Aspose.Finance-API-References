@@ -1,7 +1,7 @@
 ---
-title: SecurityListTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 SecurityListTransactionResponseaspose.finance.ofx.securitieslist/securitylisttransactionresponse 的集合。
+title: "SecurityListTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 SecurityListTransactionResponseaspose.finance.ofx.securitieslist/securitylisttransactionresponse 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttra
 public List<SecurityListTransactionResponse> SecurityListTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityListTransactionResponse](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse)
 * class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)

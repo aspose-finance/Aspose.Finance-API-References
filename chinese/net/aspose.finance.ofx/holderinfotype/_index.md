@@ -24,10 +24,10 @@ public class HolderInfoType
 
 | 名称 | 描述 |
 | --- | --- |
-| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder) { get; set; } | 获取或设置 [`AccountHolderType`](../accountholdertype) 的主要持有人。 |
-| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder) { get; set; } | 获取或设置 [`AccountHolderType`](../accountholdertype) 的次要持有人。 |
+| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder) { get; set; } | 获取或设置 [`AccountHolderType`](../accountholdertype) 的主要值。 |
+| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder) { get; set; } | 获取或设置 [`AccountHolderType`](../accountholdertype) 的次要值。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: IntraTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse 类的新实例。
+title: "IntraTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/intratransactionresponse/intratransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intratransactionresponse/intratransactionre
 public IntraTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraTransactionResponse](../../intratransactionresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../intratransactionresponse)

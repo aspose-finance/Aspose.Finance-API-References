@@ -1,7 +1,7 @@
 ---
-title: PositionDownload
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 FI 服务器是否下载投资报表持仓。
+title: "PositionDownload"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FI 服务器是否下载投资报表持仓。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/positiondownload/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/position
 public bool PositionDownload { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)

@@ -1,7 +1,7 @@
 ---
-title: SecurityRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SecurityRequestaspose.finance.ofx.securitieslist/securityrequest 类的新实例。
+title: "SecurityRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SecurityRequestaspose.finance.ofx.securitieslist/securityrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.securitieslist/securityrequest/securityrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securityrequest/securityrequest/
 public SecurityRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityRequest](../../securityrequest)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)

@@ -1,7 +1,7 @@
 ---
 title: "OtherInfo"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "使用此类来表示除债务、共同基金、期权和股票之外的证券类型。"
+description: "使用此类来处理除债务、共同基金、期权和股票之外的证券类型。"
 type: docs
 weight: 5140
 url: /zh/net/aspose.finance.ofx.securitieslist/otherinfo/
@@ -29,7 +29,7 @@ public class OtherInfo : AbstractSecurityInfo
 | [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | 获取或设置 [`GeneralSecurityInfo`](../generalsecurityinfo)。 |
 | [TypeDescription](../../aspose.finance.ofx.securitieslist/otherinfo/typedescription) { get; set; } | 获取或设置证券类型的描述。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)

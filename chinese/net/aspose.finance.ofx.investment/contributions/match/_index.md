@@ -1,20 +1,20 @@
 ---
 title: "Match"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置雇主匹配贡献。"
+description: "获取或设置雇主匹配捐款。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/contributions/match/
 ---
 ## Contributions.Match property
 
-获取或设置雇主匹配贡献。
+获取或设置雇主匹配捐款。
 
 ```csharp
 public string Match { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

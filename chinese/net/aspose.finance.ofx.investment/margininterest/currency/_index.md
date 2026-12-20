@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/margininterest/currency/
 public Currency Currency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Currency](../../../aspose.finance.ofx/currency)
 * class [MarginInterest](../../margininterest)

@@ -1,7 +1,7 @@
 ---
-title: "连续项"
+title: "续接"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取 inline XBRL 文档中 InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation 的集合"
+description: "获取 inline XBRL 文档中 InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation 的集合。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/continuations/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/continuations/
 public List<InlineContinuation> Continuations { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineContinuation](../../inlinecontinuation)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

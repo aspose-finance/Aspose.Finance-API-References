@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/calculationarc/weight/
 public decimal Weight { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [CalculationArc](../../calculationarc)
 * namespace [Aspose.Finance.Xbrl](../../calculationarc)

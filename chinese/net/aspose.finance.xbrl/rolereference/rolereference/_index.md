@@ -1,7 +1,7 @@
 ---
-title: RoleReference
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 RoleReferenceaspose.finance.xbrl/rolereference 类的新实例。
+title: "RoleReference"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 RoleReferenceaspose.finance.xbrl/rolereference 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/rolereference/rolereference/
@@ -19,7 +19,7 @@ public RoleReference(RoleType roleType)
 | href | href URI。 |
 | roleURI | 角色 URI。 |
 
-### 另请参阅
+### 另请参见
 
 * class [RoleType](../../roletype)
 * class [RoleReference](../../rolereference)

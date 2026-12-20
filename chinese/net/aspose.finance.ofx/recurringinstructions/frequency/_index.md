@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/recurringinstructions/frequency/
 public FrequencyEnum Frequency { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [FrequencyEnum](../../frequencyenum)
 * class [RecurringInstructions](../../recurringinstructions)

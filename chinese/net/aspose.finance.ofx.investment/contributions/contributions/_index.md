@@ -1,7 +1,7 @@
 ---
-title: Contributions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 Contributionsaspose.finance.ofx.investment/contributions 类的新实例。
+title: "Contributions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 Contributionsaspose.finance.ofx.investment/contributions 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/contributions/contributions/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/contributions/contributions/
 public Contributions()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)

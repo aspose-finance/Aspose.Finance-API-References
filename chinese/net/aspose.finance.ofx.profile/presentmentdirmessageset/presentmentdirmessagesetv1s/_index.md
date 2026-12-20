@@ -1,7 +1,7 @@
 ---
-title: PresentmentDirMessageSetV1s
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 PresentmentDirMessageSetV1aspose.finance.ofx.profile/presentmentdirmessagesetv1 的集合。
+title: "PresentmentDirMessageSetV1s"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 PresentmentDirMessageSetV1aspose.finance.ofx.profile/presentmentdirmessagesetv1 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirm
 public List<PresentmentDirMessageSetV1> PresentmentDirMessageSetV1s { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentDirMessageSetV1](../../presentmentdirmessagesetv1)
 * class [PresentmentDirMessageSet](../../presentmentdirmessageset)

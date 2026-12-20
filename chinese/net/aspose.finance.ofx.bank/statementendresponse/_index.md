@@ -28,7 +28,7 @@ public class StatementEndResponse
 | [Closings](../../aspose.finance.ofx.bank/statementendresponse/closings) { get; set; } | 获取或设置 [`Closing`](../closing) 的集合。 |
 | [Currency](../../aspose.finance.ofx.bank/statementendresponse/currency) { get; set; } | 获取或设置用于结算信息的默认货币。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

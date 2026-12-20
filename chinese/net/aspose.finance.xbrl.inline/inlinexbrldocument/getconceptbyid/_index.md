@@ -1,7 +1,7 @@
 ---
-title: GetConceptById
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取具有指定 id 的上下文。
+title: "GetConceptById"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取具有指定 id 的上下文。"
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
@@ -16,13 +16,13 @@ public Concept GetConceptById(string conceptId)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| conceptId | String | Context id |
+| conceptId | String | 上下文 id |
 
 ### 返回值
 
-The context.
+上下文。
 
-### 另请参阅
+### 另请参见
 
 * class [Concept](../../../aspose.finance.xbrl/concept)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

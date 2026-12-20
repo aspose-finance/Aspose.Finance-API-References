@@ -1,7 +1,7 @@
 ---
-title: IsTextBlock
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 检查此项是否为文本块。
+title: "IsTextBlock"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "检查此项是否为文本块。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.xbrl/item/istextblock/
@@ -16,9 +16,9 @@ public bool IsTextBlock()
 
 ### 返回值
 
-如果它是文本块，则返回 true；否则返回 false。
+如果它是文本块，返回 true；否则返回 false。
 
-### 另请参阅
+### 另请参见
 
 * class [Item](../../item)
 * namespace [Aspose.Finance.Xbrl](../../item)

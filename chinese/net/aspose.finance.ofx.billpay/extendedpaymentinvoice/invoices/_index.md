@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/
 public List<Invoice> Invoices { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Invoice](../../../aspose.finance.ofx/invoice)
 * class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)

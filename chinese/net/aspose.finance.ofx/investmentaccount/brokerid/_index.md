@@ -1,20 +1,20 @@
 ---
-title: BrokerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置金融机构的唯一标识符。
+title: "BrokerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FI 的唯一标识符。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/investmentaccount/brokerid/
 ---
 ## InvestmentAccount.BrokerId property
 
-获取或设置金融机构的唯一标识符。
+获取或设置 FI 的唯一标识符。
 
 ```csharp
 public string BrokerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentAccount](../../investmentaccount)
 * namespace [Aspose.Finance.Ofx](../../investmentaccount)

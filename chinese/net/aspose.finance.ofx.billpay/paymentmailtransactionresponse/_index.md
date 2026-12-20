@@ -18,7 +18,7 @@ public class PaymentMailTransactionResponse : AbstractTransactionResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [PaymentMailTransactionResponse](paymentmailtransactionresponse)() | 初始化一个新的 [`PaymentMailTransactionResponse`](../paymentmailtransactionresponse) 类实例。 |
+| [PaymentMailTransactionResponse](paymentmailtransactionresponse)() | 初始化[`PaymentMailTransactionResponse`](../paymentmailtransactionresponse)类的新实例。 |
 
 ## 属性
 
@@ -26,11 +26,11 @@ public class PaymentMailTransactionResponse : AbstractTransactionResponse
 | --- | --- |
 | [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | 获取或设置在事务响应中回显的数据 |
 | [OfxExtension](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
-| [PaymentMailResponse](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse) { get; set; } | 获取或设置 [`PaymentMailResponse`](./paymentmailresponse)。 |
+| [PaymentMailResponse](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse) { get; set; } | 获取或设置[`PaymentMailResponse`](./paymentmailresponse)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

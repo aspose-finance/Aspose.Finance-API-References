@@ -1,7 +1,7 @@
 ---
-title: IsExplicit
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此维度成员是否为显式。
+title: "IsExplicit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此维度成员是否为显式。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.xbrl/dimensionmember/isexplicit/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/dimensionmember/isexplicit/
 public bool IsExplicit { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DimensionMember](../../dimensionmember)
 * namespace [Aspose.Finance.Xbrl](../../dimensionmember)

@@ -1,20 +1,20 @@
 ---
-title: AvailableDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置资金可用的日期（价值日期）.
+title: "AvailableDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置资金可用的日期（价值日期）。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/statementtransaction/availabledate/
 ---
 ## StatementTransaction.AvailableDate property
 
-获取或设置资金可用的日期（价值日期）。
+获取或设置资金可用日期（价值日期）。
 
 ```csharp
 public string AvailableDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransaction](../../statementtransaction)
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)

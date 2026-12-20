@@ -18,7 +18,7 @@ public class CreditCardStatementResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [CreditCardStatementResponse](creditcardstatementresponse)() | 初始化 [`CreditCardStatementResponse`](../creditcardstatementresponse) 类的新实例。 |
+| [CreditCardStatementResponse](creditcardstatementresponse)() | 初始化一个新的 [`CreditCardStatementResponse`](../creditcardstatementresponse) 类的实例。 |
 
 ## 属性
 
@@ -38,7 +38,7 @@ public class CreditCardStatementResponse
 | [PendingTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist) { get; set; } | 获取或设置 [`PendingTransactionList`](./pendingtransactionlist) 的来源。 |
 | [RewardInfo](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo) { get; set; } | 获取或设置 [`RewardInfoType`](../../aspose.finance.ofx/rewardinfotype)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
 * assembly [Aspose.Finance](../../)

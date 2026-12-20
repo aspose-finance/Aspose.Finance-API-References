@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/webenroll/url/
 public string Url { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WebEnroll](../../webenroll)
 * namespace [Aspose.Finance.Ofx.Profile](../../webenroll)

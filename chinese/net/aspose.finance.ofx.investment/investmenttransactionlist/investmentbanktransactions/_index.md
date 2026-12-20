@@ -1,20 +1,20 @@
 ---
-title: InvestmentBankTransactions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction 的集合。
+title: "InvestmentBankTransactions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置以下集合的 InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction."
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.investment/investmenttransactionlist/investmentbanktransactions/
 ---
 ## InvestmentTransactionList.InvestmentBankTransactions property
 
-获取或设置 [`InvestmentBankTransaction`](../../investmentbanktransaction) 的集合。
+获取或设置以下集合的 [`InvestmentBankTransaction`](../../investmentbanktransaction).
 
 ```csharp
 public List<InvestmentBankTransaction> InvestmentBankTransactions { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentBankTransaction](../../investmentbanktransaction)
 * class [InvestmentTransactionList](../../investmenttransactionlist)

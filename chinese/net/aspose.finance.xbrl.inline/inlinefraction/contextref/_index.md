@@ -1,20 +1,20 @@
 ---
-title: ContextRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineFractionaspose.finance.xbrl.inline/inlinefraction 的 Contextaspose.finance.xbrl/context 引用。
+title: "ContextRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineFractionaspose.finance.xbrl.inline/inlinefraction 的 Contextaspose.finance.xbrl/context 引用。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl.inline/inlinefraction/contextref/
 ---
 ## InlineFraction.ContextRef property
 
-获取或设置 [`InlineFraction`](../../inlinefraction) 的 [`Context`](../../../aspose.finance.xbrl/context) 引用。
+获取或设置 [`Context`](../../../aspose.finance.xbrl/context) 对于 [`InlineFraction`](../../inlinefraction) 的引用。
 
 ```csharp
 public Context ContextRef { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../../aspose.finance.xbrl/context)
 * class [InlineFraction](../../inlinefraction)

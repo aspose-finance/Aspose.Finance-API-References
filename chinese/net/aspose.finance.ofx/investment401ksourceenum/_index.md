@@ -8,7 +8,7 @@ url: /zh/net/aspose.finance.ofx/investment401ksourceenum/
 ---
 ## Investment401kSourceEnum enumeration
 
-针对 401(k) 账户，资金来源类型 enum。
+针对 401(k) 账户，资金来源类型枚举。
 
 ```csharp
 public enum Investment401kSourceEnum
@@ -24,9 +24,9 @@ public enum Investment401kSourceEnum
 | PROFITSHARING | `3` | Profit Sharing |
 | ROLLOVER | `4` | Rollover |
 | OTHERVEST | `5` | Other Vest |
-| OTHERNONVEST | `6` | 其他 Nonvest |
+| OTHERNONVEST | `6` | Other Nonvest |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

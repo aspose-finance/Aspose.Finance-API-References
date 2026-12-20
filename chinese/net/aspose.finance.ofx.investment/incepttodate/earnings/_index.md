@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/incepttodate/earnings/
 public Earnings Earnings { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * class [InceptToDate](../../incepttodate)

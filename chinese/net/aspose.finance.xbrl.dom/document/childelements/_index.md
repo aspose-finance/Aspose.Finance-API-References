@@ -1,7 +1,7 @@
 ---
-title: ChildElements
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取子元素。
+title: "ChildElements"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取子元素。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.xbrl.dom/document/childelements/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/document/childelements/
 public ElementList ChildElements { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ElementList](../../elementlist)
 * class [Document](../../document)

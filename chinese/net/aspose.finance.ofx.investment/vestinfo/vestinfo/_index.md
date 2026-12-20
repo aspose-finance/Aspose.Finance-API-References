@@ -1,7 +1,7 @@
 ---
-title: VestInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 VestInfoaspose.finance.ofx.investment/vestinfo 类的新实例。
+title: "VestInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 VestInfoaspose.finance.ofx.investment/vestinfo 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/vestinfo/vestinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/vestinfo/vestinfo/
 public VestInfo()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [VestInfo](../../vestinfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)

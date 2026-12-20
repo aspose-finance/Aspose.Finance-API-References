@@ -1,7 +1,7 @@
 ---
-title: FindBillerTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 FindBillerTransactionResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse 的集合。
+title: "FindBillerTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FindBillerTransactionResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertra
 public List<FindBillerTransactionResponse> FindBillerTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerTransactionResponse](../../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse)
 * class [PresentmentDirResponseMessageSetV1](../../presentmentdirresponsemessagesetv1)

@@ -1,7 +1,7 @@
 ---
-title: SaveOptions
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 默认构造函数。
+title: "SaveOptions"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "默认构造函数。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/saveoptions/saveoptions/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/saveoptions/saveoptions/
 public SaveOptions()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SaveOptions](../../saveoptions)
 * namespace [Aspose.Finance.Ofx](../../saveoptions)

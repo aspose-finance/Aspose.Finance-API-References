@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.validator/validationerror/code/
 public ValidationErrorCode Code { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ValidationErrorCode](../../validationerrorcode)
 * class [ValidationError](../../validationerror)

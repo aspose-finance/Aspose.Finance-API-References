@@ -1,5 +1,5 @@
 ---
-title: "Links"
+title: "链接"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取 ReferenceLinkaspose.finance.xbrl/referencelink 的集合。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/referencelinkbaseref/links/
 public List<ReferenceLink> Links { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ReferenceLink](../../referencelink)
 * class [ReferenceLinkbaseRef](../../referencelinkbaseref)

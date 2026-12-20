@@ -1,7 +1,7 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此待处理交易集合生成的日期和时间。
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此待处理交易集合生成的日期和时间。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/pendingtransactionlist/dateasof/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/pendingtransactionlist/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PendingTransactionList](../../pendingtransactionlist)
 * namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)

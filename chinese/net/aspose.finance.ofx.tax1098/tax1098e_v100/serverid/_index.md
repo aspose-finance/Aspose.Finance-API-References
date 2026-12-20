@@ -1,7 +1,7 @@
 ---
-title: ServerId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置主机服务器分配给表单的 ID。
+title: "ServerId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置主机服务器分配给表单的 ID。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.tax1098/tax1098e_v100/serverid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098e_v100/serverid/
 public string ServerId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098E_V100](../../tax1098e_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100)

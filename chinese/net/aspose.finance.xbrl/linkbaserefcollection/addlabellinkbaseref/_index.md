@@ -1,7 +1,7 @@
 ---
-title: AddLabelLinkbaseRef
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 将 LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref 添加到集合中。
+title: "AddLabelLinkbaseRef"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "将 LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref 添加到集合中。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/addlabellinkbaseref/
@@ -16,9 +16,9 @@ public void AddLabelLinkbaseRef(string href)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| href | String | 标签链接库 href。 |
+| href | String | 标签链接库的 href。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRefCollection](../../linkbaserefcollection)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)

@@ -1,7 +1,7 @@
 ---
-title: AmountDue
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置应付的全额付款金额。
+title: "AmountDue"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置应付的全额付款金额。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue/
 public string AmountDue { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentBillInfo](../../presentmentbillinfo)
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)

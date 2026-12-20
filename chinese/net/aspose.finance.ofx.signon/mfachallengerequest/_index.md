@@ -26,7 +26,7 @@ public class MFAChallengeRequest
 | --- | --- |
 | [ClientDate](../../aspose.finance.ofx.signon/mfachallengerequest/clientdate) { get; set; } | 获取或设置来自客户端计算机的请求日期和时间。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)

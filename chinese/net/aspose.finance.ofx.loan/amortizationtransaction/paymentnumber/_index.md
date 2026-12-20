@@ -1,7 +1,7 @@
 ---
-title: PaymentNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款付款编号。
+title: "PaymentNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款付款编号。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.loan/amortizationtransaction/paymentnumber/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/amortizationtransaction/paymentnumber/
 public string PaymentNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransaction](../../amortizationtransaction)
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)

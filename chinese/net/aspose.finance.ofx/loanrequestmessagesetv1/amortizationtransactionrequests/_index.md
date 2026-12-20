@@ -1,20 +1,20 @@
 ---
-title: AmortizationTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AmortizationTransactionRequestaspose.finance.ofx.loan/amortizationtransactionrequest 的集合。
+title: "AmortizationTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AmortizationTransactionRequestaspose.finance.ofx.loan/amortizationtransactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/loanrequestmessagesetv1/amortizationtransactionrequests/
 ---
 ## LoanRequestMessageSetV1.AmortizationTransactionRequests property
 
-获取或设置 [`AmortizationTransactionRequest`](../../../aspose.finance.ofx.loan/amortizationtransactionrequest) 的集合.
+获取或设置 [`AmortizationTransactionRequest`](../../../aspose.finance.ofx.loan/amortizationtransactionrequest) 的集合。
 
 ```csharp
 public List<AmortizationTransactionRequest> AmortizationTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AmortizationTransactionRequest](../../../aspose.finance.ofx.loan/amortizationtransactionrequest)
 * class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)

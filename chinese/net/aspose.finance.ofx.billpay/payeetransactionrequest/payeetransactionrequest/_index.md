@@ -1,7 +1,7 @@
 ---
-title: PayeeTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest 类的新实例。
+title: "PayeeTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/payeetransactionrequest/payeetransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeetransactionrequest/payeetransaction
 public PayeeTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayeeTransactionRequest](../../payeetransactionrequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)

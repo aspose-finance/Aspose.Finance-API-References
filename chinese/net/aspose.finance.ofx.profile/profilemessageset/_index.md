@@ -18,7 +18,7 @@ public class ProfileMessageSet : AbstractMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [ProfileMessageSet](profilemessageset)() | 初始化 [`ProfileMessageSet`](../profilemessageset) 类的新实例。 |
+| [ProfileMessageSet](profilemessageset)() | 初始化一个新的 [`ProfileMessageSet`](../profilemessageset) 类的实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class ProfileMessageSet : AbstractMessageSet
 | --- | --- |
 | [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | 获取或设置 [`ProfileMessageSetV1`](./profilemessagesetv1) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSet](../abstractmessageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

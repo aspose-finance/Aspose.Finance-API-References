@@ -26,7 +26,7 @@ public class WebEnroll
 | --- | --- |
 | [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | 获取或设置用于启动注册流程的 URL。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

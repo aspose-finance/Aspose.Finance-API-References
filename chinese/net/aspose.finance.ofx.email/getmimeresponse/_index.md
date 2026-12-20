@@ -1,14 +1,14 @@
 ---
 title: "GetMimeResponse"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "MIME get 响应类。"
+description: "MIME 获取响应类。"
 type: docs
 weight: 2130
 url: /zh/net/aspose.finance.ofx.email/getmimeresponse/
 ---
 ## GetMimeResponse class
 
-MIME get 响应类。
+MIME 获取响应类。
 
 ```csharp
 public class GetMimeResponse
@@ -26,7 +26,7 @@ public class GetMimeResponse
 | --- | --- |
 | [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | 获取或设置 URL。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)

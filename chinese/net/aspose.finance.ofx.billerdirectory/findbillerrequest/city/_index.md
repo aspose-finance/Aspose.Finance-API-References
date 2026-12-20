@@ -1,7 +1,7 @@
 ---
 title: "城市"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置账单人所在城市。"
+description: "获取或设置账单人的城市。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/city/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/findbillerrequest/city/
 public string City { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FindBillerRequest](../../findbillerrequest)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)

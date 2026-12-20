@@ -1,20 +1,20 @@
 ---
 title: "Show"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置简单链接的 show 属性。"
+description: "获取或设置 simple link 的显示属性。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl/simplelink/show/
 ---
 ## SimpleLink.Show property
 
-获取或设置简单链接的 show 属性。
+获取或设置 simple link 的显示属性。
 
 ```csharp
 public string Show { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SimpleLink](../../simplelink)
 * namespace [Aspose.Finance.Xbrl](../../simplelink)

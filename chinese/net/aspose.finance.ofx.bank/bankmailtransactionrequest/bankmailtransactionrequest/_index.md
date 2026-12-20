@@ -1,7 +1,7 @@
 ---
-title: BankMailTransactionRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BankMailTransactionRequestaspose.finance.ofx.bank/bankmailtransactionrequest 类的新实例。
+title: "BankMailTransactionRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BankMailTransactionRequestaspose.finance.ofx.bank/bankmailtransactionrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/bankmailtransactionrequest/bankmailtransactionrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/bankmailtransactionrequest/bankmailtransact
 public BankMailTransactionRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankMailTransactionRequest](../../bankmailtransactionrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailtransactionrequest)

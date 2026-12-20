@@ -20,11 +20,11 @@ public enum CouponFrequencyEnum
 | --- | --- | --- |
 | MONTHLY | `0` | 每月 |
 | QUARTERLY | `1` | 每季度 |
-| SEMIANNUAL | `2` | 半年 |
-| ANNUAL | `3` | 年度 |
+| SEMIANNUAL | `2` | Semiannual |
+| ANNUAL | `3` | Annual |
 | OTHER | `4` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

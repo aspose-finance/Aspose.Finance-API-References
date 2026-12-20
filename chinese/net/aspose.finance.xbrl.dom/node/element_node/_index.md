@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/element_node/
 public const ushort ELEMENT_NODE;
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/changeuserinforesponse/country/
 public string Country { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChangeUserInfoResponse](../../changeuserinforesponse)
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)

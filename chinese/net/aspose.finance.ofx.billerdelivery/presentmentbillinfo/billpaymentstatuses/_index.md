@@ -1,7 +1,7 @@
 ---
-title: BillPaymentStatuses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus 的集合。
+title: "账单付款状态"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus 的集合。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentstatuses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentst
 public List<BillPaymentStatus> BillPaymentStatuses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPaymentStatus](../../billpaymentstatus)
 * class [PresentmentBillInfo](../../presentmentbillinfo)

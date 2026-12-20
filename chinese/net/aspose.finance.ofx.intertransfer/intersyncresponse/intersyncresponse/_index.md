@@ -1,7 +1,7 @@
 ---
-title: InterSyncResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InterSyncResponseaspose.finance.ofx.intertransfer/intersyncresponse 类的新实例。
+title: "InterSyncResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InterSyncResponseaspose.finance.ofx.intertransfer/intersyncresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.intertransfer/intersyncresponse/intersyncresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.intertransfer/intersyncresponse/intersyncrespons
 public InterSyncResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterSyncResponse](../../intersyncresponse)
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse)

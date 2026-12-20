@@ -25,10 +25,10 @@ public class NodeList : IEnumerable<Node>
 
 | 名称 | 描述 |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | 将节点添加到列表末尾。 |
+| [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | 将节点添加到列表的末尾。 |
 | [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | 返回一个遍历列表的枚举器。 |
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)

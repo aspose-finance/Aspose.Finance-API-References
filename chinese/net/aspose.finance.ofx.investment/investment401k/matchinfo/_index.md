@@ -1,7 +1,7 @@
 ---
-title: MatchInfo
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 MatchInfoaspose.finance.ofx.investment/investment401k/matchinfo。
+title: "MatchInfo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 MatchInfoaspose.finance.ofx.investment/investment401k/matchinfo。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.investment/investment401k/matchinfo/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investment401k/matchinfo/
 public MatchInfo MatchInfo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [MatchInfo](../../matchinfo)
 * class [Investment401k](../../investment401k)

@@ -1,20 +1,20 @@
 ---
-title: RecipientAccount
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置收件人账户号码。
+title: "RecipientAccount"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置收款人账户号码。"
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099b_v100/recipientaccount/
 ---
 ## Tax1099B_V100.RecipientAccount property
 
-获取或设置收件人账户号码。
+获取或设置收款人账户号码。
 
 ```csharp
 public string RecipientAccount { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099B_V100](../../tax1099b_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)

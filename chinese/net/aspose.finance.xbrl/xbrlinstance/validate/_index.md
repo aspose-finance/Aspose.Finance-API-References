@@ -1,5 +1,5 @@
 ---
-title: "Validate"
+title: "验证"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "验证此 XBRL 实例。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlinstance/validate/
 public void Validate()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [XbrlInstance](../../xbrlinstance)
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)

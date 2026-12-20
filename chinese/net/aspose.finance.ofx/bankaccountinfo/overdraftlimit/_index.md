@@ -1,7 +1,7 @@
 ---
-title: OverdraftLimit
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置账户当前生效的透支额度
+title: "OverdraftLimit"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置账户当前生效的透支额度"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/bankaccountinfo/overdraftlimit/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/bankaccountinfo/overdraftlimit/
 public string OverdraftLimit { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankAccountInfo](../../bankaccountinfo)
 * namespace [Aspose.Finance.Ofx](../../bankaccountinfo)

@@ -1,7 +1,7 @@
 ---
-title: InterTransferMessageSetV1
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 InterTransferMessageSetV1aspose.finance.ofx.profile/intertransfermessagesetv1 类的新实例。
+title: "InterTransferMessageSetV1"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 InterTransferMessageSetV1aspose.finance.ofx.profile/intertransfermessagesetv1 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/intertransfermessagesetv1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/intertransferm
 public InterTransferMessageSetV1()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)

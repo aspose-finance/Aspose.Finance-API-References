@@ -1,7 +1,7 @@
 ---
-title: ProceedSummary_V100s
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 ProceedSummary_V100aspose.finance.ofx.tax1099/proceedsummary_v100 的集合。
+title: "ProceedSummary_V100s"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 ProceedSummary_V100aspose.finance.ofx.tax1099/proceedsummary_v100 的集合。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s/
 public List<ProceedSummary_V100> ProceedSummary_V100s { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ProceedSummary_V100](../../proceedsummary_v100)
 * class [ExtendedBInfo_V100](../../extendedbinfo_v100)

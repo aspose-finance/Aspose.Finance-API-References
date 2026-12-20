@@ -25,11 +25,11 @@ public class CreditCardStatementEndRequest
 | 名称 | 描述 |
 | --- | --- |
 | [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom) { get; set; } | 获取或设置 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 的来源。 |
-| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate) { get; set; } | 获取或设置报表结算信息的结束日期。 |
-| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含结算报表图像的数据。 |
-| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate) { get; set; } | 获取或设置报表结算信息的开始日期。 |
+| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate) { get; set; } | 获取或设置对账单关闭信息的结束日期。 |
+| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage) { get; set; } | 获取或设置是否包含关闭对账单图像的数据。 |
+| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate) { get; set; } | 获取或设置对账单关闭信息的开始日期。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: OptionSellType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置出售类型。
+title: "OptionSellType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置出售类型。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/openorderselloption/optionselltype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderselloption/optionselltype/
 public OptionSellEnum OptionSellType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [OptionSellEnum](../../optionsellenum)
 * class [OpenOrderSellOption](../../openorderselloption)

@@ -1,14 +1,14 @@
 ---
-title: GetFromLocs
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取 ReferenceArcaspose.finance.xbrl/referencearc 中 Locaspose.finance.xbrl/loc 的集合。
+title: "GetFromLocs"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取来自 Locaspose.finance.xbrl/loc 在 ReferenceArcaspose.finance.xbrl/referencearc 中的集合。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.xbrl/referencearc/getfromlocs/
 ---
 ## ReferenceArc.GetFromLocs method
 
-获取 [`ReferenceArc`](../../referencearc) 中 [`Loc`](../../loc) 的集合。
+获取来自 [`Loc`](../../loc) 在 [`ReferenceArc`](../../referencearc) 中的集合。
 
 ```csharp
 public List<Loc> GetFromLocs()
@@ -16,9 +16,9 @@ public List<Loc> GetFromLocs()
 
 ### 返回值
 
-来自 [`Loc`](../../loc) 的集合。
+获取 [`Loc`](../../loc) 的集合。
 
-### 另请参阅
+### 另请参见
 
 * class [Loc](../../loc)
 * class [ReferenceArc](../../referencearc)

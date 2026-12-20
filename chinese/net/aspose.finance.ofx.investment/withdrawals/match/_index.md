@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/withdrawals/match/
 public string Match { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Withdrawals](../../withdrawals)
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)

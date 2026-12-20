@@ -1,7 +1,7 @@
 ---
-title: PrincipalBalanceType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype 类的新实例。
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
 public PrincipalBalanceType()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PrincipalBalanceType](../../principalbalancetype)
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)

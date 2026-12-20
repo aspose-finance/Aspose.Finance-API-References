@@ -18,7 +18,7 @@ public class BankMailResponse : AbstractMailResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankMailResponse](bankmailresponse)() | 初始化一个新的 [`BankMailResponse`](../bankmailresponse) 类实例。 |
+| [BankMailResponse](bankmailresponse)() | 初始化 [`BankMailResponse`](../bankmailresponse) 类的新实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class BankMailResponse : AbstractMailResponse
 | [AccountFrom](../../aspose.finance.ofx.bank/bankmailresponse/accountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 或 [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) 的来源。 |
 | [Mail](../../aspose.finance.ofx.bank/bankmailresponse/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMailResponse](../abstractmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

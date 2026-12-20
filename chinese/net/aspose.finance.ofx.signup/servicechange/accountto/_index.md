@@ -1,7 +1,7 @@
 ---
-title: 目标账户
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 或 InvestmentAccountaspose.finance.ofx/investmentaccount 或 PresentmentAccountaspose.finance.ofx/presentmentaccount 的 to。
+title: "AccountTo"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 BankAccountaspose.finance.ofx/bankaccount 或 CreditCardAccountaspose.finance.ofx/creditcardaccount 或 InvestmentAccountaspose.finance.ofx/investmentaccount 或 PresentmentAccountaspose.finance.ofx/presentmentaccount 的 to。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.signup/servicechange/accountto/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signup/servicechange/accountto/
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
 * class [ServiceChange](../../servicechange)

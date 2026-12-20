@@ -1,7 +1,7 @@
 ---
-title: NodeType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取节点类型。
+title: "NodeType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取节点类型。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.xbrl.dom/node/nodetype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/nodetype/
 public ushort NodeType { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

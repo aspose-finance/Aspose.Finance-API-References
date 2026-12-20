@@ -1,7 +1,7 @@
 ---
-title: OfxVersion
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取和设置保存文件的格式。
+title: "OfxVersion"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取和设置保存文件的格式。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/saveoptions/ofxversion/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/saveoptions/ofxversion/
 public OfxVersionEnum OfxVersion { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [OfxVersionEnum](../../ofxversionenum)
 * class [SaveOptions](../../saveoptions)

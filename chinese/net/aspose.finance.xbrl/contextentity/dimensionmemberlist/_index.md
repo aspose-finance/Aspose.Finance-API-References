@@ -1,20 +1,20 @@
 ---
-title: DimensionMemberList
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取在 segment 中定义的维度成员列表。
+title: "DimensionMemberList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取在段中定义的维度成员列表。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.xbrl/contextentity/dimensionmemberlist/
 ---
 ## ContextEntity.DimensionMemberList property
 
-获取在 segment 中定义的维度成员列表。
+获取在段中定义的维度成员列表。
 
 ```csharp
 public List<DimensionMember> DimensionMemberList { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DimensionMember](../../dimensionmember)
 * class [ContextEntity](../../contextentity)

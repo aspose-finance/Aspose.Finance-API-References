@@ -1,7 +1,7 @@
 ---
-title: PaymentDueDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下一个付款到期日
+title: "PaymentDueDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下一个付款到期日"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.ofx/loanpaymentamount/paymentduedate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanpaymentamount/paymentduedate/
 public string PaymentDueDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanPaymentAmount](../../loanpaymentamount)
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)

@@ -1,7 +1,7 @@
 ---
-title: DefaultDaysToPay
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置默认的支票支付天数（转账除外）。
+title: "DefaultDaysToPay"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置除转账外支票支付的默认天数。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay/
 public string DefaultDaysToPay { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSetV1](../../billpaymessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)

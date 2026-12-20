@@ -24,7 +24,7 @@ public int Add(string href, string namespacePrefix, string namspaceUri)
 
 [`SchemaRef`](../../schemaref) object index.
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRefCollection](../../schemarefcollection)
 * namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
@@ -49,7 +49,7 @@ public int Add(string href, string namespacePrefix)
 
 [`SchemaRef`](../../schemaref) object index.
 
-### 另请参阅
+### 另请参见
 
 * class [SchemaRefCollection](../../schemarefcollection)
 * namespace [Aspose.Finance.Xbrl](../../schemarefcollection)

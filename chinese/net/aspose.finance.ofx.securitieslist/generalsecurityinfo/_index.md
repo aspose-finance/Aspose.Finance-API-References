@@ -24,8 +24,8 @@ public class GeneralSecurityInfo
 
 | 名称 | 描述 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/currency) { get; set; } | 获取或设置[`Currency`](./currency)。 |
-| [DateAsOf](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof) { get; set; } | 获取或设置单位价格的截至日期。 |
+| [Currency](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/currency) { get; set; } | 获取或设置 [`Currency`](./currency)。 |
+| [DateAsOf](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof) { get; set; } | 获取或设置单位价格的基准日期。 |
 | [FIId](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid) { get; set; } | 获取或设置此证券的 FI ID 编号。 |
 | [Memo](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/memo) { get; set; } | 获取或设置备注。 |
 | [Rating](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/rating) { get; set; } | 获取或设置评级。 |
@@ -34,7 +34,7 @@ public class GeneralSecurityInfo
 | [Ticker](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/ticker) { get; set; } | 获取或设置股票代码。 |
 | [UnitPrice](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/unitprice) { get; set; } | 获取或设置证券的当前价格。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)

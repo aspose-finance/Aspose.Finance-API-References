@@ -1,14 +1,14 @@
 ---
 title: "PresentmentNotifyRequest"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "投递通知请求类。"
+description: "递送通知请求类。"
 type: docs
 weight: 1790
 url: /zh/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyRequest class
 
-投递通知请求类。
+递送通知请求类。
 
 ```csharp
 public class PresentmentNotifyRequest
@@ -18,7 +18,7 @@ public class PresentmentNotifyRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest)() | 初始化一个新的 [`PresentmentNotifyRequest`](../presentmentnotifyrequest) 类实例。 |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | 初始化 [`PresentmentNotifyRequest`](../presentmentnotifyrequest) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class PresentmentNotifyRequest
 | --- | --- |
 | [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | 获取或设置 [`PresentmentDeliveryId`](./presentmentdeliveryid)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

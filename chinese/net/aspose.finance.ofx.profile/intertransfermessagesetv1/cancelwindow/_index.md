@@ -1,7 +1,7 @@
 ---
-title: CancelWindow
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置跨行转账发生后可取消的天数。
+title: "CancelWindow"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置跨行转账发生后可取消的天数。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/
 public string CancelWindow { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)

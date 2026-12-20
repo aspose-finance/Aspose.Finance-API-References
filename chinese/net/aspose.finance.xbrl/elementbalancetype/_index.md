@@ -1,7 +1,7 @@
 ---
 title: "ElementBalanceType"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Concept./concept 余额类型枚举。"
+description: "Concept./concept 平衡类型枚举。"
 type: docs
 weight: 7620
 url: /zh/net/aspose.finance.xbrl/elementbalancetype/
@@ -22,7 +22,7 @@ public enum ElementBalanceType
 | Debit | `1` | 借方余额类型。 |
 | Credit | `2` | 贷方余额类型。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)

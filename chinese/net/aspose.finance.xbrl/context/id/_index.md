@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/context/id/
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Context](../../context)
 * namespace [Aspose.Finance.Xbrl](../../context)

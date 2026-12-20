@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xbrlexception/code/
 public XbrlExceptionType Code { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [XbrlExceptionType](../../xbrlexceptiontype)
 * class [XbrlException](../../xbrlexception)

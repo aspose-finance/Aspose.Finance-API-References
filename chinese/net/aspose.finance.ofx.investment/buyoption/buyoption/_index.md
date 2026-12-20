@@ -1,7 +1,7 @@
 ---
-title: BuyOption
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BuyOptionaspose.finance.ofx.investment/buyoption 类的新实例。
+title: "BuyOption"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BuyOptionaspose.finance.ofx.investment/buyoption 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/buyoption/buyoption/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/buyoption/buyoption/
 public BuyOption()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BuyOption](../../buyoption)
 * namespace [Aspose.Finance.Ofx.Investment](../../buyoption)

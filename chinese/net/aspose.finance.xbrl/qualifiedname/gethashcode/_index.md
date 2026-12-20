@@ -1,7 +1,7 @@
 ---
-title: GetHashCode
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取哈希码。
+title: "获取哈希码"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取哈希码。"
 type: docs
 weight: 60
 url: /zh/net/aspose.finance.xbrl/qualifiedname/gethashcode/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/qualifiedname/gethashcode/
 public override int GetHashCode()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [QualifiedName](../../qualifiedname)
 * namespace [Aspose.Finance.Xbrl](../../qualifiedname)

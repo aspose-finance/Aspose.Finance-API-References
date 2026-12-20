@@ -24,12 +24,12 @@ public class PayeeModRequest : AbstractPayeeRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | 获取或设置使用转账付款的国家的目标 [`BankAccount`](../../aspose.finance.ofx/bankaccount)。 |
-| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | 获取或设置要修改的 [`Payee`](./payee) 信息。 |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | 获取或设置收款人的集合用户账户号码。 |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | 获取或设置服务器分配给此收款人记录的记录 ID。 |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | 获取或设置适用于使用转账付款的国家的目标[`BankAccount`](../../aspose.finance.ofx/bankaccount)。 |
+| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | 获取或设置要修改的[`Payee`](./payee)信息。 |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | 获取或设置集合用户与收款人的账户号码。 |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | 获取或设置 服务器分配的 此收款人记录 的记录 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractPayeeRequest](../abstractpayeerequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)

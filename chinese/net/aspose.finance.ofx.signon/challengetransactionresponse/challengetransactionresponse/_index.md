@@ -1,7 +1,7 @@
 ---
-title: ChallengeTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse 类的新实例。
+title: "ChallengeTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.signon/challengetransactionresponse/challengetransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/challengetransactionresponse/challengetra
 public ChallengeTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ChallengeTransactionResponse](../../challengetransactionresponse)
 * namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionresponse)

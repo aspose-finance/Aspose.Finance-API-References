@@ -1,7 +1,7 @@
 ---
-title: StatusViaMods
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 如果为 true，服务器支持通过 PaymentModResponse 消息进行服务器发起的付款状态更改的通信。
+title: "StatusViaMods"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "如果为 true，服务器支持通过 PaymentModResponse 消息进行服务器发起的付款状态更改的通信。"
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods/
 public bool StatusViaMods { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BillPayMessageSetV1](../../billpaymessagesetv1)
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)

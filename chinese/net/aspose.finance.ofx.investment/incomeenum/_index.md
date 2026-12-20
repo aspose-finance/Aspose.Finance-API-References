@@ -22,9 +22,9 @@ public enum IncomeEnum
 | CGSHORT | `1` | 资本利得-短期 |
 | DIV | `2` | 股息 |
 | INTEREST | `3` | 利息 |
-| MISC | `4` | 其他 |
+| MISC | `4` | 杂项 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

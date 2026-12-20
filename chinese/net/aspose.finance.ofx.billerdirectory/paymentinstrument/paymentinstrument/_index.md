@@ -1,7 +1,7 @@
 ---
-title: PaymentInstrument
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument 类的新实例。
+title: "PaymentInstrument"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrument/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrum
 public PaymentInstrument()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PaymentInstrument](../../paymentinstrument)
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)

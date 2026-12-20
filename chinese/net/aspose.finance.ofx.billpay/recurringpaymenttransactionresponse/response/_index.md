@@ -1,5 +1,5 @@
 ---
-title: "Response"
+title: "响应"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置 RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse 或 RecurringPaymentModResponseaspose.finance.ofx.billpay/recurringpaymentmodresponse 或 RecurringPaymentCancelResponseaspose.finance.ofx.billpay/recurringpaymentcancelresponse。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/resp
 public AbstractRecurringPaymentResponse Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
 * class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)

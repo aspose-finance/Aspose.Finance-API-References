@@ -1,7 +1,7 @@
 ---
-title: AddlStateTaxWheldAggregate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate。
+title: "AddlStateTaxWheldAggregate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggrega
 public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate)
 * class [Tax1099OID_V100](../../tax1099oid_v100)

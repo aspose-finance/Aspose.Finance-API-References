@@ -1,20 +1,20 @@
 ---
-title: ImageType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置图像类型。
+title: "ImageType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置图像的类型。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.ofx/imagedata/imagetype/
 ---
 ## ImageData.ImageType property
 
-获取或设置图像类型。
+获取或设置图像的类型。
 
 ```csharp
 public ImageTypeEnum ImageType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ImageTypeEnum](../../imagetypeenum)
 * class [ImageData](../../imagedata)

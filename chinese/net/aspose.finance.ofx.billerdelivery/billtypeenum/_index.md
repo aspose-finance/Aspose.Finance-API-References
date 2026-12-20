@@ -18,11 +18,11 @@ public enum BillTypeEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| BILL | `0` | 应付给账单方的发票金额。 |
-| STATEMENT | `1` | 不可支付的账单方账户活动历史。 |
-| NOTICE | `2` | 不可支付的账单方或账单发布者的通用信函。 |
+| BILL | `0` | 应付给账单方的可支付发票。 |
+| STATEMENT | `1` | 账单方账户的不可支付活动历史。 |
+| NOTICE | `2` | 来自账单方或账单发布者的不可支付通用信函。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)

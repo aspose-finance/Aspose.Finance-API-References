@@ -1,7 +1,7 @@
 ---
-title: LoanNextPaymentDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置下次付款到期日。
+title: "下次贷款付款日期"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置下次付款到期日。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loannextpaymentdate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loannextpaymentdate/
 public string LoanNextPaymentDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

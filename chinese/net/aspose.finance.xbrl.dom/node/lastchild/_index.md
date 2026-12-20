@@ -1,7 +1,7 @@
 ---
-title: LastChild
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取此节点的最后一个子节点。如果不存在此类节点，则返回 null。
+title: "LastChild"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取此节点的最后一个子节点。如果不存在此类节点，则返回 null。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.xbrl.dom/node/lastchild/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.dom/node/lastchild/
 public Node LastChild { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Node](../../node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)

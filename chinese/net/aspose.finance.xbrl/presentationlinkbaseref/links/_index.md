@@ -1,5 +1,5 @@
 ---
-title: "Links"
+title: "链接"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取 PresentationLinkaspose.finance.xbrl/presentationlink 的集合。"
 type: docs
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 public List<PresentationLink> Links { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentationLink](../../presentationlink)
 * class [PresentationLinkbaseRef](../../presentationlinkbaseref)

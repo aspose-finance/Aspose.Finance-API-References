@@ -1,7 +1,7 @@
 ---
 title: "关系"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取 inline XBRL 文档中 InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship 的集合"
+description: "获取 inline XBRL 文档中 InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship 的集合。"
 type: docs
 weight: 80
 url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/relationships/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinexbrldocument/relationships/
 public List<InlineRelationship> Relationships { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineRelationship](../../inlinerelationship)
 * class [InlineXbrlDocument](../../inlinexbrldocument)

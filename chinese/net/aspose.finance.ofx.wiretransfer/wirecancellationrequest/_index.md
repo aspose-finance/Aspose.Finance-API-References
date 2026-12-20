@@ -18,7 +18,7 @@ public class WireCancellationRequest : AbstractWireRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [WireCancellationRequest](wirecancellationrequest)() | 初始化一个新的 [`WireCancellationRequest`](../wirecancellationrequest) 类实例。 |
+| [WireCancellationRequest](wirecancellationrequest)() | 初始化 [`WireCancellationRequest`](../wirecancellationrequest) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class WireCancellationRequest : AbstractWireRequest
 | --- | --- |
 | [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid) { get; set; } | 获取或设置要取消的转账 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractWireRequest](../abstractwirerequest)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)

@@ -1,14 +1,14 @@
 ---
 title: "LinkbaseRefCollection"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "模式链接库引用的集合。"
+description: "模式 linkbase 引用的集合。"
 type: docs
 weight: 7860
 url: /zh/net/aspose.finance.xbrl/linkbaserefcollection/
 ---
 ## LinkbaseRefCollection class
 
-模式链接库引用的集合。
+模式 linkbase 引用的集合。
 
 ```csharp
 public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
@@ -19,7 +19,7 @@ public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
 | 名称 | 描述 |
 | --- | --- |
 | [Count](../../aspose.finance.xbrl/linkbaserefcollection/count) { get; } | 此集合中 linkbase 引用的数量。 |
-| [Item](../../aspose.finance.xbrl/linkbaserefcollection/item) { get; } | 获取集合中指定索引处的 [`LinkbaseRef`](../linkbaseref) 项。 |
+| [Item](../../aspose.finance.xbrl/linkbaserefcollection/item) { get; } | 获取集合中指定索引处的 [`LinkbaseRef`](../linkbaseref) 项目。 |
 
 ## 方法
 
@@ -32,7 +32,7 @@ public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
 | [AddReferenceLinkbaseRef](../../aspose.finance.xbrl/linkbaserefcollection/addreferencelinkbaseref)(string) | 向集合中添加一个 [`ReferenceLinkbaseRef`](../referencelinkbaseref)。 |
 | [GetEnumerator](../../aspose.finance.xbrl/linkbaserefcollection/getenumerator)() | 返回一个遍历集合的枚举器。 |
 
-### 另请参阅
+### 另请参见
 
 * class [LinkbaseRef](../linkbaseref)
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)

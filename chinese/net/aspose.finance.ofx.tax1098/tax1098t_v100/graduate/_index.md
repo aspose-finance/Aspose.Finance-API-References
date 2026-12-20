@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1098/tax1098t_v100/graduate/
 public bool Graduate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1098T_V100](../../tax1098t_v100)
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)

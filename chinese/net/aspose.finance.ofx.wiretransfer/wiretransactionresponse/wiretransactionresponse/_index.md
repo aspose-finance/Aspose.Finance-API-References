@@ -1,7 +1,7 @@
 ---
-title: WireTransactionResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse 类的新实例。
+title: "WireTransactionResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/wiretransactionresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/wiretransac
 public WireTransactionResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireTransactionResponse](../../wiretransactionresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionresponse)

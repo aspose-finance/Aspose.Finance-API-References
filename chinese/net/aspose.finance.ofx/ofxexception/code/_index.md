@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/ofxexception/code/
 public OfxExceptionType Code { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [OfxExceptionType](../../ofxexceptiontype)
 * class [OfxException](../../ofxexception)

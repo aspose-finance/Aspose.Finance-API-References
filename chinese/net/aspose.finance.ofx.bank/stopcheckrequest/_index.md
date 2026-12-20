@@ -18,7 +18,7 @@ public class StopCheckRequest
 
 | 名称 | 描述 |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest)() | 初始化一个新的 [`StopCheckRequest`](../stopcheckrequest) 类实例。 |
+| [StopCheckRequest](stopcheckrequest)() | 初始化 [`StopCheckRequest`](../stopcheckrequest) 类的新实例。 |
 
 ## 属性
 
@@ -27,7 +27,7 @@ public class StopCheckRequest
 | [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 的来源。 |
 | [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | 获取或设置支票信息，[`CheckRange`](../checkrange) 或 [`CheckDescription`](../checkdescription)。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)

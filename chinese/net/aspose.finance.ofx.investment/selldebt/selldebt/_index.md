@@ -1,7 +1,7 @@
 ---
-title: SellDebt
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 SellDebtaspose.finance.ofx.investment/selldebt 类的新实例。
+title: "SellDebt"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 SellDebtaspose.finance.ofx.investment/selldebt 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/selldebt/selldebt/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/selldebt/selldebt/
 public SellDebt()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SellDebt](../../selldebt)
 * namespace [Aspose.Finance.Ofx.Investment](../../selldebt)

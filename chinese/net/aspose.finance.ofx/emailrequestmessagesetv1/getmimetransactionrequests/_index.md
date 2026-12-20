@@ -1,20 +1,20 @@
 ---
-title: GetMimeTransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置以下集合 GetMimeTransactionRequestaspose.finance.ofx.email/getmimetransactionrequest。
+title: "GetMimeTransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 GetMimeTransactionRequestaspose.finance.ofx.email/getmimetransactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/emailrequestmessagesetv1/getmimetransactionrequests/
 ---
 ## EmailRequestMessageSetV1.GetMimeTransactionRequests property
 
-获取或设置以下集合 [`GetMimeTransactionRequest`](../../../aspose.finance.ofx.email/getmimetransactionrequest)。
+获取或设置 [`GetMimeTransactionRequest`](../../../aspose.finance.ofx.email/getmimetransactionrequest) 的集合。
 
 ```csharp
 public List<GetMimeTransactionRequest> GetMimeTransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [GetMimeTransactionRequest](../../../aspose.finance.ofx.email/getmimetransactionrequest)
 * class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)

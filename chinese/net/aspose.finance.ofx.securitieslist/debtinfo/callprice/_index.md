@@ -1,7 +1,7 @@
 ---
-title: CallPrice
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置债券赎回价格。
+title: "CallPrice"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置债券赎回价格。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/callprice/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/debtinfo/callprice/
 public string CallPrice { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [DebtInfo](../../debtinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)

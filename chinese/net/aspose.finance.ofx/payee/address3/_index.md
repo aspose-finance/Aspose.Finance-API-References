@@ -1,7 +1,7 @@
 ---
-title: "地址3"
+title: "Address3"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "获取或设置收款人地址第 3 行。"
+description: "获取或设置收款人的地址第 3 行。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx/payee/address3/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/payee/address3/
 public string Address3 { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Payee](../../payee)
 * namespace [Aspose.Finance.Ofx](../../payee)

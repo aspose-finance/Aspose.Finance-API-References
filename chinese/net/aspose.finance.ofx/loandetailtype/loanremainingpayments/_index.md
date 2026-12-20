@@ -1,20 +1,20 @@
 ---
-title: LoanRemainingPayments
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置剩余的贷款付款次数。
+title: "贷款剩余付款"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置剩余的贷款付款次数."
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.ofx/loandetailtype/loanremainingpayments/
 ---
 ## LoanDetailType.LoanRemainingPayments property
 
-获取或设置剩余的贷款付款次数。
+获取或设置剩余的贷款付款次数.
 
 ```csharp
 public string LoanRemainingPayments { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanDetailType](../../loandetailtype)
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)

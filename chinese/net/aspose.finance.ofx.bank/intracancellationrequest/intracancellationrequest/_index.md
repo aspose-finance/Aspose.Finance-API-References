@@ -1,7 +1,7 @@
 ---
-title: IntraCancellationRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest 类的新实例。
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationrequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationr
 public IntraCancellationRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [IntraCancellationRequest](../../intracancellationrequest)
 * namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)

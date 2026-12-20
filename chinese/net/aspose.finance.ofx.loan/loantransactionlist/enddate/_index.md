@@ -1,7 +1,7 @@
 ---
-title: 结束日期
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置交易数据的结束日期。
+title: "EndDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置交易数据的结束日期。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.loan/loantransactionlist/enddate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.loan/loantransactionlist/enddate/
 public string EndDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanTransactionList](../../loantransactionlist)
 * namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)

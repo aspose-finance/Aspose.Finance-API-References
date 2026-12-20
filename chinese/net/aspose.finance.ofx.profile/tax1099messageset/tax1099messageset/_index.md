@@ -1,20 +1,20 @@
 ---
-title: Tax1099MessageSet
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化一个新的 Tax1099MessageSetaspose.finance.ofx.profile/tax1099messageset 类的实例。
+title: "Tax1099MessageSet"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化一个新的实例，类型为 Tax1099MessageSetaspose.finance.ofx.profile/tax1099messageset 类。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messageset/
 ---
 ## Tax1099MessageSet constructor
 
-初始化 [`Tax1099MessageSet`](../../tax1099messageset) 类的新实例。
+初始化一个新的实例，类型为 [`Tax1099MessageSet`](../../tax1099messageset) 类。
 
 ```csharp
 public Tax1099MessageSet()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099MessageSet](../../tax1099messageset)
 * namespace [Aspose.Finance.Ofx.Profile](../../tax1099messageset)

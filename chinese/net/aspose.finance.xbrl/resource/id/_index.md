@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/resource/id/
 public string Id { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Resource](../../resource)
 * namespace [Aspose.Finance.Xbrl](../../resource)

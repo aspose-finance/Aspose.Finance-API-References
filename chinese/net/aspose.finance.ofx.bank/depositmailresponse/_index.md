@@ -8,7 +8,7 @@ url: /zh/net/aspose.finance.ofx.bank/depositmailresponse/
 ---
 ## DepositMailResponse class
 
-存款邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，则在存款被退回时返回此响应。
+存款邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，它将在存款被退回时返回此响应。
 
 ```csharp
 public class DepositMailResponse : AbstractMailResponse
@@ -25,12 +25,12 @@ public class DepositMailResponse : AbstractMailResponse
 | 名称 | 描述 |
 | --- | --- |
 | [BankAccountFrom](../../aspose.finance.ofx.bank/depositmailresponse/bankaccountfrom) { get; set; } | 获取或设置 [`BankAccount`](../../aspose.finance.ofx/bankaccount) 的来源。 |
-| [Fee](../../aspose.finance.ofx.bank/depositmailresponse/fee) { get; set; } | 获取或设置因非充足资金（NSF）收取的费用。 |
+| [Fee](../../aspose.finance.ofx.bank/depositmailresponse/fee) { get; set; } | 获取或设置因 NSF 收取的费用。 |
 | [Mail](../../aspose.finance.ofx.bank/depositmailresponse/mail) { get; set; } | 获取或设置 [`Mail`](./mail)。 |
 | [TransactionAmount](../../aspose.finance.ofx.bank/depositmailresponse/transactionamount) { get; set; } | 获取或设置存款金额。 |
 | [UserDate](../../aspose.finance.ofx.bank/depositmailresponse/userdate) { get; set; } | 获取或设置存款的客户日期。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMailResponse](../abstractmailresponse)
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)

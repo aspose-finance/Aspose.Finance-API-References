@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/periodtodate/contributions/
 public Contributions Contributions { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Contributions](../../contributions)
 * class [PeriodToDate](../../periodtodate)

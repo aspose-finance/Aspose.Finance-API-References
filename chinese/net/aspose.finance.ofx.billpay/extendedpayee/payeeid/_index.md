@@ -1,7 +1,7 @@
 ---
-title: PayeeId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置服务器分配的收款人 ID。
+title: "PayeeId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置服务器分配的收款人 ID。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.billpay/extendedpayee/payeeid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/extendedpayee/payeeid/
 public string PayeeId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ExtendedPayee](../../extendedpayee)
 * namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)

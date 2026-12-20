@@ -26,7 +26,7 @@ public class ClientEnroll
 | --- | --- |
 | [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired) { get; set; } | 获取或设置在注册过程中是否需要账号。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)

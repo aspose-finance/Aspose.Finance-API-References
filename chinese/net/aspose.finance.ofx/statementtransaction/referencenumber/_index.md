@@ -1,20 +1,20 @@
 ---
-title: ReferenceNumber
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置唯一标识交易的参考编号。
+title: "ReferenceNumber"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置唯一标识交易的参考编号."
 type: docs
 weight: 180
 url: /zh/net/aspose.finance.ofx/statementtransaction/referencenumber/
 ---
 ## StatementTransaction.ReferenceNumber property
 
-获取或设置唯一标识交易的参考编号。
+获取或设置唯一标识交易的参考编号.
 
 ```csharp
 public string ReferenceNumber { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [StatementTransaction](../../statementtransaction)
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)

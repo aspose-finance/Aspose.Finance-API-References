@@ -1,7 +1,7 @@
 ---
-title: OpenOrderSellOption
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 OpenOrderSellOptionaspose.finance.ofx.investment/openorderselloption 类的新实例。
+title: "OpenOrderSellOption"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 OpenOrderSellOptionaspose.finance.ofx.investment/openorderselloption 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.investment/openorderselloption/openorderselloption/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/openorderselloption/openordersellopti
 public OpenOrderSellOption()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OpenOrderSellOption](../../openorderselloption)
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderselloption)

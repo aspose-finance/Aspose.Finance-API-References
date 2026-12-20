@@ -1,20 +1,20 @@
 ---
-title: SubstitutionGroup
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置概念的 substitution group。
+title: "SubstitutionGroup"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置概念的替代组。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.xbrl/concept/substitutiongroup/
 ---
 ## Concept.SubstitutionGroup property
 
-获取或设置概念的 substitution group。
+获取或设置概念的替代组。
 
 ```csharp
 public ElementSubstitutionGroup SubstitutionGroup { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [ElementSubstitutionGroup](../../elementsubstitutiongroup)
 * class [Concept](../../concept)

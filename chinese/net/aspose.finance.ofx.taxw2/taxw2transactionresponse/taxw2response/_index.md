@@ -1,7 +1,7 @@
 ---
-title: TaxW2Response
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 TaxW2Responseaspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response。
+title: "TaxW2Response"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 TaxW2Responseaspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response/
 public TaxW2Response TaxW2Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2Response](../../taxw2response)
 * class [TaxW2TransactionResponse](../../taxw2transactionresponse)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/split/numerator/
 public string Numerator { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Split](../../split)
 * namespace [Aspose.Finance.Ofx.Investment](../../split)

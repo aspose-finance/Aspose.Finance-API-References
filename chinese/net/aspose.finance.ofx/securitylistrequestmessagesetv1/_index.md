@@ -1,14 +1,14 @@
 ---
 title: "SecurityListRequestMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "证券列表请求消息集第 1 版类。"
+description: "证券列表请求消息集第1版类。"
 type: docs
 weight: 5240
 url: /zh/net/aspose.finance.ofx/securitylistrequestmessagesetv1/
 ---
 ## SecurityListRequestMessageSetV1 class
 
-证券列表请求消息集第 1 版类。
+证券列表请求消息集第1版类。
 
 ```csharp
 public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,7 +18,7 @@ public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
 
 | 名称 | 描述 |
 | --- | --- |
-| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1)() | 初始化一个新的 [`SecurityListRequestMessageSetV1`](../securitylistrequestmessagesetv1) 类实例。 |
+| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1)() | 初始化 [`SecurityListRequestMessageSetV1`](../securitylistrequestmessagesetv1) 类的新实例。 |
 
 ## 属性
 
@@ -26,7 +26,7 @@ public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
 | --- | --- |
 | [SecurityListTransactionRequests](../../aspose.finance.ofx/securitylistrequestmessagesetv1/securitylisttransactionrequests) { get; set; } | 获取或设置 [`SecurityListTransactionRequest`](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

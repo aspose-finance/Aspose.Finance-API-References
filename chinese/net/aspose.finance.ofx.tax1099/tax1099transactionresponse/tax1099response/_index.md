@@ -1,7 +1,7 @@
 ---
-title: Tax1099Response
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Tax1099Responseaspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response。
+title: "Tax1099Response"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Tax1099Responseaspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099respon
 public Tax1099Response Tax1099Response { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099Response](../../tax1099response)
 * class [Tax1099TransactionResponse](../../tax1099transactionresponse)

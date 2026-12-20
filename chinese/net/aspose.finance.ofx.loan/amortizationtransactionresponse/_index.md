@@ -18,7 +18,7 @@ public class AmortizationTransactionResponse : AbstractTransactionResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [AmortizationTransactionResponse](amortizationtransactionresponse)() | 初始化一个新的实例 [`AmortizationTransactionResponse`](../amortizationtransactionresponse) 类。 |
+| [AmortizationTransactionResponse](amortizationtransactionresponse)() | 初始化 [`AmortizationTransactionResponse`](../amortizationtransactionresponse) 类的新实例。 |
 
 ## 属性
 
@@ -28,9 +28,9 @@ public class AmortizationTransactionResponse : AbstractTransactionResponse
 | [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | 获取或设置在事务响应中回显的数据 |
 | [OfxExtension](../../aspose.finance.ofx.loan/amortizationtransactionresponse/ofxextension) { get; set; } | 获取或设置 [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)。 |
 | [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | 获取或设置 [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status)。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置客户端分配的此事务的全局唯一标识符。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | 获取或设置此事务的客户端分配的全局唯一标识符。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)

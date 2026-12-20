@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/yeartodate/earnings/
 public Earnings Earnings { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Earnings](../../earnings)
 * class [YearToDate](../../yeartodate)

@@ -1,14 +1,14 @@
 ---
 title: "EscrowAmount"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "Escrow amount 类。"
+description: "托管金额类。"
 type: docs
 weight: 2240
 url: /zh/net/aspose.finance.ofx/escrowamount/
 ---
 ## EscrowAmount class
 
-Escrow amount 类。
+托管金额类。
 
 ```csharp
 public class EscrowAmount
@@ -18,7 +18,7 @@ public class EscrowAmount
 
 | 名称 | 描述 |
 | --- | --- |
-| [EscrowAmount](escrowamount)() | 初始化 [`EscrowAmount`](../escrowamount) 类的新实例。 |
+| [EscrowAmount](escrowamount)() | 初始化一个新的 [`EscrowAmount`](../escrowamount) 类实例。 |
 
 ## 属性
 
@@ -31,7 +31,7 @@ public class EscrowAmount
 | [EscrowTax](../../aspose.finance.ofx/escrowamount/escrowtax) { get; set; } | 获取或设置在托管中预留的税金金额。 |
 | [EscrowTotal](../../aspose.finance.ofx/escrowamount/escrowtotal) { get; set; } | 获取或设置适用于托管的付款总额。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)

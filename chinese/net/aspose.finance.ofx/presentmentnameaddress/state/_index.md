@@ -1,5 +1,5 @@
 ---
-title: "State"
+title: "状态"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置客户的州。"
 type: docs
@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx/presentmentnameaddress/state/
 ---
 ## PresentmentNameAddress.State property
 
-获取或设置客户的州/省。
+获取或设置客户的州/省份。
 
 ```csharp
 public string State { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PresentmentNameAddress](../../presentmentnameaddress)
 * namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)

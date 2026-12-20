@@ -1,7 +1,7 @@
 ---
-title: FITransactionId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置此对账单的唯一标识符。
+title: "FITransactionId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置此对账单的唯一标识符。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.investment/investmentclosing/fitransactionid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentclosing/fitransactionid/
 public string FITransactionId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentClosing](../../investmentclosing)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)

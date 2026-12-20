@@ -1,7 +1,7 @@
 ---
-title: PaymentInstrumentType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置支付类型。
+title: "PaymentInstrumentType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置支付类型。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrum
 public PaymentInstrumentEnum PaymentInstrumentType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [PaymentInstrumentEnum](../../paymentinstrumentenum)
 * class [PaymentInstrument](../../paymentinstrument)

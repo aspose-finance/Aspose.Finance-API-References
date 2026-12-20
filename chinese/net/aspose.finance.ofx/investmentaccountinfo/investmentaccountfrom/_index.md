@@ -1,20 +1,20 @@
 ---
-title: 投资账户来源
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InvestmentAccountaspose.finance.ofx/investmentaccount 的来源。
+title: "InvestmentAccountFrom"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InvestmentAccountaspose.finance.ofx/investmentaccount 的 from。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom/
 ---
 ## InvestmentAccountInfo.InvestmentAccountFrom property
 
-获取或设置 [`InvestmentAccount`](../../investmentaccount) 的来源。
+获取或设置 [`InvestmentAccount`](../../investmentaccount) 的 from。
 
 ```csharp
 public InvestmentAccount InvestmentAccountFrom { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentAccount](../../investmentaccount)
 * class [InvestmentAccountInfo](../../investmentaccountinfo)

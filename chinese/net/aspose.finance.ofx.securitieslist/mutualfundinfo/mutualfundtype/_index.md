@@ -1,7 +1,7 @@
 ---
-title: MutualFundType
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置共同基金类型。
+title: "MutualFundType"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置共同基金类型。"
 type: docs
 weight: 40
 url: /zh/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundtype/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundtype/
 public MutualFundTypeEnum MutualFundType { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [MutualFundTypeEnum](../../mutualfundtypeenum)
 * class [MutualFundInfo](../../mutualfundinfo)

@@ -1,5 +1,5 @@
 ---
-title: "工资"
+title: "Wages"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: "获取或设置工资、小费及其他补偿。"
 type: docs
@@ -8,13 +8,13 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/wages/
 ---
 ## TaxW2_V100.Wages property
 
-获取或设置工资、小费和其他补偿。
+获取或设置工资、小费及其他补偿。
 
 ```csharp
 public string Wages { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TaxW2_V100](../../taxw2_v100)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100)

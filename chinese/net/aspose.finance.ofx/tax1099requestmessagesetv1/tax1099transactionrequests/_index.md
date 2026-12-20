@@ -1,7 +1,7 @@
 ---
-title: Tax1099TransactionRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest 的集合。
+title: "Tax1099TransactionRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx/tax1099requestmessagesetv1/tax1099transactionrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/tax1099requestmessagesetv1/tax1099transactionreq
 public List<Tax1099TransactionRequest> Tax1099TransactionRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099TransactionRequest](../../../aspose.finance.ofx.tax1099/tax1099transactionrequest)
 * class [Tax1099RequestMessageSetV1](../../tax1099requestmessagesetv1)

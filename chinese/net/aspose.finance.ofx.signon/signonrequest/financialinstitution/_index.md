@@ -1,7 +1,7 @@
 ---
-title: FinancialInstitution
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 FinancialInstitutionaspose.finance.ofx.signon/signonrequest/financialinstitution.
+title: "FinancialInstitution"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 FinancialInstitutionaspose.finance.ofx.signon/signonrequest/financialinstitution。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/financialinstitution/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/financialinstitution/
 public FinancialInstitution FinancialInstitution { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [FinancialInstitution](../../financialinstitution)
 * class [SignonRequest](../../signonrequest)

@@ -1,7 +1,7 @@
 ---
-title: UserKey
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置先前已认证的上下文。
+title: "UserKey"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置先前已认证的上下文。"
 type: docs
 weight: 190
 url: /zh/net/aspose.finance.ofx.signon/signonrequest/userkey/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.signon/signonrequest/userkey/
 public string UserKey { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SignonRequest](../../signonrequest)
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)

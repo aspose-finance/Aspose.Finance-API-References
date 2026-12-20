@@ -1,14 +1,14 @@
 ---
 title: "Tax1098MessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "税务 1098 消息集第 1 版.."
+description: "版本 1 的税务 1098 消息集.."
 type: docs
 weight: 4870
 url: /zh/net/aspose.finance.ofx.profile/tax1098messagesetv1/
 ---
 ## Tax1098MessageSetV1 class
 
-税务 1098 消息集第 1 版..
+版本 1 的税务 1098 消息集..
 
 ```csharp
 public class Tax1098MessageSetV1 : AbstractMessageSetVersion
@@ -18,7 +18,7 @@ public class Tax1098MessageSetV1 : AbstractMessageSetVersion
 
 | 名称 | 描述 |
 | --- | --- |
-| [Tax1098MessageSetV1](tax1098messagesetv1)() | 初始化 [`Tax1098MessageSetV1`](../tax1098messagesetv1) 类的新实例。 |
+| [Tax1098MessageSetV1](tax1098messagesetv1)() | 初始化一个新的 [`Tax1098MessageSetV1`](../tax1098messagesetv1) 类实例。 |
 
 ## 属性
 
@@ -28,7 +28,7 @@ public class Tax1098MessageSetV1 : AbstractMessageSetVersion
 | [Tax1098Download](../../aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download) { get; set; } | 获取或设置服务器是否支持 1098 税表下载。 |
 | [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds) { get; set; } | 获取或设置此服务器支持的 1098 下载年份。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)

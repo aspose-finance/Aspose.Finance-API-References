@@ -24,15 +24,15 @@ public class BorrowerAddress
 
 | 名称 | 描述 |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1) { get; set; } | 获取或设置借款人地址，第1行。 |
+| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1) { get; set; } | 获取或设置借款人地址，第 1 行。 |
 | [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2) { get; set; } | 获取或设置借款人地址，第 2 行。 |
 | [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3) { get; set; } | 获取或设置借款人地址，第 3 行。 |
-| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername) { get; set; } | 获取或设置借款人名称。 |
-| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city) { get; set; } | 获取或设置借款人地址城市。 |
-| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode) { get; set; } | 获取或设置借款人地址邮政编码。 |
-| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state) { get; set; } | 获取或设置借款人地址州。 |
+| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername) { get; set; } | 获取或设置借款人的名称。 |
+| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city) { get; set; } | 获取或设置借款人地址的城市。 |
+| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode) { get; set; } | 获取或设置借款人地址的邮政编码。 |
+| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state) { get; set; } | 获取或设置借款人地址的州。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
 * assembly [Aspose.Finance](../../)

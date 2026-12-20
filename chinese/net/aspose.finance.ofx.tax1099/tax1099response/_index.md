@@ -29,7 +29,7 @@ public class Tax1099Response
 | [RecipientId](../../aspose.finance.ofx.tax1099/tax1099response/recipientid) { get; set; } | 获取或设置收件人的 ID。 |
 | [TaxForm1099s](../../aspose.finance.ofx.tax1099/tax1099response/taxform1099s) { get; set; } | 获取或设置 [`Tax1099MISC_V100`](../tax1099misc_v100) 或 !:TAX1099R_V100 或 !:TAX1099B_V100 或 !:TAX1099INT_V100 或 !:TAX1099DIV_V100 或 !:TAX1099OID_V100 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)

@@ -1,7 +1,7 @@
 ---
-title: TupleRefId
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric 的元组引用 ID。
+title: "TupleRefId"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 InlineNonnumeric aspose.finance.xbrl.inline/inlinenonnumeric 的元组引用 ID。"
 type: docs
 weight: 90
 url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/
 public string TupleRefId { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InlineNonnumeric](../../inlinenonnumeric)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)

@@ -24,11 +24,11 @@ public class EnrollResponse
 
 | 名称 | 描述 |
 | --- | --- |
-| [ExpireDate](../../aspose.finance.ofx.signup/enrollresponse/expiredate) { get; set; } | 获取或设置临时密码的过期时间 |
+| [ExpireDate](../../aspose.finance.ofx.signup/enrollresponse/expiredate) { get; set; } | 获取或设置临时密码的过期时间。 |
 | [TemporaryPassword](../../aspose.finance.ofx.signup/enrollresponse/temporarypassword) { get; set; } | 获取或设置临时密码。 |
 | [UserId](../../aspose.finance.ofx.signup/enrollresponse/userid) { get; set; } | 获取或设置用户 ID。 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/accountholdertype/email/
 public string Email { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [AccountHolderType](../../accountholdertype)
 * namespace [Aspose.Finance.Ofx](../../accountholdertype)

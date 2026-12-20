@@ -1,7 +1,7 @@
 ---
-title: ImageAvailDate
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置图像可用日期。
+title: "ImageAvailDate"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置图像可用日期。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx/imagedata/imageavaildate/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/imagedata/imageavaildate/
 public string ImageAvailDate { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ImageData](../../imagedata)
 * namespace [Aspose.Finance.Ofx](../../imagedata)

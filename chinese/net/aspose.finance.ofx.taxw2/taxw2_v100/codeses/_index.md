@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.taxw2/taxw2_v100/codeses/
 public List<Codes> Codeses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Codes](../../codes)
 * class [TaxW2_V100](../../taxw2_v100)

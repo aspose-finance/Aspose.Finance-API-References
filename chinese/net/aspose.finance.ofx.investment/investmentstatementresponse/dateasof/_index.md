@@ -1,6 +1,6 @@
 ---
-title: DateAsOf
-second_title: Aspose.Finance 适用于 .NET API 参考
+title: "DateAsOf"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
 description: 
 type: docs
 weight: 30
@@ -12,7 +12,7 @@ url: /zh/net/aspose.finance.ofx.investment/investmentstatementresponse/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [InvestmentStatementResponse](../../investmentstatementresponse)
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)

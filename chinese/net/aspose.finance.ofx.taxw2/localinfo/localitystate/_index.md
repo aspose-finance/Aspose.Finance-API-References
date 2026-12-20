@@ -1,20 +1,20 @@
 ---
-title: LocalityState
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置与此地区关联的两个字符的州代码。
+title: "LocalityState"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置与此地区关联的两字符状态。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.taxw2/localinfo/localitystate/
 ---
 ## LocalInfo.LocalityState property
 
-获取或设置与此地区关联的两个字符的州代码。
+获取或设置与此地区关联的两字符状态。
 
 ```csharp
 public string LocalityState { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LocalInfo](../../localinfo)
 * namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)

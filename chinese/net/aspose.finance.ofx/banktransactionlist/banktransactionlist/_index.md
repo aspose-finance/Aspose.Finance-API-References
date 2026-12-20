@@ -1,7 +1,7 @@
 ---
-title: 银行交易列表
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 BankTransactionListaspose.finance.ofx/banktransactionlist 类的新实例。
+title: "BankTransactionList"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 BankTransactionListaspose.finance.ofx/banktransactionlist 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx/banktransactionlist/banktransactionlist/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/banktransactionlist/banktransactionlist/
 public BankTransactionList()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [BankTransactionList](../../banktransactionlist)
 * namespace [Aspose.Finance.Ofx](../../banktransactionlist)

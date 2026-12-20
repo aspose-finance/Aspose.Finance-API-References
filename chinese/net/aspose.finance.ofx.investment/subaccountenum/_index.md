@@ -18,12 +18,12 @@ public enum SubAccountEnum
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| CASH | `0` | Cash |
-| MARGIN | `1` | Margin |
+| CASH | `0` | 现金 |
+| MARGIN | `1` | 保证金 |
 | SHORT | `2` | Short |
 | OTHER | `3` | 其他 |
 
-### 另请参阅
+### 另请参见
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)

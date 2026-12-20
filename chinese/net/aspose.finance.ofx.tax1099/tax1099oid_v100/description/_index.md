@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.tax1099/tax1099oid_v100/description/
 public string Description { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [Tax1099OID_V100](../../tax1099oid_v100)
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)

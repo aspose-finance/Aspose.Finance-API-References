@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/xlink/type/
 public XlinkType Type { get; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * enum [XlinkType](../../xlinktype)
 * class [Xlink](../../xlink)

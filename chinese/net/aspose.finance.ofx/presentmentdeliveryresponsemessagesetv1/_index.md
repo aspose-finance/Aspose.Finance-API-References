@@ -1,14 +1,14 @@
 ---
 title: "PresentmentDeliveryResponseMessageSetV1"
 second_title: "Aspose.Finance 适用于 .NET API 参考"
-description: "账单方交付响应消息集第 1 版类。"
+description: "账单方交付响应消息集第1版类。"
 type: docs
 weight: 4320
 url: /zh/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/
 ---
 ## PresentmentDeliveryResponseMessageSetV1 class
 
-账单方交付响应消息集第 1 版类。
+账单方交付响应消息集第1版类。
 
 ```csharp
 public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSet
@@ -18,7 +18,7 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 
 | 名称 | 描述 |
 | --- | --- |
-| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1)() | 初始化 [`PresentmentDeliveryResponseMessageSetV1`](../presentmentdeliveryresponsemessagesetv1) 类的新实例。 |
+| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1)() | 初始化一个新的 [`PresentmentDeliveryResponseMessageSetV1`](../presentmentdeliveryresponsemessagesetv1) 类实例。 |
 
 ## 属性
 
@@ -33,7 +33,7 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 | [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | 获取或设置 [`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse) 的集合。 |
 | [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | 获取或设置 [`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse) 的集合。 |
 
-### 另请参阅
+### 另请参见
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)

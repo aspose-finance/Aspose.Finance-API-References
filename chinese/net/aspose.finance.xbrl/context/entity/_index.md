@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/context/entity/
 public ContextEntity Entity { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextEntity](../../contextentity)
 * class [Context](../../context)

@@ -1,14 +1,14 @@
 ---
-title: RemoveNamedItemNS
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 移除由本地名称和命名空间 URI 指定的属性。
+title: "RemoveNamedItemNS"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "移除按本地名称和命名空间 URI 指定的属性。"
 type: docs
 weight: 70
 url: /zh/net/aspose.finance.xbrl.dom/namednodemap/removenameditemns/
 ---
 ## NamedNodeMap.RemoveNamedItemNS method
 
-移除由本地名称和命名空间 URI 指定的属性。
+移除按本地名称和命名空间 URI 指定的属性。
 
 ```csharp
 public Attr RemoveNamedItemNS(string namespaceUri, string localName)
@@ -23,7 +23,7 @@ public Attr RemoveNamedItemNS(string namespaceUri, string localName)
 
 已删除的属性。
 
-### 另请参阅
+### 另请参见
 
 * class [Attr](../../attr)
 * class [NamedNodeMap](../../namednodemap)

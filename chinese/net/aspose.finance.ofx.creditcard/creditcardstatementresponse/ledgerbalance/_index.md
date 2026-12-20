@@ -1,20 +1,20 @@
 ---
-title: LedgerBalance
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LedgerBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance 的来源。
+title: "LedgerBalance"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LedgerBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance 的来源."
 type: docs
 weight: 110
 url: /zh/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance/
 ---
 ## CreditCardStatementResponse.LedgerBalance property
 
-获取或设置 `LedgerBalance` 的来源。
+获取或设置 `LedgerBalance` 的来源.
 
 ```csharp
 public LedgerBalance LedgerBalance { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LedgerBalance](../../../aspose.finance.ofx/ledgerbalance)
 * class [CreditCardStatementResponse](../../creditcardstatementresponse)

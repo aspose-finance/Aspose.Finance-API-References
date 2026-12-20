@@ -1,7 +1,7 @@
 ---
-title: LoanStatementEndTransactionResponses
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse 的集合。
+title: "LoanStatementEndTransactionResponses"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse 的集合。"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransac
 public List<LoanStatementEndTransactionResponse> LoanStatementEndTransactionResponses { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanStatementEndTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse)
 * class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)

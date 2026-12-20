@@ -1,7 +1,7 @@
 ---
-title: PayeeDeleteRequest
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest 类的新实例。
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.billpay/payeedeleterequest/payeedeleterequest/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.billpay/payeedeleterequest/payeedeleterequest/
 public PayeeDeleteRequest()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [PayeeDeleteRequest](../../payeedeleterequest)
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest)

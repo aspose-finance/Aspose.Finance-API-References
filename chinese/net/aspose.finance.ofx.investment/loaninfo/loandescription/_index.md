@@ -1,7 +1,7 @@
 ---
-title: LoanDescription
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置贷款描述
+title: "贷款描述"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置贷款描述"
 type: docs
 weight: 50
 url: /zh/net/aspose.finance.ofx.investment/loaninfo/loandescription/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.investment/loaninfo/loandescription/
 public string LoanDescription { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [LoanInfo](../../loaninfo)
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)

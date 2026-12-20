@@ -1,7 +1,7 @@
 ---
-title: SecurityRequests
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置 SecurityRequestaspose.finance.ofx.securitieslist/securityrequest 的集合。
+title: "SecurityRequests"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置 SecurityRequestaspose.finance.ofx.securitieslist/securityrequest 的集合。"
 type: docs
 weight: 20
 url: /zh/net/aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/securitylistrequest/securityreque
 public List<SecurityRequest> SecurityRequests { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [SecurityRequest](../../securityrequest)
 * class [SecurityListRequest](../../securitylistrequest)

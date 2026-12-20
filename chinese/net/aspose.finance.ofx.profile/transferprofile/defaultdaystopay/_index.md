@@ -1,7 +1,7 @@
 ---
-title: DefaultDaysToPay
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置默认的付款天数。
+title: "DefaultDaysToPay"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置默认的付款天数。"
 type: docs
 weight: 100
 url: /zh/net/aspose.finance.ofx.profile/transferprofile/defaultdaystopay/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.profile/transferprofile/defaultdaystopay/
 public string DefaultDaysToPay { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [TransferProfile](../../transferprofile)
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)

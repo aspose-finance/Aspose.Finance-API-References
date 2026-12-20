@@ -1,7 +1,7 @@
 ---
-title: WireCancellationResponse
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 初始化 WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse 类的新实例。
+title: "WireCancellationResponse"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "初始化 WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/wirecancellationresponse/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/wirecancel
 public WireCancellationResponse()
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [WireCancellationResponse](../../wirecancellationresponse)
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse)

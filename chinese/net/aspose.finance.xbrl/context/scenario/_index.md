@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.xbrl/context/scenario/
 public ContextSenario Scenario { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [ContextSenario](../../contextsenario)
 * class [Context](../../context)

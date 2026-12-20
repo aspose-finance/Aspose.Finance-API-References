@@ -1,7 +1,7 @@
 ---
-title: FIAssetClass
-second_title: Aspose.Finance 适用于 .NET API 参考
-description: 获取或设置包含 FI 定义的资产类别的文本字符串。
+title: "FIAssetClass"
+second_title: "Aspose.Finance 适用于 .NET API 参考"
+description: "获取或设置包含 FI 定义的资产类别的文本字符串。"
 type: docs
 weight: 30
 url: /zh/net/aspose.finance.ofx.securitieslist/otherinfo/fiassetclass/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/otherinfo/fiassetclass/
 public string FIAssetClass { get; set; }
 ```
 
-### 另请参阅
+### 另请参见
 
 * class [OtherInfo](../../otherinfo)
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo)
