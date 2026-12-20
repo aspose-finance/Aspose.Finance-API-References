@@ -1,48 +1,48 @@
 ---
-title: DebtInfo
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Schuldeninformationsklasse.
+title: "DebtInfo"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Schulden-Informationsklasse."
 type: docs
-weight: 5040
+weight: 5070
 url: /de/net/aspose.finance.ofx.securitieslist/debtinfo/
 ---
 ## DebtInfo class
 
-Schuldeninformationsklasse.
+Schulden-Informationsklasse.
 
 ```csharp
 public class DebtInfo : AbstractSecurityInfo
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [DebtInfo](debtinfo)() | Initialisiert eine neue Instanz von[`DebtInfo`](../debtinfo) Klasse. |
+| [DebtInfo](debtinfo)() | Initialisiert eine neue Instanz der [`DebtInfo`](../debtinfo)-Klasse. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/assetclass) { get; set; } | Ruft die Anlageklasse ab oder legt sie fest. |
-| [CallDate](../../aspose.finance.ofx.securitieslist/debtinfo/calldate) { get; set; } | Ruft das nächste Anrufdatum ab oder setzt es. |
-| [CallPrice](../../aspose.finance.ofx.securitieslist/debtinfo/callprice) { get; set; } | Ruft den Call-Preis der Anleihe ab oder legt ihn fest. |
-| [CallType](../../aspose.finance.ofx.securitieslist/debtinfo/calltype) { get; set; } | Ruft den Typ des nächsten Aufrufs ab oder setzt ihn. |
-| [CouponFrequency](../../aspose.finance.ofx.securitieslist/debtinfo/couponfrequency) { get; set; } | Ruft die Couponhäufigkeit ab oder legt sie fest. |
-| [CouponRate](../../aspose.finance.ofx.securitieslist/debtinfo/couponrate) { get; set; } | Ermittelt oder setzt den Bond-Kuponsatz für das nächstliegende Kündigungsdatum . |
-| [DebtClass](../../aspose.finance.ofx.securitieslist/debtinfo/debtclass) { get; set; } | Ruft die Schuldenklassifizierung ab oder legt sie fest. |
-| [DebtType](../../aspose.finance.ofx.securitieslist/debtinfo/debttype) { get; set; } | Ruft den Schuldentyp ab oder legt ihn fest. |
-| [FIAssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/fiassetclass) { get; set; } | Ruft die Textzeichenfolge ab oder legt sie fest, die eine FI-definierte Anlageklasse enthält. |
-| [MaturityDate](../../aspose.finance.ofx.securitieslist/debtinfo/maturitydate) { get; set; } | Ruft das Fälligkeitsdatum der Schuld ab oder legt es fest. |
-| [ParValue](../../aspose.finance.ofx.securitieslist/debtinfo/parvalue) { get; set; } | Ruft den Nennwert ab oder setzt ihn. |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Ruft ab oder setzt die[`GeneralSecurityInfo`](../generalsecurityinfo) . |
-| [YieldToCall](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtocall) { get; set; } | Holt oder setzt den Ertrag bis zum nächsten Aufruf. |
-| [YieldToMaturity](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity) { get; set; } | Ruft die Rendite bis zur Fälligkeit ab oder legt sie fest. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/assetclass) { get; set; } | Liefert oder setzt die Asset‑Klasse. |
+| [CallDate](../../aspose.finance.ofx.securitieslist/debtinfo/calldate) { get; set; } | Liest oder setzt das Datum des nächsten Rückrufs. |
+| [CallPrice](../../aspose.finance.ofx.securitieslist/debtinfo/callprice) { get; set; } | Liest oder setzt den Rückrufpreis der Anleihe. |
+| [CallType](../../aspose.finance.ofx.securitieslist/debtinfo/calltype) { get; set; } | Liest oder setzt den Typ des nächsten Rückrufs. |
+| [CouponFrequency](../../aspose.finance.ofx.securitieslist/debtinfo/couponfrequency) { get; set; } | Liest oder setzt die Kuponfrequenz. |
+| [CouponRate](../../aspose.finance.ofx.securitieslist/debtinfo/couponrate) { get; set; } | Liest oder setzt den Kuponzinssatz der Anleihe für das nächstgelegene Rückrufdatum. |
+| [DebtClass](../../aspose.finance.ofx.securitieslist/debtinfo/debtclass) { get; set; } | Liest oder setzt die Klassifizierung der Schulden. |
+| [DebtType](../../aspose.finance.ofx.securitieslist/debtinfo/debttype) { get; set; } | Liest oder setzt den Typ der Schuld. |
+| [FIAssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/fiassetclass) { get; set; } | Liefert oder setzt die Textzeichenfolge, die eine von FI definierte Asset‑Klasse enthält. |
+| [MaturityDate](../../aspose.finance.ofx.securitieslist/debtinfo/maturitydate) { get; set; } | Liest oder setzt das Fälligkeitsdatum der Schuld. |
+| [ParValue](../../aspose.finance.ofx.securitieslist/debtinfo/parvalue) { get; set; } | Liest oder setzt den Nennwert. |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Liefert oder setzt [`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [YieldToCall](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtocall) { get; set; } | Liest oder setzt die Rendite bis zum nächsten Rückruf. |
+| [YieldToMaturity](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity) { get; set; } | Liest oder setzt die Rendite bis zur Fälligkeit. |
 
 ### Siehe auch
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
-* namensraum [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

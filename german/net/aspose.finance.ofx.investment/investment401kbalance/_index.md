@@ -1,43 +1,43 @@
 ---
-title: Investment401kBalance
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Die Klasse enthält ein optionales Barguthaben. Es enthält auch die Salden der standardmäßigen 401kUnterkonten.
+title: "Investment401kBalance"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Die Klasse enthält ein optionales Barguthaben. Sie enthält außerdem die Salden der Standard‑401k‑Unterkonten."
 type: docs
-weight: 2900
+weight: 2910
 url: /de/net/aspose.finance.ofx.investment/investment401kbalance/
 ---
 ## Investment401kBalance class
 
-Die Klasse enthält ein optionales Barguthaben. Es enthält auch die Salden der standardmäßigen 401(k)-Unterkonten.
+Die Klasse enthält einen optionalen Kassenbestand. Sie enthält außerdem die Salden der Standard‑401(k)-Unterkonten.
 
 ```csharp
 public class Investment401kBalance
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Investment401kBalance](investment401kbalance)() | Initialisiert eine neue Instanz von[`Investment401kBalance`](../investment401kbalance) Klasse. |
+| [Investment401kBalance](investment401kbalance)() | Initialisiert eine neue Instanz der Klasse [`Investment401kBalance`](../investment401kbalance). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AfterTax](../../aspose.finance.ofx.investment/investment401kbalance/aftertax) { get; set; } | Ruft den aktuellen Wert aller Wertpapiere ab oder legt sie fest, die mit Arbeitnehmerbeiträgen nach Steuern gekauft wurden. |
-| [BalanceList](../../aspose.finance.ofx.investment/investment401kbalance/balancelist) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`Balance`](../../aspose.finance.ofx/balance) . |
-| [CashBalance](../../aspose.finance.ofx.investment/investment401kbalance/cashbalance) { get; set; } | Ruft das für das 401(k)-Konto verfügbare Barguthaben ab oder legt es fest. |
-| [Match](../../aspose.finance.ofx.investment/investment401kbalance/match) { get; set; } | Ruft den aktuellen Wert aller Wertpapiere ab oder legt sie fest, die mit Arbeitgeber-Match-Beiträgen gekauft wurden. |
-| [OtherNonvest](../../aspose.finance.ofx.investment/investment401kbalance/othernonvest) { get; set; } | Ruft den aktuellen Wert aller Wertpapiere ab oder legt sie fest, die mit anderen (nicht ausübbaren) Arbeitgeberbeiträgen gekauft wurden. |
-| [OtherVest](../../aspose.finance.ofx.investment/investment401kbalance/othervest) { get; set; } | Ruft den aktuellen Wert aller Wertpapiere ab oder legt sie fest, die mit anderen (ausübbaren) Arbeitgeberbeiträgen gekauft wurden. |
-| [PreTax](../../aspose.finance.ofx.investment/investment401kbalance/pretax) { get; set; } | Ermittelt oder setzt den aktuellen Wert aller Wertpapiere, die mit Beiträgen vor Steuern gekauft wurden |
-| [ProfitSharing](../../aspose.finance.ofx.investment/investment401kbalance/profitsharing) { get; set; } | Ruft den aktuellen Wert aller Wertpapiere ab oder legt sie fest, die mit Beiträgen zur Arbeitgebergewinnbeteiligung erworben wurden |
-| [Rollover](../../aspose.finance.ofx.investment/investment401kbalance/rollover) { get; set; } | Ruft den aktuellen Wert aller mit Rollover-Beiträgen gekauften Wertpapiere ab oder legt ihn fest. |
-| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | Ruft den aktuellen Wert aller mit allen Beiträgen gekauften Wertpapiere ab oder legt ihn fest. |
+| [AfterTax](../../aspose.finance.ofx.investment/investment401kbalance/aftertax) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit Nachsteuer‑Arbeitnehmerbeiträgen erworben wurden. |
+| [BalanceList](../../aspose.finance.ofx.investment/investment401kbalance/balancelist) { get; set; } | Liest oder setzt die Sammlung von [`Balance`](../../aspose.finance.ofx/balance). |
+| [CashBalance](../../aspose.finance.ofx.investment/investment401kbalance/cashbalance) { get; set; } | Liest oder setzt den verfügbaren Kassenbestand für das 401(k)-Konto. |
+| [Match](../../aspose.finance.ofx.investment/investment401kbalance/match) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit Arbeitgeber‑Matching‑Beiträgen erworben wurden. |
+| [OtherNonvest](../../aspose.finance.ofx.investment/investment401kbalance/othernonvest) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit anderen (nicht unverfallbaren) Arbeitgeberbeiträgen erworben wurden. |
+| [OtherVest](../../aspose.finance.ofx.investment/investment401kbalance/othervest) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit anderen (verfallbaren) Arbeitgeberbeiträgen erworben wurden. |
+| [PreTax](../../aspose.finance.ofx.investment/investment401kbalance/pretax) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit Vorsteuer‑Arbeitnehmerbeiträgen erworben wurden |
+| [ProfitSharing](../../aspose.finance.ofx.investment/investment401kbalance/profitsharing) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit Arbeitgeber‑Gewinnbeteiligungs‑Beiträgen erworben wurden |
+| [Rollover](../../aspose.finance.ofx.investment/investment401kbalance/rollover) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit Übertragungs‑Beiträgen erworben wurden. |
+| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | Liest oder setzt den aktuellen Wert aller Wertpapiere, die mit allen Beiträgen erworben wurden. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

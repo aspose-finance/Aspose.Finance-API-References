@@ -1,45 +1,45 @@
 ---
-title: TransferProfile
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Klasse des IntrabankÜberweisungsprofils.
+title: "TransferProfile"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Intrabank-Transferprofilklasse."
 type: docs
-weight: 4900
+weight: 4920
 url: /de/net/aspose.finance.ofx.profile/transferprofile/
 ---
 ## TransferProfile class
 
-Klasse des Intrabank-Überweisungsprofils.
+Intrabank-Transferprofilklasse.
 
 ```csharp
 public class TransferProfile
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [TransferProfile](transferprofile)() | Initialisiert eine neue Instanz von[`TransferProfile`](../transferprofile) Klasse. |
+| [TransferProfile](transferprofile)() | Initialisiert eine neue Instanz der Klasse [`TransferProfile`](../transferprofile). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [CanLoan](../../aspose.finance.ofx.profile/transferprofile/canloan) { get; set; } | Ruft ab oder legt fest, ob Darlehensübertragungen unterstützt werden. |
-| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Ruft ab oder legt fest, ob Änderungen an Modellen zulässig sind. |
-| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Ruft ab oder legt fest, ob Änderungen an Übertragungen zulässig sind. |
-| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Ruft ab oder legt fest, ob wiederkehrende Übertragungen unterstützt werden. |
-| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Ruft ab oder legt fest, ob wiederkehrende Übertragungen von Darlehen unterstützt werden. |
-| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Ruft ab oder legt fest, ob geplante Übertragungen unterstützt werden. |
-| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Ruft ab oder legt fest, ob geplante Übertragungen von Darlehen unterstützt werden. |
-| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Ruft die Anzahl der Tage vor dem Verarbeitungsdatum ab, an denen Gelder abgehoben werden, oder legt sie fest, |
-| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Ruft die Standardzahl der zu zahlenden Tage ab oder legt sie fest. |
-| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Ruft das Modellfenster ab oder legt es fest, die Anzahl der Tage, bevor eine wiederkehrende Transaktion zur Verarbeitung geplant ist, dass sie auf dem System instanziiert wird |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | Ruft die Wochentage ab oder legt sie fest, an denen keine Verarbeitung stattfindet. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | Ruft die Tageszeit ab, zu der die Verarbeitung an diesem Tag endet, oder legt diese fest. |
+| [CanLoan](../../aspose.finance.ofx.profile/transferprofile/canloan) { get; set; } | Liest oder setzt, ob Kreditüberweisungen unterstützt werden. |
+| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Liest oder setzt, ob Änderungen an Modellen erlaubt sind. |
+| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Liest oder setzt, ob Änderungen an Überweisungen erlaubt sind. |
+| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Liest oder setzt, ob wiederkehrende Überweisungen unterstützt werden. |
+| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Liest oder setzt, ob wiederkehrende Kreditüberweisungen unterstützt werden. |
+| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Liest oder setzt, ob geplante Überweisungen unterstützt werden. |
+| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Liest oder setzt, ob geplante Kreditüberweisungen unterstützt werden. |
+| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Liest oder setzt die Anzahl der Tage vor dem Verarbeitungsdatum, an dem Mittel abgebucht werden, |
+| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Liest oder setzt die Standardanzahl der Tage für die Zahlung. |
+| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Liest oder setzt das Modellfenster, die Anzahl der Tage, bevor eine wiederkehrende Transaktion zur Verarbeitung geplant ist, dass sie im System instanziiert wird. |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | Liest oder setzt die Wochentage, an denen keine Verarbeitung erfolgt. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | Liest oder setzt die Tageszeit, zu der die Verarbeitung des Tages endet. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

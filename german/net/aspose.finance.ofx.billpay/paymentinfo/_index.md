@@ -1,45 +1,45 @@
 ---
-title: PaymentInfo
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Die Zahlungsinformationsklasse wird verwendet um detaillierte Zahlungsinformationen anzugeben. Es wird sowohl für einmalige Zahlungen als auch für wiederkehrende Zahlungen verwendet.
+title: "PaymentInfo"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Die Payment Information-Klasse wird verwendet, um detaillierte Zahlungsinformationen anzugeben. Sie wird sowohl für Einmalzahlungen als auch für wiederkehrende Zahlungen verwendet."
 type: docs
 weight: 1070
 url: /de/net/aspose.finance.ofx.billpay/paymentinfo/
 ---
 ## PaymentInfo class
 
-Die Zahlungsinformationsklasse wird verwendet, um detaillierte Zahlungsinformationen anzugeben. Es wird sowohl für einmalige Zahlungen als auch für wiederkehrende Zahlungen verwendet.
+Die Payment Information-Klasse wird verwendet, um detaillierte Zahlungsinformationen anzugeben. Sie wird sowohl für Einmalzahlungen als auch für wiederkehrende Zahlungen verwendet.
 
 ```csharp
 public class PaymentInfo
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [PaymentInfo](paymentinfo)() | Initialisiert eine neue Instanz von[`PaymentInfo`](../paymentinfo) Klasse. |
+| [PaymentInfo](paymentinfo)() | Initialisiert eine neue Instanz der Klasse [`PaymentInfo`](../paymentinfo). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom) { get; set; } | Ermittelt oder setzt die Quelle von[`BankAccount`](../../aspose.finance.ofx/bankaccount) . |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto) { get; set; } | Ermittelt oder setzt das Ziel von[`BankAccount`](../../aspose.finance.ofx/bankaccount) . |
-| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo) { get; set; } | Ruft ab oder setzt die[`BillPubInfo`](./billpubinfo) . |
-| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation) { get; set; } | Ruft die vom Rechnungssteller bereitgestellten Referenzinformationen ab oder legt sie fest, wenn eine Rechnung bezahlt wird, falls verfügbar. |
-| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate) { get; set; } | Ruft das Fälligkeitsdatum der Zahlung ab oder legt es fest oder das Datum, bis zu dem die Zahlung beim Zahlungsempfänger eingegangen sein muss. |
-| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`ExtendedPayment`](../extendedpayment) . |
-| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo) { get; set; } | Ruft das Memo vom Benutzer an den Zahlungsempfänger ab oder legt es fest. |
-| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee) { get; set; } | Holt oder setzt das komplette[`Payee`](./payee) Rechnungsinformationen. |
-| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount) { get; set; } | Ruft die Benutzerkontonummer beim Zahlungsempfänger ab oder legt sie fest. |
-| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid) { get; set; } | Ruft die Server-Zahlungsempfänger-ID ab oder legt sie fest (erforderlich, falls zugewiesen). |
-| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid) { get; set; } | Ruft die Zahlungsempfängerlisten-ID ab oder setzt sie (erforderlich, falls zugewiesen), |
-| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount) { get; set; } | Ruft den Zahlungsbetrag ab oder legt ihn fest. |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom) { get; set; } | Liest oder setzt den Absender von [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto) { get; set; } | Liest oder setzt das Ziel von [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo) { get; set; } | Liest oder setzt das [`BillPubInfo`](./billpubinfo). |
+| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation) { get; set; } | Liest oder setzt die vom Rechnungsaussteller bereitgestellten Referenzinformationen bei der Zahlung einer Rechnung, falls verfügbar. |
+| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate) { get; set; } | Liest oder setzt das Zahlungsfälligkeitsdatum oder das Datum, bis zu dem die Zahlung vom Zahlungsempfänger erhalten werden muss. |
+| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments) { get; set; } | Liest oder setzt die Sammlung von [`ExtendedPayment`](../extendedpayment). |
+| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo) { get; set; } | Liest oder setzt die Notiz vom Benutzer an den Zahlungsempfänger. |
+| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee) { get; set; } | Liest oder setzt die vollständigen [`Payee`](./payee)-Abrechnungsinformationen. |
+| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount) { get; set; } | Liest oder setzt die Benutzerkontonummer beim Zahlungsempfänger. |
+| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid) { get; set; } | Liest oder setzt die Server‑Zahlungsempfänger‑Kennung (erforderlich, wenn zugewiesen). |
+| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid) { get; set; } | Liest oder setzt die Zahlungsempfänger‑Listen‑ID (erforderlich, wenn zugewiesen), |
+| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount) { get; set; } | Liest oder setzt den Zahlungsbetrag. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

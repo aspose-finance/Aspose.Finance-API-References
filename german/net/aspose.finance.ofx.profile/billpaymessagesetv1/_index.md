@@ -1,54 +1,54 @@
 ---
-title: BillPayMessageSetV1
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Version 1 des Rechnungszahlungsnachrichtensatzes.
+title: "BillPayMessageSetV1"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Version 1 des Nachrichtensatzes für die Rechnungszahlung."
 type: docs
-weight: 4400
+weight: 4420
 url: /de/net/aspose.finance.ofx.profile/billpaymessagesetv1/
 ---
 ## BillPayMessageSetV1 class
 
-Version 1 des Rechnungszahlungsnachrichtensatzes.
+Version 1 des Nachrichtensatzes für die Rechnungszahlung.
 
 ```csharp
 public class BillPayMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [BillPayMessageSetV1](billpaymessagesetv1)() | Initialisiert eine neue Instanz von[`BillPayMessageSetV1`](../billpaymessagesetv1) Klasse. |
+| [BillPayMessageSetV1](billpaymessagesetv1)() | Initialisiert eine neue Instanz der Klasse [`BillPayMessageSetV1`](../billpaymessagesetv1). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [BillPresentmentContext](../../aspose.finance.ofx.profile/billpaymessagesetv1/billpresentmentcontext) { get; set; } | Ruft ab oder legt fest, ob der Zahlungsanbieter Kontextinformationen zur Rechnungsdarstellung bei Zahlungsvorgängen unterstützt. |
-| [CanAddPayee](../../aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee) { get; set; } | Ruft ab oder legt fest, ob Benutzer Zahlungsempfänger hinzufügen können. Wenn falsch, ist der Benutzer auf Zahlungsempfänger beschränkt, die vom Zahlungssystem zur Zahlungsempfängerliste des Benutzers hinzugefügt wurden. |
-| [CanModificationModels](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels) { get; set; } | Ruft ab oder legt fest, ob Änderungen an Modellen zulässig sind. |
-| [CanModificationPayments](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationpayments) { get; set; } | Ruft ab oder legt fest, ob Änderungen an Zahlungen zulässig sind. |
-| [DaysWithdrawal](../../aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal) { get; set; } | Holt oder setzt den Offset zum Auszahlungsdatum. |
-| [DefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay) { get; set; } | Ruft die Standardzahl der Tage für die Zahlung per Scheck (außer per Überweisung) ab oder legt sie fest. |
-| [DifferentFirstPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentfirstpayment) { get; set; } | Ruft ab oder legt fest, ob Unterstützung für die Angabe eines anderen Betrags für die erste von einem Modell generierte Zahlung unterstützt wird |
-| [DifferentLastPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentlastpayment) { get; set; } | Ruft ab oder legt fest, ob Unterstützung für die Angabe eines anderen Betrags für die letzte von einem Modell generierte Zahlung unterstützt wird |
-| [HasExtendedPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment) { get; set; } | Ermittelt oder setzt, ob das unterstützt wird!:ExtendedPayment geschäftliche Zahlung. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Ruft ab oder setzt die[`MessageSetCore`](../abstractmessagesetversion/messagesetcore) . |
-| [ModelWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/modelwindow) { get; set; } | Ruft das Modellfenster ab oder setzt es; die Anzahl der Tage, bevor eine wiederkehrende Transaktion verarbeitet werden soll, bevor sie auf dem System instanziiert wird. |
-| [PaymentByAddress](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbyaddress) { get; set; } | Ruft ab oder legt fest, ob Zahlungen an Zahlungsempfänger unterstützt werden, die durch die Rechnungsadresse identifiziert werden, d. h[`Payee`](../../aspose.finance.ofx/payee) . |
-| [PaymentByPayeeId](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid) { get; set; } | Ruft ab oder legt fest, ob Zahlungen an Zahlungsempfänger unterstützt werden, die durch eine vom Server bereitgestellte Zahlungsempfänger-ID identifiziert werden. |
-| [PaymentByTransfer](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer) { get; set; } | Ruft ab oder legt fest, ob Zahlungen an Zahlungsempfänger, identifiziert durch Zielkonto |
-| [PostProcessWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/postprocesswindow) { get; set; } | Ruft ab oder legt fest, wie viele Tage nach der Verarbeitung einer Transaktion für Statusabfragen auf sie zugegriffen werden kann. |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingdaysoffs) { get; set; } | Ruft die Wochentage ab oder legt sie fest, an denen keine Verarbeitung stattfindet. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingendtime) { get; set; } | Ruft die Tageszeit ab, zu der die Verarbeitung an diesem Tag endet, oder legt diese fest. |
-| [StatusViaMods](../../aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods) { get; set; } | Wenn wahr, unterstützt der Server die Kommunikation von serverinitiierten Zahlungsstatusänderungen mittels des!:PaymentModResponse Nachricht. |
-| [TransferDaysWithdraw](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw) { get; set; } | Ruft die Anzahl der Tage vor dem Verarbeitungsdatum ab oder legt sie fest, an denen Gelder zur Zahlung per Überweisung abgebucht werden. |
-| [TransferDefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay) { get; set; } | Ruft die Standardzahl der Tage für die Zahlung per Überweisung ab oder legt sie fest. |
+| [BillPresentmentContext](../../aspose.finance.ofx.profile/billpaymessagesetv1/billpresentmentcontext) { get; set; } | Liest oder setzt, ob der Zahlungsanbieter Informationen zum Rechnungsvorlage-Kontext in Zahlungsoperationen unterstützt. |
+| [CanAddPayee](../../aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee) { get; set; } | Liest oder setzt, ob der Benutzer Zahlungsempfänger hinzufügen kann. Wenn false, ist der Benutzer auf Zahlungsempfänger beschränkt, die vom Zahlungssystem zur Zahlungsempfänger-Liste des Benutzers hinzugefügt wurden. |
+| [CanModificationModels](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels) { get; set; } | Liest oder setzt, ob Änderungen an Modellen zulässig sind. |
+| [CanModificationPayments](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationpayments) { get; set; } | Liest oder setzt, ob Änderungen an Zahlungen zulässig sind. |
+| [DaysWithdrawal](../../aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal) { get; set; } | Liest oder setzt den Versatz zum Auszahlungsdatum. |
+| [DefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay) { get; set; } | Liest oder setzt die Standardanzahl von Tagen für die Zahlung per Scheck (außer per Überweisung). |
+| [DifferentFirstPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentfirstpayment) { get; set; } | Liest oder setzt, ob die Angabe eines anderen Betrags für die erste von einem Modell erzeugte Zahlung unterstützt wird |
+| [DifferentLastPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentlastpayment) { get; set; } | Liest oder setzt, ob die Angabe eines anderen Betrags für die letzte von einem Modell erzeugte Zahlung unterstützt wird |
+| [HasExtendedPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment) { get; set; } | Liest oder setzt, ob die !:ExtendedPayment-Geschäftszahlung unterstützt wird. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Liest oder legt fest das [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [ModelWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/modelwindow) { get; set; } | Liest oder setzt das Modellfenster; die Anzahl der Tage, bevor eine wiederkehrende Transaktion zur Verarbeitung geplant ist, an denen sie im System instanziiert wird. |
+| [PaymentByAddress](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbyaddress) { get; set; } | Liest oder setzt, ob Zahlungen an Zahlungsempfänger, die über die Rechnungsadresse identifiziert werden, unterstützt werden, das heißt, das [`Payee`](../../aspose.finance.ofx/payee). |
+| [PaymentByPayeeId](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid) { get; set; } | Liest oder setzt, ob Zahlungen an Zahlungsempfänger, die über eine vom Server bereitgestellte Zahlungsempfänger-ID identifiziert werden, unterstützt werden. |
+| [PaymentByTransfer](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer) { get; set; } | Liest oder setzt, ob Zahlungen an Zahlungsempfänger, die über das Zielkonto identifiziert werden |
+| [PostProcessWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/postprocesswindow) { get; set; } | Liest oder setzt die Anzahl der Tage, nach denen eine Transaktion verarbeitet wurde, in denen sie für Statusabfragen zugänglich ist. |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingdaysoffs) { get; set; } | Liest oder setzt die Wochentage, an denen keine Verarbeitung erfolgt. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingendtime) { get; set; } | Liest oder setzt die Tageszeit, zu der die Verarbeitung des Tages endet. |
+| [StatusViaMods](../../aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods) { get; set; } | Wenn true, unterstützt der Server die Kommunikation von serverseitig initiierten Zahlungsstatusänderungen mittels der !:PaymentModResponse-Nachricht. |
+| [TransferDaysWithdraw](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw) { get; set; } | Liest oder setzt die Anzahl der Tage vor dem Verarbeitungsdatum, an denen Mittel für die Zahlung per Überweisung abgebucht werden. |
+| [TransferDefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay) { get; set; } | Liest oder setzt die Standardanzahl von Tagen für die Zahlung per Überweisung. |
 
 ### Siehe auch
 
 * class [AbstractMessageSetVersion](../abstractmessagesetversion)
-* namensraum [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

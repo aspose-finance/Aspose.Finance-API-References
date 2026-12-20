@@ -1,43 +1,43 @@
 ---
-title: PresentmentMailSyncRequest
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Anforderungsklasse für die MailSynchronisierung der Rechnungsvorlage.
+title: "PresentmentMailSyncRequest"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Bill presentment mail synchronization request class."
 type: docs
 weight: 1750
 url: /de/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/
 ---
 ## PresentmentMailSyncRequest class
 
-Anforderungsklasse für die Mail-Synchronisierung der Rechnungsvorlage.
+Bill presentment mail synchronization request class.
 
 ```csharp
 public class PresentmentMailSyncRequest : AbstractSyncRequest
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [PresentmentMailSyncRequest](presentmentmailsyncrequest)() | Initialisiert eine neue Instanz von[`PresentmentMailSyncRequest`](../presentmentmailsyncrequest) Klasse. |
+| [PresentmentMailSyncRequest](presentmentmailsyncrequest)() | Initialisiert eine neue Instanz der Klasse [`PresentmentMailSyncRequest`](../presentmentmailsyncrequest). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [IncludeImages](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/includeimages) { get; set; } | True, wenn der Client E-Mails mit Bildern im Nachrichtentext akzeptiert. False, wenn der Client keine E-Mails mit Bildern im Nachrichtentext akzeptiert. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/ofxextension) { get; set; } | Ruft ab oder setzt die[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) . |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentaccountfrom) { get; set; } | Ermittelt oder setzt die Quelle von[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) . |
-| [PresentmentMailTransactionRequests](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentmailtransactionrequests) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`PresentmentMailTransactionRequest`](../presentmentmailtransactionrequest) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Ruft ab oder legt fest, ob eine Anforderung zur Aktualisierung des aktuellen Zustands angefordert wird. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Wenn ja, Anfragen nicht verarbeiten, wenn Client-Token veraltet ist. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Ruft das Token ab oder legt es fest. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Ruft ab oder legt fest, ob nur das aktuelle Token ohne Verlauf angefordert wird. |
-| [UseHtml](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/usehtml) { get; set; } | True, wenn der Client eine HTML-Antwort wünscht, False, wenn der Client einfachen Text möchte. |
+| [IncludeImages](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/includeimages) { get; set; } | True, wenn der Client E-Mails mit Bildern im Nachrichtentext akzeptiert. False, wenn der Client E-Mails mit Bildern im Nachrichtentext nicht akzeptiert. |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/ofxextension) { get; set; } | Liest oder setzt den [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentaccountfrom) { get; set; } | Liest oder setzt den From-Wert von [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [PresentmentMailTransactionRequests](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentmailtransactionrequests) { get; set; } | Liest oder setzt die Sammlung von [`PresentmentMailTransactionRequest`](../presentmentmailtransactionrequest). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Liest oder setzt, ob eine Anforderung zur Aktualisierung des aktuellen Zustands gestellt wird. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Falls ja, werden Anfragen nicht verarbeitet, wenn das Client-Token veraltet ist. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Liest oder setzt das Token. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Liest oder setzt, ob nur das aktuelle Token ohne Historie angefordert wird. |
+| [UseHtml](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/usehtml) { get; set; } | True, wenn der Client eine HTML-Antwort wünscht, False, wenn der Client Nur-Text wünscht. |
 
 ### Siehe auch
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
-* namensraum [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

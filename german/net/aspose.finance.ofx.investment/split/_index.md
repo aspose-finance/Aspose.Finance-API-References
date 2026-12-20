@@ -1,46 +1,46 @@
 ---
-title: Split
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Anlageaktien oder InvestmentfondsSplitklasse.
+title: "Aufteilung"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Investment-Aktien- oder Investmentfonds-Splitklasse."
 type: docs
-weight: 3550
+weight: 3560
 url: /de/net/aspose.finance.ofx.investment/split/
 ---
 ## Split class
 
-Anlageaktien- oder Investmentfonds-Splitklasse.
+Investment-Aktien- oder Investmentfonds-Splitklasse.
 
 ```csharp
 public class Split : AbstractInvestmentTransaction
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Split](split)() | Initialisiert eine neue Instanz von[`Split`](../split) Klasse. |
+| [Split](split)() | Initialisiert eine neue Instanz der Klasse [`Split`](../split). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/split/currency) { get; set; } | Ruft ab oder setzt die[`Currency`](./currency) . |
-| [Denominator](../../aspose.finance.ofx.investment/split/denominator) { get; set; } | Holt oder setzt den Teilungsverhältnis-Nenner für Aktiensplits. |
-| [FractionalCash](../../aspose.finance.ofx.investment/split/fractionalcash) { get; set; } | Ruft das Geld für Bruchteile von Einheiten ab oder legt es fest. |
+| [Currency](../../aspose.finance.ofx.investment/split/currency) { get; set; } | Ruft die [`Currency`](./currency) ab oder legt sie fest. |
+| [Denominator](../../aspose.finance.ofx.investment/split/denominator) { get; set; } | Ruft den Nenner des Aufteilungsverhältnisses für Aktiensplits ab oder legt ihn fest. |
+| [FractionalCash](../../aspose.finance.ofx.investment/split/fractionalcash) { get; set; } | Ruft das Bargeld für Bruchteileinheiten ab oder legt es fest. |
 | [Investment401kSource](../../aspose.finance.ofx.investment/split/investment401ksource) { get; set; } | Ruft die Geldquelle für diese Transaktion ab oder legt sie fest. |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Ruft ab oder setzt die[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) . |
-| [NewUnits](../../aspose.finance.ofx.investment/split/newunits) { get; set; } | Holt oder setzt die Anzahl der Aktien nach dem Split für Aktiensplits. |
-| [Numerator](../../aspose.finance.ofx.investment/split/numerator) { get; set; } | Holt oder setzt den Splitverhältniszähler für Aktiensplits. |
-| [OldUnits](../../aspose.finance.ofx.investment/split/oldunits) { get; set; } | Holt oder setzt die Anzahl der Aktien vor dem Split für Aktiensplits. |
-| [OriginCurrency](../../aspose.finance.ofx.investment/split/origincurrency) { get; set; } | Holt oder setzt den Ursprung[`Currency`](./currency) . |
-| [SecurityId](../../aspose.finance.ofx.investment/split/securityid) { get; set; } | Ruft ab oder setzt die[`SecurityId`](./securityid) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/split/subaccountfund) { get; set; } | Ruft ab oder legt fest, woher das Geld für die Transaktion kam oder wohin es ging. |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/split/subaccountsecurity) { get; set; } | Ruft den Unterkontotyp für das Wertpapier ab oder legt ihn fest. |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Ruft das [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) ab oder legt es fest. |
+| [NewUnits](../../aspose.finance.ofx.investment/split/newunits) { get; set; } | Ruft die Anzahl der Aktien nach dem Split für Aktiensplits ab oder legt sie fest. |
+| [Numerator](../../aspose.finance.ofx.investment/split/numerator) { get; set; } | Ruft den Zähler des Aufteilungsverhältnisses für Aktiensplits ab oder legt ihn fest. |
+| [OldUnits](../../aspose.finance.ofx.investment/split/oldunits) { get; set; } | Ruft die Anzahl der Aktien vor dem Split für Aktiensplits ab oder legt sie fest. |
+| [OriginCurrency](../../aspose.finance.ofx.investment/split/origincurrency) { get; set; } | Ruft die Ursprung [`Currency`](./currency) ab oder legt sie fest. |
+| [SecurityId](../../aspose.finance.ofx.investment/split/securityid) { get; set; } | Ruft die [`SecurityId`](./securityid) ab oder legt sie fest. |
+| [SubAccountFund](../../aspose.finance.ofx.investment/split/subaccountfund) { get; set; } | Liest oder legt fest, woher das Geld für die Transaktion stammt oder wohin es geht. |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/split/subaccountsecurity) { get; set; } | Ruft den Unterkonto‑Typ für das Wertpapier ab oder legt ihn fest. |
 
 ### Siehe auch
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

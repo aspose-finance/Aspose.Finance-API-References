@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Investment
-second_title: Aspose.Finance für .NET-API-Referenz
+title: "Aspose.Finance.Ofx.Investment"
+second_title: "Aspose.Finance für .NET API-Referenz"
 description: 
 type: docs
 weight: 110
@@ -12,110 +12,110 @@ url: /de/net/aspose.finance.ofx.investment/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [AbstractInvestmentBuyTransaction](./abstractinvestmentbuytransaction) | Abstrakte Basisklasse von Klassen im Zusammenhang mit Kauftransaktionen. |
-| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Abstrakte Basisklasse von Klassen im Zusammenhang mit Anlageverkaufstransaktionen. |
-| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Abstrakte Basisklasse von Anlagetransaktionen (nicht kaufen/verkaufen) verwandte Klassen. |
-| [AbstractInvestmentTransactionBase](./abstractinvestmenttransactionbase) | Abstrakte Basisklasse von Klassen im Zusammenhang mit Anlagetransaktionen. |
-| [AbstractOpenOrder](./abstractopenorder) | Abstrakte Basisklasse für alle offenen Order-bezogenen Klassen. |
-| [AbstractPositionBase](./abstractpositionbase) | Abstrakte Basisklasse von anlagepositionsbezogenen Klassen. |
-| [BuyDebt](./buydebt) | Investment-Kauf-Schuldtransaktionsklasse. |
-| [BuyMutualFund](./buymutualfund) | Investment-Kauf-Fondstransaktionsklasse. |
-| [BuyOption](./buyoption) | Anlagekaufoptionstransaktionsklasse. |
-| [BuyOther](./buyother) | Anlagekauf andere Transaktionsklasse. |
-| [BuyStock](./buystock) | Investitionskauf-Aktientransaktionsklasse. |
-| [ClosureOption](./closureoption) | Investment Schließen Sie eine Position für eine Optionstransaktionsklasse. |
-| [ContributionAmt](./contributionamt) | Zuweisungsklasse Beitragsbetrag. |
-| [ContributionPct](./contributionpct) | Beitragsprozentuale Zuordnungsklasse. |
-| [Contributions](./contributions) | Beitragsklasse 401(k), dazu gehören Darlehenszahlungen. |
-| [ContributionSecurity](./contributionsecurity) | Beitragssicherheitsklasse. |
-| [Earnings](./earnings) | 401(k) Einkommensklasse. Dies ist die Marktwertänderung. Es umfasst Dividenden/Zinsen und Veräußerungsgewinne – realisiert und nicht realisiert. |
-| [GeneralOpenOrder](./generalopenorder) | Die Klasse enthält Felder, die allen offenen Aufträgen gemeinsam sind. |
-| [InceptToDate](./incepttodate) | Bisherige Gesamtbeiträge (seit Auflegung) |
-| [Income](./income) | Anlageertragsklasse. |
-| [IncPosition](./incposition) | Anlagepositionen in Antwort einbeziehen. |
-| [Investment401k](./investment401k) | Investment 401(k) Kontoinformationsklasse. |
-| [Investment401kBalance](./investment401kbalance) | Die Klasse enthält ein optionales Barguthaben. Es enthält auch die Salden der standardmäßigen 401(k)-Unterkonten. |
+| [AbstractInvestmentBuyTransaction](./abstractinvestmentbuytransaction) | Abstrakte Basisklasse für Klassen, die mit Investment‑Kauf‑Transaktionen zusammenhängen. |
+| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Abstrakte Basisklasse für Klassen, die mit Investment‑Verkaufs‑Transaktionen zusammenhängen. |
+| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Abstrakte Basisklasse für Klassen, die mit Investment‑Transaktionen (nicht Kauf/Verkauf) zusammenhängen. |
+| [AbstractInvestmentTransactionBase](./abstractinvestmenttransactionbase) | Abstrakte Basisklasse für Klassen, die mit Investment‑Transaktionen zusammenhängen. |
+| [AbstractOpenOrder](./abstractopenorder) | Abstrakte Basisklasse für alle Klassen im Zusammenhang mit offenen Aufträgen. |
+| [AbstractPositionBase](./abstractpositionbase) | Abstrakte Basisklasse für Klassen, die mit Investment‑Positionen zusammenhängen. |
+| [BuyDebt](./buydebt) | Investment‑Kauf‑Schulden‑Transaktionsklasse. |
+| [BuyMutualFund](./buymutualfund) | Investment‑Kauf‑Investmentfonds‑Transaktionsklasse. |
+| [BuyOption](./buyoption) | Investment‑Kauf‑Options‑Transaktionsklasse. |
+| [BuyOther](./buyother) | Investment‑Kauf‑Sonstige‑Transaktionsklasse. |
+| [BuyStock](./buystock) | Investment‑Kauf‑Aktien‑Transaktionsklasse. |
+| [ClosureOption](./closureoption) | Investment‑Schließt‑eine‑Position‑für‑eine‑Options‑Transaktionsklasse. |
+| [ContributionAmt](./contributionamt) | Beitragsbetragszuweisungs‑Klasse. |
+| [ContributionPct](./contributionpct) | Beitragsprozentzuweisungs‑Klasse. |
+| [Contributions](./contributions) | 401(k)-Beitragsklasse, diese beinhaltet Darlehenszahlungen. |
+| [ContributionSecurity](./contributionsecurity) | Beitrags‑Sicherheitsklasse. |
+| [Earnings](./earnings) | 401(k)-Ertragsklasse. Dies ist die Veränderung des Marktwerts. Sie beinhaltet Dividenden/Zinsen und Kapitalgewinne – realisiert und unrealisert. |
+| [GeneralOpenOrder](./generalopenorder) | Die Klasse enthält Felder, die allen offenen Aufträgen gemein sind. |
+| [InceptToDate](./incepttodate) | Gesamte Beiträge bis heute (seit Gründung) |
+| [Income](./income) | Investment‑Ertragsklasse. |
+| [IncPosition](./incposition) | Investment‑Positionen in der Antwort einbeziehen. |
+| [Investment401k](./investment401k) | Investment‑401(k)-Kontoinformationsklasse. |
+| [Investment401kBalance](./investment401kbalance) | Die Klasse enthält einen optionalen Kassenbestand. Sie enthält außerdem die Salden der Standard‑401(k)-Unterkonten. |
 | [Investment401kSummary](./investment401ksummary) | Liste der Beiträge zum 401(k)-Konto. |
-| [InvestmentBalance](./investmentbalance) | Klasse Anlageguthaben. |
-| [InvestmentBankTransaction](./investmentbanktransaction) | Diese Klasse wird zum Herunterladen von Banktransaktionen in einem Investitionsauszugs-Download verwendet. |
-| [InvestmentBuy](./investmentbuy) | Investitionskauf-Transaktionsklasse. |
-| [InvestmentClosing](./investmentclosing) | Diese Klasse stellt Bildinformationen für den Client-Abruf von Anlageauszugsbildern bereit. |
-| [InvestmentExpense](./investmentexpense) | Investitionsausgabenklasse. |
-| [InvestmentMailRequest](./investmentmailrequest) | Investitions-E-Mail-Anfrageklasse. |
-| [InvestmentMailResponse](./investmentmailresponse) | Investment-E-Mail-Antwortklasse. |
-| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Investitions-E-Mail-Synchronisierungsanforderungsklasse. |
-| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Investitions-E-Mail-Synchronisierungsantwortklasse. |
-| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Investitions-E-Mail-Transaktionsanforderungsklasse. |
-| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Investitions-E-Mail-Transaktionsantwortklasse. |
-| [InvestmentOpenOrderList](./investmentopenorderlist) | Offene Auftragslistenklasse für Investitionen. |
-| [InvestmentPosition](./investmentposition) | Die Klasse enthält Felder, die für alle Anlagebestandsarten relevant sind. |
-| [InvestmentPositionList](./investmentpositionlist) | Anlagepositionslistenklasse. |
-| [InvestmentSell](./investmentsell) | Anlageverkaufstransaktionsklasse. |
-| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Anforderungsklasse für Abschlusserklärung. |
-| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Abschlussantwortklasse. |
-| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Transaktionsanforderungsklasse für Investitionsabschlussauszüge. |
-| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Transaktionsantwortklasse für Anlageabschlussauszüge. |
-| [InvestmentStatementRequest](./investmentstatementrequest) | Anforderungsklasse für Investitionsauszüge. |
-| [InvestmentStatementResponse](./investmentstatementresponse) | Anlageerklärung Antwortklasse. |
-| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Transaktionsanforderungsklasse für Anlageauszüge |
-| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Transaktionsantwortklasse für Anlageauszüge. |
-| [InvestmentTransaction](./investmenttransaction) | Diese Klasse enthält Felder, die vielen Investitionstransaktionen gemeinsam sind. |
-| [InvestmentTransactionList](./investmenttransactionlist) | Investitionstransaktionslistenklasse. |
-| [JournalFund](./journalfund) | Erfassung von Bargeldbeständen zwischen Unterkonten innerhalb desselben Anlagekontos. |
-| [JournalSecurity](./journalsecurity) | Aufzeichnung von Wertpapierbeständen zwischen Unterkonten innerhalb desselben Anlagekontos. |
-| [LoanInfo](./loaninfo) | Ausstehende Darlehen auf dem Konto |
-| [MarginInterest](./margininterest) | Anlagemarge Zinsklasse. |
-| [MatchInfo](./matchinfo) | Diese Klasse enthält Arbeitgeber-Übereinstimmungsinformationen. |
-| [OpenOrderBuyDebt](./openorderbuydebt) | Offene Order zum Kauf von Schuldtiteln. |
-| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Offene Order zum Kauf von Investmentfondsklassen. |
-| [OpenOrderBuyOption](./openorderbuyoption) | Kaufoptionsklasse für offenen Auftrag. |
-| [OpenOrderBuyOther](./openorderbuyother) | Offene Bestellung andere Klasse kaufen. |
-| [OpenOrderBuyStock](./openorderbuystock) | Offene Order Aktienklasse kaufen. |
-| [OpenOrderSellDebt](./openorderselldebt) | Offene Order verkaufen Schuldenklasse. |
-| [OpenOrderSellMutualFund](./openordersellmutualfund) | Offene Order zum Verkauf von Investmentfondsklassen. |
-| [OpenOrderSellOption](./openorderselloption) | Offene Verkaufsoptionsklasse. |
-| [OpenOrderSellOther](./openordersellother) | Offene Order verkaufen andere Klasse. |
-| [OpenOrderSellStock](./openordersellstock) | Offene Order verkaufen Aktienklasse. |
-| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Offene Order wechseln Investmentfondsklasse. |
-| [PeriodToDate](./periodtodate) | Die bisherigen Beiträge für den Zeitraum. |
-| [PositionDebt](./positiondebt) | Anlageposition Schuldklasse. |
-| [PositionMutualFund](./positionmutualfund) | Anlageposition Schuldklasse. |
-| [PositionOption](./positionoption) | Anlageposition Optionsklasse. |
-| [PositionOther](./positionother) | Anlageposition andere Klasse. |
-| [PositionStock](./positionstock) | Anlageposition Aktienklasse. |
-| [Reinvest](./reinvest) | Wiederanlage der Ertragsklasse. |
-| [ReturnOfCapital](./returnofcapital) | Rendite der Kapitalklasse. |
-| [SellDebt](./selldebt) | Investment Sell Debt-Klasse. |
-| [SellMutualFund](./sellmutualfund) | Investment-Sell-Fondsklasse. |
-| [SellOption](./selloption) | Anlageverkaufsoptionsklasse. |
-| [SellOther](./sellother) | Anlage verkaufen andere Art von Wertpapierklasse. |
-| [SellStock](./sellstock) | Anlage verkaufen Aktienklasse. |
-| [Split](./split) | Anlageaktien- oder Investmentfonds-Splitklasse. |
-| [Transfer](./transfer) | Investitionsübertragungsklasse. |
-| [VestInfo](./vestinfo) | Vest-Änderungsdaten. Gibt den Ausübungsprozentsatz zu einem bestimmten vergangenen, aktuellen oder zukünftigen Datum an. |
-| [Withdrawals](./withdrawals) | 401(k) Abhebungsklasse, dazu gehören auch Kreditabhebungen. |
-| [YearToDate](./yeartodate) | Bisherige Beiträge für dieses Kalenderjahr. |
+| [InvestmentBalance](./investmentbalance) | Klasse für Anlageguthaben. |
+| [InvestmentBankTransaction](./investmentbanktransaction) | Diese Klasse wird verwendet, um Banktransaktionen im Rahmen eines Anlageauszugsdownloads herunterzuladen. |
+| [InvestmentBuy](./investmentbuy) | Klasse für Kauftransaktionen von Anlagen. |
+| [InvestmentClosing](./investmentclosing) | Diese Klasse stellt Bildinformationen für die Client‑Abruf von Anlageauszugsbildern bereit. |
+| [InvestmentExpense](./investmentexpense) | Klasse für Anlageausgaben. |
+| [InvestmentMailRequest](./investmentmailrequest) | Klasse für Anlage‑E‑Mail‑Anfrage. |
+| [InvestmentMailResponse](./investmentmailresponse) | Klasse für Anlage‑E‑Mail‑Antwort. |
+| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Klasse für Anlage‑E‑Mail‑Synchronisations‑Anfrage. |
+| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Klasse für Anlage‑E‑Mail‑Synchronisations‑Antwort. |
+| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Klasse für Anlage‑E‑Mail‑Transaktions‑Anfrage. |
+| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Klasse für Anlage‑E‑Mail‑Transaktions‑Antwort. |
+| [InvestmentOpenOrderList](./investmentopenorderlist) | Klasse für Liste offener Aufträge von Anlagen. |
+| [InvestmentPosition](./investmentposition) | Die Klasse enthält Felder, die für alle Anlagepositionstypen relevant sind. |
+| [InvestmentPositionList](./investmentpositionlist) | Klasse für Liste von Anlagepositionen. |
+| [InvestmentSell](./investmentsell) | Klasse für Verkaufs­transaktionen von Anlagen. |
+| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Abschließende Abschlussbericht-Anforderungsklasse. |
+| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Abschließende Abschlussbericht-Antwortklasse. |
+| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Klasse für Anforderung von Abschluss­auszugs‑Transaktionen. |
+| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Klasse für Antwort auf Abschluss­auszugs‑Transaktionen. |
+| [InvestmentStatementRequest](./investmentstatementrequest) | Klasse für Anforderung von Anlageauszügen. |
+| [InvestmentStatementResponse](./investmentstatementresponse) | Klasse für Antwort auf Anlageauszüge. |
+| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Klasse für Anforderung von Anlageauszugs‑Transaktionen |
+| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Klasse für Antwort auf Anlageauszugs‑Transaktionen. |
+| [InvestmentTransaction](./investmenttransaction) | Diese Klasse enthält Felder, die vielen Anlage‑Transaktionen gemeinsam sind. |
+| [InvestmentTransactionList](./investmenttransactionlist) | Klasse für Liste von Anlage‑Transaktionen. |
+| [JournalFund](./journalfund) | Buchung von Bargeldbeständen zwischen Unterkonten innerhalb desselben Anlagekontos. |
+| [JournalSecurity](./journalsecurity) | Buchung von Wertpapierbeständen zwischen Unterkonten innerhalb desselben Anlagekontos. |
+| [LoanInfo](./loaninfo) | Ausstehende Kredite gegen das Konto. |
+| [MarginInterest](./margininterest) | Investitionsmargen‑Zinsklasse. |
+| [MatchInfo](./matchinfo) | Diese Klasse enthält Informationen zum Arbeitgeber‑Matching. |
+| [OpenOrderBuyDebt](./openorderbuydebt) | Offene Kauforder für Schuldenklasse. |
+| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Offene Kauforder für Investmentfonds‑Klasse. |
+| [OpenOrderBuyOption](./openorderbuyoption) | Offene Kauforder für Optionsklasse. |
+| [OpenOrderBuyOther](./openorderbuyother) | Offene Kauforder für andere Klasse. |
+| [OpenOrderBuyStock](./openorderbuystock) | Offene Kauforder für Aktienklasse. |
+| [OpenOrderSellDebt](./openorderselldebt) | Offene Verkaufsorder für Schuldenklasse. |
+| [OpenOrderSellMutualFund](./openordersellmutualfund) | Offene Verkaufsorder für Investmentfonds‑Klasse. |
+| [OpenOrderSellOption](./openorderselloption) | Offene Verkaufsorder für Optionsklasse. |
+| [OpenOrderSellOther](./openordersellother) | Offene Verkaufsorder für andere Klasse. |
+| [OpenOrderSellStock](./openordersellstock) | Offene Verkaufsorder für Aktienklasse. |
+| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Offene Umschaltorder für Investmentfonds‑Klasse. |
+| [PeriodToDate](./periodtodate) | Die Beiträge bis dato für den Zeitraum. |
+| [PositionDebt](./positiondebt) | Investitionsposition Schuldenklasse. |
+| [PositionMutualFund](./positionmutualfund) | Investitionsposition Schuldenklasse. |
+| [PositionOption](./positionoption) | Investitionsposition Optionsklasse. |
+| [PositionOther](./positionother) | Investitionsposition andere Klasse. |
+| [PositionStock](./positionstock) | Investitionsposition Aktienklasse. |
+| [Reinvest](./reinvest) | Wiedereinvestition der Einkommensklasse. |
+| [ReturnOfCapital](./returnofcapital) | Rückzahlung des Kapitals Klasse. |
+| [SellDebt](./selldebt) | Investitionsverkauf Schuldenklasse. |
+| [SellMutualFund](./sellmutualfund) | Investitionsverkauf Investmentfonds‑Klasse. |
+| [SellOption](./selloption) | Investment-Verkaufsoptionsklasse. |
+| [SellOther](./sellother) | Investment-Verkauf anderer Wertpapiertyp Klasse. |
+| [SellStock](./sellstock) | Investment-Verkauf Aktienklasse. |
+| [Split](./split) | Investment-Aktien- oder Investmentfonds-Splitklasse. |
+| [Transfer](./transfer) | Investment-Transferklasse. |
+| [VestInfo](./vestinfo) | Vest-Änderungsdaten. Gibt den Vesting-Prozentsatz für ein bestimmtes vergangenes, aktuelles oder zukünftiges Datum an. |
+| [Withdrawals](./withdrawals) | 401(k)-Auszahlungs-Klasse, diese beinhaltet Darlehensauszahlungen. |
+| [YearToDate](./yeartodate) | Beiträge bis dato für dieses Kalenderjahr. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [BuyEnum](./buyenum) | Kaufen Typ Enumeration. |
+| [BuyEnum](./buyenum) | Kauftyp-Enum. |
 | [ContributionAmtTypeEnum](./contributionamttypeenum) |  |
-| [ContributionPctTypeEnum](./contributionpcttypeenum) | Beitragsprozenttyp Aufzählung. |
-| [ContributionTypeEnum](./contributiontypeenum) | Art der Beitragszuordnung. |
-| [DurationEnum](./durationenum) | Daueraufzählung |
-| [IncomeEnum](./incomeenum) | Kapitalertragsart Aufz. |
-| [InOutEnum](./inoutenum) | Übertragungsaktionstyp enum. |
-| [OptionActionEnum](./optionactionenum) | Option Aktionstyp enum. |
-| [OptionBuyEnum](./optionbuyenum) | Optionskauftyp enum. |
-| [OptionSellEnum](./optionsellenum) | Optionsverkaufsnummer |
-| [PositionTypeEnum](./positiontypeenum) | Positionstyp Aufzählung. |
-| [RelatedEnum](./relatedenum) | Zugehöriger Optionstransaktionstyp enum. |
-| [RestrictionEnum](./restrictionenum) | Einschränkungsnummer |
-| [SecuredEnum](./securedenum) | Gesicherte Typaufzählung. |
-| [SellReasonEnum](./sellreasonenum) | Verkaufsgrund Aufzählung |
-| [SellTypeEnum](./selltypeenum) | Verkaufsart enum. |
-| [SubAccountEnum](./subaccountenum) | Unterkontotyp Aufzählung. |
-| [UnitTypeEnum](./unittypeenum) | Einheitentyp enum. |
+| [ContributionPctTypeEnum](./contributionpcttypeenum) | Beitragsprozentsatz-Enum. |
+| [ContributionTypeEnum](./contributiontypeenum) | Beitragszuordnungstyp. |
+| [DurationEnum](./durationenum) | Dauer-Enum. |
+| [IncomeEnum](./incomeenum) | Investment-Einkommenstyp-Enum. |
+| [InOutEnum](./inoutenum) | Transferaktions-Typ-Enum. |
+| [OptionActionEnum](./optionactionenum) | Optionsaktions-Typ-Enum. |
+| [OptionBuyEnum](./optionbuyenum) | Optionskauf-Typ-Enum. |
+| [OptionSellEnum](./optionsellenum) | Optionsverkauf-Enum. |
+| [PositionTypeEnum](./positiontypeenum) | Positions-Typ-Enum. |
+| [RelatedEnum](./relatedenum) | Verwandter-Options-Transaktionstyp-Enum. |
+| [RestrictionEnum](./restrictionenum) | Einschränkungs-Enum. |
+| [SecuredEnum](./securedenum) | Gesicherter Typ-Enum. |
+| [SellReasonEnum](./sellreasonenum) | Verkaufsgrund-Enum. |
+| [SellTypeEnum](./selltypeenum) | Verkaufstyp-Enum. |
+| [SubAccountEnum](./subaccountenum) | Unterkonto-Typ-Enum. |
+| [UnitTypeEnum](./unittypeenum) | Einheitstyp-Enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

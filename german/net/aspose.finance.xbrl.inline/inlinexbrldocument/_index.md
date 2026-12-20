@@ -1,9 +1,9 @@
 ---
-title: InlineXbrlDocument
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Ein InlineXBRLDokument.
+title: "InlineXbrlDocument"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Ein Inline-XBRL-Dokument."
 type: docs
-weight: 7750
+weight: 7790
 url: /de/net/aspose.finance.xbrl.inline/inlinexbrldocument/
 ---
 ## InlineXbrlDocument class
@@ -14,80 +14,83 @@ Ein Inline-XBRL-Dokument.
 public class InlineXbrlDocument : Document
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [InlineXbrlDocument](inlinexbrldocument)(string) | Initialisiert eine neue Instanz von[`InlineXbrlDocument`](../inlinexbrldocument) Klasse und öffnen Sie eine Datei. |
+| [InlineXbrlDocument](inlinexbrldocument#constructor)(string) | Initialisiert eine neue Instanz der Klasse [`InlineXbrlDocument`](../inlinexbrldocument) und öffnet eine Datei. |
+| [InlineXbrlDocument](inlinexbrldocument#constructor_1)(string, LoadOptions) | Initialisiert eine neue Instanz der Klasse [`InlineXbrlDocument`](../inlinexbrldocument) und öffnet eine Datei. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [ArcroleReferences](../../aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences) { get; } | Ruft die Sammlung von ab[`ArcroleReference`](../../aspose.finance.xbrl/arcrolereference) im Inline-XBRL-Dokument. |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Ruft den absoluten Basis-URI dieses Knotens ab oder null, wenn die Implementierung keinen absoluten URI erhalten konnte. |
-| [CharacterSet](../../aspose.finance.xbrl.dom/document/characterset) { get; } | Ruft die Kodierung des Dokuments ab. |
-| [ChildElements](../../aspose.finance.xbrl.dom/document/childelements) { get; } | Ruft die untergeordneten Elemente ab. |
-| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Ruft die untergeordneten Knoten ab. |
-| [ContentType](../../aspose.finance.xbrl.dom/document/contenttype) { get; } | Ruft den Inhaltstyp des Dokuments ab. |
-| [Contexts](../../aspose.finance.xbrl.inline/inlinexbrldocument/contexts) { get; } | Ruft die Sammlung von ab[`Context`](../../aspose.finance.xbrl/context) im Inline-XBRL-Dokument. |
-| [Continuations](../../aspose.finance.xbrl.inline/inlinexbrldocument/continuations) { get; } | Ruft die Sammlung von ab[`InlineContinuation`](../inlinecontinuation) im Inline-XBRL-Dokument. |
-| [DocumentElement](../../aspose.finance.xbrl.dom/document/documentelement) { get; } | Dies ist ein praktisches Attribut, das direkten Zugriff auf den untergeordneten Knoten ermöglicht, der das Dokumentelement des Dokuments ist. |
-| [DocumentURI](../../aspose.finance.xbrl.dom/document/documenturi) { get; } | Ruft den Dokument-URI ab. |
-| [Facts](../../aspose.finance.xbrl.inline/inlinexbrldocument/facts) { get; } | Ruft die Sammlung von ab[`InlineFact`](../inlinefact) im Inline-XBRL-Dokument. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Ruft das erste untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| [Footnotes](../../aspose.finance.xbrl.inline/inlinexbrldocument/footnotes) { get; } | Ruft die Sammlung von ab[`InlineFootnote`](../inlinefootnote) im Inline-XBRL-Dokument. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Ruft ab, ob dieser Knoten Kinder hat. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Ruft das letzte untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Ruft den lokalen Teil des qualifizierten Namens dieses Knotens ab. |
-| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Ruft den Namespace-URI dieses Knotens ab. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar folgt. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| override [NodeName](../../aspose.finance.xbrl.dom/document/nodename) { get; } | Ruft den Knotennamen des Dokuments ab. |
-| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Ruft den Knotentyp ab. |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Ruft den Wert dieses Knotens ab oder legt ihn fest, abhängig von seinem Typ. |
-| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Ruft das diesem Knoten zugeordnete Dokumentobjekt ab. |
-| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Ruft den übergeordneten Knoten ab. |
-| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Ruft das Namespace-Präfix dieses Knotens ab oder legt es fest. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar vorausgeht. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| [References](../../aspose.finance.xbrl.inline/inlinexbrldocument/references) { get; } | Ruft die ab[`InlineReferences`](../inlinereferences) im Inline-XBRL-Dokument. |
-| [Relationships](../../aspose.finance.xbrl.inline/inlinexbrldocument/relationships) { get; } | Ruft die Sammlung von ab[`InlineRelationship`](../inlinerelationship) im Inline-XBRL-Dokument. |
-| [RoleReferences](../../aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences) { get; } | Ruft die Sammlung von ab[`RoleReference`](../../aspose.finance.xbrl/rolereference) im Inline-XBRL-Dokument. |
-| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Ruft den Textinhalt dieses Knotens und seiner Nachkommen ab oder legt ihn fest. |
-| [Units](../../aspose.finance.xbrl.inline/inlinexbrldocument/units) { get; } | Ruft die Sammlung von ab[`Unit`](../../aspose.finance.xbrl/unit) im Inline-XBRL-Dokument. |
-| [ValidationErrors](../../aspose.finance.xbrl.inline/inlinexbrldocument/validationerrors) { get; set; } | Ruft die Sammlung von ab[`ValidationError`](../../aspose.finance.xbrl.validator/validationerror) im Inline-XBRL-Dokument. |
+| [ArcroleReferences](../../aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences) { get; } | Liefert die Sammlung von [`ArcroleReference`](../../aspose.finance.xbrl/arcrolereference) im Inline‑XBRL-Dokument. |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Liest die absolute Basis-URI dieses Knotens oder null, wenn die Implementierung keine absolute URI ermitteln konnte. |
+| [CharacterSet](../../aspose.finance.xbrl.dom/document/characterset) { get; } | Liest die Kodierung des Dokuments. |
+| [ChildElements](../../aspose.finance.xbrl.dom/document/childelements) { get; } | Liest die untergeordneten Elemente. |
+| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Liest die Kindknoten. |
+| [ContentType](../../aspose.finance.xbrl.dom/document/contenttype) { get; } | Liest den Inhaltstyp des Dokuments. |
+| [Contexts](../../aspose.finance.xbrl.inline/inlinexbrldocument/contexts) { get; } | Liefert die Sammlung von [`Context`](../../aspose.finance.xbrl/context) im Inline‑XBRL-Dokument. |
+| [Continuations](../../aspose.finance.xbrl.inline/inlinexbrldocument/continuations) { get; } | Liefert die Sammlung von [`InlineContinuation`](../inlinecontinuation) im Inline‑XBRL-Dokument. |
+| [DocumentElement](../../aspose.finance.xbrl.dom/document/documentelement) { get; } | Dies ist ein Komfortattribut, das direkten Zugriff auf den Kindknoten, der das Dokument‑Element des Dokuments ist, ermöglicht. |
+| [DocumentURI](../../aspose.finance.xbrl.dom/document/documenturi) { get; } | Liest die URI des Dokuments. |
+| [Facts](../../aspose.finance.xbrl.inline/inlinexbrldocument/facts) { get; } | Liefert die Sammlung von [`InlineFact`](../inlinefact) im Inline‑XBRL-Dokument. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Liest das erste Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| [Footnotes](../../aspose.finance.xbrl.inline/inlinexbrldocument/footnotes) { get; } | Liefert die Sammlung von [`InlineFootnote`](../inlinefootnote) im Inline‑XBRL-Dokument. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Liest, ob dieser Knoten Kinder hat. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Liest das letzte Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Liest den lokalen Teil des qualifizierten Namens dieses Knotens. |
+| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Liest die Namespace‑URI dieses Knotens. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Liest den Knoten, der diesem Knoten unmittelbar folgt. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| override [NodeName](../../aspose.finance.xbrl.dom/document/nodename) { get; } | Liest den Knotennamen des Dokuments. |
+| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Liest den Knotentyp. |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Liest oder setzt den Wert dieses Knotens, abhängig von seinem Typ. |
+| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Gibt das Dokumentobjekt zurück, das mit diesem Knoten verknüpft ist. |
+| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Gibt den übergeordneten Knoten zurück. |
+| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Liest oder setzt das Namespace‑Präfix dieses Knotens. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| [References](../../aspose.finance.xbrl.inline/inlinexbrldocument/references) { get; } | Liefert die [`InlineReferences`](../inlinereferences) im Inline‑XBRL-Dokument. |
+| [Relationships](../../aspose.finance.xbrl.inline/inlinexbrldocument/relationships) { get; } | Liefert die Sammlung von [`InlineRelationship`](../inlinerelationship) im Inline‑XBRL-Dokument. |
+| [RoleReferences](../../aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences) { get; } | Liefert die Sammlung von [`RoleReference`](../../aspose.finance.xbrl/rolereference) im Inline‑XBRL-Dokument. |
+| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Liest oder setzt den Textinhalt dieses Knotens und seiner Nachkommen. |
+| [Units](../../aspose.finance.xbrl.inline/inlinexbrldocument/units) { get; } | Liefert die Sammlung von [`Unit`](../../aspose.finance.xbrl/unit) im Inline‑XBRL-Dokument. |
+| [ValidationErrors](../../aspose.finance.xbrl.inline/inlinexbrldocument/validationerrors) { get; set; } | Liefert die Sammlung von [`ValidationError`](../../aspose.finance.xbrl.validator/validationerror) im Inline‑XBRL-Dokument. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Liste der Kinder dieses Knotens hinzu. |
-| [CreateHtmlElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement)(string, string) | Erstellt ein HTML-Element. |
-| [CreateInlineXbrlElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement)(string, string) | Erstellt ein Inline-xbrl-Element. |
-| [CreateXbrlInstanceElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createxbrlinstanceelement)(string, string) | Erstellt ein xbrl-Instanzelement. |
-| [CreateXbrlLinkbaseElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement)(string, string) | Erstellt ein xbrl-Linkbase-Element. |
-| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl)() | In XbrlDocument-Objekt exportieren. |
-| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl_1)(Stream) | In xbrl-Stream exportieren. |
-| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl_2)(string) | In xbrl-Datei exportieren. |
-| [GetArcroleTypeByURI](../../aspose.finance.xbrl.inline/inlinexbrldocument/getarcroletypebyuri)(string) | Ruft den ArcroleType ab, der den angegebenen uri hat. |
-| [GetConceptById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid)(string) | Ruft den Kontext ab, der die angegebene ID hat. |
-| [GetConceptByLoc](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyloc)(Loc) | Ruft das Konzept vom Locator ab. |
-| [GetConceptByName](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname)(string) | Ruft das Konzept mit dem angegebenen Namen ab. |
-| [GetContextById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getcontextbyid)(string) | Ruft den Kontext ab, der die angegebene ID hat. |
-| [GetContinuationChainByContinuationReference](../../aspose.finance.xbrl.inline/inlinexbrldocument/getcontinuationchainbycontinuationreference)(string) | Ruft die Fortsetzungskette gemäß der Fortsetzungsreferenz ab. |
-| [GetRoleTypeByURI](../../aspose.finance.xbrl.inline/inlinexbrldocument/getroletypebyuri)(string) | Ruft den RoleType ab, der den angegebenen uri hat. |
-| [GetUnitById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getunitbyid)(string) | Ruft die Einheit ab, die die angegebene ID hat. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Kindliste dieses Knotens hinzu. |
+| [CreateHtmlElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement)(string, string) | Erstellt ein Html-Element. |
+| [CreateInlineXbrlElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement)(string, string) | Erstellt ein Inline‑XBRL-Element. |
+| [CreateXbrlInstanceElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createxbrlinstanceelement)(string, string) | Erstellt ein XBRL-Instanz-Element. |
+| [CreateXbrlLinkbaseElement](../../aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement)(string, string) | Erstellt ein XBRL-Linkbase-Element. |
+| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl)() | Exportiere zum XbrlDocument-Objekt. |
+| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl_1)(Stream) | Exportiere in den xbrl-Stream. |
+| [ExportToXbrl](../../aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl#exporttoxbrl_2)(string) | Exportiere in die xbrl-Datei. |
+| [GetArcroleTypeByURI](../../aspose.finance.xbrl.inline/inlinexbrldocument/getarcroletypebyuri)(string) | Liefert den ArcroleType, der die angegebene URI hat. |
+| [GetConceptById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid)(string) | Liefert den Kontext, der die angegebene ID hat. |
+| [GetConceptByLoc](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyloc)(Loc) | Liefert das Konzept anhand des Locators. |
+| [GetConceptByName](../../aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname)(string) | Liefert das Konzept, das den angegebenen Namen hat. |
+| [GetContextById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getcontextbyid)(string) | Liefert den Kontext, der die angegebene ID hat. |
+| [GetContinuationChainByContinuationReference](../../aspose.finance.xbrl.inline/inlinexbrldocument/getcontinuationchainbycontinuationreference)(string) | Liefert die Fortsetzungskette gemäß der Fortsetzungsreferenz. |
+| [GetRoleTypeByURI](../../aspose.finance.xbrl.inline/inlinexbrldocument/getroletypebyuri)(string) | Liefert den RoleType, der die angegebene URI hat. |
+| [GetUnitById](../../aspose.finance.xbrl.inline/inlinexbrldocument/getunitbyid)(string) | Liefert die Einheit, die die angegebene ID hat. |
 | [IsValid](../../aspose.finance.xbrl.inline/inlinexbrldocument/isvalid)() | Überprüft, ob dieses Inline-XBRL-Dokument gültig ist. |
-| [RefreshInlineXbrlObjects](../../aspose.finance.xbrl.inline/inlinexbrldocument/refreshinlinexbrlobjects)() | Wenn Inline-Xbrl-Elemente in der DOM-Struktur hinzugefügt, aktualisiert oder entfernt werden, sollte diese Methode aufgerufen werden, um Inline-Xbrl-Objekte zu aktualisieren. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den durch old child angegebenen untergeordneten Knoten aus der Liste der untergeordneten Elemente. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den alten untergeordneten Knoten des untergeordneten Knotens durch den neuen untergeordneten Knoten in der Liste der untergeordneten Elemente und gibt den alten untergeordneten Knoten zurück. |
-| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save)(Stream) | Erstellt und speichert die Inline-xbrl-Datei im Stream. |
-| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save_1)(string) | Erstellt und speichert die Inline-xbrl-Datei auf der Festplatte. |
+| [RefreshInlineXbrlObjects](../../aspose.finance.xbrl.inline/inlinexbrldocument/refreshinlinexbrlobjects)() | Wenn Inline-XBRL-Elemente im DOM-Baum hinzugefügt, aktualisiert oder entfernt werden, sollte diese Methode aufgerufen werden, um Inline-XBRL-Objekte zu aktualisieren. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den Kindknoten, der durch old child angegeben ist, aus der Kindliste. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den Kindknoten old child durch new child in der Kindliste und gibt den alten Kindknoten zurück. |
+| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save)(Stream) | Erstellt und speichert die Inline-XBRL-Datei im Stream. |
+| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save_2)(string) | Erstellt und speichert die Inline-XBRL-Datei auf dem Datenträger. |
+| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save_1)(Stream, SaveOptions) | Erstellt und speichert die Inline-XBRL-Datei im Stream. |
+| [Save](../../aspose.finance.xbrl.inline/inlinexbrldocument/save#save_3)(string, SaveOptions) | Erstellt und speichert die Inline-XBRL-Datei auf dem Datenträger. |
 | [Validate](../../aspose.finance.xbrl.inline/inlinexbrldocument/validate)() | Validiert dieses Inline-XBRL-Dokument. |
 
 ### Siehe auch
 
 * class [Document](../../aspose.finance.xbrl.dom/document)
-* namensraum [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

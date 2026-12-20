@@ -1,49 +1,49 @@
 ---
-title: PresentmentListRequest
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Anforderungsklasse Rechnungsliste. Der Client fordert Rechnungen von einem Rechnungsherausgeber nach Datumsbereich an.
+title: "PresentmentListRequest"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Bill list request class. Der Kunde fordert Rechnungen von einem Rechnungspublisher nach Datumsbereich an."
 type: docs
 weight: 1690
 url: /de/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/
 ---
 ## PresentmentListRequest class
 
-Anforderungsklasse Rechnungsliste. Der Client fordert Rechnungen von einem Rechnungsherausgeber nach Datumsbereich an.
+Bill list request class. Der Kunde fordert Rechnungen von einem Rechnungspublisher nach Datumsbereich an.
 
 ```csharp
 public class PresentmentListRequest
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [PresentmentListRequest](presentmentlistrequest)() | Initialisiert eine neue Instanz von[`PresentmentListRequest`](../presentmentlistrequest) Klasse. |
+| [PresentmentListRequest](presentmentlistrequest)() | Initialisiert eine neue Instanz der Klasse [`PresentmentListRequest`](../presentmentlistrequest). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [BillerId](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billerid) { get; set; } | Ruft die Rechnungssteller-ID ab oder legt sie fest. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billid) { get; set; } | Ruft die Rechnungs-ID ab oder legt sie fest. |
-| [BillPaymentStatusCodes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpaymentstatuscodes) { get; set; } | Ruft die Rechnungszahlungsstatuscodes ab oder legt sie fest. |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpublisher) { get; set; } | Ruft den offiziellen Standardnamen des Rechnungsherausgebers ab oder legt ihn fest. |
-| [BillStatusCodes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billstatuscodes) { get; set; } | Ruft den Rechnungsstatus ab oder legt ihn fest. |
-| [BillTypes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billtypes) { get; set; } | Ruft die Rechnungstypen ab oder legt sie fest. |
-| [DueByDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/duebydate) { get; set; } | Ruft das Datum ab oder legt es fest, an dem der Kunde fällige Rechnungen an oder davor anfordert. |
-| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/enddate) { get; set; } | Ruft das späteste Datum ab, für das Rechnungen eingeschlossen werden sollen, oder legt es fest. |
-| [IncludeBillPaymentStatus](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillpaymentstatus) { get; set; } | Ruft das Flag ab oder setzt es, das angibt, dass der Rechnungszahlungsstatus enthalten sein soll. |
-| [IncludeBillStatus](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillstatus) { get; set; } | Ruft oder setzt das Flag, das angibt, dass der Rechnungsstatus ebenfalls enthalten sein soll. |
-| [IncludeCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includecounts) { get; set; } | Ruft ab oder legt fest, ob Zählungen enthalten sind. |
-| [IncludeDetail](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includedetail) { get; set; } | Ruft oder setzt das Flag, das angibt, dass Rechnungsdetails ebenfalls enthalten sein sollen. |
-| [IncludeStatusHistory](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includestatushistory) { get; set; } | Ruft oder setzt das Flag, das angibt, dass der Rechnungsstatusverlauf und/oder der Rechnungszahlungsstatusverlauf ebenfalls enthalten sein sollten. |
-| [IncludeSummary](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includesummary) { get; set; } | Ruft ab oder legt fest, ob Rechnungszusammenfassungen enthalten sind. |
-| [NotifyWilling](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/notifywilling) { get; set; } | Ruft das Flag ab oder setzt es, das angibt, dass der Client bereit ist, Benachrichtigungen über die Rechnungszustellung zu senden, falls gewünscht. |
-| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/startdate) { get; set; } | Ruft das früheste Datum ab, für das Rechnungen eingeschlossen werden sollen, oder legt es fest. |
+| [BillerId](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billerid) { get; set; } | Liest oder setzt den Identifikator des Rechnungsstellers. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billid) { get; set; } | Liest oder setzt die Rechnungs-ID. |
+| [BillPaymentStatusCodes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpaymentstatuscodes) { get; set; } | Liest oder setzt die Zahlungsstatuscodes der Rechnung. |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpublisher) { get; set; } | Liest oder setzt den offiziellen Standardnamen des Rechnungsherausgebers. |
+| [BillStatusCodes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billstatuscodes) { get; set; } | Liest oder setzt den Rechnungsstatus. |
+| [BillTypes](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/billtypes) { get; set; } | Liest oder setzt die Rechnungstypen. |
+| [DueByDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/duebydate) { get; set; } | Liest oder setzt das Datum, an dem der Kunde Rechnungen anfordert, die fällig sind am oder vor diesem Datum. |
+| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/enddate) { get; set; } | Liest oder setzt das späteste Datum, für das Rechnungen einbezogen werden sollen. |
+| [IncludeBillPaymentStatus](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillpaymentstatus) { get; set; } | Liest oder setzt das Flag, das anzeigt, dass der Zahlungsstatus der Rechnung einbezogen werden soll. |
+| [IncludeBillStatus](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillstatus) { get; set; } | Liest oder setzt das Flag, das anzeigt, dass der Rechnungsstatus ebenfalls einbezogen werden soll. |
+| [IncludeCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includecounts) { get; set; } | Liest oder setzt, ob Zählungen einbezogen werden sollen. |
+| [IncludeDetail](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includedetail) { get; set; } | Liest oder setzt das Flag, das anzeigt, dass die Rechnungsdetails ebenfalls einbezogen werden sollen. |
+| [IncludeStatusHistory](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includestatushistory) { get; set; } | Ruft den Wert ab oder legt ihn fest, das Flag, das angibt, dass die Historie des Rechnungsstatus und/oder die Historie des Zahlungsstatus ebenfalls einbezogen werden soll. |
+| [IncludeSummary](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/includesummary) { get; set; } | Ruft den Wert ab oder legt ihn fest, ob Rechnungszusammenfassungen einbezogen werden sollen. |
+| [NotifyWilling](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/notifywilling) { get; set; } | Ruft den Wert ab oder legt ihn fest, das Flag, das angibt, dass der Client bereit ist, Benachrichtigungen über die Rechnungszustellung zu senden, falls gewünscht. |
+| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistrequest/startdate) { get; set; } | Ruft den Wert ab oder legt ihn fest, das früheste Datum, für das Rechnungen einbezogen werden sollen. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CharacterData
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Der CharacterData erweitert Node um eine Reihe von Attributen und Methoden für den Zugriff auf Zeichendaten im DOM.
+title: "CharacterData"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "CharacterData erweitert Node um eine Reihe von Attributen und Methoden zum Zugriff auf Zeichendaten im DOM."
 type: docs
-weight: 6640
+weight: 6670
 url: /de/net/aspose.finance.xbrl.dom/characterdata/
 ---
 ## CharacterData class
 
-Der CharacterData erweitert Node um eine Reihe von Attributen und Methoden für den Zugriff auf Zeichendaten im DOM.
+CharacterData erweitert Node um eine Reihe von Attributen und Methoden zum Zugriff auf Zeichendaten im DOM.
 
 ```csharp
 public abstract class CharacterData : Node
@@ -18,42 +18,42 @@ public abstract class CharacterData : Node
 
 | Name | Beschreibung |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Ruft den absoluten Basis-URI dieses Knotens ab oder null, wenn die Implementierung keinen absoluten URI erhalten konnte. |
-| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Ruft die untergeordneten Knoten ab. |
-| [Data](../../aspose.finance.xbrl.dom/characterdata/data) { get; set; } | Ruft die Zeichendaten des Knotens ab, der diese Schnittstelle implementiert, oder legt sie fest. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Ruft das erste untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Ruft ab, ob dieser Knoten Kinder hat. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Ruft das letzte untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| [Length](../../aspose.finance.xbrl.dom/characterdata/length) { get; } | Ruft die Anzahl der 16-Bit-Einheiten ab, die über Daten verfügbar sind. Dieser kann den Wert Null haben, dh CharacterData-Knoten können leer sein. |
-| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Ruft den lokalen Teil des qualifizierten Namens dieses Knotens ab. |
-| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Ruft den Namespace-URI dieses Knotens ab. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar folgt. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Ruft den Knotennamen ab, abhängig von seinem Typ. |
-| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Ruft den Knotentyp ab. |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Ruft den Wert dieses Knotens ab oder legt ihn fest, abhängig von seinem Typ. |
-| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Ruft das diesem Knoten zugeordnete Dokumentobjekt ab. |
-| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Ruft den übergeordneten Knoten ab. |
-| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Ruft das Namespace-Präfix dieses Knotens ab oder legt es fest. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar vorausgeht. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Ruft den Textinhalt dieses Knotens und seiner Nachkommen ab oder legt ihn fest. |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Liest die absolute Basis-URI dieses Knotens oder null, wenn die Implementierung keine absolute URI ermitteln konnte. |
+| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Liest die Kindknoten. |
+| [Data](../../aspose.finance.xbrl.dom/characterdata/data) { get; set; } | Liest oder setzt die Zeichendaten des Knotens, der dieses Interface implementiert. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Liest das erste Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Liest, ob dieser Knoten Kinder hat. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Liest das letzte Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| [Length](../../aspose.finance.xbrl.dom/characterdata/length) { get; } | Liest die Anzahl der verfügbaren 16‑Bit‑Einheiten in den Daten. Dieser Wert kann Null sein, d. h. CharacterData‑Knoten können leer sein. |
+| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Liest den lokalen Teil des qualifizierten Namens dieses Knotens. |
+| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Liest die Namespace‑URI dieses Knotens. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Liest den Knoten, der diesem Knoten unmittelbar folgt. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Liest den Knotennamen, abhängig von seinem Typ. |
+| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Liest den Knotentyp. |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Liest oder setzt den Wert dieses Knotens, abhängig von seinem Typ. |
+| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Gibt das Dokumentobjekt zurück, das mit diesem Knoten verknüpft ist. |
+| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Gibt den übergeordneten Knoten zurück. |
+| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Liest oder setzt das Namespace‑Präfix dieses Knotens. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Liest oder setzt den Textinhalt dieses Knotens und seiner Nachkommen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Liste der Kinder dieses Knotens hinzu. |
-| virtual [AppendData](../../aspose.finance.xbrl.dom/characterdata/appenddata)(string) | Hängt die Zeichenfolge an das Ende der Zeichendaten des Knotens an. |
-| virtual [DeleteData](../../aspose.finance.xbrl.dom/characterdata/deletedata)(int, int) | Entfernt eine Reihe von Inhalten aus dem Knoten. |
-| virtual [InsertData](../../aspose.finance.xbrl.dom/characterdata/insertdata)(int, string) | Fügt eine Zeichenfolge am angegebenen Offset ein. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den durch old child angegebenen untergeordneten Knoten aus der Liste der untergeordneten Elemente. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den alten untergeordneten Knoten des untergeordneten Knotens durch den neuen untergeordneten Knoten in der Liste der untergeordneten Elemente und gibt den alten untergeordneten Knoten zurück. |
-| virtual [ReplaceData](../../aspose.finance.xbrl.dom/characterdata/replacedata)(int, int, string) | Ersetzt die Zeichen ab dem angegebenen Offset durch die angegebene Zeichenfolge. |
-| virtual [Substring](../../aspose.finance.xbrl.dom/characterdata/substring)(int, int) | Extrahiert eine Reihe von Daten aus dem Knoten. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Kindliste dieses Knotens hinzu. |
+| virtual [AppendData](../../aspose.finance.xbrl.dom/characterdata/appenddata)(string) | Fügt die Zeichenkette am Ende der Zeichendaten des Knotens an. |
+| virtual [DeleteData](../../aspose.finance.xbrl.dom/characterdata/deletedata)(int, int) | Entfernt einen Bereich von Inhalten aus dem Knoten. |
+| virtual [InsertData](../../aspose.finance.xbrl.dom/characterdata/insertdata)(int, string) | Fügt eine Zeichenkette an der angegebenen Position ein. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den Kindknoten, der durch old child angegeben ist, aus der Kindliste. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den Kindknoten old child durch new child in der Kindliste und gibt den alten Kindknoten zurück. |
+| virtual [ReplaceData](../../aspose.finance.xbrl.dom/characterdata/replacedata)(int, int, string) | Ersetzt die Zeichen, beginnend an der angegebenen Position, durch die angegebene Zeichenkette. |
+| virtual [Substring](../../aspose.finance.xbrl.dom/characterdata/substring)(int, int) | Extrahiert einen Datenbereich aus dem Knoten. |
 
 ### Siehe auch
 
 * class [Node](../node)
-* namensraum [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

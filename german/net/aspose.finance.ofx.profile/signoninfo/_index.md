@@ -1,9 +1,9 @@
 ---
-title: SignonInfo
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Anmeldeinformationsklasse.
+title: "SignonInfo"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Anmeldeinformationsklasse."
 type: docs
-weight: 4770
+weight: 4790
 url: /de/net/aspose.finance.ofx.profile/signoninfo/
 ---
 ## SignonInfo class
@@ -14,38 +14,38 @@ Anmeldeinformationsklasse.
 public class SignonInfo
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [SignonInfo](signoninfo)() | Initialisiert eine neue Instanz von[`SignonInfo`](../signoninfo) Klasse. |
+| [SignonInfo](signoninfo)() | Initialisiert eine neue Instanz der Klasse [`SignonInfo`](../signoninfo). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire) { get; set; } | Ruft ab oder legt fest, ob der Server ACCESSTOKEN für alle Anforderungen außer Profil benötigt. |
-| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst) { get; set; } | Ruft ab oder legt fest, ob der Server verlangt, dass Clients AUTHTOKEN als Teil der ersten Anmeldung senden. |
-| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl) { get; set; } | Ruft die URL ab oder legt sie fest, wo AUTHTOKEN-Informationen von der Institution bereitgestellt werden, die den OFX-Server betreibt. |
-| [AuthTokenLabel](../../aspose.finance.ofx.profile/signoninfo/authtokenlabel) { get; set; } | Ruft die Textbezeichnung für das AUTHTOKEN ab oder legt sie fest. |
-| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive) { get; set; } | Ruft ab oder legt fest, ob beim Kennwort zwischen Groß- und Kleinschreibung unterschieden wird. |
-| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst) { get; set; } | Ruft ab oder legt fest, ob der Server von Clients verlangt, das Benutzerpasswort als Teil der ersten Anmeldung zu ändern. |
-| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype) { get; set; } | Ermittelt oder legt die Art der im Passwort zulässigen Zeichen fest. |
-| [ClientuidRequire](../../aspose.finance.ofx.profile/signoninfo/clientuidrequire) { get; set; } | Ruft ab oder legt fest, ob CLIENTUID erforderlich ist. |
-| [Max](../../aspose.finance.ofx.profile/signoninfo/max) { get; set; } | Ruft die maximale Anzahl von Kennwortzeichen ab oder legt sie fest |
-| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst) { get; set; } | Ruft ab oder legt fest, ob der Client MFACHALLENGERQ als Teil der ersten Anmeldung senden muss, bevor er andere Anforderungen sendet. |
-| [MFAChallengeSupport](../../aspose.finance.ofx.profile/signoninfo/mfachallengesupport) { get; set; } | Ruft ab oder legt fest, ob der Server die MFACHALLENGE-Funktionalität unterstützt. |
-| [Min](../../aspose.finance.ofx.profile/signoninfo/min) { get; set; } | Ruft die Mindestanzahl von Kennwortzeichen ab oder legt sie fest. |
-| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch) { get; set; } | Ruft ab oder legt fest, ob der Server PIN-Änderungsanforderungen unterstützt. |
-| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm) { get; set; } | Ruft die Kennung dieses Bereichs ab oder legt sie fest. |
-| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces) { get; set; } | Ruft ab oder legt fest, ob Leerzeichen über diesen Zeichen hinaus erlaubt sind. |
-| [Special](../../aspose.finance.ofx.profile/signoninfo/special) { get; set; } | Ruft ab oder legt fest, ob Sonderzeichen über diesen Zeichen hinaus erlaubt sind. |
-| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label) { get; set; } | Ruft die Texteingabeaufforderung für Benutzeranmeldeinformationen ab oder legt sie fest. Falls vorhanden, wird zusätzlich zu USERID und USERPASS ein dritter Berechtigungsnachweis (USERCRED1) benötigt. |
-| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label) { get; set; } | Ruft die Texteingabeaufforderung für Benutzeranmeldeinformationen ab oder legt sie fest. Falls vorhanden, wird zusätzlich zu USERID, USERPASS und USERCRED1 ein viertes Credential (USERCRED2) benötigt. Falls vorhanden, muss UserCredential1Label ebenfalls vorhanden sein. |
+| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire) { get; set; } | Liest oder setzt, ob der Server für alle Anfragen außer dem Profil ACCESSTOKEN erfordert. |
+| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst) { get; set; } | Liest oder setzt, ob der Server von Clients verlangt, AUTHTOKEN als Teil der ersten Anmeldung zu senden. |
+| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl) { get; set; } | Liest oder setzt die URL, unter der die Institution, die den OFX-Server betreibt, AUTHTOKEN-Informationen bereitstellt. |
+| [AuthTokenLabel](../../aspose.finance.ofx.profile/signoninfo/authtokenlabel) { get; set; } | Liest oder setzt das Textlabel für den AUTHTOKEN. |
+| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive) { get; set; } | Liest oder setzt, ob das Passwort zwischen Groß- und Kleinschreibung unterscheidet. |
+| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst) { get; set; } | Liest oder setzt, ob der Server von Clients verlangt, das Benutzerpasswort als Teil der ersten Anmeldung zu ändern. |
+| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype) { get; set; } | Liest oder setzt den Typ der im Passwort erlaubten Zeichen. |
+| [ClientuidRequire](../../aspose.finance.ofx.profile/signoninfo/clientuidrequire) { get; set; } | Liest oder setzt, ob CLIENTUID erforderlich ist. |
+| [Max](../../aspose.finance.ofx.profile/signoninfo/max) { get; set; } | Liest oder setzt die maximale Anzahl von Passwortzeichen |
+| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst) { get; set; } | Liest oder setzt, ob der Client MFACHALLENGERQ als Teil der ersten Anmeldung senden muss, bevor weitere Anfragen gesendet werden. |
+| [MFAChallengeSupport](../../aspose.finance.ofx.profile/signoninfo/mfachallengesupport) { get; set; } | Liest oder setzt, ob der Server die MFACHALLENGE-Funktionalität unterstützt. |
+| [Min](../../aspose.finance.ofx.profile/signoninfo/min) { get; set; } | Liest oder setzt die minimale Anzahl von Passwortzeichen. |
+| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch) { get; set; } | Liest oder setzt, ob der Server PIN-Änderungsanfragen unterstützt. |
+| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm) { get; set; } | Liest oder setzt die Kennung dieses Bereichs. |
+| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces) { get; set; } | Liest oder setzt, ob Leerzeichen zusätzlich zu diesen Zeichen erlaubt sind. |
+| [Special](../../aspose.finance.ofx.profile/signoninfo/special) { get; set; } | Liest oder setzt, ob Sonderzeichen zusätzlich zu diesen Zeichen erlaubt sind. |
+| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label) { get; set; } | Liest oder setzt die Texteingabeaufforderung für Benutzeranmeldeinformationen. Wenn sie vorhanden ist, wird ein drittes Anmeldeinformation (USERCRED1) zusätzlich zu USERID und USERPASS benötigt. |
+| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label) { get; set; } | Liest oder setzt die Texteingabeaufforderung für Benutzeranmeldeinformationen. Wenn sie vorhanden ist, ist ein vierter Anmeldewert (USERCRED2) zusätzlich zu USERID, USERPASS und USERCRED1 erforderlich. Wenn vorhanden, muss auch UserCredential1Label vorhanden sein. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

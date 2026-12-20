@@ -1,48 +1,48 @@
 ---
-title: LoanInfo
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Ausstehende Darlehen auf dem Konto
+title: "LoanInfo"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Ausstehende Kredite gegen das Konto."
 type: docs
-weight: 3190
+weight: 3200
 url: /de/net/aspose.finance.ofx.investment/loaninfo/
 ---
 ## LoanInfo class
 
-Ausstehende Darlehen auf dem Konto
+Ausstehende Kredite gegen das Konto.
 
 ```csharp
 public class LoanInfo
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [LoanInfo](loaninfo)() | Initialisiert eine neue Instanz von[`LoanInfo`](../loaninfo) Klasse. |
+| [LoanInfo](loaninfo)() | Initialisiert eine neue Instanz der Klasse [`LoanInfo`](../loaninfo). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [CurrentLoanBalance](../../aspose.finance.ofx.investment/loaninfo/currentloanbalance) { get; set; } | Ruft den aktuellen Darlehenskapitalsaldo ab oder legt ihn fest. |
-| [DateAsOf](../../aspose.finance.ofx.investment/loaninfo/dateasof) { get; set; } | Ruft das Datum und die Uhrzeit des aktuellen Darlehenssaldos ab oder legt sie fest. |
-| [InitialLoanBalance](../../aspose.finance.ofx.investment/loaninfo/initialloanbalance) { get; set; } | Ruft den anfänglichen Darlehenssaldo ab oder legt ihn fest. |
-| [LoanDescription](../../aspose.finance.ofx.investment/loaninfo/loandescription) { get; set; } | Ruft die Darlehensbeschreibung ab oder legt sie fest |
-| [LoanId](../../aspose.finance.ofx.investment/loaninfo/loanid) { get; set; } | Ruft die Kennung dieses Darlehens ab oder legt sie fest. |
-| [LoanInterestToDate](../../aspose.finance.ofx.investment/loaninfo/loaninteresttodate) { get; set; } | Ruft die Summe der bisher für dieses Darlehen gezahlten Zinsen ab oder legt sie fest. |
-| [LoanMaturityDate](../../aspose.finance.ofx.investment/loaninfo/loanmaturitydate) { get; set; } | Ruft das erwartete Ausleihenddatum ab oder legt es fest. |
-| [LoanNextPaymentDate](../../aspose.finance.ofx.investment/loaninfo/loannextpaymentdate) { get; set; } | Ruft das nächste Zahlungsfälligkeitsdatum ab oder legt es fest. |
-| [LoanPaymentAmount](../../aspose.finance.ofx.investment/loaninfo/loanpaymentamount) { get; set; } | Ruft den Darlehenszahlungsbetrag ab oder legt ihn fest. |
-| [LoanPaymentFrequency](../../aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency) { get; set; } | Ruft die Häufigkeit der Darlehensrückzahlungen ab oder legt sie fest. |
-| [LoanPaymentsInitial](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial) { get; set; } | Ruft die Anfangszahl der Darlehenszahlungen ab oder legt sie fest. |
-| [LoanPaymentsRemaining](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining) { get; set; } | Ruft die verbleibende Anzahl der Darlehenszahlungen ab oder legt sie fest. |
-| [LoanRate](../../aspose.finance.ofx.investment/loaninfo/loanrate) { get; set; } | Ruft den jährlichen Zinssatz des Darlehens ab oder legt ihn fest. |
-| [LoanStartDate](../../aspose.finance.ofx.investment/loaninfo/loanstartdate) { get; set; } | Ruft das Startdatum der Ausleihe ab oder legt es fest. |
-| [LoanTotalProjectInterest](../../aspose.finance.ofx.investment/loaninfo/loantotalprojectinterest) { get; set; } | Ruft die voraussichtlichen Gesamtzinsen ab oder legt sie fest, die für dieses Darlehen zu zahlen sind. |
+| [CurrentLoanBalance](../../aspose.finance.ofx.investment/loaninfo/currentloanbalance) { get; set; } | Liest oder setzt den aktuellen Darlehenshauptsaldo. |
+| [DateAsOf](../../aspose.finance.ofx.investment/loaninfo/dateasof) { get; set; } | Liest oder setzt Datum und Uhrzeit des aktuellen Darlehenssaldos. |
+| [InitialLoanBalance](../../aspose.finance.ofx.investment/loaninfo/initialloanbalance) { get; set; } | Liest oder setzt den anfänglichen Darlehenssaldo. |
+| [LoanDescription](../../aspose.finance.ofx.investment/loaninfo/loandescription) { get; set; } | Liest oder setzt die Darlehensbeschreibung |
+| [LoanId](../../aspose.finance.ofx.investment/loaninfo/loanid) { get; set; } | Liest oder setzt die Kennung dieses Darlehens. |
+| [LoanInterestToDate](../../aspose.finance.ofx.investment/loaninfo/loaninteresttodate) { get; set; } | Liest oder setzt die bis dato gezahlten Gesamtzinsen für dieses Darlehen. |
+| [LoanMaturityDate](../../aspose.finance.ofx.investment/loaninfo/loanmaturitydate) { get; set; } | Liest oder setzt das erwartete Enddatum des Darlehens. |
+| [LoanNextPaymentDate](../../aspose.finance.ofx.investment/loaninfo/loannextpaymentdate) { get; set; } | Liest oder setzt das nächste Fälligkeitsdatum der Zahlung. |
+| [LoanPaymentAmount](../../aspose.finance.ofx.investment/loaninfo/loanpaymentamount) { get; set; } | Liest oder setzt den Darlehenszahlungsbetrag. |
+| [LoanPaymentFrequency](../../aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency) { get; set; } | Liest oder setzt die Häufigkeit der Darlehensrückzahlungen. |
+| [LoanPaymentsInitial](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial) { get; set; } | Liest oder setzt die anfängliche Anzahl der Darlehensraten. |
+| [LoanPaymentsRemaining](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining) { get; set; } | Ruft die verbleibende Anzahl von Darlehensraten ab oder legt sie fest. |
+| [LoanRate](../../aspose.finance.ofx.investment/loaninfo/loanrate) { get; set; } | Liest oder setzt den jährlichen Zinssatz des Darlehens. |
+| [LoanStartDate](../../aspose.finance.ofx.investment/loaninfo/loanstartdate) { get; set; } | Liest oder setzt das Startdatum des Darlehens. |
+| [LoanTotalProjectInterest](../../aspose.finance.ofx.investment/loaninfo/loantotalprojectinterest) { get; set; } | Liest oder setzt die voraussichtlichen Gesamtzinsen, die für dieses Darlehen zu zahlen sind. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

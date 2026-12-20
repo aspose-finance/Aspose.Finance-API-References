@@ -1,43 +1,43 @@
 ---
-title: InvestmentMailSyncRequest
-second_title: Aspose.Finance für .NET-API-Referenz
-description: InvestitionsEMailSynchronisierungsanforderungsklasse.
+title: "InvestmentMailSyncRequest"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Klasse für Anlage‑E‑Mail‑Synchronisations‑Anfrage."
 type: docs
-weight: 2990
+weight: 3000
 url: /de/net/aspose.finance.ofx.investment/investmentmailsyncrequest/
 ---
 ## InvestmentMailSyncRequest class
 
-Investitions-E-Mail-Synchronisierungsanforderungsklasse.
+Klasse für Anlage‑E‑Mail‑Synchronisations‑Anfrage.
 
 ```csharp
 public class InvestmentMailSyncRequest : AbstractSyncRequest
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [InvestmentMailSyncRequest](investmentmailsyncrequest)() | Initialisiert eine neue Instanz von[`InvestmentMailSyncRequest`](../investmentmailsyncrequest) Klasse. |
+| [InvestmentMailSyncRequest](investmentmailsyncrequest)() | Initialisiert eine neue Instanz der Klasse [`InvestmentMailSyncRequest`](../investmentmailsyncrequest). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [IncludeImages](../../aspose.finance.ofx.investment/investmentmailsyncrequest/includeimages) { get; set; } | True, wenn der Client E-Mails mit Bildern im Nachrichtentext akzeptiert. False, wenn der Client keine E-Mails mit Bildern im Nachrichtentext akzeptiert. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailsyncrequest/investmentaccountfrom) { get; set; } | Ermittelt oder setzt die Quelle von[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) . |
-| [InvestmentMailTransactionRequests](../../aspose.finance.ofx.investment/investmentmailsyncrequest/investmentmailtransactionrequests) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`InvestmentMailTransactionRequest`](../investmentmailtransactionrequest) . |
-| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailsyncrequest/ofxextension) { get; set; } | Ruft ab oder setzt die[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Ruft ab oder legt fest, ob eine Anforderung zur Aktualisierung des aktuellen Zustands angefordert wird. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Wenn ja, Anfragen nicht verarbeiten, wenn Client-Token veraltet ist. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Ruft das Token ab oder legt es fest. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Ruft ab oder legt fest, ob nur das aktuelle Token ohne Verlauf angefordert wird. |
-| [UseHtml](../../aspose.finance.ofx.investment/investmentmailsyncrequest/usehtml) { get; set; } | Wahr, wenn der Client eine HTML-Antwort wünscht, falsch, wenn der Client Klartext wünscht. |
+| [IncludeImages](../../aspose.finance.ofx.investment/investmentmailsyncrequest/includeimages) { get; set; } | True, wenn der Client E-Mails mit Bildern im Nachrichtentext akzeptiert. False, wenn der Client E-Mails mit Bildern im Nachrichtentext nicht akzeptiert. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailsyncrequest/investmentaccountfrom) { get; set; } | Ruft ab oder legt fest, von welchem [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentMailTransactionRequests](../../aspose.finance.ofx.investment/investmentmailsyncrequest/investmentmailtransactionrequests) { get; set; } | Ruft die Sammlung von [`InvestmentMailTransactionRequest`](../investmentmailtransactionrequest) ab oder legt sie fest. |
+| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailsyncrequest/ofxextension) { get; set; } | Liest oder setzt den [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Liest oder setzt, ob eine Anforderung zur Aktualisierung des aktuellen Zustands gestellt wird. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Falls ja, werden Anfragen nicht verarbeitet, wenn das Client-Token veraltet ist. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Liest oder setzt das Token. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Liest oder setzt, ob nur das aktuelle Token ohne Historie angefordert wird. |
+| [UseHtml](../../aspose.finance.ofx.investment/investmentmailsyncrequest/usehtml) { get; set; } | True, wenn der Client eine HTML-Antwort wünscht, false, wenn der Client Nur-Text wünscht. |
 
 ### Siehe auch
 
 * class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

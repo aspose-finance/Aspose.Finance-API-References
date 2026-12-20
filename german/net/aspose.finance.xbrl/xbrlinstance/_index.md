@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance
-second_title: Aspose.Finance für .NET-API-Referenz
-description: XBRLInstanz ist ein XMLFragment mit einem RootElement mit einem xbrlTag. Die XBRLInstanz enthält Geschäftsberichtsfakten wobei jeder Fakt a entsprichtConcept./concept in ihrem unterstützenden DTS definiert. Die XBRLInstanz enthält auch Kontexte und Einheiten die zusätzliche Informationen bereitstellen die zum Interpretieren der Fakten in der Instanz erforderlich sind.
+title: "XbrlInstance"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Eine XBRL-Instanz ist ein XML‑Fragment mit einem Wurzelelement, das ein xbrl‑Tag besitzt. Die XBRL‑Instanz enthält Geschäftsbericht‑Fakten, wobei jeder Fakt einem Concept./concept entspricht, das in ihrem unterstützenden DTS definiert ist. Die XBRL‑Instanz enthält außerdem Kontexte und Einheiten, die zusätzliche Informationen bereitstellen, die zur Interpretation der Fakten in der Instanz erforderlich sind."
 type: docs
-weight: 8200
+weight: 8250
 url: /de/net/aspose.finance.xbrl/xbrlinstance/
 ---
 ## XbrlInstance class
 
-XBRL-Instanz ist ein XML-Fragment mit einem Root-Element mit einem xbrl-Tag. Die XBRL-Instanz enthält Geschäftsberichtsfakten, wobei jeder Fakt a entspricht[`Concept`](../concept) in ihrem unterstützenden DTS definiert. Die XBRL-Instanz enthält auch Kontexte und Einheiten, die zusätzliche Informationen bereitstellen, die zum Interpretieren der Fakten in der Instanz erforderlich sind.
+Eine XBRL‑Instanz ist ein XML‑Fragment mit einem Wurzelelement, das ein xbrl‑Tag besitzt. Die XBRL‑Instanz enthält Geschäftsbericht‑Fakten, wobei jeder Fakt einem [`Concept`](../concept) entspricht, das in ihrem unterstützenden DTS definiert ist. Die XBRL‑Instanz enthält außerdem Kontexte und Einheiten, die zusätzliche Informationen bereitstellen, die zur Interpretation der Fakten in der Instanz erforderlich sind.
 
 ```csharp
 public class XbrlInstance
@@ -18,39 +18,40 @@ public class XbrlInstance
 
 | Name | Beschreibung |
 | --- | --- |
-| [ArcroleReferences](../../aspose.finance.xbrl/xbrlinstance/arcrolereferences) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`ArcroleReference`](../arcrolereference) Objekte in der XBRL-Instanz. |
-| [Contexts](../../aspose.finance.xbrl/xbrlinstance/contexts) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`Context`](../context) Objekte in der XBRL-Instanz. |
-| [Facts](../../aspose.finance.xbrl/xbrlinstance/facts) { get; } | Ruft die Sammlung von ab[`Fact`](../fact) Objekte in der XBRL-Instanz. |
-| [FootnoteLinks](../../aspose.finance.xbrl/xbrlinstance/footnotelinks) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`FootnoteLink`](../footnotelink) Objekte in der XBRL-Instanz. |
-| [Items](../../aspose.finance.xbrl/xbrlinstance/items) { get; } | Ruft die Sammlung von ab[`Item`](../item) Objekte in der XBRL-Instanz. |
-| [LinkbaseRefCollection](../../aspose.finance.xbrl/xbrlinstance/linkbaserefcollection) { get; } | Ruft die ab[`LinkbaseRefCollection`](./linkbaserefcollection) in dem[`XbrlInstance`](../xbrlinstance) . |
-| [RoleReferences](../../aspose.finance.xbrl/xbrlinstance/rolereferences) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`RoleReference`](../rolereference) Objekte in der XBRL-Instanz. |
-| [SchemaLocation](../../aspose.finance.xbrl/xbrlinstance/schemalocation) { get; set; } | Ruft die Schemaposition ab oder legt sie fest |
+| [ArcroleReferences](../../aspose.finance.xbrl/xbrlinstance/arcrolereferences) { get; set; } | Liest oder setzt die Sammlung von [`ArcroleReference`](../arcrolereference)-Objekten in der XBRL‑Instanz. |
+| [Contexts](../../aspose.finance.xbrl/xbrlinstance/contexts) { get; set; } | Liest oder setzt die Sammlung von [`Context`](../context)-Objekten in der XBRL‑Instanz. |
+| [Facts](../../aspose.finance.xbrl/xbrlinstance/facts) { get; } | Ruft die Sammlung von [`Fact`](../fact)-Objekten in der XBRL-Instanz ab. |
+| [FootnoteLinks](../../aspose.finance.xbrl/xbrlinstance/footnotelinks) { get; set; } | Ruft die Sammlung von [`FootnoteLink`](../footnotelink)-Objekten in der XBRL-Instanz ab oder legt sie fest. |
+| [Items](../../aspose.finance.xbrl/xbrlinstance/items) { get; } | Ruft die Sammlung von [`Item`](../item)-Objekten in der XBRL-Instanz ab. |
+| [LinkbaseRefCollection](../../aspose.finance.xbrl/xbrlinstance/linkbaserefcollection) { get; } | Ruft die [`LinkbaseRefCollection`](./linkbaserefcollection) in der [`XbrlInstance`](../xbrlinstance) ab. |
+| [RoleReferences](../../aspose.finance.xbrl/xbrlinstance/rolereferences) { get; set; } | Ruft die Sammlung von [`RoleReference`](../rolereference)-Objekten in der XBRL-Instanz ab oder legt sie fest. |
+| [SchemaLocation](../../aspose.finance.xbrl/xbrlinstance/schemalocation) { get; set; } | Ruft den Speicherort des Schemas ab oder legt ihn fest |
 | [SchemaRefs](../../aspose.finance.xbrl/xbrlinstance/schemarefs) { get; } | Ruft die SchemaRef-Sammlung ab. |
-| [Units](../../aspose.finance.xbrl/xbrlinstance/units) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`Unit`](../unit) Objekte in der XBRL-Instanz. |
+| [Units](../../aspose.finance.xbrl/xbrlinstance/units) { get; set; } | Ruft die Sammlung von [`Unit`](../unit)-Objekten in der XBRL-Instanz ab oder legt sie fest. |
 | [ValidationErrors](../../aspose.finance.xbrl/xbrlinstance/validationerrors) { get; } | Ruft die Sammlung von Validierungsfehlern ab. |
-| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstance/xbrldocument) { get; } | Holen Sie sich die[`XbrlDocument`](./xbrldocument) die diese Instanz enthält. |
+| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstance/xbrldocument) { get; } | Ruft das [`XbrlDocument`](./xbrldocument) ab, das diese Instanz enthält. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [CreateElement](../../aspose.finance.xbrl/xbrlinstance/createelement)(string, string, string) | Erstellen Sie ein neues Element. |
-| [GetAllLinkbaseRefCollections](../../aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections)() | Holen Sie sich alle Linkbase-Referenzsammlungen in xbrl-Instanz- und Schemareferenzen. |
-| [GetArcroleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri)(string) | Ruft den ArcroleType ab, der den angegebenen uri hat. |
-| [GetConceptById](../../aspose.finance.xbrl/xbrlinstance/getconceptbyid)(string) | Ruft das Konzept mit der angegebenen ID ab. |
-| [GetConceptByLoc](../../aspose.finance.xbrl/xbrlinstance/getconceptbyloc)(Loc) | Ruft das Konzept vom Locator ab. |
-| [GetConceptByName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyname)(string) | Ruft das Konzept mit dem angegebenen Namen ab. |
-| [GetContextById](../../aspose.finance.xbrl/xbrlinstance/getcontextbyid)(string) | Ruft den Kontext ab, der die angegebene ID hat. |
-| [GetPresentationLinks](../../aspose.finance.xbrl/xbrlinstance/getpresentationlinks)(string, string) | Ruft die Präsentationslinks in der xbrl-Instanz ab. |
-| [GetRoleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getroletypebyuri)(string) | Ruft den RoleType ab, der den angegebenen uri hat. |
-| [GetUnitById](../../aspose.finance.xbrl/xbrlinstance/getunitbyid)(string) | Ruft die Einheit ab, die die angegebene ID hat. |
+| [CreateElement](../../aspose.finance.xbrl/xbrlinstance/createelement)(string, string, string) | Erstellt ein neues Element. |
+| [GetAllLinkbaseRefCollections](../../aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections)() | Ruft alle Linkbase-Referenzsammlungen in der XBRL-Instanz und Schema-Referenzen ab. |
+| [GetArcroleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri)(string) | Liefert den ArcroleType, der die angegebene URI hat. |
+| [GetConceptById](../../aspose.finance.xbrl/xbrlinstance/getconceptbyid)(string) | Liefert das Konzept, das die angegebene ID hat. |
+| [GetConceptByLoc](../../aspose.finance.xbrl/xbrlinstance/getconceptbyloc)(Loc) | Liefert das Konzept anhand des Locators. |
+| [GetConceptByName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyname)(string) | Liefert das Konzept, das den angegebenen Namen hat. |
+| [GetConceptByUriAndName](../../aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname)(string, string) | Ruft das Konzept ab, das die angegebene URI und den Namen hat. |
+| [GetContextById](../../aspose.finance.xbrl/xbrlinstance/getcontextbyid)(string) | Liefert den Kontext, der die angegebene ID hat. |
+| [GetPresentationLinks](../../aspose.finance.xbrl/xbrlinstance/getpresentationlinks)(string, string) | Ruft die Präsentationslinks in der XBRL-Instanz ab. |
+| [GetRoleTypeByURI](../../aspose.finance.xbrl/xbrlinstance/getroletypebyuri)(string) | Liefert den RoleType, der die angegebene URI hat. |
+| [GetUnitById](../../aspose.finance.xbrl/xbrlinstance/getunitbyid)(string) | Liefert die Einheit, die die angegebene ID hat. |
 | [IsValid](../../aspose.finance.xbrl/xbrlinstance/isvalid)() | Prüft, ob diese XBRL-Instanz gültig ist. |
 | [Validate](../../aspose.finance.xbrl/xbrlinstance/validate)() | Validiert diese XBRL-Instanz. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->
