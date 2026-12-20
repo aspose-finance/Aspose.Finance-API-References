@@ -1,14 +1,14 @@
 ---
-title: IncTransaction
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction.
+title: "IncTransaction"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.loan/loanstatementrequest/inctransaction/
 ---
 ## LoanStatementRequest.IncTransaction property
 
-الحصول أو تعيين `IncTransaction`.
+يحصل أو يعيّن `IncTransaction`.
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
@@ -21,4 +21,4 @@ public IncTransaction IncTransaction { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

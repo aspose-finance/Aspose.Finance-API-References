@@ -1,14 +1,14 @@
 ---
-title: Tax1099R_V100
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ كائنًا جديدًا من الفئة Tax1099R_V100aspose.finance.ofx.tax1099/tax1099r_v100.
+title: "Tax1099R_V100"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثالا جديدا من Tax1099R_V100aspose.finance.ofx.tax1099/tax1099r_v100 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/tax1099r_v100/
 ---
 ## Tax1099R_V100 constructor
 
-ينشئ كائنًا جديدًا من الفئة [`Tax1099R_V100`](../../tax1099r_v100).
+ينشئ مثالا جديدا من [`Tax1099R_V100`](../../tax1099r_v100) class.
 
 ```csharp
 public Tax1099R_V100()
@@ -20,4 +20,4 @@ public Tax1099R_V100()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

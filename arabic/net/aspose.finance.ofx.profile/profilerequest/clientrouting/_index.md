@@ -1,14 +1,14 @@
 ---
-title: ClientRouting
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما يحدد قدرات توجيه العميل.
+title: "ClientRouting"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن قدرات توجيه العميل المحددة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/profilerequest/clientrouting/
 ---
 ## ProfileRequest.ClientRouting property
 
-يحصل أو يعيّن ما يحدد قدرات توجيه العميل.
+يحصل أو يعيّن قدرات توجيه العميل المحددة.
 
 ```csharp
 public ClientRoutingEnum ClientRouting { get; set; }
@@ -21,4 +21,4 @@ public ClientRoutingEnum ClientRouting { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

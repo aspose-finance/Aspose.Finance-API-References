@@ -1,14 +1,14 @@
 ---
-title: HolderInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية HolderInfoTypeaspose.finance.ofx/holderinfotype.
+title: "HolderInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن HolderInfoTypeaspose.finance.ofx/holderinfotype."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/accountinfo/holderinfo/
 ---
 ## AccountInfo.HolderInfo property
 
-يحصل أو يعيّن الـ [`HolderInfoType`](../../holderinfotype).
+يحصل أو يعيّن [`HolderInfoType`](../../holderinfotype).
 
 ```csharp
 public HolderInfoType HolderInfo { get; set; }
@@ -21,4 +21,4 @@ public HolderInfoType HolderInfo { get; set; }
 * namespace [Aspose.Finance.Ofx](../../accountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

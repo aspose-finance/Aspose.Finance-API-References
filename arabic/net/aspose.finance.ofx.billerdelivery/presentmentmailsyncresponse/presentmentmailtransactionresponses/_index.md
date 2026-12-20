@@ -1,7 +1,7 @@
 ---
-title: PresentmentMailTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة PresentmentMailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse.
+title: "PresentmentMailTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من PresentmentMailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailtransactionresponses/
@@ -21,4 +21,4 @@ public List<PresentmentMailTransactionResponse> PresentmentMailTransactionRespon
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

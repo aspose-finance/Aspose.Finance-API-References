@@ -1,14 +1,14 @@
 ---
-title: LoanStatementRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين LoanStatementRequestaspose.finance.ofx.loan/loanstatementtransactionrequest/loanstatementrequest.
+title: "LoanStatementRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط LoanStatementRequestaspose.finance.ofx.loan/loanstatementtransactionrequest/loanstatementrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.loan/loanstatementtransactionrequest/loanstatementrequest/
 ---
 ## LoanStatementTransactionRequest.LoanStatementRequest property
 
-الحصول أو تعيين `LoanStatementRequest`.
+يحصل أو يضبط `LoanStatementRequest`.
 
 ```csharp
 public LoanStatementRequest LoanStatementRequest { get; set; }
@@ -21,4 +21,4 @@ public LoanStatementRequest LoanStatementRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

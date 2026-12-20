@@ -1,14 +1,14 @@
 ---
-title: PrincipalBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رصيد أصل القرض الحالي.
+title: "PrincipalBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رصيد أصل القرض الحالي."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/loandetailtype/principalbalance/
 ---
 ## LoanDetailType.PrincipalBalance property
 
-يحصل أو يعيّن رصيد أصل القرض الحالي.
+يحصل أو يضبط رصيد أصل القرض الحالي.
 
 ```csharp
 public string PrincipalBalance { get; set; }
@@ -20,4 +20,4 @@ public string PrincipalBalance { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

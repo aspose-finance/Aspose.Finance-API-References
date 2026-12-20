@@ -1,6 +1,6 @@
 ---
 title: "PaymentSyncResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة مزامنة الدفع."
 type: docs
 weight: 1250
@@ -18,17 +18,17 @@ public class PaymentSyncResponse : AbstractSyncResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentSyncResponse](paymentsyncresponse)() | يُنشئ مثيلاً جديدًا للفئة [`PaymentSyncResponse`](../paymentsyncresponse). |
+| [PaymentSyncResponse](paymentsyncresponse)() | ينشئ مثلاً جديداً من الفئة [`PaymentSyncResponse`](../paymentsyncresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentsyncresponse/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد ضُعت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث من أو يطابق رمزًا في جدول سجل الخادم. |
-| [OfxExtension](../../aspose.finance.ofx.billpay/paymentsyncresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentsyncresponse/bankaccountfrom) { get; set; } | يحصل أو يعيّن المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد فقدت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث أو يطابق رمزًا في جدول سجل الخادم. |
+| [OfxExtension](../../aspose.finance.ofx.billpay/paymentsyncresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
 | [PaymentTransactionResponses](../../aspose.finance.ofx.billpay/paymentsyncresponse/paymenttransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PaymentTransactionResponse`](../paymenttransactionresponse). |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | الحصول أو تعيين رمز المزامنة الجديد. |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | يحصل أو يضبط رمز المزامنة الجديد. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class PaymentSyncResponse : AbstractSyncResponse
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

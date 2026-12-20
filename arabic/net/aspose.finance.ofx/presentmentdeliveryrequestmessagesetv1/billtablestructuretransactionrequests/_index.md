@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest.
+title: "BillTableStructureTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة من BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billtablestructuretransactionrequests/
 ---
 ## PresentmentDeliveryRequestMessageSetV1.BillTableStructureTransactionRequests property
 
-يحصل أو يضبط مجموعة من [`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest).
+الحصول أو تعيين مجموعة من [`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest).
 
 ```csharp
 public List<BillTableStructureTransactionRequest> 
@@ -22,4 +22,4 @@ public List<BillTableStructureTransactionRequest>
 * namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

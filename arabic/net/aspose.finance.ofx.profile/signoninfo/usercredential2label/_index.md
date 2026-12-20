@@ -1,14 +1,14 @@
 ---
-title: UserCredential2Label
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن النص التلميحي لبيانات اعتماد المستخدم. إذا كان موجودًا، يلزم وجود الاعتماد الرابع USERCRED2 بالإضافة إلى USERID و USERPASS و USERCRED1. إذا كان موجودًا، يجب أيضًا أن يكون UserCredential1Label موجودًا.
+title: "UserCredential2Label"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط النص التلميحي لبيانات اعتماد المستخدم. إذا كان موجودًا، فإن بيانات الاعتماد الرابعة USERCRED2 مطلوبة بالإضافة إلى USERID USERPASS و USERCRED1. إذا كان موجودًا، يجب أن يكون UserCredential1Label موجودًا أيضًا."
 type: docs
 weight: 190
 url: /ar/net/aspose.finance.ofx.profile/signoninfo/usercredential2label/
 ---
 ## SignonInfo.UserCredential2Label property
 
-الحصول أو الضبط للنص التلميحي لبيانات اعتماد المستخدم. إذا كان موجودًا، يلزم وجود بيانات اعتماد رابعة (USERCRED2) بالإضافة إلى USERID و USERPASS و USERCRED1. إذا كان موجودًا، يجب أيضًا وجود UserCredential1Label.
+يحصل أو يعيّن النص المعروض لبيانات اعتماد المستخدم. إذا كان موجودًا، يلزم وجود اعتماد رابع (USERCRED2) بالإضافة إلى USERID و USERPASS و USERCRED1. إذا كان موجودًا، يجب أن يكون UserCredential1Label موجودًا أيضًا.
 
 ```csharp
 public string UserCredential2Label { get; set; }
@@ -20,4 +20,4 @@ public string UserCredential2Label { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

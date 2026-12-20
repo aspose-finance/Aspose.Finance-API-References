@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderSellOption"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب بيع الخيار المفتوح."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أمر بيع الخيار المفتوح."
 type: docs
 weight: 3300
 url: /ar/net/aspose.finance.ofx.investment/openorderselloption/
 ---
 ## OpenOrderSellOption class
 
-فئة طلب بيع الخيار المفتوح.
+فئة أمر بيع الخيار المفتوح.
 
 ```csharp
 public class OpenOrderSellOption : AbstractOpenOrder
@@ -18,14 +18,14 @@ public class OpenOrderSellOption : AbstractOpenOrder
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrderSellOption](openorderselloption)() | يُنشئ مثلاً جديدًا من الفئة [`OpenOrderSellOption`](../openorderselloption). |
+| [OpenOrderSellOption](openorderselloption)() | ينشئ مثيلاً جديدًا من الفئة [`OpenOrderSellOption`](../openorderselloption). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ [`GeneralOpenOrder`](../generalopenorder). |
-| [OptionSellType](../../aspose.finance.ofx.investment/openorderselloption/optionselltype) { get; set; } | يحصل أو يعيّن نوع البيع. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ[`GeneralOpenOrder`](../generalopenorder). |
+| [OptionSellType](../../aspose.finance.ofx.investment/openorderselloption/optionselltype) { get; set; } | يحصل أو يضبط نوع البيع. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class OpenOrderSellOption : AbstractOpenOrder
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

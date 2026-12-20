@@ -1,14 +1,14 @@
 ---
-title: "فارغ"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن ما إذا كان هذا W2 باطلاً وسيتم توفير W2 جديد."
+title: "Void"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كان هذا النموذج W2 غير صالح وسيتم توفير نموذج W2 جديد."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.taxw2/abstracttaxw2/void/
 ---
 ## AbstractTaxW2.Void property
 
-يحصل أو يعيّن ما إذا كان هذا W2 باطلاً وسيتم توفير W2 جديد.
+يحصل أو يضبط ما إذا كان هذا النموذج W2 غير صالح وسيتم توفير نموذج W2 جديد.
 
 ```csharp
 public bool Void { get; set; }
@@ -20,4 +20,4 @@ public bool Void { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../abstracttaxw2)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

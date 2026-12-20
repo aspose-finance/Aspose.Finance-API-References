@@ -1,14 +1,14 @@
 ---
-title: BalanceClose
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط رصيد كشف الإغلاق.
+title: "BalanceClose"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رصيد بيان الإغلاق."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/balanceclose/
 ---
 ## CreditCardClosing.BalanceClose property
 
-يحصل أو يضبط رصيد كشف الإغلاق.
+يحصل أو يضبط رصيد بيان الإغلاق.
 
 ```csharp
 public string BalanceClose { get; set; }
@@ -20,4 +20,4 @@ public string BalanceClose { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

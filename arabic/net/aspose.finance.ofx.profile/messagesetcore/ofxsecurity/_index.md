@@ -1,14 +1,14 @@
 ---
-title: OfxSecurity
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مستوى الأمان المطلوب لهذه مجموعة الرسائل.
+title: "OfxSecurity"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مستوى الأمان المطلوب لهذه مجموعة الرسائل."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.profile/messagesetcore/ofxsecurity/
 ---
 ## MessageSetCore.OfxSecurity property
 
-يحصل أو يعيّن مستوى الأمان المطلوب لهذه مجموعة الرسائل.
+يحصل أو يضبط مستوى الأمان المطلوب لهذه مجموعة الرسائل.
 
 ```csharp
 public SecurityEnum OfxSecurity { get; set; }
@@ -21,4 +21,4 @@ public SecurityEnum OfxSecurity { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

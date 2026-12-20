@@ -1,14 +1,14 @@
 ---
-title: IncPosition
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ IncPositionaspose.finance.ofx.investment/investmentstatementrequest/incposition.
+title: "IncPosition"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ IncPositionaspose.finance.ofx.investment/investmentstatementrequest/incposition."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementrequest/incposition/
 ---
 ## InvestmentStatementRequest.IncPosition property
 
-الحصول أو تعيين الـ `IncPosition`.
+يحصل أو يضبط الـ `IncPosition`.
 
 ```csharp
 public IncPosition IncPosition { get; set; }
@@ -21,4 +21,4 @@ public IncPosition IncPosition { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

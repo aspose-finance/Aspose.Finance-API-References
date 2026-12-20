@@ -1,7 +1,7 @@
 ---
 title: "StocksBonds"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الأسهم والسندات وما إلى ذلك."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الأسهم والسندات إلخ."
 type: docs
 weight: 6010
 url: /ar/net/aspose.finance.ofx.tax1099/stocksbonds/
@@ -24,13 +24,13 @@ public class StocksBonds
 
 | الاسم | الوصف |
 | --- | --- |
-| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | يحصل أو يضبط كمية الأسهم والسندات، إلخ. |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | يحصل أو يضبط العائد الإجمالي. |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | يحصل أو يضبط العائد الإجمالي بعد خصم العمولات وعلاوات الخيارات. |
+| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | الحصول أو تعيين كمية الأسهم والسندات، إلخ. |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | الحصول أو تعيين العائد الإجمالي. |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | الحصول أو تعيين العائد الإجمالي بعد خصم العمولات وعلاوات الخيارات. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

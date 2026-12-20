@@ -1,14 +1,14 @@
 ---
-title: GetArcroleTypeByURI
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على ArcroleType الذي له uri المحدد.
+title: "GetArcroleTypeByURI"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على ArcroleType الذي لديه uri المحدد."
 type: docs
 weight: 170
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/getarcroletypebyuri/
 ---
 ## InlineXbrlDocument.GetArcroleTypeByURI method
 
-يحصل على ArcroleType الذي له uri المحدد.
+يحصل على ArcroleType الذي لديه uri المحدد.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
@@ -29,4 +29,4 @@ public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

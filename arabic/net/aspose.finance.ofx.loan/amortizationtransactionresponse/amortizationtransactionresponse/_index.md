@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من فئة AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse.
+title: "AmortizationTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizationtransactionresponse/
 ---
 ## AmortizationTransactionResponse constructor
 
-إنشاء نسخة جديدة من فئة [`AmortizationTransactionResponse`](../../amortizationtransactionresponse).
+يُنشئ مثيلًا جديدًا من [`AmortizationTransactionResponse`](../../amortizationtransactionresponse) class.
 
 ```csharp
 public AmortizationTransactionResponse()
@@ -20,4 +20,4 @@ public AmortizationTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

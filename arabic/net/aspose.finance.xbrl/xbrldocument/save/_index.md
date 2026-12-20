@@ -1,6 +1,6 @@
 ---
 title: "حفظ"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "ينشئ ويحفظ ملف XBRL على القرص."
 type: docs
 weight: 30
@@ -58,7 +58,7 @@ public void Save(Stream stream, SaveOptions saveOptions)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تيار | تيار | دفق الملف. |
+| دفق | دفق | دفق الملف. |
 | saveOptions | SaveOptions | خيارات الحفظ. |
 
 ### انظر أيضًا
@@ -68,4 +68,4 @@ public void Save(Stream stream, SaveOptions saveOptions)
 * namespace [Aspose.Finance.Xbrl](../../xbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

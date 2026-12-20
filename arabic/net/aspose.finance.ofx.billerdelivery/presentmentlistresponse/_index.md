@@ -1,14 +1,14 @@
 ---
 title: "PresentmentListResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة قائمة Bill."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة قائمة الفواتير."
 type: docs
 weight: 1700
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/
 ---
 ## PresentmentListResponse class
 
-فئة استجابة قائمة Bill.
+فئة استجابة قائمة الفواتير.
 
 ```csharp
 public class PresentmentListResponse
@@ -18,13 +18,13 @@ public class PresentmentListResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentListResponse](presentmentlistresponse)() | ينشئ مثيلاً جديدًا من الفئة [`PresentmentListResponse`](../presentmentlistresponse). |
+| [PresentmentListResponse](presentmentlistresponse)() | يُنشئ مثيلًا جديدًا للفئة [`PresentmentListResponse`](../presentmentlistresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | يحصل أو يعيّن الاسم الرسمي القياسي لناشر الفاتورة. |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | الحصول أو تعيين الاسم الرسمي القياسي لـ bill publisher. |
 | [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | يحصل أو يعيّن التاريخ لتقديمه كتاريخ بدء للطلب التالي. |
 | [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos) { get; set; } | يحصل أو يعيّن مجموعة الـ [`PresentmentBillInfo`](../presentmentbillinfo). |
 | [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts) { get; set; } | يحصل أو يعيّن الـ [`PresentmentCounts`](./presentmentcounts). |
@@ -36,4 +36,4 @@ public class PresentmentListResponse
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

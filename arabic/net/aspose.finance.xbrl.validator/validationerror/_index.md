@@ -1,14 +1,14 @@
 ---
-title: "خطأ_التحقق"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "هذه الفئة مخصصة للفئة الأساسية لأخطاء التحقق المتعلقة."
+title: "ValidationError"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "هذه الفئة مخصصة للفئة الأساسية لأخطاء التحقق."
 type: docs
 weight: 8200
 url: /ar/net/aspose.finance.xbrl.validator/validationerror/
 ---
 ## ValidationError class
 
-هذه الفئة مخصصة للفئة الأساسية لأخطاء التحقق المتعلقة.
+هذه الفئة مخصصة للفئة الأساسية لأخطاء التحقق.
 
 ```csharp
 public abstract class ValidationError
@@ -26,4 +26,4 @@ public abstract class ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

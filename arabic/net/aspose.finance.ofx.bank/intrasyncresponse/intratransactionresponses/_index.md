@@ -1,14 +1,14 @@
 ---
-title: IntraTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse.
+title: "IntraTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/intrasyncresponse/intratransactionresponses/
 ---
 ## IntraSyncResponse.IntraTransactionResponses property
 
-يحصل أو يضبط مجموعة [`IntraTransactionResponse`](../../intratransactionresponse).
+الحصول أو تعيين مجموعة من [`IntraTransactionResponse`](../../intratransactionresponse).
 
 ```csharp
 public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../intrasyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

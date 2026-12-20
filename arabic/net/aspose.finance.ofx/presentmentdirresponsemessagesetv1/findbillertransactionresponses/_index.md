@@ -1,14 +1,14 @@
 ---
-title: FindBillerTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة FindBillerTransactionResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse.
+title: "FindBillerTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة FindBillerTransactionResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses/
 ---
 ## PresentmentDirResponseMessageSetV1.FindBillerTransactionResponses property
 
-يحصل أو يعيّن مجموعة [`FindBillerTransactionResponse`](../../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse).
+يحصل أو يعيّن مجموعة من [`FindBillerTransactionResponse`](../../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse).
 
 ```csharp
 public List<FindBillerTransactionResponse> FindBillerTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<FindBillerTransactionResponse> FindBillerTransactionResponses { get;
 * namespace [Aspose.Finance.Ofx](../../presentmentdirresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

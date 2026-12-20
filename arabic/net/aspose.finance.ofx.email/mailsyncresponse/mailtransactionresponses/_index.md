@@ -1,14 +1,14 @@
 ---
-title: MailTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من MailTransactionResponseaspose.finance.ofx.email/mailtransactionresponse.
+title: "MailTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة الـ MailTransactionResponseaspose.finance.ofx.email/mailtransactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.email/mailsyncresponse/mailtransactionresponses/
 ---
 ## MailSyncResponse.MailTransactionResponses property
 
-يحصل أو يعيّن مجموعة من [`MailTransactionResponse`](../../mailtransactionresponse).
+يحصل أو يعيّن مجموعة [`MailTransactionResponse`](../../mailtransactionresponse).
 
 ```csharp
 public List<MailTransactionResponse> MailTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<MailTransactionResponse> MailTransactionResponses { get; set; }
 * namespace [Aspose.Finance.Ofx.Email](../../mailsyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

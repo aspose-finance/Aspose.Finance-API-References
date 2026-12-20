@@ -1,14 +1,14 @@
 ---
-title: InterSyncRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest.
+title: "InterSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests/
 ---
 ## InterTransferRequestMessageSetV1.InterSyncRequests property
 
-يحصل أو يضبط مجموعة [`InterSyncRequest`](../../../aspose.finance.ofx.intertransfer/intersyncrequest).
+يحصل أو يعيّن مجموعة [`InterSyncRequest`](../../../aspose.finance.ofx.intertransfer/intersyncrequest).
 
 ```csharp
 public List<InterSyncRequest> InterSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<InterSyncRequest> InterSyncRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../intertransferrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

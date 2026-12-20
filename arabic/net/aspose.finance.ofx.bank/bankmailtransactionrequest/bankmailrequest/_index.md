@@ -1,14 +1,14 @@
 ---
-title: BankMailRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن BankMailRequestaspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest.
+title: "BankMailRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين BankMailRequestaspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/bankmailtransactionrequest/bankmailrequest/
 ---
 ## BankMailTransactionRequest.BankMailRequest property
 
-يحصل أو يعيّن `BankMailRequest`.
+الحصول أو تعيين `BankMailRequest`.
 
 ```csharp
 public BankMailRequest BankMailRequest { get; set; }
@@ -21,4 +21,4 @@ public BankMailRequest BankMailRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

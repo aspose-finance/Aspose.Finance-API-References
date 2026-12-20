@@ -1,14 +1,14 @@
 ---
-title: LateFeeAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الرسوم المتأخرة.
+title: "LateFeeAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الرسوم المتأخرة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 ---
 ## LoanPaymentAmount.LateFeeAmount property
 
-الحصول أو تعيين الرسوم المتأخرة.
+يحصل أو يضبط الرسوم المتأخرة.
 
 ```csharp
 public string LateFeeAmount { get; set; }
@@ -20,4 +20,4 @@ public string LateFeeAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "SecurityListTransactionRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب معاملة قائمة الأوراق المالية."
 type: docs
 weight: 5180
@@ -18,17 +18,17 @@ public class SecurityListTransactionRequest : AbstractTransactionRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityListTransactionRequest](securitylisttransactionrequest)() | ينشئ مثيلاً جديداً من الفئة [`SecurityListTransactionRequest`](../securitylisttransactionrequest). |
+| [SecurityListTransactionRequest](securitylisttransactionrequest)() | ينشئ مثيلاً جديدًا من الفئة [`SecurityListTransactionRequest`](../securitylisttransactionrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [SecurityListRequest](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest) { get; set; } | يحصل أو يعيّن الـ[`SecurityListRequest`](./securitylistrequest). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | الحصول أو تعيين رقم تفويض المعاملة. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [SecurityListRequest](../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest) { get; set; } | يحصل أو يعيّن الـ [`SecurityListRequest`](./securitylistrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | يحصل أو يضبط رقم تفويض المعاملة. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class SecurityListTransactionRequest : AbstractTransactionRequest
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: NewUnits
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط عدد الأسهم بعد الانقسام لتقسيمات الأسهم.
+title: "NewUnits"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عدد الأسهم بعد الانقسام لتقسيمات الأسهم."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.investment/split/newunits/
 ---
 ## Split.NewUnits property
 
-يحصل أو يضبط عدد الأسهم بعد الانقسام لتقسيمات الأسهم.
+يحصل أو يعيّن عدد الأسهم بعد الانقسام لتقسيمات الأسهم.
 
 ```csharp
 public string NewUnits { get; set; }
@@ -20,4 +20,4 @@ public string NewUnits { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../split)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

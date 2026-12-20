@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse.
+title: "BillTableStructureTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا للفئة BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructuretransactionresponse/
 ---
 ## BillTableStructureTransactionResponse constructor
 
-تهيئة نسخة جديدة من الفئة [`BillTableStructureTransactionResponse`](../../billtablestructuretransactionresponse).
+يُنشئ مثيلاً جديدًا للفئة [`BillTableStructureTransactionResponse`](../../billtablestructuretransactionresponse).
 
 ```csharp
 public BillTableStructureTransactionResponse()
@@ -20,4 +20,4 @@ public BillTableStructureTransactionResponse()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

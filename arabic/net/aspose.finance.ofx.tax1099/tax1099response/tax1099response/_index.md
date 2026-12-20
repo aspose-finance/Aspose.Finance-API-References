@@ -1,14 +1,14 @@
 ---
-title: Tax1099Response
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من Tax1099Responseaspose.finance.ofx.tax1099/tax1099response فئة.
+title: "Tax1099Response"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من الفئة Tax1099Responseaspose.finance.ofx.tax1099/tax1099response."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099response/tax1099response/
 ---
 ## Tax1099Response constructor
 
-يقوم بإنشاء نسخة جديدة من [`Tax1099Response`](../../tax1099response) فئة.
+يقوم بإنشاء نسخة جديدة من الفئة [`Tax1099Response`](../../tax1099response).
 
 ```csharp
 public Tax1099Response()
@@ -20,4 +20,4 @@ public Tax1099Response()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099response)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

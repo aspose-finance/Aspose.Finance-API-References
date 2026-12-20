@@ -1,14 +1,14 @@
 ---
-title: قرض الفائدة حتى تاريخ القرض
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن إجمالي الفائدة المدفوعة للقرض حتى الآن
+title: "LoanInterestLoanToDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين إجمالي الفائدة المدفوعة للقرض حتى الآن"
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/loaninteresttype/loaninterestloantodate/
 ---
 ## LoanInterestType.LoanInterestLoanToDate property
 
-يحصل أو يعيّن إجمالي الفائدة المدفوعة للقرض حتى الآن
+الحصول أو تعيين إجمالي الفائدة المدفوعة للقرض حتى الآن
 
 ```csharp
 public string LoanInterestLoanToDate { get; set; }
@@ -20,4 +20,4 @@ public string LoanInterestLoanToDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loaninteresttype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

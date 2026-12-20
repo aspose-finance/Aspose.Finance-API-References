@@ -1,14 +1,14 @@
 ---
 title: "Tax1098RequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة مجموعة رسائل طلب ضريبة 1098 الإصدار 1."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة مجموعة رسائل طلب الضريبة 1098 الإصدار 1."
 type: docs
 weight: 5870
 url: /ar/net/aspose.finance.ofx/tax1098requestmessagesetv1/
 ---
 ## Tax1098RequestMessageSetV1 class
 
-فئة مجموعة رسائل طلب ضريبة 1098 الإصدار 1.
+فئة مجموعة رسائل طلب الضريبة 1098 الإصدار 1.
 
 ```csharp
 public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,13 +18,13 @@ public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1)() | تهيئة نسخة جديدة من الفئة [`Tax1098RequestMessageSetV1`](../tax1098requestmessagesetv1). |
+| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1)() | يُهيئ نسخة جديدة من الفئة [`Tax1098RequestMessageSetV1`](../tax1098requestmessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests) { get; set; } | الحصول أو تعيين مجموعة [`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest). |
+| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests) { get; set; } | الحصول أو تعيين مجموعة الـ [`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

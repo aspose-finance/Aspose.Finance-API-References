@@ -1,6 +1,6 @@
 ---
 title: "EmailRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب البريد الإلكتروني الإصدار 1."
 type: docs
 weight: 2220
@@ -18,7 +18,7 @@ public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmailRequestMessageSetV1](emailrequestmessagesetv1)() | ينشئ مثيلاً جديداً من الفئة [`EmailRequestMessageSetV1`](../emailrequestmessagesetv1) class. |
+| [EmailRequestMessageSetV1](emailrequestmessagesetv1)() | يُنشئ مثلاً جديدًا من الفئة [`EmailRequestMessageSetV1`](../emailrequestmessagesetv1) class. |
 
 ## الخصائص
 
@@ -34,4 +34,4 @@ public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

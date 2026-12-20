@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementEndRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest.
+title: "InvestmentStatementEndRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndTransactionRequest.InvestmentStatementEndRequest property
 
-الحصول أو تعيين الـ `InvestmentStatementEndRequest`.
+يحصل أو يضبط `InvestmentStatementEndRequest`.
 
 ```csharp
 public InvestmentStatementEndRequest InvestmentStatementEndRequest { get; set; }
@@ -21,4 +21,4 @@ public InvestmentStatementEndRequest InvestmentStatementEndRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

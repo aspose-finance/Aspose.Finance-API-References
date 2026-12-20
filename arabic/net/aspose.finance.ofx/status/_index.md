@@ -1,6 +1,6 @@
 ---
-title: "Status"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "الحالة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة تقرير الأخطاء."
 type: docs
 weight: 5740
@@ -18,13 +18,13 @@ public class Status
 
 | الاسم | الوصف |
 | --- | --- |
-| [Status](status)() | ينشئ مثيلًا جديدًا من الفئة [`Status`](../status). |
+| [Status](status)() | يُنشئ مثيلاً جديدًا لفئة [`Status`](../status). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code) { get; set; } | يحصل أو يضبط رمز الخطأ. |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | يحصل أو يعيّن رمز الخطأ. |
 | [Message](../../aspose.finance.ofx/status/message) { get; set; } | يحصل أو يعيّن الشرح النصي من FI. |
 | [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | يحصل أو يعيّن شدة الخطأ. |
 
@@ -33,4 +33,4 @@ public class Status
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

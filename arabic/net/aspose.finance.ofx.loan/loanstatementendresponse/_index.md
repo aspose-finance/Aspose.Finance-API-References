@@ -1,6 +1,6 @@
 ---
 title: "LoanStatementEndResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة بيان إغلاق القرض."
 type: docs
 weight: 3930
@@ -25,12 +25,12 @@ public class LoanStatementEndResponse
 | الاسم | الوصف |
 | --- | --- |
 | [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency) { get; set; } | يحصل أو يعيّن العملة الافتراضية المستخدمة لمعلومات الإغلاق. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
-| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | يحصل أو يعيّن مجموعة الـ [`LoanClosing`](../loanclosing). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | يحصل أو يعيّن مجموعة [`LoanClosing`](../loanclosing). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

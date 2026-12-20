@@ -1,6 +1,6 @@
 ---
 title: "InOutEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع إجراء التحويل."
 type: docs
 weight: 2850
@@ -18,12 +18,12 @@ public enum InOutEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| IN | `0` | In |
-| OUT | `1` | Out |
+| IN | `0` | داخل |
+| OUT | `1` | خارج |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

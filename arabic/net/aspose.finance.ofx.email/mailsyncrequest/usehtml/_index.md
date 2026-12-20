@@ -1,14 +1,14 @@
 ---
-title: UseHtml
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: True إذا كان العميل يريد استجابة HTML False إذا كان العميل يريد نصًا عاديًا.
+title: "UseHtml"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "صحيح إذا كان العميل يريد استجابة HTML، خطأ إذا كان العميل يريد نصًا عاديًا."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.email/mailsyncrequest/usehtml/
 ---
 ## MailSyncRequest.UseHtml property
 
-صحيح إذا كان العميل يريد استجابة HTML، خطأ إذا كان العميل يريد نصًا عاديًا.
+True إذا كان العميل يريد استجابة HTML، False إذا كان العميل يريد نصًا عاديًا.
 
 ```csharp
 public bool UseHtml { get; set; }
@@ -20,4 +20,4 @@ public bool UseHtml { get; set; }
 * namespace [Aspose.Finance.Ofx.Email](../../mailsyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

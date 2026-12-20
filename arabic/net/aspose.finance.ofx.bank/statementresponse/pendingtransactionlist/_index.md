@@ -1,14 +1,14 @@
 ---
-title: PendingTransactionList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـ from من PendingTransactionListaspose.finance.ofx.bank/statementresponse/pendingtransactionlist.
+title: "PendingTransactionList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين من PendingTransactionListaspose.finance.ofx.bank/statementresponse/pendingtransactionlist."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.bank/statementresponse/pendingtransactionlist/
 ---
 ## StatementResponse.PendingTransactionList property
 
-الحصول أو تعيين قيمة from لـ `PendingTransactionList`.
+يحصل أو يضبط من لـ `PendingTransactionList`.
 
 ```csharp
 public PendingTransactionList PendingTransactionList { get; set; }
@@ -21,4 +21,4 @@ public PendingTransactionList PendingTransactionList { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

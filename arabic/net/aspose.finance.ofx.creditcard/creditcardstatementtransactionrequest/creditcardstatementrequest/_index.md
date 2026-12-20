@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest.
+title: "CreditCardStatementRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest/
 ---
 ## CreditCardStatementTransactionRequest.CreditCardStatementRequest property
 
-الحصول أو تعيين `CreditCardStatementRequest`.
+يحصل أو يعيّن `CreditCardStatementRequest`.
 
 ```csharp
 public CreditCardStatementRequest CreditCardStatementRequest { get; set; }
@@ -21,4 +21,4 @@ public CreditCardStatementRequest CreditCardStatementRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

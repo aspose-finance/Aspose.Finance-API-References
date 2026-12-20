@@ -1,14 +1,14 @@
 ---
-title: ClientEnroll
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة ClientEnrollaspose.finance.ofx.profile/clientenroll.
+title: "ClientEnroll"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ ClientEnrollaspose.finance.ofx.profile/clientenroll class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/clientenroll/clientenroll/
 ---
 ## ClientEnroll constructor
 
-ينشئ مثيلاً جديداً من الفئة [`ClientEnroll`](../../clientenroll).
+ينشئ مثيلاً جديداً لـ [`ClientEnroll`](../../clientenroll) class.
 
 ```csharp
 public ClientEnroll()
@@ -20,4 +20,4 @@ public ClientEnroll()
 * namespace [Aspose.Finance.Ofx.Profile](../../clientenroll)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

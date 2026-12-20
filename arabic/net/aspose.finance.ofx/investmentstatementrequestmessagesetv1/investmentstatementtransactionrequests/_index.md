@@ -1,7 +1,7 @@
 ---
-title: طلبات معاملة بيان الاستثمار
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest.
+title: "InvestmentStatementTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests/
@@ -22,4 +22,4 @@ public List<InvestmentStatementTransactionRequest>
 * namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

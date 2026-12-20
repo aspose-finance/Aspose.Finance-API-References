@@ -1,14 +1,14 @@
 ---
-title: InvestmentExpense
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من InvestmentExpenseaspose.finance.ofx.investment/investmentexpense class.
+title: "InvestmentExpense"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من InvestmentExpenseaspose.finance.ofx.investment/investmentexpense فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentexpense/investmentexpense/
 ---
 ## InvestmentExpense constructor
 
-إنشاء مثيل جديد من [`InvestmentExpense`](../../investmentexpense) class.
+إنشاء نسخة جديدة من [`InvestmentExpense`](../../investmentexpense) فئة.
 
 ```csharp
 public InvestmentExpense()
@@ -20,4 +20,4 @@ public InvestmentExpense()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: AddReferenceLinkbaseRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: أضف ReferenceLinkbaseRefaspose.finance.xbrl/referencelinkbaseref إلى المجموعة.
+title: "AddReferenceLinkbaseRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "أضف ReferenceLinkbaseRefaspose.finance.xbrl/referencelinkbaseref إلى المجموعة."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.xbrl/linkbaserefcollection/addreferencelinkbaseref/
@@ -16,7 +16,7 @@ public void AddReferenceLinkbaseRef(string href)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| href | String | عنوان href لقاعدة الروابط المرجعية. |
+| المسار | String | عنوان href لقاعدة الروابط المرجعية. |
 
 ### انظر أيضًا
 
@@ -24,4 +24,4 @@ public void AddReferenceLinkbaseRef(string href)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: GetConceptById
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على المفهوم الذي يملك المعرف المحدد.
+title: "GetConceptById"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على المفهوم الذي له المعرف المحدد."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.xbrl/schemaref/getconceptbyid/
 ---
 ## SchemaRef.GetConceptById method
 
-يحصل على المفهوم الذي يملك المعرف المحدد.
+يحصل على المفهوم الذي له المعرف المحدد.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
@@ -20,7 +20,7 @@ public Concept GetConceptById(string conceptId)
 
 ### قيمة الإرجاع
 
-The concept.
+المفهوم.
 
 ### انظر أيضًا
 
@@ -29,4 +29,4 @@ The concept.
 * namespace [Aspose.Finance.Xbrl](../../schemaref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

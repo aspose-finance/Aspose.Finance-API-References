@@ -1,14 +1,14 @@
 ---
-title: LastChild
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على آخر طفل لهذا العنصر. إذا لم يكن هناك مثل هذا العنصر، يعيد null.
+title: "LastChild"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على الطفل الأخير لهذا العنصر. إذا لم يكن هناك مثل هذا العنصر، فإنها تُعيد null."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl.dom/node/lastchild/
 ---
 ## Node.LastChild property
 
-يحصل على العنصر الفرعي الأخير لهذه العقدة. إذا لم توجد مثل هذه العقدة، فإنها تُعيد null.
+يحصل على الطفل الأخير لهذا العقد. إذا لم يكن هناك مثل هذا العقد، يرجع null.
 
 ```csharp
 public Node LastChild { get; }
@@ -20,4 +20,4 @@ public Node LastChild { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

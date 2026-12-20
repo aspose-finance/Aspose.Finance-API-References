@@ -1,14 +1,14 @@
 ---
-title: BankResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة BankResponseMessageSetV1aspose.finance.ofx/bankresponsemessagesetv1.
+title: "BankResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من BankResponseMessageSetV1aspose.finance.ofx/bankresponsemessagesetv1 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/bankresponsemessagesetv1/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 constructor
 
-ينشئ مثيلاً جديداً من الفئة [`BankResponseMessageSetV1`](../../bankresponsemessagesetv1).
+ينشئ مثلاً جديداً من [`BankResponseMessageSetV1`](../../bankresponsemessagesetv1) class.
 
 ```csharp
 public BankResponseMessageSetV1()
@@ -20,4 +20,4 @@ public BankResponseMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

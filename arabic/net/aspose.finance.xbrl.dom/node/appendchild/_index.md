@@ -1,7 +1,7 @@
 ---
-title: AppendChild
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يضيف العقدة newChild إلى نهاية قائمة الأطفال لهذه العقدة.
+title: "AppendChild"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يضيف العقدة newChild إلى نهاية قائمة الأطفال لهذه العقدة."
 type: docs
 weight: 170
 url: /ar/net/aspose.finance.xbrl.dom/node/appendchild/
@@ -24,4 +24,4 @@ public Node AppendChild(Node node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

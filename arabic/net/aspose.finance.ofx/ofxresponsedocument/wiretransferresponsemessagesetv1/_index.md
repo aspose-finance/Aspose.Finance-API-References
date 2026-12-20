@@ -1,14 +1,14 @@
 ---
-title: WireTransferResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين WireTransferResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/wiretransferresponsemessagesetv1.
+title: "WireTransferResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الـ WireTransferResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/wiretransferresponsemessagesetv1."
 type: docs
 weight: 180
 url: /ar/net/aspose.finance.ofx/ofxresponsedocument/wiretransferresponsemessagesetv1/
 ---
 ## OfxResponseDocument.WireTransferResponseMessageSetV1 property
 
-الحصول أو تعيين `WireTransferResponseMessageSetV1`.
+الحصول أو تعيين الـ `WireTransferResponseMessageSetV1`.
 
 ```csharp
 public WireTransferResponseMessageSetV1 WireTransferResponseMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public WireTransferResponseMessageSetV1 WireTransferResponseMessageSetV1 { get; 
 * namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

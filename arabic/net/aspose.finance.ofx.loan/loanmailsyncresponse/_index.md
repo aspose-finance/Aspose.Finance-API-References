@@ -1,6 +1,6 @@
 ---
 title: "LoanMailSyncResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة مزامنة بريد القرض."
 type: docs
 weight: 3890
@@ -18,17 +18,17 @@ public class LoanMailSyncResponse : AbstractSyncResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMailSyncResponse](loanmailsyncresponse)() | ينشئ مثيلاً جديداً من الفئة [`LoanMailSyncResponse`](../loanmailsyncresponse). |
+| [LoanMailSyncResponse](loanmailsyncresponse)() | ينشئ مثلاً جديداً من الفئة [`LoanMailSyncResponse`](../loanmailsyncresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailsyncresponse/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
-| [LoanMailTransactionResponses](../../aspose.finance.ofx.loan/loanmailsyncresponse/loanmailtransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة الـ[`LoanMailTransactionResponse`](../loanmailtransactionresponse). |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد ضُعت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث من أو يطابق رمزًا في جدول سجل الخادم. |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanmailsyncresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | الحصول أو تعيين رمز المزامنة الجديد. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailsyncresponse/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanMailTransactionResponses](../../aspose.finance.ofx.loan/loanmailsyncresponse/loanmailtransactionresponses) { get; set; } | الحصول أو تعيين مجموعة الـ[`LoanMailTransactionResponse`](../loanmailtransactionresponse). |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد فقدت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث أو يطابق رمزًا في جدول سجل الخادم. |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanmailsyncresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | يحصل أو يضبط رمز المزامنة الجديد. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class LoanMailSyncResponse : AbstractSyncResponse
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

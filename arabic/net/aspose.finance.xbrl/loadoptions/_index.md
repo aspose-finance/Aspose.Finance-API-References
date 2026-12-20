@@ -1,6 +1,6 @@
 ---
 title: "LoadOptions"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الفئة الأساسية لتكوين الخيارات في تحميل الملفات للأنواع المختلفة"
 type: docs
 weight: 7870
@@ -18,7 +18,7 @@ public class LoadOptions : IOConfig
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoadOptions](loadoptions)() | المُنشئ الافتراضي. |
+| [LoadOptions](loadoptions)() | البناء الافتراضي. |
 
 ### انظر أيضًا
 
@@ -26,4 +26,4 @@ public class LoadOptions : IOConfig
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

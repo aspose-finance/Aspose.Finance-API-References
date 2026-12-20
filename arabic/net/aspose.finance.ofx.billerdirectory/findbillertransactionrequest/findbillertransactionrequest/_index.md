@@ -1,14 +1,14 @@
 ---
-title: FindBillerTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة FindBillerTransactionRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest class.
+title: "FindBillerTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من الفئة FindBillerTransactionRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest constructor
 
-ينشئ مثيلاً جديداً من الفئة [`FindBillerTransactionRequest`](../../findbillertransactionrequest) class.
+ينشئ مثيلًا جديدًا من الفئة [`FindBillerTransactionRequest`](../../findbillertransactionrequest).
 
 ```csharp
 public FindBillerTransactionRequest()
@@ -20,4 +20,4 @@ public FindBillerTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

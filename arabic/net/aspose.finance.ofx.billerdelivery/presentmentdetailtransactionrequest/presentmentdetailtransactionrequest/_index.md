@@ -1,14 +1,14 @@
 ---
-title: PresentmentDetailTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة PresentmentDetailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest.
+title: "PresentmentDetailTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من PresentmentDetailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailtransactionrequest/
 ---
 ## PresentmentDetailTransactionRequest constructor
 
-تهيئة نسخة جديدة من الفئة [`PresentmentDetailTransactionRequest`](../../presentmentdetailtransactionrequest).
+ينشئ مثلاً جديداً من [`PresentmentDetailTransactionRequest`](../../presentmentdetailtransactionrequest) class.
 
 ```csharp
 public PresentmentDetailTransactionRequest()
@@ -20,4 +20,4 @@ public PresentmentDetailTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

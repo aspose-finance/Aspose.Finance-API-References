@@ -1,6 +1,6 @@
 ---
-title: "Response"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "استجابة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن PayeeResponseaspose.finance.ofx.billpay/payeeresponse أو PayeeModResponseaspose.finance.ofx.billpay/payeemodresponse أو PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse."
 type: docs
 weight: 30
@@ -21,4 +21,4 @@ public AbstractPayeeResponse Response { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

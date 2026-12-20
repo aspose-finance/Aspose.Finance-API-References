@@ -1,14 +1,14 @@
 ---
-title: PreferredLabel
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط URI للتسمية المفضلة.
+title: "PreferredLabel"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط URI التسمية المفضلة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/presentationarc/preferredlabel/
 ---
 ## PresentationArc.PreferredLabel property
 
-يحصل أو يضبط URI للتسمية المفضلة.
+يحصل أو يضبط URI التسمية المفضلة.
 
 ```csharp
 public Uri PreferredLabel { get; set; }
@@ -20,4 +20,4 @@ public Uri PreferredLabel { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../presentationarc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

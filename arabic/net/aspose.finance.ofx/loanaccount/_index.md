@@ -1,14 +1,14 @@
 ---
 title: "LoanAccount"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يستخدم Open Financial Exchange حساب القرض لتحديد حساب قرض في مؤسسة مالية. تحتوي الفئة على معلومات كافية لتحديد الحساب بشكل فريد لغرض تنزيل الكشف وتحويل الأموال."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يستخدم Open Financial Exchange حساب القرض لتحديد حساب قرض في مؤسسة مالية. تحتوي الفئة على معلومات كافية لتحديد الحساب بشكل فريد لغرض تنزيل كشف الحساب وتحويل الأموال."
 type: docs
 weight: 4030
 url: /ar/net/aspose.finance.ofx/loanaccount/
 ---
 ## LoanAccount class
 
-يستخدم Open Financial Exchange حساب القرض لتحديد حساب قرض في مؤسسة مالية. تحتوي الفئة على معلومات كافية لتحديد الحساب بشكل فريد لغرض تنزيل الكشف وتحويل الأموال.
+يستخدم Open Financial Exchange حساب القرض لتحديد حساب قرض في مؤسسة مالية. تحتوي الفئة على معلومات كافية لتحديد الحساب بشكل فريد لغرض تنزيل كشف الحساب وتحويل الأموال.
 
 ```csharp
 public class LoanAccount : AbstractAccount
@@ -33,4 +33,4 @@ public class LoanAccount : AbstractAccount
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

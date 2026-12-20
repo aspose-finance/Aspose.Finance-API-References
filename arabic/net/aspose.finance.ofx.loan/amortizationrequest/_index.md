@@ -1,6 +1,6 @@
 ---
 title: "AmortizationRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب بيان الإهلاك."
 type: docs
 weight: 3760
@@ -18,19 +18,19 @@ public class AmortizationRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest)() | ينشئ مثيلاً جديداً من الفئة [`AmortizationRequest`](../amortizationrequest). |
+| [AmortizationRequest](amortizationrequest)() | ينشئ مثلاً جديداً من الفئة [`AmortizationRequest`](../amortizationrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | يحصل أو يعيّن تاريخ الانتهاء لبيانات المعاملات. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | يحصل أو يعيّن تاريخ البدء لبيانات المعاملات. |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | الحصول أو تعيين تاريخ الانتهاء لبيانات المعاملة. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | الحصول أو تعيين تاريخ البدء لبيانات المعاملة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OptionBuyType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يسترجع أو يعيّن نوع الشراء.
+title: "OptionBuyType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع الشراء."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/openorderbuyoption/optionbuytype/
 ---
 ## OpenOrderBuyOption.OptionBuyType property
 
-يسترجع أو يعيّن نوع الشراء.
+يحصل أو يعيّن نوع الشراء.
 
 ```csharp
 public OptionBuyEnum OptionBuyType { get; set; }
@@ -21,4 +21,4 @@ public OptionBuyEnum OptionBuyType { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

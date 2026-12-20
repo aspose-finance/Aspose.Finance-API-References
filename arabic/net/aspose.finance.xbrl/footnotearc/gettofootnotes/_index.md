@@ -1,7 +1,7 @@
 ---
-title: GetToFootnotes
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة إلى Footnoteaspose.finance.xbrl/footnote في FootnoteArcaspose.finance.xbrl/footnotearc.
+title: "GetToFootnotes"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة إلى Footnoteaspose.finance.xbrl/footnote في FootNoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/footnotearc/gettofootnotes/
@@ -25,4 +25,4 @@ public List<Footnote> GetToFootnotes()
 * namespace [Aspose.Finance.Xbrl](../../footnotearc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

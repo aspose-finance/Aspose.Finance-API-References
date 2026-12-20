@@ -1,14 +1,14 @@
 ---
-title: BankTransactionList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن قيمة from لـ BankTransactionListaspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist.
+title: "BankTransactionList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط من لـ BankTransactionListaspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist/
 ---
 ## CreditCardStatementResponse.BankTransactionList property
 
-يحصل أو يعيّن قيمة from لـ `BankTransactionList`.
+يحصل أو يضبط من لـ `BankTransactionList`.
 
 ```csharp
 public BankTransactionList BankTransactionList { get; set; }
@@ -21,4 +21,4 @@ public BankTransactionList BankTransactionList { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

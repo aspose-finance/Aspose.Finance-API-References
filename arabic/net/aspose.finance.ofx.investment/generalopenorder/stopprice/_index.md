@@ -1,14 +1,14 @@
 ---
-title: StopPrice
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the stop price.
+title: "سعر الإيقاف"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن سعر الإيقاف."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/stopprice/
 ---
 ## GeneralOpenOrder.StopPrice property
 
-Gets or sets the stop price.
+يحصل أو يعيّن سعر الإيقاف.
 
 ```csharp
 public string StopPrice { get; set; }
@@ -20,4 +20,4 @@ public string StopPrice { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

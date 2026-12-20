@@ -1,14 +1,14 @@
 ---
-title: SellReason
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط سبب إنشاء عملية بيع لأداة دين.
+title: "SellReason"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين السبب الذي تم إنشاء عملية بيع ورقة دين من أجله."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/selldebt/sellreason/
 ---
 ## SellDebt.SellReason property
 
-يحصل أو يضبط سبب إنشاء عملية بيع لأداة دين.
+الحصول أو تعيين السبب الذي تم إنشاء عملية بيع ورقة دين من أجله.
 
 ```csharp
 public SellReasonEnum SellReason { get; set; }
@@ -21,4 +21,4 @@ public SellReasonEnum SellReason { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "الوحدات"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل على مجموعة Unitaspose.finance.xbrl/unit في مستند XBRL المضمن."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة Unitaspose.finance.xbrl/unit في مستند XBRL المتضمن."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/units/
 ---
 ## InlineXbrlDocument.Units property
 
-يحصل على مجموعة الـ [`Unit`](../../../aspose.finance.xbrl/unit) في مستند XBRL المضمن.
+يحصل على مجموعة [`Unit`](../../../aspose.finance.xbrl/unit) في مستند XBRL المتضمن.
 
 ```csharp
 public List<Unit> Units { get; }
@@ -21,4 +21,4 @@ public List<Unit> Units { get; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

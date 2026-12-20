@@ -1,6 +1,6 @@
 ---
 title: "XbrlInstanceCollection"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة من نسخ XBRL."
 type: docs
 weight: 8260
@@ -18,9 +18,9 @@ public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 
 | الاسم | الوصف |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count) { get; } | عدد مثيلات XBRL في هذه المجموعة. |
-| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | يحصل أو يعيّن العنصر [`XbrlInstance`](../xbrlinstance) في الفهرس المحدد داخل المجموعة. |
-| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument) { get; } | يحصل على [`XbrlDocument`](./xbrldocument) الذي يحتوي على مجموعة مثيلات XBRL هذه. |
+| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count) { get; } | عدد حالات XBRL في هذه المجموعة. |
+| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | يحصل على ويضبط العنصر [`XbrlInstance`](../xbrlinstance) في الفهرس المحدد داخل المجموعة. |
+| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument) { get; } | يحصل على [`XbrlDocument`](./xbrldocument) الذي يحتوي على مجموعة حالات XBRL هذه. |
 
 ## الطرق
 
@@ -35,4 +35,4 @@ public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

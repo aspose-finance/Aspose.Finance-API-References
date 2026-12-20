@@ -1,14 +1,14 @@
 ---
-title: AfterTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات الموظف بعد الضريبة.
+title: "AfterTax"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بمساهمات الموظف بعد الضريبة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investment401kbalance/aftertax/
 ---
 ## Investment401kBalance.AfterTax property
 
-يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات الموظف بعد الضريبة.
+يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بمساهمات الموظف بعد الضريبة.
 
 ```csharp
 public string AfterTax { get; set; }
@@ -20,4 +20,4 @@ public string AfterTax { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

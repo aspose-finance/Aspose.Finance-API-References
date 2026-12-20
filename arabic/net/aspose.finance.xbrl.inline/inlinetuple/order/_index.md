@@ -1,6 +1,6 @@
 ---
 title: "Order"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط ترتيب InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 20
@@ -20,4 +20,4 @@ public decimal Order { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

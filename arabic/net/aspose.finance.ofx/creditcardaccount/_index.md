@@ -1,14 +1,14 @@
 ---
 title: "CreditCardAccount"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يستخدم OFX تجميع Credit Card Account لتحديد حساب بطاقة ائتمان في FI. يحتوي التجميع على معلومات كافية لتحديد الحساب بشكل فريد لأغراض statement downloads وتحويل الأموال."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يستخدم OFX تجميع حساب بطاقة الائتمان لتحديد حساب بطاقة ائتمان في مؤسسة مالية. يحتوي التجميع على معلومات كافية لتحديد حساب بشكل فريد لأغراض تنزيل كشف الحساب وتحويل الأموال."
 type: docs
 weight: 2040
 url: /ar/net/aspose.finance.ofx/creditcardaccount/
 ---
 ## CreditCardAccount class
 
-يستخدم OFX تجميع Credit Card Account لتحديد حساب بطاقة ائتمان في FI. يحتوي التجميع على معلومات كافية لتحديد الحساب بشكل فريد لأغراض statement downloads وتحويل الأموال.
+يستخدم OFX تجميع حساب بطاقة الائتمان لتحديد حساب بطاقة ائتمان في مؤسسة مالية. يحتوي التجميع على معلومات كافية لتحديد حساب بشكل فريد لأغراض تنزيل كشف الحساب وتحويل الأموال.
 
 ```csharp
 public class CreditCardAccount : AbstractAccount
@@ -18,14 +18,14 @@ public class CreditCardAccount : AbstractAccount
 
 | الاسم | الوصف |
 | --- | --- |
-| [CreditCardAccount](creditcardaccount)() | ينشئ مثلاً جديدًا من الفئة [`CreditCardAccount`](../creditcardaccount) class. |
+| [CreditCardAccount](creditcardaccount)() | ينشئ مثيلاً جديدًا من الفئة [`CreditCardAccount`](../creditcardaccount) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [AccountId](../../aspose.finance.ofx/creditcardaccount/accountid) { get; set; } | يحصل أو يعيّن معرف الحساب. |
-| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey) { get; set; } | يحصل أو يعيّن قيمة التحقق للبنوك الدولية. |
+| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey) { get; set; } | يحصل أو يعيّن المجموع الاختباري للبنوك الدولية. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class CreditCardAccount : AbstractAccount
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

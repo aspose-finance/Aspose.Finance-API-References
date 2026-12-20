@@ -1,14 +1,14 @@
 ---
-title: ContextRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط المرجع إلى Contextaspose.finance.xbrl/context.
+title: "ContextRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المرجع إلى Contextaspose.finance.xbrl/context."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/item/contextref/
 ---
 ## Item.ContextRef property
 
-يحصل أو يضبط المرجع إلى [`Context`](../../context).
+يحصل أو يعيّن المرجع إلى [`Context`](../../context).
 
 ```csharp
 public Context ContextRef { get; set; }
@@ -21,4 +21,4 @@ public Context ContextRef { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../item)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

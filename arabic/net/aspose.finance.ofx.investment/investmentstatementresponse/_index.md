@@ -1,6 +1,6 @@
 ---
 title: "InvestmentStatementResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة كشف الاستثمار."
 type: docs
 weight: 3130
@@ -18,17 +18,17 @@ public class InvestmentStatementResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentStatementResponse](investmentstatementresponse)() | إنشاء نسخة جديدة من الفئة [`InvestmentStatementResponse`](../investmentstatementresponse). |
+| [InvestmentStatementResponse](investmentstatementresponse)() | تهيئة نسخة جديدة من الفئة [`InvestmentStatementResponse`](../investmentstatementresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency) { get; set; } | يحصل أو يضبط العملة الافتراضية للبيان. |
+| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency) { get; set; } | يحصل أو يعيّن العملة الافتراضية للبيان. |
 | [DateAsOf](../../aspose.finance.ofx.investment/investmentstatementresponse/dateasof) { get; set; } |  |
 | [Investment401k](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401k) { get; set; } | الحصول أو تعيين [`Investment401k`](./investment401k). |
 | [Investment401kBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance) { get; set; } | الحصول أو تعيين [`Investment401kBalance`](./investment401kbalance). |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom) { get; set; } | يحصل أو يضبط قيمة from لـ [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom) { get; set; } | يحصل أو يعيّن قيمة الحقل from لـ [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
 | [InvestmentBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance) { get; set; } | الحصول أو تعيين [`InvestmentBalance`](./investmentbalance). |
 | [InvestmentOpenOrderList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist) { get; set; } | الحصول أو تعيين [`InvestmentOpenOrderList`](./investmentopenorderlist). |
 | [InvestmentPositionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist) { get; set; } | الحصول أو تعيين [`InvestmentPositionList`](./investmentpositionlist). |
@@ -40,4 +40,4 @@ public class InvestmentStatementResponse
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

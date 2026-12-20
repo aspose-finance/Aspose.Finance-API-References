@@ -1,14 +1,14 @@
 ---
-title: BillStatusCodes
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن حالة الفاتورة.
+title: "BillStatusCodes"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين حالة الفاتورة."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billstatuscodes/
 ---
 ## PresentmentListRequest.BillStatusCodes property
 
-يحصل أو يعيّن حالة الفاتورة.
+الحصول على أو تعيين حالة الفاتورة.
 
 ```csharp
 public List<BillStatusCodeEnum> BillStatusCodes { get; set; }
@@ -21,4 +21,4 @@ public List<BillStatusCodeEnum> BillStatusCodes { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

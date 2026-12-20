@@ -1,6 +1,6 @@
 ---
 title: "LoanMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الإصدار 1 من مجموعة رسائل القرض."
 type: docs
 weight: 4600
@@ -18,7 +18,7 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMessageSetV1](loanmessagesetv1)() | يُنشئ مثيلًا جديدًا من الفئة [`LoanMessageSetV1`](../loanmessagesetv1). |
+| [LoanMessageSetV1](loanmessagesetv1)() | يُنشئ مثلاً جديداً من الفئة [`LoanMessageSetV1`](../loanmessagesetv1). |
 
 ## الخصائص
 
@@ -28,8 +28,8 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 | [CanEmail](../../aspose.finance.ofx.profile/loanmessagesetv1/canemail) { get; set; } | يحصل أو يعيّن ما إذا كان يدعم البريد الإلكتروني للقرض العام. |
 | [ClosingAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/closingavailable) { get; set; } | يحصل أو يعيّن ما إذا كانت معلومات بيان الإغلاق متاحة |
 | [ImageProfile](../../aspose.finance.ofx.profile/loanmessagesetv1/imageprofile) { get; set; } | يحصل أو يضبط الـ [`ImageProfile`](./imageprofile). |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
-| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload) { get; set; } | يحصل أو يعيّن ما إذا كان تنزيل معاملات بيان القرض متاحًا. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload) { get; set; } | يحصل أو يعيّن ما إذا كان تنزيل معاملات بيان القرض متاحاً. |
 
 ### انظر أيضًا
 
@@ -37,4 +37,4 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

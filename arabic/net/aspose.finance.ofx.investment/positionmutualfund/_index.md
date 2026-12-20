@@ -1,14 +1,14 @@
 ---
 title: "PositionMutualFund"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة موقف الاستثمار في الدين."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة وضعية الاستثمار في الدين."
 type: docs
 weight: 3390
 url: /ar/net/aspose.finance.ofx.investment/positionmutualfund/
 ---
 ## PositionMutualFund class
 
-فئة موقف الاستثمار في الدين.
+فئة وضعية الاستثمار في الدين.
 
 ```csharp
 public class PositionMutualFund : AbstractPositionBase
@@ -18,17 +18,17 @@ public class PositionMutualFund : AbstractPositionBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [PositionMutualFund](positionmutualfund)() | يُنشئ مثيلاً جديدًا من [`PositionMutualFund`](../positionmutualfund) الفئة. |
+| [PositionMutualFund](positionmutualfund)() | ينشئ مثيلاً جديدًا من الفئة [`PositionMutualFund`](../positionmutualfund). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | يحصل أو يضبط الـ [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
-| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain) { get; set; } | يحصل أو يضبط ما إذا كان يعيد استثمار أرباح رأس المال. |
-| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend) { get; set; } | يحصل أو يضبط ما إذا كان يعيد استثمار الأرباح. |
-| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet) { get; set; } | يحصل أو يضبط الوحدات في اسم شارع المؤسسة المالية. |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | يحصل أو يضبط الوحدات في اسم المستخدم مباشرة. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | الحصول أو تعيين الـ [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain) { get; set; } | الحصول أو تعيين ما إذا كان يُعاد استثمار الأرباح الرأسمالية. |
+| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend) { get; set; } | الحصول أو تعيين ما إذا كان يُعاد استثمار توزيعات الأرباح. |
+| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet) { get; set; } | الحصول أو تعيين الوحدات في اسم شارع الـ FI. |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | الحصول أو تعيين الوحدات في اسم المستخدم مباشرةً. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class PositionMutualFund : AbstractPositionBase
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "Tax1098MessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الإصدار 1 من مجموعة رسائل الضريبة 1098.."
 type: docs
 weight: 4870
@@ -18,13 +18,13 @@ public class Tax1098MessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1098MessageSetV1](tax1098messagesetv1)() | يُنشئ مثيلًا جديدًا من الفئة [`Tax1098MessageSetV1`](../tax1098messagesetv1). |
+| [Tax1098MessageSetV1](tax1098messagesetv1)() | يُنشئ مثلاً جديداً من الفئة [`Tax1098MessageSetV1`](../tax1098messagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 | [Tax1098Download](../../aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download) { get; set; } | يحصل أو يعيّن ما إذا كان الخادم يدعم تنزيل نموذج الضريبة 1098. |
 | [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds) { get; set; } | يحصل أو يعيّن السنوات المدعومة لتنزيل 1098 لهذا الخادم. |
 
@@ -34,4 +34,4 @@ public class Tax1098MessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "ServiceStatus2Enum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تعداد حالة خدمة Bill Presentment."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تعداد حالة خدمة تقديم الفاتورة."
 type: docs
 weight: 5260
 url: /ar/net/aspose.finance.ofx/servicestatus2enum/
 ---
 ## ServiceStatus2Enum enumeration
 
-تعداد حالة خدمة Bill Presentment.
+تعداد حالة خدمة تقديم الفاتورة.
 
 ```csharp
 public enum ServiceStatus2Enum
@@ -28,4 +28,4 @@ public enum ServiceStatus2Enum
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

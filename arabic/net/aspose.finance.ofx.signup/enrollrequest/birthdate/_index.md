@@ -1,7 +1,7 @@
 ---
-title: BirthDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ الميلاد.
+title: "BirthDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ الميلاد."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.signup/enrollrequest/birthdate/
@@ -20,4 +20,4 @@ public string BirthDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

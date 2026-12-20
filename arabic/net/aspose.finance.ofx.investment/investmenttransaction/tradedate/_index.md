@@ -1,14 +1,14 @@
 ---
-title: TradeDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين تاريخ التداول ليوم السجل لتقسيم الأسهم.
+title: "TradeDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ التداول لتاريخ سجل تقسيم الأسهم."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/investmenttransaction/tradedate/
 ---
 ## InvestmentTransaction.TradeDate property
 
-يحصل أو يعيّن تاريخ التداول، بالنسبة لتقسيم الأسهم، يوم التسجيل.
+الحصول أو تعيين تاريخ التداول، بالنسبة لتقسيم الأسهم، يوم التسجيل.
 
 ```csharp
 public string TradeDate { get; set; }
@@ -20,4 +20,4 @@ public string TradeDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

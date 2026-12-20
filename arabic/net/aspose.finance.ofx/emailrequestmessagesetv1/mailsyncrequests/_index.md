@@ -1,14 +1,14 @@
 ---
-title: MailSyncRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة MailSyncRequestaspose.finance.ofx.email/mailsyncrequest.
+title: "MailSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة MailSyncRequestaspose.finance.ofx.email/mailsyncrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/emailrequestmessagesetv1/mailsyncrequests/
 ---
 ## EmailRequestMessageSetV1.MailSyncRequests property
 
-يحصل أو يضبط مجموعة [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest).
+الحصول أو تعيين مجموعة [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest).
 
 ```csharp
 public List<MailSyncRequest> MailSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<MailSyncRequest> MailSyncRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

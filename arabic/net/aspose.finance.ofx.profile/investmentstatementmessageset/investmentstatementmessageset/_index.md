@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة InvestmentStatementMessageSetaspose.finance.ofx.profile/investmentstatementmessageset.
+title: "InvestmentStatementMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من الفئة InvestmentStatementMessageSetaspose.finance.ofx.profile/investmentstatementmessageset."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessageset/
 ---
 ## InvestmentStatementMessageSet constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`InvestmentStatementMessageSet`](../../investmentstatementmessageset).
+يقوم بإنشاء نسخة جديدة من [`InvestmentStatementMessageSet`](../../investmentstatementmessageset) فئة.
 
 ```csharp
 public InvestmentStatementMessageSet()
@@ -20,4 +20,4 @@ public InvestmentStatementMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

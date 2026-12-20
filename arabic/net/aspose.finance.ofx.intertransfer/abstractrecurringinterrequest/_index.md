@@ -1,14 +1,14 @@
 ---
 title: "AbstractRecurringInterRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات interbank المتكررة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل المتكرر بين البنوك."
 type: docs
 weight: 2380
 url: /ar/net/aspose.finance.ofx.intertransfer/abstractrecurringinterrequest/
 ---
 ## AbstractRecurringInterRequest class
 
-فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات interbank المتكررة.
+فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل المتكرر بين البنوك.
 
 ```csharp
 public abstract class AbstractRecurringInterRequest
@@ -19,4 +19,4 @@ public abstract class AbstractRecurringInterRequest
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

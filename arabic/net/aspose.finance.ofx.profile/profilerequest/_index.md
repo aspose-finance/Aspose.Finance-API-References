@@ -1,14 +1,14 @@
 ---
 title: "ProfileRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تشير طلب الملف الشخصي إلى مكونات الملف التي يرغب العميل في الحصول عليها. كما تشير إلى ما هي قدرة توجيه العميل. يجب أن تكون الملفات التي تُرجعها المؤسسة المالية متوافقة مع نمط التوجيه المطلوب وإلا سيعيد الخادم خطأ."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "طلب الملف الشخصي يشير إلى مكونات الملف التي يرغب العميل فيها. كما يشير إلى ما هي قدرة توجيه العميل. يجب أن تكون الملفات التي يعيدها FI متوافقة مع نمط التوجيه المطلوب أو سيعيد الخادم خطأ."
 type: docs
 weight: 4720
 url: /ar/net/aspose.finance.ofx.profile/profilerequest/
 ---
 ## ProfileRequest class
 
-طلب الملف التعريفي يوضح أي مكونات الملف يرغب العميل فيها. كما يوضح ما هي قدرة التوجيه للعميل. يجب أن تكون الملفات التي يعيدها المؤسسة المالية متوافقة مع نمط التوجيه المطلوب، وإلا يرجع الخادم خطأ.
+يشير طلب الملف التعريفي إلى مكونات الملف التي يرغب العميل في الحصول عليها. كما يشير إلى ما هي قدرة توجيه العميل. يجب أن تكون الملفات التي تُرجعها المؤسسة المالية متوافقة مع نمط التوجيه المطلوب، وإلا سيعيد الخادم خطأ.
 
 ```csharp
 public class ProfileRequest
@@ -18,18 +18,18 @@ public class ProfileRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileRequest](profilerequest)() | يُنشئ مثيلًا جديدًا من الفئة [`ProfileRequest`](../profilerequest). |
+| [ProfileRequest](profilerequest)() | يُنشئ مثلاً جديداً من الفئة [`ProfileRequest`](../profilerequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting) { get; set; } | يحصل أو يعيّن ما يحدد قدرات توجيه العميل. |
-| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate) { get; set; } | يحصل أو يعيّن تاريخ ووقت آخر استلام للعميل لتحديث الملف الشخصي. |
+| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting) { get; set; } | يحصل أو يعيّن قدرات توجيه العميل المحددة. |
+| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate) { get; set; } | يحصل أو يعيّن التاريخ والوقت الذي استلم فيه العميل آخر تحديث للملف الشخصي. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

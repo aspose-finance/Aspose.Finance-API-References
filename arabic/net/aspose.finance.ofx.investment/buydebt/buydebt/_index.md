@@ -1,14 +1,14 @@
 ---
-title: BuyDebt
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من BuyDebtaspose.finance.ofx.investment/buydebt class.
+title: "BuyDebt"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من BuyDebtaspose.finance.ofx.investment/buydebt فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/buydebt/buydebt/
 ---
 ## BuyDebt constructor
 
-إنشاء مثيل جديد من [`BuyDebt`](../../buydebt) class.
+إنشاء نسخة جديدة من [`BuyDebt`](../../buydebt) فئة.
 
 ```csharp
 public BuyDebt()
@@ -20,4 +20,4 @@ public BuyDebt()
 * namespace [Aspose.Finance.Ofx.Investment](../../buydebt)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ModifyPending
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن علامة التعديل المعلقة.
+title: "ModifyPending"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط علامة التعديل المعلقة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/recurringintramodresponse/modifypending/
 ---
 ## RecurringIntraModResponse.ModifyPending property
 
-يحصل أو يعيّن علامة التعديل المعلقة.
+يحصل أو يضبط علامة التعديل المعلقة.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -20,4 +20,4 @@ public bool ModifyPending { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Portion
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثالا جديدًا من فئة Portionaspose.finance.ofx.securitieslist/portion.
+title: "Portion"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا للفئة Portionaspose.finance.ofx.securitieslist/portion."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.securitieslist/portion/portion/
 ---
 ## Portion constructor
 
-يُنشئ مثالا جديدًا من الفئة [`Portion`](../../portion).
+يُنشئ مثيلًا جديدًا للفئة [`Portion`](../../portion).
 
 ```csharp
 public Portion()
@@ -20,4 +20,4 @@ public Portion()
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../portion)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

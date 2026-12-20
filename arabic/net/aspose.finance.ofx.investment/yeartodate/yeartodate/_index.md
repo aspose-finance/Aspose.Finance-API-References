@@ -1,14 +1,14 @@
 ---
-title: YearToDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من YearToDateaspose.finance.ofx.investment/yeartodate class.
+title: "YearToDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديداً من YearToDateaspose.finance.ofx.investment/yeartodate فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 ---
 ## YearToDate constructor
 
-ينشئ مثيلاً جديداً من [`YearToDate`](../../yeartodate) class.
+يُنشئ مثلاً جديداً من [`YearToDate`](../../yeartodate) فئة.
 
 ```csharp
 public YearToDate()
@@ -20,4 +20,4 @@ public YearToDate()
 * namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "ServiceAdd"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة إضافة الخدمة."
 type: docs
 weight: 5670
@@ -18,13 +18,13 @@ public class ServiceAdd : AbstractServiceAction
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServiceAdd](serviceadd)() | ينشئ مثيلًا جديدًا من الفئة [`ServiceAdd`](../serviceadd) class. |
+| [ServiceAdd](serviceadd)() | يُنشئ مثلاً جديدًا من [`ServiceAdd`](../serviceadd) الفئة. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto) { get; set; } | يحصل أو يعيّن الوجهة لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto) { get; set; } | الحصول أو تعيين النوع لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class ServiceAdd : AbstractServiceAction
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

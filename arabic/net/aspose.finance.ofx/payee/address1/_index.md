@@ -1,14 +1,14 @@
 ---
 title: "Address1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين سطر العنوان 1 للمدفوع له."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط سطر عنوان المستفيد 1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/payee/address1/
 ---
 ## Payee.Address1 property
 
-الحصول أو تعيين سطر العنوان 1 للمستفيد.
+يحصل أو يعيّن سطر عنوان المستفيد 1.
 
 ```csharp
 public string Address1 { get; set; }
@@ -20,4 +20,4 @@ public string Address1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../payee)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

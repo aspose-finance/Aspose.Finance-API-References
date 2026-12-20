@@ -1,14 +1,14 @@
 ---
-title: TransactionAuthorizationNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين رقم تفويض المعاملة.
+title: "TransactionAuthorizationNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رقم تفويض المعاملة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/
 ---
 ## AbstractTransactionRequest.TransactionAuthorizationNumber property
 
-الحصول أو تعيين رقم تفويض المعاملة.
+يحصل أو يضبط رقم تفويض المعاملة.
 
 ```csharp
 public string TransactionAuthorizationNumber { get; set; }
@@ -20,4 +20,4 @@ public string TransactionAuthorizationNumber { get; set; }
 * namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

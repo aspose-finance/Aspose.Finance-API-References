@@ -1,14 +1,14 @@
 ---
 title: "FindBillerRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب العثور على مُصدر الفاتورة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب العثور على المُصدر."
 type: docs
 weight: 1860
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerrequest/
 ---
 ## FindBillerRequest class
 
-فئة طلب العثور على مُصدر الفاتورة.
+فئة طلب العثور على المُصدر.
 
 ```csharp
 public class FindBillerRequest
@@ -18,29 +18,29 @@ public class FindBillerRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [FindBillerRequest](findbillerrequest)() | ينشئ مثيلاً جديداً من الفئة [`FindBillerRequest`](../findbillerrequest). |
+| [FindBillerRequest](findbillerrequest)() | ينشئ مثيلًا جديدًا من الفئة [`FindBillerRequest`](../findbillerrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | يحصل أو يعيّن السطر الأول لعنوان الفاتور. |
-| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | يحصل أو يعيّن السطر الثاني لعنوان الفاتور. |
-| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | يحصل أو يعيّن السطر الثالث لعنوان الفاتور. |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | يحصل أو يعيّن معرّف هذا الفاتور في هذا ناشر الفاتورة. |
-| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | يحصل أو يعيّن مدينة الفاتور. |
-| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | يحصل أو يعيّن الرمز البريدي للعميل، للسماح للخادم بتصفية الجهات المصدرة التي لا تعمل في منطقة العميل. |
-| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | يحصل أو يعيّن رمز دولة الجهة المصدرة. معيار ISO/DIS-3166 لرموز الدول المكوّنة من ثلاثة أحرف. |
-| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | صحيح إذا كان العميل يريد إرجاع الصور (الشعارات). |
-| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | يحصل أو يعيّن اسم الجهة المصدرة. |
-| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | يحصل أو يعيّن الرمز البريدي للفاتورة. |
-| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | يحصل أو يعيّن رمز الصناعة القياسي للجهة المصدرة. |
-| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | يحصل أو يعيّن ولاية الجهة المصدرة. |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | يحصل أو يعيّن تاريخ ووقت آخر تعديل لأي مدخل للجهة المصدرة كما أبلغ الخادم في الاستعلام السابق. |
+| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | الحصول أو تعيين سطر عنوان الفاتورة 1. |
+| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | الحصول أو تعيين سطر عنوان الفاتورة 2. |
+| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | الحصول أو تعيين سطر عنوان الفاتورة 3. |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | الحصول أو تعيين معرف هذا biller في هذا bill publisher. |
+| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | الحصول أو تعيين مدينة المُصدر. |
+| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | يحصل أو يعيّن الرمز البريدي للعميل، للسماح للخادم بتصفية الفواتير التي لا تمارس الأعمال في منطقة العميل. |
+| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | يحصل أو يعيّن رمز بلد الفاتور. معيار ISO/DIS-3166 لرموز البلدان المكوّنة من 3 أحرف. |
+| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | صحيح إذا كان العميل يرغب في إرجاع الصور (الشعارات). |
+| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | يحصل أو يعيّن اسم الفاتور. |
+| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | يحصل أو يعيّن الرمز البريدي للفاتور. |
+| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | يحصل أو يعيّن رمز الصناعة القياسي للفاتور. |
+| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | يحصل أو يعيّن ولاية الفاتور. |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | يحصل أو يعيّن تاريخ ووقت آخر تغيير لأي مدخل فاتور كما أبلغ الخادم في الاستعلام السابق. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "ChallengeRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب التحدي. طلب التحدي هو الخطوة الأولى في أمان التطبيق من المستوى Type 1. أساسًا يطلب بعض البيانات العشوائية من الخادم. استجابة التحدي توفر تلك البيانات العشوائية التي يولدها الخادم وتُعد الخطوة الثانية في أمان Type 1."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب التحدي. طلب التحدي هو الخطوة الأولى في أمان المستوى التطبيقي من النوع 1. أساسًا يطلب بعض البيانات العشوائية من الخادم. استجابة التحدي توفر تلك البيانات العشوائية التي يولدها الخادم وتعد الخطوة الثانية في أمان النوع 1."
 type: docs
 weight: 5290
 url: /ar/net/aspose.finance.ofx.signon/challengerequest/
 ---
 ## ChallengeRequest class
 
-فئة طلب التحدي. طلب التحدي هو الخطوة الأولى في أمان المستوى التطبيقي من النوع 1. في الأساس، يطلب بعض البيانات العشوائية من الخادم. استجابة التحدي توفر تلك البيانات العشوائية التي يولدها الخادم وتعد الخطوة الثانية في أمان النوع 1.
+فئة طلب التحدي. طلب التحدي هو الخطوة الأولى في أمان المستوى التطبيقي من النوع 1. في الأساس، يطلب بعض البيانات العشوائية من الخادم. استجابة التحدي توفر تلك البيانات العشوائية التي يولدها الخادم وتُعد الخطوة الثانية في أمان النوع 1.
 
 ```csharp
 public class ChallengeRequest
@@ -18,7 +18,7 @@ public class ChallengeRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [ChallengeRequest](challengerequest)() | ينشئ مثيلًا جديدًا من الفئة [`ChallengeRequest`](../challengerequest). |
+| [ChallengeRequest](challengerequest)() | يُنشئ مثيلاً جديدًا من فئة [`ChallengeRequest`](../challengerequest). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class ChallengeRequest
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

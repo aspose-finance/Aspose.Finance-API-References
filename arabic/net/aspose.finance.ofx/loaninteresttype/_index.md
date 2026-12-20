@@ -1,6 +1,6 @@
 ---
 title: "LoanInterestType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الفائدة المدفوعة على القرض."
 type: docs
 weight: 4080
@@ -18,20 +18,20 @@ public class LoanInterestType
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanInterestType](loaninteresttype)() | يُنشئ مثيلًا جديدًا من الفئة [`LoanInterestType`](../loaninteresttype) class. |
+| [LoanInterestType](loaninteresttype)() | إنشاء نسخة جديدة من الفئة [`LoanInterestType`](../loaninteresttype). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof) { get; set; } | يحصل أو يعيّن التاريخ والوقت لمعلومات الفائدة. |
-| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate) { get; set; } | يحصل أو يعيّن إجمالي الفائدة المدفوعة للقرض حتى الآن |
-| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject) { get; set; } | يحصل أو يعيّن إجمالي الفائدة المتوقعة التي ستدفع على هذا القرض |
-| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate) { get; set; } | يحصل أو يعيّن إجمالي الفائدة المدفوعة منذ بداية السنة. |
+| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof) { get; set; } | الحصول أو تعيين التاريخ والوقت لمعلومات الفائدة. |
+| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate) { get; set; } | الحصول أو تعيين إجمالي الفائدة المدفوعة للقرض حتى الآن |
+| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject) { get; set; } | الحصول أو تعيين إجمالي الفائدة المتوقعة التي ستُدفع على هذا القرض |
+| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate) { get; set; } | الحصول أو تعيين إجمالي الفائدة المدفوعة منذ بداية السنة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

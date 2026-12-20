@@ -1,14 +1,14 @@
 ---
-title: StateTaxWithheldAggregate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate class.
+title: "StateTaxWithheldAggregate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statetaxwithheldaggregate/
 ---
 ## StateTaxWithheldAggregate constructor
 
-تهيئة نسخة جديدة من [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) class.
+ينشئ مثيلاً جديداً من الفئة [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate).
 
 ```csharp
 public StateTaxWithheldAggregate()
@@ -20,4 +20,4 @@ public StateTaxWithheldAggregate()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

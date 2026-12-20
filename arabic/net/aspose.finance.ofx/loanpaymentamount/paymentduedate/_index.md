@@ -1,14 +1,14 @@
 ---
-title: PaymentDueDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين تاريخ استحقاق الدفعة التالية
+title: "PaymentDueDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ استحقاق الدفعة التالية"
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx/loanpaymentamount/paymentduedate/
 ---
 ## LoanPaymentAmount.PaymentDueDate property
 
-الحصول أو تعيين تاريخ استحقاق الدفعة التالية
+يحصل أو يضبط تاريخ استحقاق الدفعة التالية
 
 ```csharp
 public string PaymentDueDate { get; set; }
@@ -20,4 +20,4 @@ public string PaymentDueDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

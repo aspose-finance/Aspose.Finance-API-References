@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين EscrowAmountaspose.finance.ofx/loanpaymentamount/escrowamount للرهون العقارية.
+title: "EscrowAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن EscrowAmount aspose.finance.ofx/loanpaymentamount/escrowamount للقروض العقارية."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/loanpaymentamount/escrowamount/
 ---
 ## LoanPaymentAmount.EscrowAmount property
 
-الحصول أو تعيين `EscrowAmount` للرهون العقارية.
+يحصل أو يعيّن `EscrowAmount` للقروض العقارية.
 
 ```csharp
 public EscrowAmount EscrowAmount { get; set; }
@@ -21,4 +21,4 @@ public EscrowAmount EscrowAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

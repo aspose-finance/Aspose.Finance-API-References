@@ -1,14 +1,14 @@
 ---
-title: AllocatedTips
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين البقشيش المخصص.
+title: "AllocatedTips"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الإكراميات المخصصة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2_v200/allocatedtips/
 ---
 ## TaxW2_V200.AllocatedTips property
 
-الحصول أو تعيين البقشيش المخصص.
+يحصل أو يعيّن الإكراميات المخصصة.
 
 ```csharp
 public string AllocatedTips { get; set; }
@@ -20,4 +20,4 @@ public string AllocatedTips { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: الدخل
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة Incomeaspose.finance.ofx.investment/income.
+title: "الدخل"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديداً من Incomeaspose.finance.ofx.investment/income فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/income/income/
 ---
 ## Income constructor
 
-تهيئة نسخة جديدة من الفئة [`Income`](../../income).
+يُنشئ مثلاً جديداً من [`Income`](../../income) فئة.
 
 ```csharp
 public Income()
@@ -20,4 +20,4 @@ public Income()
 * namespace [Aspose.Finance.Ofx.Investment](../../income)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

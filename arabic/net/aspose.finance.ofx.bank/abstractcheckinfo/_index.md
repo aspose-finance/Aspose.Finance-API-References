@@ -1,6 +1,6 @@
 ---
 title: "AbstractCheckInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة أساسية مجردة لجميع الفئات المتعلقة بمعلومات الشيك."
 type: docs
 weight: 250
@@ -19,4 +19,4 @@ public abstract class AbstractCheckInfo
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

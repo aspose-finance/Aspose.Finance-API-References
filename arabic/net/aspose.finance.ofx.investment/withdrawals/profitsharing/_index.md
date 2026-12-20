@@ -1,14 +1,14 @@
 ---
-title: ProfitSharing
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the profit sharing withdrawals.
+title: "ProfitSharing"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط سحب مشاركة الأرباح."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/withdrawals/profitsharing/
 ---
 ## Withdrawals.ProfitSharing property
 
-Gets or sets the profit sharing withdrawals.
+يحصل أو يضبط سحب مشاركة الأرباح.
 
 ```csharp
 public string ProfitSharing { get; set; }
@@ -20,4 +20,4 @@ public string ProfitSharing { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PaymentInquiryTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse.
+title: "PaymentInquiryTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/
 ---
 ## BillPayResponseMessageSetV1.PaymentInquiryTransactionResponses property
 
-يحصل أو يعيّن مجموعة [`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse).
+يحصل أو يضبط مجموعة من [`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse).
 
 ```csharp
 public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponse
 * namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

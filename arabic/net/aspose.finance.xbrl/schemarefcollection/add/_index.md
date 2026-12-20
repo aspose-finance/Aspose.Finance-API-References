@@ -1,6 +1,6 @@
 ---
 title: "Add"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "أضف SchemaRefaspose.finance.xbrl/schemaref إلى المجموعة."
 type: docs
 weight: 30
@@ -16,9 +16,9 @@ public int Add(string href, string namespacePrefix, string namspaceUri)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| href | String | معرف URI للمرجع المخطط. |
-| namespacePrefix | String | بادئة مساحة اسم المرجع المخطط |
-| namspaceUri | String | مساحة اسم مرجع المخطط URI. |
+| المسار | String | URI للمرجع المخطط href. |
+| namespacePrefix | String | بادئة مساحة الاسم للمرجع المخطط |
+| namspaceUri | String | URI مساحة الاسم للمرجع المخطط. |
 
 ### قيمة الإرجاع
 
@@ -42,8 +42,8 @@ public int Add(string href, string namespacePrefix)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| href | String | معرف URI للمرجع المخطط. |
-| namespacePrefix | String | بادئة مساحة اسم المرجع المخطط |
+| المسار | String | URI للمرجع المخطط href. |
+| namespacePrefix | String | بادئة مساحة الاسم للمرجع المخطط |
 
 ### قيمة الإرجاع
 
@@ -55,4 +55,4 @@ public int Add(string href, string namespacePrefix)
 * namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

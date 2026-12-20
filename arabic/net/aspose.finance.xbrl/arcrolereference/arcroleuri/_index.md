@@ -1,14 +1,14 @@
 ---
-title: ArcroleUri
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على URI للـ arcrole.
+title: "ArcroleUri"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على URI دور القوس."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
 ---
 ## ArcroleReference.ArcroleUri property
 
-يحصل على URI للـ arcrole.
+يحصل على URI دور القوس.
 
 ```csharp
 public Uri ArcroleUri { get; }
@@ -20,4 +20,4 @@ public Uri ArcroleUri { get; }
 * namespace [Aspose.Finance.Xbrl](../../arcrolereference)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

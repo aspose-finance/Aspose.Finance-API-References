@@ -1,14 +1,14 @@
 ---
-title: InsuranceReimbursement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the insurance reimbursement/refund.
+title: "تعويض التأمين"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تعويض/استرداد التأمين."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement/
 ---
 ## Tax1098T_V100.InsuranceReimbursement property
 
-Gets or sets the insurance reimbursement/refund.
+يحصل أو يعيّن تعويض/استرداد التأمين.
 
 ```csharp
 public string InsuranceReimbursement { get; set; }
@@ -20,4 +20,4 @@ public string InsuranceReimbursement { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة CreditCardAccountaspose.finance.ofx/creditcardaccount.
+title: "CreditCardAccount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من CreditCardAccountaspose.finance.ofx/creditcardaccount class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/creditcardaccount/creditcardaccount/
 ---
 ## CreditCardAccount constructor
 
-ينشئ مثيلاً جديداً من الفئة [`CreditCardAccount`](../../creditcardaccount).
+ينشئ مثيلًا جديدًا من [`CreditCardAccount`](../../creditcardaccount) class.
 
 ```csharp
 public CreditCardAccount()
@@ -20,4 +20,4 @@ public CreditCardAccount()
 * namespace [Aspose.Finance.Ofx](../../creditcardaccount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

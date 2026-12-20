@@ -1,14 +1,14 @@
 ---
-title: CodeAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مبلغ الدولار لإدخال الصندوق 12.
+title: "CodeAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مبلغ الدولار للمدخل في الصندوق 12."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.taxw2/codes/codeamount/
 ---
 ## Codes.CodeAmount property
 
-يحصل أو يعيّن مبلغ الدولار لإدخال الصندوق 12.
+يحصل أو يضبط مبلغ الدولار للمدخل في الصندوق 12.
 
 ```csharp
 public string CodeAmount { get; set; }
@@ -20,4 +20,4 @@ public string CodeAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

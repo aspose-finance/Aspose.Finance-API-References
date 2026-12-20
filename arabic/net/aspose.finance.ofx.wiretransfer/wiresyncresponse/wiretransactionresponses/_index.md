@@ -1,7 +1,7 @@
 ---
-title: WireTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse.
+title: "استجابات معاملة التحويل"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiresyncresponse/wiretransactionresponses/
@@ -21,4 +21,4 @@ public List<WireTransactionResponse> WireTransactionResponses { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

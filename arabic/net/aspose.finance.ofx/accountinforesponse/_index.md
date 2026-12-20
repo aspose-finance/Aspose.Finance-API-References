@@ -1,6 +1,6 @@
 ---
 title: "AccountInfoResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة معلومات الحساب."
 type: docs
 weight: 200
@@ -18,18 +18,18 @@ public class AccountInfoResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountInfoResponse](accountinforesponse)() | ينشئ مثلاً جديداً من الفئة [`AccountInfoResponse`](../accountinforesponse). |
+| [AccountInfoResponse](accountinforesponse)() | يُنشئ مثيلًا جديدًا من الفئة [`AccountInfoResponse`](../accountinforesponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | الحصول أو تعيين مجموعة [`AccountInfo`](../accountinfo). |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | يحصل أو يعيّن تاريخ ووقت آخر تحديث لمعلومات الحساب على الخادم. |
+| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | يحصل أو يعيّن مجموعة [`AccountInfo`](../accountinfo). |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | يحصل أو يضبط تاريخ ووقت آخر تحديث لمعلومات الحساب على الخادم. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

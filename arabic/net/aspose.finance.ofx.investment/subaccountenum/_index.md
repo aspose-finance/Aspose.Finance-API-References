@@ -1,6 +1,6 @@
 ---
 title: "SubAccountEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الحساب الفرعي."
 type: docs
 weight: 3570
@@ -18,8 +18,8 @@ public enum SubAccountEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| CASH | `0` | نقد |
-| MARGIN | `1` | هامش |
+| CASH | `0` | Cash |
+| MARGIN | `1` | Margin |
 | SHORT | `2` | Short |
 | OTHER | `3` | أخرى |
 
@@ -28,4 +28,4 @@ public enum SubAccountEnum
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

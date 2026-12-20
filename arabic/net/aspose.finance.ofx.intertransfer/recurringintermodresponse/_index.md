@@ -1,6 +1,6 @@
 ---
 title: "RecurringInterModResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة تعديل التحويل المتكرر بين البنوك."
 type: docs
 weight: 2530
@@ -18,15 +18,15 @@ public class RecurringInterModResponse : AbstractRecurringInterResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [RecurringInterModResponse](recurringintermodresponse)() | يُنشئ مثلاً جديدًا من الفئة [`RecurringInterModResponse`](../recurringintermodresponse) class. |
+| [RecurringInterModResponse](recurringintermodresponse)() | إنشاء نسخة جديدة من الفئة [`RecurringInterModResponse`](../recurringintermodresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [InterResponse](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse) { get; set; } | يحصل أو يعيّن الـ[`InterResponse`](./interresponse). |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending) { get; set; } | يحصل أو يعيّن علامة تعديل الانتظار. نعم إذا طلب العميل من الخادم تعديل التحويلات المعلقة والمستقبلية. لا إذا لم يطلب العميل من الخادم تعديل التحويلات المعلقة والمستقبلية. |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/recurringinstructions) { get; set; } | يحصل أو يضبط الـ[`RecurringInstructions`](./recurringinstructions). |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending) { get; set; } | الحصول على أو تعيين علم تعديل القيد المعلق. نعم إذا طلب العميل أن يقوم الخادم بتعديل القيد المعلق والتحويلات المستقبلية. لا إذا لم يطلب العميل أن يقوم الخادم بتعديل القيد المعلق والتحويلات المستقبلية. |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodresponse/recurringinstructions) { get; set; } | يحصل أو يعيّن الـ[`RecurringInstructions`](./recurringinstructions). |
 | [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من الخادم لهذا النموذج. |
 
 ### انظر أيضًا
@@ -35,4 +35,4 @@ public class RecurringInterModResponse : AbstractRecurringInterResponse
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

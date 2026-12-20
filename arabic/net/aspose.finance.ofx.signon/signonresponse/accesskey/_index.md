@@ -1,14 +1,14 @@
 ---
-title: AccessKey
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مفتاح الوصول الذي يجب على العميل إرساله في طلب الدخول التالي.
+title: "AccessKey"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مفتاح الوصول الذي يجب على العميل إرساله في طلب تسجيل الدخول التالي"
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/signonresponse/accesskey/
 ---
 ## SignonResponse.AccessKey property
 
-يحصل أو يعيّن مفتاح الوصول الذي يجب على العميل إرساله في طلب الدخول التالي.
+يحصل أو يعيّن مفتاح الوصول الذي يجب على العميل إرساله في طلب تسجيل الدخول التالي
 
 ```csharp
 public string AccessKey { get; set; }
@@ -20,4 +20,4 @@ public string AccessKey { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

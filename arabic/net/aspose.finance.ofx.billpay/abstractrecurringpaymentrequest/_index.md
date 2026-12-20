@@ -1,14 +1,14 @@
 ---
 title: "AbstractRecurringPaymentRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر."
 type: docs
 weight: 870
 url: /ar/net/aspose.finance.ofx.billpay/abstractrecurringpaymentrequest/
 ---
 ## AbstractRecurringPaymentRequest class
 
-الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر.
+فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر.
 
 ```csharp
 public abstract class AbstractRecurringPaymentRequest
@@ -19,4 +19,4 @@ public abstract class AbstractRecurringPaymentRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

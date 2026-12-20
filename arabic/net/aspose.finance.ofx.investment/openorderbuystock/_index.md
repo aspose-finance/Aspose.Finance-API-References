@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderBuyStock"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب شراء السهم المفتوح."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أمر شراء السهم المفتوح."
 type: docs
 weight: 3270
 url: /ar/net/aspose.finance.ofx.investment/openorderbuystock/
 ---
 ## OpenOrderBuyStock class
 
-فئة طلب شراء السهم المفتوح.
+فئة أمر شراء السهم المفتوح.
 
 ```csharp
 public class OpenOrderBuyStock : AbstractOpenOrder
@@ -18,14 +18,14 @@ public class OpenOrderBuyStock : AbstractOpenOrder
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrderBuyStock](openorderbuystock)() | يُنشئ مثيلاً جديدًا من فئة [`OpenOrderBuyStock`](../openorderbuystock). |
+| [OpenOrderBuyStock](openorderbuystock)() | يُنشئ مثيلاً جديدًا لفئة [`OpenOrderBuyStock`](../openorderbuystock). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | يسترجع أو يعيّن نوع الشراء. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ [`GeneralOpenOrder`](../generalopenorder). |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | يحصل أو يعيّن نوع الشراء. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ[`GeneralOpenOrder`](../generalopenorder). |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class OpenOrderBuyStock : AbstractOpenOrder
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

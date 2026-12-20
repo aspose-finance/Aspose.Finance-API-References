@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse.
+title: "AmortizationTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses/
 ---
 ## LoanResponseMessageSetV1.AmortizationTransactionResponses property
 
-يحصل أو يعيّن مجموعة من [`AmortizationTransactionResponse`](../../../aspose.finance.ofx.loan/amortizationtransactionresponse).
+يحصل أو يضبط مجموعة من [`AmortizationTransactionResponse`](../../../aspose.finance.ofx.loan/amortizationtransactionresponse).
 
 ```csharp
 public List<AmortizationTransactionResponse> AmortizationTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<AmortizationTransactionResponse> AmortizationTransactionResponses { 
 * namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

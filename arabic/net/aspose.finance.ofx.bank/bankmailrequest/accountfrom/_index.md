@@ -1,14 +1,14 @@
 ---
-title: AccountFrom
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط المصدر من BankAccountaspose.finance.ofx/bankaccount أو CreditCardAccountaspose.finance.ofx/creditcardaccount.
+title: "AccountFrom"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط قيمة from لـ BankAccountaspose.finance.ofx/bankaccount أو CreditCardAccountaspose.finance.ofx/creditcardaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/bankmailrequest/accountfrom/
 ---
 ## BankMailRequest.AccountFrom property
 
-يحصل أو يضبط المصدر من [`BankAccount`](../../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
+يحصل أو يضبط قيمة from لـ [`BankAccount`](../../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
@@ -21,4 +21,4 @@ public AbstractAccount AccountFrom { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

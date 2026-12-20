@@ -1,14 +1,14 @@
 ---
-title: الرصيد
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثلاً جديداً من الفئة Balanceaspose.finance.ofx/balance class.
+title: "الرصيد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديداً من الفئة Balanceaspose.finance.ofx/balance."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/balance/balance/
 ---
 ## Balance constructor
 
-ينشئ مثلاً جديداً من [`Balance`](../../balance) class.
+يُنشئ مثيلاً جديداً من الفئة [`Balance`](../../balance).
 
 ```csharp
 public Balance()
@@ -20,4 +20,4 @@ public Balance()
 * namespace [Aspose.Finance.Ofx](../../balance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

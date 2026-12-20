@@ -1,7 +1,7 @@
 ---
-title: TableName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن اسم جدول تفاصيل الفاتورة.
+title: "TableName"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن اسم جدول تفاصيل الفاتورة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdelivery/billdetailtable/tablename/
@@ -20,4 +20,4 @@ public string TableName { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

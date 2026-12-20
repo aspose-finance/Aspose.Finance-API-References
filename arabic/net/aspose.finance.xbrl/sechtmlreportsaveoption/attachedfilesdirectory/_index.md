@@ -1,14 +1,14 @@
 ---
-title: AttachedFilesDirectory
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الدليل الذي سيتم حفظ الملفات المرفقة فيه. يُستخدم فقط لحفظ إلى تدفق html.
+title: "AttachedFilesDirectory"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الدليل الذي سيتم حفظ الملفات المرفقة فيه. فقط لحفظ إلى تدفق HTML."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/sechtmlreportsaveoption/attachedfilesdirectory/
 ---
 ## SecHtmlReportSaveOption.AttachedFilesDirectory property
 
-الدليل الذي سيتم حفظ الملفات المرفقة فيه. يُستخدم فقط لحفظ إلى تدفق html.
+الدليل الذي سيتم حفظ الملفات المرفقة فيه. فقط لحفظ إلى تدفق HTML.
 
 ```csharp
 public string AttachedFilesDirectory { get; set; }
@@ -20,4 +20,4 @@ public string AttachedFilesDirectory { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

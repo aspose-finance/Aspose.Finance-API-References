@@ -1,6 +1,6 @@
 ---
 title: "OfxExtensionType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة امتداد OFX."
 type: docs
 weight: 4220
@@ -24,11 +24,11 @@ public class OfxExtensionType
 
 | الاسم | الوصف |
 | --- | --- |
-| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements) { get; set; } | يحصل أو يضبط مجموعة [`OfxElementType`](../ofxelementtype). |
+| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements) { get; set; } | يحصل أو يضبط مجموعة من [`OfxElementType`](../ofxelementtype). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

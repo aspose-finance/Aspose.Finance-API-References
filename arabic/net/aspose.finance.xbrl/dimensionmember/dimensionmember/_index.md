@@ -1,14 +1,14 @@
 ---
-title: DimensionMember
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة المكتوبة DimensionMemberaspose.finance.xbrl/dimensionmember.
+title: "عضو البُعد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة المكتوبة DimensionMemberaspose.finance.xbrl/dimensionmember."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/dimensionmember/dimensionmember/
 ---
 ## DimensionMember(Concept, Element) {#constructor_1}
 
-ينشئ مثيلاً جديداً من الفئة المكتوبة [`DimensionMember`](../../dimensionmember).
+يُنشئ مثيلاً جديدًا من الفئة المكتوبة [`DimensionMember`](../../dimensionmember).
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Element typeMember)
@@ -17,7 +17,7 @@ public DimensionMember(Concept dimensionConcept, Element typeMember)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | dimensionConcept | Concept | مفهوم البُعد. |
-| typeMember | عنصر | عنصر العضو المكتوب. |
+| typeMember | عنصر | العنصر المكتوب للعضو. |
 
 ### انظر أيضًا
 
@@ -31,7 +31,7 @@ public DimensionMember(Concept dimensionConcept, Element typeMember)
 
 ## DimensionMember(Concept, Concept) {#constructor}
 
-ينشئ مثيلاً جديداً من الفئة الصريحة [`DimensionMember`](../../dimensionmember).
+يُنشئ مثيلاً جديدًا من الفئة الصريحة [`DimensionMember`](../../dimensionmember).
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
@@ -49,4 +49,4 @@ public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
 * namespace [Aspose.Finance.Xbrl](../../dimensionmember)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

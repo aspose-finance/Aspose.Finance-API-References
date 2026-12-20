@@ -1,7 +1,7 @@
 ---
-title: EndCheckNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط رقم الشيك النهائي لإلغاء الحذف إذا كان هناك شيك واحد فقط سيتم إيقافه
+title: "EndCheckNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين رقم الشيك النهائي للإلغاء احذف إذا كان هناك شيك واحد فقط يجب إيقافه"
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/checkrange/endchecknumber/
@@ -20,4 +20,4 @@ public string EndCheckNumber { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../checkrange)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

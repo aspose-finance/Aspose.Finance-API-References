@@ -1,14 +1,14 @@
 ---
-title: TransactionAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مبلغ الشيك.
+title: "TransactionAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مقدار الشيك."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.bank/checkmailresponse/transactionamount/
 ---
 ## CheckMailResponse.TransactionAmount property
 
-يحصل أو يعيّن مبلغ الشيك.
+يحصل أو يعيّن مقدار الشيك.
 
 ```csharp
 public string TransactionAmount { get; set; }
@@ -20,4 +20,4 @@ public string TransactionAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

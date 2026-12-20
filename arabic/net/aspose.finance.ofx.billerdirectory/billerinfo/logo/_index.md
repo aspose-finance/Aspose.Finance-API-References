@@ -1,7 +1,7 @@
 ---
 title: "الشعار"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن عنوان URL لشعار المستفيد."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين عنوان URL لشعار المُصدر."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.ofx.billerdirectory/billerinfo/logo/
@@ -20,4 +20,4 @@ public string Logo { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

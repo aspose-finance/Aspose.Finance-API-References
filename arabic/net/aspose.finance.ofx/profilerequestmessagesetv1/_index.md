@@ -1,6 +1,6 @@
 ---
 title: "ProfileRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب الملف الشخصي الإصدار 1."
 type: docs
 weight: 4960
@@ -24,7 +24,7 @@ public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileTransactionRequests](../../aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests) { get; set; } | يحصل أو يضبط مجموعة [`ProfileTransactionRequest`](../../aspose.finance.ofx.profile/profiletransactionrequest). |
+| [ProfileTransactionRequests](../../aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests) { get; set; } | يحصل أو يضبط مجموعة من [`ProfileTransactionRequest`](../../aspose.finance.ofx.profile/profiletransactionrequest). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

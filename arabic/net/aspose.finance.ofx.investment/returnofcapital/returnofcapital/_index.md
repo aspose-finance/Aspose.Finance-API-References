@@ -1,14 +1,14 @@
 ---
-title: ReturnOfCapital
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital class.
+title: "ReturnOfCapital"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/returnofcapital/returnofcapital/
 ---
 ## ReturnOfCapital constructor
 
-إنشاء مثيل جديد من [`ReturnOfCapital`](../../returnofcapital) class.
+إنشاء نسخة جديدة من [`ReturnOfCapital`](../../returnofcapital) فئة.
 
 ```csharp
 public ReturnOfCapital()
@@ -20,4 +20,4 @@ public ReturnOfCapital()
 * namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

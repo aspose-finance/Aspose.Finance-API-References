@@ -1,14 +1,14 @@
 ---
-title: GetEnumerator
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يعيد عدادًا يتنقل عبر القائمة.
+title: "GetEnumerator"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يرجع عدادًا يتكرر عبر القائمة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl.dom/elementlist/getenumerator/
 ---
 ## ElementList.GetEnumerator method
 
-يعيد عدادًا يتنقل عبر القائمة.
+يرجع عدادًا يتكرر عبر القائمة.
 
 ```csharp
 public IEnumerator<Element> GetEnumerator()
@@ -25,4 +25,4 @@ public IEnumerator<Element> GetEnumerator()
 * namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

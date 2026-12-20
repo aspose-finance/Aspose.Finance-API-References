@@ -1,6 +1,6 @@
 ---
 title: "BankMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل للبنوك."
 type: docs
 weight: 4390
@@ -18,13 +18,13 @@ public class BankMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankMessageSet](bankmessageset)() | يُنشئ مثيلاً جديدًا لـ [`BankMessageSet`](../bankmessageset) فئة. |
+| [BankMessageSet](bankmessageset)() | ينشئ مثيلاً جديداً من الفئة [`BankMessageSet`](../bankmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | يحصل أو يضبط الـ [`BankMessageSetV1`](./bankmessagesetv1). |
+| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`BankMessageSetV1`](./bankmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class BankMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "حفظ"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "إنشاء وحفظ ملف OFX إلى القرص."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ ويحفظ ملف OFX على القرص."
 type: docs
 weight: 190
 url: /ar/net/aspose.finance.ofx/ofxresponsedocument/save/
 ---
 ## Save(string, OfxVersionEnum) {#save}
 
-إنشاء وحفظ ملف OFX إلى القرص.
+ينشئ ويحفظ ملف OFX على القرص.
 
 ```csharp
 public void Save(string fileName, OfxVersionEnum ofxVersion)
@@ -30,7 +30,7 @@ public void Save(string fileName, OfxVersionEnum ofxVersion)
 
 ## Save(string, SaveOptions) {#save_1}
 
-إنشاء وحفظ ملف OFX إلى القرص.
+ينشئ ويحفظ ملف OFX على القرص.
 
 ```csharp
 public void Save(string fileName, SaveOptions saveOptions)
@@ -48,4 +48,4 @@ public void Save(string fileName, SaveOptions saveOptions)
 * namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

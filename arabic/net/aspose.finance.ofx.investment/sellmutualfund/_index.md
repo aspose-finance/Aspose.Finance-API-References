@@ -1,14 +1,14 @@
 ---
 title: "SellMutualFund"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة بيع الصندوق المشترك الاستثماري."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة بيع الاستثمار في الصندوق المشترك."
 type: docs
 weight: 3500
 url: /ar/net/aspose.finance.ofx.investment/sellmutualfund/
 ---
 ## SellMutualFund class
 
-فئة بيع الصندوق المشترك الاستثماري.
+فئة بيع الاستثمار في الصندوق المشترك.
 
 ```csharp
 public class SellMutualFund : AbstractInvestmentSellTransaction
@@ -18,16 +18,16 @@ public class SellMutualFund : AbstractInvestmentSellTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [SellMutualFund](sellmutualfund)() | يُنشئ مثيلاً جديدًا من الفئة [`SellMutualFund`](../sellmutualfund). |
+| [SellMutualFund](sellmutualfund)() | يُنشئ مثلاً جديدًا من فئة [`SellMutualFund`](../sellmutualfund). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis) { get; set; } | يحصل أو يضبط أساس التكلفة المتوسط. |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | يحصل أو يضبط الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid) { get; set; } | يحصل أو يعيّن معرف الصفقة المرتبطة. |
-| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype) { get; set; } | يسترجع أو يعيّن نوع البيع. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | الحصول أو تعيين الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid) { get; set; } | يحصل أو يعيّن معرف العملية المرتبطة. |
+| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype) { get; set; } | يحصل أو يعيّن نوع البيع. |
 
 ### انظر أيضًا
 
@@ -35,4 +35,4 @@ public class SellMutualFund : AbstractInvestmentSellTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

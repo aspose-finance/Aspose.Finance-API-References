@@ -1,14 +1,14 @@
 ---
 title: "LinkbaseRefCollection"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "مجموعة من مراجع قاعدة الروابط للمخطط."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "مجموعة من مراجع قاعدة روابط المخطط."
 type: docs
 weight: 7860
 url: /ar/net/aspose.finance.xbrl/linkbaserefcollection/
 ---
 ## LinkbaseRefCollection class
 
-مجموعة من مراجع قاعدة الروابط للمخطط.
+مجموعة من مراجع قاعدة روابط المخطط.
 
 ```csharp
 public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
@@ -19,7 +19,7 @@ public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
 | الاسم | الوصف |
 | --- | --- |
 | [Count](../../aspose.finance.xbrl/linkbaserefcollection/count) { get; } | عدد مراجع linkbase في هذه المجموعة. |
-| [Item](../../aspose.finance.xbrl/linkbaserefcollection/item) { get; } | يحصل على عنصر [`LinkbaseRef`](../linkbaseref) في الفهرس المحدد داخل المجموعة. |
+| [Item](../../aspose.finance.xbrl/linkbaserefcollection/item) { get; } | يحصل على العنصر [`LinkbaseRef`](../linkbaseref) في الفهرس المحدد داخل المجموعة. |
 
 ## الطرق
 
@@ -38,4 +38,4 @@ public class LinkbaseRefCollection : IEnumerable<LinkbaseRef>
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

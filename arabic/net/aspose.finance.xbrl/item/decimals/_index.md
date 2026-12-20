@@ -1,14 +1,14 @@
 ---
 title: "Decimals"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط القيمة العشرية."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين العدد العشري."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/item/decimals/
 ---
 ## Item.Decimals property
 
-يحصل أو يضبط القيمة العشرية.
+الحصول أو تعيين العدد العشري.
 
 ```csharp
 public int Decimals { get; set; }
@@ -20,4 +20,4 @@ public int Decimals { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../item)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

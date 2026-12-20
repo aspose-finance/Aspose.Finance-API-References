@@ -1,14 +1,14 @@
 ---
-title: CostBasis
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط قيمة التكلفة. قد لا تكون هذه المعلومة معروفة دائمًا من قبل المؤسسة المالية إذا تم نقل الأوراق المالية من مؤسسة مالية أخرى.
+title: "CostBasis"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن أساس التكلفة. قد لا يكون هذا معروفًا دائمًا من قبل مؤسسة مالية إذا تم نقل الأوراق المالية من مؤسسة مالية أخرى."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/costbasis/
 ---
 ## ProceedDescription_V100.CostBasis property
 
-يحصل أو يضبط قيمة التكلفة. قد لا تكون هذه المعلومة معروفة دائمًا من قبل المؤسسة المالية إذا تم نقل الأوراق المالية من مؤسسة مالية أخرى.
+يحصل أو يعيّن أساس التكلفة. قد لا يكون هذا معروفًا دائمًا من قبل مؤسسة مالية إذا تم نقل الأوراق المالية من مؤسسة مالية أخرى.
 
 ```csharp
 public string CostBasis { get; set; }
@@ -20,4 +20,4 @@ public string CostBasis { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

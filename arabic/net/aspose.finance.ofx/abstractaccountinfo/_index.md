@@ -1,14 +1,14 @@
 ---
 title: "AbstractAccountInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع الفئات المتعلقة بمعلومات الحساب."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة القاعدة المجردة لجميع الفئات المتعلقة بمعلومات الحساب."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/abstractaccountinfo/
 ---
 ## AbstractAccountInfo class
 
-فئة أساسية مجردة لجميع الفئات المتعلقة بمعلومات الحساب.
+فئة القاعدة المجردة لجميع الفئات المتعلقة بمعلومات الحساب.
 
 ```csharp
 public abstract class AbstractAccountInfo
@@ -19,4 +19,4 @@ public abstract class AbstractAccountInfo
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

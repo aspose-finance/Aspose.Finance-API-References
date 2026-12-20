@@ -1,14 +1,14 @@
 ---
-title: "Contexts"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط مجموعة كائنات Contextaspose.finance.xbrl/context في مثيل XBRL."
+title: "السياقات"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة كائنات Contextaspose.finance.xbrl/context في مثيل XBRL."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/contexts/
 ---
 ## XbrlInstance.Contexts property
 
-يحصل أو يضبط مجموعة كائنات [`Context`](../../context) في مثيل XBRL.
+يحصل أو يعيّن مجموعة كائنات [`Context`](../../context) في مثيل XBRL.
 
 ```csharp
 public List<Context> Contexts { get; set; }
@@ -21,4 +21,4 @@ public List<Context> Contexts { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

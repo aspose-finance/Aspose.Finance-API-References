@@ -1,14 +1,14 @@
 ---
-title: StandardIndustryCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين رمز الصناعة القياسي للفاتور.
+title: "StandardIndustryCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين رمز الصناعة القياسي للفاتور."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode/
 ---
 ## FindBillerRequest.StandardIndustryCode property
 
-يحصل أو يعيّن رمز الصناعة القياسي للجهة المصدرة.
+يحصل أو يعيّن رمز الصناعة القياسي للفاتور.
 
 ```csharp
 public string StandardIndustryCode { get; set; }
@@ -20,4 +20,4 @@ public string StandardIndustryCode { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

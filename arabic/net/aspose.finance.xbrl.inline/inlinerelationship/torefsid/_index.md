@@ -1,14 +1,14 @@
 ---
-title: ToRefsId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرفات الإشارة إلى الخاصة بـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship.
+title: "ToRefsId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يتم الحصول على أو تعيين معرفات الإشارة إلى للـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl.inline/inlinerelationship/torefsid/
 ---
 ## InlineRelationship.ToRefsId property
 
-يحصل أو يعيّن معرفات الإشارة إلى الخاصة بـ [`InlineRelationship`](../../inlinerelationship).
+يتم الحصول على أو تعيين معرفات الإشارة إلى للـ [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string ToRefsId { get; set; }
@@ -20,4 +20,4 @@ public string ToRefsId { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

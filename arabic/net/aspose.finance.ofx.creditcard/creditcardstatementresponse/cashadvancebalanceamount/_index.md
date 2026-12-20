@@ -1,14 +1,14 @@
 ---
-title: CashAdvanceBalanceAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مقدار الرصيد الحالي للسحوبات النقدية في وقت التحميل.
+title: "CashAdvanceBalanceAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مقدار الرصيد الحالي للسحوبات النقدية في وقت التحميل."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount/
 ---
 ## CreditCardStatementResponse.CashAdvanceBalanceAmount property
 
-يحصل أو يضبط مقدار الرصيد الحالي للسحوبات النقدية في وقت التحميل.
+يحصل أو يعيّن مقدار الرصيد الحالي للسحوبات النقدية في وقت التحميل.
 
 ```csharp
 public string CashAdvanceBalanceAmount { get; set; }
@@ -20,4 +20,4 @@ public string CashAdvanceBalanceAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

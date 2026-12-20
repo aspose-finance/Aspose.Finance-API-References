@@ -1,14 +1,14 @@
 ---
-title: OpenOrderSellMutualFund
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund.
+title: "OpenOrderSellMutualFund"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/openordersellmutualfund/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`OpenOrderSellMutualFund`](../../openordersellmutualfund).
+يُنشئ مثيلاً جديدًا من [`OpenOrderSellMutualFund`](../../openordersellmutualfund) class.
 
 ```csharp
 public OpenOrderSellMutualFund()
@@ -20,4 +20,4 @@ public OpenOrderSellMutualFund()
 * namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

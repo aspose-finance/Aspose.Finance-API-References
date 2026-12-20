@@ -1,6 +1,6 @@
 ---
 title: "SecurityListMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل معلومات الأمان."
 type: docs
 weight: 4770
@@ -18,13 +18,13 @@ public class SecurityListMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset)() | إنشاء نسخة جديدة من فئة [`SecurityListMessageSet`](../securitylistmessageset). |
+| [SecurityListMessageSet](securitylistmessageset)() | ينشئ مثيلاً جديداً من الفئة [`SecurityListMessageSet`](../securitylistmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | الحصول أو تعيين الـ [`SecurityListMessageSetV1`](./securitylistmessagesetv1). |
+| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`SecurityListMessageSetV1`](./securitylistmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class SecurityListMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

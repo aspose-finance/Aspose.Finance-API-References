@@ -1,14 +1,14 @@
 ---
-title: SubAccountFrom
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الحساب الفرعي الذي يتم نقل الأوراق المالية أو النقد منه.
+title: "SubAccountFrom"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الحساب الفرعي الذي يتم نقل الأوراق المالية أو النقد منه."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/journalfund/subaccountfrom/
 ---
 ## JournalFund.SubAccountFrom property
 
-الحصول أو تعيين الحساب الفرعي الذي يتم نقل الأوراق المالية أو النقد منه.
+يحصل أو يعيّن الحساب الفرعي الذي يتم نقل الأوراق المالية أو النقد منه.
 
 ```csharp
 public SubAccountEnum SubAccountFrom { get; set; }
@@ -21,4 +21,4 @@ public SubAccountEnum SubAccountFrom { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../journalfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

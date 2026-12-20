@@ -1,7 +1,7 @@
 ---
-title: LocalName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على الاسم المحلي للسمة.
+title: "الاسم المحلي"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على الاسم المحلي للسمة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl.dom/attr/localname/
@@ -20,4 +20,4 @@ public string LocalName { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

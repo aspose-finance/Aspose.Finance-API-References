@@ -1,6 +1,6 @@
 ---
 title: "CalculationLink"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "هذه الفئة تصف علاقات الحساب بين المفاهيم في التصنيفات."
 type: docs
 weight: 6540
@@ -18,7 +18,7 @@ public class CalculationLink
 
 | الاسم | الوصف |
 | --- | --- |
-| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | يحصل على مجموعة من [`CalculationArc`](../calculationarc). |
+| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | يحصل على مجموعة [`CalculationArc`](../calculationarc). |
 | [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | يحصل على مجموعة من [`Loc`](../loc). |
 
 ### انظر أيضًا
@@ -26,4 +26,4 @@ public class CalculationLink
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

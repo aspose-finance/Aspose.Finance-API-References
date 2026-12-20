@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/presentmentlistrequest.
+title: "PresentmentListRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/presentmentlistrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/presentmentlistrequest/
 ---
 ## PresentmentListTransactionRequest.PresentmentListRequest property
 
-يحصل أو يعيّن الخاصية `PresentmentListRequest`.
+يحصل أو يعيّن `PresentmentListRequest`.
 
 ```csharp
 public PresentmentListRequest PresentmentListRequest { get; set; }
@@ -21,4 +21,4 @@ public PresentmentListRequest PresentmentListRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

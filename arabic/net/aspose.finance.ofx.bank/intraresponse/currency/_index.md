@@ -1,14 +1,14 @@
 ---
-title: "العملة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن العملة الافتراضية لاستجابة تحويل داخل البنك."
+title: "Currency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين العملة الافتراضية لاستجابة تحويل داخل البنك."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/intraresponse/currency/
 ---
 ## IntraResponse.Currency property
 
-يحصل أو يعيّن العملة الافتراضية لاستجابة تحويل داخل البنك.
+الحصول أو تعيين العملة الافتراضية لاستجابة تحويل داخل البنك.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -21,4 +21,4 @@ public CurrencyEnum Currency { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

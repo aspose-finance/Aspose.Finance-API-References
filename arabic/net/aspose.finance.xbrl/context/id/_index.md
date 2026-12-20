@@ -1,14 +1,14 @@
 ---
-title: "معرف"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن معرف السياق."
+title: "Id"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معرف السياق."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/context/id/
 ---
 ## Context.Id property
 
-يحصل أو يعيّن معرف السياق.
+يحصل أو يضبط معرف السياق.
 
 ```csharp
 public string Id { get; set; }
@@ -20,4 +20,4 @@ public string Id { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../context)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountFrom
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين قيمة from لـ CreditCardAccountaspose.finance.ofx/creditcardaccount.
+title: "CreditCardAccountFrom"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط من لـ CreditCardAccountaspose.finance.ofx/creditcardaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom/
 ---
 ## CreditCardStatementRequest.CreditCardAccountFrom property
 
-الحصول أو تعيين قيمة from لـ [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
+يحصل أو يضبط من لـ [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
 
 ```csharp
 public CreditCardAccount CreditCardAccountFrom { get; set; }
@@ -21,4 +21,4 @@ public CreditCardAccount CreditCardAccountFrom { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

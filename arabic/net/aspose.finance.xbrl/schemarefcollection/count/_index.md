@@ -1,6 +1,6 @@
 ---
-title: "Count"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "العدد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "عدد مراجع المخطط في هذه المجموعة."
 type: docs
 weight: 10
@@ -20,4 +20,4 @@ public int Count { get; }
 * namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessagesetv1 class.
+title: "InvestmentStatementMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بتهيئة نسخة جديدة من الفئة InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessagesetv1."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investmentstatementmessagesetv1/
 ---
 ## InvestmentStatementMessageSetV1 constructor
 
-ينشئ مثيلاً جديدًا من [`InvestmentStatementMessageSetV1`](../../investmentstatementmessagesetv1) class.
+يقوم بتهيئة نسخة جديدة من الفئة [`InvestmentStatementMessageSetV1`](../../investmentstatementmessagesetv1).
 
 ```csharp
 public InvestmentStatementMessageSetV1()
@@ -20,4 +20,4 @@ public InvestmentStatementMessageSetV1()
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SubstitutionGroup
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: احصل أو عيّن مجموعة الاستبدال للمفهوم.
+title: "SubstitutionGroup"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة الاستبدال للمفهوم."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.xbrl/concept/substitutiongroup/
 ---
 ## Concept.SubstitutionGroup property
 
-احصل أو عيّن مجموعة الاستبدال للمفهوم.
+يحصل أو يضبط مجموعة الاستبدال للمفهوم.
 
 ```csharp
 public ElementSubstitutionGroup SubstitutionGroup { get; set; }
@@ -21,4 +21,4 @@ public ElementSubstitutionGroup SubstitutionGroup { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../concept)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

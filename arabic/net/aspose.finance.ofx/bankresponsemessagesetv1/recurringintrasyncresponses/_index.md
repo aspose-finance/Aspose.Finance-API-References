@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraSyncResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse.
+title: "RecurringIntraSyncResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses/
 ---
 ## BankResponseMessageSetV1.RecurringIntraSyncResponses property
 
-يحصل أو يضبط مجموعة من [`RecurringIntraSyncResponse`](../../../aspose.finance.ofx.bank/recurringintrasyncresponse).
+يحصل أو يعيّن مجموعة من [`RecurringIntraSyncResponse`](../../../aspose.finance.ofx.bank/recurringintrasyncresponse).
 
 ```csharp
 public List<RecurringIntraSyncResponse> RecurringIntraSyncResponses { get; set; }
@@ -21,4 +21,4 @@ public List<RecurringIntraSyncResponse> RecurringIntraSyncResponses { get; set; 
 * namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

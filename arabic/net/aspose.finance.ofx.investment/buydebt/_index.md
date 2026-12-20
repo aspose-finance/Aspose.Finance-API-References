@@ -1,6 +1,6 @@
 ---
 title: "BuyDebt"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معاملة شراء دين الاستثمار."
 type: docs
 weight: 2680
@@ -18,14 +18,14 @@ public class BuyDebt : AbstractInvestmentBuyTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [BuyDebt](buydebt)() | يُنشئ مثيلاً جديدًا من الفئة [`BuyDebt`](../buydebt). |
+| [BuyDebt](buydebt)() | يُنشئ مثلاً جديدًا من فئة [`BuyDebt`](../buydebt). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | يحصل أو يضبط الفائدة المتراكمة. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | يحصل أو يضبط الـ [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
+| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | الحصول أو تعيين الفائدة المتراكمة. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | الحصول أو تعيين الـ [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class BuyDebt : AbstractInvestmentBuyTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

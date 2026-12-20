@@ -1,14 +1,14 @@
 ---
-title: BillPaymentAccountInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة BillPaymentAccountInfoaspose.finance.ofx/billpaymentaccountinfo.
+title: "BillPaymentAccountInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من BillPaymentAccountInfoaspose.finance.ofx/billpaymentaccountinfo class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/billpaymentaccountinfo/billpaymentaccountinfo/
 ---
 ## BillPaymentAccountInfo constructor
 
-ينشئ مثيلاً جديداً من الفئة [`BillPaymentAccountInfo`](../../billpaymentaccountinfo).
+ينشئ مثيلًا جديدًا من [`BillPaymentAccountInfo`](../../billpaymentaccountinfo) class.
 
 ```csharp
 public BillPaymentAccountInfo()
@@ -20,4 +20,4 @@ public BillPaymentAccountInfo()
 * namespace [Aspose.Finance.Ofx](../../billpaymentaccountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

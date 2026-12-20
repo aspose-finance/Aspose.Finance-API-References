@@ -1,14 +1,14 @@
 ---
-title: StateCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رمز الولاية.
+title: "StateCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رمز الولاية."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.taxw2/stateinfo/statecode/
 ---
 ## StateInfo.StateCode property
 
-يحصل أو يعيّن رمز الولاية.
+يحصل أو يضبط رمز الولاية.
 
 ```csharp
 public string StateCode { get; set; }
@@ -20,4 +20,4 @@ public string StateCode { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

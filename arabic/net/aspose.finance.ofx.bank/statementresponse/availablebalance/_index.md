@@ -1,14 +1,14 @@
 ---
-title: AvailableBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـ from من AvailableBalanceaspose.finance.ofx.bank/statementresponse/availablebalance.
+title: "AvailableBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين من AvailableBalanceaspose.finance.ofx.bank/statementresponse/availablebalance."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/statementresponse/availablebalance/
 ---
 ## StatementResponse.AvailableBalance property
 
-الحصول أو تعيين قيمة from لـ `AvailableBalance`.
+يحصل أو يضبط من لـ `AvailableBalance`.
 
 ```csharp
 public AvailableBalance AvailableBalance { get; set; }
@@ -21,4 +21,4 @@ public AvailableBalance AvailableBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

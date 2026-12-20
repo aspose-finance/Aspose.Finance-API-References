@@ -1,6 +1,6 @@
 ---
 title: "CreditCardStatementTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة معاملة تنزيل بطاقة الائتمان."
 type: docs
 weight: 2030
@@ -18,17 +18,17 @@ public class CreditCardStatementTransactionResponse : AbstractTransactionRespons
 
 | الاسم | الوصف |
 | --- | --- |
-| [CreditCardStatementTransactionResponse](creditcardstatementtransactionresponse)() | ينشئ مثيلاً جديداً من الفئة [`CreditCardStatementTransactionResponse`](../creditcardstatementtransactionresponse). |
+| [CreditCardStatementTransactionResponse](creditcardstatementtransactionresponse)() | تهيئة نسخة جديدة من الفئة [`CreditCardStatementTransactionResponse`](../creditcardstatementtransactionresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [CreditCardStatementResponse](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/creditcardstatementresponse) { get; set; } | يحصل أو يعيّن الـ [`CreditCardStatementResponse`](./creditcardstatementresponse). |
-| [OfxExtension](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [CreditCardStatementResponse](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/creditcardstatementresponse) { get; set; } | الحصول أو تعيين الـ [`CreditCardStatementResponse`](./creditcardstatementresponse). |
+| [OfxExtension](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class CreditCardStatementTransactionResponse : AbstractTransactionRespons
 * namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

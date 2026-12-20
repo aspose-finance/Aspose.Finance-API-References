@@ -1,14 +1,14 @@
 ---
-title: EscrowTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مقدار الضريبة المخصصة في Escrow.
+title: "EscrowTax"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مقدار الضريبة المودعة في الضمان."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx/escrowamount/escrowtax/
 ---
 ## EscrowAmount.EscrowTax property
 
-يحصل أو يضبط مقدار الضريبة المخصصة في Escrow.
+يحصل أو يضبط مقدار الضريبة المودعة في الضمان.
 
 ```csharp
 public string EscrowTax { get; set; }
@@ -20,4 +20,4 @@ public string EscrowTax { get; set; }
 * namespace [Aspose.Finance.Ofx](../../escrowamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

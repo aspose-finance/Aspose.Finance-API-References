@@ -1,14 +1,14 @@
 ---
-title: Investment401kSource
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مصدر المال لهذا الأمان في هذا الموقع.
+title: "Investment401kSource"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين لمصدر المال لهذه الورقة المالية في هذا المركز."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/transfer/investment401ksource/
 ---
 ## Transfer.Investment401kSource property
 
-يحصل أو يعيّن مصدر المال لهذا الأمان في هذا الموقع.
+الحصول أو التعيين لمصدر المال لهذه الورقة المالية في هذا المركز.
 
 ```csharp
 public Investment401kSourceEnum Investment401kSource { get; set; }
@@ -21,4 +21,4 @@ public Investment401kSourceEnum Investment401kSource { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../transfer)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

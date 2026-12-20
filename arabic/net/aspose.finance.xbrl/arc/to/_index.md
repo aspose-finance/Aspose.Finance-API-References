@@ -1,14 +1,14 @@
 ---
-title: "إلى"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط تسمية to للقوس."
+title: "To"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تسمية الوجهة للقوس."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.xbrl/arc/to/
 ---
 ## Arc.To property
 
-يحصل أو يضبط تسمية to للقوس.
+يحصل أو يعيّن تسمية الوجهة للقوس.
 
 ```csharp
 public string To { get; set; }
@@ -20,4 +20,4 @@ public string To { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

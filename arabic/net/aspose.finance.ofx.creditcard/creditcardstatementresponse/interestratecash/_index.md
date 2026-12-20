@@ -1,14 +1,14 @@
 ---
-title: InterestRateCash
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط معدل الفائدة الحالي للسحوبات النقدية الساري في وقت التحميل.
+title: "InterestRateCash"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معدل الفائدة الحالي للسحوبات النقدية الساري في وقت التحميل."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash/
 ---
 ## CreditCardStatementResponse.InterestRateCash property
 
-يحصل أو يضبط معدل الفائدة الحالي للسحوبات النقدية الساري في وقت التحميل.
+يحصل أو يعيّن معدل الفائدة الحالي للسحوبات النقدية الساري في وقت التحميل.
 
 ```csharp
 public string InterestRateCash { get; set; }
@@ -20,4 +20,4 @@ public string InterestRateCash { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

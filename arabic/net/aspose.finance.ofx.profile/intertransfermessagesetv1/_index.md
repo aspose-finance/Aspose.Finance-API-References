@@ -1,6 +1,6 @@
 ---
 title: "InterTransferMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الإصدار 1 من مجموعة رسائل التحويلات بين البنوك."
 type: docs
 weight: 4560
@@ -18,18 +18,18 @@ public class InterTransferMessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterTransferMessageSetV1](intertransfermessagesetv1)() | تهيئة نسخة جديدة من الفئة [`InterTransferMessageSetV1`](../intertransfermessagesetv1) class. |
+| [InterTransferMessageSetV1](intertransfermessagesetv1)() | يقوم بإنشاء نسخة جديدة من الفئة [`InterTransferMessageSetV1`](../intertransfermessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CanBillPay](../../aspose.finance.ofx.profile/intertransfermessagesetv1/canbillpay) { get; set; } | الحصول أو تعيين ما إذا كان الخادم قادرًا على معالجة دفع الفواتير كنوع من التحويلات. |
-| [CancelWindow](../../aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow) { get; set; } | الحصول أو تعيين عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤها. |
-| [DomesticTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransferfee) { get; set; } | الحصول أو تعيين الرسوم القياسية للتحويل البنكي الداخلي المحلي. |
-| [InternationalTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/internationaltransferfee) { get; set; } | الحصول أو تعيين الرسوم القياسية للتحويل البنكي الدولي. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
-| [TransferProfile](../../aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile) { get; set; } | الحصول أو تعيين [`TransferProfile`](./transferprofile). |
+| [CanBillPay](../../aspose.finance.ofx.profile/intertransfermessagesetv1/canbillpay) { get; set; } | يحصل أو يضبط ما إذا كان الخادم قادرًا على معالجة دفع الفواتير كشكل من أشكال التحويلات. |
+| [CancelWindow](../../aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow) { get; set; } | يحصل أو يضبط عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤه. |
+| [DomesticTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransferfee) { get; set; } | يحصل أو يضبط الرسوم القياسية لتحويل بين البنوك المحلي. |
+| [InternationalTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/internationaltransferfee) { get; set; } | يحصل أو يضبط الرسوم القياسية لتحويل بين البنوك الدولي. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [TransferProfile](../../aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile) { get; set; } | يحصل أو يضبط الـ [`TransferProfile`](./transferprofile). |
 
 ### انظر أيضًا
 
@@ -37,4 +37,4 @@ public class InterTransferMessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

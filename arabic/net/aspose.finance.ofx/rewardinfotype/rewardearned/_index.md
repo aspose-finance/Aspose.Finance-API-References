@@ -1,14 +1,14 @@
 ---
-title: RewardEarned
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the reward amount earned YTD as of the time of download.
+title: "RewardEarned"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مبلغ المكافأة المكتسب حتى تاريخه في وقت التنزيل."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/rewardinfotype/rewardearned/
 ---
 ## RewardInfoType.RewardEarned property
 
-Gets or sets the reward amount earned YTD as of the time of download.
+يحصل أو يعيّن مبلغ المكافأة المكتسب حتى تاريخه في وقت التنزيل.
 
 ```csharp
 public string RewardEarned { get; set; }
@@ -20,4 +20,4 @@ public string RewardEarned { get; set; }
 * namespace [Aspose.Finance.Ofx](../../rewardinfotype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

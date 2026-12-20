@@ -1,7 +1,7 @@
 ---
-title: AccountTo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين حساب الوجهة BankAccountaspose.finance.ofx/bankaccount أو LoanAccountaspose.finance.ofx/loanaccount.
+title: "AccountTo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين حساب الوجهة BankAccountaspose.finance.ofx/bankaccount أو LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
@@ -21,4 +21,4 @@ public AbstractAccount AccountTo { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

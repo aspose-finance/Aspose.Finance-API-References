@@ -1,6 +1,6 @@
 ---
 title: "AmortizationTransaction"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معاملة الإهلاك."
 type: docs
 weight: 3780
@@ -18,7 +18,7 @@ public class AmortizationTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [AmortizationTransaction](amortizationtransaction)() | يقوم بإنشاء نسخة جديدة من الفئة [`AmortizationTransaction`](../amortizationtransaction). |
+| [AmortizationTransaction](amortizationtransaction)() | يُنشئ مثيلًا جديدًا من الفئة [`AmortizationTransaction`](../amortizationtransaction). |
 
 ## الخصائص
 
@@ -26,14 +26,14 @@ public class AmortizationTransaction
 | --- | --- |
 | [AmortizationType](../../aspose.finance.ofx.loan/amortizationtransaction/amortizationtype) { get; set; } | يحصل أو يعيّن نوع الإهلاك. |
 | [LoanInitBalance](../../aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance) { get; set; } | يحصل أو يعيّن الرصيد الافتتاحي قبل السداد. |
-| [LoanRate](../../aspose.finance.ofx.loan/amortizationtransaction/loanrate) { get; set; } | يحصل أو يعيّن الـ[`LoanRateType`](../../aspose.finance.ofx/loanratetype). |
-| [LoanTransactionAmount](../../aspose.finance.ofx.loan/amortizationtransaction/loantransactionamount) { get; set; } | يحصل أو يعيّن الـ [`LoanTransactionAmount`](./loantransactionamount). |
+| [LoanRate](../../aspose.finance.ofx.loan/amortizationtransaction/loanrate) { get; set; } | الحصول أو تعيين [`LoanRateType`](../../aspose.finance.ofx/loanratetype). |
+| [LoanTransactionAmount](../../aspose.finance.ofx.loan/amortizationtransaction/loantransactionamount) { get; set; } | الحصول أو تعيين [`LoanTransactionAmount`](./loantransactionamount). |
 | [PaymentNumber](../../aspose.finance.ofx.loan/amortizationtransaction/paymentnumber) { get; set; } | يحصل أو يعيّن رقم دفعة القرض. |
-| [PrincipalBalance](../../aspose.finance.ofx.loan/amortizationtransaction/principalbalance) { get; set; } | يحصل أو يعيّن الـ[`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype). |
+| [PrincipalBalance](../../aspose.finance.ofx.loan/amortizationtransaction/principalbalance) { get; set; } | الحصول أو تعيين [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

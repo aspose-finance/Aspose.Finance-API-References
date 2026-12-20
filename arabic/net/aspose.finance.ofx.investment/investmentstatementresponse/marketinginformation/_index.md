@@ -1,7 +1,7 @@
 ---
-title: MarketingInformation
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معلومات التسويق
+title: "MarketingInformation"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو الضبط معلومات التسويق"
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation/
@@ -20,4 +20,4 @@ public string MarketingInformation { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

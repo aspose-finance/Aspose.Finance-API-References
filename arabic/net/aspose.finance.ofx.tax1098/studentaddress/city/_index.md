@@ -1,14 +1,14 @@
 ---
 title: "City"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط مدينة عنوان الطالب."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مدينة عنوان الطالب."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.tax1098/studentaddress/city/
 ---
 ## StudentAddress.City property
 
-يحصل أو يضبط مدينة عنوان الطالب.
+يحصل أو يعيّن مدينة عنوان الطالب.
 
 ```csharp
 public string City { get; set; }
@@ -20,4 +20,4 @@ public string City { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

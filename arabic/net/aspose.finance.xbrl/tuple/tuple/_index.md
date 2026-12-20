@@ -1,14 +1,14 @@
 ---
-title: Tuple
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة Tupleaspose.finance.xbrl/tuple.
+title: "Tuple"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة Tupleaspose.finance.xbrl/tuple."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/tuple/tuple/
 ---
 ## Tuple constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`Tuple`](../../tuple).
+ينشئ مثيلاً جديداً من الفئة [`Tuple`](../../tuple).
 
 ```csharp
 public Tuple(Concept concept)
@@ -16,7 +16,7 @@ public Tuple(Concept concept)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| concept | Concept | المفهوم معرف في [`SchemaRef`](../../schemaref) |
+| concept | Concept | المفهوم معرف في [`SchemaRef`](../../schemaref). |
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public Tuple(Concept concept)
 * namespace [Aspose.Finance.Xbrl](../../tuple)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

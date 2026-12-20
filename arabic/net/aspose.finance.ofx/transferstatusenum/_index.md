@@ -1,6 +1,6 @@
 ---
 title: "TransferStatusEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد قيم حالة معالجة التحويل."
 type: docs
 weight: 6320
@@ -18,7 +18,7 @@ public enum TransferStatusEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| WILLPROCESSON | `0` | سيتم معالجتها |
+| WILLPROCESSON | `0` | سيتم معالجته |
 | POSTEDON | `1` | تم الإرسال |
 | NOFUNDSON | `2` | الأموال غير متوفرة لإجراء التحويل |
 | CANCELEDON | `3` | المستخدم ألغى الدفع |
@@ -29,4 +29,4 @@ public enum TransferStatusEnum
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

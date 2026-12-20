@@ -1,14 +1,14 @@
 ---
-title: InsertData
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يدرج سلسلة في الموضع المحدد.
+title: "InsertData"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يدخل سلسلة في الإزاحة المحددة."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl.dom/characterdata/insertdata/
 ---
 ## CharacterData.InsertData method
 
-يدرج سلسلة في الموضع المحدد.
+يدخل سلسلة في الإزاحة المحددة.
 
 ```csharp
 public virtual void InsertData(int offset, string data)
@@ -16,8 +16,8 @@ public virtual void InsertData(int offset, string data)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| offset | Int32 | الإزاحة. |
-| data | String | The content data. |
+| الإزاحة | Int32 | الإزاحة. |
+| بيانات | String | بيانات المحتوى. |
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public virtual void InsertData(int offset, string data)
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

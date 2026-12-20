@@ -1,6 +1,6 @@
 ---
 title: "Tax1099MessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل الضريبة 1099."
 type: docs
 weight: 4880
@@ -18,13 +18,13 @@ public class Tax1099MessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1099MessageSet](tax1099messageset)() | ينشئ مثيلاً جديدًا من الفئة [`Tax1099MessageSet`](../tax1099messageset) class. |
+| [Tax1099MessageSet](tax1099messageset)() | ينشئ مثلاً جديداً من الفئة [`Tax1099MessageSet`](../tax1099messageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1099MessageSetV1](../../aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1) { get; set; } | الحصول أو تعيين الـ[`Tax1099MessageSetV1`](./tax1099messagesetv1). |
+| [Tax1099MessageSetV1](../../aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1) { get; set; } | يحصل أو يضبط الـ [`Tax1099MessageSetV1`](./tax1099messagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class Tax1099MessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

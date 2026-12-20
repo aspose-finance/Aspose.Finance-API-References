@@ -1,14 +1,14 @@
 ---
-title: PrincipalYearToDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن إجمالي أصل القرض المدفوع منذ بداية السنة.
+title: "PrincipalYearToDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن إجمالي المبلغ الأصلي المدفوع للعام حتى الآن."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/principalbalancetype/principalyeartodate/
 ---
 ## PrincipalBalanceType.PrincipalYearToDate property
 
-يحصل أو يعيّن إجمالي أصل القرض المدفوع منذ بداية السنة.
+يحصل أو يعيّن إجمالي المبلغ الأصلي المدفوع للعام حتى الآن.
 
 ```csharp
 public string PrincipalYearToDate { get; set; }
@@ -20,4 +20,4 @@ public string PrincipalYearToDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

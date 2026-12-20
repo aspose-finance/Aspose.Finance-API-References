@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من CreditCardStatementEndTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse class.
+title: "CreditCardStatementEndTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من الفئة CreditCardStatementEndTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/creditcardstatementendtransactionresponse/
 ---
 ## CreditCardStatementEndTransactionResponse constructor
 
-تهيئة نسخة جديدة من [`CreditCardStatementEndTransactionResponse`](../../creditcardstatementendtransactionresponse) class.
+يقوم بإنشاء نسخة جديدة من الفئة [`CreditCardStatementEndTransactionResponse`](../../creditcardstatementendtransactionresponse).
 
 ```csharp
 public CreditCardStatementEndTransactionResponse()
@@ -20,4 +20,4 @@ public CreditCardStatementEndTransactionResponse()
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

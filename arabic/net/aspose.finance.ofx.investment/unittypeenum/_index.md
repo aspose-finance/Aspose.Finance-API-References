@@ -1,6 +1,6 @@
 ---
 title: "UnitTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الوحدة."
 type: docs
 weight: 3590
@@ -18,12 +18,12 @@ public enum UnitTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| SHARES | `0` | الأسهم |
-| CURRENCY | `1` | العملة |
+| SHARES | `0` | Shares |
+| CURRENCY | `1` | Currency |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

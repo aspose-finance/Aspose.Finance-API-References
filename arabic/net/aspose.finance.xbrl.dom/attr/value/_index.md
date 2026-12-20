@@ -1,6 +1,6 @@
 ---
 title: "القيمة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على قيمة السمة."
 type: docs
 weight: 70
@@ -20,4 +20,4 @@ public string Value { get; set; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

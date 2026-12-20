@@ -1,7 +1,7 @@
 ---
-title: BankRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط BankRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1.
+title: "BankRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط BankRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1/
@@ -21,4 +21,4 @@ public BankRequestMessageSetV1 BankRequestMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

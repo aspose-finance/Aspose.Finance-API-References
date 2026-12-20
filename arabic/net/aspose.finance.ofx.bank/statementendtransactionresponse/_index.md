@@ -1,14 +1,14 @@
 ---
 title: "StatementEndTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة معاملة إغلاق البيان."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة معاملة بيان إغلاق."
 type: docs
 weight: 660
 url: /ar/net/aspose.finance.ofx.bank/statementendtransactionresponse/
 ---
 ## StatementEndTransactionResponse class
 
-فئة استجابة معاملة إغلاق البيان.
+فئة استجابة معاملة بيان إغلاق.
 
 ```csharp
 public class StatementEndTransactionResponse : AbstractTransactionResponse
@@ -18,17 +18,17 @@ public class StatementEndTransactionResponse : AbstractTransactionResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [StatementEndTransactionResponse](statementendtransactionresponse)() | ينشئ مثيلاً جديداً من الفئة [`StatementEndTransactionResponse`](../statementendtransactionresponse). |
+| [StatementEndTransactionResponse](statementendtransactionresponse)() | ينشئ مثيلاً جديداً من الفئة [`StatementEndTransactionResponse`](../statementendtransactionresponse) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.bank/statementendtransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [StatementEndResponse](../../aspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse) { get; set; } | يحصل أو يضبط الـ [`StatementEndResponse`](./statementendresponse). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.bank/statementendtransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [StatementEndResponse](../../aspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse) { get; set; } | يحصل أو يعيّن الـ [`StatementEndResponse`](./statementendresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class StatementEndTransactionResponse : AbstractTransactionResponse
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

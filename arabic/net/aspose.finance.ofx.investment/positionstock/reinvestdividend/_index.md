@@ -1,14 +1,14 @@
 ---
-title: ReinvestDividend
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يعيد استثمار الأرباح.
+title: "ReinvestDividend"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان يُعاد استثمار توزيعات الأرباح."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/positionstock/reinvestdividend/
 ---
 ## PositionStock.ReinvestDividend property
 
-يحصل أو يضبط ما إذا كان يعيد استثمار الأرباح.
+الحصول أو تعيين ما إذا كان يُعاد استثمار توزيعات الأرباح.
 
 ```csharp
 public bool ReinvestDividend { get; set; }
@@ -20,4 +20,4 @@ public bool ReinvestDividend { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

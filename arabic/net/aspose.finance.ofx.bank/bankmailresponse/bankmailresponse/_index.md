@@ -1,14 +1,14 @@
 ---
-title: BankMailResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا للفئة BankMailResponseaspose.finance.ofx.bank/bankmailresponse.
+title: "BankMailResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من BankMailResponseaspose.finance.ofx.bank/bankmailresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
 ---
 ## BankMailResponse constructor
 
-يُنشئ مثيلاً جديدًا للفئة [`BankMailResponse`](../../bankmailresponse).
+تهيئة نسخة جديدة من [`BankMailResponse`](../../bankmailresponse) فئة.
 
 ```csharp
 public BankMailResponse()
@@ -20,4 +20,4 @@ public BankMailResponse()
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

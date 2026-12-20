@@ -1,14 +1,14 @@
 ---
-title: RewardInfoType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئ نسخة جديدة من الفئة RewardInfoTypeaspose.finance.ofx/rewardinfotype.
+title: "RewardInfoType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة RewardInfoTypeaspose.finance.ofx/rewardinfotype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/rewardinfotype/rewardinfotype/
 ---
 ## RewardInfoType constructor
 
-تهيئ نسخة جديدة من الفئة [`RewardInfoType`](../../rewardinfotype).
+يُنشئ مثيلاً جديدًا من الفئة [`RewardInfoType`](../../rewardinfotype) class.
 
 ```csharp
 public RewardInfoType()
@@ -20,4 +20,4 @@ public RewardInfoType()
 * namespace [Aspose.Finance.Ofx](../../rewardinfotype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

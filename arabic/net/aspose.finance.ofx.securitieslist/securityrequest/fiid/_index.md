@@ -1,14 +1,14 @@
 ---
 title: "FIID"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين المعرف المحدد من قبل FI للأمان."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المعرف المحدد للـ FI للأمان."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.securitieslist/securityrequest/fiid/
 ---
 ## SecurityRequest.FIID property
 
-الحصول أو تعيين المعرف المحدد من قبل FI للأمان.
+يحصل أو يعيّن المعرف المحدد للـ FI للأمان.
 
 ```csharp
 public string FIID { get; set; }
@@ -20,4 +20,4 @@ public string FIID { get; set; }
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

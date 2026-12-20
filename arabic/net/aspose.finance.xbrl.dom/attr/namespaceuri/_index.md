@@ -1,7 +1,7 @@
 ---
-title: NamespaceUri
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على URI مساحة الاسم للسمة.
+title: "NamespaceUri"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على URI مساحة الاسم للسمة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl.dom/attr/namespaceuri/
@@ -20,4 +20,4 @@ public string NamespaceUri { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

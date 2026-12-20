@@ -1,6 +1,6 @@
 ---
 title: "PresentmentMailResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة بريد عرض الفاتورة."
 type: docs
 weight: 1740
@@ -18,18 +18,18 @@ public class PresentmentMailResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentMailResponse](presentmentmailresponse)() | يُنشئ نسخةً جديدةً من الفئة [`PresentmentMailResponse`](../presentmentmailresponse). |
+| [PresentmentMailResponse](presentmentmailresponse)() | ينشئ مثيلًا جديدًا من الفئة [`PresentmentMailResponse`](../presentmentmailresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/mail) { get; set; } | يحصل أو يعيّن الـ[`Mail`](./mail). |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom) { get; set; } | يحصل أو يعيّن المصدر الخاص بـ [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/mail) { get; set; } | يحصل أو يعيّن [`Mail`](./mail). |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom) { get; set; } | يحصل أو يعيّن قيمة from لـ [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

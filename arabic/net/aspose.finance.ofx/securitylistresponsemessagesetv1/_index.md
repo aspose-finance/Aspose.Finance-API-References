@@ -1,6 +1,6 @@
 ---
 title: "SecurityListResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة قائمة الأوراق المالية الإصدار 1."
 type: docs
 weight: 5250
@@ -24,8 +24,8 @@ public class SecurityListResponseMessageSetV1 : AbstractResponseMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityList](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist) { get; set; } | يحصل أو يعيّن الـ [`SecurityList`](../../aspose.finance.ofx.securitieslist/securitylist). |
-| [SecurityListTransactionResponses](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة الـ [`SecurityListTransactionResponse`](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse). |
+| [SecurityList](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist) { get; set; } | يحصل أو يضبط الـ [`SecurityList`](../../aspose.finance.ofx.securitieslist/securitylist). |
+| [SecurityListTransactionResponses](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses) { get; set; } | يحصل أو يضبط مجموعة الـ [`SecurityListTransactionResponse`](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse). |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class SecurityListResponseMessageSetV1 : AbstractResponseMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

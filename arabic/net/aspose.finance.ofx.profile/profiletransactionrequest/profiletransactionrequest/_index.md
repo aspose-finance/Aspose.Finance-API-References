@@ -1,14 +1,14 @@
 ---
-title: ProfileTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest.
+title: "ProfileTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديداً من الفئة ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/profiletransactionrequest/profiletransactionrequest/
 ---
 ## ProfileTransactionRequest constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`ProfileTransactionRequest`](../../profiletransactionrequest).
+يُنشئ مثيلاً جديداً من الفئة [`ProfileTransactionRequest`](../../profiletransactionrequest).
 
 ```csharp
 public ProfileTransactionRequest()
@@ -20,4 +20,4 @@ public ProfileTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

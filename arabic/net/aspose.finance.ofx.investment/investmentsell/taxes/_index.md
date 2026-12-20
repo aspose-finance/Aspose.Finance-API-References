@@ -1,14 +1,14 @@
 ---
 title: "الضرائب"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط الضرائب على الصفقة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الضرائب على التداول."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.ofx.investment/investmentsell/taxes/
 ---
 ## InvestmentSell.Taxes property
 
-يحصل أو يضبط الضرائب على الصفقة.
+يحصل أو يضبط الضرائب على التداول.
 
 ```csharp
 public string Taxes { get; set; }
@@ -20,4 +20,4 @@ public string Taxes { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

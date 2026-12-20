@@ -1,7 +1,7 @@
 ---
-title: SetAttributeNS
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يضيف سمة جديدة. إذا كانت سمة بنفس الاسم المحلي وNamespaceURI موجودة بالفعل على العنصر، يتم تغيير بادئتها لتصبح الجزء البادئ من qualifiedName ويتم تغيير قيمتها لتصبح قيمة المعامل value.
+title: "SetAttributeNS"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يضيف سمة جديدة. إذا كانت سمة بنفس الاسم المحلي وnamespace URI موجودة بالفعل على العنصر، يتم تغيير بادئتها لتصبح الجزء البادئ من qualifiedName ويتم تغيير قيمتها لتصبح قيمة المعامل value."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.xbrl.dom/element/setattributens/
@@ -16,8 +16,8 @@ public void SetAttributeNS(string namespaceURI, string qualifiedName, string val
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceURI | String | معرف مساحة الاسم للخاصية. |
-| qualifiedName | String | اسم السمة المؤهل. |
+| namespaceURI | String | مسار URI مساحة الاسم للخاصية. |
+| qualifiedName | String | اسم السمة qualifiedName. |
 | value | String | قيمة الخاصية. |
 
 ### انظر أيضًا
@@ -26,4 +26,4 @@ public void SetAttributeNS(string namespaceURI, string qualifiedName, string val
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

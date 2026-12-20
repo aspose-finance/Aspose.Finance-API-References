@@ -1,14 +1,14 @@
 ---
 title: "CheckStatusEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "عدد حالة الفحص."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تعداد حالة الفحص."
 type: docs
 weight: 400
 url: /ar/net/aspose.finance.ofx.bank/checkstatusenum/
 ---
 ## CheckStatusEnum enumeration
 
-عدد حالة الفحص.
+تعداد حالة الفحص.
 
 ```csharp
 public enum CheckStatusEnum
@@ -28,4 +28,4 @@ public enum CheckStatusEnum
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "ServiceChange"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة تعديل الخدمة."
 type: docs
 weight: 5680
@@ -18,14 +18,14 @@ public class ServiceChange : AbstractServiceAction
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServiceChange](servicechange)() | ينشئ مثيلًا جديدًا للفئة [`ServiceChange`](../servicechange). |
+| [ServiceChange](servicechange)() | تهيئة نسخة جديدة من الفئة [`ServiceChange`](../servicechange). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.signup/servicechange/accountfrom) { get; set; } | يحصل أو يعيّن المصدر لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
-| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto) { get; set; } | يحصل أو يعيّن الوجهة لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [AccountFrom](../../aspose.finance.ofx.signup/servicechange/accountfrom) { get; set; } | يحصل أو يضبط المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto) { get; set; } | الحصول أو تعيين النوع لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class ServiceChange : AbstractServiceAction
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

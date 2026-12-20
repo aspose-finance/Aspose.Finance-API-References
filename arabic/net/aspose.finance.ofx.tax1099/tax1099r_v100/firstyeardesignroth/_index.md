@@ -1,14 +1,14 @@
 ---
-title: FirstYearDesignRoth
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط السنة الأولى المحددة لـ ROTH بالتنسيق YYYY.
+title: "FirstYearDesignRoth"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط السنة الأولى المحددة لـ ROTH بالتنسيق YYYY."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/firstyeardesignroth/
 ---
 ## Tax1099R_V100.FirstYearDesignRoth property
 
-يحصل أو يعيّن السنة الأولى المعينة لروث، بالتنسيق “YYYY”.
+يحصل أو يعيّن السنة الأولى المعينة للـ ROTH، بالتنسيق “YYYY”.
 
 ```csharp
 public string FirstYearDesignRoth { get; set; }
@@ -20,4 +20,4 @@ public string FirstYearDesignRoth { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

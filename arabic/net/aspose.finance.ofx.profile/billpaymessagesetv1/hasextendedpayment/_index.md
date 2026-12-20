@@ -1,14 +1,14 @@
 ---
-title: HasExtendedPayment
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان يدعم الدفع التجاري ExtendedPayment.
+title: "HasExtendedPayment"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم الدفع التجاري ExtendedPayment."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment/
 ---
 ## BillPayMessageSetV1.HasExtendedPayment property
 
-يحصل أو يضبط ما إذا كان يدعم دفعة الأعمال !:ExtendedPayment.
+يحصل أو يعيّن ما إذا كان يدعم دفعة الأعمال !:ExtendedPayment.
 
 ```csharp
 public bool HasExtendedPayment { get; set; }
@@ -20,4 +20,4 @@ public bool HasExtendedPayment { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

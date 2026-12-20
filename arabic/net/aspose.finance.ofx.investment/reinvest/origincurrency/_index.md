@@ -1,14 +1,14 @@
 ---
-title: OriginCurrency
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين عملة الأصل Currencyaspose.finance.ofx.investment/reinvest/currency.
+title: "OriginCurrency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الأصل Currencyaspose.finance.ofx.investment/reinvest/currency."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.investment/reinvest/origincurrency/
 ---
 ## Reinvest.OriginCurrency property
 
-الحصول أو تعيين أصل الـ [`Currency`](../currency).
+يحصل أو يضبط الأصل [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -21,4 +21,4 @@ public Currency OriginCurrency { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

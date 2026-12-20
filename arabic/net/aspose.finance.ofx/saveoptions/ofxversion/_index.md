@@ -1,14 +1,14 @@
 ---
-title: OfxVersion
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين تنسيق ملف الحفظ.
+title: "OfxVersion"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول وتعيين تنسيق حفظ الملف."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/saveoptions/ofxversion/
 ---
 ## SaveOptions.OfxVersion property
 
-الحصول أو تعيين تنسيق ملف الحفظ.
+الحصول وتعيين تنسيق حفظ الملف.
 
 ```csharp
 public OfxVersionEnum OfxVersion { get; set; }
@@ -21,4 +21,4 @@ public OfxVersionEnum OfxVersion { get; set; }
 * namespace [Aspose.Finance.Ofx](../../saveoptions)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

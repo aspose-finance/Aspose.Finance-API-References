@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من ChangeUserInfoTransactionRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest فئة.
+title: "ChangeUserInfoTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا للفئة ChangeUserInfoTransactionRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinfotransactionrequest/
 ---
 ## ChangeUserInfoTransactionRequest constructor
 
-يقوم بإنشاء نسخة جديدة من [`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest) فئة.
+يُنشئ مثيلاً جديدًا للفئة [`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest).
 
 ```csharp
 public ChangeUserInfoTransactionRequest()
@@ -20,4 +20,4 @@ public ChangeUserInfoTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

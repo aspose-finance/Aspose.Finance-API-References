@@ -1,6 +1,6 @@
 ---
 title: "PaymentInstrument"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة أداة الدفع."
 type: docs
 weight: 1900
@@ -18,7 +18,7 @@ public class PaymentInstrument
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentInstrument](paymentinstrument)() | ينشئ مثيلاً جديداً من الفئة [`PaymentInstrument`](../paymentinstrument) class. |
+| [PaymentInstrument](paymentinstrument)() | ينشئ مثيلاً جديداً من [`PaymentInstrument`](../paymentinstrument) class. |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class PaymentInstrument
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SaveFormat
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين تنسيق ملف الحفظ.
+title: "SaveFormat"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول وتعيين تنسيق حفظ الملف."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/saveoptions/saveformat/
 ---
 ## SaveOptions.SaveFormat property
 
-الحصول أو تعيين تنسيق ملف الحفظ.
+الحصول وتعيين تنسيق حفظ الملف.
 
 ```csharp
 public SaveFormat SaveFormat { get; set; }
@@ -21,4 +21,4 @@ public SaveFormat SaveFormat { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../saveoptions)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

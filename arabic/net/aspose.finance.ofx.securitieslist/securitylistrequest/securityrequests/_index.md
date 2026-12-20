@@ -1,14 +1,14 @@
 ---
-title: SecurityRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول على أو تعيين مجموعة SecurityRequestaspose.finance.ofx.securitieslist/securityrequest.
+title: "طلبات الأمان"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة SecurityRequestaspose.finance.ofx.securitieslist/securityrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests/
 ---
 ## SecurityListRequest.SecurityRequests property
 
-الحصول على أو تعيين مجموعة [`SecurityRequest`](../../securityrequest).
+يحصل أو يعيّن مجموعة [`SecurityRequest`](../../securityrequest).
 
 ```csharp
 public List<SecurityRequest> SecurityRequests { get; set; }
@@ -21,4 +21,4 @@ public List<SecurityRequest> SecurityRequests { get; set; }
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

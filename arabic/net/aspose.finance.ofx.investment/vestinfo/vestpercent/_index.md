@@ -1,14 +1,14 @@
 ---
-title: VestPercent
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن النسبة المقدرة للاستحقاق وفقًا للتاريخ المقابل.
+title: "نسبة_الاستحقاق"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن النسبة المستحقة المقدرة في التاريخ المقابل."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/vestinfo/vestpercent/
 ---
 ## VestInfo.VestPercent property
 
-يحصل أو يعيّن النسبة المقدرة للاستحقاق وفقًا للتاريخ المقابل.
+يحصل أو يعيّن النسبة المستحقة المقدرة في التاريخ المقابل.
 
 ```csharp
 public string VestPercent { get; set; }
@@ -20,4 +20,4 @@ public string VestPercent { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

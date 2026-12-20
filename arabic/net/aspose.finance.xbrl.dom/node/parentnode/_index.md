@@ -1,7 +1,7 @@
 ---
-title: ParentNode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على العقدة الأب.
+title: "ParentNode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على العقدة الأب."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.xbrl.dom/node/parentnode/
@@ -20,4 +20,4 @@ public Node ParentNode { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

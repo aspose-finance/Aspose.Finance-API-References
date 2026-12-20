@@ -1,14 +1,14 @@
 ---
-title: GetContinuationChainByContinuationReference
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على سلسلة الاستمرار وفقًا لمرجع الاستمرار.
+title: "GetContinuationChainByContinuationReference"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على سلسلة الاستمرار وفقًا لإشارة الاستمرار."
 type: docs
 weight: 220
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontinuationchainbycontinuationreference/
 ---
 ## InlineXbrlDocument.GetContinuationChainByContinuationReference method
 
-يحصل على سلسلة الاستمرار وفقًا لمرجع الاستمرار.
+يحصل على سلسلة الاستمرار وفقًا لإشارة الاستمرار.
 
 ```csharp
 public List<InlineContinuation> GetContinuationChainByContinuationReference(
@@ -17,11 +17,11 @@ public List<InlineContinuation> GetContinuationChainByContinuationReference(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| continuationReference | String | The continuation reference |
+| continuationReference | String | مرجع الاستمرار |
 
 ### قيمة الإرجاع
 
-The continuation chain.
+سلسلة الاستمرار.
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ The continuation chain.
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

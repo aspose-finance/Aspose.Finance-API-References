@@ -1,14 +1,14 @@
 ---
-title: ContextEntity
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من ContextEntityaspose.finance.xbrl/contextentity فئة.
+title: "ContextEntity"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من الفئة ContextEntityaspose.finance.xbrl/contextentity."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/contextentity/contextentity/
 ---
 ## ContextEntity constructor
 
-ينشئ مثيلاً جديداً من [`ContextEntity`](../../contextentity) فئة.
+يُنشئ مثيلًا جديدًا من الفئة [`ContextEntity`](../../contextentity).
 
 ```csharp
 public ContextEntity(string identifierScheme, string identifier)
@@ -16,7 +16,7 @@ public ContextEntity(string identifierScheme, string identifier)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| identifierScheme | String | نظام المعرف. |
+| identifierScheme | String | مخطط المعرف. |
 | identifier | String | المعرف. |
 
 ### انظر أيضًا
@@ -25,4 +25,4 @@ public ContextEntity(string identifierScheme, string identifier)
 * namespace [Aspose.Finance.Xbrl](../../contextentity)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

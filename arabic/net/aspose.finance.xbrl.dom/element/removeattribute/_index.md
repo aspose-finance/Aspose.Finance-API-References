@@ -1,7 +1,7 @@
 ---
-title: RemoveAttribute
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يزيل سمة بالاسم.
+title: "RemoveAttribute"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يزيل سمة بالاسم."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.xbrl.dom/element/removeattribute/
@@ -28,4 +28,4 @@ public bool RemoveAttribute(string name)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

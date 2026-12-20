@@ -1,14 +1,14 @@
 ---
-title: TransferProcessingStatus
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـTransferProcessingStatusaspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus.
+title: "TransferProcessingStatus"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ TransferProcessingStatusaspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus/
 ---
 ## InterResponse.TransferProcessingStatus property
 
-يحصل أو يضبط `TransferProcessingStatus`.
+يحصل أو يعيّن الـ `TransferProcessingStatus`.
 
 ```csharp
 public TransferProcessingStatus TransferProcessingStatus { get; set; }
@@ -21,4 +21,4 @@ public TransferProcessingStatus TransferProcessingStatus { get; set; }
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

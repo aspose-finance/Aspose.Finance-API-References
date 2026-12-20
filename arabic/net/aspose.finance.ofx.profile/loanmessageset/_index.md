@@ -1,6 +1,6 @@
 ---
 title: "LoanMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل القرض."
 type: docs
 weight: 4590
@@ -18,13 +18,13 @@ public class LoanMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMessageSet](loanmessageset)() | ينشئ مثيلاً جديدًا من الفئة [`LoanMessageSet`](../loanmessageset). |
+| [LoanMessageSet](loanmessageset)() | يُنشئ مثيلاً جديدًا من الفئة [`LoanMessageSet`](../loanmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMessageSetV1](../../aspose.finance.ofx.profile/loanmessageset/loanmessagesetv1) { get; set; } | يحصل أو يضبط الـ [`LoanMessageSetV1`](./loanmessagesetv1). |
+| [LoanMessageSetV1](../../aspose.finance.ofx.profile/loanmessageset/loanmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`LoanMessageSetV1`](./loanmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class LoanMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "SecurityListRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب قائمة الأوراق المالية الإصدار 1."
 type: docs
 weight: 5240
@@ -18,7 +18,7 @@ public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1)() | ينشئ مثيلاً جديدًا من الفئة [`SecurityListRequestMessageSetV1`](../securitylistrequestmessagesetv1). |
+| [SecurityListRequestMessageSetV1](securitylistrequestmessagesetv1)() | ينشئ مثيلاً جديداً من الفئة [`SecurityListRequestMessageSetV1`](../securitylistrequestmessagesetv1). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class SecurityListRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

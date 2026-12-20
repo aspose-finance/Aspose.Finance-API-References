@@ -1,14 +1,14 @@
 ---
-title: PaymentResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة PaymentResponseaspose.finance.ofx.billpay/paymentresponse.
+title: "PaymentResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من PaymentResponseaspose.finance.ofx.billpay/paymentresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/paymentresponse/paymentresponse/
 ---
 ## PaymentResponse constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`PaymentResponse`](../../paymentresponse).
+يُنشئ مثيلاً جديدًا من [`PaymentResponse`](../../paymentresponse) فئة.
 
 ```csharp
 public PaymentResponse()
@@ -20,4 +20,4 @@ public PaymentResponse()
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

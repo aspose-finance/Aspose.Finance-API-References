@@ -1,7 +1,7 @@
 ---
-title: CashBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رصيد النقد المتاح لحساب 401k.
+title: "CashBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الرصيد النقدي المتاح لحساب 401k."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/investment401kbalance/cashbalance/
@@ -20,4 +20,4 @@ public string CashBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

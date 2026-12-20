@@ -1,14 +1,14 @@
 ---
-title: PositionOption
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة PositionOptionaspose.finance.ofx.investment/positionoption.
+title: "PositionOption"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من الفئة PositionOptionaspose.finance.ofx.investment/positionoption."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/positionoption/positionoption/
 ---
 ## PositionOption constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`PositionOption`](../../positionoption).
+يُنشئ مثيلاً جديدًا من [`PositionOption`](../../positionoption) class.
 
 ```csharp
 public PositionOption()
@@ -20,4 +20,4 @@ public PositionOption()
 * namespace [Aspose.Finance.Ofx.Investment](../../positionoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

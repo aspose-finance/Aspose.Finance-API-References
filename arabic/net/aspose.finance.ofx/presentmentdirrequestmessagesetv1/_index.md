@@ -1,6 +1,6 @@
 ---
 title: "PresentmentDirRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب دليل الفاتورة الإصدار 1."
 type: docs
 weight: 4330
@@ -24,7 +24,7 @@ public class PresentmentDirRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [FindBillerTransactionRequests](../../aspose.finance.ofx/presentmentdirrequestmessagesetv1/findbillertransactionrequests) { get; set; } | يحصل أو يعيّن مجموعة الـ [`FindBillerTransactionRequest`](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest). |
+| [FindBillerTransactionRequests](../../aspose.finance.ofx/presentmentdirrequestmessagesetv1/findbillertransactionrequests) { get; set; } | يحصل أو يضبط مجموعة الـ [`FindBillerTransactionRequest`](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class PresentmentDirRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

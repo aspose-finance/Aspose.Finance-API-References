@@ -1,6 +1,6 @@
 ---
 title: "BankResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة البنك الإصدار 1."
 type: docs
 weight: 810
@@ -18,7 +18,7 @@ public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | يقوم بتهيئة نسخة جديدة من الفئة [`BankResponseMessageSetV1`](../bankresponsemessagesetv1). |
+| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | يُنشئ مثيلًا جديدًا من الفئة [`BankResponseMessageSetV1`](../bankresponsemessagesetv1). |
 
 ## الخصائص
 
@@ -41,4 +41,4 @@ public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

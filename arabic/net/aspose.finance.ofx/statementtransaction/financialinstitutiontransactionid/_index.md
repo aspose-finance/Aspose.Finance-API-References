@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitutionTransactionId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرّف المعاملة الصادر عن المؤسسة المالية.
+title: "FinancialInstitutionTransactionId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين معرف المعاملة الصادر عن المؤسسة المالية."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/statementtransaction/financialinstitutiontransactionid/
 ---
 ## StatementTransaction.FinancialInstitutionTransactionId property
 
-يحصل أو يعيّن معرّف المعاملة الصادر عن المؤسسة المالية.
+الحصول أو تعيين معرف المعاملة الصادر عن المؤسسة المالية.
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
@@ -20,4 +20,4 @@ public string FinancialInstitutionTransactionId { get; set; }
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

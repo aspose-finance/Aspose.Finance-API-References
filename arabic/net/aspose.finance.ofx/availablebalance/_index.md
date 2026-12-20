@@ -1,6 +1,6 @@
 ---
 title: "AvailableBalance"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة الرصيد المتاح."
 type: docs
 weight: 220
@@ -18,18 +18,18 @@ public class AvailableBalance
 
 | الاسم | الوصف |
 | --- | --- |
-| [AvailableBalance](availablebalance)() | يُنشئ مثيلًا جديدًا من الفئة [`AvailableBalance`](../availablebalance) class. |
+| [AvailableBalance](availablebalance)() | إنشاء نسخة جديدة من الفئة [`AvailableBalance`](../availablebalance). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount) { get; set; } | يحصل أو يعيّن مقدار الرصيد المتاح. |
-| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof) { get; set; } | يحصل أو يعيّن تاريخ الرصيد. |
+| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount) { get; set; } | الحصول أو تعيين مقدار الرصيد المتاح. |
+| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof) { get; set; } | يحصل أو يضبط تاريخ الرصيد. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

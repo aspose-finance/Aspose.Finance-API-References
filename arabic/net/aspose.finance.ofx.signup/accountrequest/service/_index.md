@@ -1,14 +1,14 @@
 ---
-title: "Service"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن الخدمة التي سيتم إضافتها/تغييرها/حذفها."
+title: "الخدمة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الخدمة التي سيتم إضافتها/تغييرها/حذفها."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signup/accountrequest/service/
 ---
 ## AccountRequest.Service property
 
-يحصل أو يعيّن الخدمة التي سيتم إضافتها/تغييرها/حذفها.
+الحصول أو تعيين الخدمة التي سيتم إضافتها/تغييرها/حذفها.
 
 ```csharp
 public ServiceEnum Service { get; set; }
@@ -21,4 +21,4 @@ public ServiceEnum Service { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

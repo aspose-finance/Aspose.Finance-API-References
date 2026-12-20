@@ -1,14 +1,14 @@
 ---
-title: BillDetailTableType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط نوع الجدول.
+title: "BillDetailTableType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع الجدول."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype/
 ---
 ## BillTableStructureResponse.BillDetailTableType property
 
-يحصل أو يضبط نوع الجدول.
+يحصل أو يعيّن نوع الجدول.
 
 ```csharp
 public string BillDetailTableType { get; set; }
@@ -20,4 +20,4 @@ public string BillDetailTableType { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillerId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف الفاتور.
+title: "BillerId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين معرف الفاتورة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billerid/
 ---
 ## PresentmentListRequest.BillerId property
 
-يحصل أو يعيّن معرف الفاتور.
+الحصول على أو تعيين معرف الفاتورة.
 
 ```csharp
 public string BillerId { get; set; }
@@ -20,4 +20,4 @@ public string BillerId { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

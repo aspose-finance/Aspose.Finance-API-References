@@ -1,14 +1,14 @@
 ---
-title: PresentmentNotifyResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية PresentmentNotifyResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse.
+title: "PresentmentNotifyResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PresentmentNotifyResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse/
 ---
 ## PresentmentNotifyTransactionResponse.PresentmentNotifyResponse property
 
-يحصل أو يعيّن الخاصية `PresentmentNotifyResponse`.
+يحصل أو يعيّن `PresentmentNotifyResponse`.
 
 ```csharp
 public PresentmentNotifyResponse PresentmentNotifyResponse { get; set; }
@@ -21,4 +21,4 @@ public PresentmentNotifyResponse PresentmentNotifyResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

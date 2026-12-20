@@ -1,14 +1,14 @@
 ---
-title: MessageSets
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من مجموعات الرسائل التي تعتمد على AbstractMessageSetaspose.finance.ofx.profile/abstractmessageset.
+title: "مجموعات الرسائل"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة الرسائل التي تستند إلى AbstractMessageSetaspose.finance.ofx.profile/abstractmessageset."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/messagesetlist/messagesets/
 ---
 ## MessageSetList.MessageSets property
 
-يحصل أو يعيّن مجموعة من مجموعات الرسائل التي تعتمد على [`AbstractMessageSet`](../../abstractmessageset).
+يحصل أو يعيّن مجموعة الرسائل التي تستند إلى [`AbstractMessageSet`](../../abstractmessageset).
 
 ```csharp
 public List<AbstractMessageSet> MessageSets { get; set; }
@@ -21,4 +21,4 @@ public List<AbstractMessageSet> MessageSets { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

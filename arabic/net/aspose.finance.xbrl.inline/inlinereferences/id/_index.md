@@ -1,6 +1,6 @@
 ---
-title: "معرف"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "Id"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط المعرف الخاص بـ InlineReferencesaspose.finance.xbrl.inline/inlinereferences."
 type: docs
 weight: 10
@@ -20,4 +20,4 @@ public string Id { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringInterCancellationRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest.
+title: "RecurringInterCancellationRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُهيئ نسخة جديدة من الفئة RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.intertransfer/recurringintercancellationrequest/recurringintercancellationrequest/
 ---
 ## RecurringInterCancellationRequest constructor
 
-إنشاء نسخة جديدة من الفئة [`RecurringInterCancellationRequest`](../../recurringintercancellationrequest).
+يُهيئ نسخة جديدة من الفئة [`RecurringInterCancellationRequest`](../../recurringintercancellationrequest).
 
 ```csharp
 public RecurringInterCancellationRequest()
@@ -20,4 +20,4 @@ public RecurringInterCancellationRequest()
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

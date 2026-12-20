@@ -1,14 +1,14 @@
 ---
-title: ImageRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ImageRequestaspose.finance.ofx.image/imagetransactionrequest/imagerequest.
+title: "ImageRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ ImageRequestaspose.finance.ofx.image/imagetransactionrequest/imagerequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.image/imagetransactionrequest/imagerequest/
 ---
 ## ImageTransactionRequest.ImageRequest property
 
-الحصول أو تعيين `ImageRequest`.
+يحصل أو يعيّن الـ `ImageRequest`.
 
 ```csharp
 public ImageRequest ImageRequest { get; set; }
@@ -21,4 +21,4 @@ public ImageRequest ImageRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

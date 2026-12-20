@@ -1,14 +1,14 @@
 ---
-title: إعادة استثمار
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة Reinvestaspose.finance.ofx.investment/reinvest.
+title: "إعادة استثمار"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديدًا لـ Reinvestaspose.finance.ofx.investment/reinvest فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/reinvest/reinvest/
 ---
 ## Reinvest constructor
 
-تهيئة نسخة جديدة من الفئة [`Reinvest`](../../reinvest).
+ينشئ مثيلاً جديدًا لـ [`Reinvest`](../../reinvest) فئة.
 
 ```csharp
 public Reinvest()
@@ -20,4 +20,4 @@ public Reinvest()
 * namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

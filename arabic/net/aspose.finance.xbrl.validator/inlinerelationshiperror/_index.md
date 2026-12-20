@@ -1,6 +1,6 @@
 ---
 title: "InlineRelationshipError"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 8170
@@ -26,4 +26,4 @@ public class InlineRelationshipError : ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

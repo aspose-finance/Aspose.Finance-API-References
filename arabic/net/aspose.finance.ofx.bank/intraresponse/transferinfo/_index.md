@@ -1,14 +1,14 @@
 ---
-title: TransferInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط TransferInfoaspose.finance.ofx.bank/intraresponse/transferinfo.
+title: "TransferInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ TransferInfoaspose.finance.ofx.bank/intraresponse/transferinfo."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.bank/intraresponse/transferinfo/
 ---
 ## IntraResponse.TransferInfo property
 
-يحصل أو يضبط `TransferInfo`.
+يحصل أو يعيّن الـ `TransferInfo`.
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
@@ -21,4 +21,4 @@ public TransferInfo TransferInfo { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

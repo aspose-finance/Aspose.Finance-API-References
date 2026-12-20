@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من الفئة ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription.
+title: "ExtBankDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من فئة ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-إنشاء مثيل جديد من الفئة [`ExtBankDescription`](../../extbankdescription).
+يقوم بإنشاء نسخة جديدة من فئة [`ExtBankDescription`](../../extbankdescription).
 
 ```csharp
 public ExtBankDescription()
@@ -20,4 +20,4 @@ public ExtBankDescription()
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

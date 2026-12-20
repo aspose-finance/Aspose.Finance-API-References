@@ -1,14 +1,14 @@
 ---
-title: TaxW2ResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا من الفئة TaxW2ResponseMessageSetV1aspose.finance.ofx/taxw2responsemessagesetv1.
+title: "TaxW2ResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من TaxW2ResponseMessageSetV1aspose.finance.ofx/taxw2responsemessagesetv1 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2responsemessagesetv1/
 ---
 ## TaxW2ResponseMessageSetV1 constructor
 
-يُنشئ مثيلًا جديدًا من الفئة [`TaxW2ResponseMessageSetV1`](../../taxw2responsemessagesetv1).
+تهيئة نسخة جديدة من [`TaxW2ResponseMessageSetV1`](../../taxw2responsemessagesetv1) class.
 
 ```csharp
 public TaxW2ResponseMessageSetV1()
@@ -20,4 +20,4 @@ public TaxW2ResponseMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

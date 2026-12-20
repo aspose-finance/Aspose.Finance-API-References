@@ -1,14 +1,14 @@
 ---
-title: MiddleName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الاسم الأوسط للمستخدم.
+title: "MiddleName"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الاسم الأوسط للمستخدم."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.signup/enrollrequest/middlename/
 ---
 ## EnrollRequest.MiddleName property
 
-يحصل أو يعيّن الاسم الأوسط للمستخدم.
+يحصل أو يضبط الاسم الأوسط للمستخدم.
 
 ```csharp
 public string MiddleName { get; set; }
@@ -20,4 +20,4 @@ public string MiddleName { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

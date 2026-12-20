@@ -1,7 +1,7 @@
 ---
-title: NewUserPassword
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن كلمة مرور المستخدم الجديدة.
+title: "NewUserPassword"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن كلمة مرور المستخدم الجديدة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/pinchangerequest/newuserpassword/
@@ -20,4 +20,4 @@ public string NewUserPassword { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

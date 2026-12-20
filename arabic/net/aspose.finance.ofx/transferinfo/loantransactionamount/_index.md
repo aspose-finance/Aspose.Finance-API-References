@@ -1,7 +1,7 @@
 ---
-title: LoanTransactionAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن قيمة LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount.
+title: "LoanTransactionAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن قيمة LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/transferinfo/loantransactionamount/
@@ -21,4 +21,4 @@ public LoanTransactionAmount LoanTransactionAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../transferinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

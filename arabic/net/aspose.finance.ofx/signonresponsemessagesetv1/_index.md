@@ -1,6 +1,6 @@
 ---
 title: "SignonResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة تسجيل الدخول الإصدار 1."
 type: docs
 weight: 5470
@@ -18,15 +18,15 @@ public class SignonResponseMessageSetV1 : AbstractResponseMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignonResponseMessageSetV1](signonresponsemessagesetv1)() | ينشئ مثيلاً جديداً من الفئة [`SignonResponseMessageSetV1`](../signonresponsemessagesetv1) class. |
+| [SignonResponseMessageSetV1](signonresponsemessagesetv1)() | يُنشئ مثيلًا جديدًا من الفئة [`SignonResponseMessageSetV1`](../signonresponsemessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ChallengeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse) { get; set; } | يحصل أو يعيّن الـ [`ChallengeTransactionResponse`](../../aspose.finance.ofx.signon/challengetransactionresponse). |
-| [PinChangeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/pinchangetransactionresponse) { get; set; } | يحصل أو يعيّن الـ [`PinChangeTransactionResponse`](../../aspose.finance.ofx.signon/pinchangetransactionresponse). |
-| [SignonResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/signonresponse) { get; set; } | يحصل أو يعيّن الـ [`SignonResponse`](../../aspose.finance.ofx.signon/signonresponse). |
+| [ChallengeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse) { get; set; } | يحصل أو يعيّن [`ChallengeTransactionResponse`](../../aspose.finance.ofx.signon/challengetransactionresponse). |
+| [PinChangeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/pinchangetransactionresponse) { get; set; } | يحصل أو يعيّن [`PinChangeTransactionResponse`](../../aspose.finance.ofx.signon/pinchangetransactionresponse). |
+| [SignonResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/signonresponse) { get; set; } | يحصل أو يعيّن [`SignonResponse`](../../aspose.finance.ofx.signon/signonresponse). |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class SignonResponseMessageSetV1 : AbstractResponseMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

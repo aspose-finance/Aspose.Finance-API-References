@@ -1,14 +1,14 @@
 ---
-title: TaxW2Request
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلًا جديدًا من TaxW2Requestaspose.finance.ofx.taxw2/taxw2request class.
+title: "TaxW2Request"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من TaxW2Requestaspose.finance.ofx.taxw2/taxw2request فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2request/taxw2request/
 ---
 ## TaxW2Request constructor
 
-ينشئ مثيلًا جديدًا من [`TaxW2Request`](../../taxw2request) class.
+يقوم بإنشاء نسخة جديدة من [`TaxW2Request`](../../taxw2request) فئة.
 
 ```csharp
 public TaxW2Request()
@@ -20,4 +20,4 @@ public TaxW2Request()
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2request)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

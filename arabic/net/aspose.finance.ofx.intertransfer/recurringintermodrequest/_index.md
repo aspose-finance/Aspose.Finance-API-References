@@ -1,6 +1,6 @@
 ---
 title: "RecurringInterModRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تعديل التحويل المتكرر بين البنوك."
 type: docs
 weight: 2520
@@ -18,16 +18,16 @@ public class RecurringInterModRequest : AbstractRecurringInterRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [RecurringInterModRequest](recurringintermodrequest)() | يُنشئ مثيلاً جديداً من الفئة [`RecurringInterModRequest`](../recurringintermodrequest). |
+| [RecurringInterModRequest](recurringintermodrequest)() | يُنشئ مثيلاً جديدًا لفئة [`RecurringInterModRequest`](../recurringintermodrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest) { get; set; } | يحصل أو يعيّن الـ[`InterRequest`](./interrequest). |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending) { get; set; } | يحصل أو يعيّن علم تعديل القيد. إذا قام العميل بتعيين هذا العلم، يجب على الخادم تعديل القيد والتحويلات المستقبلية. |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions) { get; set; } | يحصل أو يضبط الـ[`RecurringInstructions`](./recurringinstructions). |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من الخادم للنموذج الجاري تعديله. |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest) { get; set; } | يحصل أو يعيّن الـ [`InterRequest`](./interrequest). |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending) { get; set; } | يحصل أو يعيّن علم التعديل المعلق. إذا قام العميل بتعيين هذا العلم، يجب على الخادم تعديل التحويلات المعلقة والمستقبلية. |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions) { get; set; } | يحصل أو يعيّن الـ[`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid) { get; set; } | يحصل أو يعيّن المعرف الذي يعيّنه الخادم للنموذج الجاري تعديله. |
 
 ### انظر أيضًا
 
@@ -35,4 +35,4 @@ public class RecurringInterModRequest : AbstractRecurringInterRequest
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

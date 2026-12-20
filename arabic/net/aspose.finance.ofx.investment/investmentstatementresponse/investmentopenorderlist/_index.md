@@ -1,14 +1,14 @@
 ---
-title: InvestmentOpenOrderList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين InvestmentOpenOrderListaspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist.
+title: "InvestmentOpenOrderList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو الضبط InvestmentOpenOrderListaspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist/
 ---
 ## InvestmentStatementResponse.InvestmentOpenOrderList property
 
-الحصول أو تعيين `InvestmentOpenOrderList`.
+الحصول أو الضبط `InvestmentOpenOrderList`.
 
 ```csharp
 public InvestmentOpenOrderList InvestmentOpenOrderList { get; set; }
@@ -21,4 +21,4 @@ public InvestmentOpenOrderList InvestmentOpenOrderList { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

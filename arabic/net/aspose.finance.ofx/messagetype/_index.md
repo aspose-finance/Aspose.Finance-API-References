@@ -1,6 +1,6 @@
 ---
 title: "MessageType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة نوع سلسلة الرسالة."
 type: docs
 weight: 4180
@@ -18,7 +18,7 @@ public class MessageType : AbstractStringType
 
 | الاسم | الوصف |
 | --- | --- |
-| [MessageType](messagetype)() | ينشئ مثلاً جديدًا من الفئة [`MessageType`](../messagetype) class. |
+| [MessageType](messagetype)() | ينشئ مثيلاً جديدًا من الفئة [`MessageType`](../messagetype) class. |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class MessageType : AbstractStringType
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

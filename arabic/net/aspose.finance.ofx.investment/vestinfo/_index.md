@@ -1,7 +1,7 @@
 ---
-title: "معلومات الاستحقاق"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تواريخ تغيير الاستحقاق. توفر نسبة الاستحقاق في أي تاريخ ماضي أو حالي أو مستقبلي."
+title: "VestInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تواريخ تغيير الاستحقاق. يوفّر نسبة الاستحقاق في أي تاريخ ماضي أو حالي أو مستقبلي معين."
 type: docs
 weight: 3600
 url: /ar/net/aspose.finance.ofx.investment/vestinfo/
@@ -18,18 +18,18 @@ public class VestInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [VestInfo](vestinfo)() | يُنشئ مثيلاً جديدًا للفئة [`VestInfo`](../vestinfo). |
+| [VestInfo](vestinfo)() | يُنشئ نسخة جديدة من الفئة [`VestInfo`](../vestinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate) { get; set; } | يحصل أو يعيّن التاريخ الذي تتغير فيه نسبة الاستحقاق. الافتراضي هو أن نسبة الاستحقاق تُطبق على التاريخ الحالي. |
-| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent) { get; set; } | يحصل أو يعيّن النسبة المقدرة للاستحقاق وفقًا للتاريخ المقابل. |
+| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate) { get; set; } | يحصل أو يعيّن التاريخ الذي تتغيّر فيه نسبة الاستحقاق. الافتراضي هو أن النسبة المستحقة تُطبق على التاريخ الحالي. |
+| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent) { get; set; } | يحصل أو يعيّن النسبة المستحقة المقدرة في التاريخ المقابل. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: TargetNamespace
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مساحة الاسم الهدف للمخطط.
+title: "TargetNamespace"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مساحة الاسم الهدف للمخطط."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.xbrl/schemaref/targetnamespace/
@@ -20,4 +20,4 @@ public string TargetNamespace { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../schemaref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

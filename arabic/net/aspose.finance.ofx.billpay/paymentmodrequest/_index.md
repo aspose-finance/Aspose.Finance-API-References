@@ -1,6 +1,6 @@
 ---
 title: "PaymentModRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تعديل الدفع."
 type: docs
 weight: 1180
@@ -18,14 +18,14 @@ public class PaymentModRequest : AbstractPaymentRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentModRequest](paymentmodrequest)() | يُنشئ مثيلاً جديدًا من الفئة [`PaymentModRequest`](../paymentmodrequest). |
+| [PaymentModRequest](paymentmodrequest)() | ينشئ مثيلاً جديداً من الفئة [`PaymentModRequest`](../paymentmodrequest) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo) { get; set; } | يحصل أو يضبط الـ[`PaymentInfo`](./paymentinfo). |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid) { get; set; } | يحصل أو يضبط المعرف المخصص من الخادم للدفعة التي يتم تعديلها. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo) { get; set; } | يحصل أو يعيّن الـ[`PaymentInfo`](./paymentinfo). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من الخادم للدفعة التي يتم تعديلها. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class PaymentModRequest : AbstractPaymentRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "AbstractInvestmentSellTransaction"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة أساسية مجردة للفئات المتعلقة بمعاملات بيع الاستثمار."
 type: docs
 weight: 2630
@@ -18,7 +18,7 @@ public class AbstractInvestmentSellTransaction : AbstractInvestmentTransactionBa
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | يحصل أو يضبط الـ [`InvestmentSell`](./investmentsell). |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | يحصل أو يعيّن الـ[`InvestmentSell`](./investmentsell). |
 
 ### انظر أيضًا
 
@@ -26,4 +26,4 @@ public class AbstractInvestmentSellTransaction : AbstractInvestmentTransactionBa
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

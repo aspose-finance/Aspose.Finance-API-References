@@ -1,14 +1,14 @@
 ---
-title: Tax1098TransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلًا جديدًا من الفئة Tax1098TransactionResponseaspose.finance.ofx.tax1098/tax1098transactionresponse.
+title: "Tax1098TransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ Tax1098TransactionResponseaspose.finance.ofx.tax1098/tax1098transactionresponse class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098transactionresponse/
 ---
 ## Tax1098TransactionResponse constructor
 
-ينشئ مثيلًا جديدًا من الفئة [`Tax1098TransactionResponse`](../../tax1098transactionresponse).
+ينشئ مثيلاً جديداً لـ [`Tax1098TransactionResponse`](../../tax1098transactionresponse) class.
 
 ```csharp
 public Tax1098TransactionResponse()
@@ -20,4 +20,4 @@ public Tax1098TransactionResponse()
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

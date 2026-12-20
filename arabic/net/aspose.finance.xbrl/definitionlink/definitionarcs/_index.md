@@ -1,14 +1,14 @@
 ---
-title: DefinitionArcs
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يجلب مجموعة DefinitionArcaspose.finance.xbrl/definitionarc.
+title: "DefinitionArcs"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة DefinitionArcaspose.finance.xbrl/definitionarc."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/definitionlink/definitionarcs/
 ---
 ## DefinitionLink.DefinitionArcs property
 
-يجلب مجموعة [`DefinitionArc`](../../definitionarc).
+يحصل على مجموعة من [`DefinitionArc`](../../definitionarc).
 
 ```csharp
 public List<DefinitionArc> DefinitionArcs { get; }
@@ -21,4 +21,4 @@ public List<DefinitionArc> DefinitionArcs { get; }
 * namespace [Aspose.Finance.Xbrl](../../definitionlink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BankRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بتهيئة نسخة جديدة من BankRequestMessageSetV1aspose.finance.ofx/bankrequestmessagesetv1 class.
+title: "BankRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديدًا من BankRequestMessageSetV1aspose.finance.ofx/bankrequestmessagesetv1 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/bankrequestmessagesetv1/bankrequestmessagesetv1/
 ---
 ## BankRequestMessageSetV1 constructor
 
-يقوم بتهيئة نسخة جديدة من [`BankRequestMessageSetV1`](../../bankrequestmessagesetv1) class.
+ينشئ مثيلاً جديدًا من [`BankRequestMessageSetV1`](../../bankrequestmessagesetv1) class.
 
 ```csharp
 public BankRequestMessageSetV1()
@@ -20,4 +20,4 @@ public BankRequestMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

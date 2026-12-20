@@ -1,14 +1,14 @@
 ---
-title: AvailableAccountStatus
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: True إذا كان الخادم يستطيع توفير معلومات عن الحسابات التي يكون فيها SVCSTATUS متاحًا False يعني أن العميل يجب أن يتوقع طلب المستخدم لمعلومات حساب محددة.
+title: "AvailableAccountStatus"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "صحيح إذا كان الخادم يمكنه توفير معلومات حول الحسابات التي يكون فيها SVCSTATUS متاحًا. خطأ يعني أن العميل يجب أن يتوقع طلب معلومات حساب محددة من المستخدم."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/signupmessagesetv1/availableaccountstatus/
 ---
 ## SignupMessageSetV1.AvailableAccountStatus property
 
-صحيح إذا كان الخادم يمكنه توفير معلومات عن الحسابات التي تتوفر فيها SVCSTATUS، خطأ يعني أن العميل يجب أن يتوقع طلب معلومات حساب محددة من المستخدم.
+صحيح إذا كان الخادم يستطيع توفير معلومات عن الحسابات التي تتوفر فيها حالة SVCSTATUS، وخطأ يعني أن العميل يجب أن يتوقع طلب معلومات حساب محددة من المستخدم.
 
 ```csharp
 public bool AvailableAccountStatus { get; set; }
@@ -20,4 +20,4 @@ public bool AvailableAccountStatus { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

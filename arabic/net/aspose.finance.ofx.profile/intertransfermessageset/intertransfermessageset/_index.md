@@ -1,14 +1,14 @@
 ---
-title: InterTransferMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset class.
+title: "InterTransferMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بتهيئة نسخة جديدة من الفئة InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessageset/
 ---
 ## InterTransferMessageSet constructor
 
-ينشئ مثيلاً جديدًا من [`InterTransferMessageSet`](../../intertransfermessageset) class.
+يقوم بتهيئة نسخة جديدة من الفئة [`InterTransferMessageSet`](../../intertransfermessageset).
 
 ```csharp
 public InterTransferMessageSet()
@@ -20,4 +20,4 @@ public InterTransferMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

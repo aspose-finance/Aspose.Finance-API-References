@@ -1,14 +1,14 @@
 ---
 title: "المستفيد"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط معلومات الفوترة الكاملة Payeeaspose.finance.ofx.billpay/paymentinfo/payee."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معلومات الفوترة الكاملة لـ Payeeaspose.finance.ofx.billpay/paymentinfo/payee."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.billpay/paymentinfo/payee/
 ---
 ## PaymentInfo.Payee property
 
-يحصل أو يضبط معلومات الفوترة الكاملة `Payee`.
+يحصل أو يعيّن معلومات الفوترة الكاملة لـ `Payee`.
 
 ```csharp
 public Payee Payee { get; set; }
@@ -21,4 +21,4 @@ public Payee Payee { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

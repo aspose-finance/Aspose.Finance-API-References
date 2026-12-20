@@ -1,14 +1,14 @@
 ---
-title: FeeMessage
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن وصف الرسوم.
+title: "FeeMessage"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط وصف الرسوم."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
 ---
 ## StopCheckResponse.FeeMessage property
 
-يحصل أو يعيّن وصف الرسوم.
+يحصل أو يضبط وصف الرسوم.
 
 ```csharp
 public string FeeMessage { get; set; }
@@ -20,4 +20,4 @@ public string FeeMessage { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

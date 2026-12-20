@@ -1,14 +1,14 @@
 ---
-title: PostEndDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ الانتهاء لبيانات المعاملات لهذا البيان.
+title: "PostEndDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ انتهاء بيانات المعاملات لهذا البيان."
 type: docs
 weight: 270
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/postenddate/
 ---
 ## CreditCardClosing.PostEndDate property
 
-يحصل أو يعيّن تاريخ الانتهاء لبيانات المعاملات لهذا البيان.
+يحصل أو يعيّن تاريخ انتهاء بيانات المعاملات لهذا البيان.
 
 ```csharp
 public string PostEndDate { get; set; }
@@ -20,4 +20,4 @@ public string PostEndDate { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

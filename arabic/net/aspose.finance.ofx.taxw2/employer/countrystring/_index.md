@@ -1,14 +1,14 @@
 ---
-title: CountryString
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الدولة دون اختصار.
+title: "CountryString"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الدولة دون اختصار."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.taxw2/employer/countrystring/
 ---
 ## Employer.CountryString property
 
-الحصول أو تعيين الدولة، لا تقصر.
+يحصل أو يعيّن البلد، لا تقصر.
 
 ```csharp
 public string CountryString { get; set; }
@@ -20,4 +20,4 @@ public string CountryString { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

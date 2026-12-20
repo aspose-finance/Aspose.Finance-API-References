@@ -1,14 +1,14 @@
 ---
-title: TypedMemberElement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على عنصر العضو إذا كان عضواً في بُعد مكتوب.
+title: "TypedMemberElement"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على عنصر العضو إذا كان عضو بُعد مكتوب."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/dimensionmember/typedmemberelement/
 ---
 ## DimensionMember.TypedMemberElement property
 
-يحصل على عنصر العضو إذا كان عضو بُعد مكتوب.
+يحصل على عنصر العضو إذا كان عضواً مكتوباً في البُعد.
 
 ```csharp
 public Element TypedMemberElement { get; }
@@ -21,4 +21,4 @@ public Element TypedMemberElement { get; }
 * namespace [Aspose.Finance.Xbrl](../../dimensionmember)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

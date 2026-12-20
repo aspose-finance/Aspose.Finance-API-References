@@ -1,6 +1,6 @@
 ---
 title: "OtherInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "استخدم هذه الفئة لأنواع الأوراق المالية غير الديون وصناديق الاستثمار المشتركة والخيارات والأسهم."
 type: docs
 weight: 5140
@@ -8,7 +8,7 @@ url: /ar/net/aspose.finance.ofx.securitieslist/otherinfo/
 ---
 ## OtherInfo class
 
-استخدم هذه الفئة لأنواع الأوراق المالية غير الديون، الصناديق المشتركة، الخيارات، والأسهم.
+استخدم هذه الفئة لأنواع الأوراق المالية غير الديون والصناديق المشتركة والخيارات والأسهم.
 
 ```csharp
 public class OtherInfo : AbstractSecurityInfo
@@ -18,16 +18,16 @@ public class OtherInfo : AbstractSecurityInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [OtherInfo](otherinfo)() | يُنشئ مثيلًا جديدًا من الفئة [`OtherInfo`](../otherinfo). |
+| [OtherInfo](otherinfo)() | ينشئ مثيلًا جديدًا من الفئة [`OtherInfo`](../otherinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/otherinfo/assetclass) { get; set; } | يحصل أو يضبط فئة الأصل. |
-| [FIAssetClass](../../aspose.finance.ofx.securitieslist/otherinfo/fiassetclass) { get; set; } | يحصل أو يضبط سلسلة النص التي تحتوي على فئة أصل معرفة من قبل FI. |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | يحصل أو يضبط الـ [`GeneralSecurityInfo`](../generalsecurityinfo). |
-| [TypeDescription](../../aspose.finance.ofx.securitieslist/otherinfo/typedescription) { get; set; } | يحصل أو يعيّن وصف نوع الورقة المالية. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/otherinfo/assetclass) { get; set; } | يحصل أو يعيّن فئة الأصل. |
+| [FIAssetClass](../../aspose.finance.ofx.securitieslist/otherinfo/fiassetclass) { get; set; } | يحصل أو يعيّن سلسلة النص التي تحتوي على فئة أصل معرفة من قبل FI. |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | يحصل أو يعيّن الـ[`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [TypeDescription](../../aspose.finance.ofx.securitieslist/otherinfo/typedescription) { get; set; } | يحصل أو يضبط وصف نوع الورقة المالية. |
 
 ### انظر أيضًا
 
@@ -35,4 +35,4 @@ public class OtherInfo : AbstractSecurityInfo
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

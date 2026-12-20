@@ -1,7 +1,7 @@
 ---
-title: GetLabel
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على تسمية المفهوم من روابط التسمية.
+title: "GetLabel"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على تسمية المفهوم من روابط التسمية."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.xbrl/concept/getlabel/
@@ -28,4 +28,4 @@ public string GetLabel(string preferredLabel)
 * namespace [Aspose.Finance.Xbrl](../../concept)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: StopCheckProfile
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثلاً جديداً من StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile فئة.
+title: "StopCheckProfile"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-يُنشئ مثيلًا جديدًا من الفئة [`StopCheckProfile`](../../stopcheckprofile).
+تهيئة نسخة جديدة من [`StopCheckProfile`](../../stopcheckprofile) فئة.
 
 ```csharp
 public StopCheckProfile()
@@ -20,4 +20,4 @@ public StopCheckProfile()
 * namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

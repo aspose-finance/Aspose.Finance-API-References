@@ -1,14 +1,14 @@
 ---
-title: EnrollTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من EnrollTransactionRequestaspose.finance.ofx/signup/enrolltransactionrequest.
+title: "EnrollTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من EnrollTransactionRequestaspose.finance.ofx.signup/enrolltransactionrequest."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx/signuprequestmessagesetv1/enrolltransactionrequests/
 ---
 ## SignupRequestMessageSetV1.EnrollTransactionRequests property
 
-يحصل أو يضبط مجموعة من [`EnrollTransactionRequest`](../../../aspose.finance.ofx/signup/enrolltransactionrequest).
+يحصل أو يضبط مجموعة من [`EnrollTransactionRequest`](../../../aspose.finance.ofx.signup/enrolltransactionrequest).
 
 ```csharp
 public List<EnrollTransactionRequest> EnrollTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<EnrollTransactionRequest> EnrollTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

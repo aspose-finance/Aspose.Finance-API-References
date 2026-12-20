@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailSyncRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من PresentmentMailSyncRequestaspose.finance.ofx.billerdelivery/presentmentmailsyncrequest.
+title: "PresentmentMailSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة من PresentmentMailSyncRequestaspose.finance.ofx.billerdelivery/presentmentmailsyncrequest."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailsyncrequests/
 ---
 ## PresentmentDeliveryRequestMessageSetV1.PresentmentMailSyncRequests property
 
-يحصل أو يعيّن مجموعة من [`PresentmentMailSyncRequest`](../../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest).
+الحصول أو تعيين مجموعة من [`PresentmentMailSyncRequest`](../../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest).
 
 ```csharp
 public List<PresentmentMailSyncRequest> PresentmentMailSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<PresentmentMailSyncRequest> PresentmentMailSyncRequests { get; set; 
 * namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

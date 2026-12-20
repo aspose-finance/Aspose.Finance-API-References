@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من MFAChallengeResponseaspose.finance.ofx.signon/mfachallengeresponse فئة.
+title: "MFAChallengeResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ MFAChallengeResponseaspose.finance.ofx.signon/mfachallengeresponse class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signon/mfachallengeresponse/mfachallengeresponse/
 ---
 ## MFAChallengeResponse constructor
 
-ينشئ مثيلاً جديدًا من [`MFAChallengeResponse`](../../mfachallengeresponse) فئة.
+ينشئ مثيلاً جديداً لـ [`MFAChallengeResponse`](../../mfachallengeresponse) class.
 
 ```csharp
 public MFAChallengeResponse()
@@ -20,4 +20,4 @@ public MFAChallengeResponse()
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

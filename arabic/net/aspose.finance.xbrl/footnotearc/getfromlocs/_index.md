@@ -1,7 +1,7 @@
 ---
-title: GetFromLocs
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة من Locaspose.finance.xbrl/loc في FootnoteArcaspose.finance.xbrl/footnotearc.
+title: "GetFromLocs"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة من Locaspose.finance.xbrl/loc في FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/footnotearc/getfromlocs/
@@ -16,7 +16,7 @@ public List<Loc> GetFromLocs()
 
 ### قيمة الإرجاع
 
-The collection of from [`Loc`](../../loc).
+المجموعة من [`Loc`](../../loc).
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ The collection of from [`Loc`](../../loc).
 * namespace [Aspose.Finance.Xbrl](../../footnotearc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

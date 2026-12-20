@@ -1,6 +1,6 @@
 ---
 title: "BillPayMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل دفع الفواتير."
 type: docs
 weight: 4410
@@ -18,13 +18,13 @@ public class BillPayMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPayMessageSet](billpaymessageset)() | يُنشئ مثيلاً جديدًا لـ [`BillPayMessageSet`](../billpaymessageset) فئة. |
+| [BillPayMessageSet](billpaymessageset)() | ينشئ مثيلاً جديداً من الفئة [`BillPayMessageSet`](../billpaymessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | يحصل أو يضبط الـ [`BillPayMessageSetV1`](./billpaymessagesetv1). |
+| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`BillPayMessageSetV1`](./billpaymessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class BillPayMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

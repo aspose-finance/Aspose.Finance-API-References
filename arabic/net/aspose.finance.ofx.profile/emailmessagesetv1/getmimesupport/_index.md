@@ -1,14 +1,14 @@
 ---
-title: GetMimeSupport
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يدعم GetMimeRequestaspose.finance.ofx.email/getmimerequest.
+title: "GetMimeSupport"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم GetMimeRequestaspose.finance.ofx.email/getmimerequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/
 ---
 ## EmailMessageSetV1.GetMimeSupport property
 
-يحصل أو يضبط ما إذا كان يدعم [`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest).
+يحصل أو يعيّن ما إذا كان يدعم [`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest).
 
 ```csharp
 public bool GetMimeSupport { get; set; }
@@ -20,4 +20,4 @@ public bool GetMimeSupport { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

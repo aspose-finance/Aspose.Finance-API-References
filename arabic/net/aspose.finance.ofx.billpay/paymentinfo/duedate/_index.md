@@ -1,14 +1,14 @@
 ---
-title: DueDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين تاريخ استحقاق الدفع أو التاريخ الذي يجب استلام الدفع فيه من قبل المستفيد.
+title: "DueDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ استحقاق الدفع أو التاريخ الذي يجب أن يتلقى فيه المستلم الدفع."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billpay/paymentinfo/duedate/
 ---
 ## PaymentInfo.DueDate property
 
-الحصول أو تعيين تاريخ استحقاق الدفع أو التاريخ الذي يجب استلام الدفع فيه من قبل المستفيد.
+يحصل أو يعيّن تاريخ استحقاق الدفع أو التاريخ الذي يجب أن يتلقى فيه المستلم الدفع.
 
 ```csharp
 public string DueDate { get; set; }
@@ -20,4 +20,4 @@ public string DueDate { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

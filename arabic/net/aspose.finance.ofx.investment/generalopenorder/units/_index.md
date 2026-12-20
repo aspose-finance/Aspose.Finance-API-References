@@ -1,14 +1,14 @@
 ---
 title: "الوحدات"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن كمية الورقة المالية التي يتعلق بها الأمر المفتوح."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن كمية الأوراق المالية التي يخصها الأمر المفتوح."
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/units/
 ---
 ## GeneralOpenOrder.Units property
 
-يحصل أو يعيّن كمية الورقة المالية التي يتعلق بها الأمر المفتوح.
+يحصل أو يعيّن كمية الأوراق المالية التي يخصها الأمر المفتوح.
 
 ```csharp
 public string Units { get; set; }
@@ -20,4 +20,4 @@ public string Units { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

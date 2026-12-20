@@ -1,7 +1,7 @@
 ---
-title: ExportToXbrl
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تصدير إلى ملف xbrl.
+title: "ExportToXbrl"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تصدير إلى ملف xbrl."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
@@ -36,7 +36,7 @@ public void ExportToXbrl(Stream stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | تيار | تيار ملف مستند XBRL. |
+| fileName | دفق | دفق ملف مستند XBRL. |
 
 ### انظر أيضًا
 
@@ -65,4 +65,4 @@ public XbrlDocument ExportToXbrl()
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

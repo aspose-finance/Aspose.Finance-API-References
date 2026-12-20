@@ -1,14 +1,14 @@
 ---
-title: Unit
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة Unitaspose.finance.xbrl/unit.
+title: "Unit"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة Unitaspose.finance.xbrl/unit."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/unit/unit/
 ---
 ## Unit constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`Unit`](../../unit).
+ينشئ مثيلاً جديداً من الفئة [`Unit`](../../unit).
 
 ```csharp
 public Unit(UnitType type)
@@ -25,4 +25,4 @@ public Unit(UnitType type)
 * namespace [Aspose.Finance.Xbrl](../../unit)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

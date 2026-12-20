@@ -1,6 +1,6 @@
 ---
 title: "EmailMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل البريد الإلكتروني."
 type: docs
 weight: 4490
@@ -18,13 +18,13 @@ public class EmailMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmailMessageSet](emailmessageset)() | إنشاء نسخة جديدة من الفئة [`EmailMessageSet`](../emailmessageset). |
+| [EmailMessageSet](emailmessageset)() | ينشئ مثيلًا جديدًا من الفئة [`EmailMessageSet`](../emailmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1) { get; set; } | الحصول أو الضبط للـ [`EmailMessageSetV1`](./emailmessagesetv1). |
+| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`EmailMessageSetV1`](./emailmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class EmailMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "BillPaymentStatusCounts"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة عدد حالات دفع الفاتورة."
 type: docs
 weight: 1450
@@ -18,18 +18,18 @@ public class BillPaymentStatusCounts
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPaymentStatusCounts](billpaymentstatuscounts)() | يُنشئ نسخةً جديدةً من الفئة [`BillPaymentStatusCounts`](../billpaymentstatuscounts). |
+| [BillPaymentStatusCounts](billpaymentstatuscounts)() | ينشئ مثيلًا جديدًا من الفئة [`BillPaymentStatusCounts`](../billpaymentstatuscounts). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpaymentstatuscode) { get; set; } | يحصل أو يعيّن رمز حالة دفعة الفاتورة. |
-| [Count](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/count) { get; set; } | يحصل أو يعيّن عدد الفواتير ذات رمز حالة دفع الفاتورة المحدد. |
+| [BillPaymentStatusCode](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpaymentstatuscode) { get; set; } | يحصل أو يضبط رمز حالة دفع الفاتورة. |
+| [Count](../../aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/count) { get; set; } | يحصل أو يعيّن عدد الفواتير التي لها رمز حالة سداد الفاتورة المحدد. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

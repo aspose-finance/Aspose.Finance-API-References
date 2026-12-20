@@ -1,7 +1,7 @@
 ---
-title: TransferProfile
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ TransferProfileaspose.finance.ofx.profile/bankmessagesetv1/transferprofile.
+title: "TransferProfile"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن TransferProfileaspose.finance.ofx.profile/bankmessagesetv1/transferprofile."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.profile/bankmessagesetv1/transferprofile/
@@ -21,4 +21,4 @@ public TransferProfile TransferProfile { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

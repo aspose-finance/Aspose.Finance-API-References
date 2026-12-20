@@ -1,14 +1,14 @@
 ---
-title: "خيار الإغلاق"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة إغلاق مركز استثماري لصفقة خيار."
+title: "ClosureOption"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة إغلاق موقع استثماري لمعاملة خيار."
 type: docs
 weight: 2740
 url: /ar/net/aspose.finance.ofx.investment/closureoption/
 ---
 ## ClosureOption class
 
-فئة إغلاق مركز استثماري لصفقة خيار.
+فئة إغلاق موقع استثماري لمعاملة خيار.
 
 ```csharp
 public class ClosureOption : AbstractInvestmentTransaction
@@ -18,20 +18,20 @@ public class ClosureOption : AbstractInvestmentTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClosureOption](closureoption)() | يُنشئ مثيلاً جديدًا للفئة [`ClosureOption`](../closureoption). |
+| [ClosureOption](closureoption)() | يُنشئ نسخة جديدة من الفئة [`ClosureOption`](../closureoption). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Gain](../../aspose.finance.ofx.investment/closureoption/gain) { get; set; } | يحصل أو يعيّن إجمالي الربح. |
+| [Gain](../../aspose.finance.ofx.investment/closureoption/gain) { get; set; } | يحصل أو يعيّن الربح الكلي. |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | يحصل أو يضبط الـ[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
 | [OptionAction](../../aspose.finance.ofx.investment/closureoption/optionaction) { get; set; } | يحصل أو يعيّن نوع إجراء الخيار. |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/closureoption/relatefitransactionid) { get; set; } | يحصل أو يعيّن معرف الصفقة المرتبطة. |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/closureoption/relatefitransactionid) { get; set; } | يحصل أو يعيّن معرف العملية المرتبطة. |
 | [SecurityId](../../aspose.finance.ofx.investment/closureoption/securityid) { get; set; } | يحصل أو يضبط الـ[`SecurityId`](./securityid). |
-| [SharePerContract](../../aspose.finance.ofx.investment/closureoption/sharepercontract) { get; set; } | يحصل أو يضبط عدد الأسهم لكل عقد. |
+| [SharePerContract](../../aspose.finance.ofx.investment/closureoption/sharepercontract) { get; set; } | الحصول أو تعيين عدد الأسهم لكل عقد. |
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/closureoption/subaccountsecurity) { get; set; } | يحصل أو يعيّن نوع الحساب الفرعي للأمان |
-| [Units](../../aspose.finance.ofx.investment/closureoption/units) { get; set; } | يحصل أو يعيّن الوحدات. لإجراءات قائمة على الأوراق المالية غير تقسيم الأسهم. الأسهم للأسهم، الصناديق المشتركة، وغيرها. القيمة الاسمية للسندات. العقود للخيارات. |
+| [Units](../../aspose.finance.ofx.investment/closureoption/units) { get; set; } | الحصول أو التعيين للوحدات. لإجراءات قائمة على الأوراق المالية غير تقسيم الأسهم. أسهم للأسهم، الصناديق المشتركة، وغيرها. القيمة الاسمية للسندات. عقود للخيارات. |
 
 ### انظر أيضًا
 
@@ -39,4 +39,4 @@ public class ClosureOption : AbstractInvestmentTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: TaxW2MessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط TaxW2MessageSetV1aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1.
+title: "TaxW2MessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط TaxW2MessageSetV1aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1/
@@ -21,4 +21,4 @@ public TaxW2MessageSetV1 TaxW2MessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../taxw2messageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

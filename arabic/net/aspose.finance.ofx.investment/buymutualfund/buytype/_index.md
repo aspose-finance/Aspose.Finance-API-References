@@ -1,14 +1,14 @@
 ---
-title: نوع الشراء
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يسترجع أو يعيّن نوع الشراء.
+title: "BuyType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع الشراء."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/buymutualfund/buytype/
 ---
 ## BuyMutualFund.BuyType property
 
-يسترجع أو يعيّن نوع الشراء.
+يحصل أو يعيّن نوع الشراء.
 
 ```csharp
 public BuyEnum BuyType { get; set; }
@@ -21,4 +21,4 @@ public BuyEnum BuyType { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../buymutualfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

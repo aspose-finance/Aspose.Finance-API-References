@@ -1,14 +1,14 @@
 ---
-title: SignupMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة SignupMessageSetaspose.finance.ofx.profile/signupmessageset.
+title: "SignupMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من SignupMessageSetaspose.finance.ofx.profile/signupmessageset class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/signupmessageset/signupmessageset/
 ---
 ## SignupMessageSet constructor
 
-ينشئ مثيلاً جديداً من الفئة [`SignupMessageSet`](../../signupmessageset).
+ينشئ مثيلاً جديداً من [`SignupMessageSet`](../../signupmessageset) class.
 
 ```csharp
 public SignupMessageSet()
@@ -20,4 +20,4 @@ public SignupMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../signupmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

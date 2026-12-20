@@ -1,14 +1,14 @@
 ---
-title: CurSym
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف العملة.
+title: "CurSym"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معرف العملة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/currency/cursym/
 ---
 ## Currency.CurSym property
 
-يحصل أو يعيّن معرف العملة.
+يحصل أو يضبط معرف العملة.
 
 ```csharp
 public CurrencyEnum CurSym { get; set; }
@@ -21,4 +21,4 @@ public CurrencyEnum CurSym { get; set; }
 * namespace [Aspose.Finance.Ofx](../../currency)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: خيار الإغلاق
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من ClosureOptionaspose.finance.ofx.investment/closureoption class.
+title: "ClosureOption"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من ClosureOptionaspose.finance.ofx.investment/closureoption."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/closureoption/closureoption/
 ---
 ## ClosureOption constructor
 
-تهيئة نسخة جديدة من [`ClosureOption`](../../closureoption) class.
+ينشئ مثيلاً جديداً من [`ClosureOption`](../../closureoption).
 
 ```csharp
 public ClosureOption()
@@ -20,4 +20,4 @@ public ClosureOption()
 * namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SyncMode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن وضع المزامنة.
+title: "SyncMode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط وضع المزامنة."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.profile/messagesetcore/syncmode/
 ---
 ## MessageSetCore.SyncMode property
 
-يحصل أو يعيّن وضع المزامنة.
+يحصل أو يضبط وضع المزامنة.
 
 ```csharp
 public SyncEnum SyncMode { get; set; }
@@ -21,4 +21,4 @@ public SyncEnum SyncMode { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

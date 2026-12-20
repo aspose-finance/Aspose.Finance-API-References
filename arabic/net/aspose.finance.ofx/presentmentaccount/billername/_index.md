@@ -1,14 +1,14 @@
 ---
-title: BillerName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن اسم الفاتور.
+title: "BillerName"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين اسم الـ biller."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/presentmentaccount/billername/
 ---
 ## PresentmentAccount.BillerName property
 
-يحصل أو يعيّن اسم الفاتور.
+الحصول أو تعيين اسم الـ biller.
 
 ```csharp
 public string BillerName { get; set; }
@@ -20,4 +20,4 @@ public string BillerName { get; set; }
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

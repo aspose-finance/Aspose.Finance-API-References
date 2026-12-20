@@ -1,6 +1,6 @@
 ---
 title: "ImageProfile"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة ملف تعريف الصورة."
 type: docs
 weight: 4540
@@ -18,18 +18,18 @@ public class ImageProfile
 
 | الاسم | الوصف |
 | --- | --- |
-| [ImageProfile](imageprofile)() | ينشئ مثيلًا جديدًا من الفئة [`ImageProfile`](../imageprofile). |
+| [ImageProfile](imageprofile)() | يُنشئ مثيلًا جديدًا من الفئة [`ImageProfile`](../imageprofile). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | الحصول أو تعيين ما إذا كان الخادم يدعم صور كشف الإغلاق. |
-| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | الحصول أو تعيين ما إذا كان الخادم يدعم صور المعاملات. |
+| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | يحصل أو يضبط ما إذا كان الخادم يدعم صور كشف الحساب. |
+| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | يحصل أو يضبط ما إذا كان الخادم يدعم صور المعاملات. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

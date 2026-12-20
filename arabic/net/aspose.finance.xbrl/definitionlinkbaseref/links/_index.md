@@ -1,6 +1,6 @@
 ---
-title: "الروابط"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "روابط"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على مجموعة DefinitionLinkaspose.finance.xbrl/definitionlink."
 type: docs
 weight: 10
@@ -21,4 +21,4 @@ public List<DefinitionLink> Links { get; }
 * namespace [Aspose.Finance.Xbrl](../../definitionlinkbaseref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

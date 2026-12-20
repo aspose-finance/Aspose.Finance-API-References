@@ -1,14 +1,14 @@
 ---
 title: "RecurringIntraCancellationResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة إلغاء التحويل الداخلي المتكرر."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة إلغاء تحويل داخلي متكرر بين البنوك."
 type: docs
 weight: 540
 url: /ar/net/aspose.finance.ofx.bank/recurringintracancellationresponse/
 ---
 ## RecurringIntraCancellationResponse class
 
-فئة استجابة إلغاء التحويل الداخلي المتكرر.
+فئة استجابة إلغاء تحويل داخلي متكرر بين البنوك.
 
 ```csharp
 public class RecurringIntraCancellationResponse : AbstractRecurringIntraResponse
@@ -18,14 +18,14 @@ public class RecurringIntraCancellationResponse : AbstractRecurringIntraResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [RecurringIntraCancellationResponse](recurringintracancellationresponse)() | يُهيئ نسخة جديدة من الفئة [`RecurringIntraCancellationResponse`](../recurringintracancellationresponse). |
+| [RecurringIntraCancellationResponse](recurringintracancellationresponse)() | يُنشئ مثيلاً جديدًا من [`RecurringIntraCancellationResponse`](../recurringintracancellationresponse) الفئة. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending) { get; set; } | يحصل أو يعيّن علامة إلغاء الانتظار. نعم إذا طلب العميل من الخادم إلغاء جميع التحويلات المعلقة وغير المنشأة. لا إذا طلب العميل من الخادم إلغاء التحويلات غير المنشأة فقط. |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid) { get; set; } | يحصل أو يعيّن المعرف (ID) الذي يعيّنه الخادم للنموذج الجاري إلغاؤه. |
+| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending) { get; set; } | يحصل أو يعيّن علم الإلغاء المعلق. نعم إذا طلب العميل من الخادم إلغاء جميع التحويلات المعلقة وغير المنبثقة. لا إذا طلب العميل من الخادم إلغاء التحويلات غير المنبثقة فقط. |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid) { get; set; } | الحصول على أو تعيين الـ ID المخصص من قبل الخادم للنموذج الذي يتم إلغاؤه. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class RecurringIntraCancellationResponse : AbstractRecurringIntraResponse
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

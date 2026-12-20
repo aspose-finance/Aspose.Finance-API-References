@@ -1,14 +1,14 @@
 ---
-title: BillDetailTable
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثلاً جديدًا من BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable الفئة.
+title: "BillDetailTable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا لفئة BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtable/
 ---
 ## BillDetailTable constructor
 
-يُنشئ مثلاً جديدًا من [`BillDetailTable`](../../billdetailtable) الفئة.
+يُنشئ مثيلًا جديدًا لفئة [`BillDetailTable`](../../billdetailtable).
 
 ```csharp
 public BillDetailTable()
@@ -20,4 +20,4 @@ public BillDetailTable()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

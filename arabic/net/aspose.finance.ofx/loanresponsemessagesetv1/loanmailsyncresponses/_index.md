@@ -1,14 +1,14 @@
 ---
-title: LoanMailSyncResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من LoanMailSyncResponseaspose.finance.ofx.loan/loanmailsyncresponse.
+title: "LoanMailSyncResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من LoanMailSyncResponseaspose.finance.ofx.loan/loanmailsyncresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses/
 ---
 ## LoanResponseMessageSetV1.LoanMailSyncResponses property
 
-يحصل أو يعيّن مجموعة من [`LoanMailSyncResponse`](../../../aspose.finance.ofx.loan/loanmailsyncresponse).
+يحصل أو يضبط مجموعة من [`LoanMailSyncResponse`](../../../aspose.finance.ofx.loan/loanmailsyncresponse).
 
 ```csharp
 public List<LoanMailSyncResponse> LoanMailSyncResponses { get; set; }
@@ -21,4 +21,4 @@ public List<LoanMailSyncResponse> LoanMailSyncResponses { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "Arcrole"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط الـ arcrole للقوس."
 type: docs
 weight: 30
@@ -20,4 +20,4 @@ public string Arcrole { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

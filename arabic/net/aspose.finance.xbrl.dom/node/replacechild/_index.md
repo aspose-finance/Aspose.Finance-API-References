@@ -1,14 +1,14 @@
 ---
-title: ReplaceChild
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Replaces the child node old child with new child in the list of children and returns the old child node.
+title: "ReplaceChild"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يستبدل عقدة الطفل القديمة بالطفل الجديد في قائمة الأطفال ويعيد عقدة الطفل القديمة."
 type: docs
 weight: 190
 url: /ar/net/aspose.finance.xbrl.dom/node/replacechild/
 ---
 ## Node.ReplaceChild method
 
-يستبدل عقدة الطفل old child بـ new child في قائمة الأطفال، ويُعيد عقدة الطفل القديمة.
+يستبدل عقدة الطفل old child بـ new child في قائمة الأطفال، ويعيد عقدة الطفل القديمة.
 
 ```csharp
 public Node ReplaceChild(Node node, Node child)
@@ -16,8 +16,8 @@ public Node ReplaceChild(Node node, Node child)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| node | عقدة | The new node. |
-| child | عقدة | The old child. |
+| node | عقدة | العقدة الجديدة. |
+| الطفل | عقدة | الطفل القديم. |
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public Node ReplaceChild(Node node, Node child)
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

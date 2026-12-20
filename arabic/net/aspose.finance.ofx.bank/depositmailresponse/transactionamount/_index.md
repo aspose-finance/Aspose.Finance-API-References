@@ -1,14 +1,14 @@
 ---
-title: TransactionAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مقدار الإيداع.
+title: "TransactionAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مقدار الإيداع."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.bank/depositmailresponse/transactionamount/
 ---
 ## DepositMailResponse.TransactionAmount property
 
-يحصل أو يعيّن مقدار الإيداع.
+يحصل أو يضبط مقدار الإيداع.
 
 ```csharp
 public string TransactionAmount { get; set; }
@@ -20,4 +20,4 @@ public string TransactionAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

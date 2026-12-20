@@ -1,14 +1,14 @@
 ---
-title: LocalInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً لفئة LocalInfoaspose.finance.ofx.taxw2/localinfo.
+title: "LocalInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من LocalInfoaspose.finance.ofx.taxw2/localinfo فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.taxw2/localinfo/localinfo/
 ---
 ## LocalInfo constructor
 
-ينشئ مثيلاً جديداً لفئة [`LocalInfo`](../../localinfo).
+يقوم بإنشاء نسخة جديدة من [`LocalInfo`](../../localinfo) فئة.
 
 ```csharp
 public LocalInfo()
@@ -20,4 +20,4 @@ public LocalInfo()
 * namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

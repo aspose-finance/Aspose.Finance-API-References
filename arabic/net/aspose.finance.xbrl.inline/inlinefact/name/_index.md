@@ -1,14 +1,14 @@
 ---
 title: "الاسم"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط الاسم المؤهل للحقية المضمنة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الاسم المؤهل للـ inline fact."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl.inline/inlinefact/name/
 ---
 ## InlineFact.Name property
 
-يحصل أو يضبط الاسم المؤهل للحقية المضمنة.
+يحصل أو يعيّن الاسم المؤهل للـ inline fact.
 
 ```csharp
 public QualifiedName Name { get; set; }
@@ -21,4 +21,4 @@ public QualifiedName Name { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

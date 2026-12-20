@@ -1,6 +1,6 @@
 ---
 title: "DurationEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد المدة."
 type: docs
 weight: 2820
@@ -18,13 +18,13 @@ public enum DurationEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| DAY | `0` | يوم |
-| GOODTILCANCEL | `1` | صالح حتى الإلغاء |
-| IMMEDIATE | `2` | فوري |
+| DAY | `0` | Day |
+| GOODTILCANCEL | `1` | Good Til Cancel |
+| IMMEDIATE | `2` | Immediate |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PaymentInquiryResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين PaymentInquiryResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse.
+title: "PaymentInquiryResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الـ PaymentInquiryResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse/
@@ -21,4 +21,4 @@ public PaymentInquiryResponse PaymentInquiryResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

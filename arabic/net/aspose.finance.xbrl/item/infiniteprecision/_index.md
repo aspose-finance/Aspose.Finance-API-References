@@ -1,14 +1,14 @@
 ---
-title: InfinitePrecision
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان لهذا العنصر دقة لا نهائية.
+title: "InfinitePrecision"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان هذا العنصر يمتلك دقة لا نهائية."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/item/infiniteprecision/
 ---
 ## Item.InfinitePrecision property
 
-يحصل أو يضبط ما إذا كان لهذا العنصر دقة لا نهائية.
+الحصول أو تعيين ما إذا كان هذا العنصر يمتلك دقة لا نهائية.
 
 ```csharp
 public bool InfinitePrecision { get; set; }
@@ -20,4 +20,4 @@ public bool InfinitePrecision { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../item)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "AbstractPayeeResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الفئة الأساسية المجردة لجميع الفئات المتعلقة باستجابات المستفيد."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات المستفيد."
 type: docs
 weight: 840
 url: /ar/net/aspose.finance.ofx.billpay/abstractpayeeresponse/
 ---
 ## AbstractPayeeResponse class
 
-الفئة الأساسية المجردة لجميع الفئات المتعلقة باستجابات المستفيد.
+فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات المستفيد.
 
 ```csharp
 public abstract class AbstractPayeeResponse
@@ -18,11 +18,11 @@ public abstract class AbstractPayeeResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | يحصل أو يضبط معرف السجل المخصص من الخادم لهذا السجل المستفيد. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | يحصل أو يعيّن معرف السجل المخصص من الخادم لهذا سجل المستفيد. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

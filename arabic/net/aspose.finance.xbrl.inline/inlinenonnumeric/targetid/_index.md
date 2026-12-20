@@ -1,14 +1,14 @@
 ---
-title: TargetId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين معرف الهدف من InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric.
+title: "TargetId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معرف الهدف للـ InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.xbrl.inline/inlinenonnumeric/targetid/
 ---
 ## InlineNonnumeric.TargetId property
 
-الحصول أو تعيين معرف الهدف لـ [`InlineNonnumeric`](../../inlinenonnumeric).
+يحصل أو يضبط معرف الهدف للـ [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public string TargetId { get; set; }
@@ -20,4 +20,4 @@ public string TargetId { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

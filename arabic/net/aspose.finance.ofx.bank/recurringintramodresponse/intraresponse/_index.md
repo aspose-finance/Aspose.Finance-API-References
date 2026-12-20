@@ -1,14 +1,14 @@
 ---
-title: IntraResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين IntraResponseaspose.finance.ofx.bank/recurringintramodresponse/intraresponse.
+title: "IntraResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ IntraResponseaspose.finance.ofx.bank/recurringintramodresponse/intraresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/recurringintramodresponse/intraresponse/
 ---
 ## RecurringIntraModResponse.IntraResponse property
 
-الحصول أو تعيين `IntraResponse`.
+يحصل أو يضبط الـ `IntraResponse`.
 
 ```csharp
 public IntraResponse IntraResponse { get; set; }
@@ -21,4 +21,4 @@ public IntraResponse IntraResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

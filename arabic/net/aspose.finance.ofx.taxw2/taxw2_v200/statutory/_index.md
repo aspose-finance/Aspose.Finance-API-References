@@ -1,14 +1,14 @@
 ---
-title: "قانوني"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن الموظف القانوني."
+title: "Statutory"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الموظف القانوني."
 type: docs
 weight: 190
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2_v200/statutory/
 ---
 ## TaxW2_V200.Statutory property
 
-يحصل أو يعيّن الموظف القانوني.
+يحصل أو يضبط الموظف القانوني.
 
 ```csharp
 public bool Statutory { get; set; }
@@ -20,4 +20,4 @@ public bool Statutory { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

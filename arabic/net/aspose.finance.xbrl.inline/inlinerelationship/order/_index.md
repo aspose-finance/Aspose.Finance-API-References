@@ -1,14 +1,14 @@
 ---
 title: "Order"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن ترتيب الـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يتم الحصول على أو تعيين ترتيب الـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl.inline/inlinerelationship/order/
 ---
 ## InlineRelationship.Order property
 
-يحصل أو يعيّن ترتيب الـ [`InlineRelationship`](../../inlinerelationship).
+يتم الحصول على أو تعيين ترتيب الـ [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public decimal Order { get; set; }
@@ -20,4 +20,4 @@ public decimal Order { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

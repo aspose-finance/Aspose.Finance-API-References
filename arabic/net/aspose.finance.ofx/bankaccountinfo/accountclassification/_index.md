@@ -1,14 +1,14 @@
 ---
-title: AccountClassification
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تصنيف الحساب.
+title: "AccountClassification"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين تصنيف الحساب."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/bankaccountinfo/accountclassification/
 ---
 ## BankAccountInfo.AccountClassification property
 
-يحصل أو يعيّن تصنيف الحساب.
+الحصول أو تعيين تصنيف الحساب.
 
 ```csharp
 public AccountClassificationEnum AccountClassification { get; set; }
@@ -21,4 +21,4 @@ public AccountClassificationEnum AccountClassification { get; set; }
 * namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

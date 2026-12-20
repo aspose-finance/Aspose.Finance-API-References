@@ -1,7 +1,7 @@
 ---
-title: VestInfos
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة VestInfoaspose.finance.ofx.investment/vestinfo.
+title: "VestInfos"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة VestInfoaspose.finance.ofx.investment/vestinfo."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.investment/investment401k/vestinfos/
@@ -21,4 +21,4 @@ public List<VestInfo> VestInfos { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

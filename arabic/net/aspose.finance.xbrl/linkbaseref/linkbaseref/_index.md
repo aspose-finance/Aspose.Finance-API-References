@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة LinkbaseRefaspose.finance.xbrl/linkbaseref.
+title: "LinkbaseRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة LinkbaseRefaspose.finance.xbrl/linkbaseref."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/linkbaseref/linkbaseref/
 ---
 ## LinkbaseRef constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`LinkbaseRef`](../../linkbaseref).
+ينشئ مثيلاً جديداً من الفئة [`LinkbaseRef`](../../linkbaseref).
 
 ```csharp
 public LinkbaseRef()
@@ -20,4 +20,4 @@ public LinkbaseRef()
 * namespace [Aspose.Finance.Xbrl](../../linkbaseref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

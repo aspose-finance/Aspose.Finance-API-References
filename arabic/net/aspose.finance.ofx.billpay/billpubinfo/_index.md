@@ -1,6 +1,6 @@
 ---
 title: "BillPubInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "معلومات ناشر الفاتورة للدفع."
 type: docs
 weight: 890
@@ -18,18 +18,18 @@ public class BillPubInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPubInfo](billpubinfo)() | إنشاء نسخة جديدة من الفئة [`BillPubInfo`](../billpubinfo) class. |
+| [BillPubInfo](billpubinfo)() | يُنشئ مثلاً جديداً من الفئة [`BillPubInfo`](../billpubinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | الحصول أو تعيين معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يتم تطبيق هذه الدفعة عليه. |
-| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | الحصول أو تعيين اسم ناشر الفاتورة المرتبط بهذا المستفيد لهذه الدفعة لدى مزود الخدمة. |
+| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | يحصل أو يعيّن معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يُطبّق عليه هذا الدفع. |
+| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | يحصل أو يعيّن اسم ناشر الفاتورة المرتبط بهذا المستفيد لهذا الدفع لدى مزود الخدمة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

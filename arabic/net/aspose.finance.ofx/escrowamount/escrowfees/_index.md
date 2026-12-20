@@ -1,14 +1,14 @@
 ---
-title: EscrowFees
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مقدار الرسوم المخصصة في Escrow.
+title: "EscrowFees"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مقدار الرسوم المودعة في الضمان."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/escrowamount/escrowfees/
 ---
 ## EscrowAmount.EscrowFees property
 
-يحصل أو يضبط مقدار الرسوم المخصصة في Escrow.
+يحصل أو يضبط مقدار الرسوم المودعة في الضمان.
 
 ```csharp
 public string EscrowFees { get; set; }
@@ -20,4 +20,4 @@ public string EscrowFees { get; set; }
 * namespace [Aspose.Finance.Ofx](../../escrowamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

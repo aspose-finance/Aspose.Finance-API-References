@@ -1,14 +1,14 @@
 ---
-title: IncludeCounts
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان يجب تضمين العدادات.
+title: "IncludeCounts"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين ما إذا كان يجب تضمين العد."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includecounts/
 ---
 ## PresentmentListRequest.IncludeCounts property
 
-يحصل أو يعيّن ما إذا كان يجب تضمين العدادات.
+الحصول على أو تعيين ما إذا كان يجب تضمين العد.
 
 ```csharp
 public bool IncludeCounts { get; set; }
@@ -20,4 +20,4 @@ public bool IncludeCounts { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

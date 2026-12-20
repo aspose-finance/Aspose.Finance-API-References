@@ -1,6 +1,6 @@
 ---
 title: "AmortizationResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة بيان الإهلاك."
 type: docs
 weight: 3770
@@ -18,7 +18,7 @@ public class AmortizationResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [AmortizationResponse](amortizationresponse)() | يقوم بإنشاء نسخة جديدة من الفئة [`AmortizationResponse`](../amortizationresponse). |
+| [AmortizationResponse](amortizationresponse)() | يُنشئ مثيلًا جديدًا من الفئة [`AmortizationResponse`](../amortizationresponse). |
 
 ## الخصائص
 
@@ -26,7 +26,7 @@ public class AmortizationResponse
 | --- | --- |
 | [AmortizationTransactionList](../../aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist) { get; set; } | يحصل أو يعيّن الـ [`AmortizationTransactionList`](./amortizationtransactionlist). |
 | [Currency](../../aspose.finance.ofx.loan/amortizationresponse/currency) { get; set; } | يحصل أو يعيّن العملة الافتراضية للبيان |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
 | [MarketingInformation](../../aspose.finance.ofx.loan/amortizationresponse/marketinginformation) { get; set; } | يحصل أو يضبط معلومات التسويق. |
 
 ### انظر أيضًا
@@ -34,4 +34,4 @@ public class AmortizationResponse
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

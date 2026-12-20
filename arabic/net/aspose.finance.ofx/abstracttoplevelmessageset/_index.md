@@ -1,14 +1,14 @@
 ---
 title: "AbstractTopLevelMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع فئات مجموعة رسائل الطلب والاستجابة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة القاعدة المجردة لجميع فئات مجموعة رسائل الطلب والاستجابة."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx/abstracttoplevelmessageset/
 ---
 ## AbstractTopLevelMessageSet class
 
-فئة أساسية مجردة لجميع فئات مجموعة رسائل الطلب والاستجابة.
+فئة القاعدة المجردة لجميع فئات مجموعة رسائل الطلب والاستجابة.
 
 ```csharp
 public abstract class AbstractTopLevelMessageSet
@@ -19,4 +19,4 @@ public abstract class AbstractTopLevelMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

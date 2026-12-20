@@ -1,7 +1,7 @@
 ---
-title: InterSyncResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة InterSyncResponseaspose.finance.ofx.intertransfer/intersyncresponse.
+title: "InterSyncResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من InterSyncResponseaspose.finance.ofx.intertransfer/intersyncresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/intertransferresponsemessagesetv1/intersyncresponses/
@@ -21,4 +21,4 @@ public List<InterSyncResponse> InterSyncResponses { get; set; }
 * namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

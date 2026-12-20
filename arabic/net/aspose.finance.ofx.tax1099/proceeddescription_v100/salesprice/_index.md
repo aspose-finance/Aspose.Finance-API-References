@@ -1,14 +1,14 @@
 ---
-title: SalesPrice
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط سعر البيع. هذا هو السعر الإجمالي للصفقة وليس السعر لكل سهم.
+title: "SalesPrice"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن سعر البيع. هذا هو السعر الإجمالي للبيع وليس السعر لكل سهم."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/salesprice/
 ---
 ## ProceedDescription_V100.SalesPrice property
 
-يحصل أو يضبط سعر البيع. هذا هو السعر الإجمالي للصفقة وليس السعر لكل سهم.
+يحصل أو يعيّن سعر البيع. هذا هو السعر الإجمالي للبيع وليس السعر لكل سهم.
 
 ```csharp
 public string SalesPrice { get; set; }
@@ -20,4 +20,4 @@ public string SalesPrice { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

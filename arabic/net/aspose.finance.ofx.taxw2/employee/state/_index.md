@@ -1,14 +1,14 @@
 ---
 title: "State"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن الولاية أو المقاطعة للموظف."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ولاية أو مقاطعة الموظف."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.taxw2/employee/state/
 ---
 ## Employee.State property
 
-يحصل أو يعيّن الولاية أو المقاطعة للموظف.
+يحصل أو يضبط ولاية أو مقاطعة الموظف.
 
 ```csharp
 public string State { get; set; }
@@ -20,4 +20,4 @@ public string State { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

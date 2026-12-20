@@ -1,14 +1,14 @@
 ---
-title: LineItemDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين وصف عنصر السطر.
+title: "LineItemDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يحدد وصف عنصر السطر."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/lineitem/lineitemdescription/
 ---
 ## LineItem.LineItemDescription property
 
-الحصول أو تعيين وصف عنصر السطر.
+يحصل أو يحدد وصف عنصر السطر.
 
 ```csharp
 public string LineItemDescription { get; set; }
@@ -20,4 +20,4 @@ public string LineItemDescription { get; set; }
 * namespace [Aspose.Finance.Ofx](../../lineitem)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

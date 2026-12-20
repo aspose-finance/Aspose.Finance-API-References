@@ -1,14 +1,14 @@
 ---
-title: UpdateDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ ووقت آخر تعديل لأي مدخل للجهة المصدرة كما أبلغ الخادم في الاستعلام السابق.
+title: "UpdateDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ ووقت آخر تغيير لأي مدخل فاتور كما أبلغ الخادم في الاستعلام السابق."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate/
 ---
 ## FindBillerRequest.UpdateDate property
 
-يحصل أو يعيّن تاريخ ووقت آخر تعديل لأي مدخل للجهة المصدرة كما أبلغ الخادم في الاستعلام السابق.
+يحصل أو يعيّن تاريخ ووقت آخر تغيير لأي مدخل فاتور كما أبلغ الخادم في الاستعلام السابق.
 
 ```csharp
 public string UpdateDate { get; set; }
@@ -20,4 +20,4 @@ public string UpdateDate { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

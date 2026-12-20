@@ -1,14 +1,14 @@
 ---
-title: CheckDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثال جديد من الفئة CheckDescriptionaspose.finance.ofx.bank/checkdescription.
+title: "CheckDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من CheckDescriptionaspose.finance.ofx.bank/checkdescription فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/checkdescription/checkdescription/
 ---
 ## CheckDescription constructor
 
-إنشاء مثال جديد من الفئة [`CheckDescription`](../../checkdescription).
+ينشئ مثيلاً جديداً من [`CheckDescription`](../../checkdescription) فئة.
 
 ```csharp
 public CheckDescription()
@@ -20,4 +20,4 @@ public CheckDescription()
 * namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BorrowerName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين اسم المقترض.
+title: "BorrowerName"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط اسم المقترض."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.tax1098/borroweraddress/borrowername/
 ---
 ## BorrowerAddress.BorrowerName property
 
-الحصول أو تعيين اسم المقترض.
+يحصل أو يضبط اسم المقترض.
 
 ```csharp
 public string BorrowerName { get; set; }
@@ -20,4 +20,4 @@ public string BorrowerName { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

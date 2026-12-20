@@ -1,14 +1,14 @@
 ---
-title: التوزيع المحلي
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن التوزيع المحلي.
+title: "LocalDistribution"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين التوزيع المحلي."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/
 ---
 ## LocalTaxWithheldAggregate.LocalDistribution property
 
-يحصل أو يعيّن التوزيع المحلي.
+الحصول أو تعيين التوزيع المحلي.
 
 ```csharp
 public string LocalDistribution { get; set; }
@@ -20,4 +20,4 @@ public string LocalDistribution { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: "فارغ"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن ما إذا كان النموذج باطلاً."
+title: "Void"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان النموذج باطلاً."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.tax1099/abstracttaxform1099/void/
 ---
 ## AbstractTaxForm1099.Void property
 
-يحصل أو يعيّن ما إذا كان النموذج باطلاً.
+الحصول أو تعيين ما إذا كان النموذج باطلاً.
 
 ```csharp
 public bool Void { get; set; }
@@ -20,4 +20,4 @@ public bool Void { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

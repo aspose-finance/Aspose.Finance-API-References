@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على عنصر LinkbaseRefaspose.finance.xbrl/linkbaseref في الفهرس المحدد داخل المجموعة.
+title: "Item"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على عنصر LinkbaseRefaspose.finance.xbrl/linkbaseref في الفهرس المحدد داخل المجموعة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/linkbaserefcollection/item/
@@ -16,7 +16,7 @@ public LinkbaseRef this[int index] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| index | الفهرس الصفري للعنصر. |
+| index | الفهرس القائم على الصفر للعنصر. |
 
 ### قيمة الإرجاع
 
@@ -29,4 +29,4 @@ public LinkbaseRef this[int index] { get; }
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

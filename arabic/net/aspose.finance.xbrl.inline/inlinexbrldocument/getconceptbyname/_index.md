@@ -1,14 +1,14 @@
 ---
-title: GetConceptByName
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على المفهوم الذي له الاسم المحدد.
+title: "GetConceptByName"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على المفهوم الذي لديه الاسم المحدد."
 type: docs
 weight: 200
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname/
 ---
 ## InlineXbrlDocument.GetConceptByName method
 
-يحصل على المفهوم الذي له الاسم المحدد.
+يحصل على المفهوم الذي لديه الاسم المحدد.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
@@ -16,11 +16,11 @@ public Concept GetConceptByName(string conceptName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| conceptName | String | Concept name. |
+| conceptName | String | اسم المفهوم. |
 
 ### قيمة الإرجاع
 
-The concept.
+المفهوم.
 
 ### انظر أيضًا
 
@@ -29,4 +29,4 @@ The concept.
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillStatusModRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة BillStatusModRequestaspose.finance.ofx.billerdelivery/billstatusmodrequest.
+title: "BillStatusModRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة BillStatusModRequestaspose.finance.ofx.billerdelivery/billstatusmodrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatusmodrequest/
 ---
 ## BillStatusModRequest constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`BillStatusModRequest`](../../billstatusmodrequest).
+إنشاء نسخة جديدة من الفئة [`BillStatusModRequest`](../../billstatusmodrequest).
 
 ```csharp
 public BillStatusModRequest()
@@ -20,4 +20,4 @@ public BillStatusModRequest()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

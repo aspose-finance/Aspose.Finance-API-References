@@ -1,14 +1,14 @@
 ---
-title: ServiceDelete
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة ServiceDeleteaspose.finance.ofx.signup/servicedelete.
+title: "ServiceDelete"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة ServiceDeleteaspose.finance.ofx.signup/servicedelete."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/servicedelete/servicedelete/
 ---
 ## ServiceDelete constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`ServiceDelete`](../../servicedelete).
+إنشاء نسخة جديدة من الفئة [`ServiceDelete`](../../servicedelete).
 
 ```csharp
 public ServiceDelete()
@@ -20,4 +20,4 @@ public ServiceDelete()
 * namespace [Aspose.Finance.Ofx.Signup](../../servicedelete)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

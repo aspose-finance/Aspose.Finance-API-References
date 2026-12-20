@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من ChangeUserInfoTransactionResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse.
+title: "ChangeUserInfoTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة ChangeUserInfoTransactionResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signup/changeuserinfosyncresponse/changeuserinfotransactionresponses/
 ---
 ## ChangeUserInfoSyncResponse.ChangeUserInfoTransactionResponses property
 
-يحصل أو يضبط مجموعة من [`ChangeUserInfoTransactionResponse`](../../changeuserinfotransactionresponse).
+يحصل أو يعيّن مجموعة [`ChangeUserInfoTransactionResponse`](../../changeuserinfotransactionresponse).
 
 ```csharp
 public List<ChangeUserInfoTransactionResponse> ChangeUserInfoTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<ChangeUserInfoTransactionResponse> ChangeUserInfoTransactionResponse
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

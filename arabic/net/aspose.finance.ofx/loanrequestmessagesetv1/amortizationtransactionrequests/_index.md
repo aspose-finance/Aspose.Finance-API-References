@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة من AmortizationTransactionRequestaspose.finance.ofx.loan/amortizationtransactionrequest.
+title: "AmortizationTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة AmortizationTransactionRequest aspose.finance.ofx.loan/amortizationtransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/loanrequestmessagesetv1/amortizationtransactionrequests/
 ---
 ## LoanRequestMessageSetV1.AmortizationTransactionRequests property
 
-يحصل أو يضبط مجموعة من [`AmortizationTransactionRequest`](../../../aspose.finance.ofx.loan/amortizationtransactionrequest).
+يحصل أو يعيّن مجموعة [`AmortizationTransactionRequest`](../../../aspose.finance.ofx.loan/amortizationtransactionrequest).
 
 ```csharp
 public List<AmortizationTransactionRequest> AmortizationTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<AmortizationTransactionRequest> AmortizationTransactionRequests { ge
 * namespace [Aspose.Finance.Ofx](../../loanrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

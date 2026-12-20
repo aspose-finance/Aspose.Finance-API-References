@@ -1,14 +1,14 @@
 ---
-title: "Language"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن اللغة المطلوبة لاستجابات النص."
+title: "اللغة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن اللغة المطلوبة للاستجابات النصية."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.signon/signonrequest/language/
 ---
 ## SignonRequest.Language property
 
-يحصل أو يعيّن اللغة المطلوبة لاستجابات النص.
+يحصل أو يعيّن اللغة المطلوبة للاستجابات النصية.
 
 ```csharp
 public LanguageEnum Language { get; set; }
@@ -21,4 +21,4 @@ public LanguageEnum Language { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

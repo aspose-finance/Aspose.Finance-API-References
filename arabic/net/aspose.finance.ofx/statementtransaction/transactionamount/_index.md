@@ -1,14 +1,14 @@
 ---
-title: TransactionAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مبلغ المعاملة.
+title: "TransactionAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مبلغ المعاملة."
 type: docs
 weight: 210
 url: /ar/net/aspose.finance.ofx/statementtransaction/transactionamount/
 ---
 ## StatementTransaction.TransactionAmount property
 
-يحصل أو يعيّن مبلغ المعاملة.
+الحصول أو تعيين مبلغ المعاملة.
 
 ```csharp
 public string TransactionAmount { get; set; }
@@ -20,4 +20,4 @@ public string TransactionAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

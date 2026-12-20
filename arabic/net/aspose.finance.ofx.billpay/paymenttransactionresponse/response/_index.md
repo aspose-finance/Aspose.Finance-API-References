@@ -1,14 +1,14 @@
 ---
-title: "Response"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين PaymentResponseaspose.finance.ofx.billpay/paymentresponse أو PaymentModResponseaspose.finance.ofx.billpay/paymentmodresponse أو PaymentCancelResponseaspose.finance.ofx.billpay/paymentcancelresponse."
+title: "استجابة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط PaymentResponseaspose.finance.ofx.billpay/paymentresponse أو PaymentModResponseaspose.finance.ofx.billpay/paymentmodresponse أو PaymentCancelResponseaspose.finance.ofx.billpay/paymentcancelresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billpay/paymenttransactionresponse/response/
 ---
 ## PaymentTransactionResponse.Response property
 
-الحصول أو تعيين [`PaymentResponse`](../../paymentresponse) أو [`PaymentModResponse`](../../paymentmodresponse) أو [`PaymentCancelResponse`](../../paymentcancelresponse).
+يحصل أو يضبط [`PaymentResponse`](../../paymentresponse) أو [`PaymentModResponse`](../../paymentmodresponse) أو [`PaymentCancelResponse`](../../paymentcancelresponse).
 
 ```csharp
 public AbstractPaymentResponse Response { get; set; }
@@ -21,4 +21,4 @@ public AbstractPaymentResponse Response { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymenttransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

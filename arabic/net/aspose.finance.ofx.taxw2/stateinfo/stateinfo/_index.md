@@ -1,14 +1,14 @@
 ---
-title: StateInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Initializes a new instance of StateInfoaspose.finance.ofx.taxw2/stateinfo class.
+title: "StateInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من StateInfoaspose.finance.ofx.taxw2/stateinfo فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.taxw2/stateinfo/stateinfo/
 ---
 ## StateInfo constructor
 
-Initializes a new instance of [`StateInfo`](../../stateinfo) class.
+يقوم بإنشاء نسخة جديدة من [`StateInfo`](../../stateinfo) فئة.
 
 ```csharp
 public StateInfo()
@@ -20,4 +20,4 @@ public StateInfo()
 * namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

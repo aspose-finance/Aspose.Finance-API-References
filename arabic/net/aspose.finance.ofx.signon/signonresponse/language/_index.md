@@ -1,6 +1,6 @@
 ---
-title: "Language"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "اللغة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن اللغة المستخدمة في الردود النصية."
 type: docs
 weight: 60
@@ -21,4 +21,4 @@ public LanguageEnum Language { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

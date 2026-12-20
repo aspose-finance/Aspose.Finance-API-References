@@ -1,14 +1,14 @@
 ---
-title: ValidationErrors
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة ValidationErroraspose.finance.xbrl.validator/validationerror في مستند XBRL المتضمن.
+title: "أخطاء التحقق"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة من ValidationErroraspose.finance.xbrl.validator/validationerror في مستند XBRL المتضمن."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/validationerrors/
 ---
 ## InlineXbrlDocument.ValidationErrors property
 
-يحصل على مجموعة [`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror) في مستند XBRL المتضمن.
+يحصل على مجموعة من [`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror) في مستند XBRL المتضمن.
 
 ```csharp
 public List<ValidationError> ValidationErrors { get; set; }
@@ -21,4 +21,4 @@ public List<ValidationError> ValidationErrors { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

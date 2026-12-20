@@ -1,14 +1,14 @@
 ---
 title: "PresentmentListTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة معاملة قائمة Bill."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة معاملة قائمة الفواتير."
 type: docs
 weight: 1720
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/
 ---
 ## PresentmentListTransactionResponse class
 
-فئة استجابة معاملة قائمة Bill.
+فئة استجابة معاملة قائمة الفواتير.
 
 ```csharp
 public class PresentmentListTransactionResponse : AbstractTransactionResponse
@@ -18,17 +18,17 @@ public class PresentmentListTransactionResponse : AbstractTransactionResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentListTransactionResponse](presentmentlisttransactionresponse)() | ينشئ مثلاً جديداً من الفئة [`PresentmentListTransactionResponse`](../presentmentlisttransactionresponse). |
+| [PresentmentListTransactionResponse](presentmentlisttransactionresponse)() | يُنشئ مثيلاً جديدًا لفئة [`PresentmentListTransactionResponse`](../presentmentlisttransactionresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [PresentmentListResponse](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/presentmentlistresponse) { get; set; } | يحصل أو يعيّن الـ [`PresentmentListResponse`](./presentmentlistresponse). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PresentmentListResponse](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/presentmentlistresponse) { get; set; } | يحصل أو يعيّن الـ[`PresentmentListResponse`](./presentmentlistresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class PresentmentListTransactionResponse : AbstractTransactionResponse
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

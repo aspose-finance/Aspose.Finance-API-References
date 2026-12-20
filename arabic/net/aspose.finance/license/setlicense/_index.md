@@ -1,7 +1,7 @@
 ---
-title: SetLicense
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يرخص المكوّن.
+title: "SetLicense"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يرخص المكوّن."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance/license/setlicense/
@@ -42,7 +42,7 @@ public void SetLicense(string licenseName)
 
 ### أمثلة
 
-في هذا المثال، سيتم محاولة العثور على ملف رخصة يُدعى MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المدمجة للتجميع المستدعي.
+في هذا المثال، سيتم محاولة العثور على ملف ترخيص باسم MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، في مجلد التجميع الرئيسي، ثم في الموارد المضمنة للتجميع المستدعي.
 
 ```csharp
 [C#]
@@ -84,11 +84,11 @@ public void SetLicense(Stream stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تيار | تيار | تيار يحتوي على الترخيص. |
+| دفق | دفق | دفق يحتوي على الترخيص. |
 
 ### ملاحظات
 
-استخدم هذه الطريقة لتحميل الترخيص من تيار.
+استخدم هذه الطريقة لتحميل الترخيص من دفق.
 
 ### أمثلة
 
@@ -114,4 +114,4 @@ license.setLicense(myStream);
 * namespace [Aspose.Finance](../../license)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

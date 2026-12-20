@@ -1,14 +1,14 @@
 ---
-title: BorrowerAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ BorrowerAddressaspose.finance.ofx.tax1098/tax1098_v100/borroweraddress.
+title: "BorrowerAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن BorrowerAddressaspose.finance.ofx.tax1098/tax1098_v100/borroweraddress."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098_v100/borroweraddress/
 ---
 ## Tax1098_V100.BorrowerAddress property
 
-يحصل أو يعيّن الـ `BorrowerAddress`.
+يحصل أو يعيّن `BorrowerAddress`.
 
 ```csharp
 public BorrowerAddress BorrowerAddress { get; set; }
@@ -21,4 +21,4 @@ public BorrowerAddress BorrowerAddress { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

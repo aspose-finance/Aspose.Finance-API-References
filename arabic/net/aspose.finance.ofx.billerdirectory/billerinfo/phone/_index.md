@@ -1,6 +1,6 @@
 ---
 title: "Phone"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الحصول أو تعيين رقم هاتف الفاتور لمعلومات العميل إذا كان هناك رقم خاص لمعلومات الفوترة الإلكترونية استخدم ذلك الرقم."
 type: docs
 weight: 160
@@ -20,4 +20,4 @@ public string Phone { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

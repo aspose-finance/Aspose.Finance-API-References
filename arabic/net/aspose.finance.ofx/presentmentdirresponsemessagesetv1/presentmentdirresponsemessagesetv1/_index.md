@@ -1,14 +1,14 @@
 ---
-title: PresentmentDirResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة PresentmentDirResponseMessageSetV1aspose.finance.ofx/presentmentdirresponsemessagesetv1.
+title: "PresentmentDirResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من PresentmentDirResponseMessageSetV1aspose.finance.ofx/presentmentdirresponsemessagesetv1 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/presentmentdirresponsemessagesetv1/
 ---
 ## PresentmentDirResponseMessageSetV1 constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`PresentmentDirResponseMessageSetV1`](../../presentmentdirresponsemessagesetv1).
+ينشئ مثلاً جديداً من [`PresentmentDirResponseMessageSetV1`](../../presentmentdirresponsemessagesetv1) class.
 
 ```csharp
 public PresentmentDirResponseMessageSetV1()
@@ -20,4 +20,4 @@ public PresentmentDirResponseMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../presentmentdirresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: IdScope
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين نطاق معرف المستفيد.
+title: "IdScope"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نطاق معرف المستفيد."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billpay/extendedpayee/idscope/
 ---
 ## ExtendedPayee.IdScope property
 
-الحصول أو تعيين نطاق معرف المستفيد.
+يحصل أو يعيّن نطاق معرف المستفيد.
 
 ```csharp
 public IdScopeEnum IdScope { get; set; }
@@ -21,4 +21,4 @@ public IdScopeEnum IdScope { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

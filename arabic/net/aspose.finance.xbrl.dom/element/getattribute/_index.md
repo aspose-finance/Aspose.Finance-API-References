@@ -1,14 +1,14 @@
 ---
-title: GetAttribute
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على قيمة السمة بالاسم.
+title: "GetAttribute"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على قيمة سمة بالاسم."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.xbrl.dom/element/getattribute/
 ---
 ## Element.GetAttribute method
 
-يحصل على قيمة السمة بالاسم.
+يحصل على قيمة سمة بالاسم.
 
 ```csharp
 public string GetAttribute(string name)
@@ -28,4 +28,4 @@ public string GetAttribute(string name)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

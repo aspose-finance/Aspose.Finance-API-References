@@ -1,14 +1,14 @@
 ---
-title: UnitRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط المرجع إلى Unitaspose.finance.xbrl/unit.
+title: "UnitRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المرجع إلى Unitaspose.finance.xbrl/unit."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.xbrl/item/unitref/
 ---
 ## Item.UnitRef property
 
-يحصل أو يضبط المرجع إلى [`Unit`](../../unit).
+يحصل أو يعيّن المرجع إلى [`Unit`](../../unit).
 
 ```csharp
 public Unit UnitRef { get; set; }
@@ -21,4 +21,4 @@ public Unit UnitRef { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../item)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

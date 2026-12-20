@@ -1,6 +1,6 @@
 ---
 title: "TransactionEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع المعاملة."
 type: docs
 weight: 6290
@@ -22,7 +22,7 @@ public enum TransactionEnum
 | DEBIT | `1` | خصم عام |
 | INT | `2` | الفائدة المكتسبة أو المدفوعة |
 | DIV | `3` | عائد |
-| FEE | `4` | رسوم FI |
+| FEE | `4` | رسوم المؤسسة المالية |
 | SRVCHG | `5` | رسوم الخدمة |
 | DEP | `6` | إيداع |
 | ATM | `7` | خصم أو ائتمان صراف آلي |
@@ -33,8 +33,8 @@ public enum TransactionEnum
 | CASH | `12` | سحب نقدي |
 | DIRECTDEP | `13` | إيداع مباشر |
 | DIRECTDEBIT | `14` | خصم من قبل التاجر |
-| REPEATPMT | `15` | دفع متكرر/أمر دائم |
-| HOLD | `16` | صالح فقط في [`PendingTransaction`](../pendingtransaction)؛ يشير إلى أن المبلغ تحت حجز |
+| REPEATPMT | `15` | دفعة متكررة/أمر دائم |
+| HOLD | `16` | صالح فقط في [`PendingTransaction`](../pendingtransaction)؛ يشير إلى أن المبلغ تحت الحجز |
 | OTHER | `17` | أخرى |
 
 ### انظر أيضًا
@@ -42,4 +42,4 @@ public enum TransactionEnum
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

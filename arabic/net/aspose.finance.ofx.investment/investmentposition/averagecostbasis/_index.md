@@ -1,14 +1,14 @@
 ---
-title: AverageCostBasis
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن متوسط أساس التكلفة لهذا المركز.
+title: "AverageCostBasis"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين للأساس المتوسط للتكلفة لهذا المركز."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investmentposition/averagecostbasis/
 ---
 ## InvestmentPosition.AverageCostBasis property
 
-يحصل أو يعيّن متوسط أساس التكلفة لهذا المركز.
+الحصول أو التعيين للأساس المتوسط للتكلفة لهذا المركز.
 
 ```csharp
 public string AverageCostBasis { get; set; }
@@ -20,4 +20,4 @@ public string AverageCostBasis { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LastPaymentAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مقدار الدفعة المستلمة للحساب.
+title: "LastPaymentAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مقدار الدفعة المستلمة للحساب."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/
 ---
 ## LastPmtInfoType.LastPaymentAmount property
 
-يحصل أو يعيّن مقدار الدفعة المستلمة للحساب.
+يحصل أو يضبط مقدار الدفعة المستلمة للحساب.
 
 ```csharp
 public string LastPaymentAmount { get; set; }
@@ -20,4 +20,4 @@ public string LastPaymentAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

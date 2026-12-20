@@ -1,14 +1,14 @@
 ---
-title: InterestRatePurchase
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين معدل الفائدة الفعلي للمشتريات مع مراعاة أي تغييرات في الأسعار التي تم تطبيقها خلال فترة البيان هذه.
+title: "InterestRatePurchase"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معدل الفائدة الفعّال للمشتريات مع مراعاة أي تغييرات في الأسعار التي تم تطبيقها خلال فترة البيان هذه."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/interestratepurchase/
 ---
 ## CreditCardClosing.InterestRatePurchase property
 
-يحصل أو يضبط معدل الفائدة الفعّال للمشتريات، مع أخذ أي تغييرات في الأسعار التي سُتّطبقت خلال فترة هذا الكشف في الاعتبار.
+يحصل أو يضبط معدل الفائدة الفعّال للمشتريات، مع مراعاة أي تغييرات في الأسعار التي سُتّطبقت خلال فترة هذا البيان.
 
 ```csharp
 public string InterestRatePurchase { get; set; }
@@ -20,4 +20,4 @@ public string InterestRatePurchase { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "PayeeRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب إضافة المستفيد."
 type: docs
 weight: 990
@@ -18,16 +18,16 @@ public class PayeeRequest : AbstractPayeeRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PayeeRequest](payeerequest)() | إنشاء نسخة جديدة من الفئة [`PayeeRequest`](../payeerequest) class. |
+| [PayeeRequest](payeerequest)() | يُنشئ مثلاً جديداً من الفئة [`PayeeRequest`](../payeerequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | يحصل أو يضبط حساب الـ[`BankAccount`](../../aspose.finance.ofx/bankaccount) الوجهة، المحدد في البلدان التي تدفع باستخدام التحويلات |
-| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee) { get; set; } | الحصول أو تعيين المعلومات الكاملة !:Common.Payee. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | يحصل أو يعيّن رقم حساب المستخدم في المجموعة مع المستفيد. |
-| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid) { get; set; } | الحصول أو تعيين معرف المستفيد المخصص من الخادم. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | يحصل أو يعيّن حساب الـ[`BankAccount`](../../aspose.finance.ofx/bankaccount) الوجهة، المحدد في البلدان التي تدفع باستخدام التحويلات |
+| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee) { get; set; } | يحصل أو يعيّن المعلومات الكاملة !:Common.Payee. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | يحصل أو يعيّن رقم حساب المستخدم في التجميع مع المستفيد. |
+| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid) { get; set; } | يحصل أو يعيّن معرف المستفيد المعيّن من الخادم. |
 
 ### انظر أيضًا
 
@@ -35,4 +35,4 @@ public class PayeeRequest : AbstractPayeeRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

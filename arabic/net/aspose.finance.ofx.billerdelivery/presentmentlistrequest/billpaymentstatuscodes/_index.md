@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatusCodes
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رموز حالة سداد الفاتورة.
+title: "BillPaymentStatusCodes"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين رموز حالة دفع الفاتورة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billpaymentstatuscodes/
 ---
 ## PresentmentListRequest.BillPaymentStatusCodes property
 
-يحصل أو يعيّن رموز حالة سداد الفاتورة.
+الحصول على أو تعيين رموز حالة دفع الفاتورة.
 
 ```csharp
 public List<BillPaymentStatusCodeEnum> BillPaymentStatusCodes { get; set; }
@@ -21,4 +21,4 @@ public List<BillPaymentStatusCodeEnum> BillPaymentStatusCodes { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

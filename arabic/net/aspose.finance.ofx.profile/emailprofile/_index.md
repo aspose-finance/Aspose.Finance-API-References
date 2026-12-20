@@ -1,6 +1,6 @@
 ---
 title: "EmailProfile"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة ملف تعريف البريد الإلكتروني."
 type: docs
 weight: 4510
@@ -18,18 +18,18 @@ public class EmailProfile
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmailProfile](emailprofile)() | يقوم بتهيئة نسخة جديدة من الفئة [`EmailProfile`](../emailprofile). |
+| [EmailProfile](emailprofile)() | يقوم بإنشاء نسخة جديدة من الفئة [`EmailProfile`](../emailprofile). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | يحصل أو يعيّن ما إذا كان يدعم البريد الإلكتروني المصرفي العام |
-| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify) { get; set; } | يحصل أو يعيّن ما إذا كان الخادم يُعيد !:DepositMailResponse أو !:CheckMailResponse في استجابات المزامنة. |
+| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | يحصل أو يضبط ما إذا كان يدعم البريد الإلكتروني المصرفي العام |
+| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify) { get; set; } | الحصول أو تعيين ما إذا كان الخادم يُعيد !:DepositMailResponse أو !:CheckMailResponse في استجابات المزامنة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

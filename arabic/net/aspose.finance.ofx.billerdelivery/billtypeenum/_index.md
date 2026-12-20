@@ -1,14 +1,14 @@
 ---
 title: "BillTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تعداد نوع Bill."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تعداد نوع الفاتورة."
 type: docs
 weight: 1570
 url: /ar/net/aspose.finance.ofx.billerdelivery/billtypeenum/
 ---
 ## BillTypeEnum enumeration
 
-تعداد نوع Bill.
+تعداد نوع الفاتورة.
 
 ```csharp
 public enum BillTypeEnum
@@ -18,13 +18,13 @@ public enum BillTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| BILL | `0` | فاتورة بمبلغ مستحق للمُصدر ويمكن دفعها. |
-| STATEMENT | `1` | سجل النشاط على حساب مع المُصدر غير قابل للد الدفع. |
-| NOTICE | `2` | رسالة عامة من إما المُصدر أو ناشر الفاتورة غير قابلة للدفع. |
+| BILL | `0` | فاتورة بمبلغ مستحق للجهة المصدرة وقابلة للدفع. |
+| STATEMENT | `1` | سجل النشاط على حساب مع الجهة المصدرة غير قابل للدفع. |
+| NOTICE | `2` | رسالة عامة من الجهة المصدرة أو ناشر الفاتورة غير قابلة للدفع. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: "العملة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "Currency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة العملة."
 type: docs
 weight: 2090
@@ -18,18 +18,18 @@ public class Currency
 
 | الاسم | الوصف |
 | --- | --- |
-| [Currency](currency)() | يقوم بإنشاء نسخة جديدة من الفئة [`Currency`](../currency). |
+| [Currency](currency)() | ينشئ مثيلًا جديدًا من الفئة [`Currency`](../currency). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | يحصل أو يعيّن النسبة، بصيغة عشرية. |
-| [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | يحصل أو يعيّن معرف العملة. |
+| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | يحصل أو يضبط النسبة، بصيغة عشرية. |
+| [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | يحصل أو يضبط معرف العملة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

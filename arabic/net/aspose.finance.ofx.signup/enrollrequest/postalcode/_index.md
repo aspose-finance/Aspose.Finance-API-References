@@ -1,14 +1,14 @@
 ---
-title: PostalCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الرمز البريدي
+title: "PostalCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الرمز البريدي"
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.ofx.signup/enrollrequest/postalcode/
 ---
 ## EnrollRequest.PostalCode property
 
-يحصل أو يضبط الرمز البريدي
+يحصل أو يعيّن الرمز البريدي
 
 ```csharp
 public string PostalCode { get; set; }
@@ -20,4 +20,4 @@ public string PostalCode { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

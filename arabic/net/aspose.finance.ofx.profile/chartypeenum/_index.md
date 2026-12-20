@@ -1,6 +1,6 @@
 ---
 title: "CharTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الأحرف المسموح بها في كلمة المرور."
 type: docs
 weight: 4430
@@ -18,14 +18,14 @@ public enum CharTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| ALPHAONLY | `0` | قد لا تحتوي كلمة المرور على أحرف رقمية. |
-| NUMERICONLY | `1` | قد لا تحتوي كلمة المرور على أحرف أبجدية. |
-| ALPHAORNUMERIC | `2` | قد تحتوي كلمة المرور على أحرف أبجدية أو أحرف رقمية (أو كلاهما). |
-| ALPHAANDNUMERIC | `3` | يجب أن تحتوي كلمة المرور على كل من الأحرف الأبجدية والأحرف الرقمية. |
+| ALPHAONLY | `0` | قد لا يحتوي كلمة المرور على أحرف رقمية. |
+| NUMERICONLY | `1` | قد لا يحتوي كلمة المرور على أحرف أبجدية. |
+| ALPHAORNUMERIC | `2` | قد يحتوي كلمة المرور على أحرف أبجدية أو رقمية (أو كلاهما). |
+| ALPHAANDNUMERIC | `3` | يجب أن تحتوي كلمة المرور على أحرف أبجدية وأرقام. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

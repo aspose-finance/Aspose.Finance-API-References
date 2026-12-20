@@ -1,6 +1,6 @@
 ---
 title: "PinChangeResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة تغيير كلمة مرور المستخدم."
 type: docs
 weight: 5410
@@ -18,7 +18,7 @@ public class PinChangeResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PinChangeResponse](pinchangeresponse)() | ينشئ مثيلًا جديدًا من الفئة [`PinChangeResponse`](../pinchangeresponse). |
+| [PinChangeResponse](pinchangeresponse)() | يُنشئ مثيلاً جديدًا من الفئة [`PinChangeResponse`](../pinchangeresponse). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class PinChangeResponse
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: DimensionConcept
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مفهوم البُعد.
+title: "DimensionConcept"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مفهوم البُعد."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
@@ -21,4 +21,4 @@ public Concept DimensionConcept { get; }
 * namespace [Aspose.Finance.Xbrl](../../dimensionmember)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

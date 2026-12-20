@@ -1,7 +1,7 @@
 ---
-title: IncludeTransactionImage
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان يتضمن معلومات صورة المعاملة.
+title: "IncludeTransactionImage"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يتضمن معلومات صورة المعاملة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.bank/statementrequest/includetransactionimage/
@@ -20,4 +20,4 @@ public bool IncludeTransactionImage { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

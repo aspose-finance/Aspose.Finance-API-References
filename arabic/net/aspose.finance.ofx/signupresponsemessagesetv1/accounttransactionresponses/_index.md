@@ -1,14 +1,14 @@
 ---
-title: AccountTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse.
+title: "AccountTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/signupresponsemessagesetv1/accounttransactionresponses/
 ---
 ## SignupResponseMessageSetV1.AccountTransactionResponses property
 
-يحصل أو يضبط مجموعة [`AccountTransactionResponse`](../../../aspose.finance.ofx.signup/accounttransactionresponse).
+يحصل أو يعيّن مجموعة من [`AccountTransactionResponse`](../../../aspose.finance.ofx.signup/accounttransactionresponse).
 
 ```csharp
 public List<AccountTransactionResponse> AccountTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<AccountTransactionResponse> AccountTransactionResponses { get; set; 
 * namespace [Aspose.Finance.Ofx](../../signupresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

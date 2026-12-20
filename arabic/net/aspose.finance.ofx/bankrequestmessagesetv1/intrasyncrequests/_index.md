@@ -1,14 +1,14 @@
 ---
-title: IntraSyncRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest.
+title: "IntraSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/bankrequestmessagesetv1/intrasyncrequests/
 ---
 ## BankRequestMessageSetV1.IntraSyncRequests property
 
-يحصل أو يعيّن مجموعة من [`IntraSyncRequest`](../../../aspose.finance.ofx.bank/intrasyncrequest).
+يحصل أو يضبط مجموعة من [`IntraSyncRequest`](../../../aspose.finance.ofx.bank/intrasyncrequest).
 
 ```csharp
 public List<IntraSyncRequest> IntraSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<IntraSyncRequest> IntraSyncRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

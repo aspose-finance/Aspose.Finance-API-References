@@ -1,6 +1,6 @@
 ---
 title: "ImageRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب الصورة."
 type: docs
 weight: 2290
@@ -18,7 +18,7 @@ public class ImageRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [ImageRequest](imagerequest)() | ينشئ مثيلاً جديداً من الفئة [`ImageRequest`](../imagerequest). |
+| [ImageRequest](imagerequest)() | يقوم بتهيئة نسخة جديدة من الفئة [`ImageRequest`](../imagerequest). |
 
 ## الخصائص
 
@@ -31,4 +31,4 @@ public class ImageRequest
 * namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

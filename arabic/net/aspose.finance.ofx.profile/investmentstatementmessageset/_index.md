@@ -1,6 +1,6 @@
 ---
 title: "InvestmentStatementMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل بيان الاستثمار."
 type: docs
 weight: 4570
@@ -18,13 +18,13 @@ public class InvestmentStatementMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentStatementMessageSet](investmentstatementmessageset)() | إنشاء نسخة جديدة من الفئة [`InvestmentStatementMessageSet`](../investmentstatementmessageset). |
+| [InvestmentStatementMessageSet](investmentstatementmessageset)() | ينشئ مثيلًا جديدًا من الفئة [`InvestmentStatementMessageSet`](../investmentstatementmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentStatementMessageSetV1](../../aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1) { get; set; } | الحصول أو الضبط للـ [`InvestmentStatementMessageSetV1`](./investmentstatementmessagesetv1). |
+| [InvestmentStatementMessageSetV1](../../aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`InvestmentStatementMessageSetV1`](./investmentstatementmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class InvestmentStatementMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

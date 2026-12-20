@@ -1,14 +1,14 @@
 ---
 title: "PositionOther"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة موقف الاستثمار الأخرى."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة وضعية الاستثمار الأخرى."
 type: docs
 weight: 3410
 url: /ar/net/aspose.finance.ofx.investment/positionother/
 ---
 ## PositionOther class
 
-فئة موقف الاستثمار الأخرى.
+فئة وضعية الاستثمار الأخرى.
 
 ```csharp
 public class PositionOther : AbstractPositionBase
@@ -18,13 +18,13 @@ public class PositionOther : AbstractPositionBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [PositionOther](positionother)() | يُنشئ مثلاً جديدًا من الفئة [`PositionOther`](../positionother). |
+| [PositionOther](positionother)() | يُنشئ مثيلًا جديدًا من الفئة [`PositionOther`](../positionother). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | يحصل أو يضبط الـ [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | الحصول أو تعيين الـ [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class PositionOther : AbstractPositionBase
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

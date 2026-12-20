@@ -1,7 +1,7 @@
 ---
-title: MessageSetList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist.
+title: "MessageSetList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
@@ -21,4 +21,4 @@ public MessageSetList MessageSetList { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

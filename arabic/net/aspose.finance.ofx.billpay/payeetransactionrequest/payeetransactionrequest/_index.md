@@ -1,14 +1,14 @@
 ---
-title: PayeeTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest.
+title: "PayeeTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من الفئة PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/payeetransactionrequest/payeetransactionrequest/
 ---
 ## PayeeTransactionRequest constructor
 
-تهيئة نسخة جديدة من الفئة [`PayeeTransactionRequest`](../../payeetransactionrequest).
+ينشئ مثلاً جديداً من الفئة [`PayeeTransactionRequest`](../../payeetransactionrequest) class.
 
 ```csharp
 public PayeeTransactionRequest()
@@ -20,4 +20,4 @@ public PayeeTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

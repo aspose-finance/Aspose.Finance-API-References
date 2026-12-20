@@ -1,14 +1,14 @@
 ---
 title: "الإجمالي"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن إجمالي المعاملة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين لإجمالي المعاملة."
 type: docs
 weight: 180
 url: /ar/net/aspose.finance.ofx.investment/investmentsell/total/
 ---
 ## InvestmentSell.Total property
 
-يحصل أو يعيّن إجمالي المعاملة.
+الحصول أو التعيين لإجمالي المعاملة.
 
 ```csharp
 public string Total { get; set; }
@@ -20,4 +20,4 @@ public string Total { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

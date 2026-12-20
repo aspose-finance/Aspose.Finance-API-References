@@ -1,14 +1,14 @@
 ---
-title: TextContent
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط محتوى النص لهذه العقدة وفروعها.
+title: "TextContent"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط محتوى النص لهذه العقدة ومستقبلاتها."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.xbrl.dom/node/textcontent/
 ---
 ## Node.TextContent property
 
-يحصل أو يضبط محتوى النص لهذه العقدة وفروعها.
+يحصل أو يضبط محتوى النص لهذه العقدة ومستقبلاتها.
 
 ```csharp
 public virtual string TextContent { get; set; }
@@ -20,4 +20,4 @@ public virtual string TextContent { get; set; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

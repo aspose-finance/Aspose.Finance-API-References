@@ -1,14 +1,14 @@
 ---
-title: InvestmentPosition
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـ InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition.
+title: "InvestmentPosition"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/abstractpositionbase/investmentposition/
 ---
 ## AbstractPositionBase.InvestmentPosition property
 
-يحصل أو يضبط الـ `InvestmentPosition`.
+يحصل أو يعيّن `InvestmentPosition`.
 
 ```csharp
 public InvestmentPosition InvestmentPosition { get; set; }
@@ -21,4 +21,4 @@ public InvestmentPosition InvestmentPosition { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../abstractpositionbase)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

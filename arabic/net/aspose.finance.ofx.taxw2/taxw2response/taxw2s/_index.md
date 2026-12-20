@@ -1,6 +1,6 @@
 ---
 title: "TAXW2s"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن مجموعة TaxW2_V100aspose.finance.ofx.taxw2/taxw2_v100 أو TaxW2_V200aspose.finance.ofx.taxw2/taxw2_v200."
 type: docs
 weight: 30
@@ -21,4 +21,4 @@ public List<AbstractTaxW2> TAXW2s { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2response)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

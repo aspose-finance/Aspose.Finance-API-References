@@ -1,14 +1,14 @@
 ---
 title: "SellOption"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة بيع الخيار الاستثماري."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة بيع الاستثمار في الخيار."
 type: docs
 weight: 3510
 url: /ar/net/aspose.finance.ofx.investment/selloption/
 ---
 ## SellOption class
 
-فئة بيع الخيار الاستثماري.
+فئة بيع الاستثمار في الخيار.
 
 ```csharp
 public class SellOption : AbstractInvestmentSellTransaction
@@ -18,18 +18,18 @@ public class SellOption : AbstractInvestmentSellTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [SellOption](selloption)() | يُنشئ مثلاً جديدًا من الفئة [`SellOption`](../selloption). |
+| [SellOption](selloption)() | يُنشئ مثيلًا جديدًا من الفئة [`SellOption`](../selloption). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | يحصل أو يضبط الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
-| [OptionSellType](../../aspose.finance.ofx.investment/selloption/optionselltype) { get; set; } | يحصل أو يضبط نوع بيع الخيار. |
-| [RelatedType](../../aspose.finance.ofx.investment/selloption/relatedtype) { get; set; } | يحصل أو يضبط نوع معاملة الخيار المرتبطة. |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/selloption/relatefitransactionid) { get; set; } | يحصل أو يضبط المعاملات المرتبطة بتبادلات الصناديق المشتركة. |
-| [Secured](../../aspose.finance.ofx.investment/selloption/secured) { get; set; } | يحصل أو يضبط كيفية تأمين الخيار. |
-| [SharePerContract](../../aspose.finance.ofx.investment/selloption/sharepercontract) { get; set; } | يحصل أو يضبط عدد الأسهم لكل عقد. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | الحصول أو تعيين الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [OptionSellType](../../aspose.finance.ofx.investment/selloption/optionselltype) { get; set; } | يحصل أو يعيّن نوع بيع الخيار. |
+| [RelatedType](../../aspose.finance.ofx.investment/selloption/relatedtype) { get; set; } | يحصل أو يعيّن نوع معاملة الخيار المرتبطة. |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/selloption/relatefitransactionid) { get; set; } | يحصل أو يعيّن المعاملات المرتبطة بتبادلات الصناديق المشتركة. |
+| [Secured](../../aspose.finance.ofx.investment/selloption/secured) { get; set; } | يحصل أو يعيّن طريقة تأمين الخيار. |
+| [SharePerContract](../../aspose.finance.ofx.investment/selloption/sharepercontract) { get; set; } | الحصول أو تعيين عدد الأسهم لكل عقد. |
 
 ### انظر أيضًا
 
@@ -37,4 +37,4 @@ public class SellOption : AbstractInvestmentSellTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

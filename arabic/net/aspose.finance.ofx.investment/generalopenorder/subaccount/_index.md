@@ -1,14 +1,14 @@
 ---
-title: SubAccount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الحساب الفرعي.
+title: "حساب فرعي"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين لنوع الحساب الفرعي."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/subaccount/
 ---
 ## GeneralOpenOrder.SubAccount property
 
-يحصل أو يعيّن نوع الحساب الفرعي.
+الحصول أو التعيين لنوع الحساب الفرعي.
 
 ```csharp
 public SubAccountEnum SubAccount { get; set; }
@@ -21,4 +21,4 @@ public SubAccountEnum SubAccount { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

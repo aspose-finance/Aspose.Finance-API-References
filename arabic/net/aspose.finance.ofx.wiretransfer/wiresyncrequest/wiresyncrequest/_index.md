@@ -1,14 +1,14 @@
 ---
-title: WireSyncRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من الفئة WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest.
+title: "WireSyncRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من فئة WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/wiresyncrequest/
 ---
 ## WireSyncRequest constructor
 
-إنشاء مثيل جديد من الفئة [`WireSyncRequest`](../../wiresyncrequest).
+يقوم بإنشاء نسخة جديدة من فئة [`WireSyncRequest`](../../wiresyncrequest).
 
 ```csharp
 public WireSyncRequest()
@@ -20,4 +20,4 @@ public WireSyncRequest()
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

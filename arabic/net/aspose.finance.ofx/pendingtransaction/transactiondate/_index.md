@@ -1,14 +1,14 @@
 ---
-title: تاريخ المعاملة
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ بدء المعاملة.
+title: "TransactionDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ بدء المعاملة."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx/pendingtransaction/transactiondate/
 ---
 ## PendingTransaction.TransactionDate property
 
-يحصل أو يعيّن تاريخ بدء المعاملة.
+يحصل أو يضبط تاريخ بدء المعاملة.
 
 ```csharp
 public string TransactionDate { get; set; }
@@ -20,4 +20,4 @@ public string TransactionDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../pendingtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

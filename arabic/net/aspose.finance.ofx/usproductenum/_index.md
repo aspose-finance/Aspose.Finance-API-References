@@ -1,6 +1,6 @@
 ---
 title: "UsProductEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "صنّف الحسابات وفقًا لنوع حسابها."
 type: docs
 weight: 6330
@@ -23,10 +23,10 @@ public enum UsProductEnum
 | IRA | `2` | حساب IRA |
 | KEOGH | `3` | Keogh (شراء المال/تقاسم الأرباح) |
 | OTHER | `4` | نوع حساب آخر |
-| SARSEP | `5` | خطة تقاعد صاحب العمل المبسطة لتقليل الراتب |
-| SIMPLE | `6` | خطة مطابقة حافز الادخار للموظفين |
+| SARSEP | `5` | خطة تقاعد صاحب العمل المبسطة بخفض الراتب |
+| SIMPLE | `6` | خطة مطابقة الحوافز الادخارية للموظفين |
 | NORMAL | `7` | حساب عادي |
-| TDA | `8` | معاش مؤجل ضريبي |
+| TDA | `8` | معاش مؤجل الضرائب |
 | TRUST | `9` | صندوق ائتماني (بما في ذلك UTMA) |
 | UGMA | `10` | حساب وصاية |
 
@@ -35,4 +35,4 @@ public enum UsProductEnum
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

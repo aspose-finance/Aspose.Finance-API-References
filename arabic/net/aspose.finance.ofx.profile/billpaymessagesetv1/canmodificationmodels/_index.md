@@ -1,14 +1,14 @@
 ---
-title: CanModificationModels
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يسمح بتعديلات على النماذج.
+title: "CanModificationModels"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يسمح بتعديلات على النماذج."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels/
 ---
 ## BillPayMessageSetV1.CanModificationModels property
 
-يحصل أو يضبط ما إذا كان يسمح بتعديلات على النماذج.
+يحصل أو يعيّن ما إذا كان يسمح بتعديلات على النماذج.
 
 ```csharp
 public bool CanModificationModels { get; set; }
@@ -20,4 +20,4 @@ public bool CanModificationModels { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

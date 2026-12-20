@@ -1,14 +1,14 @@
 ---
-title: IncPosition
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة IncPositionaspose.finance.ofx.investment/incposition.
+title: "IncPosition"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديداً من IncPositionaspose.finance.ofx.investment/incposition class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/incposition/incposition/
 ---
 ## IncPosition constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`IncPosition`](../../incposition).
+يُنشئ مثلاً جديداً من [`IncPosition`](../../incposition) class.
 
 ```csharp
 public IncPosition()
@@ -20,4 +20,4 @@ public IncPosition()
 * namespace [Aspose.Finance.Ofx.Investment](../../incposition)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

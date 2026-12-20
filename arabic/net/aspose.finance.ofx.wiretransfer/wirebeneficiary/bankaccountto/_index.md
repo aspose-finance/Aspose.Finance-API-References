@@ -1,7 +1,7 @@
 ---
-title: BankAccountTo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية to لـ BankAccountaspose.finance.ofx/bankaccount.
+title: "BankAccountTo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن قيمة to من BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto/
@@ -21,4 +21,4 @@ public BankAccount BankAccountTo { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

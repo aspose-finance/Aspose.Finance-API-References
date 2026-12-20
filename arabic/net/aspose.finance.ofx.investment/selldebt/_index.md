@@ -1,14 +1,14 @@
 ---
 title: "SellDebt"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة بيع الدين الاستثماري."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة بيع الاستثمار في الدين."
 type: docs
 weight: 3490
 url: /ar/net/aspose.finance.ofx.investment/selldebt/
 ---
 ## SellDebt class
 
-فئة بيع الدين الاستثماري.
+فئة بيع الاستثمار في الدين.
 
 ```csharp
 public class SellDebt : AbstractInvestmentSellTransaction
@@ -18,15 +18,15 @@ public class SellDebt : AbstractInvestmentSellTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [SellDebt](selldebt)() | يُنشئ مثيلاً جديدًا من [`SellDebt`](../selldebt) الفئة. |
+| [SellDebt](selldebt)() | إنشاء نسخة جديدة من الفئة [`SellDebt`](../selldebt). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest) { get; set; } | يحصل أو يضبط الفائدة المتراكمة. |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | يحصل أو يضبط الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
-| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason) { get; set; } | يحصل أو يضبط سبب إنشاء عملية بيع لأداة دين. |
+| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest) { get; set; } | الحصول أو تعيين الفائدة المتراكمة. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | الحصول أو تعيين الـ [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason) { get; set; } | الحصول أو تعيين السبب الذي تم إنشاء عملية بيع ورقة دين من أجله. |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class SellDebt : AbstractInvestmentSellTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

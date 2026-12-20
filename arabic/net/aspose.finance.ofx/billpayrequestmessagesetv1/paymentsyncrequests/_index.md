@@ -1,14 +1,14 @@
 ---
-title: طلبات مزامنة الدفع
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest.
+title: "PaymentSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests/
 ---
 ## BillPayRequestMessageSetV1.PaymentSyncRequests property
 
-يحصل أو يعيّن مجموعة [`PaymentSyncRequest`](../../../aspose.finance.ofx.billpay/paymentsyncrequest).
+يحصل أو يضبط مجموعة [`PaymentSyncRequest`](../../../aspose.finance.ofx.billpay/paymentsyncrequest).
 
 ```csharp
 public List<PaymentSyncRequest> PaymentSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<PaymentSyncRequest> PaymentSyncRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

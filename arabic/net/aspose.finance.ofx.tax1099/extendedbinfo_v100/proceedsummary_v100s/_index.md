@@ -1,7 +1,7 @@
 ---
-title: ProceedSummary_V100s
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة ProceedSummary_V100aspose.finance.ofx.tax1099/proceedsummary_v100.
+title: "ProceedSummary_V100s"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة ProceedSummary_V100aspose.finance.ofx.tax1099/proceedsummary_v100."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s/
@@ -21,4 +21,4 @@ public List<ProceedSummary_V100> ProceedSummary_V100s { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../extendedbinfo_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "WireBeneficiary"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "هذه الفئة تصف مستلم التحويل البنكي."
 type: docs
 weight: 6370
@@ -18,19 +18,19 @@ public class WireBeneficiary
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireBeneficiary](wirebeneficiary)() | ينشئ مثلاً جديداً من الفئة [`WireBeneficiary`](../wirebeneficiary). |
+| [WireBeneficiary](wirebeneficiary)() | ينشئ مثيلًا جديدًا من الفئة [`WireBeneficiary`](../wirebeneficiary). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto) { get; set; } | يحصل أو يضبط الخاصية to من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
-| [Memo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/memo) { get; set; } | يحصل أو يضبط المعلومات الخاصة بالمستفيد. |
-| [Name](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/name) { get; set; } | يحصل أو يضبط اسم المستفيد. |
+| [BankAccountTo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto) { get; set; } | يحصل أو يعيّن الـ to من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [Memo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/memo) { get; set; } | يحصل أو يعيّن المعلومات للمستفيد. |
+| [Name](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/name) { get; set; } | يحصل أو يعيّن اسم المستفيد. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

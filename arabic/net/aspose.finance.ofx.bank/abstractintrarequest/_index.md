@@ -1,14 +1,14 @@
 ---
 title: "AbstractIntraRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلب التحويل داخل البنك."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل داخل البنك."
 type: docs
 weight: 260
 url: /ar/net/aspose.finance.ofx.bank/abstractintrarequest/
 ---
 ## AbstractIntraRequest class
 
-فئة أساسية مجردة لجميع الفئات المتعلقة بطلب التحويل داخل البنك.
+فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل داخل البنك.
 
 ```csharp
 public abstract class AbstractIntraRequest
@@ -19,4 +19,4 @@ public abstract class AbstractIntraRequest
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

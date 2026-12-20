@@ -1,6 +1,6 @@
 ---
 title: "MailRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب رسالة البريد الإلكتروني."
 type: docs
 weight: 2160
@@ -18,17 +18,17 @@ public class MailRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [MailRequest](mailrequest)() | يُهيئ نسخة جديدة من الفئة [`MailRequest`](../mailrequest). |
+| [MailRequest](mailrequest)() | يُنشئ مثيلاً جديدًا من الفئة [`MailRequest`](../mailrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailrequest/mail) { get; set; } | يحصل أو يعيّن الـ[`Mail`](./mail). |
+| [Mail](../../aspose.finance.ofx.email/mailrequest/mail) { get; set; } | يحصل أو يعيّن [`Mail`](./mail). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

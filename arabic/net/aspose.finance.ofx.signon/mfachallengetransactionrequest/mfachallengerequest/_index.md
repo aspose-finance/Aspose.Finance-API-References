@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest.
+title: "MFAChallengeRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن طلب التحدي المتعدد العوامل MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/
 ---
 ## MFAChallengeTransactionRequest.MFAChallengeRequest property
 
-الحصول أو تعيين الـ `MFAChallengeRequest`.
+يحصل أو يعيّن `MFAChallengeRequest`.
 
 ```csharp
 public MFAChallengeRequest MFAChallengeRequest { get; set; }
@@ -21,4 +21,4 @@ public MFAChallengeRequest MFAChallengeRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

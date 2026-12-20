@@ -1,7 +1,7 @@
 ---
-title: GetEnumerator
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يعيد عدّادًا يتنقل عبر الخريطة.
+title: "GetEnumerator"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يعيد عدّادًا يتنقل عبر الخريطة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl.dom/namednodemap/getenumerator/
@@ -16,7 +16,7 @@ public IEnumerator<Attr> GetEnumerator()
 
 ### قيمة الإرجاع
 
-مُعدِّد يمكن استخدامه للتنقل عبر الخريطة.
+عداد يمكن استخدامه للتنقل عبر الخريطة.
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public IEnumerator<Attr> GetEnumerator()
 * namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest.
+title: "ChangeUserInfoRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest/
 ---
 ## ChangeUserInfoTransactionRequest.ChangeUserInfoRequest property
 
-يحصل أو يضبط `ChangeUserInfoRequest`.
+يحصل أو يعيّن `ChangeUserInfoRequest`.
 
 ```csharp
 public ChangeUserInfoRequest ChangeUserInfoRequest { get; set; }
@@ -21,4 +21,4 @@ public ChangeUserInfoRequest ChangeUserInfoRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

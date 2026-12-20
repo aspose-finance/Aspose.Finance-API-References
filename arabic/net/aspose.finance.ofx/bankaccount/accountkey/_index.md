@@ -1,14 +1,14 @@
 ---
-title: AccountKey
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن قيمة checksum.
+title: "AccountKey"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن قيمة المجموع الاختباري."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/bankaccount/accountkey/
 ---
 ## BankAccount.AccountKey property
 
-يحصل أو يعيّن قيمة checksum.
+يحصل أو يعيّن قيمة المجموع الاختباري.
 
 ```csharp
 public string AccountKey { get; set; }
@@ -20,4 +20,4 @@ public string AccountKey { get; set; }
 * namespace [Aspose.Finance.Ofx](../../bankaccount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

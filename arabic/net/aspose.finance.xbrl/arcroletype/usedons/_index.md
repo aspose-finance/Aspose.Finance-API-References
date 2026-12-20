@@ -1,14 +1,14 @@
 ---
-title: UsedOns
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة من from المستخدمة في المرجع في ArcroleTypeaspose.finance.xbrl/arcroletype.
+title: "UsedOns"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يسترجع مجموعة من المستخدمة على المرجع في ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl/arcroletype/usedons/
 ---
 ## ArcroleType.UsedOns property
 
-يحصل على مجموعة من from المستخدمة في المرجع في [`ArcroleType`](../../arcroletype).
+يسترجع مجموعة من المستخدمة على المرجع في [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public List<string> UsedOns { get; set; }
@@ -20,4 +20,4 @@ public List<string> UsedOns { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arcroletype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

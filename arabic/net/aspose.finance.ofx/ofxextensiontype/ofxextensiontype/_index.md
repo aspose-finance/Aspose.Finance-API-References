@@ -1,14 +1,14 @@
 ---
-title: OfxExtensionType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثلاً جديداً من الفئة OfxExtensionTypeaspose.finance.ofx/ofxextensiontype.
+title: "OfxExtensionType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بتهيئة نسخة جديدة من الفئة OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/ofxextensiontype/ofxextensiontype/
 ---
 ## OfxExtensionType constructor
 
-ينشئ مثلاً جديداً من الفئة [`OfxExtensionType`](../../ofxextensiontype).
+يقوم بتهيئة نسخة جديدة من الفئة [`OfxExtensionType`](../../ofxextensiontype).
 
 ```csharp
 public OfxExtensionType()
@@ -20,4 +20,4 @@ public OfxExtensionType()
 * namespace [Aspose.Finance.Ofx](../../ofxextensiontype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

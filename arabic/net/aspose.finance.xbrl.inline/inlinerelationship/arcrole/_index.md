@@ -1,14 +1,14 @@
 ---
 title: "Arcrole"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن دور القوس الخاص بـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يتم الحصول على أو تعيين دور القوس للـ InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.inline/inlinerelationship/arcrole/
 ---
 ## InlineRelationship.Arcrole property
 
-يحصل أو يعيّن دور القوس الخاص بـ [`InlineRelationship`](../../inlinerelationship).
+يتم الحصول على أو تعيين دور القوس للـ [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string Arcrole { get; set; }
@@ -20,4 +20,4 @@ public string Arcrole { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

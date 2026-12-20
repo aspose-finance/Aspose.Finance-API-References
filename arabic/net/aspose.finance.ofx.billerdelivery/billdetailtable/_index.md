@@ -1,14 +1,14 @@
 ---
 title: "BillDetailTable"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولة إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتف أو قراءات عداد كهربائي لفاتورة مرفق."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولة إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتفية أو قراءات عداد كهربائي لفاتورة خدمات."
 type: docs
 weight: 1420
 url: /ar/net/aspose.finance.ofx.billerdelivery/billdetailtable/
 ---
 ## BillDetailTable class
 
-يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولية إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتفية، أو قراءات عداد كهربائي لفاتورة مرفق.
+يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولة إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتف، أو قراءات عداد كهربائي لفاتورة مرفق.
 
 ```csharp
 public class BillDetailTable
@@ -18,7 +18,7 @@ public class BillDetailTable
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillDetailTable](billdetailtable)() | يُنشئ مثيلاً جديدًا من الفئة [`BillDetailTable`](../billdetailtable). |
+| [BillDetailTable](billdetailtable)() | ينشئ مثيلاً جديداً من الفئة [`BillDetailTable`](../billdetailtable). |
 
 ## الخصائص
 
@@ -33,4 +33,4 @@ public class BillDetailTable
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

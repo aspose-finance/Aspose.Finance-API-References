@@ -1,6 +1,6 @@
 ---
 title: "PayeeResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة إضافة المستفيد."
 type: docs
 weight: 1000
@@ -18,17 +18,17 @@ public class PayeeResponse : AbstractPayeeResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PayeeResponse](payeeresponse)() | ينشئ مثيلًا جديدًا من الفئة [`PayeeResponse`](../payeeresponse). |
+| [PayeeResponse](payeeresponse)() | يُنشئ مثلاً جديداً من الفئة [`PayeeResponse`](../payeeresponse) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeeresponse/bankaccountto) { get; set; } | يحصل أو يضبط حساب الـ[`BankAccount`](../../aspose.finance.ofx/bankaccount) الوجهة، المحدد في البلدان التي تدفع باستخدام التحويلات |
-| [ExtendedPayee](../../aspose.finance.ofx.billpay/payeeresponse/extendedpayee) { get; set; } | يحصل أو يضبط الـ[`ExtendedPayee`](../extendedpayee). |
-| [Payee](../../aspose.finance.ofx.billpay/payeeresponse/payee) { get; set; } | يحصل أو يضبط المعلومات الكاملة للـ[`Payee`](./payee). |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeeresponse/payeeaccounts) { get; set; } | يحصل أو يضبط رقم حساب المستخدم في المجموعة مع المستفيد. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | يحصل أو يضبط معرف السجل المخصص من الخادم لهذا السجل المستفيد. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeeresponse/bankaccountto) { get; set; } | يحصل أو يعيّن حساب الـ[`BankAccount`](../../aspose.finance.ofx/bankaccount) الوجهة، المحدد في البلدان التي تدفع باستخدام التحويلات |
+| [ExtendedPayee](../../aspose.finance.ofx.billpay/payeeresponse/extendedpayee) { get; set; } | يحصل أو يعيّن الـ[`ExtendedPayee`](../extendedpayee). |
+| [Payee](../../aspose.finance.ofx.billpay/payeeresponse/payee) { get; set; } | يحصل أو يعيّن المعلومات الكاملة للـ[`Payee`](./payee). |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeeresponse/payeeaccounts) { get; set; } | يحصل أو يعيّن رقم حساب المستخدم في المجموعة مع المستفيد . |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | يحصل أو يعيّن معرف السجل المخصص من الخادم لهذا سجل المستفيد. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class PayeeResponse : AbstractPayeeResponse
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

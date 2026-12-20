@@ -1,7 +1,7 @@
 ---
-title: CapitalGain
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الربح الرأسمالي.
+title: "CapitalGain"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الربح الرأسمالي."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/capitalgain/
@@ -20,4 +20,4 @@ public string CapitalGain { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

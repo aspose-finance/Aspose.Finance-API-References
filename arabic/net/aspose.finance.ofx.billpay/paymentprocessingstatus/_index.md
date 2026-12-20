@@ -1,14 +1,14 @@
 ---
 title: "PaymentProcessingStatus"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد إنشائه."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد الإنشاء."
 type: docs
 weight: 1210
 url: /ar/net/aspose.finance.ofx.billpay/paymentprocessingstatus/
 ---
 ## PaymentProcessingStatus class
 
-تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد إنشائه.
+تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد الإنشاء.
 
 ```csharp
 public class PaymentProcessingStatus
@@ -18,18 +18,18 @@ public class PaymentProcessingStatus
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentProcessingStatus](paymentprocessingstatus)() | إنشاء نسخة جديدة من الفئة [`PaymentProcessingStatus`](../paymentprocessingstatus) class. |
+| [PaymentProcessingStatus](paymentprocessingstatus)() | يُنشئ مثلاً جديداً من الفئة [`PaymentProcessingStatus`](../paymentprocessingstatus). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate) { get; set; } | الحصول أو تعيين تاريخ معالجة الدفعة. |
-| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode) { get; set; } | الحصول أو تعيين رمز حالة معالجة الدفعة. |
+| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate) { get; set; } | يحصل أو يعيّن تاريخ معالجة الدفع. |
+| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode) { get; set; } | يحصل أو يعيّن رمز حالة معالجة الدفع. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

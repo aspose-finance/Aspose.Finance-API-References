@@ -1,6 +1,6 @@
 ---
 title: "WireTransferMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الإصدار 1 من مجموعة رسائل التحويلات البنكية."
 type: docs
 weight: 4950
@@ -18,18 +18,18 @@ public class WireTransferMessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireTransferMessageSetV1](wiretransfermessagesetv1)() | ينشئ مثيلاً جديدًا من الفئة [`WireTransferMessageSetV1`](../wiretransfermessagesetv1) class. |
+| [WireTransferMessageSetV1](wiretransfermessagesetv1)() | ينشئ مثلاً جديداً من الفئة [`WireTransferMessageSetV1`](../wiretransfermessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CanScheduled](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled) { get; set; } | الحصول أو تعيين ما إذا كان يدعم التحويلات المجدولة. |
-| [DomesticTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee) { get; set; } | الحصول أو تعيين الرسوم القياسية للتحويل السلكي المحلي. |
-| [InternationalTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/internationaltransferfee) { get; set; } | الحصول أو تعيين الرسوم القياسية للتحويل السلكي الدولي. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingdaysoffs) { get; set; } | يحصل أو يضبط أيام الأسبوع التي لا يحدث فيها أي معالجة. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingendtime) { get; set; } | يحصل أو يضبط وقت اليوم الذي ينتهي فيه معالجة اليوم. |
+| [CanScheduled](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled) { get; set; } | يحصل أو يضبط ما إذا كان يدعم التحويلات المجدولة. |
+| [DomesticTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee) { get; set; } | يحصل أو يضبط الرسوم القياسية للتحويل البنكي المحلي. |
+| [InternationalTransferFee](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/internationaltransferfee) { get; set; } | يحصل أو يضبط الرسوم القياسية للتحويل البنكي الدولي. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingdaysoffs) { get; set; } | يحصل أو يعيّن أيام الأسبوع التي لا يحدث فيها أي معالجة. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/wiretransfermessagesetv1/processingendtime) { get; set; } | يحصل أو يعيّن وقت اليوم الذي ينتهي فيه معالجة ذلك اليوم. |
 
 ### انظر أيضًا
 
@@ -37,4 +37,4 @@ public class WireTransferMessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

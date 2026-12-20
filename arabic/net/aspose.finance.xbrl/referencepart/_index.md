@@ -1,14 +1,14 @@
 ---
 title: "ReferencePart"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "العضو الفرعي لـ Reference./reference."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "العنصر الفرعي لـ Reference./reference."
 type: docs
 weight: 7990
 url: /ar/net/aspose.finance.xbrl/referencepart/
 ---
 ## ReferencePart class
 
-العضو الفرعي لـ [`Reference`](../reference).
+العنصر الفرعي لـ [`Reference`](../reference).
 
 ```csharp
 public class ReferencePart
@@ -18,7 +18,7 @@ public class ReferencePart
 
 | الاسم | الوصف |
 | --- | --- |
-| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | احصل أو عيّن الاسم. |
+| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | يحصل أو يضبط الاسم. |
 | [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | يحصل أو يضبط القيمة. |
 
 ### انظر أيضًا
@@ -26,4 +26,4 @@ public class ReferencePart
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

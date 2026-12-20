@@ -1,14 +1,14 @@
 ---
-title: NumberShares
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط عدد الأسهم.
+title: "NumberShares"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عدد الأسهم."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/numbershares/
 ---
 ## ProceedDescription_V100.NumberShares property
 
-يحصل أو يضبط عدد الأسهم.
+يحصل أو يعيّن عدد الأسهم.
 
 ```csharp
 public string NumberShares { get; set; }
@@ -20,4 +20,4 @@ public string NumberShares { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

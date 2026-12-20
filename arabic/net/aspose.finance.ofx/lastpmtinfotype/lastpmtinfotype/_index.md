@@ -1,14 +1,14 @@
 ---
-title: LastPmtInfoType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype.
+title: "LastPmtInfoType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/lastpmtinfotype/lastpmtinfotype/
 ---
 ## LastPmtInfoType constructor
 
-إنشاء نسخة جديدة من الفئة [`LastPmtInfoType`](../../lastpmtinfotype).
+ينشئ مثيلاً جديداً من [`LastPmtInfoType`](../../lastpmtinfotype) فئة.
 
 ```csharp
 public LastPmtInfoType()
@@ -20,4 +20,4 @@ public LastPmtInfoType()
 * namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

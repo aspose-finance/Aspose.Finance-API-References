@@ -1,6 +1,6 @@
 ---
 title: "ServiceEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الخدمة."
 type: docs
 weight: 5700
@@ -19,8 +19,8 @@ public enum ServiceEnum
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | BANKSVC | `0` | خدمة مصرفية. |
-| BPSVC | `1` | خدمة مدفوعات. |
-| INVSVC | `2` | خدمة استثمارات. |
+| BPSVC | `1` | خدمة المدفوعات. |
+| INVSVC | `2` | خدمة الاستثمارات. |
 | PRESSVC | `3` | خدمة عرض الفواتير. |
 
 ### انظر أيضًا
@@ -28,4 +28,4 @@ public enum ServiceEnum
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

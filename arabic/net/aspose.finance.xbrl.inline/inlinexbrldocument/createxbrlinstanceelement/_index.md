@@ -1,14 +1,14 @@
 ---
-title: CreateXbrlInstanceElement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ عنصر مثيل xbrl.
+title: "CreateXbrlInstanceElement"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ عنصر مثيل XBRL."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrlinstanceelement/
 ---
 ## InlineXbrlDocument.CreateXbrlInstanceElement method
 
-ينشئ عنصر مثيل xbrl.
+ينشئ عنصر مثيل XBRL.
 
 ```csharp
 public XbrlInstanceElement CreateXbrlInstanceElement(string name, string prefix = null)
@@ -16,12 +16,12 @@ public XbrlInstanceElement CreateXbrlInstanceElement(string name, string prefix 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | The xbrl instance local name. |
-| prefix | String | The xbrl instance element prefix. |
+| name | String | الاسم المحلي لنسخة xbrl. |
+| بادئة | String | بادئة عنصر نسخة xbrl. |
 
 ### قيمة الإرجاع
 
-The created xbrl instance element.
+عنصر نسخة xbrl الذي تم إنشاؤه.
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ The created xbrl instance element.
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: "Hidden"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "مخفي"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الحصول أو تعيين ما إذا كانت هذه الحاشية مخفية."
 type: docs
 weight: 30
@@ -20,4 +20,4 @@ public bool Hidden { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

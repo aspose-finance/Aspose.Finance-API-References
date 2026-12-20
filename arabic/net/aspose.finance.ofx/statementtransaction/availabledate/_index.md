@@ -1,7 +1,7 @@
 ---
-title: AvailableDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ توفر الأموال (تاريخ القيمة).
+title: "AvailableDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ توفر الأموال (قيمة التاريخ)."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/statementtransaction/availabledate/
@@ -20,4 +20,4 @@ public string AvailableDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

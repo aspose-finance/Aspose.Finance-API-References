@@ -1,14 +1,14 @@
 ---
-title: ChallengeTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest.
+title: "ChallengeTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/signonrequestmessagesetv1/challengetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.ChallengeTransactionRequest property
 
-يحصل أو يعيّن مجموعة من [`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest).
+يحصل أو يضبط [`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest).
 
 ```csharp
 public ChallengeTransactionRequest ChallengeTransactionRequest { get; set; }
@@ -21,4 +21,4 @@ public ChallengeTransactionRequest ChallengeTransactionRequest { get; set; }
 * namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

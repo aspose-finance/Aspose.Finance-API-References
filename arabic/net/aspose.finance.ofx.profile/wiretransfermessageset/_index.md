@@ -1,6 +1,6 @@
 ---
 title: "WireTransferMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل التحويلات البنكية."
 type: docs
 weight: 4940
@@ -18,13 +18,13 @@ public class WireTransferMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireTransferMessageSet](wiretransfermessageset)() | ينشئ مثيلاً جديدًا من الفئة [`WireTransferMessageSet`](../wiretransfermessageset). |
+| [WireTransferMessageSet](wiretransfermessageset)() | يُنشئ مثيلاً جديدًا من الفئة [`WireTransferMessageSet`](../wiretransfermessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireTransferMessageSetV1](../../aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1) { get; set; } | يحصل أو يضبط الـ [`WireTransferMessageSetV1`](./wiretransfermessagesetv1). |
+| [WireTransferMessageSetV1](../../aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`WireTransferMessageSetV1`](./wiretransfermessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class WireTransferMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

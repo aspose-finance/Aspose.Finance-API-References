@@ -1,6 +1,6 @@
 ---
 title: "ExtendedPayment"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "توفر الفئة للمستفيد معلومات لتطبيق دفعة عبر فواتير متعددة. تم هيكلتها للسماح بالمعالجة الإلكترونية لبيانات الفاتورة وتسمح بتحديد فواتير متعددة وكذلك بنود متعددة لكل فاتورة."
 type: docs
 weight: 910
@@ -8,7 +8,7 @@ url: /ar/net/aspose.finance.ofx.billpay/extendedpayment/
 ---
 ## ExtendedPayment class
 
-توفر الفئة للمستفيد معلومات لتطبيق دفعة عبر فواتير متعددة. تم هيكلتها للسماح بالمعالجة الإلكترونية لبيانات الفاتورة، وتسمح بتحديد فواتير متعددة، وكذلك بنود متعددة لكل فاتورة.
+توفر الفئة للمستفيد معلومات لتطبيق دفعة عبر فواتير متعددة. تم هيكلتها للسماح بالمعالجة الإلكترونية لبيانات الفاتورة، وتسمح بتحديد فواتير متعددة، بالإضافة إلى بنود متعددة لكل فاتورة.
 
 ```csharp
 public class ExtendedPayment
@@ -18,7 +18,7 @@ public class ExtendedPayment
 
 | الاسم | الوصف |
 | --- | --- |
-| [ExtendedPayment](extendedpayment)() | ينشئ مثيلاً جديداً من الفئة [`ExtendedPayment`](../extendedpayment). |
+| [ExtendedPayment](extendedpayment)() | يُنشئ مثيلاً جديدًا من الفئة [`ExtendedPayment`](../extendedpayment). |
 
 ## الخصائص
 
@@ -34,4 +34,4 @@ public class ExtendedPayment
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RelatedType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط نوع معاملة الخيار المرتبطة.
+title: "RelatedType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع معاملة الخيار المرتبطة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/selloption/relatedtype/
 ---
 ## SellOption.RelatedType property
 
-يحصل أو يضبط نوع معاملة الخيار المرتبطة.
+يحصل أو يعيّن نوع معاملة الخيار المرتبطة.
 
 ```csharp
 public RelatedEnum RelatedType { get; set; }
@@ -21,4 +21,4 @@ public RelatedEnum RelatedType { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../selloption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

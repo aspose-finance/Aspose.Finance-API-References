@@ -1,14 +1,14 @@
 ---
-title: "العملة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط العملة الافتراضية للبيان."
+title: "Currency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن العملة الافتراضية للبيان."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementresponse/currency/
 ---
 ## InvestmentStatementResponse.Currency property
 
-يحصل أو يضبط العملة الافتراضية للبيان.
+يحصل أو يعيّن العملة الافتراضية للبيان.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -21,4 +21,4 @@ public CurrencyEnum Currency { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

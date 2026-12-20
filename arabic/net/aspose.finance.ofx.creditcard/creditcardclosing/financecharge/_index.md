@@ -1,14 +1,14 @@
 ---
-title: FinanceCharge
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الرسوم المالية.
+title: "FinanceCharge"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رسوم التمويل."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/financecharge/
 ---
 ## CreditCardClosing.FinanceCharge property
 
-يحصل أو يضبط الرسوم المالية.
+يحصل أو يضبط رسوم التمويل.
 
 ```csharp
 public string FinanceCharge { get; set; }
@@ -20,4 +20,4 @@ public string FinanceCharge { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

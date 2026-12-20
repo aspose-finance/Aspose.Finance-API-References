@@ -1,14 +1,14 @@
 ---
-title: ClosingAvailable
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ما إذا كانت معلومات بيان الإغلاق متاحة.
+title: "ClosingAvailable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كانت معلومات كشف الحساب متاحة"
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/bankmessagesetv1/closingavailable/
 ---
 ## BankMessageSetV1.ClosingAvailable property
 
-الحصول أو تعيين ما إذا كانت معلومات بيان الإغلاق متاحة.
+يحصل أو يضبط ما إذا كانت معلومات كشف الحساب متاحة
 
 ```csharp
 public bool ClosingAvailable { get; set; }
@@ -20,4 +20,4 @@ public bool ClosingAvailable { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

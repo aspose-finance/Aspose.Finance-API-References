@@ -1,14 +1,14 @@
 ---
-title: LoanClosing
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئ نسخة جديدة من LoanClosingaspose.finance.ofx.loan/loanclosing class.
+title: "LoanClosing"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من LoanClosingaspose.finance.ofx.loan/loanclosing class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/loanclosing/loanclosing/
 ---
 ## LoanClosing constructor
 
-تهيئ نسخة جديدة من [`LoanClosing`](../../loanclosing) class.
+ينشئ مثيلًا جديدًا من [`LoanClosing`](../../loanclosing) class.
 
 ```csharp
 public LoanClosing()
@@ -20,4 +20,4 @@ public LoanClosing()
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

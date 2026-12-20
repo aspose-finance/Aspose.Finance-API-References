@@ -1,14 +1,14 @@
 ---
-title: حاشية
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة Footnoteaspose.finance.xbrl/footnote.
+title: "Footnote"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة Footnoteaspose.finance.xbrl/footnote."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/footnote/footnote/
 ---
 ## Footnote constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`Footnote`](../../footnote).
+ينشئ مثيلاً جديداً من الفئة [`Footnote`](../../footnote).
 
 ```csharp
 public Footnote(string label)
@@ -16,7 +16,7 @@ public Footnote(string label)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| label | String | تسمية الحاشية. |
+| التسمية | String | علامة الحاشية السفلية. |
 
 ### انظر أيضًا
 
@@ -24,4 +24,4 @@ public Footnote(string label)
 * namespace [Aspose.Finance.Xbrl](../../footnote)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

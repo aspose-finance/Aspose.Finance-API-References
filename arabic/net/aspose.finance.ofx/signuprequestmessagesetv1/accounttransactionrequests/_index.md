@@ -1,14 +1,14 @@
 ---
-title: AccountTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest.
+title: "AccountTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/signuprequestmessagesetv1/accounttransactionrequests/
 ---
 ## SignupRequestMessageSetV1.AccountTransactionRequests property
 
-يحصل أو يضبط مجموعة [`AccountTransactionRequest`](../../../aspose.finance.ofx.signup/accounttransactionrequest).
+يحصل أو يضبط مجموعة من [`AccountTransactionRequest`](../../../aspose.finance.ofx.signup/accounttransactionrequest).
 
 ```csharp
 public List<AccountTransactionRequest> AccountTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<AccountTransactionRequest> AccountTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

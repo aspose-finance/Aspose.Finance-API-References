@@ -1,6 +1,6 @@
 ---
 title: "AmortizationTransactionList"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة قائمة بيان الإهلاك."
 type: docs
 weight: 3790
@@ -18,19 +18,19 @@ public class AmortizationTransactionList
 
 | الاسم | الوصف |
 | --- | --- |
-| [AmortizationTransactionList](amortizationtransactionlist)() | يقوم بتهيئة نسخة جديدة من الفئة [`AmortizationTransactionList`](../amortizationtransactionlist). |
+| [AmortizationTransactionList](amortizationtransactionlist)() | ينشئ مثيلاً جديداً من الفئة [`AmortizationTransactionList`](../amortizationtransactionlist). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AmortizationTransactions](../../aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactions) { get; set; } | يحصل أو يعيّن مجموعة الـ [`AmortizationTransaction`](../amortizationtransaction). |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/enddate) { get; set; } | يحصل أو يعيّن تاريخ الانتهاء لبيانات المعاملات. |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/startdate) { get; set; } | يحصل أو يعيّن تاريخ البدء لبيانات المعاملات. |
+| [AmortizationTransactions](../../aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactions) { get; set; } | يحصل أو يضبط مجموعة الـ [`AmortizationTransaction`](../amortizationtransaction). |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/enddate) { get; set; } | الحصول أو تعيين تاريخ الانتهاء لبيانات المعاملة. |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/startdate) { get; set; } | الحصول أو تعيين تاريخ البدء لبيانات المعاملة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

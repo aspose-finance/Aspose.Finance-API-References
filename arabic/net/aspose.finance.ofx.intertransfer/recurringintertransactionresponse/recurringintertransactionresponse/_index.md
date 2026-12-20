@@ -1,14 +1,14 @@
 ---
-title: RecurringInterTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse.
+title: "RecurringInterTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُهيئ نسخة جديدة من الفئة RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.intertransfer/recurringintertransactionresponse/recurringintertransactionresponse/
 ---
 ## RecurringInterTransactionResponse constructor
 
-إنشاء نسخة جديدة من الفئة [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse).
+يُهيئ نسخة جديدة من الفئة [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse).
 
 ```csharp
 public RecurringInterTransactionResponse()
@@ -20,4 +20,4 @@ public RecurringInterTransactionResponse()
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

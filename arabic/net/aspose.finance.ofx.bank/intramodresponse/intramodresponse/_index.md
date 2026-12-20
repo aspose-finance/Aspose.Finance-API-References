@@ -1,14 +1,14 @@
 ---
-title: IntraModResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثال جديد من الفئة IntraModResponseaspose.finance.ofx.bank/intramodresponse.
+title: "IntraModResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من IntraModResponseaspose.finance.ofx.bank/intramodresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/intramodresponse/intramodresponse/
 ---
 ## IntraModResponse constructor
 
-إنشاء مثال جديد من الفئة [`IntraModResponse`](../../intramodresponse).
+ينشئ مثيلاً جديداً من [`IntraModResponse`](../../intramodresponse) فئة.
 
 ```csharp
 public IntraModResponse()
@@ -20,4 +20,4 @@ public IntraModResponse()
 * namespace [Aspose.Finance.Ofx.Bank](../../intramodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

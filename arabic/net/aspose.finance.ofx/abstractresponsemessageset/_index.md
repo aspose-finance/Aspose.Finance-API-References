@@ -1,14 +1,14 @@
 ---
 title: "AbstractResponseMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع فئات مجموعة رسائل الاستجابة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة القاعدة المجردة لجميع فئات مجموعة رسائل الاستجابة."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx/abstractresponsemessageset/
 ---
 ## AbstractResponseMessageSet class
 
-فئة أساسية مجردة لجميع فئات مجموعة رسائل الاستجابة.
+فئة القاعدة المجردة لجميع فئات مجموعة رسائل الاستجابة.
 
 ```csharp
 public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
@@ -18,7 +18,7 @@ public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [AbstractResponseMessageSet](abstractresponsemessageset)() | المُنشئ الافتراضي. |
+| [AbstractResponseMessageSet](abstractresponsemessageset)() | البناء الافتراضي. |
 
 ### انظر أيضًا
 
@@ -26,4 +26,4 @@ public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

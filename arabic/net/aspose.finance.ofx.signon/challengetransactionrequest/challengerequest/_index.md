@@ -1,14 +1,14 @@
 ---
-title: ChallengeRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest.
+title: "ChallengeRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين قيمة ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/challengetransactionrequest/challengerequest/
 ---
 ## ChallengeTransactionRequest.ChallengeRequest property
 
-يحصل أو يعيّن الـ `ChallengeRequest`.
+الحصول أو تعيين قيمة `ChallengeRequest`.
 
 ```csharp
 public ChallengeRequest ChallengeRequest { get; set; }
@@ -21,4 +21,4 @@ public ChallengeRequest ChallengeRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

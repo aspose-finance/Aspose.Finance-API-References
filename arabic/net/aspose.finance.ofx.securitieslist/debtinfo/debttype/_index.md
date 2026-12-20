@@ -1,14 +1,14 @@
 ---
-title: DebtType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين نوع الدين.
+title: "DebtType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط نوع الدين."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.securitieslist/debtinfo/debttype/
 ---
 ## DebtInfo.DebtType property
 
-الحصول أو تعيين نوع الدين.
+يحصل أو يضبط نوع الدين.
 
 ```csharp
 public DebtEnum DebtType { get; set; }
@@ -21,4 +21,4 @@ public DebtEnum DebtType { get; set; }
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

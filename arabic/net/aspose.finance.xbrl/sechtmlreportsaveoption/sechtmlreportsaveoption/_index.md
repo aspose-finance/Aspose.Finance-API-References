@@ -1,14 +1,14 @@
 ---
-title: SecHtmlReportSaveOption
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ خيارات لتقرير sec html.
+title: "SecHtmlReportSaveOption"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ خيارات لتقرير HTML الأمن."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/sechtmlreportsaveoption/sechtmlreportsaveoption/
 ---
 ## SecHtmlReportSaveOption constructor
 
-ينشئ خيارات لتقرير sec html.
+ينشئ خيارات لتقرير HTML الأمن.
 
 ```csharp
 public SecHtmlReportSaveOption()
@@ -20,4 +20,4 @@ public SecHtmlReportSaveOption()
 * namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

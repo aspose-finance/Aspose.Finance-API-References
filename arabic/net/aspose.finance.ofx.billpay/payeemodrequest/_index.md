@@ -1,6 +1,6 @@
 ---
 title: "PayeeModRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تعديل المستفيد."
 type: docs
 weight: 970
@@ -18,16 +18,16 @@ public class PayeeModRequest : AbstractPayeeRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PayeeModRequest](payeemodrequest)() | يُنشئ مثيلاً جديدًا للفئة [`PayeeModRequest`](../payeemodrequest). |
+| [PayeeModRequest](payeemodrequest)() | يقوم بإنشاء نسخة جديدة من الفئة [`PayeeModRequest`](../payeemodrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | يحصل أو يعيّن حساب الوجهة [`BankAccount`](../../aspose.finance.ofx/bankaccount) للدول التي تدفع باستخدام التحويلات. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | يحصل أو يعيّن الوجهة [`BankAccount`](../../aspose.finance.ofx/bankaccount) للدول التي تدفع باستخدام التحويلات. |
 | [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | يحصل أو يعيّن معلومات [`Payee`](./payee) للتعديل. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | يحصل أو يعيّن رقم حساب المستخدم في المجموعة مع المستفيد. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | يحصل أو يضبط معرف السجل المخصص من الخادم لهذا السجل المستفيد. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | يحصل أو يعيّن رقم حساب المستخدم في التجميع مع المستفيد. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | يحصل أو يعيّن معرف السجل المخصص من الخادم لهذا سجل المستفيد. |
 
 ### انظر أيضًا
 
@@ -35,4 +35,4 @@ public class PayeeModRequest : AbstractPayeeRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

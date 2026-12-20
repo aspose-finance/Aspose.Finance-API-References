@@ -1,14 +1,14 @@
 ---
-title: BuyOption
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا من الفئة BuyOptionaspose.finance.ofx.investment/buyoption.
+title: "BuyOption"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة BuyOptionaspose.finance.ofx.investment/buyoption."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/buyoption/buyoption/
 ---
 ## BuyOption constructor
 
-يُنشئ مثيلًا جديدًا من الفئة [`BuyOption`](../../buyoption).
+إنشاء نسخة جديدة من الفئة [`BuyOption`](../../buyoption).
 
 ```csharp
 public BuyOption()
@@ -20,4 +20,4 @@ public BuyOption()
 * namespace [Aspose.Finance.Ofx.Investment](../../buyoption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

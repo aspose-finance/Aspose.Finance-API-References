@@ -1,14 +1,14 @@
 ---
-title: WebEnroll
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة WebEnrollaspose.finance.ofx.profile/webenroll.
+title: "WebEnroll"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ WebEnrollaspose.finance.ofx.profile/webenroll class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/webenroll/webenroll/
 ---
 ## WebEnroll constructor
 
-ينشئ مثيلاً جديداً من الفئة [`WebEnroll`](../../webenroll).
+ينشئ مثيلاً جديداً لـ [`WebEnroll`](../../webenroll) class.
 
 ```csharp
 public WebEnroll()
@@ -20,4 +20,4 @@ public WebEnroll()
 * namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

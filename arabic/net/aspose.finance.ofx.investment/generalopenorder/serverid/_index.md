@@ -1,14 +1,14 @@
 ---
-title: ServerId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the unique server-assigned transaction ID.
+title: "ServerId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف المعاملة الفريد المعين من الخادم."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/serverid/
 ---
 ## GeneralOpenOrder.ServerId property
 
-Gets or sets the unique server-assigned transaction ID.
+يحصل أو يعيّن معرف المعاملة الفريد المعين من الخادم.
 
 ```csharp
 public string ServerId { get; set; }
@@ -20,4 +20,4 @@ public string ServerId { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

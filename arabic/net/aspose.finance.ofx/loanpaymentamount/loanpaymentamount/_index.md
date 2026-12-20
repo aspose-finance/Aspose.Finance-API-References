@@ -1,14 +1,14 @@
 ---
-title: LoanPaymentAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة LoanPaymentAmountaspose.finance.ofx/loanpaymentamount.
+title: "LoanPaymentAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من الفئة LoanPaymentAmount aspose.finance.ofx/loanpaymentamount."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
 ---
 ## LoanPaymentAmount constructor
 
-إنشاء نسخة جديدة من الفئة [`LoanPaymentAmount`](../../loanpaymentamount).
+ينشئ مثلاً جديداً من الفئة [`LoanPaymentAmount`](../../loanpaymentamount).
 
 ```csharp
 public LoanPaymentAmount()
@@ -20,4 +20,4 @@ public LoanPaymentAmount()
 * namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

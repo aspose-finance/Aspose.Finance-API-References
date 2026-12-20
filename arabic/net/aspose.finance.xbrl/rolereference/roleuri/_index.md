@@ -1,14 +1,14 @@
 ---
-title: RoleUri
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the role URI.
+title: "RoleUri"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن URI الدور."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/rolereference/roleuri/
 ---
 ## RoleReference.RoleUri property
 
-Gets or sets the role URI.
+يحصل أو يعيّن URI الدور.
 
 ```csharp
 public Uri RoleUri { get; }
@@ -20,4 +20,4 @@ public Uri RoleUri { get; }
 * namespace [Aspose.Finance.Xbrl](../../rolereference)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

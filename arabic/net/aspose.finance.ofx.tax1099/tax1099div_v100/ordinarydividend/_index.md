@@ -1,14 +1,14 @@
 ---
-title: OrdinaryDividend
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الأرباح العادية.
+title: "OrdinaryDividend"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين توزيعات الأرباح العادية."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099div_v100/ordinarydividend/
 ---
 ## Tax1099DIV_V100.OrdinaryDividend property
 
-يحصل أو يعيّن الأرباح العادية.
+الحصول أو تعيين توزيعات الأرباح العادية.
 
 ```csharp
 public string OrdinaryDividend { get; set; }
@@ -20,4 +20,4 @@ public string OrdinaryDividend { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

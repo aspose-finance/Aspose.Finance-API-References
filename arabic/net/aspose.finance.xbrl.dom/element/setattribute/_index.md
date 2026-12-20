@@ -1,7 +1,7 @@
 ---
-title: SetAttribute
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يضيف خاصية جديدة. إذا كانت خاصية بهذا الاسم موجودة بالفعل في العنصر، يتم تغيير قيمتها لتصبح قيمة المعامل value.
+title: "SetAttribute"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يضيف خاصية جديدة. إذا كانت خاصية بهذا الاسم موجودة بالفعل في العنصر، يتم تغيير قيمتها لتصبح قيمة المعامل value."
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.xbrl.dom/element/setattribute/
@@ -25,4 +25,4 @@ public void SetAttribute(string name, string value)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

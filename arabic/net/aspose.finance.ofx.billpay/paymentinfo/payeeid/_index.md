@@ -1,7 +1,7 @@
 ---
-title: PayeeId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف المستفيد الخادم المطلوب إذا تم تعيينه.
+title: "PayeeId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف المستفيد على الخادم المطلوب إذا تم تعيينه."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.billpay/paymentinfo/payeeid/
@@ -20,4 +20,4 @@ public string PayeeId { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

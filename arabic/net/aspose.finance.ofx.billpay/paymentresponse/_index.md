@@ -1,6 +1,6 @@
 ---
 title: "PaymentResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة الدفع."
 type: docs
 weight: 1230
@@ -18,19 +18,19 @@ public class PaymentResponse : AbstractPaymentResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentResponse](paymentresponse)() | ينشئ مثيلاً جديداً من الفئة [`PaymentResponse`](../paymentresponse). |
+| [PaymentResponse](paymentresponse)() | يُنشئ مثيلاً جديدًا من الفئة [`PaymentResponse`](../paymentresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.billpay/paymentresponse/checknumber) { get; set; } | يحصل أو يعيّن رقم الشيك |
-| [Currency](../../aspose.finance.ofx.billpay/paymentresponse/currency) { get; set; } | يحصل أو يعيّن العملة الافتراضية لاستجابة الدفع. |
-| [ExtendedPayee](../../aspose.finance.ofx.billpay/paymentresponse/extendedpayee) { get; set; } | يحصل أو يضبط الـ[`ExtendedPayee`](./extendedpayee). |
+| [CheckNumber](../../aspose.finance.ofx.billpay/paymentresponse/checknumber) { get; set; } | يحصل أو يعيّن رقم الشيك. |
+| [Currency](../../aspose.finance.ofx.billpay/paymentresponse/currency) { get; set; } | يحصل أو يعيّن العملة الافتراضية لاستجابة Payment Response. |
+| [ExtendedPayee](../../aspose.finance.ofx.billpay/paymentresponse/extendedpayee) { get; set; } | يحصل أو يعيّن الـ[`ExtendedPayee`](./extendedpayee). |
 | [PayeeListId](../../aspose.finance.ofx.billpay/paymentresponse/payeelistid) { get; set; } | يحصل أو يعيّن معرف سجل قائمة المستفيد المعين من الخادم لهذا المستفيد. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentresponse/paymentinfo) { get; set; } | يحصل أو يضبط الـ[`PaymentInfo`](./paymentinfo). |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus) { get; set; } | يحصل أو يعيّن [`PaymentProcessingStatus`](./paymentprocessingstatus). |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/paymentresponse/referenceserverid) { get; set; } | يحصل أو يعيّن مراجع الدفع إذا تم إنشاؤه بواسطة دفع. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentresponse/paymentinfo) { get; set; } | يحصل أو يعيّن الـ[`PaymentInfo`](./paymentinfo). |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus) { get; set; } | يحصل أو يعيّن الـ [`PaymentProcessingStatus`](./paymentprocessingstatus). |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/paymentresponse/referenceserverid) { get; set; } | يحصل أو يعيّن مراجع الدفع إذا تم إنشاؤه بواسطة عملية دفع. |
 | [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من قبل الخادم للدفعة. |
 
 ### انظر أيضًا
@@ -39,4 +39,4 @@ public class PaymentResponse : AbstractPaymentResponse
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

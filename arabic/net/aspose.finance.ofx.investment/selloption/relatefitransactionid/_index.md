@@ -1,14 +1,14 @@
 ---
-title: RelateFITransactionID
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط المعاملات المرتبطة بتبادلات الصناديق المشتركة.
+title: "RelateFITransactionID"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المعاملات المرتبطة بتبادلات الصناديق المشتركة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/selloption/relatefitransactionid/
 ---
 ## SellOption.RelateFITransactionID property
 
-يحصل أو يضبط المعاملات المرتبطة بتبادلات الصناديق المشتركة.
+يحصل أو يعيّن المعاملات المرتبطة بتبادلات الصناديق المشتركة.
 
 ```csharp
 public string RelateFITransactionID { get; set; }
@@ -20,4 +20,4 @@ public string RelateFITransactionID { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../selloption)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

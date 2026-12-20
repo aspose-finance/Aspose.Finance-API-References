@@ -1,14 +1,14 @@
 ---
-title: GetMimeTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة GetMimeTransactionRequestaspose.finance.ofx.email/getmimetransactionrequest.
+title: "GetMimeTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة GetMimeTransactionRequestaspose.finance.ofx.email/getmimetransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/emailrequestmessagesetv1/getmimetransactionrequests/
 ---
 ## EmailRequestMessageSetV1.GetMimeTransactionRequests property
 
-يحصل أو يضبط مجموعة [`GetMimeTransactionRequest`](../../../aspose.finance.ofx.email/getmimetransactionrequest).
+الحصول أو تعيين مجموعة [`GetMimeTransactionRequest`](../../../aspose.finance.ofx.email/getmimetransactionrequest).
 
 ```csharp
 public List<GetMimeTransactionRequest> GetMimeTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<GetMimeTransactionRequest> GetMimeTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

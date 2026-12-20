@@ -1,14 +1,14 @@
 ---
-title: OfxExtension
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط OfxExtensionTypeaspose.finance.ofx/ofxextensiontype.
+title: "OfxExtension"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension/
 ---
 ## RecurringPaymentTransactionRequest.OfxExtension property
 
-يحصل أو يضبط [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
+يحصل أو يعيّن [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -21,4 +21,4 @@ public OfxExtensionType OfxExtension { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

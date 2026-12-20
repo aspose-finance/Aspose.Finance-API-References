@@ -1,14 +1,14 @@
 ---
-title: "العملة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط Currencyaspose.finance.ofx.bank/closing/currency."
+title: "Currency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ Currencyaspose.finance.ofx.bank/closing/currency."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.bank/closing/currency/
 ---
 ## Closing.Currency property
 
-الحصول أو تعيين `Currency`.
+يحصل أو يعيّن الـ `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -21,4 +21,4 @@ public Currency Currency { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../closing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

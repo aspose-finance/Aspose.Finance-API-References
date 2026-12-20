@@ -1,14 +1,14 @@
 ---
-title: ContextSenario
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: المُنشئ الافتراضي.
+title: "ContextSenario"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "البناء الافتراضي."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/contextsenario/contextsenario/
 ---
 ## ContextSenario constructor
 
-المُنشئ الافتراضي.
+البناء الافتراضي.
 
 ```csharp
 public ContextSenario()
@@ -20,4 +20,4 @@ public ContextSenario()
 * namespace [Aspose.Finance.Xbrl](../../contextsenario)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

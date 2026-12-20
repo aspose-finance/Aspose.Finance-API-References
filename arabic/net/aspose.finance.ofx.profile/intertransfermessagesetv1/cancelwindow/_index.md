@@ -1,14 +1,14 @@
 ---
-title: CancelWindow
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤها.
+title: "CancelWindow"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤه."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/
 ---
 ## InterTransferMessageSetV1.CancelWindow property
 
-الحصول أو تعيين عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤها.
+يحصل أو يضبط عدد الأيام بعد حدوث تحويل بين البنوك التي يمكن إلغاؤه.
 
 ```csharp
 public string CancelWindow { get; set; }
@@ -20,4 +20,4 @@ public string CancelWindow { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

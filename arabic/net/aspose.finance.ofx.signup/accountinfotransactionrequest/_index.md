@@ -1,6 +1,6 @@
 ---
 title: "AccountInfoTransactionRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب معاملة معلومات الحساب."
 type: docs
 weight: 5490
@@ -18,17 +18,17 @@ public class AccountInfoTransactionRequest : AbstractTransactionRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountInfoTransactionRequest](accountinfotransactionrequest)() | ينشئ مثيلًا جديدًا من الفئة [`AccountInfoTransactionRequest`](../accountinfotransactionrequest) class. |
+| [AccountInfoTransactionRequest](accountinfotransactionrequest)() | يُنشئ مثلاً جديدًا من [`AccountInfoTransactionRequest`](../accountinfotransactionrequest) الفئة. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountInfoRequest](../../aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest) { get; set; } | يحصل أو يضبط [`AccountInfoRequest`](./accountinforequest). |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.signup/accountinfotransactionrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | الحصول أو تعيين رقم تفويض المعاملة. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [AccountInfoRequest](../../aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest) { get; set; } | يحصل أو يعيّن [`AccountInfoRequest`](./accountinforequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.signup/accountinfotransactionrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | يحصل أو يضبط رقم تفويض المعاملة. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class AccountInfoTransactionRequest : AbstractTransactionRequest
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

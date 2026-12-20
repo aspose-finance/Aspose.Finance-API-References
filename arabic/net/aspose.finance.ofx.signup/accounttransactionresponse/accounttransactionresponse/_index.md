@@ -1,14 +1,14 @@
 ---
-title: AccountTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse.
+title: "AccountTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/accounttransactionresponse/accounttransactionresponse/
 ---
 ## AccountTransactionResponse constructor
 
-تهيئة نسخة جديدة من الفئة [`AccountTransactionResponse`](../../accounttransactionresponse).
+إنشاء نسخة جديدة من [`AccountTransactionResponse`](../../accounttransactionresponse) فئة.
 
 ```csharp
 public AccountTransactionResponse()
@@ -20,4 +20,4 @@ public AccountTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

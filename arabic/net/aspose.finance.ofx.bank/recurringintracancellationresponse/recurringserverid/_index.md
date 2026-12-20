@@ -1,14 +1,14 @@
 ---
-title: RecurringServerId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن المعرف (ID) الذي يعيّنه الخادم للنموذج الجاري إلغاؤه.
+title: "RecurringServerId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين الـ ID المخصص من قبل الخادم للنموذج الذي يتم إلغاؤه."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid/
 ---
 ## RecurringIntraCancellationResponse.RecurringServerId property
 
-يحصل أو يعيّن المعرف (ID) الذي يعيّنه الخادم للنموذج الجاري إلغاؤه.
+الحصول على أو تعيين الـ ID المخصص من قبل الخادم للنموذج الذي يتم إلغاؤه.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -20,4 +20,4 @@ public string RecurringServerId { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

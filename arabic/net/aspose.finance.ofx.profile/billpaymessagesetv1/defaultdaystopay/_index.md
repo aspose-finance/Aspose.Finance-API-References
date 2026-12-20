@@ -1,14 +1,14 @@
 ---
-title: DefaultDaysToPay
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن العدد الافتراضي للأيام للدفع بالشيك باستثناء التحويل.
+title: "DefaultDaysToPay"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن العدد الافتراضي للأيام للدفع بالشيك باستثناء التحويل."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay/
 ---
 ## BillPayMessageSetV1.DefaultDaysToPay property
 
-يحصل أو يضبط العدد الافتراضي للأيام للدفع بالشيك (باستثناء التحويل).
+يحصل أو يعيّن العدد الافتراضي للأيام للدفع بالشيك (باستثناء التحويل).
 
 ```csharp
 public string DefaultDaysToPay { get; set; }
@@ -20,4 +20,4 @@ public string DefaultDaysToPay { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: عناصر السطر
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة LineItemaspose.finance.ofx/lineitem.
+title: "LineItems"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة من LineItemaspose.finance.ofx/lineitem."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/invoice/lineitems/
 ---
 ## Invoice.LineItems property
 
-يحصل أو يعيّن مجموعة [`LineItem`](../../lineitem).
+الحصول أو تعيين مجموعة من [`LineItem`](../../lineitem).
 
 ```csharp
 public List<LineItem> LineItems { get; set; }
@@ -21,4 +21,4 @@ public List<LineItem> LineItems { get; set; }
 * namespace [Aspose.Finance.Ofx](../../invoice)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

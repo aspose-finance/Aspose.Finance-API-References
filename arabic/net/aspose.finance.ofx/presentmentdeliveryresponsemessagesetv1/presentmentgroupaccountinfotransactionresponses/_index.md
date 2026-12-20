@@ -1,14 +1,14 @@
 ---
-title: PresentmentGroupAccountInfoTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse.
+title: "PresentmentGroupAccountInfoTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentGroupAccountInfoTransactionResponses property
 
-يحصل أو يعيّن مجموعة [`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse).
+يحصل أو يعيّن مجموعة من [`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse).
 
 ```csharp
 public List<PresentmentGroupAccountInfoTransactionResponse> 
@@ -22,4 +22,4 @@ public List<PresentmentGroupAccountInfoTransactionResponse>
 * namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

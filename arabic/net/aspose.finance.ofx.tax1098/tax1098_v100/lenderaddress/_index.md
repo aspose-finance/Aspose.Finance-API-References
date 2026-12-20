@@ -1,14 +1,14 @@
 ---
-title: LenderAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين LenderAddressaspose.finance.ofx.tax1098/tax1098_v100/lenderaddress.
+title: "LenderAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن LenderAddressaspose.finance.ofx.tax1098/tax1098_v100/lenderaddress."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098_v100/lenderaddress/
 ---
 ## Tax1098_V100.LenderAddress property
 
-الحصول أو تعيين `LenderAddress`.
+يحصل أو يعيّن `LenderAddress`.
 
 ```csharp
 public LenderAddress LenderAddress { get; set; }
@@ -21,4 +21,4 @@ public LenderAddress LenderAddress { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

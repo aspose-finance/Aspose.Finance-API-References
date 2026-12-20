@@ -1,14 +1,14 @@
 ---
-title: "Hidden"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط ما إذا كانت هذه الحقيقة مخفية."
+title: "مخفي"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان هذا fact مخفيًا."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.inline/inlinefact/hidden/
 ---
 ## InlineFact.Hidden property
 
-يحصل أو يضبط ما إذا كانت هذه الحقيقة مخفية.
+يحصل أو يعيّن ما إذا كان هذا fact مخفيًا.
 
 ```csharp
 public bool Hidden { get; set; }
@@ -20,4 +20,4 @@ public bool Hidden { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

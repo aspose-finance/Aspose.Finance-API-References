@@ -1,6 +1,6 @@
 ---
 title: "MailResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة رسالة البريد الإلكتروني."
 type: docs
 weight: 2170
@@ -18,17 +18,17 @@ public class MailResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [MailResponse](mailresponse)() | يُهيئ نسخة جديدة من الفئة [`MailResponse`](../mailresponse). |
+| [MailResponse](mailresponse)() | يُنشئ مثيلاً جديدًا من الفئة [`MailResponse`](../mailresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailresponse/mail) { get; set; } | يحصل أو يعيّن الـ[`Mail`](./mail). |
+| [Mail](../../aspose.finance.ofx.email/mailresponse/mail) { get; set; } | يحصل أو يعيّن [`Mail`](./mail). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

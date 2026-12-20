@@ -1,14 +1,14 @@
 ---
-title: BankAccountFrom
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط قيمة from لـ BankAccountaspose.finance.ofx/bankaccount.
+title: "BankAccountFrom"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين من BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/paymentsyncresponse/bankaccountfrom/
 ---
 ## PaymentSyncResponse.BankAccountFrom property
 
-يحصل أو يضبط قيمة from لـ [`BankAccount`](../../../aspose.finance.ofx/bankaccount).
+الحصول أو تعيين من [`BankAccount`](../../../aspose.finance.ofx/bankaccount).
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
@@ -21,4 +21,4 @@ public BankAccount BankAccountFrom { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

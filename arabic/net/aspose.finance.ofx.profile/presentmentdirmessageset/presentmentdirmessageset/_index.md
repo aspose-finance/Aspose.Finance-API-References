@@ -1,14 +1,14 @@
 ---
-title: PresentmentDirMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset.
+title: "PresentmentDirMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet constructor
 
-ينشئ مثيلاً جديداً من الفئة [`PresentmentDirMessageSet`](../../presentmentdirmessageset).
+ينشئ مثيلاً جديداً لـ [`PresentmentDirMessageSet`](../../presentmentdirmessageset) class.
 
 ```csharp
 public PresentmentDirMessageSet()
@@ -20,4 +20,4 @@ public PresentmentDirMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->
