@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.InterTransfer"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 100
@@ -12,12 +12,12 @@ url: /ar/net/aspose.finance.ofx.intertransfer/
 
 | الفئة | الوصف |
 | --- | --- |
-| [AbstractInterRequest](./abstractinterrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات interbank. |
-| [AbstractInterResponse](./abstractinterresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات interbank. |
-| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات interbank المتكررة. |
-| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات interbank المتكررة. |
-| [InterCancellationRequest](./intercancellationrequest) | فئة طلب إلغاء تحويل interbank. |
-| [InterCancellationResponse](./intercancellationresponse) | فئة استجابة إلغاء تحويل interbank. |
+| [AbstractInterRequest](./abstractinterrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل بين البنوك. |
+| [AbstractInterResponse](./abstractinterresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات التحويل بين البنوك. |
+| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات التحويل المتكرر بين البنوك. |
+| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات التحويل المتكرر بين البنوك. |
+| [InterCancellationRequest](./intercancellationrequest) | فئة طلب إلغاء تحويل بين البنوك. |
+| [InterCancellationResponse](./intercancellationresponse) | فئة استجابة إلغاء تحويل بين البنوك. |
 | [InterModRequest](./intermodrequest) | فئة طلب تعديل التحويل بين البنوك. |
 | [InterModResponse](./intermodresponse) | فئة استجابة تعديل التحويل بين البنوك. |
 | [InterRequest](./interrequest) | فئة طلب التحويل بين البنوك. |
@@ -37,4 +37,4 @@ url: /ar/net/aspose.finance.ofx.intertransfer/
 | [RecurringInterTransactionRequest](./recurringintertransactionrequest) | فئة طلب معاملة التحويل المتكرر بين البنوك. |
 | [RecurringInterTransactionResponse](./recurringintertransactionresponse) | فئة استجابة معاملة التحويل المتكرر بين البنوك. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

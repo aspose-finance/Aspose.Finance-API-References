@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.BillPay"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 60
@@ -12,15 +12,15 @@ url: /ar/net/aspose.finance.ofx.billpay/
 
 | الفئة | الوصف |
 | --- | --- |
-| [AbstractPayeeRequest](./abstractpayeerequest) | الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات المستفيد. |
-| [AbstractPayeeResponse](./abstractpayeeresponse) | الفئة الأساسية المجردة لجميع الفئات المتعلقة باستجابات المستفيد. |
-| [AbstractPaymentRequest](./abstractpaymentrequest) | الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات الدفع. |
-| [AbstractPaymentResponse](./abstractpaymentresponse) | الفئة الأساسية المجردة لجميع الفئات المتعلقة باستجابات المستفيد. |
-| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر. |
-| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | الفئة الأساسية المجردة لجميع الفئات المتعلقة باستجابات الدفع المتكرر. |
+| [AbstractPayeeRequest](./abstractpayeerequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات المستفيد. |
+| [AbstractPayeeResponse](./abstractpayeeresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات المستفيد. |
+| [AbstractPaymentRequest](./abstractpaymentrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات الدفع. |
+| [AbstractPaymentResponse](./abstractpaymentresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات المستفيد. |
+| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات الدفع المتكرر. |
+| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات الدفع المتكرر. |
 | [BillPubInfo](./billpubinfo) | معلومات ناشر الفاتورة للدفع. |
-| [ExtendedPayee](./extendedpayee) | تقوم الفئة بنقل معرف المستفيد إلى العميل. كما أنها تحتوي على معلمات يوم المعالجة للمستفيد. يمكن إرسالها إلى العميل لأي مستفيد تكون معلمات يوم المعالجة الخاصة به مختلفة عن القيم الافتراضية للمعالج، حتى للمستفيدين الذين لا يملكون معرف مستفيد. |
-| [ExtendedPayment](./extendedpayment) | توفر الفئة للمستفيد معلومات لتطبيق دفعة عبر فواتير متعددة. تم هيكلتها للسماح بالمعالجة الإلكترونية لبيانات الفاتورة، وتسمح بتحديد فواتير متعددة، وكذلك بنود متعددة لكل فاتورة. |
+| [ExtendedPayee](./extendedpayee) | تقوم الفئة بنقل معرف المستفيد إلى العميل. كما تحتوي على معلمات يوم المعالجة للمستفيد. يمكن إرسالها إلى العميل لأي مستفيد تكون معلمات يوم المعالجة الخاصة به مختلفة عن القيم الافتراضية للمعالج، حتى للمستفيدين الذين لا يمتلكون معرف مستفيد. |
+| [ExtendedPayment](./extendedpayment) | توفر الفئة للمستفيد معلومات لتطبيق دفعة عبر فواتير متعددة. تم هيكلتها للسماح بالمعالجة الإلكترونية لبيانات الفاتورة، وتسمح بتحديد فواتير متعددة، بالإضافة إلى بنود متعددة لكل فاتورة. |
 | [ExtendedPaymentInvoice](./extendedpaymentinvoice) | فئة فاتورة الدفع الموسعة. |
 | [PayeeDeleteRequest](./payeedeleterequest) | فئة طلب حذف المستفيد. |
 | [PayeeDeleteResponse](./payeedeleteresponse) | فئة استجابة حذف المستفيد. |
@@ -47,7 +47,7 @@ url: /ar/net/aspose.finance.ofx.billpay/
 | [PaymentMailTransactionResponse](./paymentmailtransactionresponse) | فئة استجابة معاملة بريد الدفع. |
 | [PaymentModRequest](./paymentmodrequest) | فئة طلب تعديل الدفع. |
 | [PaymentModResponse](./paymentmodresponse) | فئة استجابة تعديل الدفع. |
-| [PaymentProcessingStatus](./paymentprocessingstatus) | تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد إنشائه. |
+| [PaymentProcessingStatus](./paymentprocessingstatus) | تحتوي الفئة على حالة المعالجة الحالية للدفع. تهدف هذه الفئة إلى وصف تغييرات الحالة للدفع المرتبط بعد الإنشاء. |
 | [PaymentRequest](./paymentrequest) | فئة طلب الدفع. |
 | [PaymentResponse](./paymentresponse) | فئة استجابة الدفع. |
 | [PaymentSyncRequest](./paymentsyncrequest) | فئة طلب مزامنة الدفع. |
@@ -72,4 +72,4 @@ url: /ar/net/aspose.finance.ofx.billpay/
 | [IdScopeEnum](./idscopeenum) | تعداد نوع نطاق معرف المستفيد. |
 | [PaymentProcessStatusEnum](./paymentprocessstatusenum) | تعداد حالة معالجة الدفع. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

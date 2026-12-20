@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.Signup"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 160
@@ -40,4 +40,4 @@ url: /ar/net/aspose.finance.ofx.signup/
 | --- | --- |
 | [ServiceEnum](./serviceenum) | تعداد نوع الخدمة. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

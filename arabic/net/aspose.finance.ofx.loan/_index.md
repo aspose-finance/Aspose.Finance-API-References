@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.Loan"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 120
@@ -33,10 +33,10 @@ url: /ar/net/aspose.finance.ofx.loan/
 | [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | فئة استجابة معاملة بيان إغلاق القرض. |
 | [LoanStatementRequest](./loanstatementrequest) | فئة طلب تنزيل القرض. |
 | [LoanStatementResponse](./loanstatementresponse) | فئة طلب تنزيل القرض. |
-| [LoanStatementTransaction](./loanstatementtransaction) | هذه الفئة تصف معاملة واحدة. تحدد نوع المعاملة وتاريخ نشرها. يمكن للفئة أيضًا توفير معلومات إضافية لمساعدة العميل على التعرف على المعاملة: رقم الشيك، الاسم، المذكرة والصور. |
+| [LoanStatementTransaction](./loanstatementtransaction) | تصف هذه الفئة معاملة واحدة. تحدد نوع المعاملة وتاريخ نشرها. يمكن للفئة أيضًا توفير معلومات إضافية لمساعدة العميل على التعرف على المعاملة: رقم الشيك، الاسم، المذكرة والصور. |
 | [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | فئة طلب معاملة تنزيل القرض. |
 | [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | فئة استجابة معاملة تنزيل القرض. |
-| [LoanTransactionList](./loantransactionlist) | فئة تجميع بيانات معاملة بيان القرض. |
+| [LoanTransactionList](./loantransactionlist) | فئة جمع بيانات معاملة بيان القرض. |
 ## تعداد
 
 | تعداد | الوصف |
@@ -44,4 +44,4 @@ url: /ar/net/aspose.finance.ofx.loan/
 | [AmortizationType](./amortizationtype) | تعداد نوع السداد. |
 | [LoanTransactionEnum](./loantransactionenum) | تعداد نوع معاملة القرض. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

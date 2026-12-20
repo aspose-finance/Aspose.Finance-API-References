@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.BillerDelivery"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 40
@@ -13,7 +13,7 @@ url: /ar/net/aspose.finance.ofx.billerdelivery/
 | الفئة | الوصف |
 | --- | --- |
 | [BillDetailRow](./billdetailrow) | فئة صف تفاصيل الفاتورة. |
-| [BillDetailTable](./billdetailtable) | يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولية إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتفية، أو قراءات عداد كهربائي لفاتورة مرفق. |
+| [BillDetailTable](./billdetailtable) | يسمح جدول تفاصيل الفاتورة للمُصدرين بإرسال بيانات جدولة إلى العميل بطريقة مرنة. قد يحتوي الجدول على مكالمات هاتفية من فاتورة هاتف، أو قراءات عداد كهربائي لفاتورة مرفق. |
 | [BillPaymentStatus](./billpaymentstatus) | فئة حالة دفع الفاتورة. |
 | [BillPaymentStatusCounts](./billpaymentstatuscounts) | فئة عدد حالات دفع الفاتورة. |
 | [BillStatus](./billstatus) | فئة حالة الفاتورة. |
@@ -35,12 +35,12 @@ url: /ar/net/aspose.finance.ofx.billerdelivery/
 | [PresentmentDetailResponse](./presentmentdetailresponse) | فئة استجابة تفاصيل الفاتورة. |
 | [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | فئة طلب معاملة تفاصيل الفاتورة. |
 | [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | فئة استجابة معاملة تفاصيل الفاتورة. |
-| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | فئة طلب معاملة معلومات حساب المجموعة. تحدد هذه الفئة ما إذا كان العميل يطلب معلومات حساب لمستخدم واحد أو مجموعة من المستخدمين. |
+| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | فئة طلب معاملة معلومات حساب المجموعة. تحدد هذه الفئة ما إذا كان العميل يطلب معلومات حساب لمستخدم واحد أو لمجموعة من المستخدمين. |
 | [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | فئة استجابة معاملة معلومات حساب المجموعة. |
-| [PresentmentListRequest](./presentmentlistrequest) | فئة طلب قائمة الفواتير. يطلب العميل الفواتير من ناشر الفواتير وفق نطاق تاريخ. |
-| [PresentmentListResponse](./presentmentlistresponse) | فئة استجابة قائمة Bill. |
-| [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | فئة طلب معاملة قائمة Bill. |
-| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | فئة استجابة معاملة قائمة Bill. |
+| [PresentmentListRequest](./presentmentlistrequest) | فئة طلب قائمة الفواتير. يطلب العميل الفواتير من ناشر الفواتير حسب نطاق التاريخ. |
+| [PresentmentListResponse](./presentmentlistresponse) | فئة استجابة قائمة الفواتير. |
+| [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | فئة طلب معاملة قائمة الفواتير. |
+| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | فئة استجابة معاملة قائمة الفواتير. |
 | [PresentmentMailRequest](./presentmentmailrequest) | فئة طلب بريد عرض الفاتورة. |
 | [PresentmentMailResponse](./presentmentmailresponse) | فئة استجابة بريد عرض الفاتورة. |
 | [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | فئة طلب مزامنة بريد عرض الفاتورة. |
@@ -51,14 +51,14 @@ url: /ar/net/aspose.finance.ofx.billerdelivery/
 | [PresentmentNotifyResponse](./presentmentnotifyresponse) | فئة استجابة إشعار التسليم. |
 | [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | فئة طلب معاملة إشعار التسليم. |
 | [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | فئة استجابة معاملة إشعار التسليم. |
-| [StatementImage](./statementimage) | توفر الفئة عنوانًا أو أكثر URL يشير إلى صورة مكتملة العرض للفاتورة، بتنسيق HTML. |
+| [StatementImage](./statementimage) | توفر الفئة عنوانًا أو أكثر يشير إلى صورة مكتملة العرض للفاتورة، بصيغة HTML. |
 ## تعداد
 
 | تعداد | الوصف |
 | --- | --- |
-| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | تعداد رمز حالة دفع Bill. |
-| [BillStatusCodeEnum](./billstatuscodeenum) | تعداد رمز حالة Bill. |
-| [BillTypeEnum](./billtypeenum) | تعداد نوع Bill. |
+| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | تعداد رمز حالة دفع الفاتورة. |
+| [BillStatusCodeEnum](./billstatuscodeenum) | تعداد رمز حالة الفاتورة. |
+| [BillTypeEnum](./billtypeenum) | تعداد نوع الفاتورة. |
 | [StatusModByEnum](./statusmodbyenum) | تعداد الحالة المعدلة بواسطة. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

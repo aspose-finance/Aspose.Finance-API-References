@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.BillerDirectory"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 50
@@ -12,11 +12,11 @@ url: /ar/net/aspose.finance.ofx.billerdirectory/
 
 | الفئة | الوصف |
 | --- | --- |
-| [BillerInfo](./billerinfo) | تتضمن هذه الفئة معلومات حول مُصدر فاتورة واحد. |
-| [FindBillerRequest](./findbillerrequest) | فئة طلب العثور على مُصدر الفاتورة. |
-| [FindBillerResponse](./findbillerresponse) | فئة استجابة العثور على مُصدر الفاتورة. |
-| [FindBillerTransactionRequest](./findbillertransactionrequest) | فئة طلب معاملة العثور على مُصدر الفاتورة. |
-| [FindBillerTransactionResponse](./findbillertransactionresponse) | فئة استجابة معاملة العثور على مُصدر الفاتورة. |
+| [BillerInfo](./billerinfo) | تحتوي هذه الفئة على معلومات حول مُصدر واحد. |
+| [FindBillerRequest](./findbillerrequest) | فئة طلب العثور على المُصدر. |
+| [FindBillerResponse](./findbillerresponse) | فئة استجابة العثور على المُصدر. |
+| [FindBillerTransactionRequest](./findbillertransactionrequest) | فئة طلب معاملة العثور على المُصدر. |
+| [FindBillerTransactionResponse](./findbillertransactionresponse) | فئة استجابة معاملة العثور على المُصدر. |
 | [PaymentInstrument](./paymentinstrument) | فئة أداة الدفع. |
 ## تعداد
 
@@ -24,4 +24,4 @@ url: /ar/net/aspose.finance.ofx.billerdirectory/
 | --- | --- |
 | [PaymentInstrumentEnum](./paymentinstrumentenum) | تعداد نوع أداة الدفع. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.Profile"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 130
@@ -35,8 +35,8 @@ url: /ar/net/aspose.finance.ofx.profile/
 | [LoanMessageSetV1](./loanmessagesetv1) | الإصدار 1 من مجموعة رسائل القرض. |
 | [MessageSetCore](./messagesetcore) | فئة معلومات مجموعة الرسائل العامة. |
 | [MessageSetList](./messagesetlist) | فئة معلومات قائمة مجموعة الرسائل. |
-| [OtherEnroll](./otherenroll) | عملية تسجيل أخرى |
-| [PresentmentDirMessageSet](./presentmentdirmessageset) | مجموعة رسائل دليل الفاتورة. |
+| [OtherEnroll](./otherenroll) | بعض عمليات التسجيل الأخرى |
+| [PresentmentDirMessageSet](./presentmentdirmessageset) | مجموعة رسائل دليل الفواتير. |
 | [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1) | الإصدار 1 من مجموعة رسائل دليل الفاتور. |
 | [PresentmentDirProfile](./presentmentdirprofile) | فئة ملف تعريف دليل الفاتور. |
 | [PresentmentDlvMessageSet](./presentmentdlvmessageset) | مجموعة رسائل تسليم الفاتور. |
@@ -44,7 +44,7 @@ url: /ar/net/aspose.finance.ofx.profile/
 | [PresentmentDlvProfile](./presentmentdlvprofile) | فئة ملف تعريف تسليم الفاتور. |
 | [ProfileMessageSet](./profilemessageset) | مجموعة رسائل الملف التعريفي. |
 | [ProfileMessageSetV1](./profilemessagesetv1) |  |
-| [ProfileRequest](./profilerequest) | طلب الملف التعريفي يوضح أي مكونات الملف يرغب العميل فيها. كما يوضح ما هي قدرة التوجيه للعميل. يجب أن تكون الملفات التي يعيدها المؤسسة المالية متوافقة مع نمط التوجيه المطلوب، وإلا يرجع الخادم خطأ. |
+| [ProfileRequest](./profilerequest) | يشير طلب الملف التعريفي إلى مكونات الملف التي يرغب العميل في الحصول عليها. كما يشير إلى ما هي قدرة توجيه العميل. يجب أن تكون الملفات التي تُرجعها المؤسسة المالية متوافقة مع نمط التوجيه المطلوب، وإلا سيعيد الخادم خطأ. |
 | [ProfileResponse](./profileresponse) | فئة استجابة الملف التعريفي. |
 | [ProfileTransactionRequest](./profiletransactionrequest) | فئة طلب معاملة الملف التعريفي. |
 | [ProfileTransactionResponse](./profiletransactionresponse) | فئة استجابة معاملة الملف التعريفي. |
@@ -55,7 +55,7 @@ url: /ar/net/aspose.finance.ofx.profile/
 | [SignonMessageSetV1](./signonmessagesetv1) | الإصدار 1 من مجموعة رسائل تسجيل الدخول. |
 | [SignupMessageSet](./signupmessageset) | مجموعة رسائل التسجيل. |
 | [SignupMessageSetV1](./signupmessagesetv1) | الإصدار 1 من مجموعة رسائل التسجيل. |
-| [StopCheckProfile](./stopcheckprofile) | فئة ملف تعريف إيقاف الفحص. |
+| [StopCheckProfile](./stopcheckprofile) | فئة إيقاف فحص الملف التعريفي. |
 | [Tax1098MessageSet](./tax1098messageset) | مجموعة رسائل الضريبة 1098. |
 | [Tax1098MessageSetV1](./tax1098messagesetv1) | الإصدار 1 من مجموعة رسائل الضريبة 1098.. |
 | [Tax1099MessageSet](./tax1099messageset) | مجموعة رسائل الضريبة 1099. |
@@ -63,7 +63,7 @@ url: /ar/net/aspose.finance.ofx.profile/
 | [TaxW2MessageSet](./taxw2messageset) | مجموعة رسائل الضريبة W2. |
 | [TaxW2MessageSetV1](./taxw2messagesetv1) | الإصدار 1 من مجموعة رسائل الضريبة W2. |
 | [TransferProfile](./transferprofile) | فئة ملف تعريف التحويل الداخلي بين البنوك. |
-| [WebEnroll](./webenroll) | دعم التسجيل عبر الويب. |
+| [WebEnroll](./webenroll) | تم دعم التسجيل عبر الويب. |
 | [WireTransferMessageSet](./wiretransfermessageset) | مجموعة رسائل التحويلات البنكية. |
 | [WireTransferMessageSetV1](./wiretransfermessagesetv1) | الإصدار 1 من مجموعة رسائل التحويلات البنكية. |
 ## تعداد
@@ -76,4 +76,4 @@ url: /ar/net/aspose.finance.ofx.profile/
 | [SecurityEnum](./securityenum) | تعداد مستوى الأمان. |
 | [SyncEnum](./syncenum) | تعداد وضع المزامنة. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->
