@@ -1,55 +1,55 @@
 ---
-title: TaxW2_V100
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Steuerformularklasse W2 v100.
+title: "TaxW2_V100"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Tax W2 v100 Formular-Klasse."
 type: docs
-weight: 6220
+weight: 6250
 url: /de/net/aspose.finance.ofx.taxw2/taxw2_v100/
 ---
 ## TaxW2_V100 class
 
-Steuerformularklasse W2 v100.
+Tax W2 v100 Formular-Klasse.
 
 ```csharp
 public class TaxW2_V100 : AbstractTaxW2
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [TaxW2_V100](taxw2_v100)() | Initialisiert eine neue Instanz von[`TaxW2_V100`](../taxw2_v100) Klasse. |
+| [TaxW2_V100](taxw2_v100)() | Initialisiert eine neue Instanz der Klasse [`TaxW2_V100`](../taxw2_v100). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | Ruft die EIC-Vorauszahlung ab oder legt sie fest. |
-| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Ruft die zugewiesenen Tipps ab oder setzt sie. |
-| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`Codes`](../codes) . |
-| [ControlNumber](../../aspose.finance.ofx.taxw2/abstracttaxw2/controlnumber) { get; set; } | Ruft die Kontrollnummer ab oder setzt sie. |
-| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Erhält oder legt Pflegegeld fest. |
-| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | Ruft ab oder setzt die[`Employee`](./employee) . |
-| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | Ruft ab oder setzt die[`Employer`](./employer) . |
-| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Ruft die einbehaltene Bundessteuer ab oder legt sie fest. |
-| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`LocalInfo`](../localinfo) . |
-| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Ruft die einbehaltene Medicare-Steuer ab oder legt sie fest. |
-| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Erhält oder legt die Krankenkassenlöhne und Trinkgelder fest. |
-| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Ruft den nicht qualifizierten Plan ab oder legt ihn fest. |
-| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`Other`](../other) . |
-| [SocialSecurityTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytaxwithheld) { get; set; } | Ruft die einbehaltene Sozialversicherungssteuer ab oder legt sie fest. |
-| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Ruft die Sozialversicherungstipps ab oder legt sie fest. |
-| [SocialSecurityWages](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritywages) { get; set; } | Ruft die Sozialversicherungslöhne ab oder legt sie fest. |
-| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`StateInfo`](../stateinfo) . |
-| [Statutory](../../aspose.finance.ofx.taxw2/taxw2_v100/statutory) { get; set; } | Holt oder setzt den gesetzlichen Mitarbeiter. |
-| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Ruft das Steuerjahr dieses Formulars im Format „JJJJ“ ab oder legt es fest. |
-| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Ruft ab oder legt fest, ob dieses W2 ungültig ist und ein neues W2 bereitgestellt wird. |
-| [Wages](../../aspose.finance.ofx.taxw2/taxw2_v100/wages) { get; set; } | Ruft Löhne, Trinkgelder und andere Vergütungen ab oder legt sie fest. |
+| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | Liest oder setzt die Vorauszahlung des EIC. |
+| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Liest oder setzt die zugewiesenen Trinkgelder. |
+| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | Liest oder setzt die Sammlung von [`Codes`](../codes). |
+| [ControlNumber](../../aspose.finance.ofx.taxw2/abstracttaxw2/controlnumber) { get; set; } | Liest oder setzt die Kontrollnummer. |
+| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Liest oder setzt die Leistungen für die Pflege von Angehörigen. |
+| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | Liest oder setzt den [`Employee`](./employee). |
+| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | Liest oder setzt den [`Employer`](./employer). |
+| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Liest oder setzt die einbehaltene Bundessteuer. |
+| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | Liest oder setzt die Sammlung von [`LocalInfo`](../localinfo). |
+| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Liest oder setzt die einbehaltene Medicare-Steuer. |
+| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Liest oder setzt die Medicare-Löhne und Trinkgelder. |
+| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Liest oder setzt den nicht qualifizierten Plan. |
+| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | Liest oder setzt die Sammlung von [`Other`](../other). |
+| [SocialSecurityTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytaxwithheld) { get; set; } | Liest oder setzt die einbehaltene Sozialversicherungssteuer. |
+| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Liest oder legt die Sozialversicherungs‑Tipps fest. |
+| [SocialSecurityWages](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritywages) { get; set; } | Liest oder legt die Sozialversicherungs‑Löhne fest. |
+| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | Liest oder legt die Sammlung von [`StateInfo`](../stateinfo) fest. |
+| [Statutory](../../aspose.finance.ofx.taxw2/taxw2_v100/statutory) { get; set; } | Liest oder legt den gesetzlichen Arbeitnehmer fest. |
+| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Liest oder legt das Steuerjahr dieses Formulars im Format „YYYY“ fest. |
+| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Liest oder legt fest, ob dieses W2 ungültig ist und ein neues W2 bereitgestellt wird. |
+| [Wages](../../aspose.finance.ofx.taxw2/taxw2_v100/wages) { get; set; } | Liest oder legt die Löhne, Trinkgelder und sonstige Vergütungen fest. |
 
 ### Siehe auch
 
 * class [AbstractTaxW2](../abstracttaxw2)
-* namensraum [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

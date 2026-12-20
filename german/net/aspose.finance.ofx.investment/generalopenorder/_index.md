@@ -1,47 +1,47 @@
 ---
-title: GeneralOpenOrder
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Die Klasse enthält Felder die allen offenen Aufträgen gemeinsam sind.
+title: "GeneralOpenOrder"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Die Klasse enthält Felder, die allen offenen Aufträgen gemein sind."
 type: docs
-weight: 2830
+weight: 2840
 url: /de/net/aspose.finance.ofx.investment/generalopenorder/
 ---
 ## GeneralOpenOrder class
 
-Die Klasse enthält Felder, die allen offenen Aufträgen gemeinsam sind.
+Die Klasse enthält Felder, die allen offenen Aufträgen gemein sind.
 
 ```csharp
 public class GeneralOpenOrder
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [GeneralOpenOrder](generalopenorder)() | Initialisiert eine neue Instanz von[`GeneralOpenOrder`](../generalopenorder) Klasse. |
+| [GeneralOpenOrder](generalopenorder)() | Initialisiert eine neue Instanz der [`GeneralOpenOrder`](../generalopenorder)-Klasse. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/generalopenorder/currency) { get; set; } | Ruft ab oder setzt die[`Currency`](./currency) . |
-| [Duration](../../aspose.finance.ofx.investment/generalopenorder/duration) { get; set; } | Ruft ab oder legt fest, wie lange die Bestellung gültig ist. |
-| [FITransactionId](../../aspose.finance.ofx.investment/generalopenorder/fitransactionid) { get; set; } | Ruft die eindeutige FI-zugewiesene Transaktions-ID ab oder setzt sie. |
-| [Investment401kSource](../../aspose.finance.ofx.investment/generalopenorder/investment401ksource) { get; set; } | Ruft die Geldquelle für diese Bestellung für 401(k)-Konten ab oder legt sie fest. |
-| [LimitPrice](../../aspose.finance.ofx.investment/generalopenorder/limitprice) { get; set; } | Ruft den Grenzpreis ab oder legt ihn fest. |
-| [Memo](../../aspose.finance.ofx.investment/generalopenorder/memo) { get; set; } | Ruft die anderen Informationen zur Bestellung ab oder legt sie fest. |
-| [MinUnits](../../aspose.finance.ofx.investment/generalopenorder/minunits) { get; set; } | Ruft die Mindestanzahl von Einheiten ab, die für die Bestellung gefüllt werden müssen, oder legt sie fest. |
-| [PlacedDate](../../aspose.finance.ofx.investment/generalopenorder/placeddate) { get; set; } | Ruft das Datum und die Uhrzeit ab, zu der die Bestellung aufgegeben wurde, oder legt sie fest. |
-| [Restriction](../../aspose.finance.ofx.investment/generalopenorder/restriction) { get; set; } | Ruft die spezielle Einschränkung für die Bestellung ab oder legt sie fest. |
-| [SecurityId](../../aspose.finance.ofx.investment/generalopenorder/securityid) { get; set; } | Ruft ab oder setzt die[`SecurityId`](./securityid) . |
-| [ServerId](../../aspose.finance.ofx.investment/generalopenorder/serverid) { get; set; } | Ruft die eindeutige, vom Server zugewiesene Transaktions-ID ab oder legt sie fest. |
-| [StopPrice](../../aspose.finance.ofx.investment/generalopenorder/stopprice) { get; set; } | Ruft den Stoppkurs ab oder legt ihn fest. |
-| [SubAccount](../../aspose.finance.ofx.investment/generalopenorder/subaccount) { get; set; } | Ruft den Unterkontotyp ab oder legt ihn fest. |
-| [Units](../../aspose.finance.ofx.investment/generalopenorder/units) { get; set; } | Ruft die Menge des Wertpapiers ab oder legt sie fest, für die die offene Order bestimmt ist. |
+| [Currency](../../aspose.finance.ofx.investment/generalopenorder/currency) { get; set; } | Ruft die [`Currency`](./currency) ab oder legt sie fest. |
+| [Duration](../../aspose.finance.ofx.investment/generalopenorder/duration) { get; set; } | Liest oder setzt, wie lange die Order gültig ist. |
+| [FITransactionId](../../aspose.finance.ofx.investment/generalopenorder/fitransactionid) { get; set; } | Liest oder setzt die eindeutige von FI zugewiesene Transaktions-ID. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/generalopenorder/investment401ksource) { get; set; } | Liest oder setzt die Geldquelle für diese Order für 401(k)-Konten. |
+| [LimitPrice](../../aspose.finance.ofx.investment/generalopenorder/limitprice) { get; set; } | Liest oder setzt den Limitpreis. |
+| [Memo](../../aspose.finance.ofx.investment/generalopenorder/memo) { get; set; } | Liest oder setzt weitere Informationen zur Order. |
+| [MinUnits](../../aspose.finance.ofx.investment/generalopenorder/minunits) { get; set; } | Liest oder setzt die Mindestanzahl an Einheiten, die für die Order ausgeführt werden müssen. |
+| [PlacedDate](../../aspose.finance.ofx.investment/generalopenorder/placeddate) { get; set; } | Liest oder setzt das Datum und die Uhrzeit, zu der die Order aufgegeben wurde. |
+| [Restriction](../../aspose.finance.ofx.investment/generalopenorder/restriction) { get; set; } | Liest oder setzt die spezielle Einschränkung für die Order. |
+| [SecurityId](../../aspose.finance.ofx.investment/generalopenorder/securityid) { get; set; } | Ruft die [`SecurityId`](./securityid) ab oder legt sie fest. |
+| [ServerId](../../aspose.finance.ofx.investment/generalopenorder/serverid) { get; set; } | Liest oder setzt die eindeutige vom Server zugewiesene Transaktions-ID. |
+| [StopPrice](../../aspose.finance.ofx.investment/generalopenorder/stopprice) { get; set; } | Liest oder setzt den Stop-Preis. |
+| [SubAccount](../../aspose.finance.ofx.investment/generalopenorder/subaccount) { get; set; } | Liest oder legt fest den Unterkonto-Typ. |
+| [Units](../../aspose.finance.ofx.investment/generalopenorder/units) { get; set; } | Liest oder setzt die Menge des Wertpapiers, für das die offene Order gilt. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

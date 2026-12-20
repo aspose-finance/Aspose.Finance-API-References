@@ -1,51 +1,51 @@
 ---
-title: Tax1098T_V100
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Tax 1098T V100 Formular Klasse Studiengebührenbescheinigung.
+title: "Tax1098T_V100"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Steuerformular 1098T V100 Klassen‑Tuitions‑Erklärung."
 type: docs
-weight: 5800
+weight: 5830
 url: /de/net/aspose.finance.ofx.tax1098/tax1098t_v100/
 ---
 ## Tax1098T_V100 class
 
-Tax 1098T V100 Formular Klasse, Studiengebührenbescheinigung.
+Steuerformular 1098T V100 Klasse, Studiengebühren‑Erklärung.
 
 ```csharp
 public class Tax1098T_V100 : AbstractTax1098
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Tax1098T_V100](tax1098t_v100)() | Initialisiert eine neue Instanz von[`Tax1098T_V100`](../tax1098t_v100) Klasse. |
+| [Tax1098T_V100](tax1098t_v100)() | Initialisiert eine neue Instanz der Klasse [`Tax1098T_V100`](../tax1098t_v100). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber) { get; set; } | Ruft die Kontonummer ab oder setzt sie. |
-| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Ruft die Anpassungen für das Vorjahr ab oder legt sie fest. |
-| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Ruft die Anpassungen an Stipendien oder Förderungen ab oder legt sie fest. |
-| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Ruft den für Studiengebühren und Ausgaben in Rechnung gestellten Betrag ab oder legt ihn fest. |
-| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Ruft ab oder legt fest, ob Änderung der Berichtsmethode |
-| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Ruft ab oder setzt die[`FilerAddress`](./fileraddress) . |
-| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Ruft die Federal Identification Number des Filers ab oder legt sie fest. |
-| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Ruft ab oder legt fest, ob Student im Aufbaustudium. |
-| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Ruft ab oder setzt, ob mindestens Halbzeitstudent. |
-| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Ruft ab oder legt fest, ob die Beträge Januar und März enthalten sind. |
-| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Ruft die Erstattung/Rückerstattung der Versicherung ab oder legt sie fest. |
-| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Ruft die erhaltene Zahlung für qualifizierte Studiengebühren und Ausgaben ab oder legt sie fest. |
-| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Ruft die Stipendien oder Zuschüsse ab oder legt sie fest. |
-| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Ruft die vom Hostserver dem Formular zugewiesene ID ab oder legt sie fest. |
-| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Ruft ab oder setzt die[`StudentAddress`](./studentaddress) . |
-| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Ruft die Sozialversicherungsnummer des Schülers ab oder legt sie fest. |
-| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Ruft das Steuerjahr dieses Formulars im Format „JJJJ“ ab oder legt es fest. |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber) { get; set; } | Liest oder setzt die Kontonummer. |
+| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Liest oder setzt die Anpassungen für das Vorjahr. |
+| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Liest oder setzt die Anpassungen für Stipendien oder Zuschüsse. |
+| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Liest oder setzt den in Rechnung gestellten Betrag für Studiengebühren und Ausgaben. |
+| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Liest oder setzt, ob die Berichts­methode geändert wird. |
+| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Liest oder setzt die [`FilerAddress`](./fileraddress). |
+| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Liest oder setzt die Bundesidentifikationsnummer des Einreichers. |
+| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Liest oder setzt, ob es sich um einen Graduate‑Studenten handelt. |
+| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Liest oder setzt, ob es sich um mindestens einen Halbzeit‑Studenten handelt. |
+| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Liest oder setzt, ob Beträge für Januar und März enthalten sind. |
+| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Liest oder setzt die Versicherungsrückerstattung/Erstattung. |
+| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Liest oder setzt die erhaltene Zahlung für qualifizierte Studiengebühren und Ausgaben. |
+| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Liest oder setzt die Stipendien oder Zuschüsse. |
+| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Liest oder setzt die vom Host-Server dem Formular zugewiesene ID. |
+| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Liest oder setzt die [`StudentAddress`](./studentaddress). |
+| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Liest oder setzt die Sozialversicherungsnummer des Studenten. |
+| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Liest oder legt das Steuerjahr dieses Formulars im Format „YYYY“ fest. |
 
 ### Siehe auch
 
 * class [AbstractTax1098](../abstracttax1098)
-* namensraum [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

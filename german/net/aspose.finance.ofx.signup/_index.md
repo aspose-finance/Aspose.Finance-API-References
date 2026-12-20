@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Signup
-second_title: Aspose.Finance für .NET-API-Referenz
+title: "Aspose.Finance.Ofx.Signup"
+second_title: "Aspose.Finance für .NET API-Referenz"
 description: 
 type: docs
 weight: 160
@@ -12,32 +12,32 @@ url: /de/net/aspose.finance.ofx.signup/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [AbstractServiceAction](./abstractserviceaction) | Abstrakte Basisklasse für dienstaktionsbezogene Klassen. |
-| [AccountInfoTransactionRequest](./accountinfotransactionrequest) | Transaktionsanforderungsklasse für Kontoinformationen. |
-| [AccountInfoTransactionResponse](./accountinfotransactionresponse) | Transaktionsantwortklasse für Kontoinformationen. |
-| [AccountRequest](./accountrequest) | Kontodienstanforderungsklasse. |
-| [AccountResponse](./accountresponse) | Kontodienst-Antwortklasse. |
-| [AccountSyncRequest](./accountsyncrequest) | Synchronisierungsanforderungsklasse für die Dienstaktivierung. |
-| [AccountSyncResponse](./accountsyncresponse) | Synchronisierungsantwortklasse für die Dienstaktivierung. |
-| [AccountTransactionRequest](./accounttransactionrequest) | Kontodienst-Transaktionsanforderungsklasse. |
-| [AccountTransactionResponse](./accounttransactionresponse) | Kontoservice-Transaktionsantwortklasse. |
-| [ChangeUserInfoRequest](./changeuserinforequest) | Anforderungsklasse für Benutzerinformationen ändern. |
-| [ChangeUserInfoResponse](./changeuserinforesponse) | Benutzerinformations-Antwortklasse ändern. |
-| [ChangeUserInfoSyncRequest](./changeuserinfosyncrequest) | Anforderungsklasse für die Synchronisierung von Benutzerinformationen ändern. |
-| [ChangeUserInfoSyncResponse](./changeuserinfosyncresponse) | Antwortklasse für die Synchronisierung von Benutzerinformationen ändern. |
-| [ChangeUserInfoTransactionRequest](./changeuserinfotransactionrequest) | Transaktionsanforderungsklasse für Benutzerinformationen ändern. |
-| [ChangeUserInfoTransactionResponse](./changeuserinfotransactionresponse) | Transaktionsantwortklasse für Benutzerinformationen ändern. |
-| [EnrollRequest](./enrollrequest) | Registrierungsanforderungsklasse. |
-| [EnrollResponse](./enrollresponse) | Registrierungsantwortklasse. |
-| [EnrollTransactionRequest](./enrolltransactionrequest) | Registrierungstransaktionsanforderungsklasse. |
-| [EnrollTransactionResponse](./enrolltransactionresponse) | Registrierungstransaktionsantwortklasse. |
-| [ServiceAdd](./serviceadd) | Dienstzusatzklasse. |
-| [ServiceChange](./servicechange) | Dienständerungsklasse. |
-| [ServiceDelete](./servicedelete) | Dienstlöschungsklasse. |
+| [AbstractServiceAction](./abstractserviceaction) | Abstrakte Basisklasse für serviceaktionsbezogene Klassen. |
+| [AccountInfoTransactionRequest](./accountinfotransactionrequest) | Klasse für Kontoinformationen-Transaktionsanforderung. |
+| [AccountInfoTransactionResponse](./accountinfotransactionresponse) | Klasse für Kontoinformationen-Transaktionsantwort. |
+| [AccountRequest](./accountrequest) | Klasse für Kontodienst-Anfrage. |
+| [AccountResponse](./accountresponse) | Klasse für Kontodienst-Antwort. |
+| [AccountSyncRequest](./accountsyncrequest) | Klasse für Service-Aktivierungs-Synchronisationsanforderung. |
+| [AccountSyncResponse](./accountsyncresponse) | Klasse für Service-Aktivierungs-Synchronisationsantwort. |
+| [AccountTransactionRequest](./accounttransactionrequest) | Klasse für Kontodienst-Transaktionsanforderung. |
+| [AccountTransactionResponse](./accounttransactionresponse) | Klasse für Kontodienst-Transaktionsantwort. |
+| [ChangeUserInfoRequest](./changeuserinforequest) | Klasse für Änderungsbenutzerinformationen-Anfrage. |
+| [ChangeUserInfoResponse](./changeuserinforesponse) | Klasse für Änderungsbenutzerinformationen-Antwort. |
+| [ChangeUserInfoSyncRequest](./changeuserinfosyncrequest) | Klasse für Änderungsbenutzerinformationen-Synchronisationsanforderung. |
+| [ChangeUserInfoSyncResponse](./changeuserinfosyncresponse) | Klasse für Änderungsbenutzerinformationen-Synchronisationsantwort. |
+| [ChangeUserInfoTransactionRequest](./changeuserinfotransactionrequest) | Klasse für Änderungsbenutzerinformationen-Transaktionsanforderung. |
+| [ChangeUserInfoTransactionResponse](./changeuserinfotransactionresponse) | Klasse für Änderungsbenutzerinformationen-Transaktionsantwort |
+| [EnrollRequest](./enrollrequest) | Enrollment-Anfrageklasse. |
+| [EnrollResponse](./enrollresponse) | Enrollment-Antwortklasse. |
+| [EnrollTransactionRequest](./enrolltransactionrequest) | Enrollment-Transaktionsanfrageklasse. |
+| [EnrollTransactionResponse](./enrolltransactionresponse) | Enrollment-Transaktionsantwortklasse. |
+| [ServiceAdd](./serviceadd) | Service-Hinzufügungsklasse. |
+| [ServiceChange](./servicechange) | Service-Änderungsklasse. |
+| [ServiceDelete](./servicedelete) | Service-Löschklasse. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [ServiceEnum](./serviceenum) | Diensttyp Aufzählung. |
+| [ServiceEnum](./serviceenum) | Service-Typ-Enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

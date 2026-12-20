@@ -1,47 +1,47 @@
 ---
-title: Tax1098_V100
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Formularklasse Steuer 1098 V100 Hypothekenzinsausweis.
+title: "Tax1098_V100"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Tax 1098 V100 Formularklasse für Hypothekenzinsbescheinigung."
 type: docs
-weight: 5830
+weight: 5860
 url: /de/net/aspose.finance.ofx.tax1098/tax1098_v100/
 ---
 ## Tax1098_V100 class
 
-Formularklasse Steuer 1098 V100 Hypothekenzinsausweis.
+Steuerformular 1098 V100 Klasse, Hypothekenzinsen‑Erklärung.
 
 ```csharp
 public class Tax1098_V100 : AbstractTax1098
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Tax1098_V100](tax1098_v100)() | Initialisiert eine neue Instanz von[`Tax1098_V100`](../tax1098_v100) Klasse. |
+| [Tax1098_V100](tax1098_v100)() | Initialisiert eine neue Instanz der [`Tax1098_V100`](../tax1098_v100) Klasse. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098_v100/accountnumber) { get; set; } | Ruft die Kontonummer ab oder setzt sie. |
-| [BorrowerAddress](../../aspose.finance.ofx.tax1098/tax1098_v100/borroweraddress) { get; set; } | Ruft ab oder setzt die[`BorrowerAddress`](./borroweraddress) . |
-| [BorrowerId](../../aspose.finance.ofx.tax1098/tax1098_v100/borrowerid) { get; set; } | Ruft die Sozialversicherungsnummer des Kreditnehmers ab oder legt sie fest. |
-| [LenderAddress](../../aspose.finance.ofx.tax1098/tax1098_v100/lenderaddress) { get; set; } | Ruft ab oder setzt die[`LenderAddress`](./lenderaddress) . |
-| [LenderId](../../aspose.finance.ofx.tax1098/tax1098_v100/lenderid) { get; set; } | Ruft die Federal Identification Number des Kreditgebers ab oder legt sie fest. |
-| [MortgageInsurancePremium](../../aspose.finance.ofx.tax1098/tax1098_v100/mortgageinsurancepremium) { get; set; } | Ruft die Hypothekenversicherungsprämie ab oder legt sie fest. |
-| [MortgageInterest](../../aspose.finance.ofx.tax1098/tax1098_v100/mortgageinterest) { get; set; } | Ruft die vom/von den Kreditnehmer(n) erhaltenen Hypothekenzinsen ab oder legt sie fest. |
-| [OtherLoanInfo](../../aspose.finance.ofx.tax1098/tax1098_v100/otherloaninfo) { get; set; } | Ruft die vom Kreditgeber bereitgestellten zusätzlichen Details ab oder legt sie fest. |
-| [OverpaidRefund](../../aspose.finance.ofx.tax1098/tax1098_v100/overpaidrefund) { get; set; } | Erhält oder legt die Rückerstattung zu viel gezahlter Zinsen fest. |
-| [Points](../../aspose.finance.ofx.tax1098/tax1098_v100/points) { get; set; } | Ruft die beim Kauf des Hauptwohnsitzes gezahlten Punkte ab oder legt sie fest. |
-| [PropertyTax](../../aspose.finance.ofx.tax1098/tax1098_v100/propertytax) { get; set; } | Ruft die Grundsteuern ab oder legt sie fest. |
-| [ServerId](../../aspose.finance.ofx.tax1098/tax1098_v100/serverid) { get; set; } | Ruft die vom Hostserver dem Formular zugewiesene ID ab oder legt sie fest. |
-| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098_v100/taxyear) { get; set; } | Ruft das Steuerjahr dieses Formulars im Format „JJJJ“ ab oder legt es fest. |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098_v100/accountnumber) { get; set; } | Liest oder setzt die Kontonummer. |
+| [BorrowerAddress](../../aspose.finance.ofx.tax1098/tax1098_v100/borroweraddress) { get; set; } | Liest oder setzt das [`BorrowerAddress`](./borroweraddress). |
+| [BorrowerId](../../aspose.finance.ofx.tax1098/tax1098_v100/borrowerid) { get; set; } | Liest oder setzt die Sozialversicherungsnummer des Kreditnehmers. |
+| [LenderAddress](../../aspose.finance.ofx.tax1098/tax1098_v100/lenderaddress) { get; set; } | Liest oder setzt das [`LenderAddress`](./lenderaddress). |
+| [LenderId](../../aspose.finance.ofx.tax1098/tax1098_v100/lenderid) { get; set; } | Liest oder setzt die Bundesidentifikationsnummer des Kreditgebers. |
+| [MortgageInsurancePremium](../../aspose.finance.ofx.tax1098/tax1098_v100/mortgageinsurancepremium) { get; set; } | Liest oder setzt die Hypothekenversicherungsprämie. |
+| [MortgageInterest](../../aspose.finance.ofx.tax1098/tax1098_v100/mortgageinterest) { get; set; } | Liest oder setzt die von Kreditnehmer(n) erhaltenen Hypothekenzinsen. |
+| [OtherLoanInfo](../../aspose.finance.ofx.tax1098/tax1098_v100/otherloaninfo) { get; set; } | Liest oder setzt die vom Kreditgeber bereitgestellten zusätzlichen Details. |
+| [OverpaidRefund](../../aspose.finance.ofx.tax1098/tax1098_v100/overpaidrefund) { get; set; } | Liest oder setzt die Rückerstattung von zu viel gezahlten Zinsen. |
+| [Points](../../aspose.finance.ofx.tax1098/tax1098_v100/points) { get; set; } | Liest oder setzt die beim Kauf der Hauptwohnung gezahlten Punkte. |
+| [PropertyTax](../../aspose.finance.ofx.tax1098/tax1098_v100/propertytax) { get; set; } | Liest oder setzt die Grundsteuern. |
+| [ServerId](../../aspose.finance.ofx.tax1098/tax1098_v100/serverid) { get; set; } | Liest oder setzt die vom Host-Server dem Formular zugewiesene ID. |
+| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098_v100/taxyear) { get; set; } | Liest oder legt das Steuerjahr dieses Formulars im Format „YYYY“ fest. |
 
 ### Siehe auch
 
 * class [AbstractTax1098](../abstracttax1098)
-* namensraum [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

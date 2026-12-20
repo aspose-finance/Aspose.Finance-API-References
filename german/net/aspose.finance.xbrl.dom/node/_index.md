@@ -1,14 +1,14 @@
 ---
-title: Node
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Die NodeKlasse ist der primäre Datentyp für das gesamte Dokumentobjektmodell. Es stellt einen einzelnen Knoten im Dokumentenbaum dar.
+title: "Node"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Die Node‑Klasse ist der primäre Datentyp für das gesamte Document‑Objektmodell. Sie repräsentiert einen einzelnen Knoten im Dokumentbaum."
 type: docs
-weight: 7430
+weight: 7460
 url: /de/net/aspose.finance.xbrl.dom/node/
 ---
 ## Node class
 
-Die Node-Klasse ist der primäre Datentyp für das gesamte Dokumentobjektmodell. Es stellt einen einzelnen Knoten im Dokumentenbaum dar.
+Die Node‑Klasse ist der primäre Datentyp für das gesamte Document‑Objektmodell. Sie repräsentiert einen einzelnen Knoten im Dokumentbaum.
 
 ```csharp
 public abstract class Node
@@ -18,45 +18,45 @@ public abstract class Node
 
 | Name | Beschreibung |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Ruft den absoluten Basis-URI dieses Knotens ab oder null, wenn die Implementierung keinen absoluten URI erhalten konnte. |
-| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Ruft die untergeordneten Knoten ab. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Ruft das erste untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Ruft ab, ob dieser Knoten Kinder hat. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Ruft das letzte untergeordnete Element dieses Knotens ab. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Ruft den lokalen Teil des qualifizierten Namens dieses Knotens ab. |
-| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Ruft den Namespace-URI dieses Knotens ab. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar folgt. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Ruft den Knotennamen ab, abhängig von seinem Typ. |
-| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Ruft den Knotentyp ab. |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Ruft den Wert dieses Knotens ab oder legt ihn fest, abhängig von seinem Typ. |
-| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Ruft das diesem Knoten zugeordnete Dokumentobjekt ab. |
-| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Ruft den übergeordneten Knoten ab. |
-| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Ruft das Namespace-Präfix dieses Knotens ab oder legt es fest. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Ruft den Knoten ab, der diesem Knoten unmittelbar vorausgeht. Wenn es keinen solchen Knoten gibt, gibt dies null zurück. |
-| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Ruft den Textinhalt dieses Knotens und seiner Nachkommen ab oder legt ihn fest. |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Liest die absolute Basis-URI dieses Knotens oder null, wenn die Implementierung keine absolute URI ermitteln konnte. |
+| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Liest die Kindknoten. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Liest das erste Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Liest, ob dieser Knoten Kinder hat. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Liest das letzte Kind dieses Knotens. Wenn ein solches Kind nicht existiert, wird null zurückgegeben. |
+| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Liest den lokalen Teil des qualifizierten Namens dieses Knotens. |
+| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Liest die Namespace‑URI dieses Knotens. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Liest den Knoten, der diesem Knoten unmittelbar folgt. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Liest den Knotennamen, abhängig von seinem Typ. |
+| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Liest den Knotentyp. |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Liest oder setzt den Wert dieses Knotens, abhängig von seinem Typ. |
+| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Gibt das Dokumentobjekt zurück, das mit diesem Knoten verknüpft ist. |
+| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Gibt den übergeordneten Knoten zurück. |
+| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Liest oder setzt das Namespace‑Präfix dieses Knotens. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht. Wenn ein solcher Knoten nicht existiert, wird null zurückgegeben. |
+| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Liest oder setzt den Textinhalt dieses Knotens und seiner Nachkommen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Liste der Kinder dieses Knotens hinzu. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den durch old child angegebenen untergeordneten Knoten aus der Liste der untergeordneten Elemente. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den alten untergeordneten Knoten des untergeordneten Knotens durch den neuen untergeordneten Knoten in der Liste der untergeordneten Elemente und gibt den alten untergeordneten Knoten zurück. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Fügt den Knoten newChild am Ende der Kindliste dieses Knotens hinzu. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Entfernt den Kindknoten, der durch old child angegeben ist, aus der Kindliste. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersetzt den Kindknoten old child durch new child in der Kindliste und gibt den alten Kindknoten zurück. |
 
 ## Felder
 
 | Name | Beschreibung |
 | --- | --- |
-| const [COMMENT_NODE](../../aspose.finance.xbrl.dom/node/comment_node) | Kommentarknotentyp. |
-| const [DOCUMENT_NODE](../../aspose.finance.xbrl.dom/node/document_node) | Dokumentenknotentyp. |
-| const [DOCUMENT_TYPE_NODE](../../aspose.finance.xbrl.dom/node/document_type_node) | Dokumententyp Knotentyp. |
-| const [ELEMENT_NODE](../../aspose.finance.xbrl.dom/node/element_node) | Elementknotentyp. |
-| const [PROCESSING_INSTRUCTION_NODE](../../aspose.finance.xbrl.dom/node/processing_instruction_node) | Verarbeitungsanweisung Knotentyp. |
-| const [TEXT_NODE](../../aspose.finance.xbrl.dom/node/text_node) | Textknotentyp. |
+| const [COMMENT_NODE](../../aspose.finance.xbrl.dom/node/comment_node) | Kommentar‑Knotentyp. |
+| const [DOCUMENT_NODE](../../aspose.finance.xbrl.dom/node/document_node) | Dokument‑Knotentyp. |
+| const [DOCUMENT_TYPE_NODE](../../aspose.finance.xbrl.dom/node/document_type_node) | Dokumenttyp‑Knotentyp. |
+| const [ELEMENT_NODE](../../aspose.finance.xbrl.dom/node/element_node) | Element‑Knotentyp. |
+| const [PROCESSING_INSTRUCTION_NODE](../../aspose.finance.xbrl.dom/node/processing_instruction_node) | Verarbeitungsanweisungs‑Knotentyp. |
+| const [TEXT_NODE](../../aspose.finance.xbrl.dom/node/text_node) | Text‑Knotentyp. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

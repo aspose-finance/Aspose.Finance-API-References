@@ -1,52 +1,52 @@
 ---
-title: LoanAccountInfo
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Kreditkontoinformationen.
+title: "LoanAccountInfo"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Darlehenskonto-Information."
 type: docs
-weight: 4030
+weight: 4050
 url: /de/net/aspose.finance.ofx/loanaccountinfo/
 ---
 ## LoanAccountInfo class
 
-Kreditkontoinformationen.
+Darlehenskonto-Information.
 
 ```csharp
 public class LoanAccountInfo : AbstractAccountInfo
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [LoanAccountInfo](loanaccountinfo)() | Initialisiert eine neue Instanz von[`LoanAccountInfo`](../loanaccountinfo) Klasse. |
+| [LoanAccountInfo](loanaccountinfo)() | Initialisiert eine neue Instanz der Klasse [`LoanAccountInfo`](../loanaccountinfo). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AccountClassification](../../aspose.finance.ofx/loanaccountinfo/accountclassification) { get; set; } | Ruft die Kontoklassifizierung ab oder legt sie fest. |
-| [BalloonAmount](../../aspose.finance.ofx/loanaccountinfo/balloonamount) { get; set; } | Ruft den Ballonbetrag ab oder legt ihn fest, Nicht enthalten oder Null für reguläre Kredite, andernfalls Ballonbetrag. |
-| [LoanAccountFrom](../../aspose.finance.ofx/loanaccountinfo/loanaccountfrom) { get; set; } | Ermittelt oder setzt die Quelle von[`LoanAccount`](../loanaccount) . |
-| [LoanFrequency](../../aspose.finance.ofx/loanaccountinfo/loanfrequency) { get; set; } | Ruft die Zahlungshäufigkeit ab oder legt sie fest. |
-| [LoanInitialBalance](../../aspose.finance.ofx/loanaccountinfo/loaninitialbalance) { get; set; } | Ruft den anfänglichen Darlehenssaldo ab oder legt ihn fest |
-| [LoanInitialNumberPayments](../../aspose.finance.ofx/loanaccountinfo/loaninitialnumberpayments) { get; set; } | Ruft die Anfangszahl der Darlehenszahlungen ab oder legt sie fest. |
-| [LoanInterest](../../aspose.finance.ofx/loanaccountinfo/loaninterest) { get; set; } | Ruft die Darlehenszinsen ab oder legt sie fest. |
-| [LoanInterestRate](../../aspose.finance.ofx/loanaccountinfo/loaninterestrate) { get; set; } | Ruft den Kreditzins ab oder legt ihn fest. |
-| [LoanMaturityDate](../../aspose.finance.ofx/loanaccountinfo/loanmaturitydate) { get; set; } | Ruft das erwartete Ausleihenddatum ab oder legt es fest. |
-| [LoanPayment](../../aspose.finance.ofx/loanaccountinfo/loanpayment) { get; set; } | Ruft die Darlehenszahlung ab oder legt sie fest. |
-| [LoanRemainingPayments](../../aspose.finance.ofx/loanaccountinfo/loanremainingpayments) { get; set; } | Ruft die verbleibende Anzahl der Darlehenszahlungen ab oder legt sie fest |
-| [LoanStartDate](../../aspose.finance.ofx/loanaccountinfo/loanstartdate) { get; set; } | Ruft das Startdatum der Ausleihe ab oder legt es fest. |
-| [LoanType](../../aspose.finance.ofx/loanaccountinfo/loantype) { get; set; } | Ruft den Darlehenstyp ab oder legt ihn fest. |
-| [PrincipalBalance](../../aspose.finance.ofx/loanaccountinfo/principalbalance) { get; set; } | Ruft den Typ des Darlehenskapitalsaldos ab oder legt ihn fest. |
-| [ServiceStatus](../../aspose.finance.ofx/loanaccountinfo/servicestatus) { get; set; } | Ruft den Status des Kontos ab oder legt ihn fest. |
-| [SupportTransactionDetailDownload](../../aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload) { get; set; } | Wenn das Konto das Herunterladen von Transaktionsdetails unterstützt, ja, wenn es sich nur um das Guthaben handelt, nein. |
-| [TransferDestination](../../aspose.finance.ofx/loanaccountinfo/transferdestination) { get; set; } | wenn das Konto als Ziel für eine Intrabank- oder Interbanküberweisung aktiviert ist, ja, andernfalls nein. |
-| [TransferSource](../../aspose.finance.ofx/loanaccountinfo/transfersource) { get; set; } | Wenn das Konto als Quelle für eine Intrabank- oder Interbanküberweisung aktiviert ist, ja, andernfalls nein. |
+| [AccountClassification](../../aspose.finance.ofx/loanaccountinfo/accountclassification) { get; set; } | Liest oder setzt die Kontoklassifizierung. |
+| [BalloonAmount](../../aspose.finance.ofx/loanaccountinfo/balloonamount) { get; set; } | Liest oder setzt den Ballonbetrag, bei regulären Krediten nicht enthalten oder Null, sonst Ballonbetrag. |
+| [LoanAccountFrom](../../aspose.finance.ofx/loanaccountinfo/loanaccountfrom) { get; set; } | Liest oder setzt das Formular von [`LoanAccount`](../loanaccount). |
+| [LoanFrequency](../../aspose.finance.ofx/loanaccountinfo/loanfrequency) { get; set; } | Liest oder setzt die Zahlungsfrequenz. |
+| [LoanInitialBalance](../../aspose.finance.ofx/loanaccountinfo/loaninitialbalance) { get; set; } | Liest oder legt den anfänglichen Darlehenssaldo fest |
+| [LoanInitialNumberPayments](../../aspose.finance.ofx/loanaccountinfo/loaninitialnumberpayments) { get; set; } | Liest oder setzt die anfängliche Anzahl der Darlehensraten. |
+| [LoanInterest](../../aspose.finance.ofx/loanaccountinfo/loaninterest) { get; set; } | Liest oder legt den Darlehenszins fest. |
+| [LoanInterestRate](../../aspose.finance.ofx/loanaccountinfo/loaninterestrate) { get; set; } | Liest oder legt den Darlehenszinssatz fest. |
+| [LoanMaturityDate](../../aspose.finance.ofx/loanaccountinfo/loanmaturitydate) { get; set; } | Liest oder setzt das erwartete Enddatum des Darlehens. |
+| [LoanPayment](../../aspose.finance.ofx/loanaccountinfo/loanpayment) { get; set; } | Liest oder legt die Darlehenszahlung fest. |
+| [LoanRemainingPayments](../../aspose.finance.ofx/loanaccountinfo/loanremainingpayments) { get; set; } | Liest oder legt die verbleibende Anzahl von Darlehenszahlungen fest |
+| [LoanStartDate](../../aspose.finance.ofx/loanaccountinfo/loanstartdate) { get; set; } | Liest oder setzt das Startdatum des Darlehens. |
+| [LoanType](../../aspose.finance.ofx/loanaccountinfo/loantype) { get; set; } | Liest oder legt den Darlehenstyp fest. |
+| [PrincipalBalance](../../aspose.finance.ofx/loanaccountinfo/principalbalance) { get; set; } | Liest oder legt den Typ des Darlehenshauptsaldos fest. |
+| [ServiceStatus](../../aspose.finance.ofx/loanaccountinfo/servicestatus) { get; set; } | Liest oder setzt den Status des Kontos. |
+| [SupportTransactionDetailDownload](../../aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload) { get; set; } | Wenn das Konto Transaktionsdetails herunterladen unterstützt, ja; wenn es nur den Kontostand anzeigt, nein. |
+| [TransferDestination](../../aspose.finance.ofx/loanaccountinfo/transferdestination) { get; set; } | wenn das Konto als Ziel für eine intrabank- oder interbank-Überweisung aktiviert ist, ja, sonst nein. |
+| [TransferSource](../../aspose.finance.ofx/loanaccountinfo/transfersource) { get; set; } | Wenn das Konto als Quelle für eine intrabank- oder interbank-Überweisung aktiviert ist, ja, sonst nein. |
 
 ### Siehe auch
 
 * class [AbstractAccountInfo](../abstractaccountinfo)
-* namensraum [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

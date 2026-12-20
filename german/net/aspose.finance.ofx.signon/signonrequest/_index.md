@@ -1,9 +1,9 @@
 ---
-title: SignonRequest
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Anmeldeanforderungsklasse.
+title: "SignonRequest"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Anmeldeanforderungsklasse."
 type: docs
-weight: 5410
+weight: 5440
 url: /de/net/aspose.finance.ofx.signon/signonrequest/
 ---
 ## SignonRequest class
@@ -14,39 +14,39 @@ Anmeldeanforderungsklasse.
 public class SignonRequest
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [SignonRequest](signonrequest)() | Initialisiert eine neue Instanz von[`SignonRequest`](../signonrequest) Klasse. |
+| [SignonRequest](signonrequest)() | Initialisiert eine neue Instanz der Klasse [`SignonRequest`](../signonrequest). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AccessKey](../../aspose.finance.ofx.signon/signonrequest/accesskey) { get; set; } | Ruft den Zugriffsschlüsselwert ab oder legt ihn fest, der in der vorherigen Anmeldeantwort empfangen wurde, bei der ersten Anmeldung nicht gesendet wurde oder von FI nicht gesendet wurde. |
-| [AccessToken](../../aspose.finance.ofx.signon/signonrequest/accesstoken) { get; set; } | Ruft das für die Authentifizierung zu verwendende Out-of-Band-arrangierte Token ab oder legt es fest. |
-| [AppId](../../aspose.finance.ofx.signon/signonrequest/appid) { get; set; } | Ruft die ID der Clientanwendung ab oder legt sie fest |
-| [AppKey](../../aspose.finance.ofx.signon/signonrequest/appkey) { get; set; } | Ruft den Anwendungsschlüssel/Bezeichner ab oder legt ihn fest; Out-of-Band zwischen Server und Client angeordnet. |
-| [AppVersion](../../aspose.finance.ofx.signon/signonrequest/appversion) { get; set; } | Ruft die Version der Clientanwendung ab oder legt sie fest. |
-| [AuthToken](../../aspose.finance.ofx.signon/signonrequest/authtoken) { get; set; } | Ruft das Authentifizierungstoken ab oder legt es fest, das nur für diese Anmeldesitzung erforderlich ist. Anmeldeinformationen werden dem Benutzer out-of-band bereitgestellt. |
-| [ClientDate](../../aspose.finance.ofx.signon/signonrequest/clientdate) { get; set; } | Ruft das Datum und die Uhrzeit der Anforderung vom Clientcomputer ab oder legt sie fest. |
-| [ClientUserId](../../aspose.finance.ofx.signon/signonrequest/clientuserid) { get; set; } | Ruft die eindeutige ID zur Identifizierung des OFX-Benutzers ab oder legt sie fest. |
-| [FinancialInstitution](../../aspose.finance.ofx.signon/signonrequest/financialinstitution) { get; set; } | Ruft ab oder setzt die[`FinancialInstitution`](./financialinstitution) . |
-| [GenerateUserKey](../../aspose.finance.ofx.signon/signonrequest/generateuserkey) { get; set; } | Ruft ab oder legt fest, ob der Server anfordert, einen USERKEY für die zukünftige Verwendung zurückzugeben, |
-| [Language](../../aspose.finance.ofx.signon/signonrequest/language) { get; set; } | Ruft die angeforderte Sprache für Textantworten ab oder legt sie fest. |
-| [MFAChallengeAnswers](../../aspose.finance.ofx.signon/signonrequest/mfachallengeanswers) { get; set; } | Ruft die Sammlung von ab oder legt sie fest[`MFAChallengeAnswer`](../mfachallengeanswer) . |
-| [OfxExtension](../../aspose.finance.ofx.signon/signonrequest/ofxextension) { get; set; } | Ruft ab oder setzt die[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) . |
-| [SessionCookie](../../aspose.finance.ofx.signon/signonrequest/sessioncookie) { get; set; } | Ruft den Wert des Sitzungscookies ab oder legt ihn fest, der in der vorherigen Anmeldeantwort empfangen wurde, bei der ersten Anmeldung nicht gesendet wurde oder von FI nicht gesendet wurde |
-| [UserCredential1](../../aspose.finance.ofx.signon/signonrequest/usercredential1) { get; set; } | Ruft die vom Server erforderlichen zusätzlichen Benutzeranmeldeinformationen ab oder legt sie fest. |
-| [UserCredential2](../../aspose.finance.ofx.signon/signonrequest/usercredential2) { get; set; } | Ruft die vom Server erforderlichen zusätzlichen Benutzeranmeldeinformationen ab oder legt sie fest. |
-| [UserId](../../aspose.finance.ofx.signon/signonrequest/userid) { get; set; } | Ruft die Benutzeridentifikationszeichenfolge ab oder legt sie fest. |
-| [UserKey](../../aspose.finance.ofx.signon/signonrequest/userkey) { get; set; } | Ruft den zuvor authentifizierten Kontext ab oder legt ihn fest. |
-| [UserPassword](../../aspose.finance.ofx.signon/signonrequest/userpassword) { get; set; } | Ruft das Benutzerkennwort auf dem Server ab oder legt es fest. |
+| [AccessKey](../../aspose.finance.ofx.signon/signonrequest/accesskey) { get; set; } | Liest oder setzt den Zugriffs­schlüsselwert, der in der vorherigen Anmeldeantwort erhalten wurde, wird nicht gesendet, wenn es die erste Anmeldung ist oder kein Schlüssel von der FI gesendet wurde. |
+| [AccessToken](../../aspose.finance.ofx.signon/signonrequest/accesstoken) { get; set; } | Liest oder setzt das Out‑of‑Band‑Token, das für die Authentifizierung verwendet werden soll. |
+| [AppId](../../aspose.finance.ofx.signon/signonrequest/appid) { get; set; } | Liest oder setzt die ID der Client‑Anwendung |
+| [AppKey](../../aspose.finance.ofx.signon/signonrequest/appkey) { get; set; } | Liest oder legt den Anwendungsschlüssel/Bezeichner fest; außerhalb des normalen Datenflusses zwischen Server und Client vereinbart. |
+| [AppVersion](../../aspose.finance.ofx.signon/signonrequest/appversion) { get; set; } | Liest oder legt die Version der Client-Anwendung fest. |
+| [AuthToken](../../aspose.finance.ofx.signon/signonrequest/authtoken) { get; set; } | Liest oder legt das Authentifizierungstoken fest, das nur für diese Anmeldesitzung erforderlich ist. Die Anmeldeinformationen werden dem Benutzer außerhalb des normalen Datenflusses bereitgestellt. |
+| [ClientDate](../../aspose.finance.ofx.signon/signonrequest/clientdate) { get; set; } | Liest oder setzt Datum und Uhrzeit der Anfrage vom Client‑Computer. |
+| [ClientUserId](../../aspose.finance.ofx.signon/signonrequest/clientuserid) { get; set; } | Liest oder legt die eindeutige ID fest, die den OFX-Benutzer identifiziert. |
+| [FinancialInstitution](../../aspose.finance.ofx.signon/signonrequest/financialinstitution) { get; set; } | Liest oder setzt das [`FinancialInstitution`](./financialinstitution). |
+| [GenerateUserKey](../../aspose.finance.ofx.signon/signonrequest/generateuserkey) { get; set; } | Liest oder legt fest, ob der Anforderungsserver einen USERKEY für zukünftige Verwendung zurückgeben soll, |
+| [Language](../../aspose.finance.ofx.signon/signonrequest/language) { get; set; } | Liest oder legt die angeforderte Sprache für Textantworten fest. |
+| [MFAChallengeAnswers](../../aspose.finance.ofx.signon/signonrequest/mfachallengeanswers) { get; set; } | Liest oder legt die Sammlung von [`MFAChallengeAnswer`](../mfachallengeanswer) fest. |
+| [OfxExtension](../../aspose.finance.ofx.signon/signonrequest/ofxextension) { get; set; } | Liest oder setzt den [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [SessionCookie](../../aspose.finance.ofx.signon/signonrequest/sessioncookie) { get; set; } | Liest oder legt den Sitzungs-Cookie-Wert fest, der in der vorherigen Anmeldeantwort empfangen wurde, wird nicht gesendet, wenn es die erste Anmeldung ist oder wenn keiner vom FI gesendet wurde |
+| [UserCredential1](../../aspose.finance.ofx.signon/signonrequest/usercredential1) { get; set; } | Liest oder legt die zusätzliche vom Server erforderliche Benutzeranmeldeinformation fest. |
+| [UserCredential2](../../aspose.finance.ofx.signon/signonrequest/usercredential2) { get; set; } | Liest oder legt die zusätzliche vom Server erforderliche Benutzeranmeldeinformation fest. |
+| [UserId](../../aspose.finance.ofx.signon/signonrequest/userid) { get; set; } | Liest oder setzt die Benutzeridentifikationszeichenkette. |
+| [UserKey](../../aspose.finance.ofx.signon/signonrequest/userkey) { get; set; } | Liest oder legt den zuvor authentifizierten Kontext fest. |
+| [UserPassword](../../aspose.finance.ofx.signon/signonrequest/userpassword) { get; set; } | Liest oder legt das Benutzerpasswort auf dem Server fest. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

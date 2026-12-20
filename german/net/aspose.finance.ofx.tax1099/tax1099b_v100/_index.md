@@ -1,55 +1,55 @@
 ---
-title: Tax1099B_V100
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Steuerformular Klasse 1099B V100.
+title: "Tax1099B_V100"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Klasse für das Steuerformular 1099B V100."
 type: docs
-weight: 5990
+weight: 6020
 url: /de/net/aspose.finance.ofx.tax1099/tax1099b_v100/
 ---
 ## Tax1099B_V100 class
 
-Steuerformular Klasse 1099B V100.
+Klasse für das Steuerformular 1099B V100.
 
 ```csharp
 public class Tax1099B_V100 : AbstractTaxForm1099
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Tax1099B_V100](tax1099b_v100)() | Initialisiert eine neue Instanz von[`Tax1099B_V100`](../tax1099b_v100) Klasse. |
+| [Tax1099B_V100](tax1099b_v100)() | Initialisiert eine neue Instanz der Klasse [`Tax1099B_V100`](../tax1099b_v100). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AggregateProfit](../../aspose.finance.ofx.tax1099/tax1099b_v100/aggregateprofit) { get; set; } | Ruft den Gesamtgewinn oder -verlust ab oder legt ihn fest. |
-| [Bartering](../../aspose.finance.ofx.tax1099/tax1099b_v100/bartering) { get; set; } | Ruft den Tausch ab oder legt ihn fest. |
-| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected) { get; set; } | Ruft ab oder legt fest, ob es sich um ein korrigiertes Formular handelt. |
-| [CUSIPNumber](../../aspose.finance.ofx.tax1099/tax1099b_v100/cusipnumber) { get; set; } | Ruft die Nummer des Committee on Uniform Security Identity Procedures ab oder legt sie fest. |
-| [Description](../../aspose.finance.ofx.tax1099/tax1099b_v100/description) { get; set; } | Ruft die Beschreibung ab oder legt sie fest. |
-| [ExtendedBInfo_V100](../../aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100) { get; set; } | Ruft ab oder setzt die[`ExtendedBInfo_V100`](./extendedbinfo_v100) . |
-| [FederalTaxWithheld](../../aspose.finance.ofx.tax1099/tax1099b_v100/federaltaxwithheld) { get; set; } | Ruft die einbehaltene Bundeseinkommensteuer ab oder legt sie fest. |
-| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress) { get; set; } | Ruft ab oder setzt die[`PayerAddress`](./payeraddress) . |
+| [AggregateProfit](../../aspose.finance.ofx.tax1099/tax1099b_v100/aggregateprofit) { get; set; } | Liest oder setzt den aggregierten Gewinn oder Verlust. |
+| [Bartering](../../aspose.finance.ofx.tax1099/tax1099b_v100/bartering) { get; set; } | Liest oder setzt den Tauschhandel. |
+| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected) { get; set; } | Liest oder setzt, ob dies ein korrigiertes Formular ist. |
+| [CUSIPNumber](../../aspose.finance.ofx.tax1099/tax1099b_v100/cusipnumber) { get; set; } | Liest oder setzt die Nummer des Committee on Uniform Security Identity Procedures. |
+| [Description](../../aspose.finance.ofx.tax1099/tax1099b_v100/description) { get; set; } | Liest oder setzt die Beschreibung. |
+| [ExtendedBInfo_V100](../../aspose.finance.ofx.tax1099/tax1099b_v100/extendedbinfo_v100) { get; set; } | Liest oder setzt [`ExtendedBInfo_V100`](./extendedbinfo_v100). |
+| [FederalTaxWithheld](../../aspose.finance.ofx.tax1099/tax1099b_v100/federaltaxwithheld) { get; set; } | Liest oder setzt die einbehaltene Bundes‑Einkommensteuer. |
+| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress) { get; set; } | Liest oder setzt die [`PayerAddress`](./payeraddress). |
 | [PayerId](../../aspose.finance.ofx.tax1099/tax1099b_v100/payerid) { get; set; } | Ruft die Bundesidentifikationsnummer des Zahlers ab oder legt sie fest. |
-| [Profit](../../aspose.finance.ofx.tax1099/tax1099b_v100/profit) { get; set; } | Ruft den realisierten Gewinn oder Verlust ab oder legt ihn fest. |
-| [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientaccount) { get; set; } | Ruft die Kontonummer des Empfängers ab oder legt sie fest. |
-| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientaddress) { get; set; } | Ruft ab oder setzt die[`RecipientAddress`](./recipientaddress) . |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientid) { get; set; } | Ruft die Identifikationsnummer des Empfängers ab oder legt sie fest. |
-| [SaleDate](../../aspose.finance.ofx.tax1099/tax1099b_v100/saledate) { get; set; } | Ruft das Verkaufsdatum ab oder legt es fest. |
-| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid) { get; set; } | Ruft die vom Hostserver dem Formular zugewiesene ID ab oder legt sie fest. |
-| [StocksBonds](../../aspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds) { get; set; } | Ruft ab oder setzt die[`StocksBonds`](./stocksbonds) . |
-| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | Ruft das Steuerjahr dieses Formulars ab oder legt es fest. |
-| [TINNotification](../../aspose.finance.ofx.tax1099/tax1099b_v100/tinnotification) { get; set; } | Ruft die zweite TIN-Benachrichtigung ab oder legt sie fest. |
-| [UnrealizeProfit](../../aspose.finance.ofx.tax1099/tax1099b_v100/unrealizeprofit) { get; set; } | Ruft den nicht realisierten Gewinn oder Verlust aus offenen Verträgen in diesem Steuerjahr ab oder legt ihn fest. |
-| [UnrealizeProfitPre](../../aspose.finance.ofx.tax1099/tax1099b_v100/unrealizeprofitpre) { get; set; } | Ruft den nicht realisierten Gewinn oder Verlust aus offenen Verträgen im vorherigen Steuerjahr ab oder legt ihn fest. |
-| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | Ruft ab oder legt fest, ob das Formular ungültig ist. |
+| [Profit](../../aspose.finance.ofx.tax1099/tax1099b_v100/profit) { get; set; } | Liest oder setzt den realisierten Gewinn oder Verlust. |
+| [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientaccount) { get; set; } | Liest oder setzt die Empfängerkontonummer. |
+| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientaddress) { get; set; } | Liest oder setzt die [`RecipientAddress`](./recipientaddress). |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099b_v100/recipientid) { get; set; } | Liest oder setzt die Identifikationsnummer des Empfängers. |
+| [SaleDate](../../aspose.finance.ofx.tax1099/tax1099b_v100/saledate) { get; set; } | Liest oder setzt das Verkaufsdatum. |
+| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid) { get; set; } | Liest oder setzt die vom Host-Server zugewiesene ID für das Formular. |
+| [StocksBonds](../../aspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds) { get; set; } | Liest oder setzt [`StocksBonds`](./stocksbonds). |
+| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | Liest oder setzt das Steuerjahr dieses Formulars. |
+| [TINNotification](../../aspose.finance.ofx.tax1099/tax1099b_v100/tinnotification) { get; set; } | Liest oder setzt die zweite TIN-Benachrichtigung. |
+| [UnrealizeProfit](../../aspose.finance.ofx.tax1099/tax1099b_v100/unrealizeprofit) { get; set; } | Liest oder setzt den nicht realisierten Gewinn oder Verlust bei offenen Verträgen in diesem Steuerjahr. |
+| [UnrealizeProfitPre](../../aspose.finance.ofx.tax1099/tax1099b_v100/unrealizeprofitpre) { get; set; } | Liest oder setzt den nicht realisierten Gewinn oder Verlust bei offenen Verträgen im vorherigen Steuerjahr. |
+| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | Liest oder setzt, ob das Formular ungültig ist. |
 
 ### Siehe auch
 
 * class [AbstractTaxForm1099](../abstracttaxform1099)
-* namensraum [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

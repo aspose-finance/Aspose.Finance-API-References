@@ -1,45 +1,45 @@
 ---
-title: Transfer
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Investitionsübertragungsklasse.
+title: "Überweisung"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Investment-Transferklasse."
 type: docs
-weight: 3570
+weight: 3580
 url: /de/net/aspose.finance.ofx.investment/transfer/
 ---
 ## Transfer class
 
-Investitionsübertragungsklasse.
+Investment-Transferklasse.
 
 ```csharp
 public class Transfer : AbstractInvestmentTransaction
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [Transfer](transfer)() | Initialisiert eine neue Instanz von[`Transfer`](../transfer) Klasse. |
+| [Transfer](transfer)() | Initialisiert eine neue Instanz der Klasse [`Transfer`](../transfer). |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis) { get; set; } | Ruft die durchschnittliche Kostenbasis dieser Position ab oder legt sie fest. |
-| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource) { get; set; } | Holt oder setzt die Geldquelle für dieses Wertpapier in dieser Position. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom) { get; set; } | Ermittelt oder setzt die Quelle von[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Ruft ab oder setzt die[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) . |
-| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype) { get; set; } | Ruft den Positionstyp ab oder legt ihn fest. |
-| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate) { get; set; } | Ruft das ursprüngliche Kaufdatum des Wertpapiers ab oder legt es fest. |
-| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid) { get; set; } | Ruft ab oder setzt die[`SecurityId`](./securityid) . |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity) { get; set; } | Ruft den Unterkontotyp für das Wertpapier ab oder legt ihn fest. |
-| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction) { get; set; } | Ruft die Aktion für Übertragungen ab oder legt sie fest. |
-| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice) { get; set; } | Ruft den Preis pro häufig notierter Einheit ab oder legt ihn fest. Enthält kein Markup/Markdown. Anteilspreis für Aktien, Investmentfonds und andere. Prozentsatz des Nennwerts für Anleihen. Pro Aktie (kein Kontrakt) für Optionen. |
-| [Units](../../aspose.finance.ofx.investment/transfer/units) { get; set; } | Holt oder setzt die Einheiten. Für andere sicherheitsbezogene Aktionen als Aktiensplits. Anteile für Aktien, Investmentfonds und andere. Nennwert für Anleihen. Verträge für Optionen. |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis) { get; set; } | Liest oder legt fest die durchschnittliche Kostenbasis dieser Position. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource) { get; set; } | Liest oder legt fest die Geldquelle für dieses Wertpapier in dieser Position. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom) { get; set; } | Ruft ab oder legt fest, von welchem [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Ruft das [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) ab oder legt es fest. |
+| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype) { get; set; } | Liest oder setzt den Positionstyp. |
+| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate) { get; set; } | Liest oder setzt das ursprüngliche Kaufdatum des Wertpapiers. |
+| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid) { get; set; } | Ruft die [`SecurityId`](./securityid) ab oder legt sie fest. |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity) { get; set; } | Ruft den Unterkonto‑Typ für das Wertpapier ab oder legt ihn fest. |
+| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction) { get; set; } | Liest oder setzt die Aktion für Überweisungen. |
+| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice) { get; set; } | Liest oder legt fest den Preis pro allgemein zitierte Einheit. Enthält keine Markup/Markdown. Aktienkurs für Aktien, Investmentfonds und andere. Prozentsatz des Nominalwerts für Anleihen. Pro Aktie (nicht Vertrag) für Optionen. |
+| [Units](../../aspose.finance.ofx.investment/transfer/units) { get; set; } | Liest oder legt fest die Einheiten. Für sicherheitsbezogene Aktionen außer Aktiensplits. Anteile für Aktien, Investmentfonds und andere. Nennwert für Anleihen. Verträge für Optionen. |
 
 ### Siehe auch
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
-* namensraum [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

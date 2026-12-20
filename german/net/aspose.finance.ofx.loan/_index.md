@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Loan
-second_title: Aspose.Finance für .NET-API-Referenz
+title: "Aspose.Finance.Ofx.Loan"
+second_title: "Aspose.Finance für .NET API-Referenz"
 description: 
 type: docs
 weight: 120
@@ -12,36 +12,36 @@ url: /de/net/aspose.finance.ofx.loan/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [AmortizationRequest](./amortizationrequest) | Anforderungsklasse Abschreibungsaufstellung. |
-| [AmortizationResponse](./amortizationresponse) | Antwortklasse Amortisationsrechnung. |
-| [AmortizationTransaction](./amortizationtransaction) | Tilgungstransaktionsklasse. |
-| [AmortizationTransactionList](./amortizationtransactionlist) | Abschreibungslistenklasse. |
-| [AmortizationTransactionRequest](./amortizationtransactionrequest) | Transaktionsanforderungsklasse für Abschreibungsaufstellungen. |
-| [AmortizationTransactionResponse](./amortizationtransactionresponse) | Transaktionsantwortklasse Amortisationsaufstellung. |
-| [EscrowBalance](./escrowbalance) | Escrow-Saldenklasse. |
-| [EstimatedPayoff](./estimatedpayoff) | Klasse des geschätzten Auszahlungssaldos. |
-| [LoanClosing](./loanclosing) | Ein Darlehenskonto verwendet die LoanClosing-Klasse, um Abschlussinformationen für Kontoauszüge zu beschreiben. |
-| [LoanMailRequest](./loanmailrequest) | E-Mail-Anfrageklasse für Ausleihe. |
-| [LoanMailResponse](./loanmailresponse) | Kredit-E-Mail-Antwortklasse. |
-| [LoanMailSyncRequest](./loanmailsyncrequest) | Anforderungsklasse für Ausleih-E-Mail-Synchronisierung. |
-| [LoanMailSyncResponse](./loanmailsyncresponse) | Ausleih-E-Mail-Synchronisierungsantwortklasse. |
-| [LoanMailTransactionRequest](./loanmailtransactionrequest) | E-Mail-Transaktionsanforderungsklasse für Ausleihen. |
-| [LoanMailTransactionResponse](./loanmailtransactionresponse) | E-Mail-Transaktionsantwortklasse für Darlehen. |
-| [LoanStatementEndRequest](./loanstatementendrequest) | Anforderungsklasse Darlehensabschlussauszug. |
-| [LoanStatementEndResponse](./loanstatementendresponse) | Kreditabschluss-Antwortklasse. |
-| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | Transaktionsanforderungsklasse für Darlehensabschlussauszüge. |
-| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | Transaktionsantwortklasse für Darlehensabschlussauszug. |
-| [LoanStatementRequest](./loanstatementrequest) | Anforderungsklasse für Leihdownloads. |
-| [LoanStatementResponse](./loanstatementresponse) | Anforderungsklasse für Leihdownloads. |
-| [LoanStatementTransaction](./loanstatementtransaction) | Diese Klasse beschreibt eine einzelne Transaktion. Es identifiziert die Art der Transaktion und das Buchungsdatum. Die Klasse kann auch zusätzliche Informationen bereitstellen, die dem Kunden helfen, die Transaktion zu erkennen: Schecknummer, Name, Notiz und Bilder. |
-| [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | Transaktionsanforderungsklasse zum Herunterladen von Darlehen. |
-| [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | Transaktionsantwortklasse zum Herunterladen von Darlehen. |
-| [LoanTransactionList](./loantransactionlist) | Transaktionsdatenerfassungsklasse für Kreditauszüge. |
+| [AmortizationRequest](./amortizationrequest) | Tilgungsplan-Anfrageklasse. |
+| [AmortizationResponse](./amortizationresponse) | Tilgungsplan-Antwortklasse. |
+| [AmortizationTransaction](./amortizationtransaction) | Tilgungs-Transaktionsklasse. |
+| [AmortizationTransactionList](./amortizationtransactionlist) | Tilgungsplan-Listenklasse. |
+| [AmortizationTransactionRequest](./amortizationtransactionrequest) | Tilgungsplan-Transaktionsanfrageklasse. |
+| [AmortizationTransactionResponse](./amortizationtransactionresponse) | Tilgungsplan-Transaktionsantwortklasse. |
+| [EscrowBalance](./escrowbalance) | Treuhandguthaben-Klasse. |
+| [EstimatedPayoff](./estimatedpayoff) | Geschätzter Rückzahlungsbetrag-Klasse. |
+| [LoanClosing](./loanclosing) | Ein Darlehenskonto verwendet die LoanClosing-Klasse, um Abschlussinformationen des Auszugs zu beschreiben. |
+| [LoanMailRequest](./loanmailrequest) | Darlehen-E-Mail-Anfrageklasse. |
+| [LoanMailResponse](./loanmailresponse) | Darlehen-E-Mail-Antwortklasse. |
+| [LoanMailSyncRequest](./loanmailsyncrequest) | Darlehen-Mail-Synchronisationsanfrageklasse. |
+| [LoanMailSyncResponse](./loanmailsyncresponse) | Darlehen-Mail-Synchronisationsantwortklasse. |
+| [LoanMailTransactionRequest](./loanmailtransactionrequest) | Darlehen-E-Mail-Transaktionsanfrageklasse. |
+| [LoanMailTransactionResponse](./loanmailtransactionresponse) | Darlehen-E-Mail-Transaktionsantwortklasse. |
+| [LoanStatementEndRequest](./loanstatementendrequest) | Darlehen-Abschlussauszug-Anfrageklasse. |
+| [LoanStatementEndResponse](./loanstatementendresponse) | Klasse für die Antwort der Darlehensabschlussabrechnung. |
+| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | Klasse für die Transaktionsanforderung der Darlehensabschlussabrechnung. |
+| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | Klasse für die Transaktionsantwort der Darlehensabschlussabrechnung. |
+| [LoanStatementRequest](./loanstatementrequest) | Klasse für die Anforderung des Darlehensdownloads. |
+| [LoanStatementResponse](./loanstatementresponse) | Klasse für die Anforderung des Darlehensdownloads. |
+| [LoanStatementTransaction](./loanstatementtransaction) | Diese Klasse beschreibt eine einzelne Transaktion. Sie identifiziert den Typ der Transaktion und das Datum, an dem sie gebucht wurde. Die Klasse kann außerdem zusätzliche Informationen bereitstellen, um dem Kunden zu helfen, die Transaktion zu erkennen: Schecknummer, Name, Notiz und Bilder. |
+| [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | Klasse für die Anforderung einer Darlehensdownload‑Transaktion. |
+| [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | Klasse für die Antwort einer Darlehensdownload‑Transaktion. |
+| [LoanTransactionList](./loantransactionlist) | Klasse für die Datensammlung von Darlehensabrechnungs‑Transaktionen. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [AmortizationType](./amortizationtype) | Amortisationsart Aufz. |
-| [LoanTransactionEnum](./loantransactionenum) | Darlehenstransaktionstyp enum. |
+| [AmortizationType](./amortizationtype) | Aufzählung des Amortisationstyps. |
+| [LoanTransactionEnum](./loantransactionenum) | Aufzählung des Darlehenstransaktionstyps. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

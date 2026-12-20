@@ -1,14 +1,14 @@
 ---
-title: SchemaRef
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Diese Klasse ist ein Verweis auf ein Taxonomieschema das Teil des DTS wird das die XBRLInstanz unterstützt.
+title: "SchemaRef"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Diese Klasse ist ein Verweis auf ein Taxonomie‑Schema, das Teil des DTS wird, das die XBRL‑Instanz unterstützt."
 type: docs
-weight: 8010
+weight: 8060
 url: /de/net/aspose.finance.xbrl/schemaref/
 ---
 ## SchemaRef class
 
-Diese Klasse ist ein Verweis auf ein Taxonomieschema, das Teil des DTS wird, das die XBRL-Instanz unterstützt.
+Diese Klasse ist ein Verweis auf ein Taxonomie‑Schema, das Teil des DTS wird, das die XBRL‑Instanz unterstützt.
 
 ```csharp
 public class SchemaRef : SimpleLink
@@ -18,36 +18,36 @@ public class SchemaRef : SimpleLink
 
 | Name | Beschreibung |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Ruft das Attribut „Simple Link Actuate“ ab oder setzt es. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Ruft den einfachen Link arcrole ab oder legt ihn fest. |
-| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Ruft die Sammlung von ab[`ArcroleType`](../arcroletype) Objekte im Schema. |
-| [ChildSchemas](../../aspose.finance.xbrl/schemaref/childschemas) { get; } | Ruft die untergeordneten Schemas ab. |
-| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Ruft die Sammlung von ab[`Concept`](../concept) im Schema definiert. |
-| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Ruft den einfachen Link href URI ab oder legt ihn fest. |
-| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Ruft die ab[`LinkbaseRefCollection`](./linkbaserefcollection) im Schema. |
-| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Ruft das Namespace-Präfix des Schemas in der XBRL-Instanz ab oder legt es fest. |
-| [NamespaceUri](../../aspose.finance.xbrl/schemaref/namespaceuri) { get; set; } | Ruft den Namespace-URI des Schemas in der XBRL-Instanz ab oder legt ihn fest. |
-| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Ruft die Rolle des einfachen Links ab oder legt sie fest. |
-| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Ruft die Sammlung von ab[`RoleType`](../roletype) Objekte im Schema. |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Ruft das einfache Link-Show-Attribut ab oder legt es fest. |
-| [TargetNamespace](../../aspose.finance.xbrl/schemaref/targetnamespace) { get; set; } | Ruft den Ziel-Namespace des Schemas ab oder legt ihn fest. |
-| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Ruft den einfachen Linktitel ab oder legt ihn fest. |
-| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Ruft den Linktyp ab. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Liest oder setzt das simple‑Link‑actuate‑Attribut. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Liest oder setzt die simple‑Link‑arcrole. |
+| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Liefert die Sammlung von [`ArcroleType`](../arcroletype)-Objekten im Schema. |
+| [ChildSchemas](../../aspose.finance.xbrl/schemaref/childschemas) { get; } | Liefert die untergeordneten Schemata. |
+| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Liefert die Sammlung von [`Concept`](../concept), die im Schema definiert ist. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Liest oder setzt das simple‑Link‑href‑URI. |
+| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Liefert die [`LinkbaseRefCollection`](./linkbaserefcollection) im Schema. |
+| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Liefert oder setzt das Namespace-Präfix des Schemas in der XBRL-Instanz. |
+| [NamespaceUri](../../aspose.finance.xbrl/schemaref/namespaceuri) { get; set; } | Liefert oder setzt die Namespace-URI des Schemas in der XBRL-Instanz. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Liest oder setzt die simple‑Link‑Rolle. |
+| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Liefert die Sammlung von [`RoleType`](../roletype)-Objekten im Schema. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Liest oder setzt das simple‑Link‑show‑Attribut. |
+| [TargetNamespace](../../aspose.finance.xbrl/schemaref/targetnamespace) { get; set; } | Liefert oder setzt den Ziel-Namespace des Schemas. |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Liest oder setzt den einfachen Link-Titel. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Liest den Link-Typ. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [GetArcroleTypeByURI](../../aspose.finance.xbrl/schemaref/getarcroletypebyuri)(string) | Ruft den ArcroleType ab, der den angegebenen uri hat. |
-| [GetConceptById](../../aspose.finance.xbrl/schemaref/getconceptbyid)(string) | Ruft das Konzept mit der angegebenen ID ab. |
-| [GetConceptByLoc](../../aspose.finance.xbrl/schemaref/getconceptbyloc)(Loc) | Ruft das Konzept vom Locator ab. |
-| [GetConceptByName](../../aspose.finance.xbrl/schemaref/getconceptbyname)(string) | Ruft das Konzept mit dem angegebenen Namen ab. |
-| [GetRoleTypeByURI](../../aspose.finance.xbrl/schemaref/getroletypebyuri)(string) | Ruft den RoleType ab, der den angegebenen uri hat. |
+| [GetArcroleTypeByURI](../../aspose.finance.xbrl/schemaref/getarcroletypebyuri)(string) | Liefert den ArcroleType, der die angegebene URI hat. |
+| [GetConceptById](../../aspose.finance.xbrl/schemaref/getconceptbyid)(string) | Liefert das Konzept, das die angegebene ID hat. |
+| [GetConceptByLoc](../../aspose.finance.xbrl/schemaref/getconceptbyloc)(Loc) | Liefert das Konzept anhand des Locators. |
+| [GetConceptByName](../../aspose.finance.xbrl/schemaref/getconceptbyname)(string) | Liefert das Konzept, das den angegebenen Namen hat. |
+| [GetRoleTypeByURI](../../aspose.finance.xbrl/schemaref/getroletypebyuri)(string) | Liefert den RoleType, der die angegebene URI hat. |
 
 ### Siehe auch
 
 * class [SimpleLink](../simplelink)
-* namensraum [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->

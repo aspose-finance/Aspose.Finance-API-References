@@ -1,14 +1,14 @@
 ---
-title: Concept
-second_title: Aspose.Finance für .NET-API-Referenz
-description: Konzepte werden auf zwei äquivalente Weisen definiert. Im syntaktischen Sinne ist ein Konzept eine XMLSchemaElementdefinition definiert das Element das in der ElementElementErsetzungsgruppe oder in der TupelElementErsetzungsgruppe sein soll. Auf semantischer Ebene ist ein Konzept eine Definition einer Art von Tatsache die über die Aktivitäten oder die Art einer Geschäftstätigkeit berichtet werden kann.
+title: "Konzept"
+second_title: "Aspose.Finance für .NET API-Referenz"
+description: "Konzepte werden auf zwei äquivalente Arten definiert. In syntaktischer Hinsicht ist ein Konzept eine XML-Schema-Elementdefinition, die das Element in die Substitutionsgruppe des Item-Elements oder in die Substitutionsgruppe des Tuple-Elements einordnet. Auf semantischer Ebene ist ein Konzept eine Definition einer Art von Fakt, der über die Aktivitäten oder die Natur einer Geschäftsaktivität berichtet werden kann."
 type: docs
-weight: 6530
+weight: 6560
 url: /de/net/aspose.finance.xbrl/concept/
 ---
 ## Concept class
 
-Konzepte werden auf zwei äquivalente Weisen definiert. Im syntaktischen Sinne ist ein Konzept eine XML-Schema-Elementdefinition, definiert das Element, das in der Element-Element-Ersetzungsgruppe oder in der Tupel-Element-Ersetzungsgruppe sein soll. Auf semantischer Ebene ist ein Konzept eine Definition einer Art von Tatsache, die über die Aktivitäten oder die Art einer Geschäftstätigkeit berichtet werden kann.
+Konzepte werden auf zwei äquivalente Arten definiert. In syntaktischer Hinsicht ist ein Konzept eine XML‑Schema-Elementdefinition, die das Element in die Substitutionsgruppe des Item-Elements oder in die Substitutionsgruppe des Tuple-Elements einordnet. Auf semantischer Ebene ist ein Konzept eine Definition einer Art von Fakt, die über die Aktivitäten oder die Natur einer Geschäftsaktivität berichtet werden kann.
 
 ```csharp
 public class Concept
@@ -18,26 +18,26 @@ public class Concept
 
 | Name | Beschreibung |
 | --- | --- |
-| [BalanceType](../../aspose.finance.xbrl/concept/balancetype) { get; set; } | Abrufen oder Festlegen des Saldotyps des Konzepts. |
-| [Id](../../aspose.finance.xbrl/concept/id) { get; set; } | Ruft die ID des Konzepts ab oder legt sie fest. |
-| [IsAbstract](../../aspose.finance.xbrl/concept/isabstract) { get; set; } | Ruft ab oder legt fest, ob dieses Konzept abstrakt ist. |
-| [IsDimension](../../aspose.finance.xbrl/concept/isdimension) { get; } | Ruft ab, ob es sich um ein Dimensionskonzept handelt. |
-| [IsExplicitDimension](../../aspose.finance.xbrl/concept/isexplicitdimension) { get; } | Ruft ab, ob es sich um ein explizites Dimensionskonzept handelt. |
-| [IsTypedDimension](../../aspose.finance.xbrl/concept/istypeddimension) { get; } | Ruft ab, ob es sich um ein typisiertes Dimensionskonzept handelt. |
-| [Name](../../aspose.finance.xbrl/concept/name) { get; set; } | Ruft den Namen des Konzepts ab oder legt ihn fest. |
-| [NamespaceUri](../../aspose.finance.xbrl/concept/namespaceuri) { get; } | Ruft den Namespace-URI des Konzepts ab. |
-| [PeriodType](../../aspose.finance.xbrl/concept/periodtype) { get; set; } | Abrufen oder Festlegen des Periodentyps des Konzepts. |
-| [SubstitutionGroup](../../aspose.finance.xbrl/concept/substitutiongroup) { get; set; } | Ruft die Ersetzungsgruppe des Konzepts ab oder legt sie fest. |
+| [BalanceType](../../aspose.finance.xbrl/concept/balancetype) { get; set; } | Liest oder setzt den Bilanztyp des Konzepts. |
+| [Id](../../aspose.finance.xbrl/concept/id) { get; set; } | Liest oder setzt die ID des Konzepts. |
+| [IsAbstract](../../aspose.finance.xbrl/concept/isabstract) { get; set; } | Liest oder setzt, ob dieses Konzept abstrakt ist. |
+| [IsDimension](../../aspose.finance.xbrl/concept/isdimension) { get; } | Ermittelt, ob es ein Dimensionskonzept ist. |
+| [IsExplicitDimension](../../aspose.finance.xbrl/concept/isexplicitdimension) { get; } | Ermittelt, ob es ein explizites Dimensionskonzept ist. |
+| [IsTypedDimension](../../aspose.finance.xbrl/concept/istypeddimension) { get; } | Ermittelt, ob es ein typisiertes Dimensionskonzept ist. |
+| [Name](../../aspose.finance.xbrl/concept/name) { get; set; } | Liest oder setzt den Namen des Konzepts. |
+| [NamespaceUri](../../aspose.finance.xbrl/concept/namespaceuri) { get; } | Liefert die Namespace-URI des Konzepts. |
+| [PeriodType](../../aspose.finance.xbrl/concept/periodtype) { get; set; } | Ermittelt oder setzt den Periodentyp des Konzepts. |
+| [SubstitutionGroup](../../aspose.finance.xbrl/concept/substitutiongroup) { get; set; } | Ermittelt oder setzt die Substitutionsgruppe des Konzepts. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [GetLabel](../../aspose.finance.xbrl/concept/getlabel)(string) | Ruft das Label des Konzepts aus den Label-Links ab. |
+| [GetLabel](../../aspose.finance.xbrl/concept/getlabel)(string) | Ermittelt das Label des Konzepts aus den Label-Links. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* Montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NICHT BEARBEITEN: generiert von xmldocmd für Aspose.Finance.dll -->
