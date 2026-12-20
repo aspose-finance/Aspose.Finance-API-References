@@ -12,7 +12,7 @@ url: /zh/net/aspose.finance.ofx.creditcard/
 
 | 类 | 描述 |
 | --- | --- |
-| [CreditCardClosing](./creditcardclosing) | 信用卡账户使用 CreditCardClosing 类来描述对账单结算信息。 |
+| [CreditCardClosing](./creditcardclosing) | 信用卡账户使用 CreditCardClosing 类来描述账单结算信息。 |
 | [CreditCardStatementEndRequest](./creditcardstatementendrequest) | 信用卡结算报表请求类。 |
 | [CreditCardStatementEndResponse](./creditcardstatementendresponse) | 信用卡结算报表响应类。 |
 | [CreditCardStatementEndTransactionRequest](./creditcardstatementendtransactionrequest) | 信用卡结算报表交易请求类。 |

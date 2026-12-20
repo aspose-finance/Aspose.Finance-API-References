@@ -12,12 +12,12 @@ url: /zh/net/aspose.finance.ofx.intertransfer/
 
 | 类 | 描述 |
 | --- | --- |
-| [AbstractInterRequest](./abstractinterrequest) | 所有跨行请求相关类的抽象基类。 |
-| [AbstractInterResponse](./abstractinterresponse) | 所有跨行响应相关类的抽象基类。 |
-| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | 所有循环跨行请求相关类的抽象基类。 |
-| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | 所有循环跨行响应相关类的抽象基类。 |
-| [InterCancellationRequest](./intercancellationrequest) | 跨行转账取消请求类。 |
-| [InterCancellationResponse](./intercancellationresponse) | 跨行转账取消响应类。 |
+| [AbstractInterRequest](./abstractinterrequest) | 所有银行间请求相关类的抽象基类。 |
+| [AbstractInterResponse](./abstractinterresponse) | 所有银行间响应相关类的抽象基类。 |
+| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | 所有循环银行间请求相关类的抽象基类。 |
+| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | 所有循环银行间响应相关类的抽象基类。 |
+| [InterCancellationRequest](./intercancellationrequest) | 银行间转账取消请求类。 |
+| [InterCancellationResponse](./intercancellationresponse) | 银行间转账取消响应类。 |
 | [InterModRequest](./intermodrequest) | 跨行转账修改请求类。 |
 | [InterModResponse](./intermodresponse) | 跨行转账修改响应类。 |
 | [InterRequest](./interrequest) | 跨行转账请求类。 |

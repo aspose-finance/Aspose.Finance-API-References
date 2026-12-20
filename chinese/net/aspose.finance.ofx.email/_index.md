@@ -12,10 +12,10 @@ url: /zh/net/aspose.finance.ofx.email/
 
 | 类 | 描述 |
 | --- | --- |
-| [GetMimeRequest](./getmimerequest) | MIME get 请求类。 |
-| [GetMimeResponse](./getmimeresponse) | MIME get 响应类。 |
-| [GetMimeTransactionRequest](./getmimetransactionrequest) | MIME get transaction 请求类。 |
-| [GetMimeTransactionResponse](./getmimetransactionresponse) | MIME get transaction 响应类。 |
+| [GetMimeRequest](./getmimerequest) | MIME 获取请求类。 |
+| [GetMimeResponse](./getmimeresponse) | MIME 获取响应类。 |
+| [GetMimeTransactionRequest](./getmimetransactionrequest) | MIME 获取事务请求类。 |
+| [GetMimeTransactionResponse](./getmimetransactionresponse) | MIME 获取事务响应类。 |
 | [MailRequest](./mailrequest) | 电子邮件消息请求类。 |
 | [MailResponse](./mailresponse) | 电子邮件消息响应类。 |
 | [MailSyncRequest](./mailsyncrequest) | 电子邮件同步请求类。 |

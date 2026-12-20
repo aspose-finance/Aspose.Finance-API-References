@@ -13,14 +13,14 @@ url: /zh/net/aspose.finance.ofx.tax1099/
 | 类 | 描述 |
 | --- | --- |
 | [AbstractTaxForm1099](./abstracttaxform1099) | 税表 1099 类的抽象基类。 |
-| [AdditionalStateTaxWithheldAggregate](./additionalstatetaxwithheldaggregate) | 当需要报告多个州时的州预扣税。 |
-| [AddlStateTaxWheldAggregate](./addlstatetaxwheldaggregate) | 可选的州预扣税类，用于处理一个或多个州的预扣税声明。 |
-| [ExtendedBInfo_V100](./extendedbinfo_v100) | 在 1099B 经纪人摘要报告中通常出现的扩展 1099B 信息。 |
+| [AdditionalStateTaxWithheldAggregate](./additionalstatetaxwithheldaggregate) | 当必须报告多个州时的州预扣税 |
+| [AddlStateTaxWheldAggregate](./addlstatetaxwheldaggregate) | 可选的州预扣税类，处理一个或多个州的预扣税声明。 |
+| [ExtendedBInfo_V100](./extendedbinfo_v100) | 扩展的 1099B 信息，通常出现在 1099B 经纪人摘要报告中。 |
 | [FIDirectDepositInfo](./fidirectdepositinfo) | 可选的直接存款类。 |
 | [LocalTaxWithheldAggregate](./localtaxwithheldaggregate) | 本地预扣税类。 |
 | [PayerAddress](./payeraddress) | 付款人地址类。 |
 | [ProceedDescription_V100](./proceeddescription_v100) | 税务 1099-B 表格收益描述类。 |
-| [ProceedSummary_V100](./proceedsummary_v100) | 税务 1099-B 表格收益汇总类。 |
+| [ProceedSummary_V100](./proceedsummary_v100) | 税务 1099-B 表格收益摘要类。 |
 | [RecipientAddress](./recipientaddress) |  |
 | [StateTaxWithheldAggregate](./statetaxwithheldaggregate) | 州预扣税类。 |
 | [StocksBonds](./stocksbonds) | 股票、债券等。 |

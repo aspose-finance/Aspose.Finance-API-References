@@ -21,7 +21,7 @@ url: /zh/net/aspose.finance.xbrl.dom/
 | [NamedNodeMap](./namednodemap) | 表示可通过名称访问的属性集合。 |
 | [Node](./node) | Node 类是整个 Document 对象模型的主要数据类型。它表示文档树中的单个节点。 |
 | [NodeList](./nodelist) | 节点列表。 |
-| [ProcessingInstruction](./processinginstruction) | 该类表示 "processing instruction"，在 XML 中用于在文档文本中保留特定处理器的信息。 |
+| [ProcessingInstruction](./processinginstruction) | 该类表示“处理指令”，在 XML 中用于在文档文本中保留特定处理器的信息。 |
 | [Text](./text) | 该类表示文本内容。 |
 
 <!-- 请勿编辑：由 xmldocmd 为 Aspose.Finance.dll 生成 -->

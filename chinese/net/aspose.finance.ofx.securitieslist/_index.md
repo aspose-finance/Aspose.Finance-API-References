@@ -14,12 +14,12 @@ url: /zh/net/aspose.finance.ofx.securitieslist/
 | --- | --- |
 | [AbstractSecurityInfo](./abstractsecurityinfo) | 安全信息相关类的抽象基类。 |
 | [DebtInfo](./debtinfo) | 债务信息类。 |
-| [FinancialInstitutionPortion](./financialinstitutionportion) | 具有特定资产分类的共同基金份额。 |
+| [FinancialInstitutionPortion](./financialinstitutionportion) | 具有特定资产分类的共同基金部分。 |
 | [GeneralSecurityInfo](./generalsecurityinfo) | 该类包含所有证券类型共有的字段。 |
 | [MutualFundInfo](./mutualfundinfo) | 共同基金信息类。 |
 | [OptionInfo](./optioninfo) | 期权信息类。 |
 | [OtherInfo](./otherinfo) | 对除债务、共同基金、期权和股票之外的证券类型使用此类。 |
-| [Portion](./portion) | 具有特定资产分类的共同基金份额。 |
+| [Portion](./portion) | 具有特定资产分类的共同基金部分。 |
 | [SecurityList](./securitylist) | 证券列表请求类。 |
 | [SecurityListRequest](./securitylistrequest) | 证券列表请求类 |
 | [SecurityListTransactionRequest](./securitylisttransactionrequest) | 证券列表交易请求类。 |
@@ -31,7 +31,7 @@ url: /zh/net/aspose.finance.ofx.securitieslist/
 | 枚举 | 描述 |
 | --- | --- |
 | [AssetClassEnum](./assetclassenum) | 资产类别枚举。 |
-| [CallTypeEnum](./calltypeenum) | 调用类型枚举。 |
+| [CallTypeEnum](./calltypeenum) | 呼叫类型枚举。 |
 | [CouponFrequencyEnum](./couponfrequencyenum) | 票息频率枚举。 |
 | [DebtClassEnum](./debtclassenum) | 债务分类枚举。 |
 | [DebtEnum](./debtenum) | 债务类型枚举。 |

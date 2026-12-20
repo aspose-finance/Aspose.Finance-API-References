@@ -25,10 +25,10 @@ url: /zh/net/aspose.finance.ofx.bank/
 | [BankMailTransactionRequest](./bankmailtransactionrequest) | 银行邮件交易请求类。 |
 | [BankMailTransactionResponse](./bankmailtransactionresponse) | 银行邮件交易响应类。 |
 | [CheckDescription](./checkdescription) | 支票描述必须包含收款人名称或描述。它还可以包括支票号码、用户填写支票的日期以及交易金额。 |
-| [CheckMailResponse](./checkmailresponse) | 支票邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，则在支票被退回时返回此响应。 |
+| [CheckMailResponse](./checkmailresponse) | 支票邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，它将在支票被退回时返回此响应。 |
 | [CheckRange](./checkrange) | 支票范围类。 |
 | [Closing](./closing) | 活期、储蓄、货币市场、定期存款或信用额度账户使用此类来描述对账单结算信息。 |
-| [DepositMailResponse](./depositmailresponse) | 存款邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，则在存款被退回时返回此响应。 |
+| [DepositMailResponse](./depositmailresponse) | 存款邮件通知消息响应类。如果服务器收到银行电子邮件同步消息，它将在存款被退回时返回此响应。 |
 | [IntraCancellationRequest](./intracancellationrequest) | 内部银行转账取消请求类。 |
 | [IntraCancellationResponse](./intracancellationresponse) | 内部银行转账取消响应类。 |
 | [IntraModRequest](./intramodrequest) | 内部银行转账修改请求类。 |
