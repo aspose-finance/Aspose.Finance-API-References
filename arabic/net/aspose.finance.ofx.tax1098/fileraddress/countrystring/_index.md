@@ -1,14 +1,14 @@
 ---
-title: CountryString
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the filer address country.
+title: "CountryString"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط بلد عنوان المُقدِّم."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.tax1098/fileraddress/countrystring/
 ---
 ## FilerAddress.CountryString property
 
-Gets or sets the filer address country.
+يحصل أو يضبط بلد عنوان المُقدِّم.
 
 ```csharp
 public string CountryString { get; set; }
@@ -20,4 +20,4 @@ public string CountryString { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

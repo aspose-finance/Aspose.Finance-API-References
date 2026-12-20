@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين StatementTransactionaspose.finance.ofx.investment/investmentbanktransaction/statementtransaction.
+title: "StatementTransaction"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط StatementTransactionaspose.finance.ofx.investment/investmentbanktransaction/statementtransaction."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction/
 ---
 ## InvestmentBankTransaction.StatementTransaction property
 
-الحصول أو تعيين `StatementTransaction`.
+يحصل أو يضبط `StatementTransaction`.
 
 ```csharp
 public StatementTransaction StatementTransaction { get; set; }
@@ -21,4 +21,4 @@ public StatementTransaction StatementTransaction { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

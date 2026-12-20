@@ -1,6 +1,6 @@
 ---
 title: "InterModResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة تعديل التحويل بين البنوك."
 type: docs
 weight: 2430
@@ -18,13 +18,13 @@ public class InterModResponse : AbstractInterResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterModResponse](intermodresponse)() | يُنشئ مثلاً جديدًا من الفئة [`InterModResponse`](../intermodresponse) class. |
+| [InterModResponse](intermodresponse)() | يُنشئ مثيلاً جديدًا لفئة [`InterModResponse`](../intermodresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | يحصل أو يعيّن المعرف (ID) الذي يعيّنه الخادم للتحويل الجاري تعديله. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | يحصل أو يعيّن المعرف الذي يعيّنه الخادم للتحويل الجاري تعديله. |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo) { get; set; } | يحصل أو يعيّن الـ[`TransferInfo`](./transferinfo). |
 | [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus) { get; set; } | يحصل أو يعيّن الـ[`TransferProcessingStatus`](./transferprocessingstatus). |
 
@@ -34,4 +34,4 @@ public class InterModResponse : AbstractInterResponse
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

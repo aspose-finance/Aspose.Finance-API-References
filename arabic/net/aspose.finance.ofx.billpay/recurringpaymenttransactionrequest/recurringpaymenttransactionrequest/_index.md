@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بتهيئة نسخة جديدة من الفئة RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest.
+title: "RecurringPaymentTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/recurringpaymenttransactionrequest/
 ---
 ## RecurringPaymentTransactionRequest constructor
 
-يقوم بتهيئة نسخة جديدة من الفئة [`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest).
+ينشئ مثيلاً جديداً من الفئة [`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest).
 
 ```csharp
 public RecurringPaymentTransactionRequest()
@@ -20,4 +20,4 @@ public RecurringPaymentTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

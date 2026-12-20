@@ -1,14 +1,14 @@
 ---
-title: AccessTokenRequire
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان الخادم يتطلب ACCESSTOKEN لجميع الطلبات باستثناء الملف الشخصي.
+title: "AccessTokenRequire"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان الخادم يتطلب ACCESSTOKEN لجميع الطلبات باستثناء الملف الشخصي."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/signoninfo/accesstokenrequire/
 ---
 ## SignonInfo.AccessTokenRequire property
 
-يحصل أو يعيّن ما إذا كان الخادم يتطلب ACCESSTOKEN لجميع الطلبات باستثناء الملف الشخصي.
+الحصول أو تعيين ما إذا كان الخادم يتطلب ACCESSTOKEN لجميع الطلبات باستثناء الملف الشخصي.
 
 ```csharp
 public bool AccessTokenRequire { get; set; }
@@ -20,4 +20,4 @@ public bool AccessTokenRequire { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

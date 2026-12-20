@@ -1,14 +1,14 @@
 ---
-title: BankMailRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة BankMailRequestaspose.finance.ofx.bank/bankmailrequest.
+title: "BankMailRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ نسخة جديدة من الفئة BankMailRequestaspose.finance.ofx.bank/bankmailrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/bankmailrequest/bankmailrequest/
 ---
 ## BankMailRequest constructor
 
-ينشئ مثيلاً جديداً من الفئة [`BankMailRequest`](../../bankmailrequest).
+يُنشئ نسخة جديدة من الفئة [`BankMailRequest`](../../bankmailrequest).
 
 ```csharp
 public BankMailRequest()
@@ -20,4 +20,4 @@ public BankMailRequest()
 * namespace [Aspose.Finance.Ofx.Bank](../../bankmailrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

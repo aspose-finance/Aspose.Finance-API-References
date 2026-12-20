@@ -1,6 +1,6 @@
 ---
 title: "SignonMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل تسجيل الدخول."
 type: docs
 weight: 4800
@@ -18,13 +18,13 @@ public class SignonMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignonMessageSet](signonmessageset)() | ينشئ مثيلاً جديدًا من الفئة [`SignonMessageSet`](../signonmessageset). |
+| [SignonMessageSet](signonmessageset)() | ينشئ مثلاً جديداً من الفئة [`SignonMessageSet`](../signonmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | يحصل أو يضبط الـ [`SignonMessageSetV1`](./signonmessagesetv1). |
+| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`SignonMessageSetV1`](./signonmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class SignonMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

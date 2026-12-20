@@ -1,6 +1,6 @@
 ---
-title: "Response"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "استجابة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط الـ IntraResponseaspose.finance.ofx.bank/intraresponse أو IntraModResponseaspose.finance.ofx.bank/intramodresponse أو IntraCancellationResponseaspose.finance.ofx.bank/intracancellationresponse."
 type: docs
 weight: 30
@@ -21,4 +21,4 @@ public AbstractIntraResponse Response { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../intratransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

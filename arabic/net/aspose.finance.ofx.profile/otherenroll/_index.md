@@ -1,14 +1,14 @@
 ---
 title: "OtherEnroll"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "عملية تسجيل أخرى"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "بعض عمليات التسجيل الأخرى"
 type: docs
 weight: 4630
 url: /ar/net/aspose.finance.ofx.profile/otherenroll/
 ---
 ## OtherEnroll class
 
-عملية تسجيل أخرى
+بعض عمليات التسجيل الأخرى
 
 ```csharp
 public class OtherEnroll
@@ -18,17 +18,17 @@ public class OtherEnroll
 
 | الاسم | الوصف |
 | --- | --- |
-| [OtherEnroll](otherenroll)() | يُنشئ مثيلًا جديدًا من الفئة [`OtherEnroll`](../otherenroll). |
+| [OtherEnroll](otherenroll)() | ينشئ مثلاً جديداً من الفئة [`OtherEnroll`](../otherenroll). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | الحصول أو تعيين الرسالة للمستهلك حول ما يجب القيام به بعد ذلك. |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | يحصل أو يعيّن الرسالة للمستهلك حول ما يجب القيام به لاحقاً. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "ArcUse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد استخدام القوس."
 type: docs
 weight: 6500
@@ -27,4 +27,4 @@ public enum ArcUse
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

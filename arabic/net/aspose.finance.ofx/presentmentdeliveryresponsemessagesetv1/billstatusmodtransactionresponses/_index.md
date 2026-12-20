@@ -1,7 +1,7 @@
 ---
-title: BillStatusModTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse.
+title: "BillStatusModTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses/
@@ -21,4 +21,4 @@ public List<BillStatusModTransactionResponse> BillStatusModTransactionResponses 
 * namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

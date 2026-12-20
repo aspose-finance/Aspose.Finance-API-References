@@ -1,6 +1,6 @@
 ---
-title: "Data"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "بيانات"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط بيانات الأحرف للعقدة التي تنفذ هذه الواجهة."
 type: docs
 weight: 10
@@ -20,4 +20,4 @@ public string Data { get; set; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

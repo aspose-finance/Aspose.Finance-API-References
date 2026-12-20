@@ -1,6 +1,6 @@
 ---
 title: "PaymentCancelResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة إلغاء الدفع."
 type: docs
 weight: 1060
@@ -18,7 +18,7 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentCancelResponse](paymentcancelresponse)() | ينشئ مثلاً جديدًا من الفئة [`PaymentCancelResponse`](../paymentcancelresponse). |
+| [PaymentCancelResponse](paymentcancelresponse)() | يقوم بإنشاء نسخة جديدة من الفئة [`PaymentCancelResponse`](../paymentcancelresponse). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

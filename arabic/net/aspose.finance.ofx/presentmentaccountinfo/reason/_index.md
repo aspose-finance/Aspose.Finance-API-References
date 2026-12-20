@@ -1,14 +1,14 @@
 ---
 title: "Reason"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن سبب الرفض."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط سبب الرفض."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/presentmentaccountinfo/reason/
 ---
 ## PresentmentAccountInfo.Reason property
 
-يحصل أو يعيّن سبب الرفض.
+يحصل أو يضبط سبب الرفض.
 
 ```csharp
 public string Reason { get; set; }
@@ -20,4 +20,4 @@ public string Reason { get; set; }
 * namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: AddLabelLinkbaseRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: أضف LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref إلى المجموعة.
+title: "AddLabelLinkbaseRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "أضف LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref إلى المجموعة."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/linkbaserefcollection/addlabellinkbaseref/
@@ -16,7 +16,7 @@ public void AddLabelLinkbaseRef(string href)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| href | String | عنوان href لقاعدة الروابط التسميات. |
+| المسار | String | عنوان href لقاعدة الروابط التسميات. |
 
 ### انظر أيضًا
 
@@ -24,4 +24,4 @@ public void AddLabelLinkbaseRef(string href)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

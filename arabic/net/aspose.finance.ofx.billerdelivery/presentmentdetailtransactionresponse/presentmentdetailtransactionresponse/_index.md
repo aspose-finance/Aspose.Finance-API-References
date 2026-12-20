@@ -1,14 +1,14 @@
 ---
-title: PresentmentDetailTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة PresentmentDetailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse.
+title: "PresentmentDetailTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا للفئة PresentmentDetailTransactionResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailtransactionresponse/
 ---
 ## PresentmentDetailTransactionResponse constructor
 
-تهيئة نسخة جديدة من الفئة [`PresentmentDetailTransactionResponse`](../../presentmentdetailtransactionresponse).
+يُنشئ مثيلاً جديدًا للفئة [`PresentmentDetailTransactionResponse`](../../presentmentdetailtransactionresponse).
 
 ```csharp
 public PresentmentDetailTransactionResponse()
@@ -20,4 +20,4 @@ public PresentmentDetailTransactionResponse()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

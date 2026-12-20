@@ -1,6 +1,6 @@
 ---
 title: "PaymentCancelRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب إلغاء الدفع."
 type: docs
 weight: 1050
@@ -18,13 +18,13 @@ public class PaymentCancelRequest : AbstractPaymentRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentCancelRequest](paymentcancelrequest)() | يُنشئ مثيلاً جديدًا للفئة [`PaymentCancelRequest`](../paymentcancelrequest). |
+| [PaymentCancelRequest](paymentcancelrequest)() | ينشئ مثلاً جديداً من الفئة [`PaymentCancelRequest`](../paymentcancelrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentcancelrequest/serverid) { get; set; } | الحصول أو تعيين المعرف المخصص من الخادم للدفعة التي يتم إلغاؤها. |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentcancelrequest/serverid) { get; set; } | يحصل أو يعيّن المعرف المعيّن من قبل الخادم للدفع الذي يتم إلغاؤه. |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class PaymentCancelRequest : AbstractPaymentRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

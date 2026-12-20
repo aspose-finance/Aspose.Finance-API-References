@@ -1,6 +1,6 @@
 ---
-title: "كائن"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "Object"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على كائن SchemaRefaspose.finance.xbrl/schemaref الذي يحتوي على خطأ في التحقق."
 type: docs
 weight: 10
@@ -21,4 +21,4 @@ public SchemaRef Object { get; }
 * namespace [Aspose.Finance.Xbrl.Validator](../../schemarefvalidationerror)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

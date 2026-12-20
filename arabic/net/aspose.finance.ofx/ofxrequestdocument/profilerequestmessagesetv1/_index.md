@@ -1,14 +1,14 @@
 ---
-title: ProfileRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ ProfileRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1.
+title: "ProfileRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ ProfileRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1/
 ---
 ## OfxRequestDocument.ProfileRequestMessageSetV1 property
 
-يحصل أو يعيّن الـ `ProfileRequestMessageSetV1`.
+يحصل أو يضبط الـ `ProfileRequestMessageSetV1`.
 
 ```csharp
 public ProfileRequestMessageSetV1 ProfileRequestMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public ProfileRequestMessageSetV1 ProfileRequestMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

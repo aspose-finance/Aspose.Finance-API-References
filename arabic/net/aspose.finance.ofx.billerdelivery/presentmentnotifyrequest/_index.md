@@ -1,6 +1,6 @@
 ---
 title: "PresentmentNotifyRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب إشعار التسليم."
 type: docs
 weight: 1790
@@ -18,17 +18,17 @@ public class PresentmentNotifyRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest)() | يُنشئ مثيلاً جديدًا من الفئة [`PresentmentNotifyRequest`](../presentmentnotifyrequest) class. |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | ينشئ مثيلاً جديداً من الفئة [`PresentmentNotifyRequest`](../presentmentnotifyrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | يحصل أو يعيّن الـ[`PresentmentDeliveryId`](./presentmentdeliveryid). |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | يحصل أو يعيّن الـ [`PresentmentDeliveryId`](./presentmentdeliveryid). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

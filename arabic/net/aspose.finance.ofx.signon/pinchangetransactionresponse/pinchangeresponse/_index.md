@@ -1,14 +1,14 @@
 ---
-title: PinChangeResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ PinChangeResponseaspose.finance.ofx.signon/pinchangetransactionresponse/pinchangeresponse.
+title: "PinChangeResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين قيمة PinChangeResponseaspose.finance.ofx.signon/pinchangetransactionresponse/pinchangeresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.signon/pinchangetransactionresponse/pinchangeresponse/
 ---
 ## PinChangeTransactionResponse.PinChangeResponse property
 
-يحصل أو يعيّن الـ `PinChangeResponse`.
+الحصول أو تعيين قيمة `PinChangeResponse`.
 
 ```csharp
 public PinChangeResponse PinChangeResponse { get; set; }
@@ -21,4 +21,4 @@ public PinChangeResponse PinChangeResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

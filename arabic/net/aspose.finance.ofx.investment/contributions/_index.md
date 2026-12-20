@@ -1,7 +1,7 @@
 ---
 title: "المساهمات"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة مساهمة 401k التي تشمل دفعات القرض."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة مساهمة 401k تشمل دفعات القرض."
 type: docs
 weight: 2810
 url: /ar/net/aspose.finance.ofx.investment/contributions/
@@ -18,24 +18,24 @@ public class Contributions
 
 | الاسم | الوصف |
 | --- | --- |
-| [Contributions](contributions)() | يقوم بتهيئة نسخة جديدة من الفئة [`Contributions`](../contributions). |
+| [Contributions](contributions)() | ينشئ مثيلاً جديدًا لفئة [`Contributions`](../contributions). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AfterTax](../../aspose.finance.ofx.investment/contributions/aftertax) { get; set; } | يحصل أو يضبط مساهمة ما بعد الضريبة. |
-| [Match](../../aspose.finance.ofx.investment/contributions/match) { get; set; } | يحصل أو يضبط مساهمة المطابقة من صاحب العمل. |
-| [OtherNonvest](../../aspose.finance.ofx.investment/contributions/othernonvest) { get; set; } | يحصل أو يضبط المساهمات غير المستحقة الأخرى. |
-| [OtherVest](../../aspose.finance.ofx.investment/contributions/othervest) { get; set; } | يحصل أو يضبط المساهمات المستحقة الأخرى. |
-| [PreTax](../../aspose.finance.ofx.investment/contributions/pretax) { get; set; } | يحصل أو يضبط مساهمة ما قبل الضريبة. |
-| [ProfitSharing](../../aspose.finance.ofx.investment/contributions/profitsharing) { get; set; } | يحصل أو يضبط مساهمة مشاركة الأرباح. |
-| [Rollover](../../aspose.finance.ofx.investment/contributions/rollover) { get; set; } | يحصل أو يضبط مساهمة التحويل. |
-| [Total](../../aspose.finance.ofx.investment/contributions/total) { get; set; } | يحصل أو يضبط مجموع المساهمات من جميع مصادر الصناديق. |
+| [AfterTax](../../aspose.finance.ofx.investment/contributions/aftertax) { get; set; } | يحصل أو يعيّن مساهمة ما بعد الضريبة. |
+| [Match](../../aspose.finance.ofx.investment/contributions/match) { get; set; } | يحصل أو يعيّن مساهمة مطابقة صاحب العمل. |
+| [OtherNonvest](../../aspose.finance.ofx.investment/contributions/othernonvest) { get; set; } | يحصل أو يعيّن المساهمات غير المستحقة الأخرى. |
+| [OtherVest](../../aspose.finance.ofx.investment/contributions/othervest) { get; set; } | يحصل أو يعيّن المساهمات المستحقة الأخرى. |
+| [PreTax](../../aspose.finance.ofx.investment/contributions/pretax) { get; set; } | يحصل أو يعيّن مساهمة ما قبل الضريبة. |
+| [ProfitSharing](../../aspose.finance.ofx.investment/contributions/profitsharing) { get; set; } | يحصل أو يعيّن مساهمة مشاركة الأرباح. |
+| [Rollover](../../aspose.finance.ofx.investment/contributions/rollover) { get; set; } | يحصل أو يعيّن مساهمة التحويل. |
+| [Total](../../aspose.finance.ofx.investment/contributions/total) { get; set; } | يحصل أو يعيّن مجموع المساهمات من جميع مصادر الصناديق. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

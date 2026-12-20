@@ -1,14 +1,14 @@
 ---
-title: MailTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest.
+title: "MailTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/emailrequestmessagesetv1/mailtransactionrequests/
 ---
 ## EmailRequestMessageSetV1.MailTransactionRequests property
 
-يحصل أو يضبط مجموعة [`MailTransactionRequest`](../../../aspose.finance.ofx.email/mailtransactionrequest).
+الحصول أو تعيين مجموعة [`MailTransactionRequest`](../../../aspose.finance.ofx.email/mailtransactionrequest).
 
 ```csharp
 public List<MailTransactionRequest> MailTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<MailTransactionRequest> MailTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ImageRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف الصورة.
+title: "ImageRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف الصورة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.image/imagerequest/imageref/
@@ -20,4 +20,4 @@ public string ImageRef { get; set; }
 * namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

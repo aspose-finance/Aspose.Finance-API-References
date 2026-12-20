@@ -1,14 +1,14 @@
 ---
-title: ClientuidRequire
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان CLIENTUID مطلوبًا.
+title: "ClientuidRequire"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان CLIENTUID مطلوبًا."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.profile/signoninfo/clientuidrequire/
 ---
 ## SignonInfo.ClientuidRequire property
 
-يحصل أو يعيّن ما إذا كان CLIENTUID مطلوبًا.
+الحصول أو تعيين ما إذا كان CLIENTUID مطلوبًا.
 
 ```csharp
 public bool ClientuidRequire { get; set; }
@@ -20,4 +20,4 @@ public bool ClientuidRequire { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

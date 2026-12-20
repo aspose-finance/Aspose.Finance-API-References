@@ -1,14 +1,14 @@
 ---
-title: ContributionAmt
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة ContributionAmtaspose.finance.ofx.investment/contributionamt.
+title: "ContributionAmt"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديداً من ContributionAmtaspose.finance.ofx.investment/contributionamt class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/contributionamt/contributionamt/
 ---
 ## ContributionAmt constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`ContributionAmt`](../../contributionamt).
+يُنشئ مثلاً جديداً من [`ContributionAmt`](../../contributionamt) class.
 
 ```csharp
 public ContributionAmt()
@@ -20,4 +20,4 @@ public ContributionAmt()
 * namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ExtendedPayments
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment.
+title: "ExtendedPayments"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.billpay/paymentinfo/extendedpayments/
@@ -21,4 +21,4 @@ public List<ExtendedPayment> ExtendedPayments { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

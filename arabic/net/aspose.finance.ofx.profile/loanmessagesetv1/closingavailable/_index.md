@@ -1,7 +1,7 @@
 ---
-title: ClosingAvailable
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كانت معلومات بيان الإغلاق متاحة
+title: "ClosingAvailable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كانت معلومات بيان الإغلاق متاحة"
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.profile/loanmessagesetv1/closingavailable/
@@ -20,4 +20,4 @@ public bool ClosingAvailable { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

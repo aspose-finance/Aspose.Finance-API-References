@@ -1,14 +1,14 @@
 ---
-title: LoanDetailType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة LoanDetailTypeaspose.finance.ofx/loandetailtype.
+title: "LoanDetailType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بتهيئة نسخة جديدة من الفئة LoanDetailTypeaspose.finance.ofx/loandetailtype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/loandetailtype/loandetailtype/
 ---
 ## LoanDetailType constructor
 
-تهيئة نسخة جديدة من الفئة [`LoanDetailType`](../../loandetailtype) class.
+يقوم بتهيئة نسخة جديدة من الفئة [`LoanDetailType`](../../loandetailtype).
 
 ```csharp
 public LoanDetailType()
@@ -20,4 +20,4 @@ public LoanDetailType()
 * namespace [Aspose.Finance.Ofx](../../loandetailtype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

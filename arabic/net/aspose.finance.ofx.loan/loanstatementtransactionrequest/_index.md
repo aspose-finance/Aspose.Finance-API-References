@@ -1,6 +1,6 @@
 ---
 title: "LoanStatementTransactionRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب معاملة تنزيل القرض."
 type: docs
 weight: 3990
@@ -18,17 +18,17 @@ public class LoanStatementTransactionRequest : AbstractTransactionRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanStatementTransactionRequest](loanstatementtransactionrequest)() | يقوم بإنشاء نسخة جديدة من الفئة [`LoanStatementTransactionRequest`](../loanstatementtransactionrequest). |
+| [LoanStatementTransactionRequest](loanstatementtransactionrequest)() | يُنشئ مثيلًا جديدًا من الفئة [`LoanStatementTransactionRequest`](../loanstatementtransactionrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
 | [LoanStatementRequest](../../aspose.finance.ofx.loan/loanstatementtransactionrequest/loanstatementrequest) { get; set; } | يحصل أو يعيّن الـ [`LoanStatementRequest`](./loanstatementrequest). |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementtransactionrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | الحصول أو تعيين رقم تفويض المعاملة. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementtransactionrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | يحصل أو يضبط رقم تفويض المعاملة. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class LoanStatementTransactionRequest : AbstractTransactionRequest
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

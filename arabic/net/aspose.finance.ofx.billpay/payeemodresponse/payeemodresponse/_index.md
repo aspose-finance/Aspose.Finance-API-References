@@ -1,14 +1,14 @@
 ---
-title: PayeeModResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من فئة PayeeModResponseaspose.finance.ofx.billpay/payeemodresponse.
+title: "PayeeModResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من PayeeModResponseaspose.finance.ofx.billpay/payeemodresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/payeemodresponse/payeemodresponse/
 ---
 ## PayeeModResponse constructor
 
-إنشاء نسخة جديدة من فئة [`PayeeModResponse`](../../payeemodresponse).
+يقوم بإنشاء نسخة جديدة من [`PayeeModResponse`](../../payeemodresponse) فئة.
 
 ```csharp
 public PayeeModResponse()
@@ -20,4 +20,4 @@ public PayeeModResponse()
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

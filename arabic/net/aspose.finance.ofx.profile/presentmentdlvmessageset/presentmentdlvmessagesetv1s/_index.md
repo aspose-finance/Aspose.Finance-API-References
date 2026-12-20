@@ -1,7 +1,7 @@
 ---
-title: PresentmentDlvMessageSetV1s
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1.
+title: "PresentmentDlvMessageSetV1s"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s/
@@ -21,4 +21,4 @@ public List<PresentmentDlvMessageSetV1> PresentmentDlvMessageSetV1s { get; set; 
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

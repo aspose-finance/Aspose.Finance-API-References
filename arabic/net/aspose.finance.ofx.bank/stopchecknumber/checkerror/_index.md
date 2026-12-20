@@ -1,14 +1,14 @@
 ---
-title: CheckError
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الشرح النصي الإضافي.
+title: "CheckError"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الشرح النصي الإضافي."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.bank/stopchecknumber/checkerror/
 ---
 ## StopCheckNumber.CheckError property
 
-يحصل أو يضبط الشرح النصي الإضافي.
+يحصل أو يعيّن الشرح النصي الإضافي.
 
 ```csharp
 public string CheckError { get; set; }
@@ -20,4 +20,4 @@ public string CheckError { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

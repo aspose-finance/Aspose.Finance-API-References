@@ -1,14 +1,14 @@
 ---
-title: DatePriceAsOf
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن التاريخ والوقت لسعر الوحدة والقيمة السوقية وتكلفة الأساس.
+title: "DatePriceAsOf"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين التاريخ والوقت لسعر الوحدة والقيمة السوقية وأساس التكلفة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/investmentposition/datepriceasof/
 ---
 ## InvestmentPosition.DatePriceAsOf property
 
-يحصل أو يعيّن التاريخ والوقت لسعر الوحدة والقيمة السوقية، وأساس التكلفة.
+الحصول أو التعيين للتاريخ والوقت لسعر الوحدة والقيمة السوقية، والأساس التكلفة.
 
 ```csharp
 public string DatePriceAsOf { get; set; }
@@ -20,4 +20,4 @@ public string DatePriceAsOf { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

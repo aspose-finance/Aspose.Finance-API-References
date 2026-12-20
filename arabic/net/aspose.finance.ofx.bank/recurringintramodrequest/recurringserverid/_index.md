@@ -1,14 +1,14 @@
 ---
-title: RecurringServerId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن المعرف المخصص من قبل الخادم للنموذج الجاري تعديله.
+title: "RecurringServerId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط المعرف المخصص من قبل الخادم للنموذج الذي يتم تعديله."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid/
 ---
 ## RecurringIntraModRequest.RecurringServerId property
 
-يحصل أو يعيّن المعرف المخصص من قبل الخادم للنموذج الجاري تعديله.
+يحصل أو يضبط المعرف المخصص من قبل الخادم للنموذج الذي يتم تعديله.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -20,4 +20,4 @@ public string RecurringServerId { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

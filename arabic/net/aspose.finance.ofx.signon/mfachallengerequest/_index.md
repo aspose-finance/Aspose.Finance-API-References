@@ -1,14 +1,14 @@
 ---
 title: "MFAChallengeRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب تحدي MFA. إنها طلب إلى الخادم لإرسال قائمة من أسئلة التحدي التي يجب الإجابة عليها بشكل صحيح قبل أن يتمكن عميل OFX من المتابعة بطلبات OFX أخرى."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب تحدي MFA. هو طلب من الخادم لإرسال قائمة من أسئلة التحدي التي يجب الإجابة عليها بشكل صحيح قبل أن يتمكن عميل OFX من المتابعة مع طلبات OFX الأخرى."
 type: docs
 weight: 5360
 url: /ar/net/aspose.finance.ofx.signon/mfachallengerequest/
 ---
 ## MFAChallengeRequest class
 
-فئة طلب تحدي MFA. إنها طلب إلى الخادم لإرسال قائمة من أسئلة التحدي التي يجب الإجابة عليها بشكل صحيح قبل أن يتمكن عميل OFX من المتابعة بطلبات OFX أخرى.
+فئة طلب تحدي MFA. هو طلب من الخادم لإرسال قائمة من أسئلة التحدي التي يجب الإجابة عليها بشكل صحيح قبل أن يتمكن عميل OFX من المتابعة مع طلبات OFX الأخرى.
 
 ```csharp
 public class MFAChallengeRequest
@@ -18,7 +18,7 @@ public class MFAChallengeRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [MFAChallengeRequest](mfachallengerequest)() | ينشئ مثيلًا جديدًا من الفئة [`MFAChallengeRequest`](../mfachallengerequest). |
+| [MFAChallengeRequest](mfachallengerequest)() | يُنشئ مثيلاً جديدًا من فئة [`MFAChallengeRequest`](../mfachallengerequest). |
 
 ## الخصائص
 
@@ -31,4 +31,4 @@ public class MFAChallengeRequest
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

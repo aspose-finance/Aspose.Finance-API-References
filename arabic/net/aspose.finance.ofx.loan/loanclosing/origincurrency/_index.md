@@ -1,14 +1,14 @@
 ---
-title: OriginCurrency
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط عملة الأصلaspose.finance.ofx.loan/loanclosing/currency.
+title: "OriginCurrency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط عملة الأصلaspose.finance.ofx.loan/loanclosing/currency."
 type: docs
 weight: 200
 url: /ar/net/aspose.finance.ofx.loan/loanclosing/origincurrency/
 ---
 ## LoanClosing.OriginCurrency property
 
-الحصول أو تعيين Origin [`Currency`](../currency).
+يحصل أو يعيّن الـ Origin [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -21,4 +21,4 @@ public Currency OriginCurrency { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

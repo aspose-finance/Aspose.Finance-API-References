@@ -1,6 +1,6 @@
 ---
 title: "InterTransferMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل التحويلات بين البنوك."
 type: docs
 weight: 4550
@@ -18,13 +18,13 @@ public class InterTransferMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterTransferMessageSet](intertransfermessageset)() | يُنشئ مثيلًا جديدًا من الفئة [`InterTransferMessageSet`](../intertransfermessageset). |
+| [InterTransferMessageSet](intertransfermessageset)() | يُنشئ مثلاً جديدًا من الفئة [`InterTransferMessageSet`](../intertransfermessageset) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`InterTransferMessageSetV1`](./intertransfermessagesetv1). |
+| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | يحصل أو يضبط الـ [`InterTransferMessageSetV1`](./intertransfermessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class InterTransferMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

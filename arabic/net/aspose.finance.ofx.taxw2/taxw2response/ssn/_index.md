@@ -1,14 +1,14 @@
 ---
 title: "SSN"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن رقم الضمان الاجتماعي للموظف."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رقم الضمان الاجتماعي للموظف."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2response/ssn/
 ---
 ## TaxW2Response.SSN property
 
-يحصل أو يعيّن رقم الضمان الاجتماعي للموظف.
+يحصل أو يضبط رقم الضمان الاجتماعي للموظف.
 
 ```csharp
 public string SSN { get; set; }
@@ -20,4 +20,4 @@ public string SSN { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2response)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

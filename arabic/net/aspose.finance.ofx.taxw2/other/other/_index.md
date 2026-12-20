@@ -1,14 +1,14 @@
 ---
-title: أخرى
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Initializes a new instance of Otheraspose.finance.ofx.taxw2/other class.
+title: "أخرى"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من Otheraspose.finance.ofx.taxw2/other فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.taxw2/other/other/
 ---
 ## Other constructor
 
-Initializes a new instance of [`Other`](../../other) class.
+يقوم بإنشاء نسخة جديدة من [`Other`](../../other) فئة.
 
 ```csharp
 public Other()
@@ -20,4 +20,4 @@ public Other()
 * namespace [Aspose.Finance.Ofx.TaxW2](../../other)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

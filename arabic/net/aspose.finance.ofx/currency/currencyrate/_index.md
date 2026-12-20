@@ -1,14 +1,14 @@
 ---
-title: CurrencyRate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط النسبة بالتدوين العشري.
+title: "CurrencyRate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين النسبة في الصيغة العشرية."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/currency/currencyrate/
 ---
 ## Currency.CurrencyRate property
 
-يحصل أو يعيّن النسبة، بصيغة عشرية.
+يحصل أو يضبط النسبة، بصيغة عشرية.
 
 ```csharp
 public string CurrencyRate { get; set; }
@@ -20,4 +20,4 @@ public string CurrencyRate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../currency)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

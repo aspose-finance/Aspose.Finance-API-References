@@ -1,7 +1,7 @@
 ---
-title: Tax1098E_V100
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة Tax1098E_V100aspose.finance.ofx.tax1098/tax1098e_v100.
+title: "Tax1098E_V100"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة Tax1098E_V100aspose.finance.ofx.tax1098/tax1098e_v100."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098e_v100/tax1098e_v100/
@@ -20,4 +20,4 @@ public Tax1098E_V100()
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "BillPaymentAccountInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يستخدم OFX فئة معلومات حساب المدفوعات لتنزيل معلومات الحساب من FI."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يستخدم OFX فئة معلومات حساب المدفوعات لتنزيل معلومات الحساب من مؤسسة مالية."
 type: docs
 weight: 1400
 url: /ar/net/aspose.finance.ofx/billpaymentaccountinfo/
 ---
 ## BillPaymentAccountInfo class
 
-يستخدم OFX فئة معلومات حساب المدفوعات لتنزيل معلومات الحساب من FI.
+يستخدم OFX فئة معلومات حساب المدفوعات لتنزيل معلومات الحساب من مؤسسة مالية.
 
 ```csharp
 public class BillPaymentAccountInfo : AbstractAccountInfo
@@ -18,14 +18,14 @@ public class BillPaymentAccountInfo : AbstractAccountInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillPaymentAccountInfo](billpaymentaccountinfo)() | إنشاء مثيل جديد من الفئة [`BillPaymentAccountInfo`](../billpaymentaccountinfo). |
+| [BillPaymentAccountInfo](billpaymentaccountinfo)() | ينشئ مثيلاً جديدًا من الفئة [`BillPaymentAccountInfo`](../billpaymentaccountinfo) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom) { get; set; } | الحصول أو تعيين المصدر من [`BankAccount`](../bankaccount). |
-| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus) { get; set; } | الحصول أو تعيين حالة الحساب. |
+| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from من [`BankAccount`](../bankaccount). |
+| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus) { get; set; } | يحصل أو يعيّن حالة الحساب. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class BillPaymentAccountInfo : AbstractAccountInfo
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

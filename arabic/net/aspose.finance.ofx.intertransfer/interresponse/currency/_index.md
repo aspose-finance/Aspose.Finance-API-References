@@ -1,6 +1,6 @@
 ---
-title: "العملة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "Currency"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط العملة المستخدمة في التحويل."
 type: docs
 weight: 20
@@ -21,4 +21,4 @@ public CurrencyEnum Currency { get; set; }
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

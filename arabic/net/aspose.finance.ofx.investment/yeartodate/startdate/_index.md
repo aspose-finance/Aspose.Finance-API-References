@@ -1,14 +1,14 @@
 ---
-title: StartDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ البدء لهذه السنة التقويمية.
+title: "StartDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين لتاريخ البدء لهذه السنة التقويمية."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/yeartodate/startdate/
 ---
 ## YearToDate.StartDate property
 
-يحصل أو يعيّن تاريخ البدء لهذه السنة التقويمية.
+الحصول أو التعيين لتاريخ البدء لهذه السنة التقويمية.
 
 ```csharp
 public string StartDate { get; set; }
@@ -20,4 +20,4 @@ public string StartDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PendingTransactionList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثالا جديدا من فئة PendingTransactionListaspose.finance.ofx/pendingtransactionlist.
+title: "PendingTransactionList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من الفئة PendingTransactionListaspose.finance.ofx/pendingtransactionlist class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactionlist/
 ---
 ## PendingTransactionList constructor
 
-ينشئ مثالا جديدا من الفئة [`PendingTransactionList`](../../pendingtransactionlist).
+يُنشئ مثيلاً جديدًا من الفئة [`PendingTransactionList`](../../pendingtransactionlist).
 
 ```csharp
 public PendingTransactionList()
@@ -20,4 +20,4 @@ public PendingTransactionList()
 * namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

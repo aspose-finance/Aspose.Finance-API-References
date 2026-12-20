@@ -1,14 +1,14 @@
 ---
-title: LoanDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن وصف القرض
+title: "LoanDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط وصف القرض"
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/loaninfo/loandescription/
 ---
 ## LoanInfo.LoanDescription property
 
-يحصل أو يعيّن وصف القرض
+يحصل أو يضبط وصف القرض
 
 ```csharp
 public string LoanDescription { get; set; }
@@ -20,4 +20,4 @@ public string LoanDescription { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

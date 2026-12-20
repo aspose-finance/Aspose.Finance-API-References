@@ -1,6 +1,6 @@
 ---
 title: "ImageData"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معلومات الصورة."
 type: docs
 weight: 2310
@@ -18,7 +18,7 @@ public class ImageData
 
 | الاسم | الوصف |
 | --- | --- |
-| [ImageData](imagedata)() | ينشئ مثيلاً جديداً من الفئة [`ImageData`](../imagedata). |
+| [ImageData](imagedata)() | يُنشئ مثلاً جديدًا من الفئة [`ImageData`](../imagedata) class. |
 
 ## الخصائص
 
@@ -26,15 +26,15 @@ public class ImageData
 | --- | --- |
 | [CheckSupport](../../aspose.finance.ofx/imagedata/checksupport) { get; set; } | يحصل أو يعيّن معلومات صورة الشيك. |
 | [ImageAvailDate](../../aspose.finance.ofx/imagedata/imageavaildate) { get; set; } | يحصل أو يعيّن تاريخ توفر الصورة. |
-| [ImageDelay](../../aspose.finance.ofx/imagedata/imagedelay) { get; set; } | يحصل أو يعيّن عدد أيام التقويم من ServerDate (لصور البيانات) أو PostedDate (لصور المعاملات) عندما تصبح الصورة متاحة. |
-| [ImageRef](../../aspose.finance.ofx/imagedata/imageref) { get; set; } | يحصل أو يعيّن المعرف الفريد المحدد من الخادم للصورة لاستخدامه أثناء طلب الصورة. |
-| [ImageRefType](../../aspose.finance.ofx/imagedata/imagereftype) { get; set; } | يحصل أو يعيّن نوع المرجع. |
-| [ImageTtl](../../aspose.finance.ofx/imagedata/imagettl) { get; set; } | يحصل أو يعيّن عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة. |
-| [ImageType](../../aspose.finance.ofx/imagedata/imagetype) { get; set; } | يحصل أو يعيّن نوع الصورة. |
+| [ImageDelay](../../aspose.finance.ofx/imagedata/imagedelay) { get; set; } | الحصول أو تعيين عدد أيام التقويم من ServerDate (لصور البيانات) أو PostedDate (لصور المعاملات) عندما تصبح الصورة متاحة. |
+| [ImageRef](../../aspose.finance.ofx/imagedata/imageref) { get; set; } | الحصول أو تعيين المعرف الفريد المحدد من قبل الخادم للصورة لاستخدامه أثناء طلب الصورة. |
+| [ImageRefType](../../aspose.finance.ofx/imagedata/imagereftype) { get; set; } | الحصول أو تعيين نوع المرجع. |
+| [ImageTtl](../../aspose.finance.ofx/imagedata/imagettl) { get; set; } | الحصول أو تعيين عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة. |
+| [ImageType](../../aspose.finance.ofx/imagedata/imagetype) { get; set; } | الحصول أو تعيين نوع الصورة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LabelArcs
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة LabelArcaspose.finance.xbrl/labelarc.
+title: "LabelArcs"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يسترجع مجموعة LabelArcaspose.finance.xbrl/labelarc."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/labellink/labelarcs/
 ---
 ## LabelLink.LabelArcs property
 
-يحصل على مجموعة من [`LabelArc`](../../labelarc).
+يسترجع مجموعة [`LabelArc`](../../labelarc).
 
 ```csharp
 public List<LabelArc> LabelArcs { get; }
@@ -21,4 +21,4 @@ public List<LabelArc> LabelArcs { get; }
 * namespace [Aspose.Finance.Xbrl](../../labellink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

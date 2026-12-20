@@ -1,14 +1,14 @@
 ---
-title: GetRoleTypeByURI
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على RoleType الذي له uri المحدد.
+title: "GetRoleTypeByURI"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على RoleType الذي لديه uri المحدد."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.xbrl/schemaref/getroletypebyuri/
 ---
 ## SchemaRef.GetRoleTypeByURI method
 
-يحصل على RoleType الذي له uri المحدد.
+يحصل على RoleType الذي لديه uri المحدد.
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
@@ -29,4 +29,4 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 * namespace [Aspose.Finance.Xbrl](../../schemaref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

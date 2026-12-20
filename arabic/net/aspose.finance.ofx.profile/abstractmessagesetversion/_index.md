@@ -1,6 +1,6 @@
 ---
 title: "AbstractMessageSetVersion"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة أساسية مجردة للفئات المتعلقة بتنفيذ مجموعة الرسائل"
 type: docs
 weight: 4380
@@ -18,11 +18,11 @@ public abstract class AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين الـ [`MessageSetCore`](./messagesetcore). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يعيّن الـ [`MessageSetCore`](./messagesetcore). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

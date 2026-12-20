@@ -1,6 +1,6 @@
 ---
 title: "Nonce"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن البيانات العشوائية التي يولدها الخادم."
 type: docs
 weight: 30
@@ -20,4 +20,4 @@ public string Nonce { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

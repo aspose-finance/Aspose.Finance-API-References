@@ -1,6 +1,6 @@
 ---
-title: "Request"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "طلب"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن RecurringPaymentRequestaspose.finance.ofx.billpay/recurringpaymentrequest أو RecurringPaymentModRequestaspose.finance.ofx.billpay/recurringpaymentmodrequest أو RecurringPaymentCancelRequestaspose.finance.ofx.billpay/recurringpaymentcancelrequest."
 type: docs
 weight: 30
@@ -21,4 +21,4 @@ public AbstractRecurringPaymentRequest Request { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

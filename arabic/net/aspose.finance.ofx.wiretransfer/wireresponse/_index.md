@@ -1,6 +1,6 @@
 ---
 title: "WireResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة التحويل البنكي."
 type: docs
 weight: 6420
@@ -18,13 +18,13 @@ public class WireResponse : AbstractWireResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireResponse](wireresponse)() | ينشئ مثيلاً جديداً من الفئة [`WireResponse`](../wireresponse). |
+| [WireResponse](wireresponse)() | ينشئ مثيلًا جديدًا من الفئة [`WireResponse`](../wireresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wireresponse/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wireresponse/bankaccountfrom) { get; set; } | يحصل أو يعيّن المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
 | [ConfirmationMessage](../../aspose.finance.ofx.wiretransfer/wireresponse/confirmationmessage) { get; set; } | يحصل أو يضبط رسالة التأكيد. |
 | [Currency](../../aspose.finance.ofx.wiretransfer/wireresponse/currency) { get; set; } | يحصل أو يضبط العملة المستخدمة في التحويل. |
 | [DueDate](../../aspose.finance.ofx.wiretransfer/wireresponse/duedate) { get; set; } | يحصل أو يضبط التاريخ الذي سيحدث. |
@@ -34,8 +34,8 @@ public class WireResponse : AbstractWireResponse
 | [ServerId](../../aspose.finance.ofx.wiretransfer/wireresponse/serverid) { get; set; } | يحصل أو يضبط معرف الخادم لهذا التحويل. |
 | [TransferAmount](../../aspose.finance.ofx.wiretransfer/wireresponse/transferamount) { get; set; } | يحصل أو يعيّن مبلغ التحويل. |
 | [TransferProjectDate](../../aspose.finance.ofx.wiretransfer/wireresponse/transferprojectdate) { get; set; } | يحصل أو يضبط التاريخ المتوقع للتحويل. |
-| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary) { get; set; } | يحصل أو يعيّن الـ [`WireBeneficiary`](./wirebeneficiary). |
-| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank) { get; set; } | يحصل أو يعيّن الـ [`WireDestinationBank`](./wiredestinationbank). |
+| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary) { get; set; } | يحصل أو يعيّن الـ[`WireBeneficiary`](./wirebeneficiary). |
+| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank) { get; set; } | يحصل أو يعيّن الـ[`WireDestinationBank`](./wiredestinationbank). |
 
 ### انظر أيضًا
 
@@ -43,4 +43,4 @@ public class WireResponse : AbstractWireResponse
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: احصل على XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument الذي يحتوي على هذا المثيل.
+title: "XbrlDocument"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "احصل على XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument الذي يحتوي على هذا المثيل."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/xbrldocument/
@@ -21,4 +21,4 @@ public XbrlDocument XbrlDocument { get; }
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

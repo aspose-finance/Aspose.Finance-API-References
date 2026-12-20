@@ -1,14 +1,14 @@
 ---
 title: "الاسم"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين الاسم/اللقب المُعرَّف من قبل المستخدم للحساب."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يحدد الاسم/اللقب المحدد من قبل المستخدم للحساب."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/accountinfo/name/
 ---
 ## AccountInfo.Name property
 
-الحصول أو تعيين الاسم/اللقب المُعرَّف من قبل المستخدم للحساب.
+يحصل أو يحدد الاسم/اللقب المحدد من قبل المستخدم للحساب.
 
 ```csharp
 public string Name { get; set; }
@@ -20,4 +20,4 @@ public string Name { get; set; }
 * namespace [Aspose.Finance.Ofx](../../accountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

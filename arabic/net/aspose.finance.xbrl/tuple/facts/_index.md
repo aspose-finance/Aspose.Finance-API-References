@@ -1,6 +1,6 @@
 ---
 title: "الحقائق"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على مجموعة كائنات Factaspose.finance.xbrl/fact في المجموعة."
 type: docs
 weight: 20
@@ -21,4 +21,4 @@ public List<Fact> Facts { get; }
 * namespace [Aspose.Finance.Xbrl](../../tuple)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

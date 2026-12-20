@@ -1,14 +1,14 @@
 ---
-title: EscrowOther
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مقدار المبلغ الآخر المخصص في Escrow.
+title: "EscrowOther"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مقدار المبلغ الآخر المودع في الضمان."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/escrowamount/escrowother/
 ---
 ## EscrowAmount.EscrowOther property
 
-يحصل أو يضبط مقدار المبلغ الآخر المخصص في Escrow.
+يحصل أو يضبط مقدار المبلغ الآخر المودع في الضمان.
 
 ```csharp
 public string EscrowOther { get; set; }
@@ -20,4 +20,4 @@ public string EscrowOther { get; set; }
 * namespace [Aspose.Finance.Ofx](../../escrowamount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

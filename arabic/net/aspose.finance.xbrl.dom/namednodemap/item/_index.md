@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على السمة بالاسم المحدد.
+title: "Item"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على السمة بالاسم المحدد."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.dom/namednodemap/item/
@@ -20,7 +20,7 @@ public Attr this[string name] { get; }
 
 ### قيمة الإرجاع
 
-السمة بالاسم.
+السمة ذات الاسم.
 
 ### انظر أيضًا
 
@@ -33,7 +33,7 @@ public Attr this[string name] { get; }
 
 ## NamedNodeMap indexer (2 of 2)
 
-يحصل على السمة في الفهرس المحدد. إذا كان الفهرس أكبر من أو يساوي عدد السمات في هذه الخريطة، فإن النتيجة تكون null.
+يحصل على السمة في الفهرس المحدد. إذا كان الفهرس أكبر من أو يساوي عدد السمات في هذه الخريطة، فإن الدالة تُعيد null.
 
 ```csharp
 public Attr this[int index] { get; }
@@ -41,7 +41,7 @@ public Attr this[int index] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| index | الفهرس القائم على الصفر للصفة. |
+| index | الفهرس القائم على الصفر للسمة. |
 
 ### قيمة الإرجاع
 
@@ -54,4 +54,4 @@ public Attr this[int index] { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

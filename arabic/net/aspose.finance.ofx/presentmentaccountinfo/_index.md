@@ -1,6 +1,6 @@
 ---
 title: "PresentmentAccountInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معلومات حساب عرض الفاتورة."
 type: docs
 weight: 4300
@@ -18,15 +18,15 @@ public class PresentmentAccountInfo : AbstractAccountInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentAccountInfo](presentmentaccountinfo)() | يُنشئ مثلاً جديداً من الفئة [`PresentmentAccountInfo`](../presentmentaccountinfo). |
+| [PresentmentAccountInfo](presentmentaccountinfo)() | يُنشئ مثلاً جديدًا من الفئة [`PresentmentAccountInfo`](../presentmentaccountinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentAccountFrom](../../aspose.finance.ofx/presentmentaccountinfo/presentmentaccountfrom) { get; set; } | يحصل أو يعيّن المصدر لـ [`PresentmentAccount`](../presentmentaccount). |
-| [Reason](../../aspose.finance.ofx/presentmentaccountinfo/reason) { get; set; } | يحصل أو يعيّن سبب الرفض. |
-| [ServiceStatus](../../aspose.finance.ofx/presentmentaccountinfo/servicestatus) { get; set; } | يحصل أو يعيّن حالة خدمة تقديم الفاتورة لهذا الحساب. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx/presentmentaccountinfo/presentmentaccountfrom) { get; set; } | يحصل أو يضبط قيمة الـ from لـ [`PresentmentAccount`](../presentmentaccount). |
+| [Reason](../../aspose.finance.ofx/presentmentaccountinfo/reason) { get; set; } | يحصل أو يضبط سبب الرفض. |
+| [ServiceStatus](../../aspose.finance.ofx/presentmentaccountinfo/servicestatus) { get; set; } | يحصل أو يضبط حالة خدمة تقديم الفاتورة لهذا الحساب. |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class PresentmentAccountInfo : AbstractAccountInfo
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

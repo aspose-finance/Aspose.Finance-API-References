@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يحدد مجموعة من InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse.
+title: "InvestmentStatementTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementtransactionresponses/
 ---
 ## InvestmentStatementResponseMessageSetV1.InvestmentStatementTransactionResponses property
 
-يحصل أو يحدد مجموعة من [`InvestmentStatementTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse).
+يحصل أو يعيّن مجموعة من [`InvestmentStatementTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse).
 
 ```csharp
 public List<InvestmentStatementTransactionResponse> 
@@ -22,4 +22,4 @@ public List<InvestmentStatementTransactionResponse>
 * namespace [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من RecurringPaymentModRequestaspose.finance.ofx.billpay/recurringpaymentmodrequest فئة.
+title: "RecurringPaymentModRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لفئة RecurringPaymentModRequestaspose.finance.ofx.billpay/recurringpaymentmodrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringpaymentmodrequest/
 ---
 ## RecurringPaymentModRequest constructor
 
-إنشاء نسخة جديدة من [`RecurringPaymentModRequest`](../../recurringpaymentmodrequest) فئة.
+ينشئ مثيلاً جديداً لفئة [`RecurringPaymentModRequest`](../../recurringpaymentmodrequest).
 
 ```csharp
 public RecurringPaymentModRequest()
@@ -20,4 +20,4 @@ public RecurringPaymentModRequest()
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

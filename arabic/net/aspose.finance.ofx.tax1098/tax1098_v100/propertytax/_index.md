@@ -1,14 +1,14 @@
 ---
-title: PropertyTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ضرائب العقار.
+title: "PropertyTax"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ضرائب العقار."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098_v100/propertytax/
 ---
 ## Tax1098_V100.PropertyTax property
 
-الحصول أو تعيين ضرائب العقار.
+يحصل أو يضبط ضرائب العقار.
 
 ```csharp
 public string PropertyTax { get; set; }
@@ -20,4 +20,4 @@ public string PropertyTax { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

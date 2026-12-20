@@ -1,7 +1,7 @@
 ---
-title: TransferAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مبلغ الدفع.
+title: "TransferAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مبلغ الدفع."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.ofx.billpay/paymentinfo/transferamount/
@@ -20,4 +20,4 @@ public string TransferAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

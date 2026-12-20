@@ -1,14 +1,14 @@
 ---
-title: CountryString
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط بلد المستلم إذا لم يكن الولايات المتحدة، لا تقصره.
+title: "CountryString"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط بلد المستلم إذا لم يكن U.S. لا تقصره."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.tax1099/recipientaddress/countrystring/
 ---
 ## RecipientAddress.CountryString property
 
-Gets or sets the recipient country (if not U.S.), do not abbreviate.
+يحصل أو يضبط دولة المستلم (إذا لم تكن الولايات المتحدة)، لا تختصر.
 
 ```csharp
 public string CountryString { get; set; }
@@ -20,4 +20,4 @@ public string CountryString { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

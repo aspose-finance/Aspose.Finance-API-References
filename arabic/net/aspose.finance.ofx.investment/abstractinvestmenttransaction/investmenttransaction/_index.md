@@ -1,14 +1,14 @@
 ---
-title: InvestmentTransaction
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction.
+title: "InvestmentTransaction"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو الضبط InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/
 ---
 ## AbstractInvestmentTransaction.InvestmentTransaction property
 
-يحصل أو يعيّن `InvestmentTransaction`.
+الحصول أو الضبط `InvestmentTransaction`.
 
 ```csharp
 public InvestmentTransaction InvestmentTransaction { get; set; }
@@ -21,4 +21,4 @@ public InvestmentTransaction InvestmentTransaction { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmenttransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ImageTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest.
+title: "ImageTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/
 ---
 ## ImageRequestMessageSetV1.ImageTransactionRequests property
 
-يحصل أو يعيّن مجموعة من [`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest).
+الحصول أو تعيين مجموعة [`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest).
 
 ```csharp
 public List<ImageTransactionRequest> ImageTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<ImageTransactionRequest> ImageTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../imagerequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

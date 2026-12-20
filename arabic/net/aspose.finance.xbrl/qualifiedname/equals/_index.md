@@ -1,7 +1,7 @@
 ---
-title: Equals
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تحقق مما إذا كان هذا الاسم المؤهل مساويًا للكيان.
+title: "Equals"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تحقق مما إذا كان هذا الاسم المؤهل مساويًا للكيان."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/qualifiedname/equals/
@@ -16,11 +16,11 @@ public override bool Equals(object obj)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | كائن | الكائن المقارن. |
+| obj | Object | الكائن المقارن. |
 
 ### قيمة الإرجاع
 
-إذا كان متساوياً، أعد true؛ وإلا false.
+إذا كان متساويًا، أرجع true؛ وإلا false.
 
 ### انظر أيضًا
 
@@ -28,4 +28,4 @@ public override bool Equals(object obj)
 * namespace [Aspose.Finance.Xbrl](../../qualifiedname)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

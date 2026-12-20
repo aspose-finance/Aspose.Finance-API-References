@@ -1,6 +1,6 @@
 ---
 title: "BankMailRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب البريد الإلكتروني للبنك."
 type: docs
 weight: 310
@@ -18,18 +18,18 @@ public class BankMailRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankMailRequest](bankmailrequest)() | يُهيئ نسخة جديدة من الفئة [`BankMailRequest`](../bankmailrequest). |
+| [BankMailRequest](bankmailrequest)() | ينشئ مثيلاً جديداً من الفئة [`BankMailRequest`](../bankmailrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/bankmailrequest/accountfrom) { get; set; } | يحصل أو يضبط الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
-| [Mail](../../aspose.finance.ofx.bank/bankmailrequest/mail) { get; set; } | يحصل أو يعيّن الـ[`Mail`](./mail). |
+| [AccountFrom](../../aspose.finance.ofx.bank/bankmailrequest/accountfrom) { get; set; } | يحصل أو يضبط المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [Mail](../../aspose.finance.ofx.bank/bankmailrequest/mail) { get; set; } | يحصل أو يعيّن [`Mail`](./mail). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

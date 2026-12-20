@@ -1,14 +1,14 @@
 ---
-title: BalanceList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة Balanceaspose.finance.ofx/balance.
+title: "BalanceList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة الـ Balanceaspose.finance.ofx/balance."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/investmentbalance/balancelist/
 ---
 ## InvestmentBalance.BalanceList property
 
-الحصول أو تعيين مجموعة [`Balance`](../../../aspose.finance.ofx/balance).
+يحصل أو يضبط مجموعة الـ [`Balance`](../../../aspose.finance.ofx/balance).
 
 ```csharp
 public List<Balance> BalanceList { get; set; }
@@ -21,4 +21,4 @@ public List<Balance> BalanceList { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

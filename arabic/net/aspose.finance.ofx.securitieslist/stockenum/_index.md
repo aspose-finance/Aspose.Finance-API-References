@@ -1,6 +1,6 @@
 ---
 title: "StockEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع السهم."
 type: docs
 weight: 5210
@@ -20,7 +20,7 @@ public enum StockEnum
 | --- | --- | --- |
 | COMMON | `0` | Common |
 | PREFERRED | `1` | Preferred |
-| CONVERTIBLE | `2` | Convertible |
+| CONVERTIBLE | `2` | قابل للتحويل |
 | OTHER | `3` | أخرى |
 
 ### انظر أيضًا
@@ -28,4 +28,4 @@ public enum StockEnum
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

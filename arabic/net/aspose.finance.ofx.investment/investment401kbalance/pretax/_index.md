@@ -1,14 +1,14 @@
 ---
-title: PreTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات الموظف قبل الضريبة
+title: "PreTax"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بمساهمات الموظف قبل الضريبة"
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.investment/investment401kbalance/pretax/
 ---
 ## Investment401kBalance.PreTax property
 
-يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات الموظف قبل الضريبة
+يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بمساهمات الموظف قبل الضريبة
 
 ```csharp
 public string PreTax { get; set; }
@@ -20,4 +20,4 @@ public string PreTax { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

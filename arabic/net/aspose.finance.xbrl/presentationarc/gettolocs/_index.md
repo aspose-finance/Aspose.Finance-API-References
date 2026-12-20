@@ -1,14 +1,14 @@
 ---
-title: GetToLocs
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets the collection of to Locaspose.finance.xbrl/loc in the PresentationArcaspose.finance.xbrl/presentationarc.
+title: "GetToLocs"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة إلى Locaspose.finance.xbrl/loc في PresentationArcaspose.finance.xbrl/presentationarc."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/presentationarc/gettolocs/
 ---
 ## PresentationArc.GetToLocs method
 
-Gets the collection of to [`Loc`](../../loc) in the [`PresentationArc`](../../presentationarc).
+يحصل على مجموعة إلى [`Loc`](../../loc) في [`PresentationArc`](../../presentationarc).
 
 ```csharp
 public List<Loc> GetToLocs()
@@ -16,7 +16,7 @@ public List<Loc> GetToLocs()
 
 ### قيمة الإرجاع
 
-The collection of to [`Loc`](../../loc).
+المجموعة إلى [`Loc`](../../loc).
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ The collection of to [`Loc`](../../loc).
 * namespace [Aspose.Finance.Xbrl](../../presentationarc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

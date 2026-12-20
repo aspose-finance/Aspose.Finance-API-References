@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitution
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ FinancialInstitutionaspose.finance.ofx.signon/signonresponse/financialinstitution.
+title: "FinancialInstitution"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ FinancialInstitutionaspose.finance.ofx.signon/signonresponse/financialinstitution."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.signon/signonresponse/financialinstitution/
 ---
 ## SignonResponse.FinancialInstitution property
 
-الحصول أو تعيين الـ `FinancialInstitution`.
+يحصل أو يضبط الـ `FinancialInstitution`.
 
 ```csharp
 public FinancialInstitution FinancialInstitution { get; set; }
@@ -21,4 +21,4 @@ public FinancialInstitution FinancialInstitution { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

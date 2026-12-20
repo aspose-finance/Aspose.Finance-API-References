@@ -1,14 +1,14 @@
 ---
-title: LoanMailTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من LoanMailTransactionResponseaspose.finance.ofx.loan/loanmailtransactionresponse فئة.
+title: "LoanMailTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من LoanMailTransactionResponseaspose.finance.ofx.loan/loanmailtransactionresponse class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailtransactionresponse/
 ---
 ## LoanMailTransactionResponse constructor
 
-إنشاء نسخة جديدة من [`LoanMailTransactionResponse`](../../loanmailtransactionresponse) فئة.
+يُنشئ مثيلًا جديدًا من [`LoanMailTransactionResponse`](../../loanmailtransactionresponse) class.
 
 ```csharp
 public LoanMailTransactionResponse()
@@ -20,4 +20,4 @@ public LoanMailTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Loan](../../loanmailtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

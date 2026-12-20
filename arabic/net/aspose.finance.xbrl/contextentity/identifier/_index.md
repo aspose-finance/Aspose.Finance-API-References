@@ -1,14 +1,14 @@
 ---
 title: "Identifier"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن معرف كيان السياق."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معرف كيان السياق."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/contextentity/identifier/
 ---
 ## ContextEntity.Identifier property
 
-يحصل أو يعيّن معرف كيان السياق.
+يحصل أو يضبط معرف كيان السياق.
 
 ```csharp
 public string Identifier { get; set; }
@@ -20,4 +20,4 @@ public string Identifier { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../contextentity)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

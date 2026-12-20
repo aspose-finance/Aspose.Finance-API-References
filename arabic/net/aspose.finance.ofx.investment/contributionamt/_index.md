@@ -1,6 +1,6 @@
 ---
 title: "ContributionAmt"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة تخصيص مبلغ المساهمة."
 type: docs
 weight: 2750
@@ -18,13 +18,13 @@ public class ContributionAmt
 
 | الاسم | الوصف |
 | --- | --- |
-| [ContributionAmt](contributionamt)() | يقوم بتهيئة نسخة جديدة من الفئة [`ContributionAmt`](../contributionamt). |
+| [ContributionAmt](contributionamt)() | ينشئ مثيلاً جديدًا لفئة [`ContributionAmt`](../contributionamt). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | يحصل أو يضبط نوع مقدار المساهمة. |
+| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | يحصل أو يعيّن نوع مقدار المساهمة. |
 | [Value](../../aspose.finance.ofx.investment/contributionamt/value) { get; set; } | يحصل أو يضبط القيمة. |
 
 ### انظر أيضًا
@@ -32,4 +32,4 @@ public class ContributionAmt
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: TotalEmployeeContribution
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن إجمالي مساهمات الموظف.
+title: "TotalEmployeeContribution"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن إجمالي مساهمات الموظف."
 type: docs
 weight: 240
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/totalemployeecontribution/
@@ -20,4 +20,4 @@ public string TotalEmployeeContribution { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

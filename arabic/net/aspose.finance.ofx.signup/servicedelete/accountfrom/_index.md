@@ -1,14 +1,14 @@
 ---
-title: AccountFrom
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية من BankAccountaspose.finance.ofx/bankaccount أو CreditCardAccountaspose.finance.ofx/creditcardaccount أو InvestmentAccountaspose.finance.ofx/investmentaccount أو PresentmentAccountaspose.finance.ofx/presentmentaccount.
+title: "AccountFrom"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين المصدر لـ BankAccountaspose.finance.ofx/bankaccount أو CreditCardAccountaspose.finance.ofx/creditcardaccount أو InvestmentAccountaspose.finance.ofx/investmentaccount أو PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signup/servicedelete/accountfrom/
 ---
 ## ServiceDelete.AccountFrom property
 
-يحصل أو يعيّن الخاصية من [`BankAccount`](../../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
+الحصول أو تعيين المصدر لـ [`BankAccount`](../../../aspose.finance.ofx/bankaccount) أو [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) أو [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) أو [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
@@ -21,4 +21,4 @@ public AbstractAccount AccountFrom { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../servicedelete)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

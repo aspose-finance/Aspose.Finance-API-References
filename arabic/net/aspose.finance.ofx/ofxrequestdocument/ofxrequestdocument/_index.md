@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument.
+title: "OfxRequestDocument"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-ينشئ مثيلاً جديدًا من الفئة [`OfxRequestDocument`](../../ofxrequestdocument)
+ينشئ مثيلاً جديداً من الفئة [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument()
@@ -24,7 +24,7 @@ public OfxRequestDocument()
 
 ## OfxRequestDocument(string) {#constructor_1}
 
-ينشئ مثيلاً جديدًا من الفئة [`OfxRequestDocument`](../../ofxrequestdocument)
+ينشئ مثيلاً جديداً من الفئة [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName)
@@ -44,7 +44,7 @@ public OfxRequestDocument(string fileName)
 
 ## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-ينشئ مثيلاً جديدًا من الفئة [`OfxRequestDocument`](../../ofxrequestdocument)
+ينشئ مثيلاً جديداً من الفئة [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
@@ -62,4 +62,4 @@ public OfxRequestDocument(string fileName, LoadOptions options)
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

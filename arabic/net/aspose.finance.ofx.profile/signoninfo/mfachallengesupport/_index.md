@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeSupport
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو الضبط ما إذا كان الخادم يدعم وظيفة MFACHALLENGE.
+title: "MFAChallengeSupport"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان الخادم يدعم وظيفة MFACHALLENGE."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.profile/signoninfo/mfachallengesupport/
 ---
 ## SignonInfo.MFAChallengeSupport property
 
-الحصول أو الضبط ما إذا كان الخادم يدعم وظيفة MFACHALLENGE.
+الحصول أو تعيين ما إذا كان الخادم يدعم وظيفة MFACHALLENGE.
 
 ```csharp
 public bool MFAChallengeSupport { get; set; }
@@ -20,4 +20,4 @@ public bool MFAChallengeSupport { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

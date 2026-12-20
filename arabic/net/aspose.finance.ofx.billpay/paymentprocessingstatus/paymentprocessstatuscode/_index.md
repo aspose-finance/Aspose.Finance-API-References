@@ -1,14 +1,14 @@
 ---
-title: PaymentProcessStatusCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين رمز حالة معالجة الدفعة.
+title: "PaymentProcessStatusCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن رمز حالة معالجة الدفع."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/
 ---
 ## PaymentProcessingStatus.PaymentProcessStatusCode property
 
-الحصول أو تعيين رمز حالة معالجة الدفعة.
+يحصل أو يعيّن رمز حالة معالجة الدفع.
 
 ```csharp
 public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
@@ -21,4 +21,4 @@ public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "PresentmentDetailRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تفاصيل الفاتورة."
 type: docs
 weight: 1630
@@ -18,7 +18,7 @@ public class PresentmentDetailRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDetailRequest](presentmentdetailrequest)() | إنشاء نسخة جديدة من الفئة [`PresentmentDetailRequest`](../presentmentdetailrequest). |
+| [PresentmentDetailRequest](presentmentdetailrequest)() | يُنشئ مثيلاً جديدًا لفئة [`PresentmentDetailRequest`](../presentmentdetailrequest). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class PresentmentDetailRequest
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

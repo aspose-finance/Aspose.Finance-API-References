@@ -1,6 +1,6 @@
 ---
 title: "ContributionPct"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة تخصيص نسبة المساهمة."
 type: docs
 weight: 2770
@@ -18,13 +18,13 @@ public class ContributionPct
 
 | الاسم | الوصف |
 | --- | --- |
-| [ContributionPct](contributionpct)() | ينشئ مثلاً جديداً من الفئة [`ContributionPct`](../contributionpct). |
+| [ContributionPct](contributionpct)() | ينشئ مثيلاً جديداً من الفئة [`ContributionPct`](../contributionpct) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionpct/type) { get; set; } | يحصل أو يضبط نوع نسبة المساهمة. |
+| [Type](../../aspose.finance.ofx.investment/contributionpct/type) { get; set; } | يحصل أو يضبط نوع النسبة المئوية للمساهمة. |
 | [Value](../../aspose.finance.ofx.investment/contributionpct/value) { get; set; } | يحصل أو يضبط القيمة. |
 
 ### انظر أيضًا
@@ -32,4 +32,4 @@ public class ContributionPct
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "Phone"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين رقم هاتف المدفوع له."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن رقم هاتف المدفوع له."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx/payee/phone/
 ---
 ## Payee.Phone property
 
-الحصول أو تعيين رقم هاتف المستفيد.
+الحصول أو تعيين رقم هاتف المدفوع له.
 
 ```csharp
 public string Phone { get; set; }
@@ -20,4 +20,4 @@ public string Phone { get; set; }
 * namespace [Aspose.Finance.Ofx](../../payee)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

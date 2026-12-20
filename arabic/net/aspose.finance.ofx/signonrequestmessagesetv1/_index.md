@@ -1,6 +1,6 @@
 ---
 title: "SignonRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب تسجيل الدخول الإصدار 1."
 type: docs
 weight: 5460
@@ -18,7 +18,7 @@ public class SignonRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignonRequestMessageSetV1](signonrequestmessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`SignonRequestMessageSetV1`](../signonrequestmessagesetv1) class. |
+| [SignonRequestMessageSetV1](signonrequestmessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`SignonRequestMessageSetV1`](../signonrequestmessagesetv1). |
 
 ## الخصائص
 
@@ -34,4 +34,4 @@ public class SignonRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

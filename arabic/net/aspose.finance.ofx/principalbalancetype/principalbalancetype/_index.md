@@ -1,14 +1,14 @@
 ---
-title: PrincipalBalanceType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype.
+title: "PrincipalBalanceType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
 ---
 ## PrincipalBalanceType constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`PrincipalBalanceType`](../../principalbalancetype).
+تهيئة نسخة جديدة من الفئة [`PrincipalBalanceType`](../../principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType()
@@ -20,4 +20,4 @@ public PrincipalBalanceType()
 * namespace [Aspose.Finance.Ofx](../../principalbalancetype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

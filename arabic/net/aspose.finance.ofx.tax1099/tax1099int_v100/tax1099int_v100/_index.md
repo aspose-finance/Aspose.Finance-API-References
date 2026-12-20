@@ -1,14 +1,14 @@
 ---
-title: Tax1099INT_V100
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من Tax1099INT_V100aspose.finance.ofx.tax1099/tax1099int_v100 class.
+title: "Tax1099INT_V100"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة Tax1099INT_V100aspose.finance.ofx.tax1099/tax1099int_v100."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099int_v100/tax1099int_v100/
 ---
 ## Tax1099INT_V100 constructor
 
-تهيئة نسخة جديدة من [`Tax1099INT_V100`](../../tax1099int_v100) class.
+ينشئ مثيلاً جديداً من الفئة [`Tax​1099INT_V100`](../../tax1099int_v100).
 
 ```csharp
 public Tax1099INT_V100()
@@ -20,4 +20,4 @@ public Tax1099INT_V100()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

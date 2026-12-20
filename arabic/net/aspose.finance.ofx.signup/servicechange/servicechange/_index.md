@@ -1,14 +1,14 @@
 ---
-title: ServiceChange
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة ServiceChangeaspose.finance.ofx.signup/servicechange.
+title: "ServiceChange"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من ServiceChangeaspose.finance.ofx.signup/servicechange فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/servicechange/servicechange/
 ---
 ## ServiceChange constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`ServiceChange`](../../servicechange).
+إنشاء نسخة جديدة من [`ServiceChange`](../../servicechange) فئة.
 
 ```csharp
 public ServiceChange()
@@ -20,4 +20,4 @@ public ServiceChange()
 * namespace [Aspose.Finance.Ofx.Signup](../../servicechange)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

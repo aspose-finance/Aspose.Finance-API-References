@@ -1,14 +1,14 @@
 ---
-title: PresentmentDetailResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين PresentmentDetailResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse.
+title: "PresentmentDetailResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ PresentmentDetailResponseaspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/presentmentdetailresponse/
 ---
 ## PresentmentDetailTransactionResponse.PresentmentDetailResponse property
 
-الحصول أو تعيين `PresentmentDetailResponse`.
+يحصل أو يعيّن الـ `PresentmentDetailResponse`.
 
 ```csharp
 public PresentmentDetailResponse PresentmentDetailResponse { get; set; }
@@ -21,4 +21,4 @@ public PresentmentDetailResponse PresentmentDetailResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

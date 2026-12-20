@@ -1,14 +1,14 @@
 ---
-title: ProfileUpdateDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ ووقت آخر استلام للعميل لتحديث الملف الشخصي.
+title: "ProfileUpdateDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن التاريخ والوقت الذي استلم فيه العميل آخر تحديث للملف الشخصي."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/profilerequest/profileupdatedate/
 ---
 ## ProfileRequest.ProfileUpdateDate property
 
-يحصل أو يعيّن تاريخ ووقت آخر استلام للعميل لتحديث الملف الشخصي.
+يحصل أو يعيّن التاريخ والوقت الذي استلم فيه العميل آخر تحديث للملف الشخصي.
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
@@ -20,4 +20,4 @@ public string ProfileUpdateDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

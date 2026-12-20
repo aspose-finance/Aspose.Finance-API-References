@@ -1,14 +1,14 @@
 ---
-title: "Memo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط المعلومات الخاصة بالمستفيد."
+title: "مذكرة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المعلومات للمستفيد."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/memo/
 ---
 ## WireBeneficiary.Memo property
 
-يحصل أو يضبط المعلومات الخاصة بالمستفيد.
+يحصل أو يعيّن المعلومات للمستفيد.
 
 ```csharp
 public string Memo { get; set; }
@@ -20,4 +20,4 @@ public string Memo { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

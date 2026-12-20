@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatus
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثلاً جديدًا من BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus الفئة.
+title: "BillPaymentStatus"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا لفئة BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatus/
 ---
 ## BillPaymentStatus constructor
 
-يُنشئ مثلاً جديدًا من [`BillPaymentStatus`](../../billpaymentstatus) الفئة.
+يُنشئ مثيلًا جديدًا لفئة [`BillPaymentStatus`](../../billpaymentstatus).
 
 ```csharp
 public BillPaymentStatus()
@@ -20,4 +20,4 @@ public BillPaymentStatus()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

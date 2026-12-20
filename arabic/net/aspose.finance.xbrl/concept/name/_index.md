@@ -1,14 +1,14 @@
 ---
 title: "الاسم"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "احصل أو عيّن اسم المفهوم."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط اسم المفهوم."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.xbrl/concept/name/
 ---
 ## Concept.Name property
 
-احصل أو عيّن اسم المفهوم.
+يحصل أو يضبط اسم المفهوم.
 
 ```csharp
 public string Name { get; set; }
@@ -20,4 +20,4 @@ public string Name { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../concept)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: MFAChallenges
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة MFAChallengeaspose.finance.ofx.signon/mfachallenge.
+title: "MFAChallenges"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة MFAChallengeaspose.finance.ofx.signon/mfachallenge."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/mfachallengeresponse/mfachallenges/
 ---
 ## MFAChallengeResponse.MFAChallenges property
 
-يحصل أو يضبط مجموعة [`MFAChallenge`](../../mfachallenge).
+يحصل أو يعيّن مجموعة [`MFAChallenge`](../../mfachallenge).
 
 ```csharp
 public List<MFAChallenge> MFAChallenges { get; set; }
@@ -21,4 +21,4 @@ public List<MFAChallenge> MFAChallenges { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

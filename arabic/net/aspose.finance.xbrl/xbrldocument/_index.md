@@ -1,14 +1,14 @@
 ---
 title: "XbrlDocument"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "مستند XBRL يحتوي على نسخة XBRL واحدة أو أكثر."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "وثيقة XBRL تحتوي على نسخة واحدة أو أكثر من XBRL."
 type: docs
 weight: 8220
 url: /ar/net/aspose.finance.xbrl/xbrldocument/
 ---
 ## XbrlDocument class
 
-مستند XBRL يحتوي على نسخة XBRL واحدة أو أكثر.
+وثيقة XBRL تحتوي على نسخة واحدة أو أكثر من XBRL.
 
 ```csharp
 public class XbrlDocument
@@ -18,9 +18,9 @@ public class XbrlDocument
 
 | الاسم | الوصف |
 | --- | --- |
-| [XbrlDocument](xbrldocument#constructor)() | ينشئ مثيلاً جديدًا من فئة XbrlDocument |
-| [XbrlDocument](xbrldocument#constructor_1)(string) | ينشئ مثيلاً جديدًا من فئة XbrlDocument ويفتح ملفًا. |
-| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | ينشئ مثيلاً جديدًا من فئة XbrlDocument ويفتح ملفًا. |
+| [XbrlDocument](xbrldocument#constructor)() | يُنشئ مثيلاً جديدًا لفئة XbrlDocument |
+| [XbrlDocument](xbrldocument#constructor_1)(string) | يُنشئ مثيلاً جديدًا لفئة XbrlDocument ويفتح ملفًا. |
+| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | يُنشئ مثيلاً جديدًا لفئة XbrlDocument ويفتح ملفًا. |
 
 ## الخصائص
 
@@ -41,4 +41,4 @@ public class XbrlDocument
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "InvestmentClosing"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "توفر هذه الفئة معلومات الصورة لاسترجاع العميل لصور كشف الاستثمار."
 type: docs
 weight: 2960
@@ -18,13 +18,13 @@ public class InvestmentClosing
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentClosing](investmentclosing)() | يُنشئ مثيلاً جديدًا لفئة [`InvestmentClosing`](../investmentclosing). |
+| [InvestmentClosing](investmentclosing)() | ينشئ مثيلاً جديدًا من الفئة [`InvestmentClosing`](../investmentclosing). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid) { get; set; } | يحصل أو يضبط المعرف الفريد لهذا الكشف. |
+| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid) { get; set; } | يحصل أو يضبط المعرف الفريد لهذا البيان. |
 | [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata) { get; set; } | يحصل أو يضبط الـ [`ImageData`](./imagedata). |
 
 ### انظر أيضًا
@@ -32,4 +32,4 @@ public class InvestmentClosing
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

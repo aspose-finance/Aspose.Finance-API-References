@@ -1,14 +1,14 @@
 ---
-title: BalanceOpen
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط رصيد كشف الفتح.
+title: "BalanceOpen"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رصيد بيان الفتح."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.loan/loanclosing/balanceopen/
 ---
 ## LoanClosing.BalanceOpen property
 
-يحصل أو يضبط رصيد كشف الفتح.
+يحصل أو يضبط رصيد بيان الفتح.
 
 ```csharp
 public string BalanceOpen { get; set; }
@@ -20,4 +20,4 @@ public string BalanceOpen { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

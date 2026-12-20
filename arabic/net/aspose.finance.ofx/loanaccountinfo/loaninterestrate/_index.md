@@ -1,14 +1,14 @@
 ---
-title: LoanInterestRate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين معدل القرض.
+title: "LoanInterestRate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معدل القرض."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/loanaccountinfo/loaninterestrate/
 ---
 ## LoanAccountInfo.LoanInterestRate property
 
-الحصول أو تعيين معدل القرض.
+يحصل أو يضبط معدل القرض.
 
 ```csharp
 public LoanRateType LoanInterestRate { get; set; }
@@ -21,4 +21,4 @@ public LoanRateType LoanInterestRate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

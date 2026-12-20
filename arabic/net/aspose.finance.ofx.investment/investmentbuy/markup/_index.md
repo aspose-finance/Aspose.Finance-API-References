@@ -1,14 +1,14 @@
 ---
 title: "العلامة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط الجزء من سعر الوحدة الذي يُعزى إلى هامش الوكيل."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الجزء من سعر الوحدة الذي يُعزى إلى هامش التاجر."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx.investment/investmentbuy/markup/
 ---
 ## InvestmentBuy.Markup property
 
-يحصل أو يضبط الجزء من سعر الوحدة الذي يُعزى إلى هامش الوكيل.
+يحصل أو يعيّن الجزء من سعر الوحدة الذي يُعزى إلى هامش التاجر.
 
 ```csharp
 public string Markup { get; set; }
@@ -20,4 +20,4 @@ public string Markup { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

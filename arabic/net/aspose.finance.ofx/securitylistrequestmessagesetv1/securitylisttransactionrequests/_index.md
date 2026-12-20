@@ -1,14 +1,14 @@
 ---
-title: SecurityListTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest.
+title: "SecurityListTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/securitylistrequestmessagesetv1/securitylisttransactionrequests/
 ---
 ## SecurityListRequestMessageSetV1.SecurityListTransactionRequests property
 
-الحصول أو تعيين مجموعة [`SecurityListTransactionRequest`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest).
+يحصل أو يعيّن مجموعة [`SecurityListTransactionRequest`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest).
 
 ```csharp
 public List<SecurityListTransactionRequest> SecurityListTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<SecurityListTransactionRequest> SecurityListTransactionRequests { ge
 * namespace [Aspose.Finance.Ofx](../../securitylistrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

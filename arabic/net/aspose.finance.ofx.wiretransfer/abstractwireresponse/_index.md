@@ -1,14 +1,14 @@
 ---
 title: "AbstractWireResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة للفئات المتعلقة باستجابة التحويل البنكي."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة للفئات المتعلقة باستجابة التحويل."
 type: docs
 weight: 6350
 url: /ar/net/aspose.finance.ofx.wiretransfer/abstractwireresponse/
 ---
 ## AbstractWireResponse class
 
-فئة أساسية مجردة للفئات المتعلقة باستجابة التحويل البنكي.
+فئة أساسية مجردة للفئات المتعلقة باستجابة التحويل.
 
 ```csharp
 public abstract class AbstractWireResponse
@@ -19,4 +19,4 @@ public abstract class AbstractWireResponse
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

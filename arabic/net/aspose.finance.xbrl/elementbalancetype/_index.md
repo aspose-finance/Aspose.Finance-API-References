@@ -1,7 +1,7 @@
 ---
 title: "ElementBalanceType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "عدد نوع الرصيد Concept./concept."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "Concept./concept نوع توازن enum."
 type: docs
 weight: 7620
 url: /ar/net/aspose.finance.xbrl/elementbalancetype/
@@ -18,13 +18,13 @@ public enum ElementBalanceType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Unknown | `0` | نوع رصيد غير معروف. |
-| Debit | `1` | نوع رصيد مدين. |
-| Credit | `2` | نوع رصيد دائن. |
+| Unknown | `0` | نوع توازن غير معروف. |
+| Debit | `1` | نوع توازن مدين. |
+| Credit | `2` | نوع توازن دائن. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

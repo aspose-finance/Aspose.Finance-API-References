@@ -1,7 +1,7 @@
 ---
-title: CreateHtmlElement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ عنصر HTML.
+title: "CreateHtmlElement"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ عنصر HTML."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement/
@@ -16,12 +16,12 @@ public HTMLElement CreateHtmlElement(string name, string prefix = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| name | String | The Html element local name. |
-| prefix | String | The Html element prefix. |
+| name | String | الاسم المحلي لعنصر Html. |
+| بادئة | String | بادئة عنصر Html. |
 
 ### قيمة الإرجاع
 
-The created Html element.
+عنصر Html الذي تم إنشاؤه.
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ The created Html element.
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

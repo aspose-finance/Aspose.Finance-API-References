@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransactions
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة من LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction.
+title: "LoanStatementTransactions"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions/
 ---
 ## LoanTransactionList.LoanStatementTransactions property
 
-الحصول أو تعيين مجموعة من [`LoanStatementTransaction`](../../loanstatementtransaction).
+يحصل أو يعيّن مجموعة من [`LoanStatementTransaction`](../../loanstatementtransaction).
 
 ```csharp
 public List<LoanStatementTransaction> LoanStatementTransactions { get; set; }
@@ -21,4 +21,4 @@ public List<LoanStatementTransaction> LoanStatementTransactions { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "InvestmentBankTransaction"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تُستخدم هذه الفئة لتنزيل معاملات البنك في تنزيل كشف الاستثمار."
 type: docs
 weight: 2940
@@ -18,18 +18,18 @@ public class InvestmentBankTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentBankTransaction](investmentbanktransaction)() | يُنشئ مثيلاً جديدًا لفئة [`InvestmentBankTransaction`](../investmentbanktransaction). |
+| [InvestmentBankTransaction](investmentbanktransaction)() | يقوم بإنشاء نسخة جديدة من الفئة [`InvestmentBankTransaction`](../investmentbanktransaction). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction) { get; set; } | الحصول أو تعيين الـ [`StatementTransaction`](./statementtransaction). |
-| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | الحصول أو تعيين الحساب الفرعي المرتبط بالأموال للمعاملة. |
+| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction) { get; set; } | يحصل أو يضبط الـ [`StatementTransaction`](./statementtransaction). |
+| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | يحصل أو يضبط الحساب الفرعي المرتبط بالأموال للمعاملة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

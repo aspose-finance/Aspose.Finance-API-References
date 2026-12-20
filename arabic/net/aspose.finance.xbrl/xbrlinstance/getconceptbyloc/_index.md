@@ -1,7 +1,7 @@
 ---
-title: GetConceptByLoc
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على المفهوم بواسطة المحدد.
+title: "GetConceptByLoc"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على المفهوم بواسطة المحدد."
 type: docs
 weight: 170
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/getconceptbyloc/
@@ -20,7 +20,7 @@ public Concept GetConceptByLoc(Loc loc)
 
 ### قيمة الإرجاع
 
-The concept.
+المفهوم.
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ The concept.
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

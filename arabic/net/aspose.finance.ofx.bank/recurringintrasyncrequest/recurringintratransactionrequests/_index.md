@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest.
+title: "RecurringIntraTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/
 ---
 ## RecurringIntraSyncRequest.RecurringIntraTransactionRequests property
 
-يحصل أو يضبط مجموعة [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest).
+يحصل أو يضبط مجموعة الـ [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest).
 
 ```csharp
 public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests 
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

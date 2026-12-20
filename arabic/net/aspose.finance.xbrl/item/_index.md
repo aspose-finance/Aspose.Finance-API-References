@@ -1,6 +1,6 @@
 ---
 title: "Item"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "العنصر هو عنصر في مجموعة الاستبدال لعنصر عنصر XBRL. يحتوي على قيمة الحقيقة البسيطة وإشارة إلى السياق والوحدة للعناصر الرقمية اللازمة لتفسير تلك الحقيقة بشكل صحيح."
 type: docs
 weight: 7800
@@ -8,7 +8,7 @@ url: /ar/net/aspose.finance.xbrl/item/
 ---
 ## Item class
 
-العنصر هو عنصر في مجموعة الاستبدال لعنصر عنصر XBRL. يحتوي على قيمة الحقيقة البسيطة وإشارة إلى السياق (والوحدة للعناصر الرقمية) اللازمة لتفسير تلك الحقيقة بشكل صحيح.
+العنصر هو عنصر في مجموعة الاستبدال لعنصر العنصر في XBRL. يحتوي على قيمة الحقيقة البسيطة وإشارة إلى السياق (والوحدة للعناصر الرقمية) اللازمة لتفسير تلك الحقيقة بشكل صحيح.
 
 ```csharp
 public class Item : Fact
@@ -24,16 +24,16 @@ public class Item : Fact
 
 | الاسم | الوصف |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl/item/contextref) { get; set; } | يحصل أو يضبط الإشارة إلى [`Context`](../context). |
-| [Decimals](../../aspose.finance.xbrl/item/decimals) { get; set; } | يحصل أو يضبط القيمة العشرية. |
-| [Id](../../aspose.finance.xbrl/fact/id) { get; set; } | يحصل أو يعيّن معرف الحقيقة. |
-| [InfiniteDecimals](../../aspose.finance.xbrl/item/infinitedecimals) { get; set; } | يحصل أو يضبط ما إذا كان لهذا العنصر قيمة عشرية لا نهائية. |
-| [InfinitePrecision](../../aspose.finance.xbrl/item/infiniteprecision) { get; set; } | يحصل أو يضبط ما إذا كان لهذا العنصر دقة لا نهائية. |
-| [Name](../../aspose.finance.xbrl/fact/name) { get; set; } | يحصل أو يعيّن الاسم المؤهل للحقيقة. |
-| [NilSpecified](../../aspose.finance.xbrl/item/nilspecified) { get; set; } | يحصل أو يضبط ما إذا كان هذا العنصر فارغاً (nil). |
-| [Precision](../../aspose.finance.xbrl/item/precision) { get; set; } | يحصل أو يضبط الدقة. |
-| [SchemaConcept](../../aspose.finance.xbrl/item/schemaconcept) { get; } | يحصل على المفهوم. |
-| [UnitRef](../../aspose.finance.xbrl/item/unitref) { get; set; } | يحصل أو يضبط الإشارة إلى [`Unit`](../unit). |
+| [ContextRef](../../aspose.finance.xbrl/item/contextref) { get; set; } | الحصول أو تعيين المرجع إلى [`Context`](../context). |
+| [Decimals](../../aspose.finance.xbrl/item/decimals) { get; set; } | الحصول أو تعيين العدد العشري. |
+| [Id](../../aspose.finance.xbrl/fact/id) { get; set; } | يحصل أو يضبط معرف الحقيقة. |
+| [InfiniteDecimals](../../aspose.finance.xbrl/item/infinitedecimals) { get; set; } | الحصول أو تعيين ما إذا كان هذا العنصر يحتوي على عدد عشري لا نهائي. |
+| [InfinitePrecision](../../aspose.finance.xbrl/item/infiniteprecision) { get; set; } | الحصول أو تعيين ما إذا كان هذا العنصر يمتلك دقة لا نهائية. |
+| [Name](../../aspose.finance.xbrl/fact/name) { get; set; } | يحصل أو يضبط الاسم المؤهل للحقيقة. |
+| [NilSpecified](../../aspose.finance.xbrl/item/nilspecified) { get; set; } | الحصول أو تعيين ما إذا كان هذا العنصر فارغًا. |
+| [Precision](../../aspose.finance.xbrl/item/precision) { get; set; } | الحصول أو تعيين الدقة. |
+| [SchemaConcept](../../aspose.finance.xbrl/item/schemaconcept) { get; } | الحصول على المفهوم. |
+| [UnitRef](../../aspose.finance.xbrl/item/unitref) { get; set; } | الحصول أو تعيين المرجع إلى [`Unit`](../unit). |
 | [Value](../../aspose.finance.xbrl/item/value) { get; set; } | يحصل أو يضبط القيمة. |
 
 ## الطرق
@@ -48,4 +48,4 @@ public class Item : Fact
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

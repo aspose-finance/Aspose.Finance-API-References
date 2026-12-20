@@ -1,6 +1,6 @@
 ---
 title: "PresentmentMailSyncResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة مزامنة بريد عرض الفاتورة."
 type: docs
 weight: 1760
@@ -18,17 +18,17 @@ public class PresentmentMailSyncResponse : AbstractSyncResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentMailSyncResponse](presentmentmailsyncresponse)() | ينشئ مثيلاً جديداً من الفئة [`PresentmentMailSyncResponse`](../presentmentmailsyncresponse) class. |
+| [PresentmentMailSyncResponse](presentmentmailsyncresponse)() | يقوم بتهيئة نسخة جديدة من الفئة [`PresentmentMailSyncResponse`](../presentmentmailsyncresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد ضُعت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث من أو يطابق رمزًا في جدول سجل الخادم. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentaccountfrom) { get; set; } | يحصل أو يعيّن المصدر الخاص بـ [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
-| [PresentmentMailTransactionResponses](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailtransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentMailTransactionResponse`](../presentmentmailtransactionresponse). |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | الحصول أو تعيين رمز المزامنة الجديد. |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | نعم إذا كان الرمز في طلب المزامنة أقدم من أقدم إدخال في جدول سجل الخادم. في هذه الحالة، فقد فقدت بعض الاستجابات. لا إذا كان الرمز في طلب المزامنة أحدث أو يطابق رمزًا في جدول سجل الخادم. |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentaccountfrom) { get; set; } | يحصل أو يعيّن قيمة from لـ [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [PresentmentMailTransactionResponses](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailtransactionresponses) { get; set; } | الحصول على أو تعيين مجموعة [`PresentmentMailTransactionResponse`](../presentmentmailtransactionresponse). |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | يحصل أو يضبط رمز المزامنة الجديد. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class PresentmentMailSyncResponse : AbstractSyncResponse
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

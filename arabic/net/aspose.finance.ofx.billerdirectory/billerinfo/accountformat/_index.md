@@ -1,14 +1,14 @@
 ---
-title: AccountFormat
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن التعبير النمطي الذي يصف تنسيق رقم الحساب.
+title: "AccountFormat"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين التعبير النمطي الذي يصف تنسيق رقم الحساب."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdirectory/billerinfo/accountformat/
 ---
 ## BillerInfo.AccountFormat property
 
-يحصل أو يعيّن التعبير النمطي الذي يصف تنسيق رقم الحساب.
+الحصول أو تعيين التعبير النمطي الذي يصف تنسيق رقم الحساب.
 
 ```csharp
 public string AccountFormat { get; set; }
@@ -20,4 +20,4 @@ public string AccountFormat { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ForeignTaxPaid
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الضريبة الأجنبية المدفوعة.
+title: "ForeignTaxPaid"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الضريبة الأجنبية المدفوعة."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099div_v100/foreigntaxpaid/
 ---
 ## Tax1099DIV_V100.ForeignTaxPaid property
 
-يحصل أو يعيّن الضريبة الأجنبية المدفوعة.
+الحصول أو تعيين الضريبة الأجنبية المدفوعة.
 
 ```csharp
 public string ForeignTaxPaid { get; set; }
@@ -20,4 +20,4 @@ public string ForeignTaxPaid { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

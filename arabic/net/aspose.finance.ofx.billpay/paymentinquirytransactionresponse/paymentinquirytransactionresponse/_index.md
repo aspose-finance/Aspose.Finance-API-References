@@ -1,14 +1,14 @@
 ---
-title: PaymentInquiryTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse فئة.
+title: "PaymentInquiryTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquirytransactionresponse/
 ---
 ## PaymentInquiryTransactionResponse constructor
 
-إنشاء نسخة جديدة من [`PaymentInquiryTransactionResponse`](../../paymentinquirytransactionresponse) فئة.
+تهيئة نسخة جديدة من الفئة [`PaymentInquiryTransactionResponse`](../../paymentinquirytransactionresponse).
 
 ```csharp
 public PaymentInquiryTransactionResponse()
@@ -20,4 +20,4 @@ public PaymentInquiryTransactionResponse()
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

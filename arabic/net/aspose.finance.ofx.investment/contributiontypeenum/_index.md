@@ -1,6 +1,6 @@
 ---
 title: "ContributionTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "نوع تخصيص المساهمة."
 type: docs
 weight: 2800
@@ -18,12 +18,12 @@ public enum ContributionTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| PCT | `0` | Percent |
-| AMT | `1` | Amount |
+| PCT | `0` | النسبة |
+| AMT | `1` | المبلغ |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

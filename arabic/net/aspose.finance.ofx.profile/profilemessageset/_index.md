@@ -1,6 +1,6 @@
 ---
 title: "ProfileMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل الملف التعريفي."
 type: docs
 weight: 4700
@@ -18,13 +18,13 @@ public class ProfileMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileMessageSet](profilemessageset)() | يُنشئ مثيلًا جديدًا من الفئة [`ProfileMessageSet`](../profilemessageset). |
+| [ProfileMessageSet](profilemessageset)() | يُنشئ مثلاً جديدًا من الفئة [`ProfileMessageSet`](../profilemessageset) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | يحصل أو يعيّن مجموعة الـ [`ProfileMessageSetV1`](./profilemessagesetv1). |
+| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | يحصل أو يضبط مجموعة الـ [`ProfileMessageSetV1`](./profilemessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class ProfileMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

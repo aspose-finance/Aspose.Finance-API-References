@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailSyncResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse class.
+title: "PresentmentMailSyncResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة PresentmentMailSyncResponseaspose.finance.ofx.billerdelivery/presentmentmailsyncresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/presentmentmailsyncresponse/
 ---
 ## PresentmentMailSyncResponse constructor
 
-تهيئة نسخة جديدة من [`PresentmentMailSyncResponse`](../../presentmentmailsyncresponse) class.
+إنشاء نسخة جديدة من الفئة [`PresentmentMailSyncResponse`](../../presentmentmailsyncresponse).
 
 ```csharp
 public PresentmentMailSyncResponse()
@@ -20,4 +20,4 @@ public PresentmentMailSyncResponse()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

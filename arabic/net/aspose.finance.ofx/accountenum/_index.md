@@ -1,6 +1,6 @@
 ---
 title: "AccountEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الحساب."
 type: docs
 weight: 160
@@ -18,15 +18,15 @@ public enum AccountEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| CHECKING | `0` | نوع حساب جارٍ |
-| SAVINGS | `1` | نوع حساب توفير |
-| MONEYMRKT | `2` | نوع سوق المال |
+| CHECKING | `0` | نوع الحساب الجاري |
+| SAVINGS | `1` | نوع التوفير |
+| MONEYMRKT | `2` | نوع السوق النقدية |
 | CREDITLINE | `3` | نوع خط الائتمان |
-| CD | `4` | نوع شهادة إيداع |
+| CD | `4` | نوع شهادة الإيداع |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

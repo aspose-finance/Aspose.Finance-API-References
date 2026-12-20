@@ -1,14 +1,14 @@
 ---
-title: PaymentInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن PaymentInfoaspose.finance.ofx.billpay/paymentresponse/paymentinfo.
+title: "PaymentInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PaymentInfoaspose.finance.ofx.billpay/paymentresponse/paymentinfo."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billpay/paymentresponse/paymentinfo/
 ---
 ## PaymentResponse.PaymentInfo property
 
-الحصول أو تعيين `PaymentInfo`.
+يحصل أو يضبط `PaymentInfo`.
 
 ```csharp
 public PaymentInfo PaymentInfo { get; set; }
@@ -21,4 +21,4 @@ public PaymentInfo PaymentInfo { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

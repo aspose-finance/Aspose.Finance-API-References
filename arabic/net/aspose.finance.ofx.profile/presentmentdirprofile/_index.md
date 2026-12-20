@@ -1,6 +1,6 @@
 ---
 title: "PresentmentDirProfile"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة ملف تعريف دليل الفاتور."
 type: docs
 weight: 4660
@@ -18,19 +18,19 @@ public class PresentmentDirProfile
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDirProfile](presentmentdirprofile)() | إنشاء نسخة جديدة من فئة [`PresentmentDirProfile`](../presentmentdirprofile). |
+| [PresentmentDirProfile](presentmentdirprofile)() | يُنشئ مثلاً جديدًا من الفئة [`PresentmentDirProfile`](../presentmentdirprofile). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdirprofile/cansupportimages) { get; set; } | الحصول أو تعيين ما إذا كان يدعم تسليم الصور كـ multipart MIME. |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdirprofile/processingdaysoffs) { get; set; } | يحصل أو يضبط أيام الأسبوع التي لا يحدث فيها أي معالجة. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdirprofile/processingendtime) { get; set; } | يحصل أو يضبط وقت اليوم الذي ينتهي فيه معالجة اليوم. |
+| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdirprofile/cansupportimages) { get; set; } | يحصل أو يعيّن ما إذا كان يدعم تسليم الصور كـ MIME متعدد الأجزاء. |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdirprofile/processingdaysoffs) { get; set; } | يحصل أو يعيّن أيام الأسبوع التي لا يحدث فيها أي معالجة. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdirprofile/processingendtime) { get; set; } | يحصل أو يعيّن وقت اليوم الذي ينتهي فيه معالجة ذلك اليوم. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

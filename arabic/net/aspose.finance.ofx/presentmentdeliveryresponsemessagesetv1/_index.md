@@ -1,6 +1,6 @@
 ---
 title: "PresentmentDeliveryResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة تسليم الفاتورة الإصدار 1."
 type: docs
 weight: 4320
@@ -24,14 +24,14 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse). |
-| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse). |
-| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse). |
-| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse). |
-| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse). |
-| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse). |
-| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse). |
-| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse). |
+| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse). |
+| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse). |
+| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse). |
+| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse). |
+| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse). |
+| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse). |
+| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse). |
+| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | يسترجع أو يعيّن مجموعة من [`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse). |
 
 ### انظر أيضًا
 
@@ -39,4 +39,4 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

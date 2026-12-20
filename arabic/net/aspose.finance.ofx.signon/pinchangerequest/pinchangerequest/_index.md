@@ -1,14 +1,14 @@
 ---
-title: PinChangeRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من PinChangeRequestaspose.finance.ofx.signon/pinchangerequest فئة.
+title: "PinChangeRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً لـ PinChangeRequestaspose.finance.ofx.signon/pinchangerequest class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signon/pinchangerequest/pinchangerequest/
 ---
 ## PinChangeRequest constructor
 
-ينشئ مثيلاً جديدًا من [`PinChangeRequest`](../../pinchangerequest) فئة.
+ينشئ مثيلاً جديداً لـ [`PinChangeRequest`](../../pinchangerequest) class.
 
 ```csharp
 public PinChangeRequest()
@@ -20,4 +20,4 @@ public PinChangeRequest()
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

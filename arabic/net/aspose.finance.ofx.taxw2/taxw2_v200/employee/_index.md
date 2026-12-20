@@ -1,7 +1,7 @@
 ---
 title: "Employee"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين الموظفaspose.finance.ofx.taxw2/taxw2_v200/employee."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط Employeeaspose.finance.ofx.taxw2/taxw2_v200/employee."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2_v200/employee/
@@ -21,4 +21,4 @@ public Employee Employee { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

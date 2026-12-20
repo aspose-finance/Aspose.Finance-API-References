@@ -1,14 +1,14 @@
 ---
-title: RecurringInterSyncRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة RecurringInterSyncRequestaspose.finance.ofx.intertransfer/recurringintersyncrequest.
+title: "RecurringInterSyncRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة RecurringInterSyncRequestaspose.finance.ofx.intertransfer/recurringintersyncrequest."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests/
 ---
 ## InterTransferRequestMessageSetV1.RecurringInterSyncRequests property
 
-يحصل أو يضبط مجموعة [`RecurringInterSyncRequest`](../../../aspose.finance.ofx.intertransfer/recurringintersyncrequest).
+يحصل أو يعيّن مجموعة [`RecurringInterSyncRequest`](../../../aspose.finance.ofx.intertransfer/recurringintersyncrequest).
 
 ```csharp
 public List<RecurringInterSyncRequest> RecurringInterSyncRequests { get; set; }
@@ -21,4 +21,4 @@ public List<RecurringInterSyncRequest> RecurringInterSyncRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../intertransferrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

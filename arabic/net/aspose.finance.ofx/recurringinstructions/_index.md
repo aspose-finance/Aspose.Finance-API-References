@@ -1,6 +1,6 @@
 ---
 title: "RecurringInstructions"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة التعليمات المتكررة."
 type: docs
 weight: 4980
@@ -18,7 +18,7 @@ public class RecurringInstructions
 
 | الاسم | الوصف |
 | --- | --- |
-| [RecurringInstructions](recurringinstructions)() | يُنشئ مثيلاً جديدًا من الفئة [`RecurringInstructions`](../recurringinstructions). |
+| [RecurringInstructions](recurringinstructions)() | ينشئ مثيلاً جديدًا من الفئة [`RecurringInstructions`](../recurringinstructions). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class RecurringInstructions
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

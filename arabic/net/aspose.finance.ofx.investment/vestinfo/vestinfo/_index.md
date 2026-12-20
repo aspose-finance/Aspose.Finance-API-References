@@ -1,14 +1,14 @@
 ---
-title: معلومات الاستحقاق
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من VestInfoaspose.finance.ofx.investment/vestinfo class.
+title: "VestInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من VestInfoaspose.finance.ofx.investment/vestinfo."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/vestinfo/vestinfo/
 ---
 ## VestInfo constructor
 
-تهيئة نسخة جديدة من [`VestInfo`](../../vestinfo) class.
+ينشئ مثيلاً جديداً من [`VestInfo`](../../vestinfo).
 
 ```csharp
 public VestInfo()
@@ -20,4 +20,4 @@ public VestInfo()
 * namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

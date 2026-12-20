@@ -1,14 +1,14 @@
 ---
 title: "AbstractWireRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة للفئات المتعلقة بطلب التحويل البنكي."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة للفئات المتعلقة بطلب التحويل."
 type: docs
 weight: 6340
 url: /ar/net/aspose.finance.ofx.wiretransfer/abstractwirerequest/
 ---
 ## AbstractWireRequest class
 
-فئة أساسية مجردة للفئات المتعلقة بطلب التحويل البنكي.
+فئة أساسية مجردة للفئات المتعلقة بطلب التحويل.
 
 ```csharp
 public abstract class AbstractWireRequest
@@ -19,4 +19,4 @@ public abstract class AbstractWireRequest
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

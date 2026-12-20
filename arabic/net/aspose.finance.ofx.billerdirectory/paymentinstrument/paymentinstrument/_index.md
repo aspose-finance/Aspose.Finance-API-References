@@ -1,14 +1,14 @@
 ---
-title: PaymentInstrument
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument.
+title: "PaymentInstrument"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من فئة PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrument/
 ---
 ## PaymentInstrument constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`PaymentInstrument`](../../paymentinstrument).
+يُنشئ مثيلًا جديدًا من فئة [`PaymentInstrument`](../../paymentinstrument).
 
 ```csharp
 public PaymentInstrument()
@@ -20,4 +20,4 @@ public PaymentInstrument()
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: TransferProjectDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط التاريخ المتوقع للتحويل.
+title: "تاريخ مشروع التحويل"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط التاريخ المتوقع للتحويل."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.wiretransfer/wireresponse/transferprojectdate/
@@ -20,4 +20,4 @@ public string TransferProjectDate { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

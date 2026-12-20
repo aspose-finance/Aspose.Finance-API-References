@@ -1,6 +1,6 @@
 ---
 title: "SignupMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة رسائل التسجيل."
 type: docs
 weight: 4820
@@ -18,13 +18,13 @@ public class SignupMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignupMessageSet](signupmessageset)() | يُنشئ مثيلًا جديدًا من الفئة [`SignupMessageSet`](../signupmessageset). |
+| [SignupMessageSet](signupmessageset)() | ينشئ مثلاً جديداً من الفئة [`SignupMessageSet`](../signupmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | الحصول أو تعيين الـ [`SignupMessageSetV1`](./signupmessagesetv1). |
+| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | يحصل أو يعيّن الـ [`SignupMessageSetV1`](./signupmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class SignupMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

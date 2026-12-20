@@ -1,14 +1,14 @@
 ---
-title: AccountInfoRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخاصية AccountInfoRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest.
+title: "AccountInfoRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن AccountInfoRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest.AccountInfoRequest property
 
-يحصل أو يعيّن الـ `AccountInfoRequest`.
+الحصول أو تعيين `AccountInfoRequest`.
 
 ```csharp
 public AccountInfoRequest AccountInfoRequest { get; set; }
@@ -21,4 +21,4 @@ public AccountInfoRequest AccountInfoRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: GetMimeResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الـ GetMimeResponseaspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse.
+title: "GetMimeResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ GetMimeResponseaspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimeresponse/
@@ -21,4 +21,4 @@ public GetMimeResponse GetMimeResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

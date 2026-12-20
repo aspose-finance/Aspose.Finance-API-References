@@ -1,14 +1,14 @@
 ---
-title: ArcroleType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط نوع دور القوس.
+title: "ArcroleType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع دور القوس."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/arcrolereference/arcroletype/
 ---
 ## ArcroleReference.ArcroleType property
 
-يحصل أو يضبط نوع دور القوس.
+يحصل أو يعيّن نوع دور القوس.
 
 ```csharp
 public ArcroleType ArcroleType { get; set; }
@@ -21,4 +21,4 @@ public ArcroleType ArcroleType { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arcrolereference)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

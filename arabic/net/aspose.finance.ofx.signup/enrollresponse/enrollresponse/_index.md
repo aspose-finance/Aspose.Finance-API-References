@@ -1,14 +1,14 @@
 ---
-title: EnrollResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من EnrollResponseaspose.finance.ofx.signup/enrollresponse class.
+title: "EnrollResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة EnrollResponseaspose.finance.ofx.signup/enrollresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/enrollresponse/enrollresponse/
 ---
 ## EnrollResponse constructor
 
-ينشئ مثيلاً جديداً من [`EnrollResponse`](../../enrollresponse) class.
+تهيئة نسخة جديدة من الفئة [`EnrollResponse`](../../enrollresponse).
 
 ```csharp
 public EnrollResponse()
@@ -20,4 +20,4 @@ public EnrollResponse()
 * namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

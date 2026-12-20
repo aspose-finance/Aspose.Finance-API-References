@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransaction
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من AmortizationTransactionaspose.finance.ofx.loan/amortizationtransaction فئة.
+title: "AmortizationTransaction"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من AmortizationTransactionaspose.finance.ofx.loan/amortizationtransaction class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtransaction/
 ---
 ## AmortizationTransaction constructor
 
-إنشاء نسخة جديدة من [`AmortizationTransaction`](../../amortizationtransaction) فئة.
+يُنشئ مثيلًا جديدًا من [`AmortizationTransaction`](../../amortizationtransaction) class.
 
 ```csharp
 public AmortizationTransaction()
@@ -20,4 +20,4 @@ public AmortizationTransaction()
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

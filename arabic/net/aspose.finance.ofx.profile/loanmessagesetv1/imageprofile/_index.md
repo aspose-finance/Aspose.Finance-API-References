@@ -1,7 +1,7 @@
 ---
-title: ImageProfile
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ImageProfileaspose.finance.ofx.profile/loanmessagesetv1/imageprofile.
+title: "ImageProfile"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ImageProfileaspose.finance.ofx.profile/loanmessagesetv1/imageprofile."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.profile/loanmessagesetv1/imageprofile/
@@ -21,4 +21,4 @@ public ImageProfile ImageProfile { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

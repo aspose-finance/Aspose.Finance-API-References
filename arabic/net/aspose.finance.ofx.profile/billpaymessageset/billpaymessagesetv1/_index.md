@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن BillPayMessageSetV1aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1.
+title: "BillPayMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين BillPayMessageSetV1aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1/
 ---
 ## BillPayMessageSet.BillPayMessageSetV1 property
 
-يحصل أو يعيّن `BillPayMessageSetV1`.
+الحصول أو تعيين `BillPayMessageSetV1`.
 
 ```csharp
 public BillPayMessageSetV1 BillPayMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public BillPayMessageSetV1 BillPayMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: TaxW2TransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من TaxW2TransactionResponseaspose.finance.ofx.taxw2/taxw2transactionresponse.
+title: "TaxW2TransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة من TaxW2TransactionResponseaspose.finance.ofx.taxw2/taxw2transactionresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2transactionresponses/
 ---
 ## TaxW2ResponseMessageSetV1.TaxW2TransactionResponses property
 
-يحصل أو يعيّن مجموعة من [`TaxW2TransactionResponse`](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse).
+الحصول أو تعيين مجموعة من [`TaxW2TransactionResponse`](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse).
 
 ```csharp
 public List<TaxW2TransactionResponse> TaxW2TransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<TaxW2TransactionResponse> TaxW2TransactionResponses { get; set; }
 * namespace [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

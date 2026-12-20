@@ -1,14 +1,14 @@
 ---
-title: GetAllLinkbaseRefCollections
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: احصل على جميع مجموعات مراجع قاعدة الروابط في مثيل xbrl ومراجع المخطط.
+title: "GetAllLinkbaseRefCollections"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "احصل على جميع مجموعات مراجع linkbase في نسخة XBRL ومراجع المخطط."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
 ---
 ## XbrlInstance.GetAllLinkbaseRefCollections method
 
-احصل على جميع مجموعات مراجع قاعدة الروابط في مثيل xbrl ومراجع المخطط.
+احصل على جميع مجموعات مراجع linkbase في نسخة XBRL ومراجع المخطط.
 
 ```csharp
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
@@ -25,4 +25,4 @@ public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

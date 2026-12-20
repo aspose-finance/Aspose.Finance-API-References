@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1.
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1/
 ---
 ## OfxResponseDocument.PresentmentDeliveryResponseMessageSetV1 property
 
-الحصول أو تعيين الـ `PresentmentDeliveryResponseMessageSetV1`.
+يحصل أو يعيّن `PresentmentDeliveryResponseMessageSetV1`.
 
 ```csharp
 public PresentmentDeliveryResponseMessageSetV1 PresentmentDeliveryResponseMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public PresentmentDeliveryResponseMessageSetV1 PresentmentDeliveryResponseMessag
 * namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SignupRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن SignupRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/signuprequestmessagesetv1.
+title: "SignupRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ SignupRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/signuprequestmessagesetv1."
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.ofx/ofxrequestdocument/signuprequestmessagesetv1/
 ---
 ## OfxRequestDocument.SignupRequestMessageSetV1 property
 
-يحصل أو يعيّن `SignupRequestMessageSetV1`.
+يحصل أو يضبط الـ `SignupRequestMessageSetV1`.
 
 ```csharp
 public SignupRequestMessageSetV1 SignupRequestMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public SignupRequestMessageSetV1 SignupRequestMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

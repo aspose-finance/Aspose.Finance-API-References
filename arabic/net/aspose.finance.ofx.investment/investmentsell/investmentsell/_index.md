@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من InvestmentSellaspose.finance.ofx.investment/investmentsell class.
+title: "InvestmentSell"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديداً من InvestmentSellaspose.finance.ofx.investment/investmentsell class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentsell/investmentsell/
 ---
 ## InvestmentSell constructor
 
-إنشاء مثيل جديد من [`InvestmentSell`](../../investmentsell) class.
+يُنشئ مثلاً جديداً من [`InvestmentSell`](../../investmentsell) class.
 
 ```csharp
 public InvestmentSell()
@@ -20,4 +20,4 @@ public InvestmentSell()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

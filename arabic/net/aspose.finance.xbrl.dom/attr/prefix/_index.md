@@ -1,6 +1,6 @@
 ---
-title: "Prefix"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "البادئة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على بادئة مساحة الاسم للسمة."
 type: docs
 weight: 50
@@ -20,4 +20,4 @@ public string Prefix { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../attr)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

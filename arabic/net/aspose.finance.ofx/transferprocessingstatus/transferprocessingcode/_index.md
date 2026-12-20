@@ -1,14 +1,14 @@
 ---
-title: TransferProcessingCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رمز معالجة التحويل.
+title: "TransferProcessingCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رمز معالجة التحويل."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/
 ---
 ## TransferProcessingStatus.TransferProcessingCode property
 
-يحصل أو يعيّن رمز معالجة التحويل.
+يحصل أو يضبط رمز معالجة التحويل.
 
 ```csharp
 public TransferStatusEnum TransferProcessingCode { get; set; }
@@ -21,4 +21,4 @@ public TransferStatusEnum TransferProcessingCode { get; set; }
 * namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

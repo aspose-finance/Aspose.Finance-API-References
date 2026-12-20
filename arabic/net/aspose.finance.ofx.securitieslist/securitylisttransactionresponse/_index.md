@@ -1,6 +1,6 @@
 ---
 title: "SecurityListTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة معاملة قائمة الأوراق المالية."
 type: docs
 weight: 5190
@@ -18,17 +18,17 @@ public class SecurityListTransactionResponse : AbstractTransactionResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [SecurityListTransactionResponse](securitylisttransactionresponse)() | يُنشئ مثيلاً جديداً من الفئة [`SecurityListTransactionResponse`](../securitylisttransactionresponse). |
+| [SecurityListTransactionResponse](securitylisttransactionresponse)() | ينشئ مثلاً جديداً من الفئة [`SecurityListTransactionResponse`](../securitylisttransactionresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [SecurityListResponse](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylistresponse) { get; set; } | الحصول أو تعيين استجابة قائمة الأوراق المالية. |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [SecurityListResponse](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylistresponse) { get; set; } | يحصل أو يضبط استجابة قائمة الأوراق المالية. |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class SecurityListTransactionResponse : AbstractTransactionResponse
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

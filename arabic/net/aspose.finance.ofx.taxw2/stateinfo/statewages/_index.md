@@ -1,14 +1,14 @@
 ---
-title: StateWages
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the state wages tips etc.
+title: "StateWages"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط أجور الولاية والبقشيش إلخ."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.taxw2/stateinfo/statewages/
 ---
 ## StateInfo.StateWages property
 
-يحصل أو يعيّن الأجور والبدلات وغيرها للولاية.
+يحصل أو يضبط أجور الولاية، الإكراميات، إلخ.
 
 ```csharp
 public string StateWages { get; set; }
@@ -20,4 +20,4 @@ public string StateWages { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

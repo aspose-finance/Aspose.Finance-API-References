@@ -1,7 +1,7 @@
 ---
-title: GetNamedItemNS
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على السمة المحددة بالاسم المحلي وURI مساحة الاسم.
+title: "GetNamedItemNS"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على السمة المحددة بالاسم المحلي وURI مساحة الاسم."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl.dom/namednodemap/getnameditemns/
@@ -16,12 +16,12 @@ public Attr GetNamedItemNS(string namespaceUri, string localName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceUri | String | معرف مساحة الاسم للخاصية. |
+| namespaceUri | String | مسار URI مساحة الاسم للخاصية. |
 | localName | String | الاسم المحلي للخاصية. |
 
 ### قيمة الإرجاع
 
-الخاصية التي لها معرف مساحة الاسم والاسم المحلي.
+الخاصية التي لها مساحة اسم URI والاسم المحلي.
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ public Attr GetNamedItemNS(string namespaceUri, string localName)
 * namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

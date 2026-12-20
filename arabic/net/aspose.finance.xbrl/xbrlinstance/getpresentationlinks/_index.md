@@ -1,14 +1,14 @@
 ---
-title: GetPresentationLinks
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على روابط العرض في مثيل xbrl.
+title: "GetPresentationLinks"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على روابط العرض في نسخة XBRL."
 type: docs
 weight: 210
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/getpresentationlinks/
 ---
 ## XbrlInstance.GetPresentationLinks method
 
-يحصل على روابط العرض في مثيل xbrl.
+يحصل على روابط العرض في نسخة XBRL.
 
 ```csharp
 public List<PresentationLink> GetPresentationLinks(string roleURI, string arcroleURI)
@@ -17,11 +17,11 @@ public List<PresentationLink> GetPresentationLinks(string roleURI, string arcrol
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | roleURI | String | معرف URI لدور رابط العرض. |
-| arcroleURI | String | معرف URI لدور رابط العرض arcrole. |
+| arcroleURI | String | رابط العرض arcrole URI |
 
 ### قيمة الإرجاع
 
-روابط العرض مع معرف URI للدور ومعرف URI للدور الفرعي.
+روابط العرض مع role URI و arcrole URI
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ public List<PresentationLink> GetPresentationLinks(string roleURI, string arcrol
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

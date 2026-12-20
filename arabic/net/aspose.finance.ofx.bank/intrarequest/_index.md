@@ -1,14 +1,14 @@
 ---
 title: "IntraRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب التحويل الداخلي."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب تحويل داخلي بين البنوك."
 type: docs
 weight: 470
 url: /ar/net/aspose.finance.ofx.bank/intrarequest/
 ---
 ## IntraRequest class
 
-فئة طلب التحويل الداخلي.
+فئة طلب تحويل داخلي بين البنوك.
 
 ```csharp
 public class IntraRequest : AbstractIntraRequest
@@ -18,7 +18,7 @@ public class IntraRequest : AbstractIntraRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [IntraRequest](intrarequest)() | يقوم بإنشاء نسخة جديدة من الفئة [`IntraRequest`](../intrarequest). |
+| [IntraRequest](intrarequest)() | ينشئ مثيلاً جديداً من الفئة [`IntraRequest`](../intrarequest). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class IntraRequest : AbstractIntraRequest
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

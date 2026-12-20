@@ -1,14 +1,14 @@
 ---
-title: ProfitSharing
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مساهمة مشاركة الأرباح.
+title: "ProfitSharing"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مساهمة مشاركة الأرباح."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/contributions/profitsharing/
 ---
 ## Contributions.ProfitSharing property
 
-يحصل أو يضبط مساهمة مشاركة الأرباح.
+يحصل أو يعيّن مساهمة مشاركة الأرباح.
 
 ```csharp
 public string ProfitSharing { get; set; }
@@ -20,4 +20,4 @@ public string ProfitSharing { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

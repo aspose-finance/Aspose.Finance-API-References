@@ -1,7 +1,7 @@
 ---
-title: ProfileUpdateDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ ووقت آخر تحديث لمعلومات الملف الشخصي لأي خدمة يدعمها هذا FI.
+title: "ProfileUpdateDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ ووقت آخر تحديث لمعلومات الملف الشخصي لأي خدمة يدعمها هذا FI."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.signon/signonresponse/profileupdatedate/
@@ -20,4 +20,4 @@ public string ProfileUpdateDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

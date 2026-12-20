@@ -1,7 +1,7 @@
 ---
-title: GetNamedItem
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على السمة المحددة بالاسم.
+title: "GetNamedItem"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على السمة المحددة بالاسم."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl.dom/namednodemap/getnameditem/
@@ -20,7 +20,7 @@ public Attr GetNamedItem(string name)
 
 ### قيمة الإرجاع
 
-السمة بالاسم.
+السمة ذات الاسم.
 
 ### انظر أيضًا
 
@@ -29,4 +29,4 @@ public Attr GetNamedItem(string name)
 * namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "Split"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "استثمار أسهم أو صندوق مشترك تقسيم فئة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استثمار تقسيم الأسهم أو الصناديق المشتركة."
 type: docs
 weight: 3560
 url: /ar/net/aspose.finance.ofx.investment/split/
 ---
 ## Split class
 
-استثمار أسهم أو صندوق مشترك تقسيم فئة.
+فئة استثمار تقسيم الأسهم أو الصناديق المشتركة.
 
 ```csharp
 public class Split : AbstractInvestmentTransaction
@@ -18,23 +18,23 @@ public class Split : AbstractInvestmentTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [Split](split)() | يُنشئ مثلاً جديدًا من الفئة [`Split`](../split). |
+| [Split](split)() | يُنشئ مثيلًا جديدًا من الفئة [`Split`](../split). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [Currency](../../aspose.finance.ofx.investment/split/currency) { get; set; } | يحصل أو يضبط الـ [`Currency`](./currency). |
-| [Denominator](../../aspose.finance.ofx.investment/split/denominator) { get; set; } | يحصل أو يضبط مقام نسبة الانقسام لتقسيمات الأسهم. |
-| [FractionalCash](../../aspose.finance.ofx.investment/split/fractionalcash) { get; set; } | يحصل أو يضبط النقد للوحدات الكسرية. |
+| [Denominator](../../aspose.finance.ofx.investment/split/denominator) { get; set; } | يحصل أو يعيّن مقام نسبة الانقسام لتقسيمات الأسهم. |
+| [FractionalCash](../../aspose.finance.ofx.investment/split/fractionalcash) { get; set; } | يحصل أو يعيّن النقد للوحدات الكسرية. |
 | [Investment401kSource](../../aspose.finance.ofx.investment/split/investment401ksource) { get; set; } | يحصل أو يضبط مصدر المال لهذه المعاملة. |
 | [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | يحصل أو يضبط الـ[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
-| [NewUnits](../../aspose.finance.ofx.investment/split/newunits) { get; set; } | يحصل أو يضبط عدد الأسهم بعد الانقسام لتقسيمات الأسهم. |
-| [Numerator](../../aspose.finance.ofx.investment/split/numerator) { get; set; } | يحصل أو يضبط البسط لنسبة الانقسام لتقسيمات الأسهم. |
-| [OldUnits](../../aspose.finance.ofx.investment/split/oldunits) { get; set; } | يحصل أو يضبط عدد الأسهم قبل الانقسام لتقسيمات الأسهم. |
-| [OriginCurrency](../../aspose.finance.ofx.investment/split/origincurrency) { get; set; } | يحصل أو يضبط أصل الـ[`Currency`](./currency). |
+| [NewUnits](../../aspose.finance.ofx.investment/split/newunits) { get; set; } | يحصل أو يعيّن عدد الأسهم بعد الانقسام لتقسيمات الأسهم. |
+| [Numerator](../../aspose.finance.ofx.investment/split/numerator) { get; set; } | يحصل أو يعيّن بسط نسبة الانقسام لتقسيمات الأسهم. |
+| [OldUnits](../../aspose.finance.ofx.investment/split/oldunits) { get; set; } | يحصل أو يعيّن عدد الأسهم قبل الانقسام لتقسيمات الأسهم. |
+| [OriginCurrency](../../aspose.finance.ofx.investment/split/origincurrency) { get; set; } | يحصل أو يضبط الأصل [`Currency`](./currency). |
 | [SecurityId](../../aspose.finance.ofx.investment/split/securityid) { get; set; } | يحصل أو يضبط الـ[`SecurityId`](./securityid). |
-| [SubAccountFund](../../aspose.finance.ofx.investment/split/subaccountfund) { get; set; } | يحصل أو يعيّن من أين جاء المال للمعاملة أو إلى أين يذهب. |
+| [SubAccountFund](../../aspose.finance.ofx.investment/split/subaccountfund) { get; set; } | الحصول أو التعيين لمصدر أو وجهة المال للمعاملة. |
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/split/subaccountsecurity) { get; set; } | يحصل أو يضبط نوع الحساب الفرعي للأمان. |
 
 ### انظر أيضًا
@@ -43,4 +43,4 @@ public class Split : AbstractInvestmentTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

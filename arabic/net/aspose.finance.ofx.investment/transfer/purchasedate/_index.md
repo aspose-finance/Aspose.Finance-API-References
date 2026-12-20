@@ -1,14 +1,14 @@
 ---
-title: PurchaseDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط تاريخ الشراء الأصلي للأمان.
+title: "PurchaseDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ الشراء الأصلي للأمان."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.investment/transfer/purchasedate/
 ---
 ## Transfer.PurchaseDate property
 
-يسترجع أو يعيّن تاريخ الشراء الأصلي للأمان.
+يحصل أو يعيّن تاريخ الشراء الأصلي للأمان.
 
 ```csharp
 public string PurchaseDate { get; set; }
@@ -20,4 +20,4 @@ public string PurchaseDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../transfer)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

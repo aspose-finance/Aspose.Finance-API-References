@@ -1,14 +1,14 @@
 ---
-title: LedgerBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـ from من LedgerBalanceaspose.finance.ofx.bank/statementresponse/ledgerbalance.
+title: "LedgerBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين من LedgerBalanceaspose.finance.ofx.bank/statementresponse/ledgerbalance."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.bank/statementresponse/ledgerbalance/
 ---
 ## StatementResponse.LedgerBalance property
 
-الحصول أو تعيين قيمة from لـ `LedgerBalance`.
+يحصل أو يضبط من لـ `LedgerBalance`.
 
 ```csharp
 public LedgerBalance LedgerBalance { get; set; }
@@ -21,4 +21,4 @@ public LedgerBalance LedgerBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

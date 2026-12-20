@@ -1,14 +1,14 @@
 ---
 title: "Tax1099RequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة مجموعة رسائل طلب ضريبة 1099 الإصدار 1."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة مجموعة رسائل طلب الضريبة 1099 الإصدار 1."
 type: docs
 weight: 6120
 url: /ar/net/aspose.finance.ofx/tax1099requestmessagesetv1/
 ---
 ## Tax1099RequestMessageSetV1 class
 
-فئة مجموعة رسائل طلب ضريبة 1099 الإصدار 1.
+فئة مجموعة رسائل طلب الضريبة 1099 الإصدار 1.
 
 ```csharp
 public class Tax1099RequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,7 +18,7 @@ public class Tax1099RequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [Tax1099RequestMessageSetV1](tax1099requestmessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`Tax1099RequestMessageSetV1`](../tax1099requestmessagesetv1) class. |
+| [Tax1099RequestMessageSetV1](tax1099requestmessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`Tax1099RequestMessageSetV1`](../tax1099requestmessagesetv1). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class Tax1099RequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

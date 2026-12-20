@@ -1,14 +1,14 @@
 ---
-title: BorrowerAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة BorrowerAddressaspose.finance.ofx.tax1098/borroweraddress.
+title: "BorrowerAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثالًا جديدًا من الفئة BorrowerAddressaspose.finance.ofx.tax1098/borroweraddress."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1098/borroweraddress/borroweraddress/
 ---
 ## BorrowerAddress constructor
 
-إنشاء نسخة جديدة من الفئة [`BorrowerAddress`](../../borroweraddress).
+ينشئ مثالًا جديدًا من الفئة [`BorrowerAddress`](../../borroweraddress).
 
 ```csharp
 public BorrowerAddress()
@@ -20,4 +20,4 @@ public BorrowerAddress()
 * namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

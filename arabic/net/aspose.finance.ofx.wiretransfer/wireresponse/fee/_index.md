@@ -1,6 +1,6 @@
 ---
-title: "Fee"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "رسوم"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط الرسوم المفروضة على التحويل."
 type: docs
 weight: 60
@@ -20,4 +20,4 @@ public string Fee { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

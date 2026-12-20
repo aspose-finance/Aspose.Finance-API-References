@@ -1,14 +1,14 @@
 ---
-title: StopCheckSyncResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من StopCheckSyncResponseaspose.finance.ofx.bank/stopchecksyncresponse.
+title: "StopCheckSyncResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة StopCheckSyncResponseaspose.finance.ofx.bank/stopchecksyncresponse."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses/
 ---
 ## BankResponseMessageSetV1.StopCheckSyncResponses property
 
-يحصل أو يضبط مجموعة من [`StopCheckSyncResponse`](../../../aspose.finance.ofx.bank/stopchecksyncresponse).
+يحصل أو يعيّن مجموعة من [`StopCheckSyncResponse`](../../../aspose.finance.ofx.bank/stopchecksyncresponse).
 
 ```csharp
 public List<StopCheckSyncResponse> StopCheckSyncResponses { get; set; }
@@ -21,4 +21,4 @@ public List<StopCheckSyncResponse> StopCheckSyncResponses { get; set; }
 * namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

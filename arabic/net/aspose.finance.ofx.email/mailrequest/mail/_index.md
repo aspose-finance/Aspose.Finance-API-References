@@ -1,6 +1,6 @@
 ---
-title: "Mail"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "البريد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن الـ Mailaspose.finance.ofx.email/mailrequest/mail."
 type: docs
 weight: 20
@@ -21,4 +21,4 @@ public Mail Mail { get; set; }
 * namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

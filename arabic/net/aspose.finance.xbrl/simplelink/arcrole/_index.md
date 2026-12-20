@@ -1,14 +1,14 @@
 ---
 title: "Arcrole"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط دور القوس للرابط البسيط."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ arcrole للرابط البسيط."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/simplelink/arcrole/
 ---
 ## SimpleLink.Arcrole property
 
-يحصل أو يضبط دور القوس للرابط البسيط.
+يحصل أو يضبط الـ arcrole للرابط البسيط.
 
 ```csharp
 public string Arcrole { get; set; }
@@ -20,4 +20,4 @@ public string Arcrole { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../simplelink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ClosingImageAvailable
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ما إذا كان الخادم يدعم صور كشف الإغلاق.
+title: "ClosingImageAvailable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كان الخادم يدعم صور كشف الحساب."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
 ---
 ## ImageProfile.ClosingImageAvailable property
 
-الحصول أو تعيين ما إذا كان الخادم يدعم صور كشف الإغلاق.
+يحصل أو يضبط ما إذا كان الخادم يدعم صور كشف الحساب.
 
 ```csharp
 public bool ClosingImageAvailable { get; set; }
@@ -20,4 +20,4 @@ public bool ClosingImageAvailable { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

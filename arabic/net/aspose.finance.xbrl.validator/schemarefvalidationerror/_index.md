@@ -1,14 +1,14 @@
 ---
 title: "SchemaRefValidationError"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "هذه الفئة مخصصة لأخطاء تتعلق بالتحقق من القوس."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "هذه الفئة مخصصة لخطأ متعلق بالتحقق من القوس."
 type: docs
 weight: 8190
 url: /ar/net/aspose.finance.xbrl.validator/schemarefvalidationerror/
 ---
 ## SchemaRefValidationError class
 
-هذه الفئة مخصصة لأخطاء تتعلق بالتحقق من القوس.
+هذه الفئة مخصصة لخطأ متعلق بالتحقق من القوس.
 
 ```csharp
 public class SchemaRefValidationError : ValidationError
@@ -28,4 +28,4 @@ public class SchemaRefValidationError : ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

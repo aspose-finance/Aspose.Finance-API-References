@@ -1,7 +1,7 @@
 ---
-title: StateTaxWithheldAggregates
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate.
+title: "StateTaxWithheldAggregates"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate."
 type: docs
 weight: 200
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/statetaxwithheldaggregates/
@@ -21,4 +21,4 @@ public List<StateTaxWithheldAggregate> StateTaxWithheldAggregates { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

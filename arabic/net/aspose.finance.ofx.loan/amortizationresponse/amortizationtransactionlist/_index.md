@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين AmortizationTransactionListaspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist.
+title: "AmortizationTransactionList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ AmortizationTransactionListaspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist/
 ---
 ## AmortizationResponse.AmortizationTransactionList property
 
-الحصول أو تعيين `AmortizationTransactionList`.
+يحصل أو يعيّن الـ `AmortizationTransactionList`.
 
 ```csharp
 public AmortizationTransactionList AmortizationTransactionList { get; set; }
@@ -21,4 +21,4 @@ public AmortizationTransactionList AmortizationTransactionList { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

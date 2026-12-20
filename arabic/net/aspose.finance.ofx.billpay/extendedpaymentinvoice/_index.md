@@ -1,6 +1,6 @@
 ---
 title: "ExtendedPaymentInvoice"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة فاتورة الدفع الموسعة."
 type: docs
 weight: 930
@@ -18,17 +18,17 @@ public class ExtendedPaymentInvoice
 
 | الاسم | الوصف |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | ينشئ مثلاً جديدًا من الفئة [`ExtendedPaymentInvoice`](../extendedpaymentinvoice). |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | يقوم بإنشاء نسخة جديدة من الفئة [`ExtendedPaymentInvoice`](../extendedpaymentinvoice). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | يحصل أو يعيّن مجموعة [`Invoice`](../../aspose.finance.ofx/invoice). |
+| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | يحصل أو يعيّن مجموعة الـ [`Invoice`](../../aspose.finance.ofx/invoice). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "رخصة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يوفر طرقًا لترخيص المكوّن."
 type: docs
 weight: 10
@@ -18,7 +18,7 @@ public class License
 
 | الاسم | الوصف |
 | --- | --- |
-| [License](license)() | يُنشئ مثيلاً جديدًا لهذه الفئة. |
+| [License](license)() | يقوم بتهيئة نسخة جديدة من هذه الفئة. |
 
 ## الطرق
 
@@ -29,7 +29,7 @@ public class License
 
 ### أمثلة
 
-في هذا المثال، سيتم محاولة العثور على ملف رخصة يُدعى MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، وفي مجلد التجميع الرئيسي، ثم في الموارد المدمجة للتجميع المستدعي.
+في هذا المثال، سيتم محاولة العثور على ملف ترخيص باسم MyLicense.lic في المجلد الذي يحتوي على المكوّن، وفي المجلد الذي يحتوي على التجميع المستدعي، في مجلد التجميع الرئيسي، ثم في الموارد المضمنة للتجميع المستدعي.
 
 ```csharp
 [C#]
@@ -56,4 +56,4 @@ license.setLicense("MyLicense.lic");
 * namespace [Aspose.Finance](../../aspose.finance)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

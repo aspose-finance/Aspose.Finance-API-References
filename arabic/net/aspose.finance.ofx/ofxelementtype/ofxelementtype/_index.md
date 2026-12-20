@@ -1,14 +1,14 @@
 ---
-title: OfxElementType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُهيئ مثلاً جديداً من الفئة OfxElementTypeaspose.finance.ofx/ofxelementtype.
+title: "OfxElementType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من الفئة OfxElementTypeaspose.finance.ofx/ofxelementtype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
 ---
 ## OfxElementType constructor
 
-يُهيئ مثلاً جديداً من الفئة [`OfxElementType`](../../ofxelementtype).
+ينشئ مثلاً جديداً من الفئة [`OfxElementType`](../../ofxelementtype).
 
 ```csharp
 public OfxElementType()
@@ -20,4 +20,4 @@ public OfxElementType()
 * namespace [Aspose.Finance.Ofx](../../ofxelementtype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

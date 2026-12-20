@@ -1,14 +1,14 @@
 ---
-title: EstimatedPayoffBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مبلغ السداد المقدر.
+title: "EstimatedPayoffBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مبلغ السداد المقدر."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoffbalance/
 ---
 ## EstimatedPayoff.EstimatedPayoffBalance property
 
-يحصل أو يعيّن مبلغ السداد المقدر.
+الحصول أو تعيين مبلغ السداد المقدر.
 
 ```csharp
 public string EstimatedPayoffBalance { get; set; }
@@ -20,4 +20,4 @@ public string EstimatedPayoffBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../estimatedpayoff)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

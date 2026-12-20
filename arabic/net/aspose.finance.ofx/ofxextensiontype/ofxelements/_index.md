@@ -1,14 +1,14 @@
 ---
-title: OfxElements
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة من OfxElementTypeaspose.finance.ofx/ofxelementtype.
+title: "OfxElements"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة OfxElementTypeaspose.finance.ofx/ofxelementtype."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/ofxextensiontype/ofxelements/
 ---
 ## OfxExtensionType.OfxElements property
 
-يحصل أو يعيّن مجموعة [`OfxElementType`](../../ofxelementtype).
+يحصل أو يضبط مجموعة [`OfxElementType`](../../ofxelementtype).
 
 ```csharp
 public List<OfxElementType> OfxElements { get; set; }
@@ -21,4 +21,4 @@ public List<OfxElementType> OfxElements { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxextensiontype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

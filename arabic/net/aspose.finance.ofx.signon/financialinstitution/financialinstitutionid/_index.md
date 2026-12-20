@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitutionId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ Financial Institution ID الفريد داخل Organization
+title: "FinancialInstitutionId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف المؤسسة المالية الفريد داخل المنظمة"
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/
 ---
 ## FinancialInstitution.FinancialInstitutionId property
 
-يحصل أو يعيّن معرف المؤسسة المالية (فريد داخل Organization).
+يحصل أو يعيّن معرف المؤسسة المالية (فريد داخل Organization)
 
 ```csharp
 public string FinancialInstitutionId { get; set; }
@@ -20,4 +20,4 @@ public string FinancialInstitutionId { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

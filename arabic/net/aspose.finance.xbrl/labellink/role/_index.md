@@ -1,14 +1,14 @@
 ---
 title: "الدور"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط الدور."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الدور."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl/labellink/role/
 ---
 ## LabelLink.Role property
 
-يحصل أو يضبط الدور.
+يحصل أو يعيّن الدور.
 
 ```csharp
 public string Role { get; set; }
@@ -20,4 +20,4 @@ public string Role { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../labellink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ExcessGolden
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط المدفوعات الزائدة للباراشوت الذهبي.
+title: "الذهب الزائد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المدفوعات الزائدة للباراشوت الذهبي."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099misc_v100/excessgolden/
 ---
 ## Tax1099MISC_V100.ExcessGolden property
 
-يحصل أو يضبط المدفوعات الزائدة للباراشوت الذهبي.
+يحصل أو يعيّن المدفوعات الزائدة للباراشوت الذهبي.
 
 ```csharp
 public string ExcessGolden { get; set; }
@@ -20,4 +20,4 @@ public string ExcessGolden { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

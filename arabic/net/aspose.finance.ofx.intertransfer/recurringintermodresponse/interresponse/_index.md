@@ -1,7 +1,7 @@
 ---
-title: InterResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين InterResponseaspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse.
+title: "InterResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط InterResponseaspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse/
@@ -21,4 +21,4 @@ public InterResponse InterResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "LoanRateType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معدل القرض."
 type: docs
 weight: 4120
@@ -18,13 +18,13 @@ public class LoanRateType
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanRateType](loanratetype)() | يقوم بإنشاء نسخة جديدة من الفئة [`LoanRateType`](../loanratetype). |
+| [LoanRateType](loanratetype)() | يُنشئ مثيلًا جديدًا من الفئة [`LoanRateType`](../loanratetype). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof) { get; set; } | يحصل أو يعيّن تاريخ ووقت معدل الفائدة الحالي. |
+| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof) { get; set; } | يحصل أو يعيّن التاريخ والوقت للمعدل الفائدة الحالي. |
 | [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate) { get; set; } | يحصل أو يعيّن معدل فائدة القرض الحالي. |
 | [RateType](../../aspose.finance.ofx/loanratetype/ratetype) { get; set; } | يحصل أو يعيّن نوع المعدل. |
 
@@ -33,4 +33,4 @@ public class LoanRateType
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

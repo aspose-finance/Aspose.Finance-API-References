@@ -1,14 +1,14 @@
 ---
 title: "InterCancellationResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة إلغاء تحويل interbank."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة إلغاء تحويل بين البنوك."
 type: docs
 weight: 2410
 url: /ar/net/aspose.finance.ofx.intertransfer/intercancellationresponse/
 ---
 ## InterCancellationResponse class
 
-فئة استجابة إلغاء تحويل interbank.
+فئة استجابة إلغاء تحويل بين البنوك.
 
 ```csharp
 public class InterCancellationResponse : AbstractInterResponse
@@ -18,13 +18,13 @@ public class InterCancellationResponse : AbstractInterResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterCancellationResponse](intercancellationresponse)() | يُنشئ مثلاً جديدًا من الفئة [`InterCancellationResponse`](../intercancellationresponse) class. |
+| [InterCancellationResponse](intercancellationresponse)() | إنشاء نسخة جديدة من الفئة [`InterCancellationResponse`](../intercancellationresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationresponse/serverid) { get; set; } | يحصل أو يعيّن الـ ID للتحويل للإلغاء. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationresponse/serverid) { get; set; } | يحصل أو يعيّن معرف التحويل لإلغائه. |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class InterCancellationResponse : AbstractInterResponse
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

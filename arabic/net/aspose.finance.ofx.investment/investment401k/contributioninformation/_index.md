@@ -1,14 +1,14 @@
 ---
-title: ContributionInformation
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة ContributionSecurityaspose.finance.ofx.investment/contributionsecurity.
+title: "معلومات المساهمة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مجموعة ContributionSecurityaspose.finance.ofx.investment/contributionsecurity."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/investment401k/contributioninformation/
 ---
 ## Investment401k.ContributionInformation property
 
-يحصل أو يعيّن مجموعة من [`ContributionSecurity`](../../contributionsecurity).
+الحصول أو تعيين مجموعة من [`ContributionSecurity`](../../contributionsecurity).
 
 ```csharp
 public List<ContributionSecurity> ContributionInformation { get; set; }
@@ -21,4 +21,4 @@ public List<ContributionSecurity> ContributionInformation { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

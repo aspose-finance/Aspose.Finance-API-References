@@ -1,14 +1,14 @@
 ---
-title: EscrowTaxBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رصيد الضرائب المحتفظ به في الضمان.
+title: "EscrowTaxBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط رصيد الضرائب المحتفظ به في الضمان."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance/
 ---
 ## EscrowBalance.EscrowTaxBalance property
 
-يحصل أو يعيّن رصيد الضرائب المحتفظ به في الضمان.
+يحصل أو يضبط رصيد الضرائب المحتفظ به في الضمان.
 
 ```csharp
 public string EscrowTaxBalance { get; set; }
@@ -20,4 +20,4 @@ public string EscrowTaxBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

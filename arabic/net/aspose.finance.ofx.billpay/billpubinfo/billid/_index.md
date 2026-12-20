@@ -1,14 +1,14 @@
 ---
-title: BillId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يتم تطبيق هذه الدفعة عليه.
+title: "BillId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يُطبّق عليه هذا الدفع."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/billpubinfo/billid/
 ---
 ## BillPubInfo.BillId property
 
-الحصول أو تعيين معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يتم تطبيق هذه الدفعة عليه.
+يحصل أو يعيّن معرف الفاتورة الذي يحدده مزود خدمة عرض الفاتورة والذي يُطبّق عليه هذا الدفع.
 
 ```csharp
 public string BillId { get; set; }
@@ -20,4 +20,4 @@ public string BillId { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../billpubinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

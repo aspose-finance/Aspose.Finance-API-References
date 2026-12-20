@@ -1,14 +1,14 @@
 ---
 title: "Title"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط عنوان القوس."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عنوان القوس."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.xbrl/arc/title/
 ---
 ## Arc.Title property
 
-يحصل أو يضبط عنوان القوس.
+يحصل أو يعيّن عنوان القوس.
 
 ```csharp
 public string Title { get; set; }
@@ -20,4 +20,4 @@ public string Title { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

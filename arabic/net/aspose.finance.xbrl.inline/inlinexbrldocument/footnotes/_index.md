@@ -1,6 +1,6 @@
 ---
-title: "حواشي"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "الحواشي"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على مجموعة InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote في مستند XBRL المضمن."
 type: docs
 weight: 60
@@ -21,4 +21,4 @@ public List<InlineFootnote> Footnotes { get; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

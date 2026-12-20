@@ -1,14 +1,14 @@
 ---
-title: AccountNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رقم الحساب.
+title: "AccountNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين رقم الحساب."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber/
 ---
 ## Tax1098T_V100.AccountNumber property
 
-يحصل أو يعيّن رقم الحساب.
+الحصول أو تعيين رقم الحساب.
 
 ```csharp
 public string AccountNumber { get; set; }
@@ -20,4 +20,4 @@ public string AccountNumber { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

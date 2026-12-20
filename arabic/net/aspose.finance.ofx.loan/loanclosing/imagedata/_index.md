@@ -1,7 +1,7 @@
 ---
-title: ImageData
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ImageDataaspose.finance.ofx.loan/loanclosing/imagedata.
+title: "ImageData"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ImageDataaspose.finance.ofx.loan/loanclosing/imagedata."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.loan/loanclosing/imagedata/
@@ -21,4 +21,4 @@ public ImageData ImageData { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

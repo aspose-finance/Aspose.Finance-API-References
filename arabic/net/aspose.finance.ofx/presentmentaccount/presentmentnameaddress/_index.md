@@ -1,7 +1,7 @@
 ---
-title: PresentmentNameAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن PresentmentNameAddressaspose.finance.ofx/presentmentaccount/presentmentnameaddress.
+title: "PresentmentNameAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PresentmentNameAddressaspose.finance.ofx/presentmentaccount/presentmentnameaddress."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx/presentmentaccount/presentmentnameaddress/
@@ -21,4 +21,4 @@ public PresentmentNameAddress PresentmentNameAddress { get; set; }
 * namespace [Aspose.Finance.Ofx](../../presentmentaccount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

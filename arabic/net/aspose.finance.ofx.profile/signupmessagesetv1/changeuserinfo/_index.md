@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو الضبط ما إذا كان الخادم يدعم تغييرات معلومات المستخدم القائمة على العميل.
+title: "ChangeUserInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان الخادم يدعم تغييرات معلومات المستخدم المستندة إلى العميل."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo/
 ---
 ## SignupMessageSetV1.ChangeUserInfo property
 
-الحصول أو الضبط ما إذا كان الخادم يدعم تغييرات معلومات المستخدم القائمة على العميل.
+يحصل أو يعيّن ما إذا كان الخادم يدعم تغييرات معلومات المستخدم المستندة إلى العميل.
 
 ```csharp
 public bool ChangeUserInfo { get; set; }
@@ -20,4 +20,4 @@ public bool ChangeUserInfo { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

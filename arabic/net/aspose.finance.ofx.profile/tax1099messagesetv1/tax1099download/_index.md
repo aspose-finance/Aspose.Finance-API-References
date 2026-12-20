@@ -1,14 +1,14 @@
 ---
-title: Tax1099Download
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان الخادم يدعم تنزيل نموذج الضريبة 1099.
+title: "Tax1099Download"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان الخادم يدعم تنزيل نموذج الضريبة 1099."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/tax1099messagesetv1/tax1099download/
 ---
 ## Tax1099MessageSetV1.Tax1099Download property
 
-يحصل أو يضبط ما إذا كان الخادم يدعم تنزيل نموذج الضريبة 1099.
+يحصل أو يعيّن ما إذا كان الخادم يدعم تنزيل نموذج الضريبة 1099.
 
 ```csharp
 public bool Tax1099Download { get; set; }
@@ -20,4 +20,4 @@ public bool Tax1099Download { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../tax1099messagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

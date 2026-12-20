@@ -1,6 +1,6 @@
 ---
 title: "Length"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على عدد العقد في القائمة."
 type: docs
 weight: 20
@@ -20,4 +20,4 @@ public int Length { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

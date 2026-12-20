@@ -1,7 +1,7 @@
 ---
-title: SignonInfos
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة SignonInfoaspose.finance.ofx.profile/signoninfo.
+title: "SignonInfos"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة SignonInfoaspose.finance.ofx.profile/signoninfo."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.profile/profileresponse/signoninfos/
@@ -21,4 +21,4 @@ public List<SignonInfo> SignonInfos { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

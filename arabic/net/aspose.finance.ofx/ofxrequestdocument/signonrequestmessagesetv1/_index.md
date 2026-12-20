@@ -1,7 +1,7 @@
 ---
-title: SignonRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط SignonRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/signonrequestmessagesetv1.
+title: "SignonRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط SignonRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/signonrequestmessagesetv1."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx/ofxrequestdocument/signonrequestmessagesetv1/
@@ -21,4 +21,4 @@ public SignonRequestMessageSetV1 SignonRequestMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

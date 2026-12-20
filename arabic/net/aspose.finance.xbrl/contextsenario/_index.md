@@ -1,6 +1,6 @@
 ---
 title: "ContextSenario"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "سيناريو Context./context."
 type: docs
 weight: 6610
@@ -18,17 +18,17 @@ public class ContextSenario
 
 | الاسم | الوصف |
 | --- | --- |
-| [ContextSenario](contextsenario)() | المُنشئ الافتراضي. |
+| [ContextSenario](contextsenario)() | البناء الافتراضي. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | يحصل على قائمة أعضاء البُعد المعرفة في السيناريو. |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | يحصل على قائمة أعضاء البُعد المحددة في السيناريو. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

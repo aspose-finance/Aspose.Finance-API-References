@@ -1,6 +1,6 @@
 ---
 title: "SaveOptions"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يمثل خيارات الحفظ."
 type: docs
 weight: 5000
@@ -18,13 +18,13 @@ public class SaveOptions : IOConfig
 
 | الاسم | الوصف |
 | --- | --- |
-| [SaveOptions](saveoptions)() | المُنشئ الافتراضي. |
+| [SaveOptions](saveoptions)() | البناء الافتراضي. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion) { get; set; } | الحصول أو تعيين تنسيق ملف الحفظ. |
+| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion) { get; set; } | الحصول وتعيين تنسيق حفظ الملف. |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class SaveOptions : IOConfig
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: "Prefix"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "البادئة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط بادئة مساحة الاسم لهذه العقدة."
 type: docs
 weight: 140
@@ -20,4 +20,4 @@ public virtual string Prefix { get; set; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

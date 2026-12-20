@@ -1,14 +1,14 @@
 ---
-title: "Prefix"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل على البادئة للعنصر."
+title: "البادئة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على بادئة العنصر."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.xbrl.dom/element/prefix/
 ---
 ## Element.Prefix property
 
-يحصل على البادئة للعنصر.
+يحصل على بادئة العنصر.
 
 ```csharp
 public override string Prefix { get; }
@@ -20,4 +20,4 @@ public override string Prefix { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

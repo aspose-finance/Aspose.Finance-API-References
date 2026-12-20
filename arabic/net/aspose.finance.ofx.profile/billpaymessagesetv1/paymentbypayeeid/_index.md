@@ -1,14 +1,14 @@
 ---
-title: PaymentByPayeeId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يدعم المدفوعات للمستفيدين المحددين بواسطة معرف المستفيد المقدم من الخادم.
+title: "PaymentByPayeeId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم المدفوعات للمستفيدين المحددين بمعرّف مستفيد مقدم من الخادم."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid/
 ---
 ## BillPayMessageSetV1.PaymentByPayeeId property
 
-يحصل أو يضبط ما إذا كان يدعم المدفوعات للمستفيدين المحددين بواسطة معرف المستفيد المقدم من الخادم.
+يحصل أو يعيّن ما إذا كان يدعم المدفوعات للمستفيدين المحددين بمعرّف مستفيد مقدم من الخادم.
 
 ```csharp
 public bool PaymentByPayeeId { get; set; }
@@ -20,4 +20,4 @@ public bool PaymentByPayeeId { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

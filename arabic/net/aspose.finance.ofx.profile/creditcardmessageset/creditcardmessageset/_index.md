@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثلاً جديداً من CreditcardMessageSetaspose.finance.ofx.profile/creditcardmessageset فئة.
+title: "CreditcardMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من CreditcardMessageSetaspose.finance.ofx.profile/creditcardmessageset فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/creditcardmessageset/creditcardmessageset/
 ---
 ## CreditcardMessageSet constructor
 
-ينشئ مثلاً جديداً من [`CreditcardMessageSet`](../../creditcardmessageset) فئة.
+تهيئة نسخة جديدة من [`CreditcardMessageSet`](../../creditcardmessageset) فئة.
 
 ```csharp
 public CreditcardMessageSet()
@@ -20,4 +20,4 @@ public CreditcardMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

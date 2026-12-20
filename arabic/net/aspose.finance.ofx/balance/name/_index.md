@@ -1,14 +1,14 @@
 ---
 title: "الاسم"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن اسم الرصيد"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط اسم الرصيد"
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx/balance/name/
 ---
 ## Balance.Name property
 
-يحصل أو يعيّن اسم الرصيد
+يحصل أو يضبط اسم الرصيد
 
 ```csharp
 public string Name { get; set; }
@@ -20,4 +20,4 @@ public string Name { get; set; }
 * namespace [Aspose.Finance.Ofx](../../balance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: HasAttribute
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يعيد true عندما يتم تحديد سمة بالاسم المعطى على هذا العنصر أو يكون لها قيمة افتراضية، وإلا يعيد false.
+title: "HasAttribute"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يرجع true عندما يتم تحديد سمة بالاسم المعطى على هذا العنصر أو تكون لها قيمة افتراضية false وإلا."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.xbrl.dom/element/hasattribute/
@@ -28,4 +28,4 @@ True إذا كان هناك سمة بالاسم؛ وإلا، false.
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

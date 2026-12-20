@@ -1,14 +1,14 @@
 ---
 title: "ContextValidationError"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "هذه الفئة مخصصة لأخطاء التحقق من السياق."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "هذه الفئة مخصصة لأخطاء التحقق المتعلقة بالسياق."
 type: docs
 weight: 8140
 url: /ar/net/aspose.finance.xbrl.validator/contextvalidationerror/
 ---
 ## ContextValidationError class
 
-هذه الفئة مخصصة لأخطاء التحقق من السياق.
+هذه الفئة مخصصة لأخطاء التحقق المتعلقة بالسياق.
 
 ```csharp
 public class ContextValidationError : ValidationError
@@ -28,4 +28,4 @@ public class ContextValidationError : ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

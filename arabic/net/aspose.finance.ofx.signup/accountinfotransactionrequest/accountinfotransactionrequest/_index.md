@@ -1,14 +1,14 @@
 ---
-title: AccountInfoTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest class.
+title: "AccountInfoTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest constructor
 
-ينشئ مثيلاً جديداً من [`AccountInfoTransactionRequest`](../../accountinfotransactionrequest) class.
+تهيئة نسخة جديدة من الفئة [`AccountInfoTransactionRequest`](../../accountinfotransactionrequest).
 
 ```csharp
 public AccountInfoTransactionRequest()
@@ -20,4 +20,4 @@ public AccountInfoTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

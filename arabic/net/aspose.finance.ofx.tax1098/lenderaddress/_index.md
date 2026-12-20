@@ -1,6 +1,6 @@
 ---
 title: "LenderAddress"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة عنوان المقرض."
 type: docs
 weight: 5780
@@ -37,4 +37,4 @@ public class LenderAddress
 * namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

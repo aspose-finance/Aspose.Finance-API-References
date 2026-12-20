@@ -1,14 +1,14 @@
 ---
-title: InvestmentPositions
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة من PositionMutualFundaspose.finance.ofx.investment/positionmutualfund أو PositionStockaspose.finance.ofx.investment/positionstock أو PositionDebtaspose.finance.ofx.investment/positiondebt أو PositionOptionaspose.finance.ofx.investment/positionoption أو PositionOtheraspose.finance.ofx.investment/positionother.
+title: "InvestmentPositions"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من PositionMutualFundaspose.finance.ofx.investment/positionmutualfund أو PositionStockaspose.finance.ofx.investment/positionstock أو PositionDebtaspose.finance.ofx.investment/positiondebt أو PositionOptionaspose.finance.ofx.investment/positionoption أو PositionOtheraspose.finance.ofx.investment/positionother."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investmentpositionlist/investmentpositions/
 ---
 ## InvestmentPositionList.InvestmentPositions property
 
-الحصول أو تعيين مجموعة من [`PositionMutualFund`](../../positionmutualfund) أو [`PositionStock`](../../positionstock) أو [`PositionDebt`](../../positiondebt) أو [`PositionOption`](../../positionoption) أو [`PositionOther`](../../positionother).
+يحصل أو يضبط مجموعة من [`PositionMutualFund`](../../positionmutualfund) أو [`PositionStock`](../../positionstock) أو [`PositionDebt`](../../positiondebt) أو [`PositionOption`](../../positionoption) أو [`PositionOther`](../../positionother).
 
 ```csharp
 public List<AbstractPositionBase> InvestmentPositions { get; set; }
@@ -21,4 +21,4 @@ public List<AbstractPositionBase> InvestmentPositions { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentpositionlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

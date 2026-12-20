@@ -1,14 +1,14 @@
 ---
-title: GetMimeTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة GetMimeTransactionResponseaspose.finance.ofx.email/getmimetransactionresponse class.
+title: "GetMimeTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئ نسخة جديدة من الفئة GetMimeTransactionResponseaspose.finance.ofx.email/getmimetransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimetransactionresponse/
 ---
 ## GetMimeTransactionResponse constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`GetMimeTransactionResponse`](../../getmimetransactionresponse) class.
+تهيئ نسخة جديدة من الفئة [`GetMimeTransactionResponse`](../../getmimetransactionresponse).
 
 ```csharp
 public GetMimeTransactionResponse()
@@ -20,4 +20,4 @@ public GetMimeTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

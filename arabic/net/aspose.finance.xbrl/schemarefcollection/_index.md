@@ -1,6 +1,6 @@
 ---
 title: "SchemaRefCollection"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "مجموعة من مراجع المخطط."
 type: docs
 weight: 8070
@@ -19,14 +19,14 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 | الاسم | الوصف |
 | --- | --- |
 | [Count](../../aspose.finance.xbrl/schemarefcollection/count) { get; } | عدد مراجع المخطط في هذه المجموعة. |
-| [Item](../../aspose.finance.xbrl/schemarefcollection/item) { get; } | يحصل على عنصر [`SchemaRef`](../schemaref) في الفهرس المحدد داخل المجموعة. |
+| [Item](../../aspose.finance.xbrl/schemarefcollection/item) { get; } | الحصول على عنصر [`SchemaRef`](../schemaref) في الفهرس المحدد داخل المجموعة. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add)(string, string) | أضف [`SchemaRef`](../schemaref) إلى المجموعة. |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | أضف [`SchemaRef`](../schemaref) إلى المجموعة. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add)(string, string) | إضافة [`SchemaRef`](../schemaref) إلى المجموعة. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | إضافة [`SchemaRef`](../schemaref) إلى المجموعة. |
 | [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator)() | يعيد عدّادًا يتنقل عبر المجموعة. |
 
 ### انظر أيضًا
@@ -35,4 +35,4 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: "Period"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن فترة السياق."
+title: "فترة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط فترة السياق."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl/context/period/
 ---
 ## Context.Period property
 
-يحصل أو يعيّن فترة السياق.
+يحصل أو يضبط فترة السياق.
 
 ```csharp
 public ContextPeriod Period { get; set; }
@@ -21,4 +21,4 @@ public ContextPeriod Period { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../context)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

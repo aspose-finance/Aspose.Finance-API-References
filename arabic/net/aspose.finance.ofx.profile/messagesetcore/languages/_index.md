@@ -1,14 +1,14 @@
 ---
-title: "Languages"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين اللغات المدعومة."
+title: "اللغات"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط اللغات المدعومة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/messagesetcore/languages/
 ---
 ## MessageSetCore.Languages property
 
-الحصول أو تعيين اللغات المدعومة.
+يحصل أو يضبط اللغات المدعومة.
 
 ```csharp
 public List<LanguageEnum> Languages { get; set; }
@@ -21,4 +21,4 @@ public List<LanguageEnum> Languages { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

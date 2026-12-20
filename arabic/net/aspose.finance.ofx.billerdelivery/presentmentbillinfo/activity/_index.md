@@ -1,14 +1,14 @@
 ---
 title: "النشاط"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط صافي التدفقات الداخلة والخارجة للحساب منذ الفترة الأخيرة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن صافي التدفقات الداخلة والخارجة للحساب منذ الفترة السابقة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/activity/
 ---
 ## PresentmentBillInfo.Activity property
 
-يحصل أو يضبط صافي التدفقات الداخلة والخارجة للحساب منذ الفترة الأخيرة.
+يحصل أو يعيّن صافي التدفقات الداخلة والخارجة للحساب منذ الفترة السابقة.
 
 ```csharp
 public string Activity { get; set; }
@@ -20,4 +20,4 @@ public string Activity { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

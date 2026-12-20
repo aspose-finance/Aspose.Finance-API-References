@@ -1,14 +1,14 @@
 ---
-title: ImageType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الصورة.
+title: "ImageType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين نوع الصورة."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx/imagedata/imagetype/
 ---
 ## ImageData.ImageType property
 
-يحصل أو يعيّن نوع الصورة.
+الحصول أو تعيين نوع الصورة.
 
 ```csharp
 public ImageTypeEnum ImageType { get; set; }
@@ -21,4 +21,4 @@ public ImageTypeEnum ImageType { get; set; }
 * namespace [Aspose.Finance.Ofx](../../imagedata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

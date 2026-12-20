@@ -1,14 +1,14 @@
 ---
 title: "قائمة العقد"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "قائمة العقدة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "قائمة العقد."
 type: docs
 weight: 7470
 url: /ar/net/aspose.finance.xbrl.dom/nodelist/
 ---
 ## NodeList class
 
-قائمة العقدة.
+قائمة العقد.
 
 ```csharp
 public class NodeList : IEnumerable<Node>
@@ -26,7 +26,7 @@ public class NodeList : IEnumerable<Node>
 | الاسم | الوصف |
 | --- | --- |
 | [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | يضيف العقدة إلى نهاية القائمة. |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | يعيد عدادًا يتنقل عبر القائمة. |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | يرجع عدادًا يتكرر عبر القائمة. |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class NodeList : IEnumerable<Node>
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

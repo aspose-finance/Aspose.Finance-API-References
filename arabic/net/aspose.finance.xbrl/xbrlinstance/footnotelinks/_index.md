@@ -1,7 +1,7 @@
 ---
-title: FootnoteLinks
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة كائنات FootnoteLinkaspose.finance.xbrl/footnotelink في مثيل XBRL.
+title: "FootnoteLinks"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة كائنات FootnoteLinkaspose.finance.xbrl/footnotelink في مثيل XBRL."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl/xbrlinstance/footnotelinks/
@@ -21,4 +21,4 @@ public List<FootnoteLink> FootnoteLinks { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

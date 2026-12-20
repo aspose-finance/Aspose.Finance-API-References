@@ -1,6 +1,6 @@
 ---
 title: "IOConfig"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 7690
@@ -16,11 +16,11 @@ public class IOConfig
 
 | الاسم | الوصف |
 | --- | --- |
-| [IOConfig](ioconfig)() | المُنشئ الافتراضي. |
+| [IOConfig](ioconfig)() | البناء الافتراضي. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

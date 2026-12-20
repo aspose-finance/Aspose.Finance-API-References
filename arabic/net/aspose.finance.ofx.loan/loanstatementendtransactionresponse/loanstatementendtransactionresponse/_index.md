@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse الفئة.
+title: "LoanStatementEndTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من الفئة LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/loanstatementendtransactionresponse/loanstatementendtransactionresponse/
 ---
 ## LoanStatementEndTransactionResponse constructor
 
-يقوم بإنشاء نسخة جديدة من [`LoanStatementEndTransactionResponse`](../../loanstatementendtransactionresponse) الفئة.
+ينشئ مثيلًا جديدًا من الفئة [`LoanStatementEndTransactionResponse`](../../loanstatementendtransactionresponse).
 
 ```csharp
 public LoanStatementEndTransactionResponse()
@@ -20,4 +20,4 @@ public LoanStatementEndTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

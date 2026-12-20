@@ -1,6 +1,6 @@
 ---
-title: "XbrlException"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "استثناء Xbrl"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الاستثناء الذي يُرمى عندما يحدث خطأ محدد في Aspose.Finance.Xbrl."
 type: docs
 weight: 8230
@@ -18,11 +18,11 @@ public class XbrlException : ApplicationException
 
 | الاسم | الوصف |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | يمثل رمز الاستثناء المخصص. |
+| [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | يمثل رمز استثناء مخصص. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

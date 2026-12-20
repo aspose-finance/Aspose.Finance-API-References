@@ -1,14 +1,14 @@
 ---
-title: CanRecurringLoan
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ما إذا كان يدعم التحويلات المتكررة للقروض.
+title: "CanRecurringLoan"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم التحويلات المتكررة للقروض."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.profile/transferprofile/canrecurringloan/
 ---
 ## TransferProfile.CanRecurringLoan property
 
-الحصول أو تعيين ما إذا كان يدعم التحويلات المتكررة للقروض.
+يحصل أو يعيّن ما إذا كان يدعم التحويلات المتكررة للقروض.
 
 ```csharp
 public bool CanRecurringLoan { get; set; }
@@ -20,4 +20,4 @@ public bool CanRecurringLoan { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

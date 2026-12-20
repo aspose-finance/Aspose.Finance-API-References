@@ -1,14 +1,14 @@
 ---
-title: ContributionAmts
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة ContributionAmtaspose.finance.ofx.investment/contributionamt.
+title: "ContributionAmts"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة ContributionAmtaspose.finance.ofx.investment/contributionamt."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/contributionsecurity/contributionamts/
 ---
 ## ContributionSecurity.ContributionAmts property
 
-يحصل أو يضبط مجموعة من [`ContributionAmt`](../../contributionamt).
+يحصل أو يعيّن مجموعة [`ContributionAmt`](../../contributionamt).
 
 ```csharp
 public List<ContributionAmt> ContributionAmts { get; set; }
@@ -21,4 +21,4 @@ public List<ContributionAmt> ContributionAmts { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PresentmentNotifyTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثلاً جديدًا من PresentmentNotifyTransactionRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest الفئة.
+title: "PresentmentNotifyTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثلاً جديداً من PresentmentNotifyTransactionRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifytransactionrequest/
 ---
 ## PresentmentNotifyTransactionRequest constructor
 
-يُنشئ مثلاً جديدًا من [`PresentmentNotifyTransactionRequest`](../../presentmentnotifytransactionrequest) الفئة.
+ينشئ مثلاً جديداً من [`PresentmentNotifyTransactionRequest`](../../presentmentnotifytransactionrequest) class.
 
 ```csharp
 public PresentmentNotifyTransactionRequest()
@@ -20,4 +20,4 @@ public PresentmentNotifyTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: IntraSyncRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثال جديد من الفئة IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest.
+title: "IntraSyncRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/intrasyncrequest/intrasyncrequest/
 ---
 ## IntraSyncRequest constructor
 
-إنشاء مثال جديد من الفئة [`IntraSyncRequest`](../../intrasyncrequest).
+يُنشئ نسخة جديدة من الفئة [`IntraSyncRequest`](../../intrasyncrequest).
 
 ```csharp
 public IntraSyncRequest()
@@ -20,4 +20,4 @@ public IntraSyncRequest()
 * namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

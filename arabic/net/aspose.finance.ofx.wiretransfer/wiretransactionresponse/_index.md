@@ -1,6 +1,6 @@
 ---
 title: "WireTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة معاملة التحويل البنكي."
 type: docs
 weight: 6460
@@ -18,17 +18,17 @@ public class WireTransactionResponse : AbstractTransactionResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireTransactionResponse](wiretransactionresponse)() | ينشئ مثلاً جديداً من الفئة [`WireTransactionResponse`](../wiretransactionresponse). |
+| [WireTransactionResponse](wiretransactionresponse)() | ينشئ مثيلًا جديدًا من الفئة [`WireTransactionResponse`](../wiretransactionresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [Response](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/response) { get; set; } | يحصل أو يضبط الـ [`WireResponse`](../wireresponse) أو [`WireCancellationResponse`](../wirecancellationresponse). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Response](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/response) { get; set; } | يحصل أو يعيّن الـ [`WireResponse`](../wireresponse) أو الـ [`WireCancellationResponse`](../wirecancellationresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class WireTransactionResponse : AbstractTransactionResponse
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

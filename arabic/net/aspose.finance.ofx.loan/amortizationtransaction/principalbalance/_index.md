@@ -1,7 +1,7 @@
 ---
-title: PrincipalBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype.
+title: "PrincipalBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.loan/amortizationtransaction/principalbalance/
@@ -21,4 +21,4 @@ public PrincipalBalanceType PrincipalBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

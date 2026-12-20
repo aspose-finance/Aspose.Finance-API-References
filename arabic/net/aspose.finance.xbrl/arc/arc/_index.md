@@ -1,14 +1,14 @@
 ---
-title: Arc
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من Arcaspose.finance.xbrl/arc فئة.
+title: "قوس"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة Arcaspose.finance.xbrl/arc."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/arc/arc/
 ---
 ## Arc constructor
 
-ينشئ مثيلاً جديداً من [`Arc`](../../arc) فئة.
+يُنشئ مثيلاً جديدًا من الفئة [`Arc`](../../arc).
 
 ```csharp
 public Arc()
@@ -20,4 +20,4 @@ public Arc()
 * namespace [Aspose.Finance.Xbrl](../../arc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

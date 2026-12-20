@@ -1,6 +1,6 @@
 ---
-title: "Language"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "اللغة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن لغة الحاشية."
 type: docs
 weight: 20
@@ -20,4 +20,4 @@ public string Language { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../footnote)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

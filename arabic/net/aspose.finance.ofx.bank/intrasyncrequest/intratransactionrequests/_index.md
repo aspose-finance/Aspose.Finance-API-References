@@ -1,14 +1,14 @@
 ---
-title: IntraTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest.
+title: "IntraTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/intrasyncrequest/intratransactionrequests/
 ---
 ## IntraSyncRequest.IntraTransactionRequests property
 
-الحصول أو تعيين مجموعة من [`IntraTransactionRequest`](../../intratransactionrequest).
+يحصل أو يضبط مجموعة الـ [`IntraTransactionRequest`](../../intratransactionrequest).
 
 ```csharp
 public List<IntraTransactionRequest> IntraTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<IntraTransactionRequest> IntraTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

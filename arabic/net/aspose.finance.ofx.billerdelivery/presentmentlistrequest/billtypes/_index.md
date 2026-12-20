@@ -1,14 +1,14 @@
 ---
-title: BillTypes
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن أنواع الفواتير.
+title: "BillTypes"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين أنواع الفواتير."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billtypes/
 ---
 ## PresentmentListRequest.BillTypes property
 
-يحصل أو يعيّن أنواع الفواتير.
+الحصول على أو تعيين أنواع الفواتير.
 
 ```csharp
 public List<BillTypeEnum> BillTypes { get; set; }
@@ -21,4 +21,4 @@ public List<BillTypeEnum> BillTypes { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

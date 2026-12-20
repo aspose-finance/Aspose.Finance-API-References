@@ -1,6 +1,6 @@
 ---
 title: "Add"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يضيف العنصر إلى نهاية القائمة."
 type: docs
 weight: 30
@@ -25,4 +25,4 @@ public void Add(Element node)
 * namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

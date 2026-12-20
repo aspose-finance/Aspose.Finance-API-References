@@ -1,14 +1,14 @@
 ---
-title: PayerStateId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the payers state ID number.
+title: "PayerStateId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن رقم هوية الدولة للدافع."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstateid/
 ---
 ## AdditionalStateTaxWithheldAggregate.PayerStateId property
 
-يحصل أو يعيّن رقم هوية الولاية للدافع.
+الحصول أو تعيين رقم هوية الولاية للدافع.
 
 ```csharp
 public string PayerStateId { get; set; }
@@ -20,4 +20,4 @@ public string PayerStateId { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

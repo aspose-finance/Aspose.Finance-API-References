@@ -1,6 +1,6 @@
 ---
 title: "LoanStatementEndRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب بيان إغلاق القرض."
 type: docs
 weight: 3920
@@ -18,14 +18,14 @@ public class LoanStatementEndRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanStatementEndRequest](loanstatementendrequest)() | يقوم بتهيئة نسخة جديدة من الفئة [`LoanStatementEndRequest`](../loanstatementendrequest). |
+| [LoanStatementEndRequest](loanstatementendrequest)() | ينشئ مثيلاً جديداً من الفئة [`LoanStatementEndRequest`](../loanstatementendrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | يحصل أو يضبط تاريخ الانتهاء لمعلومات إغلاق البيان. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
 | [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | يحصل أو يضبط تاريخ البدء لمعلومات إغلاق البيان. |
 
 ### انظر أيضًا
@@ -33,4 +33,4 @@ public class LoanStatementEndRequest
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

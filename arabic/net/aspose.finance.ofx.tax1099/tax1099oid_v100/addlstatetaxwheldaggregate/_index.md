@@ -1,14 +1,14 @@
 ---
-title: AddlStateTaxWheldAggregate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate.
+title: "AddlStateTaxWheldAggregate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate/
 ---
 ## Tax1099OID_V100.AddlStateTaxWheldAggregate property
 
-الحصول أو تعيين `AddlStateTaxWheldAggregate`.
+يحصل أو يعيّن `AddlStateTaxWheldAggregate`.
 
 ```csharp
 public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
@@ -21,4 +21,4 @@ public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

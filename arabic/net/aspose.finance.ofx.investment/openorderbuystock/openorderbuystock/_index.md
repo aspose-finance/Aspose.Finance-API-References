@@ -1,14 +1,14 @@
 ---
-title: OpenOrderBuyStock
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا لـ OpenOrderBuyStockaspose.finance.ofx.investment/openorderbuystock فئة.
+title: "OpenOrderBuyStock"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من OpenOrderBuyStockaspose.finance.ofx.investment/openorderbuystock الفئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/openorderbuystock/openorderbuystock/
 ---
 ## OpenOrderBuyStock constructor
 
-يُنشئ مثيلًا جديدًا للفئة [`OpenOrderBuyStock`](../../openorderbuystock).
+يقوم بإنشاء نسخة جديدة من [`OpenOrderBuyStock`](../../openorderbuystock) الفئة.
 
 ```csharp
 public OpenOrderBuyStock()
@@ -20,4 +20,4 @@ public OpenOrderBuyStock()
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderbuystock)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

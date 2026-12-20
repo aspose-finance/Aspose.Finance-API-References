@@ -1,7 +1,7 @@
 ---
-title: BillDetailTable
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن BillDetailTableaspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable.
+title: "BillDetailTable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن BillDetailTableaspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable/
@@ -21,4 +21,4 @@ public BillDetailTable BillDetailTable { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

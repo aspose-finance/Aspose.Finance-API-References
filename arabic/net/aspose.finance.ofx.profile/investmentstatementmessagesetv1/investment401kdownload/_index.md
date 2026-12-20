@@ -1,7 +1,7 @@
 ---
-title: Investment401KDownload
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان خادم FI يقوم بتنزيل معلومات حساب 401k.
+title: "Investment401KDownload"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان خادم FI يقوم بتنزيل معلومات حساب 401k."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investment401kdownload/
@@ -20,4 +20,4 @@ public bool Investment401KDownload { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

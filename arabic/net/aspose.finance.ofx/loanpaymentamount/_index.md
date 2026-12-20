@@ -1,6 +1,6 @@
 ---
 title: "LoanPaymentAmount"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مبلغ سداد القرض."
 type: docs
 weight: 4090
@@ -18,21 +18,21 @@ public class LoanPaymentAmount
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanPaymentAmount](loanpaymentamount)() | ينشئ مثلاً جديداً من الفئة [`LoanPaymentAmount`](../loanpaymentamount). |
+| [LoanPaymentAmount](loanpaymentamount)() | ينشئ مثيلاً جديداً من الفئة [`LoanPaymentAmount`](../loanpaymentamount) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount) { get; set; } | الحصول أو تعيين [`EscrowAmount`](./escrowamount) للرهون العقارية. |
-| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount) { get; set; } | الحصول أو تعيين الرسوم المتأخرة. |
-| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype) { get; set; } | الحصول أو تعيين نوع الدفع. |
-| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount) { get; set; } | الحصول أو تعيين مبلغ دفعة القرض التالية. |
-| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate) { get; set; } | الحصول أو تعيين تاريخ استحقاق الدفعة التالية |
+| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount) { get; set; } | يحصل أو يضبط الـ [`EscrowAmount`](./escrowamount) للرهون العقارية. |
+| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount) { get; set; } | يحصل أو يضبط الرسوم المتأخرة. |
+| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype) { get; set; } | يحصل أو يضبط نوع الدفع. |
+| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount) { get; set; } | يحصل أو يضبط مبلغ دفعة القرض التالية. |
+| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate) { get; set; } | يحصل أو يضبط تاريخ استحقاق الدفعة التالية |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

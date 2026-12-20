@@ -1,14 +1,14 @@
 ---
-title: SignonRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثلاً جديداً من الفئة SignonRequestMessageSetV1aspose.finance.ofx/signonrequestmessagesetv1.
+title: "SignonRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من SignonRequestMessageSetV1aspose.finance.ofx/signonrequestmessagesetv1 class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/signonrequestmessagesetv1/signonrequestmessagesetv1/
 ---
 ## SignonRequestMessageSetV1 constructor
 
-يُنشئ مثلاً جديداً من الفئة [`SignonRequestMessageSetV1`](../../signonrequestmessagesetv1).
+ينشئ مثيلاً جديداً من [`SignonRequestMessageSetV1`](../../signonrequestmessagesetv1) class.
 
 ```csharp
 public SignonRequestMessageSetV1()
@@ -20,4 +20,4 @@ public SignonRequestMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: DiscountRate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معدل الخصم.
+title: "DiscountRate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط معدل الخصم."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/discount/discountrate/
 ---
 ## Discount.DiscountRate property
 
-يحصل أو يعيّن معدل الخصم.
+يحصل أو يضبط معدل الخصم.
 
 ```csharp
 public string DiscountRate { get; set; }
@@ -20,4 +20,4 @@ public string DiscountRate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../discount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

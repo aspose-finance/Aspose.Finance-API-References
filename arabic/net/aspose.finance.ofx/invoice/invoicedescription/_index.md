@@ -1,7 +1,7 @@
 ---
-title: InvoiceDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن وصف الفاتورة.
+title: "InvoiceDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن وصف الفاتورة."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/invoice/invoicedescription/
@@ -20,4 +20,4 @@ public string InvoiceDescription { get; set; }
 * namespace [Aspose.Finance.Ofx](../../invoice)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SecurityListTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثالا جديدًا من فئة SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest.
+title: "SecurityListTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا للفئة SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylisttransactionrequest/
 ---
 ## SecurityListTransactionRequest constructor
 
-يُنشئ مثالا جديدًا من الفئة [`SecurityListTransactionRequest`](../../securitylisttransactionrequest).
+يُنشئ مثيلًا جديدًا للفئة [`SecurityListTransactionRequest`](../../securitylisttransactionrequest).
 
 ```csharp
 public SecurityListTransactionRequest()
@@ -20,4 +20,4 @@ public SecurityListTransactionRequest()
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

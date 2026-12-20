@@ -1,14 +1,14 @@
 ---
 title: "FactValidationError"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "هذه الفئة مخصصة لأخطاء التحقق من الحقيقة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "هذه الفئة مخصصة لأخطاء التحقق المتعلقة بالحقائق."
 type: docs
 weight: 8150
 url: /ar/net/aspose.finance.xbrl.validator/factvalidationerror/
 ---
 ## FactValidationError class
 
-هذه الفئة مخصصة لأخطاء التحقق من الحقيقة.
+هذه الفئة مخصصة لأخطاء التحقق المتعلقة بالحقائق.
 
 ```csharp
 public class FactValidationError : ValidationError
@@ -28,4 +28,4 @@ public class FactValidationError : ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

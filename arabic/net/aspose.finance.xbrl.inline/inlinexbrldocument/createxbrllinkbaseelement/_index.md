@@ -1,14 +1,14 @@
 ---
-title: CreateXbrlLinkbaseElement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ عنصر قاعدة ربط xbrl.
+title: "CreateXbrlLinkbaseElement"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ عنصر قاعدة روابط XBRL."
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement/
 ---
 ## InlineXbrlDocument.CreateXbrlLinkbaseElement method
 
-ينشئ عنصر قاعدة ربط xbrl.
+ينشئ عنصر قاعدة روابط XBRL.
 
 ```csharp
 public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix = null)
@@ -17,7 +17,7 @@ public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | name | String | الاسم المحلي لقاعدة ارتباط XBRL. |
-| prefix | String | بادئة عنصر قاعدة ارتباط XBRL. |
+| بادئة | String | بادئة عنصر قاعدة ارتباط XBRL. |
 
 ### قيمة الإرجاع
 
@@ -30,4 +30,4 @@ public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix 
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

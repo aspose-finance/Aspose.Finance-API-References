@@ -1,7 +1,7 @@
 ---
-title: BankAccountTo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الوجهة BankAccountaspose.finance.ofx/bankaccount للدول التي تدفع باستخدام التحويلات.
+title: "BankAccountTo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الوجهة BankAccountaspose.finance.ofx/bankaccount للدول التي تدفع باستخدام التحويلات."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/payeemodrequest/bankaccountto/
@@ -21,4 +21,4 @@ public BankAccount BankAccountTo { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../payeemodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

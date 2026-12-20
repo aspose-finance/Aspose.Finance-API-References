@@ -1,7 +1,7 @@
 ---
-title: AddCalculationLinkbaseRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: أضف CalculationLinkbaseRefaspose.finance.xbrl/calculationlinkbaseref إلى المجموعة.
+title: "AddCalculationLinkbaseRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "أضف CalculationLinkbaseRefaspose.finance.xbrl/calculationlinkbaseref إلى المجموعة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.xbrl/linkbaserefcollection/addcalculationlinkbaseref/
@@ -16,7 +16,7 @@ public void AddCalculationLinkbaseRef(string href)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| href | String | عنوان href لقاعدة الروابط الحسابية. |
+| المسار | String | عنوان href لقاعدة الروابط الحسابية. |
 
 ### انظر أيضًا
 
@@ -24,4 +24,4 @@ public void AddCalculationLinkbaseRef(string href)
 * namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

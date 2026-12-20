@@ -1,7 +1,7 @@
 ---
-title: طلبات معاملة بريد الاستثمار
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة من InvestmentMailTransactionRequestaspose.finance.ofx.investment/investmentmailtransactionrequest.
+title: "InvestmentMailTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة InvestmentMailTransactionRequestaspose.finance.ofx.investment/investmentmailtransactionrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailtransactionrequests/
@@ -21,4 +21,4 @@ public List<InvestmentMailTransactionRequest> InvestmentMailTransactionRequests 
 * namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

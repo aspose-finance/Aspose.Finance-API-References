@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo فئة.
+title: "GeneralSecurityInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا للفئة GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/generalsecurityinfo/
 ---
 ## GeneralSecurityInfo constructor
 
-إنشاء نسخة جديدة من [`GeneralSecurityInfo`](../../generalsecurityinfo) فئة.
+يُنشئ مثيلًا جديدًا للفئة [`GeneralSecurityInfo`](../../generalsecurityinfo).
 
 ```csharp
 public GeneralSecurityInfo()
@@ -20,4 +20,4 @@ public GeneralSecurityInfo()
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

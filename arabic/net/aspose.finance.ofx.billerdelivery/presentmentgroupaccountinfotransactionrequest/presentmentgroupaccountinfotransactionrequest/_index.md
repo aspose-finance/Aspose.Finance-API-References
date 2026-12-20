@@ -1,14 +1,14 @@
 ---
-title: PresentmentGroupAccountInfoTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُهيئ نسخة جديدة من الفئة PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا لفئة PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/presentmentgroupaccountinfotransactionrequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest constructor
 
-يُهيئ نسخة جديدة من الفئة [`PresentmentGroupAccountInfoTransactionRequest`](../../presentmentgroupaccountinfotransactionrequest).
+يُنشئ مثيلًا جديدًا لفئة [`PresentmentGroupAccountInfoTransactionRequest`](../../presentmentgroupaccountinfotransactionrequest).
 
 ```csharp
 public PresentmentGroupAccountInfoTransactionRequest()
@@ -20,4 +20,4 @@ public PresentmentGroupAccountInfoTransactionRequest()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

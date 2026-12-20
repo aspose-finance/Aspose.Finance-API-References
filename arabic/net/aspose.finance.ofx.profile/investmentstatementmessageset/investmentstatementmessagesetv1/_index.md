@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1.
+title: "InvestmentStatementMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1/
@@ -21,4 +21,4 @@ public InvestmentStatementMessageSetV1 InvestmentStatementMessageSetV1 { get; se
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

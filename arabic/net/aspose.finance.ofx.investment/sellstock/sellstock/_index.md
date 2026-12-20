@@ -1,14 +1,14 @@
 ---
-title: SellStock
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة SellStockaspose.finance.ofx.investment/sellstock.
+title: "SellStock"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من SellStockaspose.finance.ofx.investment/sellstock الفئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/sellstock/sellstock/
 ---
 ## SellStock constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`SellStock`](../../sellstock).
+يقوم بإنشاء نسخة جديدة من [`SellStock`](../../sellstock) الفئة.
 
 ```csharp
 public SellStock()
@@ -20,4 +20,4 @@ public SellStock()
 * namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

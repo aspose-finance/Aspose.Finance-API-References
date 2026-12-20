@@ -1,14 +1,14 @@
 ---
-title: "المقايضة"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط المقايضة."
+title: "Bartering"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين المقايضة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099b_v100/bartering/
 ---
 ## Tax1099B_V100.Bartering property
 
-يحصل أو يضبط المقايضة.
+الحصول أو تعيين المقايضة.
 
 ```csharp
 public string Bartering { get; set; }
@@ -20,4 +20,4 @@ public string Bartering { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

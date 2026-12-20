@@ -1,14 +1,14 @@
 ---
-title: StopCheckTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse فئة.
+title: "StopCheckTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopchecktransactionresponse/
 ---
 ## StopCheckTransactionResponse constructor
 
-ينشئ مثيلاً جديدًا من [`StopCheckTransactionResponse`](../../stopchecktransactionresponse) فئة.
+إنشاء نسخة جديدة من الفئة [`StopCheckTransactionResponse`](../../stopchecktransactionresponse).
 
 ```csharp
 public StopCheckTransactionResponse()
@@ -20,4 +20,4 @@ public StopCheckTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

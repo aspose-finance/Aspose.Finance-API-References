@@ -1,14 +1,14 @@
 ---
-title: BilledExpense
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the amount billed for tuition and expenses.
+title: "مصروف مفوتر"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن المبلغ المفوتر للرسوم الدراسية والنفقات."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense/
 ---
 ## Tax1098T_V100.BilledExpense property
 
-Gets or sets the amount billed for tuition and expenses.
+يحصل أو يعيّن المبلغ المفوتر للرسوم الدراسية والنفقات.
 
 ```csharp
 public string BilledExpense { get; set; }
@@ -20,4 +20,4 @@ public string BilledExpense { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

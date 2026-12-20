@@ -1,6 +1,6 @@
 ---
-title: "تمكين"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+title: "Enable"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على ما إذا كانت الخدمة مفعلة."
 type: docs
 weight: 10
@@ -20,4 +20,4 @@ public static bool Enable { get; }
 * namespace [Aspose.Finance.Xbrl](../../localcacheservice)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

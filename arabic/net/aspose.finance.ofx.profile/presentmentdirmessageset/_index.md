@@ -1,14 +1,14 @@
 ---
 title: "PresentmentDirMessageSet"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "مجموعة رسائل دليل الفاتورة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "مجموعة رسائل دليل الفواتير."
 type: docs
 weight: 4640
 url: /ar/net/aspose.finance.ofx.profile/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet class
 
-مجموعة رسائل دليل الفاتورة.
+مجموعة رسائل دليل الفواتير.
 
 ```csharp
 public class PresentmentDirMessageSet : AbstractMessageSet
@@ -18,13 +18,13 @@ public class PresentmentDirMessageSet : AbstractMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDirMessageSet](presentmentdirmessageset)() | يقوم بتهيئة نسخة جديدة من الفئة [`PresentmentDirMessageSet`](../presentmentdirmessageset). |
+| [PresentmentDirMessageSet](presentmentdirmessageset)() | ينشئ مثيلاً جديدًا من الفئة [`PresentmentDirMessageSet`](../presentmentdirmessageset). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1). |
+| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s) { get; set; } | الحصول أو تعيين مجموعة [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class PresentmentDirMessageSet : AbstractMessageSet
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

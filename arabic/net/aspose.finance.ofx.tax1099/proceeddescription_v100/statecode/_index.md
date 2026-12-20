@@ -1,14 +1,14 @@
 ---
-title: StateCode
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الاختصار البريدي لضريبة الدخل المحتجزة للولاية.
+title: "StateCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الاختصار البريدي لضريبة الدخل المحتجزة من الولاية."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/statecode/
 ---
 ## ProceedDescription_V100.StateCode property
 
-يحصل أو يضبط الاختصار البريدي لضريبة الدخل المحتجزة للولاية.
+يحصل أو يعيّن الاختصار البريدي لضريبة الدخل المحتجزة من الولاية.
 
 ```csharp
 public string StateCode { get; set; }
@@ -20,4 +20,4 @@ public string StateCode { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

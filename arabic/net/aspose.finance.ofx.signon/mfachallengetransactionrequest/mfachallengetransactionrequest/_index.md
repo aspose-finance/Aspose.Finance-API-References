@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة MFAChallengeTransactionRequestaspose.finance.ofx.signon/mfachallengetransactionrequest class.
+title: "MFAChallengeTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة MFAChallengeTransactionRequestaspose.finance.ofx.signon/mfachallengetransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengetransactionrequest/
 ---
 ## MFAChallengeTransactionRequest constructor
 
-إنشاء نسخة جديدة من الفئة [`MFAChallengeTransactionRequest`](../../mfachallengetransactionrequest) class.
+ينشئ مثيلاً جديداً من الفئة [`MFAChallengeTransactionRequest`](../../mfachallengetransactionrequest).
 
 ```csharp
 public MFAChallengeTransactionRequest()
@@ -20,4 +20,4 @@ public MFAChallengeTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

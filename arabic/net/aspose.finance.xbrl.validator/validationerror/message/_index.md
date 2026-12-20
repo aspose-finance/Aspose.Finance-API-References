@@ -1,6 +1,6 @@
 ---
 title: "Message"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل على رسالة الخطأ."
 type: docs
 weight: 20
@@ -20,4 +20,4 @@ public string Message { get; }
 * namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

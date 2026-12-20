@@ -1,7 +1,7 @@
 ---
-title: BrokerContactInformation
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين اسم شخص الاتصال لدى الوسيط بالإضافة إلى أي معلومات اتصال متاحة مثل رقم الهاتف.
+title: "BrokerContactInformation"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين اسم شخص الاتصال في الوسيط بالإضافة إلى أي معلومات اتصال متاحة مثل رقم الهاتف."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/investment401k/brokercontactinformation/
@@ -20,4 +20,4 @@ public string BrokerContactInformation { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: "الروابط"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل على مجموعة PresentationLinkaspose.finance.xbrl/presentationlink."
+title: "روابط"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة من PresentationLinkaspose.finance.xbrl/presentationlink."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 ---
 ## PresentationLinkbaseRef.Links property
 
-يحصل على مجموعة [`PresentationLink`](../../presentationlink).
+يحصل على مجموعة من [`PresentationLink`](../../presentationlink).
 
 ```csharp
 public List<PresentationLink> Links { get; }
@@ -21,4 +21,4 @@ public List<PresentationLink> Links { get; }
 * namespace [Aspose.Finance.Xbrl](../../presentationlinkbaseref)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

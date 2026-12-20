@@ -1,7 +1,7 @@
 ---
-title: EndDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط تاريخ الانتهاء لمعلومات إغلاق البيان.
+title: "EndDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ الانتهاء لمعلومات إغلاق البيان."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/statementendrequest/enddate/
@@ -20,4 +20,4 @@ public string EndDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

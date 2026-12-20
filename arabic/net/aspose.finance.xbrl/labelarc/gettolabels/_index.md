@@ -1,7 +1,7 @@
 ---
-title: GetToLabels
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة إلى Labelaspose.finance.xbrl/label في LabelArcaspose.finance.xbrl/labelarc.
+title: "GetToLabels"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة إلى Labelaspose.finance.xbrl/label في LabelArcaspose.finance.xbrl/labelarc."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/labelarc/gettolabels/
@@ -16,7 +16,7 @@ public List<Label> GetToLabels()
 
 ### قيمة الإرجاع
 
-المجموعة إلى [`Label`](../../label).
+مجموعة إلى [`Label`](../../label).
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public List<Label> GetToLabels()
 * namespace [Aspose.Finance.Xbrl](../../labelarc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

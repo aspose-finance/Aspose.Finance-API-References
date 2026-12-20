@@ -1,7 +1,7 @@
 ---
-title: LoanStatementEndRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest.
+title: "LoanStatementEndRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest/
@@ -21,4 +21,4 @@ public LoanStatementEndRequest LoanStatementEndRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

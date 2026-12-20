@@ -1,14 +1,14 @@
 ---
 title: "WireSyncRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب مزامنة معاملة التحويل البنكي."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب مزامنة معاملة التحويل."
 type: docs
 weight: 6430
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/
 ---
 ## WireSyncRequest class
 
-فئة طلب مزامنة معاملة التحويل البنكي.
+فئة طلب مزامنة معاملة التحويل.
 
 ```csharp
 public class WireSyncRequest : AbstractSyncRequest
@@ -18,19 +18,19 @@ public class WireSyncRequest : AbstractSyncRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireSyncRequest](wiresyncrequest)() | ينشئ مثيلاً جديداً من [`WireSyncRequest`](../wiresyncrequest) class. |
+| [WireSyncRequest](wiresyncrequest)() | يُنشئ نسخةً جديدةً من الفئة [`WireSyncRequest`](../wiresyncrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | الحصول أو تعيين ما إذا كان هناك طلب لتحديث الحالة الحالية. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | إذا كان الجواب نعم، لا تقم بمعالجة الطلبات إذا كان رمز العميل غير صالح. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | الحصول أو تعيين الرمز. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | الحصول أو تعيين ما إذا كان الطلب يقتصر على الرمز الحالي فقط دون السجل. |
-| [WireTransactionRequests](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests) { get; set; } | يحصل أو يعيّن مجموعة الـ [`WireTransactionRequest`](../wiretransactionrequest). |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | يحصل أو يضبط ما إذا كان هناك طلب لتحديث الحالة الحالية. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | إذا كان نعم، لا تقم بمعالجة الطلبات إذا كان رمز العميل غير صالح. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | يحصل أو يضبط الرمز. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | يحصل أو يضبط ما إذا كان الطلب للرمز الحالي فقط دون السجل. |
+| [WireTransactionRequests](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests) { get; set; } | يحصل أو يعيّن مجموعة الـ[`WireTransactionRequest`](../wiretransactionrequest). |
 
 ### انظر أيضًا
 
@@ -38,4 +38,4 @@ public class WireSyncRequest : AbstractSyncRequest
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

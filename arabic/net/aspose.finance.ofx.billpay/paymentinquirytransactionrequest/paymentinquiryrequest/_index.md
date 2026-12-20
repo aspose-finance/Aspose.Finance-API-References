@@ -1,7 +1,7 @@
 ---
-title: PaymentInquiryRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن PaymentInquiryRequestaspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest.
+title: "PaymentInquiryRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن PaymentInquiryRequestaspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billpay/paymentinquirytransactionrequest/paymentinquiryrequest/
@@ -21,4 +21,4 @@ public PaymentInquiryRequest PaymentInquiryRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

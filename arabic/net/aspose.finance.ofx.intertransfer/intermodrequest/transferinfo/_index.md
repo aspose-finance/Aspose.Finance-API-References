@@ -1,14 +1,14 @@
 ---
-title: TransferInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين TransferInfoaspose.finance.ofx.intertransfer/intermodrequest/transferinfo.
+title: "TransferInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط TransferInfoaspose.finance.ofx.intertransfer/intermodrequest/transferinfo."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.intertransfer/intermodrequest/transferinfo/
 ---
 ## InterModRequest.TransferInfo property
 
-يحصل أو يضبط `TransferInfo`.
+يحصل أو يعيّن الـ `TransferInfo`.
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
@@ -21,4 +21,4 @@ public TransferInfo TransferInfo { get; set; }
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

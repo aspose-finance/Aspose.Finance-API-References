@@ -1,6 +1,6 @@
 ---
 title: "CouponFrequencyEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد تردد القسيمة."
 type: docs
 weight: 5040
@@ -18,10 +18,10 @@ public enum CouponFrequencyEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| MONTHLY | `0` | شهريًا |
+| MONTHLY | `0` | شهري |
 | QUARTERLY | `1` | كل ثلاثة أشهر |
-| SEMIANNUAL | `2` | نصف سنوي |
-| ANNUAL | `3` | سنوي |
+| SEMIANNUAL | `2` | Semiannual |
+| ANNUAL | `3` | Annual |
 | OTHER | `4` | أخرى |
 
 ### انظر أيضًا
@@ -29,4 +29,4 @@ public enum CouponFrequencyEnum
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

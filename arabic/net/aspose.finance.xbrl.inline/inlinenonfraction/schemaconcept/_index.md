@@ -1,7 +1,7 @@
 ---
-title: SchemaConcept
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مفهوم الـ InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction.
+title: "SchemaConcept"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مفهوم الـ InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept/
@@ -21,4 +21,4 @@ public Concept SchemaConcept { get; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

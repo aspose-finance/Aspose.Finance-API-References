@@ -1,6 +1,6 @@
 ---
 title: "State"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يضبط ولاية عنوان المقرض."
 type: docs
 weight: 80
@@ -20,4 +20,4 @@ public string State { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

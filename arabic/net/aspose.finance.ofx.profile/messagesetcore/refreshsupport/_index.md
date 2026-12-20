@@ -1,14 +1,14 @@
 ---
-title: RefreshSupport
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كان الخادم يدعم التحديث داخل عمليات المزامنة.
+title: "RefreshSupport"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كان الخادم يدعم التحديث داخل المزامنات."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.profile/messagesetcore/refreshsupport/
 ---
 ## MessageSetCore.RefreshSupport property
 
-يحصل أو يعيّن ما إذا كان الخادم يدعم التحديث داخل عمليات المزامنة.
+يحصل أو يضبط ما إذا كان الخادم يدعم التحديث داخل المزامنات.
 
 ```csharp
 public bool RefreshSupport { get; set; }
@@ -20,4 +20,4 @@ public bool RefreshSupport { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

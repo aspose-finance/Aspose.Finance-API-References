@@ -1,7 +1,7 @@
 ---
-title: "كائن"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل على كائن Contextaspose.finance.xbrl/context الذي يحتوي على خطأ في التحقق."
+title: "Object"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على كائن Contextaspose.finance.xbrl/context الذي يحتوي على خطأ في التحقق."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.validator/contextvalidationerror/object/
@@ -21,4 +21,4 @@ public Context Object { get; }
 * namespace [Aspose.Finance.Xbrl.Validator](../../contextvalidationerror)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

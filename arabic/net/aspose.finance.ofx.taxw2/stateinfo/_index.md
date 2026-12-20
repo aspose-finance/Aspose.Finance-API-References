@@ -1,6 +1,6 @@
 ---
 title: "StateInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معلومات الولاية."
 type: docs
 weight: 6200
@@ -18,20 +18,20 @@ public class StateInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [StateInfo](stateinfo)() | ينشئ مثيلاً جديداً من الفئة [`StateInfo`](../stateinfo) class. |
+| [StateInfo](stateinfo)() | ينشئ مثيلاً جديدًا من الفئة [`StateInfo`](../stateinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | يحصل أو يعيّن معرف الولاية لصاحب العمل. |
-| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | يحصل أو يعيّن رمز الولاية. |
-| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | يحصل أو يعيّن ضريبة الدخل المستقطعة للولاية. |
-| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | يحصل أو يعيّن الأجور والبدلات وغيرها للولاية. |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | يحصل أو يضبط معرف ولاية صاحب العمل. |
+| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | يحصل أو يضبط رمز الولاية. |
+| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | يحصل أو يضبط ضريبة الدخل المقتطعة للولاية. |
+| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | يحصل أو يضبط أجور الولاية، الإكراميات، إلخ. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

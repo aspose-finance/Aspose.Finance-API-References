@@ -1,14 +1,14 @@
 ---
-title: OtherLoanInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين التفاصيل الإضافية المقدمة من المقرض.
+title: "OtherLoanInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط التفاصيل الإضافية التي يقدمها المقرض."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098_v100/otherloaninfo/
 ---
 ## Tax1098_V100.OtherLoanInfo property
 
-الحصول أو تعيين التفاصيل الإضافية المقدمة من المقرض.
+يحصل أو يضبط التفاصيل الإضافية التي يقدمها المقرض.
 
 ```csharp
 public string OtherLoanInfo { get; set; }
@@ -20,4 +20,4 @@ public string OtherLoanInfo { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

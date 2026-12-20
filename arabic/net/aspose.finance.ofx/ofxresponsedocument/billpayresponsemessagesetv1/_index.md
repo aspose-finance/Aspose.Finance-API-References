@@ -1,14 +1,14 @@
 ---
-title: BillPayResponseMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين BillPayResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/billpayresponsemessagesetv1.
+title: "BillPayResponseMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الـ BillPayResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/billpayresponsemessagesetv1."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/ofxresponsedocument/billpayresponsemessagesetv1/
 ---
 ## OfxResponseDocument.BillPayResponseMessageSetV1 property
 
-الحصول أو تعيين `BillPayResponseMessageSetV1`.
+الحصول أو تعيين الـ `BillPayResponseMessageSetV1`.
 
 ```csharp
 public BillPayResponseMessageSetV1 BillPayResponseMessageSetV1 { get; set; }
@@ -21,4 +21,4 @@ public BillPayResponseMessageSetV1 BillPayResponseMessageSetV1 { get; set; }
 * namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: RefreshInlineXbrlObjects
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: If add update remove Inline Xbrl elements in the DOM tree this method should be called to refresh inline xbrl objects.
+title: "RefreshInlineXbrlObjects"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إذا تم إضافة أو تحديث أو إزالة عناصر Inline Xbrl في شجرة DOM يجب استدعاء هذه الطريقة لتحديث كائنات inline xbrl."
 type: docs
 weight: 260
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/refreshinlinexbrlobjects/
@@ -20,4 +20,4 @@ public void RefreshInlineXbrlObjects()
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

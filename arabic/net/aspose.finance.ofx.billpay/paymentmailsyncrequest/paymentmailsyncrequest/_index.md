@@ -1,14 +1,14 @@
 ---
-title: PaymentMailSyncRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من PaymentMailSyncRequestaspose.finance.ofx.billpay/paymentmailsyncrequest الفئة.
+title: "PaymentMailSyncRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة PaymentMailSyncRequestaspose.finance.ofx.billpay/paymentmailsyncrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/paymentmailsyncrequest/
 ---
 ## PaymentMailSyncRequest constructor
 
-يقوم بإنشاء نسخة جديدة من [`PaymentMailSyncRequest`](../../paymentmailsyncrequest) الفئة.
+تهيئة نسخة جديدة من الفئة [`PaymentMailSyncRequest`](../../paymentmailsyncrequest).
 
 ```csharp
 public PaymentMailSyncRequest()
@@ -20,4 +20,4 @@ public PaymentMailSyncRequest()
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

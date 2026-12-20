@@ -1,14 +1,14 @@
 ---
 title: "الإجمالي"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بجميع المساهمات."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بجميع المساهمات."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.investment/investment401kbalance/total/
 ---
 ## Investment401kBalance.Total property
 
-يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بجميع المساهمات.
+يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بجميع المساهمات.
 
 ```csharp
 public string Total { get; set; }
@@ -20,4 +20,4 @@ public string Total { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: DeleteData
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يزيل نطاقًا من المحتوى من العقدة.
+title: "DeleteData"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يزيل نطاقًا من المحتوى من العقدة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.xbrl.dom/characterdata/deletedata/
@@ -16,7 +16,7 @@ public virtual void DeleteData(int offset, int count)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| offset | Int32 | الإزاحة. |
+| الإزاحة | Int32 | الإزاحة. |
 | عدد | Int32 | العدد. |
 
 ### انظر أيضًا
@@ -25,4 +25,4 @@ public virtual void DeleteData(int offset, int count)
 * namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

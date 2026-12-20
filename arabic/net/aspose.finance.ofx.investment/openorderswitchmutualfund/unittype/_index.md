@@ -1,7 +1,7 @@
 ---
-title: UnitType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما تمثله الوحدات.
+title: "UnitType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما تمثله الوحدات."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/openorderswitchmutualfund/unittype/
@@ -21,4 +21,4 @@ public UnitTypeEnum UnitType { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: DefaultDaysToPay
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين العدد الافتراضي للأيام للدفع.
+title: "DefaultDaysToPay"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن العدد الافتراضي للأيام للدفع."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx.profile/transferprofile/defaultdaystopay/
 ---
 ## TransferProfile.DefaultDaysToPay property
 
-الحصول أو تعيين العدد الافتراضي للأيام للدفع.
+يحصل أو يعيّن العدد الافتراضي للأيام للدفع.
 
 ```csharp
 public string DefaultDaysToPay { get; set; }
@@ -20,4 +20,4 @@ public string DefaultDaysToPay { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

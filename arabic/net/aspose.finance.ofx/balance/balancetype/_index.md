@@ -1,14 +1,14 @@
 ---
-title: BalanceType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الرصيد.
+title: "BalanceType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط نوع الرصيد."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/balance/balancetype/
 ---
 ## Balance.BalanceType property
 
-يحصل أو يعيّن نوع الرصيد.
+يحصل أو يضبط نوع الرصيد.
 
 ```csharp
 public BalanceEnum BalanceType { get; set; }
@@ -21,4 +21,4 @@ public BalanceEnum BalanceType { get; set; }
 * namespace [Aspose.Finance.Ofx](../../balance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

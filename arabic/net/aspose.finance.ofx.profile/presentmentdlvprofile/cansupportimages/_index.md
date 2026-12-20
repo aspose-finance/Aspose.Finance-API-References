@@ -1,14 +1,14 @@
 ---
-title: CanSupportImages
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ما إذا كان يدعم تسليم الصور كـ multipart MIME.
+title: "CanSupportImages"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم تسليم الصور كـ MIME متعدد الأجزاء."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/
 ---
 ## PresentmentDlvProfile.CanSupportImages property
 
-الحصول أو تعيين ما إذا كان يدعم تسليم الصور كـ multipart MIME.
+يحصل أو يعيّن ما إذا كان يدعم تسليم الصور كـ MIME متعدد الأجزاء.
 
 ```csharp
 public bool CanSupportImages { get; set; }
@@ -20,4 +20,4 @@ public bool CanSupportImages { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

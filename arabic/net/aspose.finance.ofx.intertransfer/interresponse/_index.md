@@ -1,6 +1,6 @@
 ---
 title: "InterResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة التحويل بين البنوك."
 type: docs
 weight: 2450
@@ -18,7 +18,7 @@ public class InterResponse : AbstractInterResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterResponse](interresponse)() | يُنشئ نسخة جديدة من الفئة [`InterResponse`](../interresponse). |
+| [InterResponse](interresponse)() | يُنشئ مثيلاً جديداً من الفئة [`InterResponse`](../interresponse). |
 
 ## الخصائص
 
@@ -26,8 +26,8 @@ public class InterResponse : AbstractInterResponse
 | --- | --- |
 | [Currency](../../aspose.finance.ofx.intertransfer/interresponse/currency) { get; set; } | يحصل أو يضبط العملة المستخدمة في التحويل. |
 | [PostedDate](../../aspose.finance.ofx.intertransfer/interresponse/posteddate) { get; set; } | يحصل أو يضبط التاريخ الفعلي للتحويل. |
-| [ReferenceNumber](../../aspose.finance.ofx.intertransfer/interresponse/referencenumber) { get; set; } | يحصل أو يعيّن رقم المرجع. يمكن للخادم إنشاء مرجع أو التحقق من التحويل |
-| [ReferenceServerId](../../aspose.finance.ofx.intertransfer/interresponse/referenceserverid) { get; set; } | يحصل أو يعيّن معرف الخادم المرجعي. إذا كان الخادم يولد الاستجابة بواسطة نموذج نقل متكرر، فإن هذا المعرف يشير إليه. |
+| [ReferenceNumber](../../aspose.finance.ofx.intertransfer/interresponse/referencenumber) { get; set; } | يحصل أو يعيّن رقم المرجع. يمكن للخادم إنشاء مرجع أو التحقق من التحويل. |
+| [ReferenceServerId](../../aspose.finance.ofx.intertransfer/interresponse/referenceserverid) { get; set; } | يحصل أو يعيّن معرف الخادم المرجعي. إذا أنشأ الخادم الاستجابة بنموذج تحويل متكرر، فإن هذا المعرف يشير إليه. |
 | [ServerId](../../aspose.finance.ofx.intertransfer/interresponse/serverid) { get; set; } | يحصل أو يضبط معرف الخادم لهذا التحويل. |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/interresponse/transferinfo) { get; set; } | يحصل أو يعيّن الـ[`TransferInfo`](./transferinfo). |
 | [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus) { get; set; } | يحصل أو يعيّن الـ[`TransferProcessingStatus`](./transferprocessingstatus). |
@@ -39,4 +39,4 @@ public class InterResponse : AbstractInterResponse
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

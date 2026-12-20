@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Initializes a new instance of ProceedDescription_V100aspose.finance.ofx.tax1099/proceeddescription_v100 class.
+title: "ProceedDescription_V100"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة ProceedDescription_V100aspose.finance.ofx.tax1099/proceeddescription_v100."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/proceeddescription_v100/
 ---
 ## ProceedDescription_V100 constructor
 
-Initializes a new instance of [`ProceedDescription_V100`](../../proceeddescription_v100) class.
+يُنشئ مثيلاً جديدًا من الفئة [`ProceedDescription_V100`](../../proceeddescription_v100).
 
 ```csharp
 public ProceedDescription_V100()
@@ -20,4 +20,4 @@ public ProceedDescription_V100()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

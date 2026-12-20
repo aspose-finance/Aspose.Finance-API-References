@@ -1,14 +1,14 @@
 ---
-title: BillerInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة BillerInfoaspose.finance.ofx.billerdirectory/billerinfo class.
+title: "BillerInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من الفئة BillerInfoaspose.finance.ofx.billerdirectory/billerinfo."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdirectory/billerinfo/billerinfo/
 ---
 ## BillerInfo constructor
 
-ينشئ مثيلاً جديداً من الفئة [`BillerInfo`](../../billerinfo) class.
+ينشئ مثيلًا جديدًا من الفئة [`BillerInfo`](../../billerinfo).
 
 ```csharp
 public BillerInfo()
@@ -20,4 +20,4 @@ public BillerInfo()
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

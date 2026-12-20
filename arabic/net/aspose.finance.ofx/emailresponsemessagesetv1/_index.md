@@ -1,6 +1,6 @@
 ---
 title: "EmailResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة البريد الإلكتروني الإصدار 1."
 type: docs
 weight: 2230
@@ -18,15 +18,15 @@ public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [EmailResponseMessageSetV1](emailresponsemessagesetv1)() | ينشئ مثلاً جديداً من الفئة [`EmailResponseMessageSetV1`](../emailresponsemessagesetv1). |
+| [EmailResponseMessageSetV1](emailresponsemessagesetv1)() | يُنشئ مثلاً جديداً من الفئة [`EmailResponseMessageSetV1`](../emailresponsemessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses) { get; set; } | يحصل أو يضبط مجموعة [`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse). |
-| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses) { get; set; } | يحصل أو يضبط مجموعة [`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse). |
-| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses) { get; set; } | يحصل أو يضبط مجموعة [`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse). |
+| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses) { get; set; } | يحصل أو يضبط مجموعة الـ [`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse). |
+| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses) { get; set; } | يحصل أو يضبط مجموعة الـ [`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse). |
+| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses) { get; set; } | يحصل أو يضبط مجموعة الـ [`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse). |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

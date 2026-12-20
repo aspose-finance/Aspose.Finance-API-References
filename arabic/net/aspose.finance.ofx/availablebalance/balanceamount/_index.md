@@ -1,14 +1,14 @@
 ---
-title: BalanceAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مقدار الرصيد المتاح.
+title: "BalanceAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مقدار الرصيد المتاح."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/availablebalance/balanceamount/
 ---
 ## AvailableBalance.BalanceAmount property
 
-يحصل أو يعيّن مقدار الرصيد المتاح.
+الحصول أو تعيين مقدار الرصيد المتاح.
 
 ```csharp
 public string BalanceAmount { get; set; }
@@ -20,4 +20,4 @@ public string BalanceAmount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../availablebalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

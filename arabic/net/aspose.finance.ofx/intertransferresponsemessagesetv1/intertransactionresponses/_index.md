@@ -1,7 +1,7 @@
 ---
-title: InterTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse.
+title: "InterTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/intertransferresponsemessagesetv1/intertransactionresponses/
@@ -21,4 +21,4 @@ public List<InterTransactionResponse> InterTransactionResponses { get; set; }
 * namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

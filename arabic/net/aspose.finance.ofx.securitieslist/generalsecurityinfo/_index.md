@@ -1,6 +1,6 @@
 ---
 title: "GeneralSecurityInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تحتوي الفئة على حقول مشتركة لجميع أنواع الأوراق المالية."
 type: docs
 weight: 5090
@@ -18,17 +18,17 @@ public class GeneralSecurityInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [GeneralSecurityInfo](generalsecurityinfo)() | ينشئ مثيلاً جديداً من الفئة [`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [GeneralSecurityInfo](generalsecurityinfo)() | ينشئ مثيلاً جديدًا من الفئة [`GeneralSecurityInfo`](../generalsecurityinfo). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [Currency](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/currency) { get; set; } | يحصل أو يضبط الـ [`Currency`](./currency). |
-| [DateAsOf](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof) { get; set; } | يحصل أو يعيّن التاريخ لتحديد سعر الوحدة. |
-| [FIId](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid) { get; set; } | يحصل أو يعيّن رقم معرف FI لهذا السند. |
+| [DateAsOf](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof) { get; set; } | يحصل أو يعيّن تاريخ السعر للوحدة. |
+| [FIId](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid) { get; set; } | يحصل أو يعيّن رقم معرف FI لهذا الأمان. |
 | [Memo](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/memo) { get; set; } | يحصل أو يعيّن المذكرة. |
-| [Rating](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/rating) { get; set; } | يحصل أو يعيّن التصنيف. |
+| [Rating](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/rating) { get; set; } | يحصل أو يعيّن التقييم. |
 | [SecurityId](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/securityid) { get; set; } | يحصل أو يضبط الـ[`SecurityId`](./securityid). |
 | [SecurityName](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/securityname) { get; set; } | يحصل أو يعيّن الاسم الكامل للأمان. |
 | [Ticker](../../aspose.finance.ofx.securitieslist/generalsecurityinfo/ticker) { get; set; } | يحصل أو يعيّن رمز السهم. |
@@ -39,4 +39,4 @@ public class GeneralSecurityInfo
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

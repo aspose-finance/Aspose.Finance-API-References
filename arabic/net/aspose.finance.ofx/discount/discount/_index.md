@@ -1,14 +1,14 @@
 ---
-title: Discount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من الفئة Discountaspose.finance.ofx/discount.
+title: "Discount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثلاً جديدًا من فئة Discountaspose.finance.ofx/discount."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/discount/discount/
 ---
 ## Discount constructor
 
-يقوم بإنشاء نسخة جديدة من الفئة [`Discount`](../../discount).
+يُنشئ مثلاً جديدًا من الفئة [`Discount`](../../discount).
 
 ```csharp
 public Discount()
@@ -20,4 +20,4 @@ public Discount()
 * namespace [Aspose.Finance.Ofx](../../discount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

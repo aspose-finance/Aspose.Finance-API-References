@@ -1,14 +1,14 @@
 ---
-title: WireTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلاً جديدًا من الفئة WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse.
+title: "WireTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/wiretransactionresponse/
 ---
 ## WireTransactionResponse constructor
 
-يُنشئ مثيلاً جديدًا من الفئة [`WireTransactionResponse`](../../wiretransactionresponse).
+يقوم بإنشاء نسخة جديدة من [`WireTransactionResponse`](../../wiretransactionresponse) فئة.
 
 ```csharp
 public WireTransactionResponse()
@@ -20,4 +20,4 @@ public WireTransactionResponse()
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

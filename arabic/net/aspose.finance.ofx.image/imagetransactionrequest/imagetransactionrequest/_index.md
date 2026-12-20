@@ -1,14 +1,14 @@
 ---
-title: ImageTransactionRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest.
+title: "ImageTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.image/imagetransactionrequest/imagetransactionrequest/
 ---
 ## ImageTransactionRequest constructor
 
-إنشاء نسخة جديدة من الفئة [`ImageTransactionRequest`](../../imagetransactionrequest).
+ينشئ مثيلاً جديداً من [`ImageTransactionRequest`](../../imagetransactionrequest) class.
 
 ```csharp
 public ImageTransactionRequest()
@@ -20,4 +20,4 @@ public ImageTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

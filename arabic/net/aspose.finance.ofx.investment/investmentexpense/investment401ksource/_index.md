@@ -1,7 +1,7 @@
 ---
-title: Investment401kSource
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مصدر المال لهذه المعاملة.
+title: "Investment401kSource"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مصدر المال لهذه المعاملة."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/investmentexpense/investment401ksource/
@@ -21,4 +21,4 @@ public Investment401kSourceEnum Investment401kSource { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

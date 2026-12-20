@@ -1,14 +1,14 @@
 ---
 title: "Corrected"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن ما إذا كان هذا نموذجاً مصحّحاً."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان هذا النموذج مصححًا."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/abstracttaxform1099/corrected/
 ---
 ## AbstractTaxForm1099.Corrected property
 
-يحصل أو يعيّن ما إذا كان هذا نموذجاً مصحّحاً.
+الحصول أو تعيين ما إذا كان هذا النموذج مصححًا.
 
 ```csharp
 public bool Corrected { get; set; }
@@ -20,4 +20,4 @@ public bool Corrected { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

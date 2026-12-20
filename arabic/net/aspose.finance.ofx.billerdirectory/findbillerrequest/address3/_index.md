@@ -1,14 +1,14 @@
 ---
 title: "Address3"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين سطر العنوان 3 للفاتور."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين سطر عنوان الفاتور 3."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerrequest/address3/
 ---
 ## FindBillerRequest.Address3 property
 
-يحصل أو يعيّن السطر الثالث لعنوان الفاتور.
+الحصول أو تعيين سطر عنوان الفاتورة 3.
 
 ```csharp
 public string Address3 { get; set; }
@@ -20,4 +20,4 @@ public string Address3 { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

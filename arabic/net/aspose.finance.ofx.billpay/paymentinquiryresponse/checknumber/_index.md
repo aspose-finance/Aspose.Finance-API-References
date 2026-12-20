@@ -1,7 +1,7 @@
 ---
-title: CheckNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين رقم الشيك المعين من قبل الخادم لهذا الدفع.
+title: "CheckNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين رقم الشيك المعين من قبل الخادم لهذا الدفع."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber/
@@ -20,4 +20,4 @@ public string CheckNumber { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PeriodType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط نوع فترة السياق.
+title: "PeriodType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على أو يضبط نوع فترة السياق."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/contextperiod/periodtype/
 ---
 ## ContextPeriod.PeriodType property
 
-يحصل أو يضبط نوع فترة السياق.
+يحصل على أو يضبط نوع فترة السياق.
 
 ```csharp
 public ContextPeriodType PeriodType { get; set; }
@@ -21,4 +21,4 @@ public ContextPeriodType PeriodType { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../contextperiod)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

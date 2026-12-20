@@ -1,6 +1,6 @@
 ---
 title: "ImageRequestMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل طلب الصورة الإصدار 1."
 type: docs
 weight: 2330
@@ -18,7 +18,7 @@ public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [ImageRequestMessageSetV1](imagerequestmessagesetv1)() | ينشئ مثيلاً جديداً من الفئة [`ImageRequestMessageSetV1`](../imagerequestmessagesetv1) class. |
+| [ImageRequestMessageSetV1](imagerequestmessagesetv1)() | يُنشئ مثلاً جديدًا من الفئة [`ImageRequestMessageSetV1`](../imagerequestmessagesetv1) class. |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

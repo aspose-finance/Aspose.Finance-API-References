@@ -1,6 +1,6 @@
 ---
 title: "UnitType"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع الوحدة."
 type: docs
 weight: 8120
@@ -18,12 +18,12 @@ public enum UnitType
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Measure | `0` | نوع قياس |
-| Divide | `1` | نوع قسمة |
+| Measure | `0` | نوع القياس. |
+| Divide | `1` | نوع القسمة. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse.
+title: "BillTableStructureResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse/
 ---
 ## BillTableStructureTransactionResponse.BillTableStructureResponse property
 
-الحصول أو تعيين `BillTableStructureResponse`.
+يحصل أو يعيّن الـ `BillTableStructureResponse`.
 
 ```csharp
 public BillTableStructureResponse BillTableStructureResponse { get; set; }
@@ -21,4 +21,4 @@ public BillTableStructureResponse BillTableStructureResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: NameAccountHeld
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط اسم العميل كما يظهر في الحساب.
+title: "NameAccountHeld"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين اسم العميل كما يظهر في الحساب."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx/presentmentnameaddress/nameaccountheld/
 ---
 ## PresentmentNameAddress.NameAccountHeld property
 
-يحصل أو يعيّن اسم العميل كما يظهر في الحساب.
+يحصل أو يضبط اسم العميل كما يظهر في الحساب.
 
 ```csharp
 public string NameAccountHeld { get; set; }
@@ -20,4 +20,4 @@ public string NameAccountHeld { get; set; }
 * namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderBuyDebt"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب شراء الدين المفتوح."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أمر شراء الدين المفتوح."
 type: docs
 weight: 3230
 url: /ar/net/aspose.finance.ofx.investment/openorderbuydebt/
 ---
 ## OpenOrderBuyDebt class
 
-فئة طلب شراء الدين المفتوح.
+فئة أمر شراء الدين المفتوح.
 
 ```csharp
 public class OpenOrderBuyDebt : AbstractOpenOrder
@@ -18,15 +18,15 @@ public class OpenOrderBuyDebt : AbstractOpenOrder
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrderBuyDebt](openorderbuydebt)() | يُنشئ مثيلاً جديدًا لفئة [`OpenOrderBuyDebt`](../openorderbuydebt). |
+| [OpenOrderBuyDebt](openorderbuydebt)() | ينشئ مثيلاً جديدًا من الفئة [`OpenOrderBuyDebt`](../openorderbuydebt). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction) { get; set; } | يحصل أو يعيّن ما إذا كان يجب شراء الدين في المزاد. |
-| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate) { get; set; } | يحصل أو يعيّن تاريخ المزاد. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ [`GeneralOpenOrder`](../generalopenorder). |
+| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction) { get; set; } | يحصل أو يضبط ما إذا كان يجب شراء الدين في المزاد. |
+| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate) { get; set; } | يحصل أو يضبط تاريخ المزاد. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ[`GeneralOpenOrder`](../generalopenorder). |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class OpenOrderBuyDebt : AbstractOpenOrder
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

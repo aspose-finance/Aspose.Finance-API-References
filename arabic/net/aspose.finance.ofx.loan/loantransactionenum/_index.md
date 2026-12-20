@@ -1,6 +1,6 @@
 ---
 title: "LoanTransactionEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع معاملة القرض."
 type: docs
 weight: 4010
@@ -18,11 +18,11 @@ public enum LoanTransactionEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| PAYMENT | `0` | دفع القرض - إجمالي الأصل، الفائدة، حساب الضمان |
+| PAYMENT | `0` | دفع القرض - إجمالي الأصل والفائدة والضمان |
 | FEE | `1` | رسوم القرض |
 | LATE | `2` | رسوم التأخير |
-| INT | `3` | الفائدة المفروضة، تُضاف إلى رصيد القرض |
-| ADVANCE | `4` | سحب نقدي يضيف إلى رصيد الأصل |
+| INT | `3` | الفائدة المحتسبة، تُضاف إلى رصيد القرض |
+| ADVANCE | `4` | السحب النقدي الذي يُضيف إلى رصيد الأصل |
 | XFER | `5` | تحويل الأصل إلى/من حساب آخر، قرض أو DDA |
 | BALLOON | `6` | دفع مبلغ البالون |
 | OTHER | `7` | أخرى |
@@ -32,4 +32,4 @@ public enum LoanTransactionEnum
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ImageTtl
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة.
+title: "ImageTtl"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx/imagedata/imagettl/
 ---
 ## ImageData.ImageTtl property
 
-يحصل أو يعيّن عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة.
+الحصول أو تعيين عدد أيام التقويم التي ستظل الصورة متاحة على المضيف بمجرد أن تصبح الصورة متاحة.
 
 ```csharp
 public string ImageTtl { get; set; }
@@ -20,4 +20,4 @@ public string ImageTtl { get; set; }
 * namespace [Aspose.Finance.Ofx](../../imagedata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

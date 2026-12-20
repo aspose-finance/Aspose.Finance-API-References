@@ -1,6 +1,6 @@
 ---
 title: "StopCheckRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب إيقاف الفحص."
 type: docs
 weight: 720
@@ -18,13 +18,13 @@ public class StopCheckRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest)() | يُنشئ مثيلًا جديدًا من الفئة [`StopCheckRequest`](../stopcheckrequest). |
+| [StopCheckRequest](stopcheckrequest)() | يقوم بإنشاء نسخة جديدة من الفئة [`StopCheckRequest`](../stopcheckrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
 | [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | يحصل أو يعيّن معلومات الشيك، [`CheckRange`](../checkrange) أو [`CheckDescription`](../checkdescription). |
 
 ### انظر أيضًا
@@ -32,4 +32,4 @@ public class StopCheckRequest
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

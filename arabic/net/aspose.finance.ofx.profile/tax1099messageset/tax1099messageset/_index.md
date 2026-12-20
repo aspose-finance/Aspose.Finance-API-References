@@ -1,14 +1,14 @@
 ---
-title: Tax1099MessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا من الفئة Tax1099MessageSetaspose.finance.ofx.profile/tax1099messageset.
+title: "Tax1099MessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة Tax1099MessageSetaspose.finance.ofx.profile/tax1099messageset."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messageset/
 ---
 ## Tax1099MessageSet constructor
 
-يقوم بإنشاء نسخة جديدة من [`Tax1099MessageSet`](../../tax1099messageset) فئة.
+يُنشئ مثيلاً جديدًا من الفئة [`Tax1099MessageSet`](../../tax1099messageset).
 
 ```csharp
 public Tax1099MessageSet()
@@ -20,4 +20,4 @@ public Tax1099MessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../tax1099messageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

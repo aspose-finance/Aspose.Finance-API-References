@@ -1,14 +1,14 @@
 ---
-title: LoanId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن ما إذا كانت المعاملة ناتجة عن قرض أو سداد قرض وأي قرض كان. لحسابات 401k فقط.
+title: "معرف القرض"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كانت المعاملة نتيجة قرض أو سداد قرض وأي قرض كان. لحسابات 401k فقط."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/investmentbuy/loanid/
 ---
 ## InvestmentBuy.LoanId property
 
-يحصل أو يضبط ما إذا كانت المعاملة ناتجة عن قرض أو سداد قرض، وأي قرض كان. لحسابات 401(k) فقط.
+يحصل أو يعيّن ما إذا كانت المعاملة نتيجة قرض أو سداد قرض، وأي قرض كان. لحسابات 401(k) فقط.
 
 ```csharp
 public string LoanId { get; set; }
@@ -20,4 +20,4 @@ public string LoanId { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

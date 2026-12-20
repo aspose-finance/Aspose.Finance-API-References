@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من CreditCardStatementEndRequestaspose.finance.ofx.creditcard/creditcardstatementendrequest الفئة.
+title: "CreditCardStatementEndRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من فئة CreditCardStatementEndRequestaspose.finance.ofx.creditcard/creditcardstatementendrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardstatementendrequest/
 ---
 ## CreditCardStatementEndRequest constructor
 
-ينشئ مثيلاً جديداً من [`CreditCardStatementEndRequest`](../../creditcardstatementendrequest) الفئة.
+يُنشئ مثيلاً جديدًا من [`CreditCardStatementEndRequest`](../../creditcardstatementendrequest) فئة.
 
 ```csharp
 public CreditCardStatementEndRequest()
@@ -20,4 +20,4 @@ public CreditCardStatementEndRequest()
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

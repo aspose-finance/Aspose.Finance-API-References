@@ -1,14 +1,14 @@
 ---
-title: AccruedInterest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الفائدة المتراكمة.
+title: "AccruedInterest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الفائدة المتراكمة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/buydebt/accruedinterest/
 ---
 ## BuyDebt.AccruedInterest property
 
-يحصل أو يضبط الفائدة المتراكمة.
+الحصول أو تعيين الفائدة المتراكمة.
 
 ```csharp
 public string AccruedInterest { get; set; }
@@ -20,4 +20,4 @@ public string AccruedInterest { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../buydebt)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

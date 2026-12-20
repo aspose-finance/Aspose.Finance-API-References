@@ -1,14 +1,14 @@
 ---
-title: FITransactionId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the unique FI-assigned transaction ID.
+title: "FITransactionId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف المعاملة الفريد المعين من قبل المؤسسة المالية."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/fitransactionid/
 ---
 ## GeneralOpenOrder.FITransactionId property
 
-Gets or sets the unique FI-assigned transaction ID.
+يحصل أو يعيّن معرف المعاملة الفريد المعين من قبل المؤسسة المالية.
 
 ```csharp
 public string FITransactionId { get; set; }
@@ -20,4 +20,4 @@ public string FITransactionId { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OtherAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مقدار الدولار لإدخال الصندوق 14.
+title: "OtherAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مبلغ الدولار للمدخل في الصندوق 14."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.taxw2/other/otheramount/
 ---
 ## Other.OtherAmount property
 
-يحصل أو يعيّن مقدار الدولار لإدخال الصندوق 14.
+يحصل أو يضبط مبلغ الدولار للمدخل في الصندوق 14.
 
 ```csharp
 public string OtherAmount { get; set; }
@@ -20,4 +20,4 @@ public string OtherAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../other)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

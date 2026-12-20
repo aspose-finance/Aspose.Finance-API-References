@@ -1,14 +1,14 @@
 ---
-title: SecurityId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة SecurityIdaspose.finance.ofx/securityid.
+title: "SecurityId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من SecurityIdaspose.finance.ofx/securityid class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/securityid/securityid/
 ---
 ## SecurityId constructor
 
-ينشئ مثيلاً جديداً من الفئة [`SecurityId`](../../securityid).
+ينشئ مثيلًا جديدًا من [`SecurityId`](../../securityid) class.
 
 ```csharp
 public SecurityId()
@@ -20,4 +20,4 @@ public SecurityId()
 * namespace [Aspose.Finance.Ofx](../../securityid)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

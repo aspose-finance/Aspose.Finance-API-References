@@ -1,14 +1,14 @@
 ---
-title: ImageUrl
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن عنوان URL لاسترجاع صورة للفاتورة الكاملة المشفرة بصيغة HTML.
+title: "ImageUrl"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عنوان URL لاسترجاع صورة للفاتورة الكاملة مشفرة بصيغة HTML."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdelivery/statementimage/imageurl/
 ---
 ## StatementImage.ImageUrl property
 
-يحصل أو يعيّن عنوان URL لاسترجاع صورة للفاتورة الكاملة المشفرة بصيغة HTML.
+يحصل أو يعيّن عنوان URL لاسترجاع صورة للفاتورة الكاملة مشفرة بصيغة HTML.
 
 ```csharp
 public string ImageUrl { get; set; }
@@ -20,4 +20,4 @@ public string ImageUrl { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

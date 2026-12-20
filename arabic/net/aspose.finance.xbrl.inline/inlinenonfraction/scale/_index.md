@@ -1,14 +1,14 @@
 ---
-title: "المقياس"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط مقياس الـ InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
+title: "Scale"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مقياس الـ InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.xbrl.inline/inlinenonfraction/scale/
 ---
 ## InlineNonfraction.Scale property
 
-يحصل أو يضبط مقياس الـ [`InlineNonfraction`](../../inlinenonfraction).
+الحصول أو تعيين مقياس الـ [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public int Scale { get; set; }
@@ -20,4 +20,4 @@ public int Scale { get; set; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

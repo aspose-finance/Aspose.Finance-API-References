@@ -1,6 +1,6 @@
 ---
 title: "PaymentRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب الدفع."
 type: docs
 weight: 1220
@@ -18,13 +18,13 @@ public class PaymentRequest : AbstractPaymentRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentRequest](paymentrequest)() | يُنشئ مثيلاً جديدًا من الفئة [`PaymentRequest`](../paymentrequest). |
+| [PaymentRequest](paymentrequest)() | ينشئ مثيلاً جديداً من الفئة [`PaymentRequest`](../paymentrequest) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | يحصل أو يضبط الـ[`PaymentInfo`](./paymentinfo). |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | يحصل أو يعيّن الـ[`PaymentInfo`](./paymentinfo). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class PaymentRequest : AbstractPaymentRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

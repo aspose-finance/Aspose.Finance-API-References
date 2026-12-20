@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendrequest الفئة.
+title: "LoanStatementEndRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء مثيل جديد من الفئة LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/loanstatementendrequest/loanstatementendrequest/
 ---
 ## LoanStatementEndRequest constructor
 
-يقوم بإنشاء نسخة جديدة من [`LoanStatementEndRequest`](../../loanstatementendrequest) الفئة.
+إنشاء مثيل جديد من الفئة [`LoanStatementEndRequest`](../../loanstatementendrequest).
 
 ```csharp
 public LoanStatementEndRequest()
@@ -20,4 +20,4 @@ public LoanStatementEndRequest()
 * namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

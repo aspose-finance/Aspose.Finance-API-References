@@ -1,14 +1,14 @@
 ---
-title: "الرمز"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يمثل رمز الاستثناء المخصص."
+title: "Code"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يمثل رمز استثناء مخصص."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/ofxexception/code/
 ---
 ## OfxException.Code property
 
-يمثل رمز الاستثناء المخصص.
+يمثل رمز استثناء مخصص.
 
 ```csharp
 public OfxExceptionType Code { get; }
@@ -21,4 +21,4 @@ public OfxExceptionType Code { get; }
 * namespace [Aspose.Finance.Ofx](../../ofxexception)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

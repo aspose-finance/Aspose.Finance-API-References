@@ -1,14 +1,14 @@
 ---
-title: Earnings
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة Earningsaspose.finance.ofx.investment/earnings.
+title: "Earnings"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديدًا من فئة Earningsaspose.finance.ofx.investment/earnings."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/earnings/earnings/
 ---
 ## Earnings constructor
 
-تهيئة نسخة جديدة من الفئة [`Earnings`](../../earnings) class.
+ينشئ مثيلاً جديدًا من [`Earnings`](../../earnings) فئة.
 
 ```csharp
 public Earnings()
@@ -20,4 +20,4 @@ public Earnings()
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

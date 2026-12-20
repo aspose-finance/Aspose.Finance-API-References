@@ -1,14 +1,14 @@
 ---
-title: DifferentFirstPayment
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يدعم تحديد مبلغ مختلف للدفعة الأولى التي يولدها النموذج
+title: "DifferentFirstPayment"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم تحديد مبلغ مختلف للدفعة الأولى التي يولدها نموذج"
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.profile/billpaymessagesetv1/differentfirstpayment/
 ---
 ## BillPayMessageSetV1.DifferentFirstPayment property
 
-يحصل أو يضبط ما إذا كان يدعم تحديد مبلغ مختلف للدفعة الأولى التي يولدها النموذج
+يحصل أو يعيّن ما إذا كان يدعم تحديد مبلغ مختلف للدفعة الأولى التي يولدها نموذج
 
 ```csharp
 public bool DifferentFirstPayment { get; set; }
@@ -20,4 +20,4 @@ public bool DifferentFirstPayment { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

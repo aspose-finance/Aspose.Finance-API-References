@@ -1,14 +1,14 @@
 ---
-title: StudentAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول على أو تعيين StudentAddressaspose.finance.ofx.tax1098/tax1098t_v100/studentaddress.
+title: "StudentAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن StudentAddressaspose.finance.ofx.tax1098/tax1098t_v100/studentaddress."
 type: docs
 weight: 160
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress/
 ---
 ## Tax1098T_V100.StudentAddress property
 
-الحصول على أو تعيين `StudentAddress`.
+يحصل أو يعيّن `StudentAddress`.
 
 ```csharp
 public StudentAddress StudentAddress { get; set; }
@@ -21,4 +21,4 @@ public StudentAddress StudentAddress { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

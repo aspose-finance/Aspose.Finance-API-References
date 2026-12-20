@@ -1,14 +1,14 @@
 ---
 title: "AbstractPayeeRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات المستفيد."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات المستفيد."
 type: docs
 weight: 830
 url: /ar/net/aspose.finance.ofx.billpay/abstractpayeerequest/
 ---
 ## AbstractPayeeRequest class
 
-الفئة الأساسية المجردة لجميع الفئات المتعلقة بطلبات المستفيد.
+فئة أساسية مجردة لجميع الفئات المتعلقة بطلبات المستفيد.
 
 ```csharp
 public abstract class AbstractPayeeRequest
@@ -19,4 +19,4 @@ public abstract class AbstractPayeeRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

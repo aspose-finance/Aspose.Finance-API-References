@@ -1,14 +1,14 @@
 ---
-title: SharePerContract
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط عدد الأسهم لكل عقد.
+title: "SharePerContract"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط عدد الحصص لكل عقد."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.securitieslist/optioninfo/sharepercontract/
 ---
 ## OptionInfo.SharePerContract property
 
-يحصل أو يضبط عدد الأسهم لكل عقد.
+يحصل أو يضبط عدد الحصص لكل عقد.
 
 ```csharp
 public string SharePerContract { get; set; }
@@ -20,4 +20,4 @@ public string SharePerContract { get; set; }
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

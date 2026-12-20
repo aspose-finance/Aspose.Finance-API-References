@@ -1,14 +1,14 @@
 ---
-title: PositionDownload
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان خادم FI يقوم بتنزيل مراكز كشف الاستثمار.
+title: "PositionDownload"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كان خادم FI يقوم بتنزيل مراكز بيان الاستثمار."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/positiondownload/
 ---
 ## InvestmentStatementMessageSetV1.PositionDownload property
 
-يحصل أو يضبط ما إذا كان خادم FI يقوم بتنزيل مراكز كشف الاستثمار.
+يحصل أو يضبط ما إذا كان خادم FI يقوم بتنزيل مراكز بيان الاستثمار.
 
 ```csharp
 public bool PositionDownload { get; set; }
@@ -20,4 +20,4 @@ public bool PositionDownload { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

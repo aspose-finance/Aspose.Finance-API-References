@@ -1,14 +1,14 @@
 ---
-title: AmortizationRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من AmortizationRequestaspose.finance.ofx.loan/amortizationrequest فئة.
+title: "AmortizationRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلًا جديدًا من AmortizationRequestaspose.finance.ofx.loan/amortizationrequest class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/amortizationrequest/amortizationrequest/
 ---
 ## AmortizationRequest constructor
 
-إنشاء نسخة جديدة من [`AmortizationRequest`](../../amortizationrequest) فئة.
+يُنشئ مثيلًا جديدًا من [`AmortizationRequest`](../../amortizationrequest) class.
 
 ```csharp
 public AmortizationRequest()
@@ -20,4 +20,4 @@ public AmortizationRequest()
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

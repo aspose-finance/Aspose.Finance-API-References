@@ -1,14 +1,14 @@
 ---
-title: LoanInterest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن فائدة القرض.
+title: "LoanInterest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط فائدة القرض."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx/loanaccountinfo/loaninterest/
 ---
 ## LoanAccountInfo.LoanInterest property
 
-يحصل أو يعيّن فائدة القرض.
+يحصل أو يضبط فائدة القرض.
 
 ```csharp
 public LoanInterestType LoanInterest { get; set; }
@@ -21,4 +21,4 @@ public LoanInterestType LoanInterest { get; set; }
 * namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

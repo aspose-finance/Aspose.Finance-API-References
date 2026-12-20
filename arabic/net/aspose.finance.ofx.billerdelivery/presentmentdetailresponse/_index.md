@@ -1,6 +1,6 @@
 ---
 title: "PresentmentDetailResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة تفاصيل الفاتورة."
 type: docs
 weight: 1640
@@ -18,17 +18,17 @@ public class PresentmentDetailResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDetailResponse](presentmentdetailresponse)() | ينشئ مثيلاً جديدًا من الفئة [`PresentmentDetailResponse`](../presentmentdetailresponse). |
+| [PresentmentDetailResponse](presentmentdetailresponse)() | يُنشئ مثلاً جديدًا من الفئة [`PresentmentDetailResponse`](../presentmentdetailresponse) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | يحصل أو يعيّن مجموعة الـ [`PresentmentDetail`](../presentmentdetail). |
+| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | يحصل أو يعيّن مجموعة [`PresentmentDetail`](../presentmentdetail). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

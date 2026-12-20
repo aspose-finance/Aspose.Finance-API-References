@@ -1,14 +1,14 @@
 ---
 title: "Email"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين عنوان البريد الإلكتروني لـ FI."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عنوان البريد الإلكتروني لـ FI."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.profile/profileresponse/email/
 ---
 ## ProfileResponse.Email property
 
-الحصول أو تعيين عنوان البريد الإلكتروني لـ FI.
+يحصل أو يعيّن عنوان البريد الإلكتروني لـ FI.
 
 ```csharp
 public string Email { get; set; }
@@ -20,4 +20,4 @@ public string Email { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

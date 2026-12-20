@@ -1,14 +1,14 @@
 ---
-title: PinChangeRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ PinChangeRequestaspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest.
+title: "PinChangeRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن طلب تغيير الرقم السري PinChangeRequestaspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest/
 ---
 ## PinChangeTransactionRequest.PinChangeRequest property
 
-الحصول أو تعيين الـ `PinChangeRequest`.
+يحصل أو يعيّن `PinChangeRequest`.
 
 ```csharp
 public PinChangeRequest PinChangeRequest { get; set; }
@@ -21,4 +21,4 @@ public PinChangeRequest PinChangeRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

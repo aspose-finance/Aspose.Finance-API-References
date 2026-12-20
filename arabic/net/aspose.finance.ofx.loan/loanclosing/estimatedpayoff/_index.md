@@ -1,14 +1,14 @@
 ---
-title: EstimatedPayoff
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين EstimatedPayoffaspose.finance.ofx.loan/loanclosing/estimatedpayoff.
+title: "EstimatedPayoff"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط EstimatedPayoffaspose.finance.ofx.loan/loanclosing/estimatedpayoff."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.loan/loanclosing/estimatedpayoff/
 ---
 ## LoanClosing.EstimatedPayoff property
 
-الحصول أو تعيين `EstimatedPayoff`.
+يحصل أو يضبط `EstimatedPayoff`.
 
 ```csharp
 public EstimatedPayoff EstimatedPayoff { get; set; }
@@ -21,4 +21,4 @@ public EstimatedPayoff EstimatedPayoff { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: LastPmtInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype.
+title: "LastPmtInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/creditlineinfotype/lastpmtinfo/
@@ -21,4 +21,4 @@ public LastPmtInfoType LastPmtInfo { get; set; }
 * namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

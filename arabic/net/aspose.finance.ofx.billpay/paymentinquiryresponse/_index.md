@@ -1,6 +1,6 @@
 ---
 title: "PaymentInquiryResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة استعلام حالة الدفع."
 type: docs
 weight: 1090
@@ -18,19 +18,19 @@ public class PaymentInquiryResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentInquiryResponse](paymentinquiryresponse)() | تهيئة نسخة جديدة من الفئة [`PaymentInquiryResponse`](../paymentinquiryresponse). |
+| [PaymentInquiryResponse](paymentinquiryresponse)() | إنشاء نسخة جديدة من فئة [`PaymentInquiryResponse`](../paymentinquiryresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber) { get; set; } | الحصول أو تعيين رقم الشيك المعين من قبل الخادم لهذا الدفع. |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | يحصل أو يعيّن [`PaymentProcessingStatus`](./paymentprocessingstatus). |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | يحصل أو يضبط المعرف ID المعيّن من قبل الخادم للدفعة التي يتم الاستعلام عنها. |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | يحصل أو يعيّن الـ [`PaymentProcessingStatus`](./paymentprocessingstatus). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من قبل الخادم للدفعة التي يتم الاستعلام عنها. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

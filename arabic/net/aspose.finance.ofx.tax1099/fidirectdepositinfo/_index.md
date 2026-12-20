@@ -1,6 +1,6 @@
 ---
 title: "FIDirectDepositInfo"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة اختيارية للإيداع المباشر."
 type: docs
 weight: 5930
@@ -18,20 +18,20 @@ public class FIDirectDepositInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [FIDirectDepositInfo](fidirectdepositinfo)() | ينشئ مثيلاً جديدًا من الفئة [`FIDirectDepositInfo`](../fidirectdepositinfo). |
+| [FIDirectDepositInfo](fidirectdepositinfo)() | إنشاء نسخة جديدة من [`FIDirectDepositInfo`](../fidirectdepositinfo) الفئة. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [FIAccountNickname](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname) { get; set; } | يحصل أو يعيّن لقب الحساب. |
-| [FIAccountNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber) { get; set; } | يحصل أو يعيّن رقم الحساب. |
+| [FIAccountNickname](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname) { get; set; } | الحصول أو تعيين اسم حساب مستعار. |
+| [FIAccountNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber) { get; set; } | الحصول أو تعيين رقم الحساب. |
 | [FINameDirectDeposit](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit) { get; set; } | يحصل أو يعيّن اسم المؤسسة المالية. |
-| [FIRoutingNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber) { get; set; } | يحصل أو يضبط رقم التوجيه. |
+| [FIRoutingNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber) { get; set; } | يحصل أو يعيّن رقم التوجيه. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

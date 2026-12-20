@@ -1,14 +1,14 @@
 ---
-title: CheckRange
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة CheckRangeaspose.finance.ofx.bank/checkrange.
+title: "CheckRange"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من فئة CheckRangeaspose.finance.ofx.bank/checkrange."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/checkrange/checkrange/
 ---
 ## CheckRange constructor
 
-ينشئ مثيلاً جديداً من الفئة [`CheckRange`](../../checkrange).
+إنشاء نسخة جديدة من فئة [`CheckRange`](../../checkrange).
 
 ```csharp
 public CheckRange()
@@ -20,4 +20,4 @@ public CheckRange()
 * namespace [Aspose.Finance.Ofx.Bank](../../checkrange)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: NonqualifiedPlan
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الخطة غير المؤهلة.
+title: "NonqualifiedPlan"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الخطة غير المؤهلة."
 type: docs
 weight: 120
 url: /ar/net/aspose.finance.ofx.taxw2/taxw2_v200/nonqualifiedplan/
@@ -20,4 +20,4 @@ public string NonqualifiedPlan { get; set; }
 * namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

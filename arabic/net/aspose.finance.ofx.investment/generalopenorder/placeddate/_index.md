@@ -1,14 +1,14 @@
 ---
-title: PlacedDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the date-time the order was placed.
+title: "PlacedDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن تاريخ ووقت وضع الأمر."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/placeddate/
 ---
 ## GeneralOpenOrder.PlacedDate property
 
-Gets or sets the date-time the order was placed.
+يحصل أو يعيّن تاريخ ووقت وضع الأمر.
 
 ```csharp
 public string PlacedDate { get; set; }
@@ -20,4 +20,4 @@ public string PlacedDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

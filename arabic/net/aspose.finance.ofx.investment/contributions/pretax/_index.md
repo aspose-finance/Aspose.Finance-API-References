@@ -1,14 +1,14 @@
 ---
-title: PreTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مساهمة ما قبل الضريبة.
+title: "PreTax"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مساهمة ما قبل الضريبة."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.investment/contributions/pretax/
 ---
 ## Contributions.PreTax property
 
-يحصل أو يضبط مساهمة ما قبل الضريبة.
+يحصل أو يعيّن مساهمة ما قبل الضريبة.
 
 ```csharp
 public string PreTax { get; set; }
@@ -20,4 +20,4 @@ public string PreTax { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../contributions)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

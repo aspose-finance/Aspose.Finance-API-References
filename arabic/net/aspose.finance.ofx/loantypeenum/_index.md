@@ -1,6 +1,6 @@
 ---
 title: "LoanTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع القرض."
 type: docs
 weight: 4160
@@ -18,9 +18,9 @@ public enum LoanTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| FIXED | `0` | المدفوعات التي تُجرى على فترات ثابتة، وتُعرف أيضًا بـ \"قسط\" |
+| FIXED | `0` | الدفعات التي تُجرى على فترات ثابتة، وتُعرف أيضًا باسم "قسط" |
 | REVOLVE | `1` | مصطلح متجدد |
-| OPEN | `2` | قرض غير محدد المدة مثل خط الائتمان، خط الائتمان العقاري، إلخ. |
+| OPEN | `2` | قرض غير محدد المدة مثل خط الائتمان، خط ائتمان الملكية المنزلية، إلخ. |
 | COMBO | `3` | مزيج مما سبق |
 
 ### انظر أيضًا
@@ -28,4 +28,4 @@ public enum LoanTypeEnum
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

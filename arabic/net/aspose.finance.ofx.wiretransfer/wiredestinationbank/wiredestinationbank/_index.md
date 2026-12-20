@@ -1,14 +1,14 @@
 ---
-title: WireDestinationBank
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا للفئة WireDestinationBankaspose.finance.ofx.wiretransfer/wiredestinationbank.
+title: "WireDestinationBank"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئ نسخة جديدة من الفئة WireDestinationBankaspose.finance.ofx.wiretransfer/wiredestinationbank."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiredestinationbank/wiredestinationbank/
 ---
 ## WireDestinationBank constructor
 
-ينشئ مثيلاً جديدًا للفئة [`WireDestinationBank`](../../wiredestinationbank).
+تهيئ نسخة جديدة من الفئة [`WireDestinationBank`](../../wiredestinationbank).
 
 ```csharp
 public WireDestinationBank()
@@ -20,4 +20,4 @@ public WireDestinationBank()
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillPublisher
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الاسم الرسمي القياسي للناشر.
+title: "BillPublisher"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الاسم الرسمي القياسي للناشر الفاتورة."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.billerdirectory/billerinfo/billpublisher/
 ---
 ## BillerInfo.BillPublisher property
 
-يحصل أو يعيّن الاسم الرسمي القياسي للناشر.
+الحصول أو تعيين الاسم الرسمي القياسي للناشر الفاتورة.
 
 ```csharp
 public string BillPublisher { get; set; }
@@ -20,4 +20,4 @@ public string BillPublisher { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "SecuredEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "تعداد النوع المؤمّن."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تعداد النوع المضمون."
 type: docs
 weight: 3480
 url: /ar/net/aspose.finance.ofx.investment/securedenum/
 ---
 ## SecuredEnum enumeration
 
-تعداد النوع المؤمّن.
+تعداد النوع المضمون.
 
 ```csharp
 public enum SecuredEnum
@@ -18,12 +18,12 @@ public enum SecuredEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| NAKED | `0` | عاري |
-| COVERED | `1` | مغطى |
+| NAKED | `0` | Naked |
+| COVERED | `1` | Covered |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CanLoan
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين ما إذا كان يدعم تحويلات القروض.
+title: "CanLoan"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن ما إذا كان يدعم تحويلات القروض."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.profile/transferprofile/canloan/
 ---
 ## TransferProfile.CanLoan property
 
-الحصول أو تعيين ما إذا كان يدعم تحويلات القروض.
+يحصل أو يعيّن ما إذا كان يدعم تحويلات القروض.
 
 ```csharp
 public bool CanLoan { get; set; }
@@ -20,4 +20,4 @@ public bool CanLoan { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

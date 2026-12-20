@@ -1,7 +1,7 @@
 ---
-title: LoanInitBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الرصيد الافتتاحي قبل السداد.
+title: "LoanInitBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الرصيد الافتتاحي قبل السداد."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance/
@@ -20,4 +20,4 @@ public string LoanInitBalance { get; set; }
 * namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

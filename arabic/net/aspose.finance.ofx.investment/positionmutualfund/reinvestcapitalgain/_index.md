@@ -1,14 +1,14 @@
 ---
-title: ReinvestCapitalGain
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان يعيد استثمار أرباح رأس المال.
+title: "ReinvestCapitalGain"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين ما إذا كان يُعاد استثمار الأرباح الرأسمالية."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain/
 ---
 ## PositionMutualFund.ReinvestCapitalGain property
 
-يحصل أو يضبط ما إذا كان يعيد استثمار أرباح رأس المال.
+الحصول أو تعيين ما إذا كان يُعاد استثمار الأرباح الرأسمالية.
 
 ```csharp
 public bool ReinvestCapitalGain { get; set; }
@@ -20,4 +20,4 @@ public bool ReinvestCapitalGain { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

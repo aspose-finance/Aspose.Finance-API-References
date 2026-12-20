@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoSyncResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من ChangeUserInfoSyncResponseaspose.finance.ofx.signup/changeuserinfosyncresponse فئة.
+title: "ChangeUserInfoSyncResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا للفئة ChangeUserInfoSyncResponseaspose.finance.ofx.signup/changeuserinfosyncresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/changeuserinfosyncresponse/changeuserinfosyncresponse/
 ---
 ## ChangeUserInfoSyncResponse constructor
 
-يقوم بإنشاء نسخة جديدة من [`ChangeUserInfoSyncResponse`](../../changeuserinfosyncresponse) فئة.
+يُنشئ مثيلاً جديدًا للفئة [`ChangeUserInfoSyncResponse`](../../changeuserinfosyncresponse).
 
 ```csharp
 public ChangeUserInfoSyncResponse()
@@ -20,4 +20,4 @@ public ChangeUserInfoSyncResponse()
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

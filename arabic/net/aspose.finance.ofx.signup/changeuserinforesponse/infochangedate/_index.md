@@ -1,14 +1,14 @@
 ---
-title: InfoChangeDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ ووقت التحديث.
+title: "InfoChangeDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ ووقت التحديث."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.signup/changeuserinforesponse/infochangedate/
 ---
 ## ChangeUserInfoResponse.InfoChangeDate property
 
-يحصل أو يعيّن تاريخ ووقت التحديث.
+يحصل أو يضبط تاريخ ووقت التحديث.
 
 ```csharp
 public string InfoChangeDate { get; set; }
@@ -20,4 +20,4 @@ public string InfoChangeDate { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

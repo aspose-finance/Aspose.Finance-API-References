@@ -1,14 +1,14 @@
 ---
-title: MatchInfo
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة MatchInfoaspose.finance.ofx.investment/matchinfo.
+title: "MatchInfo"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من MatchInfoaspose.finance.ofx.investment/matchinfo الفئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/matchinfo/matchinfo/
 ---
 ## MatchInfo constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`MatchInfo`](../../matchinfo).
+يقوم بإنشاء نسخة جديدة من [`MatchInfo`](../../matchinfo) الفئة.
 
 ```csharp
 public MatchInfo()
@@ -20,4 +20,4 @@ public MatchInfo()
 * namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

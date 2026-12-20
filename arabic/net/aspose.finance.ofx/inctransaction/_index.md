@@ -1,6 +1,6 @@
 ---
 title: "IncTransaction"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة تضمين المعاملات"
 type: docs
 weight: 2350
@@ -24,13 +24,13 @@ public class IncTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | يحصل أو يعيّن تاريخ انتهاء الكشف المطلوب |
-| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | يحصل أو يعيّن ما إذا كان علم تضمين المعاملات مفعلاً |
-| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | يحصل أو يعيّن تاريخ بدء الكشف المطلوب |
+| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | يحصل أو يضبط تاريخ انتهاء البيان المطلوب |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | يحصل أو يضبط ما إذا كان علم تضمين المعاملات |
+| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | يحصل أو يضبط تاريخ بدء البيان المطلوب |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

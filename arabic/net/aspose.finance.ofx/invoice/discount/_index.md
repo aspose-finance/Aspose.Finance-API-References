@@ -1,14 +1,14 @@
 ---
 title: "Discount"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن الخصم Discountaspose.finance.ofx/invoice/discount."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين Discountaspose.finance.ofx/invoice/discount."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/invoice/discount/
 ---
 ## Invoice.Discount property
 
-يحصل أو يعيّن الـ`Discount`.
+الحصول أو تعيين `Discount`.
 
 ```csharp
 public Discount Discount { get; set; }
@@ -21,4 +21,4 @@ public Discount Discount { get; set; }
 * namespace [Aspose.Finance.Ofx](../../invoice)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

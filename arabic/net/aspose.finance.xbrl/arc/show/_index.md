@@ -1,14 +1,14 @@
 ---
-title: "Show"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط الـ show للقوس."
+title: "عرض"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن عرض القوس."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.xbrl/arc/show/
 ---
 ## Arc.Show property
 
-يحصل أو يضبط الـ show للقوس.
+يحصل أو يعيّن عرض القوس.
 
 ```csharp
 public string Show { get; set; }
@@ -20,4 +20,4 @@ public string Show { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../arc)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: RemoveAttributeNS
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يزيل سمة بالاسم المحلي وURI مساحة الاسم.
+title: "RemoveAttributeNS"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يزيل سمة بالاسم المحلي وURI مساحة الاسم."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.xbrl.dom/element/removeattributens/
@@ -16,7 +16,7 @@ public bool RemoveAttributeNS(string namespaceURI, string localName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| namespaceURI | String | معرف مساحة الاسم للخاصية. |
+| namespaceURI | String | مسار URI مساحة الاسم للخاصية. |
 | localName | String | الاسم المحلي للخاصية. |
 
 ### قيمة الإرجاع
@@ -29,4 +29,4 @@ public bool RemoveAttributeNS(string namespaceURI, string localName)
 * namespace [Aspose.Finance.Xbrl.Dom](../../element)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

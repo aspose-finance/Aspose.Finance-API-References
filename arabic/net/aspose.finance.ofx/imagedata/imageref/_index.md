@@ -1,14 +1,14 @@
 ---
-title: ImageRef
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن المعرف الفريد المحدد من الخادم للصورة لاستخدامه أثناء طلب الصورة.
+title: "ImageRef"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين المعرف الفريد المحدد من قبل الخادم للصورة لاستخدامه أثناء طلب الصورة."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx/imagedata/imageref/
 ---
 ## ImageData.ImageRef property
 
-يحصل أو يعيّن المعرف الفريد المحدد من الخادم للصورة لاستخدامه أثناء طلب الصورة.
+الحصول أو تعيين المعرف الفريد المحدد من قبل الخادم للصورة لاستخدامه أثناء طلب الصورة.
 
 ```csharp
 public string ImageRef { get; set; }
@@ -20,4 +20,4 @@ public string ImageRef { get; set; }
 * namespace [Aspose.Finance.Ofx](../../imagedata)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: BuyPower
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط القدرة الشرائية.
+title: "قوة الشراء"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط القدرة الشرائية."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.investment/investmentbalance/buypower/
@@ -20,4 +20,4 @@ public string BuyPower { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

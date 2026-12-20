@@ -1,14 +1,14 @@
 ---
 title: "المستفيد"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين Payeeaspose.finance.ofx/statementtransaction/payee."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الـ Payeeaspose.finance.ofx/statementtransaction/payee."
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.ofx/statementtransaction/payee/
 ---
 ## StatementTransaction.Payee property
 
-الحصول أو تعيين `Payee`.
+يحصل أو يعيّن الـ `Payee`.
 
 ```csharp
 public Payee Payee { get; set; }
@@ -21,4 +21,4 @@ public Payee Payee { get; set; }
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

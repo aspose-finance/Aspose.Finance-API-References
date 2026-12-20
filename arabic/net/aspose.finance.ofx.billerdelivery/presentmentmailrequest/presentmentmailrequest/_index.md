@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من PresentmentMailRequestaspose.finance.ofx.billerdelivery/presentmentmailrequest class.
+title: "PresentmentMailRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديداً من الفئة PresentmentMailRequestaspose.finance.ofx.billerdelivery/presentmentmailrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentmailrequest/
 ---
 ## PresentmentMailRequest constructor
 
-تهيئة نسخة جديدة من [`PresentmentMailRequest`](../../presentmentmailrequest) class.
+يُنشئ مثيلاً جديداً من الفئة [`PresentmentMailRequest`](../../presentmentmailrequest).
 
 ```csharp
 public PresentmentMailRequest()
@@ -20,4 +20,4 @@ public PresentmentMailRequest()
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

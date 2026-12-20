@@ -1,6 +1,6 @@
 ---
 title: "BankMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الإصدار 1 من مجموعة رسائل البنك."
 type: docs
 weight: 4400
@@ -18,20 +18,20 @@ public class BankMessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankMessageSetV1](bankmessagesetv1)() | ينشئ مثيلاً جديدًا من الفئة [`BankMessageSetV1`](../bankmessagesetv1) class. |
+| [BankMessageSetV1](bankmessagesetv1)() | يُنشئ مثيلًا جديدًا من الفئة [`BankMessageSetV1`](../bankmessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable) { get; set; } | الحصول أو تعيين ما إذا كانت معلومات بيان الإغلاق متاحة. |
-| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile) { get; set; } | الحصول أو تعيين الـ[`EmailProfile`](./emailprofile). |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable) { get; set; } | يحصل أو يضبط ما إذا كانت معلومات كشف الحساب متاحة |
+| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile) { get; set; } | يحصل أو يضبط الـ [`EmailProfile`](./emailprofile). |
 | [ImageProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/imageprofile) { get; set; } | يحصل أو يضبط الـ [`ImageProfile`](./imageprofile). |
-| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes) { get; set; } | الحصول أو تعيين مجموعة أنواع الحساب غير المدعومة. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes) { get; set; } | يحصل أو يضبط مجموعة أنواع الحساب غير المدعومة. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 | [PendingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/pendingavailable) { get; set; } | يحصل أو يضبط علم دعم تنزيل المعاملات المعلقة، القيمة الافتراضية هي false. |
-| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile) { get; set; } | الحصول أو تعيين الـ[`StopCheckProfile`](./stopcheckprofile). |
-| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile) { get; set; } | الحصول أو تعيين [`TransferProfile`](./transferprofile). |
+| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile) { get; set; } | يحصل أو يضبط الـ [`StopCheckProfile`](./stopcheckprofile). |
+| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile) { get; set; } | يحصل أو يضبط الـ [`TransferProfile`](./transferprofile). |
 
 ### انظر أيضًا
 
@@ -39,4 +39,4 @@ public class BankMessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

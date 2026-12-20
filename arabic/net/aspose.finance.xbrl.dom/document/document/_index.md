@@ -1,14 +1,14 @@
 ---
-title: المستند
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: المُنشئ الافتراضي.
+title: "المستند"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "البناء الافتراضي."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.dom/document/document/
 ---
 ## Document constructor
 
-المُنشئ الافتراضي.
+البناء الافتراضي.
 
 ```csharp
 public Document()
@@ -20,4 +20,4 @@ public Document()
 * namespace [Aspose.Finance.Xbrl.Dom](../../document)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

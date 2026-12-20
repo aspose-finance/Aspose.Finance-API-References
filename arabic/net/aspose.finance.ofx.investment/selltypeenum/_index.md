@@ -1,6 +1,6 @@
 ---
 title: "SellTypeEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع البيع."
 type: docs
 weight: 3550
@@ -18,12 +18,12 @@ public enum SellTypeEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| SELL | `0` | بيع |
-| SELLSHORT | `1` | بيع قصير |
+| SELL | `0` | Sell |
+| SELLSHORT | `1` | Sell Short |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

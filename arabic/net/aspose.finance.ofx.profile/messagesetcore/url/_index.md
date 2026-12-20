@@ -1,6 +1,6 @@
 ---
 title: "Url"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "يحصل أو يعيّن عنوان URL حيث تُرسل الرسائل في هذه المجموعة."
 type: docs
 weight: 110
@@ -20,4 +20,4 @@ public string Url { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

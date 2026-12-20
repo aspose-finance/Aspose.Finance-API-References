@@ -1,14 +1,14 @@
 ---
-title: EndDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن أحدث تاريخ لتضمين الفواتير.
+title: "EndDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول على أو تعيين أحدث تاريخ لتضمين الفواتير."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/enddate/
 ---
 ## PresentmentListRequest.EndDate property
 
-يحصل أو يعيّن أحدث تاريخ لتضمين الفواتير.
+الحصول على أو تعيين أحدث تاريخ لتضمين الفواتير.
 
 ```csharp
 public string EndDate { get; set; }
@@ -20,4 +20,4 @@ public string EndDate { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

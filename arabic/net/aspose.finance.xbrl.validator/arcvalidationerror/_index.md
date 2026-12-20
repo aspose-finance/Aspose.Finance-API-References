@@ -1,14 +1,14 @@
 ---
 title: "ArcValidationError"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "هذه الفئة مخصصة لأخطاء تتعلق بالتحقق من القوس."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "هذه الفئة مخصصة لخطأ متعلق بالتحقق من القوس."
 type: docs
 weight: 8130
 url: /ar/net/aspose.finance.xbrl.validator/arcvalidationerror/
 ---
 ## ArcValidationError class
 
-هذه الفئة مخصصة لأخطاء تتعلق بالتحقق من القوس.
+هذه الفئة مخصصة لخطأ متعلق بالتحقق من القوس.
 
 ```csharp
 public class ArcValidationError : ValidationError
@@ -28,4 +28,4 @@ public class ArcValidationError : ValidationError
 * namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

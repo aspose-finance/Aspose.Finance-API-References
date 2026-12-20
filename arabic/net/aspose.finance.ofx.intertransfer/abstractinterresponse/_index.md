@@ -1,14 +1,14 @@
 ---
 title: "AbstractInterResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات interbank."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات التحويل بين البنوك."
 type: docs
 weight: 2370
 url: /ar/net/aspose.finance.ofx.intertransfer/abstractinterresponse/
 ---
 ## AbstractInterResponse class
 
-فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات interbank.
+فئة أساسية مجردة لجميع الفئات المتعلقة باستجابات التحويل بين البنوك.
 
 ```csharp
 public abstract class AbstractInterResponse
@@ -19,4 +19,4 @@ public abstract class AbstractInterResponse
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

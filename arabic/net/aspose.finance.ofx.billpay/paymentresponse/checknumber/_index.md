@@ -1,14 +1,14 @@
 ---
-title: CheckNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رقم الشيك
+title: "CheckNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن رقم الشيك."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/paymentresponse/checknumber/
 ---
 ## PaymentResponse.CheckNumber property
 
-يحصل أو يعيّن رقم الشيك
+يحصل أو يعيّن رقم الشيك.
 
 ```csharp
 public string CheckNumber { get; set; }
@@ -20,4 +20,4 @@ public string CheckNumber { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

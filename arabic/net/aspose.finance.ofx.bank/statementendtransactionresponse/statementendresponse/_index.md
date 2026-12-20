@@ -1,14 +1,14 @@
 ---
-title: StatementEndResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط StatementEndResponseaspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse.
+title: "StatementEndResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين StatementEndResponseaspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse/
 ---
 ## StatementEndTransactionResponse.StatementEndResponse property
 
-يحصل أو يضبط `StatementEndResponse`.
+الحصول أو تعيين `StatementEndResponse`.
 
 ```csharp
 public StatementEndResponse StatementEndResponse { get; set; }
@@ -21,4 +21,4 @@ public StatementEndResponse StatementEndResponse { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

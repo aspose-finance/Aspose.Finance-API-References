@@ -1,14 +1,14 @@
 ---
-title: "الاقتطاع"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن استقطاعات الضريبة الفيدرالية."
+title: "Withholding"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين للاقتطاعات الضريبية الفدرالية."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx.investment/income/withholding/
 ---
 ## Income.Withholding property
 
-يحصل أو يعيّن استقطاعات الضريبة الفيدرالية.
+الحصول أو التعيين للاقتطاعات الضريبية الفدرالية.
 
 ```csharp
 public string Withholding { get; set; }
@@ -20,4 +20,4 @@ public string Withholding { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../income)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

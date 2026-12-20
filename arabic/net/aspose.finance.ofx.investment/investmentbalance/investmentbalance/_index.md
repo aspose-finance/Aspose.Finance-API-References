@@ -1,14 +1,14 @@
 ---
-title: InvestmentBalance
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُهيئ نسخة جديدة من الفئة InvestmentBalanceaspose.finance.ofx.investment/investmentbalance.
+title: "InvestmentBalance"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة InvestmentBalanceaspose.finance.ofx.investment/investmentbalance."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentbalance/investmentbalance/
 ---
 ## InvestmentBalance constructor
 
-يُهيئ نسخة جديدة من الفئة [`InvestmentBalance`](../../investmentbalance).
+تهيئة نسخة جديدة من الفئة [`InvestmentBalance`](../../investmentbalance).
 
 ```csharp
 public InvestmentBalance()
@@ -20,4 +20,4 @@ public InvestmentBalance()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

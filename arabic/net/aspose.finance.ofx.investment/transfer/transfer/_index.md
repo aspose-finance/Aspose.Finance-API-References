@@ -1,14 +1,14 @@
 ---
-title: تحويل
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة Transferaspose.finance.ofx.investment/transfer.
+title: "تحويل"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من Transferaspose.finance.ofx.investment/transfer الفئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/transfer/transfer/
 ---
 ## Transfer constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`Transfer`](../../transfer).
+يقوم بإنشاء نسخة جديدة من [`Transfer`](../../transfer) الفئة.
 
 ```csharp
 public Transfer()
@@ -20,4 +20,4 @@ public Transfer()
 * namespace [Aspose.Finance.Ofx.Investment](../../transfer)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

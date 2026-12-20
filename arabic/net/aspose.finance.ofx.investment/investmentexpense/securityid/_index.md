@@ -1,14 +1,14 @@
 ---
-title: SecurityId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين الـ SecurityIdaspose.finance.ofx.investment/investmentexpense/securityid.
+title: "SecurityId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط SecurityIdaspose.finance.ofx.investment/investmentexpense/securityid."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/investmentexpense/securityid/
 ---
 ## InvestmentExpense.SecurityId property
 
-الحصول أو تعيين الـ `SecurityId`.
+يحصل أو يضبط `SecurityId`.
 
 ```csharp
 public SecurityId SecurityId { get; set; }
@@ -21,4 +21,4 @@ public SecurityId SecurityId { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ServerID
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف المعاملة على الخادم للدفعة ضد هذه الفاتورة.
+title: "ServerID"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرف معاملة الخادم للدفع مقابل هذه الفاتورة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/serverid/
 ---
 ## BillPaymentStatus.ServerID property
 
-يحصل أو يعيّن معرف المعاملة على الخادم للدفعة ضد هذه الفاتورة.
+يحصل أو يعيّن معرف معاملة الخادم للدفع مقابل هذه الفاتورة.
 
 ```csharp
 public string ServerID { get; set; }
@@ -20,4 +20,4 @@ public string ServerID { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

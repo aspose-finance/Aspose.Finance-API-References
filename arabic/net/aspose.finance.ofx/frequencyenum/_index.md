@@ -1,6 +1,6 @@
 ---
 title: "FrequencyEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد نوع التردد."
 type: docs
 weight: 2250
@@ -19,18 +19,18 @@ public enum FrequencyEnum
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | WEEKLY | `0` | أسبوعيًا |
-| BIWEEKLY | `1` | نصف شهري |
+| BIWEEKLY | `1` | كل أسبوعين |
 | TWICEMONTHLY | `2` | مرتين في الشهر |
-| MONTHLY | `3` | شهريًا |
+| MONTHLY | `3` | شهري |
 | FOURWEEKS | `4` | كل أربعة أسابيع |
 | BIMONTHLY | `5` | كل شهرين |
 | QUARTERLY | `6` | كل ثلاثة أشهر |
 | SEMIANNUALLY | `7` | كل ستة أشهر |
-| ANNUALLY | `8` | سنويًا |
+| ANNUALLY | `8` | كل سنة |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: EmailRequestMessageSetV1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من الفئة EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1.
+title: "EmailRequestMessageSetV1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من الفئة EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/emailrequestmessagesetv1/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 constructor
 
-ينشئ مثيلاً جديدًا من الفئة [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1).
+تهيئة نسخة جديدة من الفئة [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1).
 
 ```csharp
 public EmailRequestMessageSetV1()
@@ -20,4 +20,4 @@ public EmailRequestMessageSetV1()
 * namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

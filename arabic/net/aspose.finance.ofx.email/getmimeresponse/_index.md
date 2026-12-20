@@ -1,14 +1,14 @@
 ---
 title: "GetMimeResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة استجابة GET لـ MIME."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة استجابة الحصول على MIME."
 type: docs
 weight: 2130
 url: /ar/net/aspose.finance.ofx.email/getmimeresponse/
 ---
 ## GetMimeResponse class
 
-فئة استجابة GET لـ MIME.
+فئة استجابة الحصول على MIME.
 
 ```csharp
 public class GetMimeResponse
@@ -18,17 +18,17 @@ public class GetMimeResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [GetMimeResponse](getmimeresponse)() | يُهيئ نسخة جديدة من الفئة [`GetMimeResponse`](../getmimeresponse). |
+| [GetMimeResponse](getmimeresponse)() | يُنشئ مثيلاً جديدًا من الفئة [`GetMimeResponse`](../getmimeresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | يحصل أو يعيّن عنوان URL. |
+| [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | يحصل أو يعيّن URL. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

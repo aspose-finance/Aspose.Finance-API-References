@@ -1,14 +1,14 @@
 ---
-title: AdjustmentDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ التعديل.
+title: "AdjustmentDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ التعديل."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/adjustment/adjustmentdate/
 ---
 ## Adjustment.AdjustmentDate property
 
-يحصل أو يعيّن تاريخ التعديل.
+يحصل أو يضبط تاريخ التعديل.
 
 ```csharp
 public string AdjustmentDate { get; set; }
@@ -20,4 +20,4 @@ public string AdjustmentDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../adjustment)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

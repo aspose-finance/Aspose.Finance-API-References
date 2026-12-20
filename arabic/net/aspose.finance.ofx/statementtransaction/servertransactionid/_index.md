@@ -1,14 +1,14 @@
 ---
-title: ServerTransactionId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف المعاملة المخصص من الخادم.
+title: "ServerTransactionId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين معرّف المعاملة المخصص من الخادم."
 type: docs
 weight: 190
 url: /ar/net/aspose.finance.ofx/statementtransaction/servertransactionid/
 ---
 ## StatementTransaction.ServerTransactionId property
 
-يحصل أو يعيّن معرف المعاملة المخصص من الخادم.
+الحصول أو تعيين معرّف المعاملة المخصص من الخادم.
 
 ```csharp
 public string ServerTransactionId { get; set; }
@@ -20,4 +20,4 @@ public string ServerTransactionId { get; set; }
 * namespace [Aspose.Finance.Ofx](../../statementtransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

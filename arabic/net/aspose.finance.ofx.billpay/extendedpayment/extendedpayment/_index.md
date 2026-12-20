@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayment
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من فئة ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment.
+title: "ExtendedPayment"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/extendedpayment/extendedpayment/
 ---
 ## ExtendedPayment constructor
 
-إنشاء نسخة جديدة من فئة [`ExtendedPayment`](../../extendedpayment).
+يُنشئ مثيلاً جديدًا من [`ExtendedPayment`](../../extendedpayment) فئة.
 
 ```csharp
 public ExtendedPayment()
@@ -20,4 +20,4 @@ public ExtendedPayment()
 * namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

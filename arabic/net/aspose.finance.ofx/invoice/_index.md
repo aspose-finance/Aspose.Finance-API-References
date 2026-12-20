@@ -1,6 +1,6 @@
 ---
 title: "Invoice"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة الفاتورة."
 type: docs
 weight: 3700
@@ -29,13 +29,13 @@ public class Invoice
 | [InvoiceDate](../../aspose.finance.ofx/invoice/invoicedate) { get; set; } | يحصل أو يعيّن تاريخ تطبيق الفاتورة. |
 | [InvoiceDescription](../../aspose.finance.ofx/invoice/invoicedescription) { get; set; } | يحصل أو يعيّن وصف الفاتورة. |
 | [InvoiceNumber](../../aspose.finance.ofx/invoice/invoicenumber) { get; set; } | يحصل أو يعيّن رقم الفاتورة المرتبط بالدفع. |
-| [InvoicePaidAmount](../../aspose.finance.ofx/invoice/invoicepaidamount) { get; set; } | يحصل أو يعيّن مبلغ الفاتورة التي يتم دفعها |
+| [InvoicePaidAmount](../../aspose.finance.ofx/invoice/invoicepaidamount) { get; set; } | يحصل أو يعيّن مبلغ الفاتورة المدفوعة |
 | [InvoiceTotalAmount](../../aspose.finance.ofx/invoice/invoicetotalamount) { get; set; } | يحصل أو يعيّن إجمالي مبلغ الفاتورة. |
-| [LineItems](../../aspose.finance.ofx/invoice/lineitems) { get; set; } | يحصل أو يعيّن مجموعة [`LineItem`](../lineitem). |
+| [LineItems](../../aspose.finance.ofx/invoice/lineitems) { get; set; } | يحصل أو يعيّن مجموعة الـ[`LineItem`](../lineitem). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "LoanMailTransactionResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة معاملة بريد القرض."
 type: docs
 weight: 3910
@@ -18,17 +18,17 @@ public class LoanMailTransactionResponse : AbstractTransactionResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMailTransactionResponse](loanmailtransactionresponse)() | يقوم بإنشاء نسخة جديدة من الفئة [`LoanMailTransactionResponse`](../loanmailtransactionresponse). |
+| [LoanMailTransactionResponse](loanmailtransactionresponse)() | ينشئ مثلاً جديداً من الفئة [`LoanMailTransactionResponse`](../loanmailtransactionresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [LoanMailResponse](../../aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailresponse) { get; set; } | يحصل أو يعيّن الـ [`LoanMailResponse`](./loanmailresponse). |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanmailtransactionresponse/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | الحصول أو تعيين [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [LoanMailResponse](../../aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailresponse) { get; set; } | الحصول أو تعيين الـ[`LoanMailResponse`](./loanmailresponse). |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanmailtransactionresponse/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | يحصل أو يضبط الـ [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class LoanMailTransactionResponse : AbstractTransactionResponse
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

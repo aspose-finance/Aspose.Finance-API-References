@@ -1,14 +1,14 @@
 ---
-title: GetConceptById
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على السياق الذي له المعرف المحدد.
+title: "GetConceptById"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على السياق الذي لديه المعرف المحدد."
 type: docs
 weight: 180
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
 ---
 ## InlineXbrlDocument.GetConceptById method
 
-يحصل على السياق الذي له المعرف المحدد.
+يحصل على السياق الذي لديه المعرف المحدد.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
@@ -29,4 +29,4 @@ public Concept GetConceptById(string conceptId)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

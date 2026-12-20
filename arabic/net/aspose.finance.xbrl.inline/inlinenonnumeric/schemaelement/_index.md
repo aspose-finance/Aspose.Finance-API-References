@@ -1,14 +1,14 @@
 ---
-title: SchemaElement
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول على المفهوم من InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric.
+title: "SchemaElement"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مفهوم InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement/
 ---
 ## InlineNonnumeric.SchemaElement property
 
-الحصول على المفهوم من [`InlineNonnumeric`](../../inlinenonnumeric).
+يحصل على مفهوم [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public Concept SchemaElement { get; }
@@ -21,4 +21,4 @@ public Concept SchemaElement { get; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

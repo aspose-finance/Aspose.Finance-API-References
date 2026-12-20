@@ -1,7 +1,7 @@
 ---
-title: ReferenceArcs
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة ReferenceArcaspose.finance.xbrl/referencearc.
+title: "ReferenceArcs"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة ReferenceArcaspose.finance.xbrl/referencearc."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/referencelink/referencearcs/
@@ -21,4 +21,4 @@ public List<ReferenceArc> ReferenceArcs { get; }
 * namespace [Aspose.Finance.Xbrl](../../referencelink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

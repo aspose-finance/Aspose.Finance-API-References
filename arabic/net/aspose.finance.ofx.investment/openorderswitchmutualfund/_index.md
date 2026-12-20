@@ -1,14 +1,14 @@
 ---
 title: "OpenOrderSwitchMutualFund"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب تحويل الصندوق المشترك المفتوح."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة أمر تبديل الصندوق المشترك المفتوح."
 type: docs
 weight: 3330
 url: /ar/net/aspose.finance.ofx.investment/openorderswitchmutualfund/
 ---
 ## OpenOrderSwitchMutualFund class
 
-فئة طلب تحويل الصندوق المشترك المفتوح.
+فئة أمر تبديل الصندوق المشترك المفتوح.
 
 ```csharp
 public class OpenOrderSwitchMutualFund : AbstractOpenOrder
@@ -18,13 +18,13 @@ public class OpenOrderSwitchMutualFund : AbstractOpenOrder
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrderSwitchMutualFund](openorderswitchmutualfund)() | ينشئ مثلاً جديداً من الفئة [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund). |
+| [OpenOrderSwitchMutualFund](openorderswitchmutualfund)() | ينشئ مثيلاً جديداً من الفئة [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ [`GeneralOpenOrder`](../generalopenorder). |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | يحصل أو يعيّن الـ[`GeneralOpenOrder`](../generalopenorder). |
 | [SecurityId](../../aspose.finance.ofx.investment/openorderswitchmutualfund/securityid) { get; set; } | يحصل أو يضبط الـ[`SecurityId`](./securityid). |
 | [SwitchAll](../../aspose.finance.ofx.investment/openorderswitchmutualfund/switchall) { get; set; } | يحصل أو يضبط ما إذا كان يتم تبديل الحيازة بالكامل. |
 | [UnitType](../../aspose.finance.ofx.investment/openorderswitchmutualfund/unittype) { get; set; } | يحصل أو يضبط ما تمثله الوحدات. |
@@ -35,4 +35,4 @@ public class OpenOrderSwitchMutualFund : AbstractOpenOrder
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

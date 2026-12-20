@@ -1,6 +1,6 @@
 ---
 title: "LoanMailResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة بريد القرض."
 type: docs
 weight: 3870
@@ -18,18 +18,18 @@ public class LoanMailResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanMailResponse](loanmailresponse)() | يُنشئ مثيلاً جديدًا لفئة [`LoanMailResponse`](../loanmailresponse). |
+| [LoanMailResponse](loanmailresponse)() | تهيئة نسخة جديدة من الفئة [`LoanMailResponse`](../loanmailresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailresponse/loanaccountfrom) { get; set; } | يحصل أو يعيّن قيمة من [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
-| [Mail](../../aspose.finance.ofx.loan/loanmailresponse/mail) { get; set; } | يحصل أو يعيّن الـ[`Mail`](./mail). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailresponse/loanaccountfrom) { get; set; } | الحصول أو تعيين المصدر لـ [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [Mail](../../aspose.finance.ofx.loan/loanmailresponse/mail) { get; set; } | يحصل أو يعيّن [`Mail`](./mail). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

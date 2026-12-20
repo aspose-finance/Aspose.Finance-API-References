@@ -1,14 +1,14 @@
 ---
-title: BillDetailRows
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة BillDetailRowaspose.finance.ofx.billerdelivery/billdetailrow.
+title: "BillDetailRows"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من BillDetailRowaspose.finance.ofx.billerdelivery/billdetailrow."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailrows/
 ---
 ## BillDetailTable.BillDetailRows property
 
-يحصل أو يضبط مجموعة [`BillDetailRow`](../../billdetailrow).
+يحصل أو يعيّن مجموعة من [`BillDetailRow`](../../billdetailrow).
 
 ```csharp
 public List<BillDetailRow> BillDetailRows { get; set; }
@@ -21,4 +21,4 @@ public List<BillDetailRow> BillDetailRows { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

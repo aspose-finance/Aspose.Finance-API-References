@@ -1,14 +1,14 @@
 ---
-title: MessageType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة MessageTypeaspose.finance.ofx/messagetype.
+title: "MessageType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من MessageTypeaspose.finance.ofx/messagetype class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/messagetype/messagetype/
 ---
 ## MessageType constructor
 
-ينشئ مثيلاً جديداً من الفئة [`MessageType`](../../messagetype).
+ينشئ مثيلًا جديدًا من [`MessageType`](../../messagetype) class.
 
 ```csharp
 public MessageType()
@@ -20,4 +20,4 @@ public MessageType()
 * namespace [Aspose.Finance.Ofx](../../messagetype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

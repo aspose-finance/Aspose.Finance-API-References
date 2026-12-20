@@ -1,14 +1,14 @@
 ---
-title: ServiceStatus
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن حالة الخدمة.
+title: "ServiceStatus"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين حالة الخدمة."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.signup/accountresponse/servicestatus/
 ---
 ## AccountResponse.ServiceStatus property
 
-يحصل أو يعيّن حالة الخدمة.
+الحصول أو تعيين حالة الخدمة.
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
@@ -21,4 +21,4 @@ public ServiceStatusEnum ServiceStatus { get; set; }
 * namespace [Aspose.Finance.Ofx.Signup](../../accountresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

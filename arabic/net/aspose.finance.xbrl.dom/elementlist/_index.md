@@ -1,14 +1,14 @@
 ---
 title: "ElementList"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "قائمة العنصر."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "قائمة العناصر."
 type: docs
 weight: 6710
 url: /ar/net/aspose.finance.xbrl.dom/elementlist/
 ---
 ## ElementList class
 
-قائمة العنصر.
+قائمة العناصر.
 
 ```csharp
 public class ElementList : IEnumerable<Element>
@@ -26,7 +26,7 @@ public class ElementList : IEnumerable<Element>
 | الاسم | الوصف |
 | --- | --- |
 | [Add](../../aspose.finance.xbrl.dom/elementlist/add)(Element) | يضيف العنصر إلى نهاية القائمة. |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator)() | يعيد عدادًا يتنقل عبر القائمة. |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator)() | يرجع عدادًا يتكرر عبر القائمة. |
 
 ### انظر أيضًا
 
@@ -34,4 +34,4 @@ public class ElementList : IEnumerable<Element>
 * namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

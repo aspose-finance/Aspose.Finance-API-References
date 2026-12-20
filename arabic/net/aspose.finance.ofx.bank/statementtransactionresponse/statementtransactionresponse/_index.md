@@ -1,14 +1,14 @@
 ---
-title: StatementTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديداً من الفئة StatementTransactionResponseaspose.finance.ofx.bank/statementtransactionresponse.
+title: "StatementTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة StatementTransactionResponseaspose.finance.ofx.bank/statementtransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.bank/statementtransactionresponse/statementtransactionresponse/
 ---
 ## StatementTransactionResponse constructor
 
-ينشئ مثيلاً جديداً من الفئة [`StatementTransactionResponse`](../../statementtransactionresponse).
+إنشاء نسخة جديدة من الفئة [`StatementTransactionResponse`](../../statementtransactionresponse).
 
 ```csharp
 public StatementTransactionResponse()
@@ -20,4 +20,4 @@ public StatementTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

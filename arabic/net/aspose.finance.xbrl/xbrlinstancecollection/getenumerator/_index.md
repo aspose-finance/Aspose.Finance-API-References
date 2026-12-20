@@ -1,7 +1,7 @@
 ---
-title: GetEnumerator
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يعيد عدّادًا يتنقل عبر المجموعة.
+title: "GetEnumerator"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يعيد عدّادًا يتنقل عبر المجموعة."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.xbrl/xbrlinstancecollection/getenumerator/
@@ -16,7 +16,7 @@ public IEnumerator<XbrlInstance> GetEnumerator()
 
 ### قيمة الإرجاع
 
-مُعدِّد يمكن استخدامه للتنقل عبر المجموعة.
+مُعدد يمكن استخدامه للتنقل عبر المجموعة.
 
 ### انظر أيضًا
 
@@ -25,4 +25,4 @@ public IEnumerator<XbrlInstance> GetEnumerator()
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

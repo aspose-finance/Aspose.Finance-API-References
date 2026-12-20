@@ -1,14 +1,14 @@
 ---
 title: "City"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين مدينة عنوان المقترض."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مدينة عنوان المقترض."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.tax1098/borroweraddress/city/
 ---
 ## BorrowerAddress.City property
 
-الحصول أو تعيين مدينة عنوان المقترض.
+يحصل أو يضبط مدينة عنوان المقترض.
 
 ```csharp
 public string City { get; set; }
@@ -20,4 +20,4 @@ public string City { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

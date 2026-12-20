@@ -1,7 +1,7 @@
 ---
-title: Tax1099TransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة من Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest.
+title: "Tax1099TransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/tax1099requestmessagesetv1/tax1099transactionrequests/
@@ -21,4 +21,4 @@ public List<Tax1099TransactionRequest> Tax1099TransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../tax1099requestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: رمز التعديل
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن إمكانية تضمين ما يصل إلى تسعة رموز تعديل على مستوى الملخص.
+title: "ADJCode"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين يمكن أن تشمل ما يصل إلى تسعة رموز تعديل على مستوى الملخص."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.tax1099/proceedsummary_v100/adjcode/
 ---
 ## ProceedSummary_V100.ADJCode property
 
-يحصل أو يعيّن إمكانية تضمين ما يصل إلى تسعة رموز تعديل على مستوى الملخص.
+الحصول أو تعيين يمكن أن تشمل ما يصل إلى تسعة رموز تعديل على مستوى الملخص.
 
 ```csharp
 public string ADJCode { get; set; }
@@ -20,4 +20,4 @@ public string ADJCode { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

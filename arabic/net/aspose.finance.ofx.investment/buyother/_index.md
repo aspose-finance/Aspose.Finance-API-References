@@ -1,6 +1,6 @@
 ---
 title: "BuyOther"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة معاملة شراء أخرى للاستثمار."
 type: docs
 weight: 2720
@@ -18,13 +18,13 @@ public class BuyOther : AbstractInvestmentBuyTransaction
 
 | الاسم | الوصف |
 | --- | --- |
-| [BuyOther](buyother)() | ينشئ مثيلاً جديدًا من فئة [`BuyOther`](../buyother). |
+| [BuyOther](buyother)() | يُنشئ مثيلاً جديدًا من الفئة [`BuyOther`](../buyother). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | يحصل أو يضبط الـ [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | الحصول أو تعيين الـ [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class BuyOther : AbstractInvestmentBuyTransaction
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

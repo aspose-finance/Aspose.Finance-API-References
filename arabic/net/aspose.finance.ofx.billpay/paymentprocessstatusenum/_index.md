@@ -1,6 +1,6 @@
 ---
 title: "PaymentProcessStatusEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد حالة معالجة الدفع."
 type: docs
 weight: 1200
@@ -19,7 +19,7 @@ public enum PaymentProcessStatusEnum
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | CANCELEDON | `0` | المستخدم ألغى الدفع |
-| WILLPROCESSON | `1` | سيتم معالجتها |
+| WILLPROCESSON | `1` | سيتم معالجته |
 | PROCESSEDON | `2` | تمت معالجته للدفع |
 | NOFUNDSON | `3` | الأموال غير متوفرة لإجراء الدفع |
 | FAILEDON | `4` | غير قادر على إجراء الدفع لأسباب غير محددة |
@@ -29,4 +29,4 @@ public enum PaymentProcessStatusEnum
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

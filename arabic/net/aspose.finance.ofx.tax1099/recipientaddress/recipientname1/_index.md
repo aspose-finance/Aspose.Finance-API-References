@@ -1,14 +1,14 @@
 ---
-title: RecipientName1
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط اسم سطر 1 للمستلم.
+title: "RecipientName1"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط اسم سطر المستلم 1."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx.tax1099/recipientaddress/recipientname1/
 ---
 ## RecipientAddress.RecipientName1 property
 
-Gets or sets the name of recipient, line 1.
+يحصل أو يضبط اسم المستلم، السطر 1.
 
 ```csharp
 public string RecipientName1 { get; set; }
@@ -20,4 +20,4 @@ public string RecipientName1 { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

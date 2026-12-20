@@ -1,6 +1,6 @@
 ---
 title: "PaymentSyncRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب مزامنة الدفع."
 type: docs
 weight: 1240
@@ -18,19 +18,19 @@ public class PaymentSyncRequest : AbstractSyncRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PaymentSyncRequest](paymentsyncrequest)() | ينشئ مثلاً جديدًا من الفئة [`PaymentSyncRequest`](../paymentsyncrequest). |
+| [PaymentSyncRequest](paymentsyncrequest)() | يقوم بإنشاء نسخة جديدة من الفئة [`PaymentSyncRequest`](../paymentsyncrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentsyncrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن الـ from لـ [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
-| [OfxExtension](../../aspose.finance.ofx.billpay/paymentsyncrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [PaymentTransactionRequests](../../aspose.finance.ofx.billpay/paymentsyncrequest/paymenttransactionrequests) { get; set; } | يحصل أو يعيّن مجموعة [`PaymentTransactionRequest`](../paymenttransactionrequest). |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | الحصول أو تعيين ما إذا كان هناك طلب لتحديث الحالة الحالية. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | إذا كان الجواب نعم، لا تقم بمعالجة الطلبات إذا كان رمز العميل غير صالح. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | الحصول أو تعيين الرمز. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | الحصول أو تعيين ما إذا كان الطلب يقتصر على الرمز الحالي فقط دون السجل. |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentsyncrequest/bankaccountfrom) { get; set; } | يحصل أو يعيّن المصدر من [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [OfxExtension](../../aspose.finance.ofx.billpay/paymentsyncrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PaymentTransactionRequests](../../aspose.finance.ofx.billpay/paymentsyncrequest/paymenttransactionrequests) { get; set; } | يحصل أو يعيّن مجموعة الـ [`PaymentTransactionRequest`](../paymenttransactionrequest). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | يحصل أو يضبط ما إذا كان هناك طلب لتحديث الحالة الحالية. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | إذا كان نعم، لا تقم بمعالجة الطلبات إذا كان رمز العميل غير صالح. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | يحصل أو يضبط الرمز. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | يحصل أو يضبط ما إذا كان الطلب للرمز الحالي فقط دون السجل. |
 
 ### انظر أيضًا
 
@@ -38,4 +38,4 @@ public class PaymentSyncRequest : AbstractSyncRequest
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

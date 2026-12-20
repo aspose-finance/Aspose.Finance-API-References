@@ -1,7 +1,7 @@
 ---
-title: Item
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل ويضبط عنصر XbrlInstanceaspose.finance.xbrl/xbrlinstance في الفهرس المحدد داخل المجموعة.
+title: "Item"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل ويضبط عنصر XbrlInstanceaspose.finance.xbrl/xbrlinstance في الفهرس المحدد داخل المجموعة."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl/xbrlinstancecollection/item/
@@ -16,7 +16,7 @@ public XbrlInstance this[int index] { get; set; }
 
 | معامل | الوصف |
 | --- | --- |
-| index | الفهرس الصفري للعنصر. |
+| index | الفهرس القائم على الصفر للعنصر. |
 
 ### قيمة الإرجاع
 
@@ -29,4 +29,4 @@ public XbrlInstance this[int index] { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BasisNotShown
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الأساس غير المعروض.
+title: "BasisNotShown"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن الأساس غير المعروض."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.tax1099/proceeddescription_v100/basisnotshown/
 ---
 ## ProceedDescription_V100.BasisNotShown property
 
-يحصل أو يضبط الأساس غير المعروض.
+يحصل أو يعيّن الأساس غير المعروض.
 
 ```csharp
 public bool BasisNotShown { get; set; }
@@ -20,4 +20,4 @@ public bool BasisNotShown { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

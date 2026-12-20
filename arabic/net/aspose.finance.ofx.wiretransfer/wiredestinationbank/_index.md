@@ -1,6 +1,6 @@
 ---
 title: "WireDestinationBank"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة بنك المستفيد."
 type: docs
 weight: 6400
@@ -18,7 +18,7 @@ public class WireDestinationBank
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireDestinationBank](wiredestinationbank)() | ينشئ مثيلاً جديداً من الفئة [`WireDestinationBank`](../wiredestinationbank). |
+| [WireDestinationBank](wiredestinationbank)() | يُنشئ مثلاً جديداً من فئة [`WireDestinationBank`](../wiredestinationbank). |
 
 ## الخصائص
 
@@ -31,4 +31,4 @@ public class WireDestinationBank
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

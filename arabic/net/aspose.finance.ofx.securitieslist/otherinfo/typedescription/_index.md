@@ -1,14 +1,14 @@
 ---
-title: TypeDescription
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن وصف نوع الورقة المالية.
+title: "TypeDescription"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط وصف نوع الورقة المالية."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.securitieslist/otherinfo/typedescription/
 ---
 ## OtherInfo.TypeDescription property
 
-يحصل أو يعيّن وصف نوع الورقة المالية.
+يحصل أو يضبط وصف نوع الورقة المالية.
 
 ```csharp
 public string TypeDescription { get; set; }
@@ -20,4 +20,4 @@ public string TypeDescription { get; set; }
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

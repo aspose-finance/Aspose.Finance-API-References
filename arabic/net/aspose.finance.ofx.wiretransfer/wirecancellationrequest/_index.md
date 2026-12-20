@@ -1,6 +1,6 @@
 ---
 title: "WireCancellationRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب إلغاء التحويل البنكي."
 type: docs
 weight: 6380
@@ -18,13 +18,13 @@ public class WireCancellationRequest : AbstractWireRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [WireCancellationRequest](wirecancellationrequest)() | ينشئ مثلاً جديداً من الفئة [`WireCancellationRequest`](../wirecancellationrequest). |
+| [WireCancellationRequest](wirecancellationrequest)() | ينشئ مثيلًا جديدًا من الفئة [`WireCancellationRequest`](../wirecancellationrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid) { get; set; } | يحصل أو يعيّن الـ ID للتحويل للإلغاء. |
+| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid) { get; set; } | يحصل أو يعيّن معرف التحويل لإلغائه. |
 
 ### انظر أيضًا
 
@@ -32,4 +32,4 @@ public class WireCancellationRequest : AbstractWireRequest
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

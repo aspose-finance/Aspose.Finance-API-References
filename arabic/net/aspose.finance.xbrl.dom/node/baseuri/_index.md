@@ -1,14 +1,14 @@
 ---
-title: BaseURI
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets the absolute base URI of this node or null if the implementation wasnt able to obtain an absolute URI.
+title: "BaseURI"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على عنوان URI الأساسي المطلق لهذا العقد أو null إذا لم يتمكن التنفيذ من الحصول على عنوان URI مطلق."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.dom/node/baseuri/
 ---
 ## Node.BaseURI property
 
-يحصل على عنوان URI الأساسي المطلق لهذه العقدة أو null إذا لم يتمكن التنفيذ من الحصول على عنوان URI مطلق.
+يحصل على URI القاعدة المطلق لهذا العقد أو null إذا لم يتمكن التنفيذ من الحصول على URI مطلق.
 
 ```csharp
 public virtual string BaseURI { get; }
@@ -20,4 +20,4 @@ public virtual string BaseURI { get; }
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

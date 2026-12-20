@@ -1,14 +1,14 @@
 ---
-title: FICertificateId
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن معرف شهادة الخادم المستخدمة للتشفير.
+title: "FICertificateId"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن معرّف شهادة الخادم المستخدمة للتشفير."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.signon/challengeresponse/ficertificateid/
 ---
 ## ChallengeResponse.FICertificateId property
 
-يحصل أو يعيّن معرف شهادة الخادم المستخدمة للتشفير.
+يحصل أو يعيّن معرّف شهادة الخادم المستخدمة للتشفير.
 
 ```csharp
 public string FICertificateId { get; set; }
@@ -20,4 +20,4 @@ public string FICertificateId { get; set; }
 * namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

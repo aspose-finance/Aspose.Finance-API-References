@@ -1,6 +1,6 @@
 ---
 title: "AccountRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب خدمة الحساب."
 type: docs
 weight: 5510
@@ -18,18 +18,18 @@ public class AccountRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [AccountRequest](accountrequest)() | ينشئ مثيلًا جديدًا من الفئة [`AccountRequest`](../accountrequest) class. |
+| [AccountRequest](accountrequest)() | يُنشئ مثلاً جديدًا من [`AccountRequest`](../accountrequest) الفئة. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Service](../../aspose.finance.ofx.signup/accountrequest/service) { get; set; } | يحصل أو يعيّن الخدمة التي سيتم إضافتها/تغييرها/حذفها. |
-| [ServiceAction](../../aspose.finance.ofx.signup/accountrequest/serviceaction) { get; set; } | يحصل أو يعيّن الـ [`ServiceAdd`](../serviceadd) أو [`ServiceChange`](../servicechange) أو [`ServiceDelete`](../servicedelete). |
+| [Service](../../aspose.finance.ofx.signup/accountrequest/service) { get; set; } | الحصول أو تعيين الخدمة التي سيتم إضافتها/تغييرها/حذفها. |
+| [ServiceAction](../../aspose.finance.ofx.signup/accountrequest/serviceaction) { get; set; } | الحصول أو تعيين الـ [`ServiceAdd`](../serviceadd) أو [`ServiceChange`](../servicechange) أو [`ServiceDelete`](../servicedelete). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

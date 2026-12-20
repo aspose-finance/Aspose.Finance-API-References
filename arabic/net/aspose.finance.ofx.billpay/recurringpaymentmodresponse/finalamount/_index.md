@@ -1,14 +1,14 @@
 ---
-title: FinalAmount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مقدار الدفعة النهائية.
+title: "FinalAmount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مبلغ الدفعة النهائية."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount/
 ---
 ## RecurringPaymentModResponse.FinalAmount property
 
-يحصل أو يضبط مقدار الدفعة النهائية.
+يحصل أو يعيّن مبلغ الدفعة النهائية.
 
 ```csharp
 public string FinalAmount { get; set; }
@@ -20,4 +20,4 @@ public string FinalAmount { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

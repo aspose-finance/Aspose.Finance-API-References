@@ -1,14 +1,14 @@
 ---
-title: RecipientAccount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين رقم حساب المستلم.
+title: "RecipientAccount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن رقم حساب المستلم."
 type: docs
 weight: 170
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099int_v100/recipientaccount/
 ---
 ## Tax1099INT_V100.RecipientAccount property
 
-يحصل أو يعيّن رقم حساب المستلم.
+الحصول أو تعيين رقم حساب المستلم.
 
 ```csharp
 public string RecipientAccount { get; set; }
@@ -20,4 +20,4 @@ public string RecipientAccount { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

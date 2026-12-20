@@ -1,14 +1,14 @@
 ---
-title: StopCheckTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة StopCheckTransactionRequestaspose.finance.ofx.bank/stopchecktransactionrequest.
+title: "StopCheckTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مجموعة من StopCheckTransactionRequestaspose.finance.ofx.bank/stopchecktransactionrequest."
 type: docs
 weight: 110
 url: /ar/net/aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests/
 ---
 ## BankRequestMessageSetV1.StopCheckTransactionRequests property
 
-يحصل أو يضبط مجموعة [`StopCheckTransactionRequest`](../../../aspose.finance.ofx.bank/stopchecktransactionrequest).
+يحصل أو يعيّن مجموعة من [`StopCheckTransactionRequest`](../../../aspose.finance.ofx.bank/stopchecktransactionrequest).
 
 ```csharp
 public List<StopCheckTransactionRequest> StopCheckTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<StopCheckTransactionRequest> StopCheckTransactionRequests { get; set
 * namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

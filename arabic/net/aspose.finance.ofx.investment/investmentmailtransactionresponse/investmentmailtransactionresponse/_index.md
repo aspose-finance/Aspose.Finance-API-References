@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء مثيل جديد من InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse class.
+title: "InvestmentMailTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailtransactionresponse/
 ---
 ## InvestmentMailTransactionResponse constructor
 
-إنشاء مثيل جديد من [`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse) class.
+إنشاء نسخة جديدة من [`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse) فئة.
 
 ```csharp
 public InvestmentMailTransactionResponse()
@@ -20,4 +20,4 @@ public InvestmentMailTransactionResponse()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

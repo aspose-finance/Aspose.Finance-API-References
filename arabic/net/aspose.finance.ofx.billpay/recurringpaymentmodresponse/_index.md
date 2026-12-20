@@ -1,6 +1,6 @@
 ---
 title: "RecurringPaymentModResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة تعديل الدفع المتكرر."
 type: docs
 weight: 1310
@@ -18,18 +18,18 @@ public class RecurringPaymentModResponse : AbstractRecurringPaymentResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [RecurringPaymentModResponse](recurringpaymentmodresponse)() | ينشئ مثلاً جديدًا من الفئة [`RecurringPaymentModResponse`](../recurringpaymentmodresponse). |
+| [RecurringPaymentModResponse](recurringpaymentmodresponse)() | يقوم بإنشاء نسخة جديدة من الفئة [`RecurringPaymentModResponse`](../recurringpaymentmodresponse). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount) { get; set; } | يحصل أو يضبط مقدار الدفعة النهائية. |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount) { get; set; } | يحصل أو يضبط مقدار الدفعة الأولية. |
-| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending) { get; set; } | صحيح إذا طلب العميل أن يقوم الخادم بتعديل المدفوعات المعلقة والمستقبلية. خطأ إذا لم يطلب العميل أن يقوم الخادم بتعديل المدفوعات المعلقة والمستقبلية. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/paymentinfo) { get; set; } | يحصل أو يضبط الـ[`PaymentInfo`](./paymentinfo). |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringinstructions) { get; set; } | يحصل أو يضبط الـ[`RecurringInstructions`](./recurringinstructions). |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | يحصل أو يضبط المعرف المخصص من الخادم لهذه المعاملة. |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount) { get; set; } | يحصل أو يعيّن مبلغ الدفعة النهائية. |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount) { get; set; } | يحصل أو يعيّن مبلغ الدفعة الأولية. |
+| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending) { get; set; } | صحيح إذا طلب العميل من الخادم تعديل المدفوعات المعلقة والمستقبلية. خطأ إذا لم يطلب العميل من الخادم تعديل المدفوعات المعلقة والمستقبلية. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/paymentinfo) { get; set; } | يحصل أو يعيّن الـ[`PaymentInfo`](./paymentinfo). |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringinstructions) { get; set; } | يحصل أو يعيّن الـ[`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | يحصل أو يعيّن المعرف المخصص من الخادم لهذه المعاملة. |
 
 ### انظر أيضًا
 
@@ -37,4 +37,4 @@ public class RecurringPaymentModResponse : AbstractRecurringPaymentResponse
 * namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

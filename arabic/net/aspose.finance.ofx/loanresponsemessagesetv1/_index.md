@@ -1,6 +1,6 @@
 ---
 title: "LoanResponseMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة مجموعة رسائل استجابة القرض الإصدار 1."
 type: docs
 weight: 4140
@@ -18,7 +18,7 @@ public class LoanResponseMessageSetV1 : AbstractResponseMessageSet
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoanResponseMessageSetV1](loanresponsemessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`LoanResponseMessageSetV1`](../loanresponsemessagesetv1) class. |
+| [LoanResponseMessageSetV1](loanresponsemessagesetv1)() | ينشئ مثلاً جديدًا من الفئة [`LoanResponseMessageSetV1`](../loanresponsemessagesetv1). |
 
 ## الخصائص
 
@@ -36,4 +36,4 @@ public class LoanResponseMessageSetV1 : AbstractResponseMessageSet
 * namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

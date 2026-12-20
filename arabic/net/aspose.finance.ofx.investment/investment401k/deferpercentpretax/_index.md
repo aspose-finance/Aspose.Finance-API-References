@@ -1,14 +1,14 @@
 ---
-title: DeferPercentPreTax
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين نسبة راتب الموظف المؤجلة قبل الضريبة.
+title: "نسبة التأجيل قبل الضريبة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين النسبة المئوية لراتب الموظف المؤجل قبل الضريبة."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.investment/investment401k/deferpercentpretax/
 ---
 ## Investment401k.DeferPercentPreTax property
 
-الحصول أو تعيين نسبة راتب الموظف المؤجلة قبل الضريبة.
+الحصول أو تعيين النسبة المئوية لراتب الموظف المؤجل قبل الضريبة.
 
 ```csharp
 public string DeferPercentPreTax { get; set; }
@@ -20,4 +20,4 @@ public string DeferPercentPreTax { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

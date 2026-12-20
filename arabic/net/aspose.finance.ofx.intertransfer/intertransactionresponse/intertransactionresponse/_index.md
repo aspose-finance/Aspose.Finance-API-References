@@ -1,14 +1,14 @@
 ---
-title: InterTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من الفئة InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse.
+title: "InterTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُهيئ نسخة جديدة من الفئة InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.intertransfer/intertransactionresponse/intertransactionresponse/
 ---
 ## InterTransactionResponse constructor
 
-إنشاء نسخة جديدة من الفئة [`InterTransactionResponse`](../../intertransactionresponse).
+يُهيئ نسخة جديدة من الفئة [`InterTransactionResponse`](../../intertransactionresponse).
 
 ```csharp
 public InterTransactionResponse()
@@ -20,4 +20,4 @@ public InterTransactionResponse()
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../intertransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

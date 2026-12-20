@@ -1,14 +1,14 @@
 ---
-title: LocalTaxWithheldAggregate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من فئة LocalTaxWithheldAggregateaspose.finance.ofx.tax1099/localtaxwithheldaggregate.
+title: "LocalTaxWithheldAggregate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثالا جديدا من الفئة LocalTaxWithheldAggregateaspose.finance.ofx.tax1099/localtaxwithheldaggregate class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localtaxwithheldaggregate/
 ---
 ## LocalTaxWithheldAggregate constructor
 
-تهيئة نسخة جديدة من فئة [`LocalTaxWithheldAggregate`](../../localtaxwithheldaggregate).
+ينشئ مثالا جديدا من الفئة [`LocalTaxWithheldAggregate`](../../localtaxwithheldaggregate) class.
 
 ```csharp
 public LocalTaxWithheldAggregate()
@@ -20,4 +20,4 @@ public LocalTaxWithheldAggregate()
 * namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

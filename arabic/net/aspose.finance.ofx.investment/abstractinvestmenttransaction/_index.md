@@ -1,6 +1,6 @@
 ---
 title: "AbstractInvestmentTransaction"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "الفئة الأساسية المجردة للمعاملات الاستثمارية غير المتعلقة بالشراء/البيع."
 type: docs
 weight: 2640
@@ -26,4 +26,4 @@ public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

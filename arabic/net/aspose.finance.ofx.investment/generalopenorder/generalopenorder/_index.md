@@ -1,14 +1,14 @@
 ---
-title: GeneralOpenOrder
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا من الفئة GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder.
+title: "GeneralOpenOrder"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/generalopenorder/generalopenorder/
 ---
 ## GeneralOpenOrder constructor
 
-يُنشئ مثيلًا جديدًا من الفئة [`GeneralOpenOrder`](../../generalopenorder).
+إنشاء نسخة جديدة من الفئة [`GeneralOpenOrder`](../../generalopenorder).
 
 ```csharp
 public GeneralOpenOrder()
@@ -20,4 +20,4 @@ public GeneralOpenOrder()
 * namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

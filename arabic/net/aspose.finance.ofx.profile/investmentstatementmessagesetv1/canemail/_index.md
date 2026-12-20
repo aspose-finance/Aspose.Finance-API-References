@@ -1,7 +1,7 @@
 ---
-title: CanEmail
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط ما إذا كان FI يدعم البريد الإلكتروني للاستثمار.
+title: "CanEmail"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط ما إذا كان FI يدعم البريد الإلكتروني للاستثمار."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/canemail/
@@ -20,4 +20,4 @@ public bool CanEmail { get; set; }
 * namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

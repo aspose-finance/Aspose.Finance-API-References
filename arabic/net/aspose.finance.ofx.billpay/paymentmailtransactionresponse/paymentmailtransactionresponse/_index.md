@@ -1,14 +1,14 @@
 ---
-title: PaymentMailTransactionResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بتهيئة نسخة جديدة من الفئة PaymentMailTransactionResponseaspose.finance.ofx.billpay/paymentmailtransactionresponse.
+title: "PaymentMailTransactionResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من PaymentMailTransactionResponseaspose.finance.ofx.billpay/paymentmailtransactionresponse فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailtransactionresponse/
 ---
 ## PaymentMailTransactionResponse constructor
 
-يقوم بتهيئة نسخة جديدة من الفئة [`PaymentMailTransactionResponse`](../../paymentmailtransactionresponse).
+يقوم بإنشاء نسخة جديدة من [`PaymentMailTransactionResponse`](../../paymentmailtransactionresponse) فئة.
 
 ```csharp
 public PaymentMailTransactionResponse()
@@ -20,4 +20,4 @@ public PaymentMailTransactionResponse()
 * namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: "Show"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط سمة العرض للرابط البسيط."
+title: "عرض"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط خاصية العرض للارتباط البسيط."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.xbrl/simplelink/show/
 ---
 ## SimpleLink.Show property
 
-يحصل أو يضبط سمة العرض للرابط البسيط.
+يحصل أو يضبط خاصية العرض للارتباط البسيط.
 
 ```csharp
 public string Show { get; set; }
@@ -20,4 +20,4 @@ public string Show { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../simplelink)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

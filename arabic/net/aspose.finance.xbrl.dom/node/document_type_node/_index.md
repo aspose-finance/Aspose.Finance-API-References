@@ -1,6 +1,6 @@
 ---
 title: "DOCUMENT_TYPE_NODE"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "نوع عقدة نوع المستند."
 type: docs
 weight: 220
@@ -20,4 +20,4 @@ public const ushort DOCUMENT_TYPE_NODE;
 * namespace [Aspose.Finance.Xbrl.Dom](../../node)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: TransferProcessingDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن تاريخ معالجة التحويل.
+title: "TransferProcessingDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ معالجة التحويل."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/
 ---
 ## TransferProcessingStatus.TransferProcessingDate property
 
-يحصل أو يعيّن تاريخ معالجة التحويل.
+يحصل أو يضبط تاريخ معالجة التحويل.
 
 ```csharp
 public string TransferProcessingDate { get; set; }
@@ -20,4 +20,4 @@ public string TransferProcessingDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

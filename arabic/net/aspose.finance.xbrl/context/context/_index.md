@@ -1,14 +1,14 @@
 ---
-title: السياق
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلًا جديدًا من الفئة Contextaspose.finance.xbrl/context.
+title: "السياق"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديداً من الفئة Contextaspose.finance.xbrl/context."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/context/context/
 ---
 ## Context constructor
 
-ينشئ مثيلًا جديدًا من الفئة [`Context`](../../context).
+ينشئ مثيلاً جديداً من الفئة [`Context`](../../context).
 
 ```csharp
 public Context(ContextPeriod period, ContextEntity entity)
@@ -16,8 +16,8 @@ public Context(ContextPeriod period, ContextEntity entity)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| period | ContextPeriod | فترة السياق. |
-| entity | ContextEntity | كيان السياق. |
+| فترة | ContextPeriod | فترة السياق. |
+| كيان | ContextEntity | كيان السياق. |
 
 ### انظر أيضًا
 
@@ -27,4 +27,4 @@ public Context(ContextPeriod period, ContextEntity entity)
 * namespace [Aspose.Finance.Xbrl](../../context)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

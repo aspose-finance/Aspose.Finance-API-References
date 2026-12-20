@@ -1,7 +1,7 @@
 ---
-title: PaymentsAndCredits
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن إجمالي المدفوعات والاعتمادات.
+title: "PaymentsAndCredits"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن إجمالي المدفوعات والاعتمادات."
 type: docs
 weight: 260
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/paymentsandcredits/
@@ -20,4 +20,4 @@ public string PaymentsAndCredits { get; set; }
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanTransactionList
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: إنشاء نسخة جديدة من فئة LoanTransactionListaspose.finance.ofx.loan/loantransactionlist.
+title: "LoanTransactionList"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من الفئة LoanTransactionListaspose.finance.ofx.loan/loantransactionlist."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.loan/loantransactionlist/loantransactionlist/
 ---
 ## LoanTransactionList constructor
 
-إنشاء نسخة جديدة من فئة [`LoanTransactionList`](../../loantransactionlist).
+ينشئ مثيلًا جديدًا من الفئة [`LoanTransactionList`](../../loantransactionlist).
 
 ```csharp
 public LoanTransactionList()
@@ -20,4 +20,4 @@ public LoanTransactionList()
 * namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringInstructions
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين RecurringInstructionsaspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions.
+title: "RecurringInstructions"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الـ RecurringInstructionsaspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions/
 ---
 ## RecurringPaymentModRequest.RecurringInstructions property
 
-الحصول أو تعيين `RecurringInstructions`.
+يحصل أو يضبط `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
@@ -21,4 +21,4 @@ public RecurringInstructions RecurringInstructions { get; set; }
 * namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

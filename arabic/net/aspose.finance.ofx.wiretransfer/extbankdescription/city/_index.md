@@ -1,14 +1,14 @@
 ---
 title: "City"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "الحصول أو تعيين مدينة البنك."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن مدينة البنك."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.wiretransfer/extbankdescription/city/
 ---
 ## ExtBankDescription.City property
 
-يحصل أو يضبط مدينة البنك.
+يحصل أو يعيّن مدينة البنك.
 
 ```csharp
 public string City { get; set; }
@@ -20,4 +20,4 @@ public string City { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

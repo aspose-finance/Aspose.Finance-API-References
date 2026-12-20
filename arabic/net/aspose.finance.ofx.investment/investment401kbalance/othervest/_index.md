@@ -1,14 +1,14 @@
 ---
-title: OtherVest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات صاحب العمل القابلة للاستحقاق الأخرى.
+title: "OtherVest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات صاحب العمل القابلة للاستحقاق Other."
 type: docs
 weight: 70
 url: /ar/net/aspose.finance.ofx.investment/investment401kbalance/othervest/
 ---
 ## Investment401kBalance.OtherVest property
 
-يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية المشتراة بمساهمات صاحب العمل الأخرى (المستحقة).
+يحصل أو يعيّن القيمة الحالية لجميع الأوراق المالية التي تم شراؤها بمساهمات صاحب العمل الأخرى (المستحقة).
 
 ```csharp
 public string OtherVest { get; set; }
@@ -20,4 +20,4 @@ public string OtherVest { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "ProfileMessageSetV1"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 4710
@@ -16,13 +16,13 @@ public class ProfileMessageSetV1 : AbstractMessageSetVersion
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileMessageSetV1](profilemessagesetv1)() | تهيئة نسخة جديدة من الفئة [`ProfileMessageSetV1`](../profilemessagesetv1) class. |
+| [ProfileMessageSetV1](profilemessagesetv1)() | يقوم بإنشاء نسخة جديدة من الفئة [`ProfileMessageSetV1`](../profilemessagesetv1). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | الحصول أو تعيين [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | يحصل أو يضبط الـ [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
 ### انظر أيضًا
 
@@ -30,4 +30,4 @@ public class ProfileMessageSetV1 : AbstractMessageSetVersion
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

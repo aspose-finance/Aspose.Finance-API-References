@@ -1,14 +1,14 @@
 ---
-title: AccountSyncRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يقوم بإنشاء نسخة جديدة من AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest class.
+title: "AccountSyncRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا للفئة AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.signup/accountsyncrequest/accountsyncrequest/
 ---
 ## AccountSyncRequest constructor
 
-يقوم بإنشاء نسخة جديدة من [`AccountSyncRequest`](../../accountsyncrequest) فئة.
+يُنشئ مثيلاً جديدًا للفئة [`AccountSyncRequest`](../../accountsyncrequest).
 
 ```csharp
 public AccountSyncRequest()
@@ -20,4 +20,4 @@ public AccountSyncRequest()
 * namespace [Aspose.Finance.Ofx.Signup](../../accountsyncrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

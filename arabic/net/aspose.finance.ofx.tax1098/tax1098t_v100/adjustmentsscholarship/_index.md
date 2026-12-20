@@ -1,14 +1,14 @@
 ---
-title: AdjustmentsScholarship
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: Gets or sets the adjustments to scholarships or grants.
+title: "تعديلات المنحة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن التعديلات للمنح أو الزمالات."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship/
 ---
 ## Tax1098T_V100.AdjustmentsScholarship property
 
-Gets or sets the adjustments to scholarships or grants.
+يحصل أو يعيّن التعديلات للمنح أو الزمالات.
 
 ```csharp
 public string AdjustmentsScholarship { get; set; }
@@ -20,4 +20,4 @@ public string AdjustmentsScholarship { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: StateIdNumber
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن رقم تعريف ولاية الدافع.
+title: "StateIdNumber"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين رقم تعريف ولاية الدافع."
 type: docs
 weight: 230
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099div_v100/stateidnumber/
 ---
 ## Tax1099DIV_V100.StateIdNumber property
 
-يحصل أو يعيّن رقم تعريف ولاية الدافع.
+الحصول أو تعيين رقم تعريف ولاية الدافع.
 
 ```csharp
 public string StateIdNumber { get; set; }
@@ -20,4 +20,4 @@ public string StateIdNumber { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
 title: "City"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن مدينة المستفيد."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين مدينة المُصدر."
 type: docs
 weight: 60
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerrequest/city/
 ---
 ## FindBillerRequest.City property
 
-يحصل أو يعيّن مدينة الفاتور.
+الحصول أو تعيين مدينة المُصدر.
 
 ```csharp
 public string City { get; set; }
@@ -20,4 +20,4 @@ public string City { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

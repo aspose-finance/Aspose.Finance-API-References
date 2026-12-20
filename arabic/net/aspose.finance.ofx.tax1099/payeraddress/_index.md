@@ -1,6 +1,6 @@
 ---
 title: "PayerAddress"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة عنوان الدافع."
 type: docs
 weight: 5960
@@ -18,7 +18,7 @@ public class PayerAddress
 
 | الاسم | الوصف |
 | --- | --- |
-| [PayerAddress](payeraddress)() | يقوم بإنشاء نسخة جديدة من الفئة [`PayerAddress`](../payeraddress). |
+| [PayerAddress](payeraddress)() | يُنشئ مثلاً جديدًا من الفئة [`PayerAddress`](../payeraddress). |
 
 ## الخصائص
 
@@ -28,15 +28,15 @@ public class PayerAddress
 | [Address2](../../aspose.finance.ofx.tax1099/payeraddress/address2) { get; set; } | يحصل أو يعيّن عنوان الدافع، السطر 2. |
 | [Address3](../../aspose.finance.ofx.tax1099/payeraddress/address3) { get; set; } | يحصل أو يعيّن عنوان الدافع، السطر 3. |
 | [City](../../aspose.finance.ofx.tax1099/payeraddress/city) { get; set; } | يحصل أو يعيّن مدينة الدافع. |
-| [PayerName1](../../aspose.finance.ofx.tax1099/payeraddress/payername1) { get; set; } | يحصل أو يعيّن اسم الدافع، السطر 1. |
-| [PayerName2](../../aspose.finance.ofx.tax1099/payeraddress/payername2) { get; set; } | يحصل أو يضبط اسم الدافع، السطر 2. |
-| [Phone](../../aspose.finance.ofx.tax1099/payeraddress/phone) { get; set; } | يحصل أو يضبط رقم هاتف الدافع. |
-| [PostalCode](../../aspose.finance.ofx.tax1099/payeraddress/postalcode) { get; set; } | يحصل أو يضبط الرمز البريدي للدافع. |
-| [State](../../aspose.finance.ofx.tax1099/payeraddress/state) { get; set; } | يحصل أو يضبط ولاية الدافع. |
+| [PayerName1](../../aspose.finance.ofx.tax1099/payeraddress/payername1) { get; set; } | الحصول أو تعيين اسم الدافع، السطر 1. |
+| [PayerName2](../../aspose.finance.ofx.tax1099/payeraddress/payername2) { get; set; } | الحصول أو تعيين اسم الدافع، السطر 2. |
+| [Phone](../../aspose.finance.ofx.tax1099/payeraddress/phone) { get; set; } | الحصول أو تعيين رقم هاتف الدافع. |
+| [PostalCode](../../aspose.finance.ofx.tax1099/payeraddress/postalcode) { get; set; } | الحصول أو تعيين الرمز البريدي للدافع. |
+| [State](../../aspose.finance.ofx.tax1099/payeraddress/state) { get; set; } | الحصول أو تعيين ولاية الدافع. |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

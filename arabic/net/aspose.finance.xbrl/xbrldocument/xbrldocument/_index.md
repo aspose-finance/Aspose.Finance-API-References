@@ -1,14 +1,14 @@
 ---
-title: XbrlDocument
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثيلاً جديدًا من فئة XbrlDocument
+title: "XbrlDocument"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا لفئة XbrlDocument"
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/xbrldocument/xbrldocument/
 ---
 ## XbrlDocument() {#constructor}
 
-ينشئ مثيلاً جديدًا من فئة XbrlDocument
+يُنشئ مثيلاً جديدًا لفئة XbrlDocument
 
 ```csharp
 public XbrlDocument()
@@ -24,7 +24,7 @@ public XbrlDocument()
 
 ## XbrlDocument(string) {#constructor_1}
 
-ينشئ مثيلاً جديدًا من فئة XbrlDocument ويفتح ملفًا.
+يُنشئ مثيلاً جديدًا لفئة XbrlDocument ويفتح ملفًا.
 
 ```csharp
 public XbrlDocument(string fileName)
@@ -44,7 +44,7 @@ public XbrlDocument(string fileName)
 
 ## XbrlDocument(string, LoadOptions) {#constructor_2}
 
-ينشئ مثيلاً جديدًا من فئة XbrlDocument ويفتح ملفًا.
+يُنشئ مثيلاً جديدًا لفئة XbrlDocument ويفتح ملفًا.
 
 ```csharp
 public XbrlDocument(string fileName, LoadOptions options)
@@ -62,4 +62,4 @@ public XbrlDocument(string fileName, LoadOptions options)
 * namespace [Aspose.Finance.Xbrl](../../xbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanPaymentsRemaining
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن عدد الدفعات المتبقية للقرض.
+title: "LoanPaymentsRemaining"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين عدد الدفعات المتبقية للقرض."
 type: docs
 weight: 130
 url: /ar/net/aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining/
 ---
 ## LoanInfo.LoanPaymentsRemaining property
 
-يحصل أو يعيّن عدد الدفعات المتبقية للقرض.
+الحصول أو تعيين عدد الدفعات المتبقية للقرض.
 
 ```csharp
 public string LoanPaymentsRemaining { get; set; }
@@ -20,4 +20,4 @@ public string LoanPaymentsRemaining { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

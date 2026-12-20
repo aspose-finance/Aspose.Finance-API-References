@@ -1,14 +1,14 @@
 ---
-title: DiscountDate
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن التاريخ لتطبيق الخصم
+title: "DiscountDate"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط تاريخ تطبيق الخصم"
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/discount/discountdate/
 ---
 ## Discount.DiscountDate property
 
-يحصل أو يعيّن التاريخ لتطبيق الخصم
+يحصل أو يضبط تاريخ تطبيق الخصم
 
 ```csharp
 public string DiscountDate { get; set; }
@@ -20,4 +20,4 @@ public string DiscountDate { get; set; }
 * namespace [Aspose.Finance.Ofx](../../discount)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

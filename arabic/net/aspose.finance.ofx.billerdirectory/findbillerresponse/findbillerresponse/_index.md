@@ -1,14 +1,14 @@
 ---
-title: FindBillerResponse
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة FindBillerResponseaspose.finance.ofx.billerdirectory/findbillerresponse.
+title: "FindBillerResponse"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة FindBillerResponseaspose.finance.ofx.billerdirectory/findbillerresponse."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.billerdirectory/findbillerresponse/findbillerresponse/
 ---
 ## FindBillerResponse constructor
 
-تهيئة نسخة جديدة من الفئة [`FindBillerResponse`](../../findbillerresponse).
+إنشاء نسخة جديدة من الفئة [`FindBillerResponse`](../../findbillerresponse).
 
 ```csharp
 public FindBillerResponse()
@@ -20,4 +20,4 @@ public FindBillerResponse()
 * namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

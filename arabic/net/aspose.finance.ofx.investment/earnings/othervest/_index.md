@@ -1,14 +1,14 @@
 ---
-title: OtherVest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن الأرباح المستحقة الأخرى.
+title: "OtherVest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الأرباح المستحقة الأخرى."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/earnings/othervest/
 ---
 ## Earnings.OtherVest property
 
-يحصل أو يعيّن الأرباح المستحقة الأخرى.
+يحصل أو يضبط الأرباح المستحقة الأخرى.
 
 ```csharp
 public string OtherVest { get; set; }
@@ -20,4 +20,4 @@ public string OtherVest { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../earnings)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

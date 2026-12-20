@@ -1,14 +1,14 @@
 ---
 title: "تحويل"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن سحوبات التحويل."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط سحب التحويل."
 type: docs
 weight: 80
 url: /ar/net/aspose.finance.ofx.investment/withdrawals/rollover/
 ---
 ## Withdrawals.Rollover property
 
-يحصل أو يعيّن سحوبات التحويل.
+يحصل أو يضبط سحب التحويل.
 
 ```csharp
 public string Rollover { get; set; }
@@ -20,4 +20,4 @@ public string Rollover { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

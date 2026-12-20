@@ -1,6 +1,6 @@
 ---
 title: "YearToDate"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "المساهمات حتى الآن لهذا العام التقويمي."
 type: docs
 weight: 3620
@@ -18,21 +18,21 @@ public class YearToDate
 
 | الاسم | الوصف |
 | --- | --- |
-| [YearToDate](yeartodate)() | يُنشئ مثيلًا جديدًا من [`YearToDate`](../yeartodate) فئة. |
+| [YearToDate](yeartodate)() | ينشئ مثيلاً جديداً من الفئة [`YearToDate`](../yeartodate) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions) { get; set; } | يحصل أو يعيّن [`Contributions`](./contributions). |
-| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings) { get; set; } | يحصل أو يعيّن [`Earnings`](./earnings). |
-| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate) { get; set; } | يحصل أو يعيّن تاريخ الانتهاء لهذه المعلومات السنوية حتى الآن. |
-| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate) { get; set; } | يحصل أو يعيّن تاريخ البدء لهذه السنة التقويمية. |
-| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals) { get; set; } | يحصل أو يعيّن [`Withdrawals`](./withdrawals). |
+| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions) { get; set; } | الحصول أو التعيين لـ [`Contributions`](./contributions). |
+| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings) { get; set; } | الحصول أو التعيين لـ [`Earnings`](./earnings). |
+| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate) { get; set; } | الحصول أو التعيين لتاريخ الانتهاء لهذه المعلومات السنوية حتى تاريخ اليوم. |
+| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate) { get; set; } | الحصول أو التعيين لتاريخ البدء لهذه السنة التقويمية. |
+| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals) { get; set; } | الحصول أو التعيين لـ [`Withdrawals`](./withdrawals). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

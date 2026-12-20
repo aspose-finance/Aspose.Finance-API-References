@@ -1,14 +1,14 @@
 ---
-title: BuyMutualFund
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُنشئ مثيلًا جديدًا من فئة BuyMutualFundaspose.finance.ofx.investment/buymutualfund.
+title: "BuyMutualFund"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من BuyMutualFundaspose.finance.ofx.investment/buymutualfund class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/buymutualfund/buymutualfund/
 ---
 ## BuyMutualFund constructor
 
-يُنشئ مثيلًا جديدًا من الفئة [`BuyMutualFund`](../../buymutualfund).
+يُنشئ مثيلاً جديدًا من [`BuyMutualFund`](../../buymutualfund) class.
 
 ```csharp
 public BuyMutualFund()
@@ -20,4 +20,4 @@ public BuyMutualFund()
 * namespace [Aspose.Finance.Ofx.Investment](../../buymutualfund)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

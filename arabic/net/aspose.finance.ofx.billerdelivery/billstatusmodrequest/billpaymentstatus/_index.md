@@ -1,14 +1,14 @@
 ---
-title: BillPaymentstatus
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن قيمة BillPaymentstatusaspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus.
+title: "BillPaymentstatus"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين الخاص بـ BillPaymentstatusaspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus/
 ---
 ## BillStatusModRequest.BillPaymentstatus property
 
-يحصل أو يعيّن قيمة `BillPaymentstatus`.
+الحصول أو تعيين الـ `BillPaymentstatus`.
 
 ```csharp
 public BillPaymentStatus BillPaymentstatus { get; set; }
@@ -21,4 +21,4 @@ public BillPaymentStatus BillPaymentstatus { get; set; }
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

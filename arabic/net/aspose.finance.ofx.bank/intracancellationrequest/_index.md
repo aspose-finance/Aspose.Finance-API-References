@@ -1,14 +1,14 @@
 ---
 title: "IntraCancellationRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "فئة طلب إلغاء التحويل الداخلي."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "فئة طلب إلغاء تحويل داخلي بين البنوك."
 type: docs
 weight: 430
 url: /ar/net/aspose.finance.ofx.bank/intracancellationrequest/
 ---
 ## IntraCancellationRequest class
 
-فئة طلب إلغاء التحويل الداخلي.
+فئة طلب إلغاء تحويل داخلي بين البنوك.
 
 ```csharp
 public class IntraCancellationRequest : AbstractIntraRequest
@@ -18,7 +18,7 @@ public class IntraCancellationRequest : AbstractIntraRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [IntraCancellationRequest](intracancellationrequest)() | يُهيئ نسخة جديدة من الفئة [`IntraCancellationRequest`](../intracancellationrequest). |
+| [IntraCancellationRequest](intracancellationrequest)() | ينشئ مثيلاً جديداً من الفئة [`IntraCancellationRequest`](../intracancellationrequest). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class IntraCancellationRequest : AbstractIntraRequest
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

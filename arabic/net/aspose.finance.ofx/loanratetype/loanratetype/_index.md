@@ -1,14 +1,14 @@
 ---
-title: LoanRateType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثالا جديدا من الفئة LoanRateTypeaspose.finance.ofx/loanratetype.
+title: "LoanRateType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "إنشاء نسخة جديدة من الفئة LoanRateTypeaspose.finance.ofx/loanratetype."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx/loanratetype/loanratetype/
 ---
 ## LoanRateType constructor
 
-ينشئ مثالا جديدا من الفئة [`LoanRateType`](../../loanratetype).
+إنشاء نسخة جديدة من الفئة [`LoanRateType`](../../loanratetype).
 
 ```csharp
 public LoanRateType()
@@ -20,4 +20,4 @@ public LoanRateType()
 * namespace [Aspose.Finance.Ofx](../../loanratetype)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

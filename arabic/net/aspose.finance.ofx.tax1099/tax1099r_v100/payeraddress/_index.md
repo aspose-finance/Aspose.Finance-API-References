@@ -1,14 +1,14 @@
 ---
-title: PayerAddress
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط PayerAddressaspose.finance.ofx.tax1099/tax1099r_v100/payeraddress.
+title: "PayerAddress"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط PayerAddressaspose.finance.ofx.tax1099/tax1099r_v100/payeraddress."
 type: docs
 weight: 140
 url: /ar/net/aspose.finance.ofx.tax1099/tax1099r_v100/payeraddress/
 ---
 ## Tax1099R_V100.PayerAddress property
 
-الحصول أو تعيين `PayerAddress`.
+يحصل أو يعيّن `PayerAddress`.
 
 ```csharp
 public PayerAddress PayerAddress { get; set; }
@@ -21,4 +21,4 @@ public PayerAddress PayerAddress { get; set; }
 * namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

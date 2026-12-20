@@ -1,14 +1,14 @@
 ---
-title: ArcroleReferences
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل على مجموعة ArcroleReferenceaspose.finance.xbrl/arcrolereference في مستند XBRL المضمن.
+title: "ArcroleReferences"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل على مجموعة ArcroleReferenceaspose.finance.xbrl/arcrolereference في مستند XBRL المتضمن."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/arcrolereferences/
 ---
 ## InlineXbrlDocument.ArcroleReferences property
 
-يحصل على مجموعة الـ [`ArcroleReference`](../../../aspose.finance.xbrl/arcrolereference) في مستند XBRL المضمن.
+يحصل على مجموعة [`ArcroleReference`](../../../aspose.finance.xbrl/arcrolereference) في مستند XBRL المتضمن.
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; }
@@ -21,4 +21,4 @@ public List<ArcroleReference> ArcroleReferences { get; }
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

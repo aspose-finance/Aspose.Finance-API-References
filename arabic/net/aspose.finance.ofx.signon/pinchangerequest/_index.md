@@ -1,6 +1,6 @@
 ---
 title: "PinChangeRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تغيير كلمة مرور المستخدم."
 type: docs
 weight: 5400
@@ -18,7 +18,7 @@ public class PinChangeRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [PinChangeRequest](pinchangerequest)() | ينشئ مثيلًا جديدًا من الفئة [`PinChangeRequest`](../pinchangerequest). |
+| [PinChangeRequest](pinchangerequest)() | يُنشئ مثيلاً جديدًا من الفئة [`PinChangeRequest`](../pinchangerequest). |
 
 ## الخصائص
 
@@ -32,4 +32,4 @@ public class PinChangeRequest
 * namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: HeldinAccount
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الحساب الفرعي.
+title: "HeldinAccount"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو التعيين لنوع الحساب الفرعي."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/investmentposition/heldinaccount/
 ---
 ## InvestmentPosition.HeldinAccount property
 
-يحصل أو يعيّن نوع الحساب الفرعي.
+الحصول أو التعيين لنوع الحساب الفرعي.
 
 ```csharp
 public SubAccountEnum HeldinAccount { get; set; }
@@ -21,4 +21,4 @@ public SubAccountEnum HeldinAccount { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

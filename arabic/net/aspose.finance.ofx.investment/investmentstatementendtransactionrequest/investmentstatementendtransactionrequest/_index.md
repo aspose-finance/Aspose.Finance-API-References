@@ -1,14 +1,14 @@
 ---
-title: طلب معاملة نهاية بيان الاستثمار
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من InvestmentStatementEndTransactionRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest class.
+title: "InvestmentStatementEndTransactionRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يقوم بإنشاء نسخة جديدة من الفئة InvestmentStatementEndTransactionRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendtransactionrequest/
 ---
 ## InvestmentStatementEndTransactionRequest constructor
 
-تهيئة نسخة جديدة من [`InvestmentStatementEndTransactionRequest`](../../investmentstatementendtransactionrequest) class.
+يقوم بإنشاء نسخة جديدة من الفئة [`InvestmentStatementEndTransactionRequest`](../../investmentstatementendtransactionrequest).
 
 ```csharp
 public InvestmentStatementEndTransactionRequest()
@@ -20,4 +20,4 @@ public InvestmentStatementEndTransactionRequest()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

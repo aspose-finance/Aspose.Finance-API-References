@@ -1,7 +1,7 @@
 ---
-title: InvestmentMailTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يحدد مجموعة من InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse.
+title: "InvestmentMailTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.investment/investmentmailsyncresponse/investmentmailtransactionresponses/
@@ -21,4 +21,4 @@ public List<InvestmentMailTransactionResponse> InvestmentMailTransactionResponse
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

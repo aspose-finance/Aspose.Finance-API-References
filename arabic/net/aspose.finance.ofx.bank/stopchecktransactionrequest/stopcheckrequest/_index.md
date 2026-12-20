@@ -1,14 +1,14 @@
 ---
-title: StopCheckRequest
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط الـ StopCheckRequestaspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest.
+title: "StopCheckRequest"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "الحصول أو تعيين StopCheckRequestaspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest/
 ---
 ## StopCheckTransactionRequest.StopCheckRequest property
 
-يحصل أو يضبط الـ `StopCheckRequest`.
+الحصول أو تعيين `StopCheckRequest`.
 
 ```csharp
 public StopCheckRequest StopCheckRequest { get; set; }
@@ -21,4 +21,4 @@ public StopCheckRequest StopCheckRequest { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionrequest)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

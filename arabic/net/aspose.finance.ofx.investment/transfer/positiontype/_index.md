@@ -1,14 +1,14 @@
 ---
-title: PositionType
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الموقع.
+title: "PositionType"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع المركز."
 type: docs
 weight: 50
 url: /ar/net/aspose.finance.ofx.investment/transfer/positiontype/
 ---
 ## Transfer.PositionType property
 
-يحصل أو يعيّن نوع الموقع.
+يحصل أو يعيّن نوع المركز.
 
 ```csharp
 public PositionTypeEnum PositionType { get; set; }
@@ -21,4 +21,4 @@ public PositionTypeEnum PositionType { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../transfer)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

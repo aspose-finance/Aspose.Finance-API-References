@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من فئة CreditCardClosingaspose.finance.ofx.creditcard/creditcardclosing.
+title: "CreditCardClosing"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلًا جديدًا من فئة CreditCardClosingaspose.finance.ofx.creditcard/creditcardclosing class."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.creditcard/creditcardclosing/creditcardclosing/
 ---
 ## CreditCardClosing constructor
 
-تهيئة نسخة جديدة من الفئة [`CreditCardClosing`](../../creditcardclosing).
+ينشئ مثيلًا جديدًا من فئة [`CreditCardClosing`](../../creditcardclosing) class.
 
 ```csharp
 public CreditCardClosing()
@@ -20,4 +20,4 @@ public CreditCardClosing()
 * namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

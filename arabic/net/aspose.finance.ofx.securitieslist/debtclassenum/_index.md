@@ -1,6 +1,6 @@
 ---
 title: "DebtClassEnum"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "تعداد تصنيف الدين."
 type: docs
 weight: 5050
@@ -18,9 +18,9 @@ public enum DebtClassEnum
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| TREASURY | `0` | الخزانة |
-| MUNICIPAL | `1` | بلدي |
-| CORPORATE | `2` | شركات |
+| TREASURY | `0` | Treasury |
+| MUNICIPAL | `1` | Municipal |
+| CORPORATE | `2` | Corporate |
 | OTHER | `3` | أخرى |
 
 ### انظر أيضًا
@@ -28,4 +28,4 @@ public enum DebtClassEnum
 * namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

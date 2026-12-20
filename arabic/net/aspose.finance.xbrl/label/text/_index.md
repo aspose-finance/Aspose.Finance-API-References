@@ -1,14 +1,14 @@
 ---
 title: "نص"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يضبط نص التسيمة."
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط نص التسمية."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl/label/text/
 ---
 ## Label.Text property
 
-يحصل أو يضبط نص التسيمة.
+يحصل أو يضبط نص التسمية.
 
 ```csharp
 public string Text { get; set; }
@@ -20,4 +20,4 @@ public string Text { get; set; }
 * namespace [Aspose.Finance.Xbrl](../../label)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

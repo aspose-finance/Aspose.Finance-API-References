@@ -1,14 +1,14 @@
 ---
-title: InvestmentBankTransaction
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction.
+title: "InvestmentBankTransaction"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديدًا من فئة InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentbanktransaction/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction constructor
 
-تهيئة نسخة جديدة من الفئة [`InvestmentBankTransaction`](../../investmentbanktransaction) class.
+ينشئ مثيلاً جديدًا من [`InvestmentBankTransaction`](../../investmentbanktransaction) فئة.
 
 ```csharp
 public InvestmentBankTransaction()
@@ -20,4 +20,4 @@ public InvestmentBankTransaction()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
 title: "ProfileTransactionRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب معاملة الملف التعريفي."
 type: docs
 weight: 4740
@@ -18,17 +18,17 @@ public class ProfileTransactionRequest : AbstractTransactionRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [ProfileTransactionRequest](profiletransactionrequest)() | إنشاء نسخة جديدة من فئة [`ProfileTransactionRequest`](../profiletransactionrequest). |
+| [ProfileTransactionRequest](profiletransactionrequest)() | ينشئ مثيلاً جديداً من الفئة [`ProfileTransactionRequest`](../profiletransactionrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | الحصول أو تعيين البيانات التي سيتم صداها في استجابة المعاملة. |
-| [OfxExtension](../../aspose.finance.ofx.profile/profiletransactionrequest/ofxextension) { get; set; } | الحصول أو تعيين [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
-| [ProfileRequest](../../aspose.finance.ofx.profile/profiletransactionrequest/profilerequest) { get; set; } | الحصول أو تعيين الـ [`ProfileRequest`](./profilerequest). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | الحصول أو تعيين رقم تفويض المعاملة. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | الحصول أو تعيين المعرف الفريد عالميًا المخصص من قبل العميل لهذه المعاملة. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | يحصل أو يضبط البيانات التي سيتم صداها في استجابة المعاملة |
+| [OfxExtension](../../aspose.finance.ofx.profile/profiletransactionrequest/ofxextension) { get; set; } | يحصل أو يضبط [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [ProfileRequest](../../aspose.finance.ofx.profile/profiletransactionrequest/profilerequest) { get; set; } | يحصل أو يعيّن الـ [`ProfileRequest`](./profilerequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | يحصل أو يضبط رقم تفويض المعاملة. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | يحصل أو يضبط المعرف الفريد عالميًا المعين من قبل العميل لهذه المعاملة |
 
 ### انظر أيضًا
 
@@ -36,4 +36,4 @@ public class ProfileTransactionRequest : AbstractTransactionRequest
 * namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

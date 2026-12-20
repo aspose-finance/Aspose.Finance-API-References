@@ -1,7 +1,7 @@
 ---
-title: "Response"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
-description: "يحصل أو يعيّن الخاصية WireResponseaspose.finance.ofx.wiretransfer/wireresponse أو WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse."
+title: "استجابة"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن WireResponseaspose.finance.ofx.wiretransfer/wireresponse أو WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/response/
@@ -21,4 +21,4 @@ public AbstractWireResponse Response { get; set; }
 * namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

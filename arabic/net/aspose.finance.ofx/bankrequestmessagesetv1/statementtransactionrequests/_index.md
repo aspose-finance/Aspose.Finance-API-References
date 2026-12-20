@@ -1,14 +1,14 @@
 ---
-title: StatementTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest.
+title: "StatementTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest."
 type: docs
 weight: 90
 url: /ar/net/aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests/
 ---
 ## BankRequestMessageSetV1.StatementTransactionRequests property
 
-يحصل أو يعيّن مجموعة من [`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest).
+يحصل أو يضبط مجموعة من [`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest).
 
 ```csharp
 public List<StatementTransactionRequest> StatementTransactionRequests { get; set; }
@@ -21,4 +21,4 @@ public List<StatementTransactionRequest> StatementTransactionRequests { get; set
 * namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringInstructions
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين RecurringInstructionsaspose.finance.ofx.bank/recurringintramodresponse/recurringinstructions.
+title: "RecurringInstructions"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط الـ RecurringInstructionsaspose.finance.ofx.bank/recurringintramodresponse/recurringinstructions."
 type: docs
 weight: 40
 url: /ar/net/aspose.finance.ofx.bank/recurringintramodresponse/recurringinstructions/
 ---
 ## RecurringIntraModResponse.RecurringInstructions property
 
-الحصول أو تعيين `RecurringInstructions`.
+يحصل أو يضبط `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
@@ -21,4 +21,4 @@ public RecurringInstructions RecurringInstructions { get; set; }
 * namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

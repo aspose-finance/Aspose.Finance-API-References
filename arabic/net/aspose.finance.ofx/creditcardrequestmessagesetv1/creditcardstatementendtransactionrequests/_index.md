@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: الحصول أو تعيين مجموعة CreditCardStatementEndTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest.
+title: "CreditCardStatementEndTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من CreditCardStatementEndTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest."
 type: docs
 weight: 20
 url: /ar/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementendtransactionrequests/
 ---
 ## CreditcardRequestMessageSetV1.CreditCardStatementEndTransactionRequests property
 
-الحصول أو تعيين مجموعة [`CreditCardStatementEndTransactionRequest`](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest).
+يحصل أو يضبط مجموعة من [`CreditCardStatementEndTransactionRequest`](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest).
 
 ```csharp
 public List<CreditCardStatementEndTransactionRequest> 
@@ -22,4 +22,4 @@ public List<CreditCardStatementEndTransactionRequest>
 * namespace [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

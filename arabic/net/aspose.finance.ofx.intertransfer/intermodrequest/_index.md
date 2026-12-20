@@ -1,6 +1,6 @@
 ---
 title: "InterModRequest"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة طلب تعديل التحويل بين البنوك."
 type: docs
 weight: 2420
@@ -18,13 +18,13 @@ public class InterModRequest : AbstractInterRequest
 
 | الاسم | الوصف |
 | --- | --- |
-| [InterModRequest](intermodrequest)() | يُنشئ مثلاً جديدًا من الفئة [`InterModRequest`](../intermodrequest) class. |
+| [InterModRequest](intermodrequest)() | إنشاء نسخة جديدة من الفئة [`InterModRequest`](../intermodrequest). |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | يحصل أو يعيّن المعرف (ID) الذي يعيّنه الخادم للتحويل الجاري تعديله. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | يحصل أو يعيّن المعرف الذي يعيّنه الخادم للتحويل الجاري تعديله. |
 | [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo) { get; set; } | يحصل أو يعيّن الـ[`TransferInfo`](./transferinfo). |
 
 ### انظر أيضًا
@@ -33,4 +33,4 @@ public class InterModRequest : AbstractInterRequest
 * namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

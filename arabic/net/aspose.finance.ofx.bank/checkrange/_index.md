@@ -1,6 +1,6 @@
 ---
 title: "CheckRange"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة نطاق الشيك."
 type: docs
 weight: 390
@@ -18,14 +18,14 @@ public class CheckRange : AbstractCheckInfo
 
 | الاسم | الوصف |
 | --- | --- |
-| [CheckRange](checkrange)() | يقوم بإنشاء نسخة جديدة من الفئة [`CheckRange`](../checkrange). |
+| [CheckRange](checkrange)() | ينشئ مثيلاً جديداً من الفئة [`CheckRange`](../checkrange) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | يحصل أو يعيّن رقم الشيك النهائي للإلغاء؛ احذف إذا كان هناك شيك واحد فقط يجب إيقافه، |
-| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | يحصل أو يضبط رقم الشيك الابتدائي للإلغاء. |
+| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | يحصل أو يعيّن رقم الشيك الابتدائي للإلغاء. |
 
 ### انظر أيضًا
 
@@ -33,4 +33,4 @@ public class CheckRange : AbstractCheckInfo
 * namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

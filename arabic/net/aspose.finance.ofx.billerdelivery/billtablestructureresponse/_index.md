@@ -1,6 +1,6 @@
 ---
 title: "BillTableStructureResponse"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: "فئة استجابة بنية الجدول."
 type: docs
 weight: 1540
@@ -18,19 +18,19 @@ public class BillTableStructureResponse
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillTableStructureResponse](billtablestructureresponse)() | ينشئ مثيلًا جديدًا من الفئة [`BillTableStructureResponse`](../billtablestructureresponse). |
+| [BillTableStructureResponse](billtablestructureresponse)() | يُنشئ مثلاً جديدًا من الفئة [`BillTableStructureResponse`](../billtablestructureresponse) class. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype) { get; set; } | يحصل أو يضبط نوع الجدول. |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype) { get; set; } | يحصل أو يعيّن نوع الجدول. |
 | [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid) { get; set; } | يحصل أو يعيّن معرف البيان. |
-| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions) { get; set; } | يحصل أو يضبط مجموعة الـ[`ColumnDefinition`](../columndefinition). |
+| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions) { get; set; } | يحصل أو يعيّن مجموعة [`ColumnDefinition`](../columndefinition). |
 
 ### انظر أيضًا
 
 * namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
 * assembly [Aspose.Finance](../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: أمان الحساب الفرعي
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن نوع الحساب الفرعي للأمان
+title: "SubAccountSecurity"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يعيّن نوع الحساب الفرعي للأمان"
 type: docs
 weight: 150
 url: /ar/net/aspose.finance.ofx.investment/investmentsell/subaccountsecurity/
@@ -21,4 +21,4 @@ public SubAccountEnum SubAccountSecurity { get; set; }
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

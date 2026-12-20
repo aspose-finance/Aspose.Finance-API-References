@@ -1,14 +1,14 @@
 ---
-title: PresentmentDlvMessageSet
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: ينشئ مثلاً جديداً من PresentmentDlvMessageSetaspose.finance.ofx.profile/presentmentdlvmessageset فئة.
+title: "PresentmentDlvMessageSet"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "تهيئة نسخة جديدة من PresentmentDlvMessageSetaspose.finance.ofx.profile/presentmentdlvmessageset فئة."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet constructor
 
-ينشئ مثلاً جديداً من [`PresentmentDlvMessageSet`](../../presentmentdlvmessageset) فئة.
+تهيئة نسخة جديدة من [`PresentmentDlvMessageSet`](../../presentmentdlvmessageset) فئة.
 
 ```csharp
 public PresentmentDlvMessageSet()
@@ -20,4 +20,4 @@ public PresentmentDlvMessageSet()
 * namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

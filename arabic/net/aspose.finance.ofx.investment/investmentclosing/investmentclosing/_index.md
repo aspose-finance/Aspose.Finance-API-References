@@ -1,14 +1,14 @@
 ---
-title: InvestmentClosing
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: تهيئة نسخة جديدة من الفئة InvestmentClosingaspose.finance.ofx.investment/investmentclosing.
+title: "InvestmentClosing"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "ينشئ مثيلاً جديدًا من فئة InvestmentClosingaspose.finance.ofx.investment/investmentclosing."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.ofx.investment/investmentclosing/investmentclosing/
 ---
 ## InvestmentClosing constructor
 
-تهيئة نسخة جديدة من الفئة [`InvestmentClosing`](../../investmentclosing) class.
+ينشئ مثيلاً جديدًا من [`InvestmentClosing`](../../investmentclosing) فئة.
 
 ```csharp
 public InvestmentClosing()
@@ -20,4 +20,4 @@ public InvestmentClosing()
 * namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

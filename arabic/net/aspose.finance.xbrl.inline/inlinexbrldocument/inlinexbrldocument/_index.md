@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يُهيئ مثالًا جديدًا من الفئة InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument ويفتح ملفًا.
+title: "InlineXbrlDocument"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يُنشئ مثيلاً جديدًا من الفئة InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument ويفتح ملفًا."
 type: docs
 weight: 10
 url: /ar/net/aspose.finance.xbrl.inline/inlinexbrldocument/inlinexbrldocument/
 ---
 ## InlineXbrlDocument(string) {#constructor}
 
-يُهيئ مثالًا جديدًا من الفئة [`InlineXbrlDocument`](../../inlinexbrldocument) ويفتح ملفًا.
+يُنشئ مثيلاً جديدًا من الفئة [`InlineXbrlDocument`](../../inlinexbrldocument) ويفتح ملفًا.
 
 ```csharp
 public InlineXbrlDocument(string fileName)
@@ -28,7 +28,7 @@ public InlineXbrlDocument(string fileName)
 
 ## InlineXbrlDocument(string, LoadOptions) {#constructor_1}
 
-يُهيئ مثالًا جديدًا من الفئة [`InlineXbrlDocument`](../../inlinexbrldocument) ويفتح ملفًا.
+يُنشئ مثيلاً جديدًا من الفئة [`InlineXbrlDocument`](../../inlinexbrldocument) ويفتح ملفًا.
 
 ```csharp
 public InlineXbrlDocument(string fileName, LoadOptions options)
@@ -46,4 +46,4 @@ public InlineXbrlDocument(string fileName, LoadOptions options)
 * namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

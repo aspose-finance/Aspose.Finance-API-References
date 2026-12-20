@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentTransactionResponses
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يعيّن مجموعة RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse.
+title: "RecurringPaymentTransactionResponses"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة من RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse."
 type: docs
 weight: 100
 url: /ar/net/aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses/
 ---
 ## BillPayResponseMessageSetV1.RecurringPaymentTransactionResponses property
 
-يحصل أو يعيّن مجموعة [`RecurringPaymentTransactionResponse`](../../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse).
+يحصل أو يضبط مجموعة من [`RecurringPaymentTransactionResponse`](../../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse).
 
 ```csharp
 public List<RecurringPaymentTransactionResponse> RecurringPaymentTransactionResponses { get; set; }
@@ -21,4 +21,4 @@ public List<RecurringPaymentTransactionResponse> RecurringPaymentTransactionResp
 * namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

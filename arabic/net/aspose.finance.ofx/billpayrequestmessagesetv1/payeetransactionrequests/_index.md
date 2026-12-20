@@ -1,7 +1,7 @@
 ---
-title: PayeeTransactionRequests
-second_title: مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET
-description: يحصل أو يضبط مجموعة PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest.
+title: "PayeeTransactionRequests"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
+description: "يحصل أو يضبط مجموعة PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest."
 type: docs
 weight: 30
 url: /ar/net/aspose.finance.ofx/billpayrequestmessagesetv1/payeetransactionrequests/
@@ -21,4 +21,4 @@ public List<PayeeTransactionRequest> PayeeTransactionRequests { get; set; }
 * namespace [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1)
 * assembly [Aspose.Finance](../../../)
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->
