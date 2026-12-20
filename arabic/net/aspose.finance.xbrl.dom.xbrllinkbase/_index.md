@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Xbrl.Dom.XbrlLinkbase"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 260
@@ -18,4 +18,4 @@ url: /ar/net/aspose.finance.xbrl.dom.xbrllinkbase/
 | [XbrlLinkbaseRoleRefElement](./xbrllinkbaserolerefelement) | الفئة تمثل عنصر xbrl linkbase roleRef. |
 | [XbrlLinkbaseSchemaRefElement](./xbrllinkbaseschemarefelement) | الفئة تمثل عنصر xbrl linkbase schemaRef. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

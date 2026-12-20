@@ -4,7 +4,7 @@ type: docs
 weight: 10
 url: /ar/net/
 keywords: "Aspose.Finance for .NET, Aspose Finance, Aspose API Reference."
-description: "واجهة برمجة تطبيقات المالية قابلة للتوسيع، سهلة الاستخدام ومضغوطة وتوفر جميع الوظائف الشائعة بحيث يكتب المطورون أقل قدر من الشيفرة للقيام بالعمليات الشائعة."
+description: "واجهة برمجة التطبيقات المالية قابلة للتوسيع، سهلة الاستخدام ومضغوطة وتوفر جميع الوظائف الشائعة بحيث يكتب المطورون شيفرة أقل للقيام بالعمليات الشائعة."
 is_root: true
 ---
 ## مساحات الأسماء
@@ -40,4 +40,4 @@ is_root: true
 | [Aspose.Finance.Xbrl.Inline](./aspose.finance.xbrl.inline) |  |
 | [Aspose.Finance.Xbrl.Validator](./aspose.finance.xbrl.validator) |  |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

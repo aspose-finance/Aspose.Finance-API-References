@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.SecuritiesList"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 140
@@ -12,14 +12,14 @@ url: /ar/net/aspose.finance.ofx.securitieslist/
 
 | الفئة | الوصف |
 | --- | --- |
-| [AbstractSecurityInfo](./abstractsecurityinfo) | فئة أساسية مجردة للفئات المتعلقة بمعلومات الأوراق المالية. |
+| [AbstractSecurityInfo](./abstractsecurityinfo) | فئة أساسية مجردة لفئات معلومات الأوراق المالية المتعلقة. |
 | [DebtInfo](./debtinfo) | فئة معلومات الدين. |
-| [FinancialInstitutionPortion](./financialinstitutionportion) | جزء من الصندوق المشترك مع تصنيف أصول محدد. |
+| [FinancialInstitutionPortion](./financialinstitutionportion) | جزء من الصندوق المشترك بتصنيف أصلي محدد. |
 | [GeneralSecurityInfo](./generalsecurityinfo) | تحتوي الفئة على حقول مشتركة لجميع أنواع الأوراق المالية. |
 | [MutualFundInfo](./mutualfundinfo) | فئة معلومات الصندوق المشترك. |
 | [OptionInfo](./optioninfo) | فئة معلومات الخيار. |
-| [OtherInfo](./otherinfo) | استخدم هذه الفئة لأنواع الأوراق المالية غير الديون، الصناديق المشتركة، الخيارات، والأسهم. |
-| [Portion](./portion) | جزء من الصندوق المشترك مع تصنيف أصول محدد. |
+| [OtherInfo](./otherinfo) | استخدم هذه الفئة لأنواع الأوراق المالية غير الديون والصناديق المشتركة والخيارات والأسهم. |
+| [Portion](./portion) | جزء من الصندوق المشترك بتصنيف أصلي محدد. |
 | [SecurityList](./securitylist) | فئة طلب قائمة الأوراق المالية. |
 | [SecurityListRequest](./securitylistrequest) | فئة طلب قائمة الأوراق المالية |
 | [SecurityListTransactionRequest](./securitylisttransactionrequest) | فئة طلب معاملة قائمة الأوراق المالية. |
@@ -30,7 +30,7 @@ url: /ar/net/aspose.finance.ofx.securitieslist/
 
 | تعداد | الوصف |
 | --- | --- |
-| [AssetClassEnum](./assetclassenum) | تعداد فئة الأصول. |
+| [AssetClassEnum](./assetclassenum) | تعداد فئة الأصل. |
 | [CallTypeEnum](./calltypeenum) | تعداد نوع المكالمة. |
 | [CouponFrequencyEnum](./couponfrequencyenum) | تعداد تردد القسيمة. |
 | [DebtClassEnum](./debtclassenum) | تعداد تصنيف الدين. |
@@ -39,4 +39,4 @@ url: /ar/net/aspose.finance.ofx.securitieslist/
 | [OptionTypeEnum](./optiontypeenum) | تعداد نوع الخيار. |
 | [StockEnum](./stockenum) | تعداد نوع السهم. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->

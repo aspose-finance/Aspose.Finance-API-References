@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Finance.Ofx.Email"
-second_title: "مرجع واجهة برمجة تطبيقات Aspose.Finance لـ .NET"
+second_title: "مرجع API لـ Aspose.Finance لـ .NET"
 description: 
 type: docs
 weight: 80
@@ -12,10 +12,10 @@ url: /ar/net/aspose.finance.ofx.email/
 
 | الفئة | الوصف |
 | --- | --- |
-| [GetMimeRequest](./getmimerequest) | فئة طلب GET لـ MIME. |
-| [GetMimeResponse](./getmimeresponse) | فئة استجابة GET لـ MIME. |
-| [GetMimeTransactionRequest](./getmimetransactionrequest) | فئة طلب معاملة GET لـ MIME. |
-| [GetMimeTransactionResponse](./getmimetransactionresponse) | فئة استجابة معاملة GET لـ MIME. |
+| [GetMimeRequest](./getmimerequest) | فئة طلب الحصول على MIME. |
+| [GetMimeResponse](./getmimeresponse) | فئة استجابة الحصول على MIME. |
+| [GetMimeTransactionRequest](./getmimetransactionrequest) | فئة طلب الحصول على معاملة MIME. |
+| [GetMimeTransactionResponse](./getmimetransactionresponse) | فئة استجابة الحصول على معاملة MIME. |
 | [MailRequest](./mailrequest) | فئة طلب رسالة البريد الإلكتروني. |
 | [MailResponse](./mailresponse) | فئة استجابة رسالة البريد الإلكتروني. |
 | [MailSyncRequest](./mailsyncrequest) | فئة طلب مزامنة البريد الإلكتروني. |
@@ -23,4 +23,4 @@ url: /ar/net/aspose.finance.ofx.email/
 | [MailTransactionRequest](./mailtransactionrequest) | فئة طلب معاملة رسالة البريد الإلكتروني. |
 | [MailTransactionResponse](./mailtransactionresponse) | فئة استجابة معاملة رسالة البريد الإلكتروني. |
 
-<!-- لا تقم بالتعديل: تم إنشاؤه بواسطة xmldocmd لـ Aspose.Finance.dll -->
+<!-- لا تقم بالتعديل: تم الإنشاء بواسطة xmldocmd لـ Aspose.Finance.dll -->
