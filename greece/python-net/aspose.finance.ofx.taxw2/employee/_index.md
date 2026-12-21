@@ -25,8 +25,7 @@ The Employee type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
-| [ssn](/finance/python-net/aspose.finance.ofx.taxw2/employee/ssn) | e
-<br/>Gets or sets the employee social scurity number. |
+| [ssn](/finance/python-net/aspose.finance.ofx.taxw2/employee/ssn) | e<br/>Gets or sets the employee social scurity number. |
 | [first_name](/finance/python-net/aspose.finance.ofx.taxw2/employee/first_name) | Gets or sets the employee first name. |
 | [middle_name](/finance/python-net/aspose.finance.ofx.taxw2/employee/middle_name) | Gets or sets the employee middle name or initial, |
 | [last_name](/finance/python-net/aspose.finance.ofx.taxw2/employee/last_name) | Gets or sets the employee last name. |
