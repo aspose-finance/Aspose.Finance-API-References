@@ -1,14 +1,14 @@
 ---
-title: Class EmailMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.EmailMessageSet τάξη. Σύνολο μηνυμάτων email.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων ηλεκτρονικού ταχυδρομείου."
 type: docs
 weight: 4490
 url: /el/net/aspose.finance.ofx.profile/emailmessageset/
 ---
 ## EmailMessageSet class
 
-Σύνολο μηνυμάτων email.
+Σύνολο μηνυμάτων ηλεκτρονικού ταχυδρομείου.
 
 ```csharp
 public class EmailMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class EmailMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EmailMessageSet](emailmessageset/)() | Αρχικοποιεί μια νέα παρουσία του`EmailMessageSet` τάξη. |
+| [EmailMessageSet](emailmessageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`EmailMessageSet`](../emailmessageset) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`EmailMessageSetV1`](./emailmessagesetv1/) . |
+| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`EmailMessageSetV1`](./emailmessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

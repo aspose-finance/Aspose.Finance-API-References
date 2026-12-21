@@ -1,14 +1,14 @@
 ---
-title: CheckRange.CheckRange
-second_title: Aspose.Finance for .NET API Reference
-description: CheckRange κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCheckRange τάξη.
+title: "CheckRange"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης CheckRangeaspose.finance.ofx.bank/checkrange."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/checkrange/checkrange/
 ---
 ## CheckRange constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CheckRange`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`CheckRange`](../../checkrange).
 
 ```csharp
 public CheckRange()
@@ -16,8 +16,8 @@ public CheckRange()
 
 ### Δείτε επίσης
 
-* class [CheckRange](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../checkrange/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CheckRange](../../checkrange)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkrange)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

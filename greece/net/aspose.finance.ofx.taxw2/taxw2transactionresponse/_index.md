@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2TransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TaxW2.TaxW2TransactionResponse τάξη. Tax W2 class απάντησης συναλλαγής
+title: "TaxW2TransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία απόκρισης συναλλαγής Tax W2"
 type: docs
 weight: 6240
 url: /el/net/aspose.finance.ofx.taxw2/taxw2transactionresponse/
 ---
 ## TaxW2TransactionResponse class
 
-Tax W2 class απάντησης συναλλαγής
+Κατηγορία απόκρισης συναλλαγής Tax W2
 
 ```csharp
 public class TaxW2TransactionResponse : AbstractTransactionResponse
@@ -16,23 +16,23 @@ public class TaxW2TransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2TransactionResponse](taxw2transactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`TaxW2TransactionResponse` τάξη. |
+| [TaxW2TransactionResponse](taxw2transactionresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TaxW2TransactionResponse`](../taxw2transactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TaxW2Response](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response/) { get; set; } | Λαμβάνει ή ορίζει το[`TaxW2Response`](./taxw2response/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TaxW2Response](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response) { get; set; } | Λαμβάνει ή ορίζει το [`TaxW2Response`](./taxw2response). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

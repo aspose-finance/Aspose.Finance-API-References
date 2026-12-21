@@ -1,14 +1,14 @@
 ---
-title: SignonResponse.Status
-second_title: Aspose.Finance for .NET API Reference
-description: SignonResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοStatus .
+title: "Κατάσταση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το Statusaspose.finance.ofx.signon/signonresponse/status."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.signon/signonresponse/status/
 ---
 ## SignonResponse.Status property
 
-Λαμβάνει ή ορίζει το`Status` .
+Λαμβάνει ή ορίζει το `Status`.
 
 ```csharp
 public Status Status { get; set; }
@@ -16,9 +16,9 @@ public Status Status { get; set; }
 
 ### Δείτε επίσης
 
-* class [Status](../../../aspose.finance.ofx/status/)
-* class [SignonResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Status](../../../aspose.finance.ofx/status)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

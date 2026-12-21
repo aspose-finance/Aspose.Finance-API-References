@@ -1,7 +1,7 @@
 ---
-title: AccountHolderType.Address1
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType ιδιοκτησία. Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 1.
+title: "Address1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 1."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/accountholdertype/address1/
@@ -16,8 +16,8 @@ public string Address1 { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

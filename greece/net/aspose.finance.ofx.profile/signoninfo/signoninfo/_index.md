@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.SignonInfo
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSignonInfo τάξη.
+title: "SignonInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της SignonInfoaspose.finance.ofx.profile/signoninfo κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/signoninfo/signoninfo/
 ---
 ## SignonInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SignonInfo`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της [`SignonInfo`](../../signoninfo) κλάσης.
 
 ```csharp
 public SignonInfo()
@@ -16,8 +16,8 @@ public SignonInfo()
 
 ### Δείτε επίσης
 
-* class [SignonInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

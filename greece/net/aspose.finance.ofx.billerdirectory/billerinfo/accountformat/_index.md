@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.AccountFormat
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo ιδιοκτησία. Λαμβάνει ή ορίζει την τυπική έκφραση που περιγράφει τη μορφή αριθμού λογαριασμού.
+title: "AccountFormat"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την κανονική έκφραση που περιγράφει τη μορφή του αριθμού λογαριασμού."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/accountformat/
 ---
 ## BillerInfo.AccountFormat property
 
-Λαμβάνει ή ορίζει την τυπική έκφραση που περιγράφει τη μορφή αριθμού λογαριασμού.
+Λαμβάνει ή ορίζει την κανονική έκφραση που περιγράφει τη μορφή του αριθμού λογαριασμού.
 
 ```csharp
 public string AccountFormat { get; set; }
@@ -16,8 +16,8 @@ public string AccountFormat { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

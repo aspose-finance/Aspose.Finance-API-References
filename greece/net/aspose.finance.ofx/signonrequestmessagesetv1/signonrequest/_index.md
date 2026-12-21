@@ -1,14 +1,14 @@
 ---
-title: SignonRequestMessageSetV1.SignonRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τοSignonRequest .
+title: "SignonRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το SignonRequestaspose.finance.ofx.signon/signonrequest."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/signonrequestmessagesetv1/signonrequest/
 ---
 ## SignonRequestMessageSetV1.SignonRequest property
 
-Λαμβάνει ή ορίζει το[`SignonRequest`](../../../aspose.finance.ofx.signon/signonrequest/) .
+Λαμβάνει ή ορίζει το [`SignonRequest`](../../../aspose.finance.ofx.signon/signonrequest).
 
 ```csharp
 public SignonRequest SignonRequest { get; set; }
@@ -16,9 +16,9 @@ public SignonRequest SignonRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonRequest](../../../aspose.finance.ofx.signon/signonrequest/)
-* class [SignonRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonRequest](../../../aspose.finance.ofx.signon/signonrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: AmortizationResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationResponse ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ.
+title: "MarketingInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.loan/amortizationresponse/marketinginformation/
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [AmortizationResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

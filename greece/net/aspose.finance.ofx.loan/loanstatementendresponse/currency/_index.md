@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndResponse.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndResponse ιδιοκτησία. Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για πληροφορίες κλεισίματος.
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για τις πληροφορίες κλεισίματος."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/loanstatementendresponse/currency/
 ---
 ## LoanStatementEndResponse.Currency property
 
-Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για πληροφορίες κλεισίματος.
+Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για τις πληροφορίες κλεισίματος.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -16,9 +16,9 @@ public CurrencyEnum Currency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [LoanStatementEndResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementendresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [LoanStatementEndResponse](../../loanstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

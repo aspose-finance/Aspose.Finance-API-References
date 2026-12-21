@@ -1,14 +1,14 @@
 ---
-title: Codes.Codes
-second_title: Aspose.Finance for .NET API Reference
-description: Codes κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCodes τάξη.
+title: "Κώδικες"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης Codesaspose.finance.ofx.taxw2/codes."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.taxw2/codes/codes/
 ---
 ## Codes constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Codes`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Codes`](../../codes).
 
 ```csharp
 public Codes()
@@ -16,8 +16,8 @@ public Codes()
 
 ### Δείτε επίσης
 
-* class [Codes](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: JournalSecurity.JournalSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: JournalSecurity κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουJournalSecurity τάξη.
+title: "JournalSecurity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο του JournalSecurityaspose.finance.ofx.investment/journalsecurity κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/journalsecurity/journalsecurity/
 ---
 ## JournalSecurity constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`JournalSecurity`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`JournalSecurity`](../../journalsecurity) κλάσης.
 
 ```csharp
 public JournalSecurity()
@@ -16,8 +16,8 @@ public JournalSecurity()
 
 ### Δείτε επίσης
 
-* class [JournalSecurity](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

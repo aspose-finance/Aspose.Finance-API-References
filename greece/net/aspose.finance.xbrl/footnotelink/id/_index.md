@@ -1,14 +1,14 @@
 ---
-title: FootnoteLink.Id
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό.
+title: "Id"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το id."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/footnotelink/id/
 ---
 ## FootnoteLink.Id property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό.
+Λαμβάνει ή ορίζει το id.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Δείτε επίσης
 
-* class [FootnoteLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

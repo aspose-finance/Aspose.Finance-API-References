@@ -1,14 +1,14 @@
 ---
-title: Class LoanInterestType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanInterestType τάξη. Καταβλήθηκαν τόκοι δανείου.
+title: "LoanInterestType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τόκος δανείου καταβλημένος."
 type: docs
 weight: 4080
 url: /el/net/aspose.finance.ofx/loaninteresttype/
 ---
 ## LoanInterestType class
 
-Καταβλήθηκαν τόκοι δανείου.
+Τόκος δανείου καταβλημένος.
 
 ```csharp
 public class LoanInterestType
@@ -16,22 +16,22 @@ public class LoanInterestType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanInterestType](loaninteresttype/)() | Αρχικοποιεί μια νέα παρουσία του`LoanInterestType` τάξη. |
+| [LoanInterestType](loaninteresttype)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`LoanInterestType`](../loaninteresttype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα των πληροφοριών ενδιαφέροντος. |
-| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate/) { get; set; } | Λαμβάνει ή ορίζει το συνολικό δάνειο που καταβλήθηκε τόκους στην ημερομηνία |
-| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject/) { get; set; } | Λαμβάνει ή ορίζει το συνολικό προβλεπόμενο τόκο που θα πληρωθεί σε αυτό το δάνειο |
-| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/) { get; set; } | Λαμβάνει ή ορίζει τον συνολικό τόκο που καταβλήθηκε μέχρι σήμερα. |
+| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα των πληροφοριών επιτοκίου. |
+| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate) { get; set; } | Λαμβάνει ή ορίζει το συνολικό επιτόκιο που έχει πληρωθεί για το δάνειο μέχρι σήμερα. |
+| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject) { get; set; } | Λαμβάνει ή ορίζει το συνολικό προβλεπόμενο επιτόκιο που θα πληρωθεί για αυτό το δάνειο. |
+| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate) { get; set; } | Λαμβάνει ή ορίζει το συνολικό επιτόκιο που έχει πληρωθεί μέχρι σήμερα του έτους. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

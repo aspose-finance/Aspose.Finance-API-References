@@ -1,14 +1,14 @@
 ---
-title: OfxResponseDocument.BankResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxResponseDocument ιδιοκτησία. Λαμβάνει ή ορίζει τοBankResponseMessageSetV1 .
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το BankResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/bankresponsemessagesetv1."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/ofxresponsedocument/bankresponsemessagesetv1/
 ---
 ## OfxResponseDocument.BankResponseMessageSetV1 property
 
-Λαμβάνει ή ορίζει το`BankResponseMessageSetV1` .
+Λαμβάνει ή ορίζει το `BankResponseMessageSetV1`.
 
 ```csharp
 public BankResponseMessageSetV1 BankResponseMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public BankResponseMessageSetV1 BankResponseMessageSetV1 { get; set; }
 
 ### Δείτε επίσης
 
-* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

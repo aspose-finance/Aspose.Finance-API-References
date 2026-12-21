@@ -1,14 +1,14 @@
 ---
-title: ImageData.ImageData
-second_title: Aspose.Finance for .NET API Reference
-description: ImageData κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουImageData τάξη.
+title: "ImageData"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ImageDataaspose.finance.ofx/imagedata."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/imagedata/imagedata/
 ---
 ## ImageData constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ImageData`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ImageData`](../../imagedata).
 
 ```csharp
 public ImageData()
@@ -16,8 +16,8 @@ public ImageData()
 
 ### Δείτε επίσης
 
-* class [ImageData](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../imagedata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

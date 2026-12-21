@@ -1,14 +1,14 @@
 ---
-title: Tax1098_V100.Points
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τους πόντους που πληρώνονται κατά την αγορά της κύριας κατοικίας.
+title: "Points"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα σημεία που πληρώθηκαν κατά την αγορά της κύριας κατοικίας."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.tax1098/tax1098_v100/points/
 ---
 ## Tax1098_V100.Points property
 
-Λαμβάνει ή ορίζει τους πόντους που πληρώνονται κατά την αγορά της κύριας κατοικίας.
+Λαμβάνει ή ορίζει τα σημεία που πληρώθηκαν κατά την αγορά της κύριας κατοικίας.
 
 ```csharp
 public string Points { get; set; }
@@ -16,8 +16,8 @@ public string Points { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1098_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

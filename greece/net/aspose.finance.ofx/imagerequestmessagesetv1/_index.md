@@ -1,14 +1,14 @@
 ---
-title: Class ImageRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ImageRequestMessageSetV1 τάξη. Μηνύματα αιτήματος εικόνας σύνολο κλάσης έκδοσης 1.
+title: "ImageRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Image request messages set version 1 κλάση."
 type: docs
 weight: 2330
 url: /el/net/aspose.finance.ofx/imagerequestmessagesetv1/
 ---
 ## ImageRequestMessageSetV1 class
 
-Μηνύματα αιτήματος εικόνας σύνολο κλάσης έκδοσης 1.
+Image request messages set version 1 κλάση.
 
 ```csharp
 public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageRequestMessageSetV1](imagerequestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`ImageRequestMessageSetV1` τάξη. |
+| [ImageRequestMessageSetV1](imagerequestmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ImageRequestMessageSetV1`](../imagerequestmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest/) . |
+| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

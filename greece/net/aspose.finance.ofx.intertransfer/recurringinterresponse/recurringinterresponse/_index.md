@@ -1,14 +1,14 @@
 ---
-title: RecurringInterResponse.RecurringInterResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringInterResponse τάξη.
+title: "RecurringInterResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης RecurringInterResponseaspose.finance.ofx.intertransfer/recurringinterresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.intertransfer/recurringinterresponse/recurringinterresponse/
 ---
 ## RecurringInterResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringInterResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringInterResponse`](../../recurringinterresponse).
 
 ```csharp
 public RecurringInterResponse()
@@ -16,8 +16,8 @@ public RecurringInterResponse()
 
 ### Δείτε επίσης
 
-* class [RecurringInterResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../recurringinterresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInterResponse](../../recurringinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringinterresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

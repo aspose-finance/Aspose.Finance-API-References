@@ -1,14 +1,14 @@
 ---
-title: Class RecurringPaymentCancelResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentCancelResponse τάξη. Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής.
+title: "RecurringPaymentCancelResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής."
 type: docs
 weight: 1290
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentcancelresponse/
 ---
 ## RecurringPaymentCancelResponse class
 
-Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής.
+Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής.
 
 ```csharp
 public class RecurringPaymentCancelResponse : AbstractRecurringPaymentResponse
@@ -16,21 +16,21 @@ public class RecurringPaymentCancelResponse : AbstractRecurringPaymentResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringPaymentCancelResponse](recurringpaymentcancelresponse/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringPaymentCancelResponse` τάξη. |
+| [RecurringPaymentCancelResponse](recurringpaymentcancelresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`RecurringPaymentCancelResponse`](../recurringpaymentcancelresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CanPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelresponse/canpending/) { get; set; } | Λαμβάνει ή ορίζει τη σημαία Ακύρωση σε εκκρεμότητα. Σωστό εάν ο πελάτης ζήτησε από τον διακομιστή να ακυρώσει όλες τις πληρωμές που εκκρεμούν και δεν έχουν γίνει αναπαραγωγή. Λάθος εάν ο πελάτης ζήτησε από τον διακομιστή να ακυρώσει μόνο πληρωμές που δεν έχουν πραγματοποιηθεί. |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από διακομιστή για αυτήν τη συναλλαγή. |
+| [CanPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelresponse/canpending) { get; set; } | Λαμβάνει ή ορίζει τη σημαία Cancel pending. Αληθές εάν ο πελάτης ζήτησε ο διακομιστής να ακυρώσει όλες τις εκκρεμείς και μη δημιουργημένες πληρωμές. Ψευδές εάν ο πελάτης ζήτησε ο διακομιστής να ακυρώσει μόνο τις μη δημιουργημένες πληρωμές. |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

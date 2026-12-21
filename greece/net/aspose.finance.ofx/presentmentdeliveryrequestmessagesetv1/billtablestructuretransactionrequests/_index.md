@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryRequestMessageSetV1.BillTableStructureTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουBillTableStructureTransactionRequest .
+title: "BillTableStructureTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billtablestructuretransactionrequests/
 ---
 ## PresentmentDeliveryRequestMessageSetV1.BillTableStructureTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest).
 
 ```csharp
 public List<BillTableStructureTransactionRequest> 
@@ -17,9 +17,9 @@ public List<BillTableStructureTransactionRequest>
 
 ### Δείτε επίσης
 
-* class [BillTableStructureTransactionRequest](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/)
-* class [PresentmentDeliveryRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionRequest](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest)
+* class [PresentmentDeliveryRequestMessageSetV1](../../presentmentdeliveryrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

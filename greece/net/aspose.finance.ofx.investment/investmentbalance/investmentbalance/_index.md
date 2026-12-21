@@ -1,14 +1,14 @@
 ---
-title: InvestmentBalance.InvestmentBalance
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentBalance τάξη.
+title: "InvestmentBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της InvestmentBalanceaspose.finance.ofx.investment/investmentbalance class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentbalance/investmentbalance/
 ---
 ## InvestmentBalance constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentBalance`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`InvestmentBalance`](../../investmentbalance) class.
 
 ```csharp
 public InvestmentBalance()
@@ -16,8 +16,8 @@ public InvestmentBalance()
 
 ### Δείτε επίσης
 
-* class [InvestmentBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

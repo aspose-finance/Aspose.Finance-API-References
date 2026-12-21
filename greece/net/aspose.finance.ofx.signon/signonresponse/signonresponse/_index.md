@@ -1,14 +1,14 @@
 ---
-title: SignonResponse.SignonResponse
-second_title: Aspose.Finance for .NET API Reference
-description: SignonResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSignonResponse τάξη.
+title: "SignonResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης SignonResponseaspose.finance.ofx.signon/signonresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signon/signonresponse/signonresponse/
 ---
 ## SignonResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SignonResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SignonResponse`](../../signonresponse).
 
 ```csharp
 public SignonResponse()
@@ -16,8 +16,8 @@ public SignonResponse()
 
 ### Δείτε επίσης
 
-* class [SignonResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

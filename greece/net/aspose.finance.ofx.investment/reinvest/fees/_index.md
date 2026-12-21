@@ -1,14 +1,14 @@
 ---
-title: Reinvest.Fees
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest ιδιοκτησία. Λαμβάνει ή ορίζει τις προμήθειες που εφαρμόζονται στις συναλλαγές.
+title: "Fees"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα τέλη που εφαρμόζονται στην εμπορία."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/reinvest/fees/
 ---
 ## Reinvest.Fees property
 
-Λαμβάνει ή ορίζει τις προμήθειες που εφαρμόζονται στις συναλλαγές.
+Λαμβάνει ή ορίζει τα τέλη που εφαρμόζονται στην εμπορία.
 
 ```csharp
 public string Fees { get; set; }
@@ -16,8 +16,8 @@ public string Fees { get; set; }
 
 ### Δείτε επίσης
 
-* class [Reinvest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

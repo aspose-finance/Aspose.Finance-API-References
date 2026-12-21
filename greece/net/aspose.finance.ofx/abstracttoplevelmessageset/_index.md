@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTopLevelMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractTopLevelMessageSet τάξη. Αφηρημένη βασική κλάση για όλες τις τάξεις συνόλου μηνυμάτων αιτημάτων και απαντήσεων.
+title: "AbstractTopLevelMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κατηγορία για όλες τις κλάσεις συνόλου μηνυμάτων αιτήματος και απόκρισης."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx/abstracttoplevelmessageset/
 ---
 ## AbstractTopLevelMessageSet class
 
-Αφηρημένη βασική κλάση για όλες τις τάξεις συνόλου μηνυμάτων αιτημάτων και απαντήσεων.
+Αφηρημένη βασική κατηγορία για όλες τις κλάσεις συνόλου μηνυμάτων αιτήματος και απόκρισης.
 
 ```csharp
 public abstract class AbstractTopLevelMessageSet
@@ -16,7 +16,7 @@ public abstract class AbstractTopLevelMessageSet
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

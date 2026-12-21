@@ -1,14 +1,14 @@
 ---
-title: Tax1099B_V100.UnrealizeProfit
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099B_V100 ιδιοκτησία. Λαμβάνει ή καθορίζει τα μη πραγματοποιηθέντα κέρδη ή ζημίες σε ανοιχτές συμβάσεις σε αυτό το φορολογικό έτος.
+title: "UnrealizeProfit"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μη πραγματοποιηθέν κέρδος ή ζημία σε ανοικτές συμβάσεις σε αυτό το φορολογικό έτος."
 type: docs
 weight: 170
 url: /el/net/aspose.finance.ofx.tax1099/tax1099b_v100/unrealizeprofit/
 ---
 ## Tax1099B_V100.UnrealizeProfit property
 
-Λαμβάνει ή καθορίζει τα μη πραγματοποιηθέντα κέρδη ή ζημίες σε ανοιχτές συμβάσεις σε αυτό το φορολογικό έτος.
+Λαμβάνει ή ορίζει το μη πραγματοποιηθέν κέρδος ή ζημία σε ανοικτές συμβάσεις σε αυτό το φορολογικό έτος.
 
 ```csharp
 public string UnrealizeProfit { get; set; }
@@ -16,8 +16,8 @@ public string UnrealizeProfit { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099B_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

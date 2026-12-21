@@ -1,14 +1,14 @@
 ---
-title: Class SignonRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SignonRequestMessageSetV1 τάξη. Μηνύματα αιτήματος σύνδεσης σύνολο έκδοσης 1 κατηγορίας.
+title: "SignonRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συνόλου μηνυμάτων αιτήματος σύνδεσης έκδοση 1."
 type: docs
 weight: 5460
 url: /el/net/aspose.finance.ofx/signonrequestmessagesetv1/
 ---
 ## SignonRequestMessageSetV1 class
 
-Μηνύματα αιτήματος σύνδεσης σύνολο έκδοσης 1 κατηγορίας.
+Κλάση συνόλου μηνυμάτων αιτήματος σύνδεσης έκδοση 1.
 
 ```csharp
 public class SignonRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,22 +16,22 @@ public class SignonRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SignonRequestMessageSetV1](signonrequestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`SignonRequestMessageSetV1` τάξη. |
+| [SignonRequestMessageSetV1](signonrequestmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SignonRequestMessageSetV1`](../signonrequestmessagesetv1) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ChallengeTransactionRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/challengetransactionrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`ChallengeTransactionRequest`](../../aspose.finance.ofx.signon/challengetransactionrequest/) . |
-| [PinChangeTransactionRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/pinchangetransactionrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`PinChangeTransactionRequest`](../../aspose.finance.ofx.signon/pinchangetransactionrequest/) . |
-| [SignonRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/signonrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`SignonRequest`](../../aspose.finance.ofx.signon/signonrequest/) . |
+| [ChallengeTransactionRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/challengetransactionrequest) { get; set; } | Λαμβάνει ή ορίζει το [`ChallengeTransactionRequest`](../../aspose.finance.ofx.signon/challengetransactionrequest). |
+| [PinChangeTransactionRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/pinchangetransactionrequest) { get; set; } | Λαμβάνει ή ορίζει το [`PinChangeTransactionRequest`](../../aspose.finance.ofx.signon/pinchangetransactionrequest). |
+| [SignonRequest](../../aspose.finance.ofx/signonrequestmessagesetv1/signonrequest) { get; set; } | Λαμβάνει ή ορίζει το [`SignonRequest`](../../aspose.finance.ofx.signon/signonrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InlineTuple
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Inline.InlineTuple τάξη. Αυτή η κλάση είναι για την πλειάδα σε ενσωματωμένο έγγραφο XBRL.
+title: "InlineTuple"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση προορίζεται για το tuple σε inline XBRL document."
 type: docs
 weight: 7780
 url: /el/net/aspose.finance.xbrl.inline/inlinetuple/
 ---
 ## InlineTuple class
 
-Αυτή η κλάση είναι για την πλειάδα σε ενσωματωμένο έγγραφο XBRL.
+Αυτή η κλάση προορίζεται για το tuple σε inline XBRL document.
 
 ```csharp
 public class InlineTuple : InlineFact
@@ -16,21 +16,21 @@ public class InlineTuple : InlineFact
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Facts](../../aspose.finance.xbrl.inline/inlinetuple/facts/) { get; } | Λαμβάνει ή ορίζει μια συλλογή θυγατρικών γεγονότων του`InlineTuple` . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | Λαμβάνει ή ορίζει εάν αυτό το γεγονός είναι κρυφό. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό του ενσωματωμένου γεγονότος. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωρισμένο όνομα του ενσωματωμένου γεγονότος. |
-| [Order](../../aspose.finance.xbrl.inline/inlinetuple/order/) { get; set; } | Λαμβάνει ή ορίζει τη σειρά του`InlineTuple` . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinetuple/targetid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό προορισμού του`InlineTuple` . |
-| [TupleId](../../aspose.finance.xbrl.inline/inlinetuple/tupleid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας του`InlineTuple` . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinetuple/tuplerefid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας αναφοράς του`InlineTuple` . |
+| [Facts](../../aspose.finance.xbrl.inline/inlinetuple/facts) { get; } | Λαμβάνει ή ορίζει μια συλλογή παιδικών γεγονότων του [`InlineTuple`](../inlinetuple). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Λαμβάνει ή ορίζει αν αυτό το γεγονός είναι κρυφό. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Λαμβάνει ή ορίζει το id του inline γεγονότος. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Λαμβάνει ή ορίζει το πλήρες όνομα του inline γεγονότος. |
+| [Order](../../aspose.finance.xbrl.inline/inlinetuple/order) { get; set; } | Λαμβάνει ή ορίζει τη σειρά του [`InlineTuple`](../inlinetuple). |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinetuple/targetid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό στόχο του [`InlineTuple`](../inlinetuple). |
+| [TupleId](../../aspose.finance.xbrl.inline/inlinetuple/tupleid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της πλειάδας του [`InlineTuple`](../inlinetuple). |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinetuple/tuplerefid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς της πλειάδας του [`InlineTuple`](../inlinetuple). |
 
 ### Δείτε επίσης
 
-* class [InlineFact](../inlinefact/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* συνέλευση [Aspose.Finance](../../)
+* class [InlineFact](../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

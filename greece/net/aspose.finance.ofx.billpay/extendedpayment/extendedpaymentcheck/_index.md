@@ -1,7 +1,7 @@
 ---
-title: ExtendedPayment.ExtendedPaymentCheck
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayment ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό επιταγής που θα χρησιμοποιηθεί για αυτήν την πληρωμή.
+title: "ExtendedPaymentCheck"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό επιταγής που θα χρησιμοποιηθεί για αυτήν την πληρωμή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentcheck/
@@ -16,8 +16,8 @@ public string ExtendedPaymentCheck { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtendedPayment](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../extendedpayment/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPayment](../../extendedpayment)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

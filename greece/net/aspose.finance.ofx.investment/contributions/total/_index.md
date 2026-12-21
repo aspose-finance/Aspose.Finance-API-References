@@ -1,14 +1,14 @@
 ---
-title: Contributions.Total
-second_title: Aspose.Finance for .NET API Reference
-description: Contributions ιδιοκτησία. Λαμβάνει ή ορίζει το άθροισμα των συνεισφορών από όλες τις πηγές κεφαλαίων.
+title: "Total"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σύνολο των συνεισφορών από όλες τις πηγές κεφαλαίων."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.investment/contributions/total/
 ---
 ## Contributions.Total property
 
-Λαμβάνει ή ορίζει το άθροισμα των συνεισφορών από όλες τις πηγές κεφαλαίων.
+Λαμβάνει ή ορίζει το σύνολο των συνεισφορών από όλες τις πηγές κεφαλαίων.
 
 ```csharp
 public string Total { get; set; }
@@ -16,8 +16,8 @@ public string Total { get; set; }
 
 ### Δείτε επίσης
 
-* class [Contributions](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributions/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

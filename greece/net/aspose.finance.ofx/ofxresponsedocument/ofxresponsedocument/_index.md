@@ -1,14 +1,14 @@
 ---
-title: OfxResponseDocument.OfxResponseDocument
-second_title: Aspose.Finance for .NET API Reference
-description: OfxResponseDocument κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOfxResponseDocument τάξη.
+title: "OfxResponseDocument"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο παράδειγμα της κλάσης OfxResponseDocumentaspose.finance.ofx/ofxresponsedocument."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/ofxresponsedocument/ofxresponsedocument/
 ---
 ## OfxResponseDocument() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxResponseDocument`](../) τάξη.
+Δημιουργεί ένα νέο παράδειγμα της κλάσης [`OfxResponseDocument`](../../ofxresponsedocument).
 
 ```csharp
 public OfxResponseDocument()
@@ -16,15 +16,15 @@ public OfxResponseDocument()
 
 ### Δείτε επίσης
 
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxResponseDocument(string) {#constructor_3}
+## OfxResponseDocument(string) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxResponseDocument`](../) τάξη.
+Δημιουργεί ένα νέο παράδειγμα της κλάσης [`OfxResponseDocument`](../../ofxresponsedocument).
 
 ```csharp
 public OfxResponseDocument(string fileName)
@@ -32,39 +32,19 @@ public OfxResponseDocument(string fileName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου. |
+| fileName | String | Το όνομα αρχείου. |
 
 ### Δείτε επίσης
 
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxResponseDocument(Stream) {#constructor_1}
+## OfxResponseDocument(string, LoadOptions) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxResponseDocument`](../) τάξη.
-
-```csharp
-public OfxResponseDocument(Stream stream)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Η ροή του αρχείου. |
-
-### Δείτε επίσης
-
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
----
-
-## OfxResponseDocument(string, LoadOptions) {#constructor_4}
-
-Αρχικοποιεί μια νέα παρουσία του[`OfxResponseDocument`](../) τάξη.
+Δημιουργεί ένα νέο παράδειγμα της κλάσης [`OfxResponseDocument`](../../ofxresponsedocument).
 
 ```csharp
 public OfxResponseDocument(string fileName, LoadOptions options)
@@ -72,36 +52,14 @@ public OfxResponseDocument(string fileName, LoadOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου. |
+| fileName | String | Το όνομα αρχείου. |
 | options | LoadOptions | Οι επιλογές φόρτωσης. |
 
 ### Δείτε επίσης
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxResponseDocument(Stream, LoadOptions) {#constructor_2}
-
-Αρχικοποιεί μια νέα παρουσία του[`OfxResponseDocument`](../) τάξη.
-
-```csharp
-public OfxResponseDocument(Stream stream, LoadOptions options)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Η ροή του αρχείου. |
-| options | LoadOptions | Οι επιλογές φόρτωσης. |
-
-### Δείτε επίσης
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxResponseDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

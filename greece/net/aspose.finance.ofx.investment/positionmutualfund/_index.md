@@ -1,14 +1,14 @@
 ---
-title: Class PositionMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionMutualFund τάξη. Κατηγορία χρέους επενδυτικής θέσης.
+title: "PositionMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία θέσης επένδυσης χρέους."
 type: docs
 weight: 3390
 url: /el/net/aspose.finance.ofx.investment/positionmutualfund/
 ---
 ## PositionMutualFund class
 
-Κατηγορία χρέους επενδυτικής θέσης.
+Κατηγορία θέσης επένδυσης χρέους.
 
 ```csharp
 public class PositionMutualFund : AbstractPositionBase
@@ -16,24 +16,24 @@ public class PositionMutualFund : AbstractPositionBase
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PositionMutualFund](positionmutualfund/)() | Αρχικοποιεί μια νέα παρουσία του`PositionMutualFund` τάξη. |
+| [PositionMutualFund](positionmutualfund)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`PositionMutualFund`](../positionmutualfund). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain/) { get; set; } | Λαμβάνει ή καθορίζει εάν επανεπενδύει κέρδη κεφαλαίου. |
-| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend/) { get; set; } | Λαμβάνει ή καθορίζει εάν επανεπενδύει μερίσματα. |
-| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet/) { get; set; } | Λαμβάνει ή ορίζει τις μονάδες στο όνομα της οδού του FI. |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser/) { get; set; } | Λαμβάνει ή ορίζει τις μονάδες στο όνομα του χρήστη απευθείας. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Ανακτά ή ορίζει το [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain) { get; set; } | Ανακτά ή ορίζει αν επανεπενδύονται τα κέρδη κεφαλαίου. |
+| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend) { get; set; } | Ανακτά ή ορίζει αν επανεπενδύονται τα μερίσματα. |
+| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet) { get; set; } | Ανακτά ή ορίζει τις μονάδες στο όνομα του FI στο δρόμο. |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | Ανακτά ή ορίζει τις μονάδες απευθείας στο όνομα του χρήστη. |
 
 ### Δείτε επίσης
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

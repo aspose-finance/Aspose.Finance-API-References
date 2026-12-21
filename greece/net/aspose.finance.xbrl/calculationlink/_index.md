@@ -1,14 +1,14 @@
 ---
-title: Class CalculationLink
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.CalculationLink τάξη. Αυτή η κλάση περιγράφει σχέσεις υπολογισμού μεταξύ των εννοιών στις ταξινομίες.
+title: "CalculationLink"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση περιγράφει σχέσεις υπολογισμού μεταξύ Concepts σε ταξινομίες."
 type: docs
 weight: 6540
 url: /el/net/aspose.finance.xbrl/calculationlink/
 ---
 ## CalculationLink class
 
-Αυτή η κλάση περιγράφει σχέσεις υπολογισμού μεταξύ των εννοιών στις ταξινομίες.
+Αυτή η κλάση περιγράφει σχέσεις υπολογισμού μεταξύ Concepts σε ταξινομίες.
 
 ```csharp
 public class CalculationLink
@@ -16,14 +16,14 @@ public class CalculationLink
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs/) { get; set; } | Λαμβάνει τη συλλογή του[`CalculationArc`](../calculationarc/) . |
-| [Locators](../../aspose.finance.xbrl/calculationlink/locators/) { get; } | Λαμβάνει τη συλλογή του[`Loc`](../loc/) . |
+| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | Λαμβάνει τη συλλογή των [`CalculationArc`](../calculationarc). |
+| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | Λαμβάνει τη συλλογή των [`Loc`](../loc). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

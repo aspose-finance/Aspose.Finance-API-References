@@ -1,14 +1,14 @@
 ---
-title: Class AmortizationTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.AmortizationTransactionRequest τάξη. Κατηγορία αιτήματος συναλλαγής κατάστασης απόσβεσης.
+title: "AmortizationTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής αποπληρωματικής δήλωσης."
 type: docs
 weight: 3800
 url: /el/net/aspose.finance.ofx.loan/amortizationtransactionrequest/
 ---
 ## AmortizationTransactionRequest class
 
-Κατηγορία αιτήματος συναλλαγής κατάστασης απόσβεσης.
+Κλάση αιτήματος συναλλαγής αποπληρωματικής δήλωσης.
 
 ```csharp
 public class AmortizationTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class AmortizationTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AmortizationTransactionRequest](amortizationtransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`AmortizationTransactionRequest` τάξη. |
+| [AmortizationTransactionRequest](amortizationtransactionrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`AmortizationTransactionRequest`](../amortizationtransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AmortizationRequest](../../aspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`AmortizationRequest`](./amortizationrequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.loan/amortizationtransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [AmortizationRequest](../../aspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest) { get; set; } | Λαμβάνει ή ορίζει το [`AmortizationRequest`](./amortizationrequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.loan/amortizationtransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

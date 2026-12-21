@@ -1,14 +1,14 @@
 ---
-title: InceptToDate.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: InceptToDate ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία λήξης για τις πληροφορίες έναρξης έως την ημερομηνία.
+title: "EndDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία λήξης για τις πληροφορίες από την έναρξη έως σήμερα."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/incepttodate/enddate/
 ---
 ## InceptToDate.EndDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία λήξης για τις πληροφορίες έναρξης έως την ημερομηνία.
+Λαμβάνει ή ορίζει την ημερομηνία λήξης για τις πληροφορίες από την έναρξη έως σήμερα.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [InceptToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

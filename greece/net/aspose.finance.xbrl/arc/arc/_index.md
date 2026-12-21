@@ -1,14 +1,14 @@
 ---
-title: Arc.Arc
-second_title: Aspose.Finance for .NET API Reference
-description: Arc κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουArc τάξη.
+title: "Arc"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Arcaspose.finance.xbrl/arc."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/arc/arc/
 ---
 ## Arc constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Arc`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Arc`](../../arc).
 
 ```csharp
 public Arc()
@@ -16,8 +16,8 @@ public Arc()
 
 ### Δείτε επίσης
 
-* class [Arc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

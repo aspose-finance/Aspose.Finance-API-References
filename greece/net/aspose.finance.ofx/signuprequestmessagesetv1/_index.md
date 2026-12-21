@@ -1,14 +1,14 @@
 ---
-title: Class SignupRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SignupRequestMessageSetV1 τάξη. Μηνύματα αιτήματος εγγραφής σύνολο έκδοσης 1 κατηγορίας.
+title: "SignupRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συνόλου μηνυμάτων αιτήματος εγγραφής έκδοση 1."
 type: docs
 weight: 5710
 url: /el/net/aspose.finance.ofx/signuprequestmessagesetv1/
 ---
 ## SignupRequestMessageSetV1 class
 
-Μηνύματα αιτήματος εγγραφής σύνολο έκδοσης 1 κατηγορίας.
+Κλάση συνόλου μηνυμάτων αιτήματος εγγραφής έκδοση 1.
 
 ```csharp
 public class SignupRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,25 +16,25 @@ public class SignupRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SignupRequestMessageSetV1](signuprequestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`SignupRequestMessageSetV1` τάξη. |
+| [SignupRequestMessageSetV1](signuprequestmessagesetv1)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`SignupRequestMessageSetV1`](../signuprequestmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`AccountInfoTransactionRequest`](../../aspose.finance.ofx.signup/accountinfotransactionrequest/) . |
-| [AccountSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`AccountSyncRequest`](../../aspose.finance.ofx.signup/accountsyncrequest/) . |
-| [AccountTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accounttransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`AccountTransactionRequest`](../../aspose.finance.ofx.signup/accounttransactionrequest/) . |
-| [ChangeUserInfoSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfosyncrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ChangeUserInfoSyncRequest`](../../aspose.finance.ofx.signup/changeuserinfosyncrequest/) . |
-| [ChangeUserInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfotransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ChangeUserInfoTransactionRequest`](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/) . |
-| [EnrollTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/enrolltransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`EnrollTransactionRequest`](../../aspose.finance.ofx.signup/enrolltransactionrequest/) . |
+| [AccountInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`AccountInfoTransactionRequest`](../../aspose.finance.ofx.signup/accountinfotransactionrequest). |
+| [AccountSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`AccountSyncRequest`](../../aspose.finance.ofx.signup/accountsyncrequest). |
+| [AccountTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accounttransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`AccountTransactionRequest`](../../aspose.finance.ofx.signup/accounttransactionrequest). |
+| [ChangeUserInfoSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfosyncrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`ChangeUserInfoSyncRequest`](../../aspose.finance.ofx.signup/changeuserinfosyncrequest). |
+| [ChangeUserInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfotransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`ChangeUserInfoTransactionRequest`](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest). |
+| [EnrollTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/enrolltransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`EnrollTransactionRequest`](../../aspose.finance.ofx.signup/enrolltransactionrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

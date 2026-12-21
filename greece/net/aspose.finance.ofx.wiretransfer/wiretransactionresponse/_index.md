@@ -1,14 +1,14 @@
 ---
-title: Class WireTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.WireTransfer.WireTransactionResponse τάξη. Κατηγορία απόκρισης συναλλαγών με τραπεζικό έμβασμα.
+title: "WireTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης συναλλαγής ενσύρματης μεταφοράς."
 type: docs
 weight: 6460
 url: /el/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/
 ---
 ## WireTransactionResponse class
 
-Κατηγορία απόκρισης συναλλαγών με τραπεζικό έμβασμα.
+Κλάση απόκρισης συναλλαγής ενσύρματης μεταφοράς.
 
 ```csharp
 public class WireTransactionResponse : AbstractTransactionResponse
@@ -16,24 +16,24 @@ public class WireTransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [WireTransactionResponse](wiretransactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`WireTransactionResponse` τάξη. |
+| [WireTransactionResponse](wiretransactionresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`WireTransactionResponse`](../wiretransactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Response](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/response/) { get; set; } | Λαμβάνει ή ορίζει το[`WireResponse`](../wireresponse/) ή[`WireCancellationResponse`](../wirecancellationresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Response](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/response) { get; set; } | Λαμβάνει ή ορίζει το [`WireResponse`](../wireresponse) ή το [`WireCancellationResponse`](../wirecancellationresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

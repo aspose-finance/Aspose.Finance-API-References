@@ -1,14 +1,14 @@
 ---
-title: LoanPaymentAmount.LoanPaymentAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanPaymentAmount κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanPaymentAmount τάξη.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LoanPaymentAmountaspose.finance.ofx/loanpaymentamount."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
 ---
 ## LoanPaymentAmount constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanPaymentAmount`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LoanPaymentAmount`](../../loanpaymentamount).
 
 ```csharp
 public LoanPaymentAmount()
@@ -16,8 +16,8 @@ public LoanPaymentAmount()
 
 ### Δείτε επίσης
 
-* class [LoanPaymentAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

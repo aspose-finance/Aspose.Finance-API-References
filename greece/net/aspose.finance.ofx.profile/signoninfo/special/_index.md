@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.Special
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo ιδιοκτησία. Λαμβάνει ή ορίζει εάν επιτρέπονται ειδικοί χαρακτήρες πέρα από αυτούς τους χαρακτήρες.
+title: "Ειδικό"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει αν επιτρέπονται ειδικοί χαρακτήρες επιπλέον αυτών των χαρακτήρων."
 type: docs
 weight: 170
 url: /el/net/aspose.finance.ofx.profile/signoninfo/special/
 ---
 ## SignonInfo.Special property
 
-Λαμβάνει ή ορίζει εάν επιτρέπονται ειδικοί χαρακτήρες πέρα από αυτούς τους χαρακτήρες.
+Αποκτά ή ορίζει αν επιτρέπονται ειδικοί χαρακτήρες επιπλέον αυτών των χαρακτήρων.
 
 ```csharp
 public bool Special { get; set; }
@@ -16,8 +16,8 @@ public bool Special { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

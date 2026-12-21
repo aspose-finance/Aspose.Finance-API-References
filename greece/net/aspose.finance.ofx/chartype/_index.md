@@ -1,14 +1,14 @@
 ---
-title: Class CharType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CharType τάξη. Κλάση τύπου συμβολοσειράς χαρακτήρων.
+title: "CharType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Char string type κλάση."
 type: docs
 weight: 1920
 url: /el/net/aspose.finance.ofx/chartype/
 ---
 ## CharType class
 
-Κλάση τύπου συμβολοσειράς χαρακτήρων.
+Char string type κλάση.
 
 ```csharp
 public class CharType : AbstractStringType
@@ -16,20 +16,20 @@ public class CharType : AbstractStringType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CharType](chartype/)() | Αρχικοποιεί μια νέα παρουσία του`CharType` τάξη. |
+| [CharType](chartype)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`CharType`](../chartype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
 
 ### Δείτε επίσης
 
-* class [AbstractStringType](../abstractstringtype/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

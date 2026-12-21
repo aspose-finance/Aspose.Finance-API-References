@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τοCurrency .
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το Currencyaspose.finance.ofx/statementtransaction/currency."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/statementtransaction/currency/
 ---
 ## StatementTransaction.Currency property
 
-Λαμβάνει ή ορίζει το`Currency` .
+Λαμβάνει ή ορίζει το `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Δείτε επίσης
 
-* class [Currency](../../currency/)
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

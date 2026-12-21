@@ -1,14 +1,14 @@
 ---
-title: Element.RemoveAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Καταργεί ένα χαρακτηριστικό με όνομα.
+title: "RemoveAttribute"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφαιρεί ένα χαρακτηριστικό με βάση το όνομα."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.xbrl.dom/element/removeattribute/
 ---
 ## Element.RemoveAttribute method
 
-Καταργεί ένα χαρακτηριστικό με όνομα.
+Αφαιρεί ένα χαρακτηριστικό με βάση το όνομα.
 
 ```csharp
 public bool RemoveAttribute(string name)
@@ -16,16 +16,16 @@ public bool RemoveAttribute(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| name | String | Το όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν βρείτε και αφαιρέσετε το χαρακτηριστικό, διαφορετικά false.
+Αληθές εάν βρεθεί και αφαιρεθεί το χαρακτηριστικό, διαφορετικά ψευδές.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

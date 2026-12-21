@@ -1,14 +1,14 @@
 ---
-title: AccountTransactionRequest.AccountRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοAccountRequest .
+title: "AccountRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το AccountRequestaspose.finance.ofx.signup/accounttransactionrequest/accountrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signup/accounttransactionrequest/accountrequest/
 ---
 ## AccountTransactionRequest.AccountRequest property
 
-Λαμβάνει ή ορίζει το`AccountRequest` .
+Λαμβάνει ή ορίζει το `AccountRequest`.
 
 ```csharp
 public AccountRequest AccountRequest { get; set; }
@@ -16,9 +16,9 @@ public AccountRequest AccountRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountRequest](../../accountrequest/)
-* class [AccountTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* class [AccountTransactionRequest](../../accounttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

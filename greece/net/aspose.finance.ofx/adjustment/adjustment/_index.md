@@ -1,14 +1,14 @@
 ---
-title: Adjustment.Adjustment
-second_title: Aspose.Finance for .NET API Reference
-description: Adjustment κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAdjustment τάξη.
+title: "Διόρθωση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Adjustmentaspose.finance.ofx/adjustment."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/adjustment/adjustment/
 ---
 ## Adjustment constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Adjustment`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Adjustment`](../../adjustment).
 
 ```csharp
 public Adjustment()
@@ -16,8 +16,8 @@ public Adjustment()
 
 ### Δείτε επίσης
 
-* class [Adjustment](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../adjustment/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

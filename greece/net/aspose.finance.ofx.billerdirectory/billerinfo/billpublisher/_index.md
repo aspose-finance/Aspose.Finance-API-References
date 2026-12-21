@@ -1,7 +1,7 @@
 ---
-title: BillerInfo.BillPublisher
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo ιδιοκτησία. Λαμβάνει ή ορίζει το επίσημο τυπικό όνομα του εκδότη του λογαριασμού.
+title: "BillPublisher"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το επίσημο τυπικό όνομα του εκδότη του λογαριασμού."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/billpublisher/
@@ -16,8 +16,8 @@ public string BillPublisher { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

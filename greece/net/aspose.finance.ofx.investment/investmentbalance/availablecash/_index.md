@@ -1,14 +1,14 @@
 ---
-title: InvestmentBalance.AvailableCash
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance ιδιοκτησία. Λαμβάνει ή ορίζει το υπόλοιπο μετρητών σε όλους τους δευτερεύοντες λογαριασμούς. Θα πρέπει να περιλαμβάνει κεφάλαια sweep.
+title: "AvailableCash"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το χρηματικό υπόλοιπο σε όλους τους υπολογιστικούς λογαριασμούς. Θα πρέπει να περιλαμβάνει τα κεφάλαια sweep."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investmentbalance/availablecash/
 ---
 ## InvestmentBalance.AvailableCash property
 
-Λαμβάνει ή ορίζει το υπόλοιπο μετρητών σε όλους τους δευτερεύοντες λογαριασμούς. Θα πρέπει να περιλαμβάνει κεφάλαια sweep.
+Λαμβάνει ή ορίζει το χρηματικό υπόλοιπο σε όλους τους υπολογιστικούς λογαριασμούς. Θα πρέπει να περιλαμβάνει τα κεφάλαια sweep.
 
 ```csharp
 public string AvailableCash { get; set; }
@@ -16,8 +16,8 @@ public string AvailableCash { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

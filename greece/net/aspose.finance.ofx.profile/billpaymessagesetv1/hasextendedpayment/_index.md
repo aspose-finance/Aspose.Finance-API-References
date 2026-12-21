@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.HasExtendedPayment
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν υποστηρίζει την επιχειρηματική πληρωμή ExtendedPayment.
+title: "HasExtendedPayment"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν υποστηρίζει την επιχειρηματική πληρωμή ExtendedPayment."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment/
 ---
 ## BillPayMessageSetV1.HasExtendedPayment property
 
-Λαμβάνει ή ορίζει εάν υποστηρίζει την επιχειρηματική πληρωμή ExtendedPayment.
+Λαμβάνει ή ορίζει εάν υποστηρίζεται η επιχειρηματική πληρωμή !:ExtendedPayment.
 
 ```csharp
 public bool HasExtendedPayment { get; set; }
@@ -16,8 +16,8 @@ public bool HasExtendedPayment { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPayMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

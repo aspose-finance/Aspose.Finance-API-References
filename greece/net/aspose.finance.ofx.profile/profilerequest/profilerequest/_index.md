@@ -1,14 +1,14 @@
 ---
-title: ProfileRequest.ProfileRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουProfileRequest τάξη.
+title: "ProfileRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ProfileRequestaspose.finance.ofx.profile/profilerequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/profilerequest/profilerequest/
 ---
 ## ProfileRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ProfileRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ProfileRequest`](../../profilerequest).
 
 ```csharp
 public ProfileRequest()
@@ -16,8 +16,8 @@ public ProfileRequest()
 
 ### Δείτε επίσης
 
-* class [ProfileRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

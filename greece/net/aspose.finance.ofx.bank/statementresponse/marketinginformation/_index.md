@@ -1,7 +1,7 @@
 ---
-title: StatementResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API Reference
-description: StatementResponse ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ.
+title: "MarketingInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.bank/statementresponse/marketinginformation/
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

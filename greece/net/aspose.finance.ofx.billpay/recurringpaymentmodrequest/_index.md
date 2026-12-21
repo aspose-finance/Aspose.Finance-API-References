@@ -1,14 +1,14 @@
 ---
-title: Class RecurringPaymentModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentModRequest τάξη. Κατηγορία επαναλαμβανόμενων αιτημάτων τροποποίησης πληρωμής.
+title: "RecurringPaymentModRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος τροποποίησης επαναλαμβανόμενης πληρωμής."
 type: docs
 weight: 1300
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/
 ---
 ## RecurringPaymentModRequest class
 
-Κατηγορία επαναλαμβανόμενων αιτημάτων τροποποίησης πληρωμής.
+Κλάση αιτήματος τροποποίησης επαναλαμβανόμενης πληρωμής.
 
 ```csharp
 public class RecurringPaymentModRequest : AbstractRecurringPaymentRequest
@@ -16,25 +16,25 @@ public class RecurringPaymentModRequest : AbstractRecurringPaymentRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringPaymentModRequest](recurringpaymentmodrequest/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringPaymentModRequest` τάξη. |
+| [RecurringPaymentModRequest](recurringpaymentmodrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringPaymentModRequest`](../recurringpaymentmodrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/finalamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό της τελικής πληρωμής. |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/initialamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό της αρχικής πληρωμής. |
-| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/modifypending/) { get; set; } | Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα. Εάν ο πελάτης ορίσει αυτήν τη σημαία, ο διακομιστής πρέπει να τροποποιήσει τις εκκρεμείς και τις μελλοντικές πληρωμές. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/paymentinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentInfo`](./paymentinfo/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions/) { get; set; } | Λαμβάνει ή ορίζει το[`RecurringInstructions`](./recurringinstructions/) . |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/referenceserverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή που τροποποιείται. |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/finalamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό της τελικής πληρωμής. |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/initialamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό της αρχικής πληρωμής. |
+| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/modifypending) { get; set; } | Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα. Εάν ο πελάτης ορίσει αυτή τη σημαία, ο διακομιστής πρέπει να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/paymentinfo) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentInfo`](./paymentinfo). |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions) { get; set; } | Λαμβάνει ή ορίζει το [`RecurringInstructions`](./recurringinstructions). |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentmodrequest/referenceserverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή που τροποποιείται. |
 
 ### Δείτε επίσης
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.ProcessingEndTime
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει την ώρα της ημέρας που τελειώνει η επεξεργασία εκείνης της ημέρας.
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ώρα της ημέρας που ολοκληρώνεται η επεξεργασία των ημερών."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.profile/transferprofile/processingendtime/
 ---
 ## TransferProfile.ProcessingEndTime property
 
-Λαμβάνει ή ορίζει την ώρα της ημέρας που τελειώνει η επεξεργασία εκείνης της ημέρας.
+Λαμβάνει ή ορίζει την ώρα της ημέρας που λήγει η επεξεργασία της ημέρας.
 
 ```csharp
 public string ProcessingEndTime { get; set; }
@@ -16,8 +16,8 @@ public string ProcessingEndTime { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SimpleLink.Show
-second_title: Aspose.Finance for .NET API Reference
-description: SimpleLink ιδιοκτησία. Λαμβάνει ή ορίζει το χαρακτηριστικό απλής εμφάνισης συνδέσμου.
+title: "Show"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το χαρακτηριστικό show του απλού συνδέσμου."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl/simplelink/show/
 ---
 ## SimpleLink.Show property
 
-Λαμβάνει ή ορίζει το χαρακτηριστικό απλής εμφάνισης συνδέσμου.
+Αποκτά ή ορίζει το χαρακτηριστικό show του απλού συνδέσμου.
 
 ```csharp
 public string Show { get; set; }
@@ -16,8 +16,8 @@ public string Show { get; set; }
 
 ### Δείτε επίσης
 
-* class [SimpleLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../simplelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: YearToDate.Earnings
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate ιδιοκτησία. Λαμβάνει ή ορίζει τοEarnings .
+title: "Earnings"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το Earningsaspose.finance.ofx.investment/yeartodate/earnings."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/yeartodate/earnings/
 ---
 ## YearToDate.Earnings property
 
-Λαμβάνει ή ορίζει το`Earnings` .
+Λαμβάνει ή ορίζει το `Earnings`.
 
 ```csharp
 public Earnings Earnings { get; set; }
@@ -16,9 +16,9 @@ public Earnings Earnings { get; set; }
 
 ### Δείτε επίσης
 
-* class [Earnings](../../earnings/)
-* class [YearToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

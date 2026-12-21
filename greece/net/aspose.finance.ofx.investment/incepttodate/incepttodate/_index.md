@@ -1,14 +1,14 @@
 ---
-title: InceptToDate.InceptToDate
-second_title: Aspose.Finance for .NET API Reference
-description: InceptToDate κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInceptToDate τάξη.
+title: "InceptToDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της InceptToDateaspose.finance.ofx.investment/incepttodate κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/incepttodate/incepttodate/
 ---
 ## InceptToDate constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InceptToDate`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της [`InceptToDate`](../../incepttodate) κλάσης.
 
 ```csharp
 public InceptToDate()
@@ -16,8 +16,8 @@ public InceptToDate()
 
 ### Δείτε επίσης
 
-* class [InceptToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

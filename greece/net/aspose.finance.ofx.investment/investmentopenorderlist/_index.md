@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentOpenOrderList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentOpenOrderList τάξη. Κατηγορία λίστας ανοιχτών παραγγελιών επένδυσης.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Investment open order list κλάση."
 type: docs
 weight: 3040
 url: /el/net/aspose.finance.ofx.investment/investmentopenorderlist/
 ---
 ## InvestmentOpenOrderList class
 
-Κατηγορία λίστας ανοιχτών παραγγελιών επένδυσης.
+Investment open order list κλάση.
 
 ```csharp
 public class InvestmentOpenOrderList
@@ -16,19 +16,19 @@ public class InvestmentOpenOrderList
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentOpenOrderList](investmentopenorderlist/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentOpenOrderList` τάξη. |
+| [InvestmentOpenOrderList](investmentopenorderlist)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`InvestmentOpenOrderList`](../investmentopenorderlist). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`OpenOrderBuyDebt`](../openorderbuydebt/) ή[`OpenOrderBuyMutualFund`](../openorderbuymutualfund/) ή[`OpenOrderBuyOption`](../openorderbuyoption/) ή[`OpenOrderBuyOther`](../openorderbuyother/) ή[`OpenOrderBuyStock`](../openorderbuystock/) ή[`OpenOrderSellDebt`](../openorderselldebt/) ή[`OpenOrderSellMutualFund`](../openordersellmutualfund/) ή[`OpenOrderSellOption`](../openorderselloption/) ή[`OpenOrderSellOther`](../openordersellother/) ή[`OpenOrderSellStock`](../openordersellstock/) ή[`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund/) . |
+| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`OpenOrderBuyDebt`](../openorderbuydebt) ή [`OpenOrderBuyMutualFund`](../openorderbuymutualfund) ή [`OpenOrderBuyOption`](../openorderbuyoption) ή [`OpenOrderBuyOther`](../openorderbuyother) ή [`OpenOrderBuyStock`](../openorderbuystock) ή [`OpenOrderSellDebt`](../openorderselldebt) ή [`OpenOrderSellMutualFund`](../openordersellmutualfund) ή [`OpenOrderSellOption`](../openorderselloption) ή [`OpenOrderSellOther`](../openordersellother) ή [`OpenOrderSellStock`](../openordersellstock) ή [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

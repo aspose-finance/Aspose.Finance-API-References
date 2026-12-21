@@ -1,7 +1,7 @@
 ---
-title: ContributionPct.Value
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionPct ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή.
+title: "Value"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/contributionpct/value/
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContributionPct](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionpct/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContributionPct](../../contributionpct)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

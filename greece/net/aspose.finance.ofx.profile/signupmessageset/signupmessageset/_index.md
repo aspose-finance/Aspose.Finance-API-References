@@ -1,14 +1,14 @@
 ---
-title: SignupMessageSet.SignupMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: SignupMessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSignupMessageSet τάξη.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης SignupMessageSetaspose.finance.ofx.profile/signupmessageset."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/signupmessageset/signupmessageset/
 ---
 ## SignupMessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SignupMessageSet`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SignupMessageSet`](../../signupmessageset).
 
 ```csharp
 public SignupMessageSet()
@@ -16,8 +16,8 @@ public SignupMessageSet()
 
 ### Δείτε επίσης
 
-* class [SignupMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signupmessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignupMessageSet](../../signupmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

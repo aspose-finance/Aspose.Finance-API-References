@@ -1,14 +1,14 @@
 ---
-title: BuyOption.BuyOption
-second_title: Aspose.Finance for .NET API Reference
-description: BuyOption κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBuyOption τάξη.
+title: "BuyOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BuyOptionaspose.finance.ofx.investment/buyoption."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/buyoption/buyoption/
 ---
 ## BuyOption constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BuyOption`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`BuyOption`](../../buyoption).
 
 ```csharp
 public BuyOption()
@@ -16,8 +16,8 @@ public BuyOption()
 
 ### Δείτε επίσης
 
-* class [BuyOption](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../buyoption/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BuyOption](../../buyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

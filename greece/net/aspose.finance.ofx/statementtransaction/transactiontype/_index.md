@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.TransactionType
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο συναλλαγής.
+title: "TransactionType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τον τύπο της συναλλαγής."
 type: docs
 weight: 220
 url: /el/net/aspose.finance.ofx/statementtransaction/transactiontype/
 ---
 ## StatementTransaction.TransactionType property
 
-Λαμβάνει ή ορίζει τον τύπο συναλλαγής.
+Αποκτά ή ορίζει τον τύπο της συναλλαγής.
 
 ```csharp
 public TransactionEnum TransactionType { get; set; }
@@ -16,9 +16,9 @@ public TransactionEnum TransactionType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [TransactionEnum](../../transactionenum/)
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [TransactionEnum](../../transactionenum)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

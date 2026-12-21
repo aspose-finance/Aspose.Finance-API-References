@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.CheckError
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckNumber ιδιοκτησία. Λαμβάνει ή ορίζει την περαιτέρω επεξήγηση κειμένου.
+title: "CheckError"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει περαιτέρω κειμενική εξήγηση."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.bank/stopchecknumber/checkerror/
 ---
 ## StopCheckNumber.CheckError property
 
-Λαμβάνει ή ορίζει την περαιτέρω επεξήγηση κειμένου.
+Λαμβάνει ή ορίζει περαιτέρω κειμενική εξήγηση.
 
 ```csharp
 public string CheckError { get; set; }
@@ -16,8 +16,8 @@ public string CheckError { get; set; }
 
 ### Δείτε επίσης
 
-* class [StopCheckNumber](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

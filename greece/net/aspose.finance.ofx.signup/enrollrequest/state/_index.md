@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.State
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει την πολιτεία ή την επαρχία.
+title: "State"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πολιτεία ή επαρχία."
 type: docs
 weight: 170
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/state/
 ---
 ## EnrollRequest.State property
 
-Λαμβάνει ή ορίζει την πολιτεία ή την επαρχία.
+Λαμβάνει ή ορίζει την πολιτεία ή επαρχία.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

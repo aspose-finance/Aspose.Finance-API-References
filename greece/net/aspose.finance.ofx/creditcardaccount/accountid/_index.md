@@ -1,7 +1,7 @@
 ---
-title: CreditCardAccount.AccountId
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccount ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό λογαριασμού.
+title: "AccountId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό λογαριασμού."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/creditcardaccount/accountid/
@@ -16,8 +16,8 @@ public string AccountId { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditcardaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

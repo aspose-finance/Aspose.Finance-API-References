@@ -1,14 +1,14 @@
 ---
-title: IncTransaction.StartDate
-second_title: Aspose.Finance for .NET API Reference
-description: IncTransaction ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία έναρξης της δήλωσης requested
+title: "StartDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία έναρξης της ζητούμενης κατάστασης"
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/inctransaction/startdate/
 ---
 ## IncTransaction.StartDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία έναρξης της δήλωσης requested
+Λαμβάνει ή ορίζει την ημερομηνία έναρξης της ζητούμενης κατάστασης
 
 ```csharp
 public string StartDate { get; set; }
@@ -16,8 +16,8 @@ public string StartDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [IncTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../inctransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

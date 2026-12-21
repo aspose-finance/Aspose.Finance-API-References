@@ -1,7 +1,7 @@
 ---
-title: InvestmentAccount.AccountId
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccount ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό λογαριασμού στο FI.
+title: "AccountId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό λογαριασμού στο FI."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/investmentaccount/accountid/
@@ -16,8 +16,8 @@ public string AccountId { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../investmentaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../investmentaccount)
+* namespace [Aspose.Finance.Ofx](../../investmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

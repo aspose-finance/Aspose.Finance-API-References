@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementRequest.IncludePending
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementRequest ιδιοκτησία. Λαμβάνει ή ορίζει εάν περιλαμβάνει σημαία συναλλαγής σε εκκρεμότητα
+title: "IncludePending"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν περιλαμβάνει τη σημαία συναλλαγής σε εκκρεμότητα"
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending/
 ---
 ## CreditCardStatementRequest.IncludePending property
 
-Λαμβάνει ή ορίζει εάν περιλαμβάνει σημαία συναλλαγής σε εκκρεμότητα;
+Λαμβάνει ή ορίζει εάν να συμπεριληφθεί η σημαία εκκρεμών συναλλαγών;
 
 ```csharp
 public bool IncludePending { get; set; }
@@ -16,8 +16,8 @@ public bool IncludePending { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

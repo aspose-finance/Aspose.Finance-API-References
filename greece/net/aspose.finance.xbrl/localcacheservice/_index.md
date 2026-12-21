@@ -1,14 +1,14 @@
 ---
-title: Class LocalCacheService
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.LocalCacheService τάξη. Αυτή η κλάση είναι μια τοπική υπηρεσία προσωρινής μνήμης για εξωτερικά αρχεία σχήματος και βάσης συνδέσμων.
+title: "LocalCacheService"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση είναι μια τοπική υπηρεσία cache για εξωτερικά αρχεία schema και linkbase."
 type: docs
 weight: 7890
 url: /el/net/aspose.finance.xbrl/localcacheservice/
 ---
 ## LocalCacheService class
 
-Αυτή η κλάση είναι μια τοπική υπηρεσία προσωρινής μνήμης για εξωτερικά αρχεία σχήματος και βάσης συνδέσμων.
+Αυτή η κλάση είναι μια τοπική υπηρεσία cache για εξωτερικά αρχεία schema και linkbase.
 
 ```csharp
 public static class LocalCacheService
@@ -16,19 +16,19 @@ public static class LocalCacheService
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable/) { get; } | Βρίσκει εάν η υπηρεσία είναι ενεργοποιημένη. |
+| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable) { get; } | Λαμβάνει αν η υπηρεσία είναι ενεργοποιημένη. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice/)(string) | Ενεργοποιεί την υπηρεσία. |
+| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice)(string) | Ενεργοποιεί την υπηρεσία. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

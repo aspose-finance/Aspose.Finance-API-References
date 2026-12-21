@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndRequest.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndRequest ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος της δήλωσης.
+title: "EndDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος δήλωσης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/loanstatementendrequest/enddate/
 ---
 ## LoanStatementEndRequest.EndDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος της δήλωσης.
+Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος δήλωσης.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanStatementEndRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementEndRequest](../../loanstatementendrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

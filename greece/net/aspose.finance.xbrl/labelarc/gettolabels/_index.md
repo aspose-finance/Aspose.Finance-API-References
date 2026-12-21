@@ -1,28 +1,28 @@
 ---
-title: LabelArc.GetToLabels
-second_title: Aspose.Finance for .NET API Reference
-description: LabelArc μέθοδος. Λαμβάνει τη συλλογή των toLabel στοLabelArc .
+title: "GetToLabels"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του προς Labelaspose.finance.xbrl/label στο LabelArcaspose.finance.xbrl/labelarc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/labelarc/gettolabels/
 ---
 ## LabelArc.GetToLabels method
 
-Λαμβάνει τη συλλογή των to[`Label`](../../label/) στο[`LabelArc`](../) .
+Λαμβάνει τη συλλογή του προς [`Label`](../../label) στο [`LabelArc`](../../labelarc).
 
 ```csharp
 public List<Label> GetToLabels()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συλλογή του να[`Label`](../../label/).
+Η συλλογή του προς [`Label`](../../label).
 
 ### Δείτε επίσης
 
-* class [Label](../../label/)
-* class [LabelArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../labelarc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelArc](../../labelarc)
+* namespace [Aspose.Finance.Xbrl](../../labelarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

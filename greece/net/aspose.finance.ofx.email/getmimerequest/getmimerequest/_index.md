@@ -1,14 +1,14 @@
 ---
-title: GetMimeRequest.GetMimeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: GetMimeRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουGetMimeRequest τάξη.
+title: "GetMimeRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GetMimeRequestaspose.finance.ofx.email/getmimerequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.email/getmimerequest/getmimerequest/
 ---
 ## GetMimeRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`GetMimeRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`GetMimeRequest`](../../getmimerequest).
 
 ```csharp
 public GetMimeRequest()
@@ -16,8 +16,8 @@ public GetMimeRequest()
 
 ### Δείτε επίσης
 
-* class [GetMimeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../getmimerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GetMimeRequest](../../getmimerequest)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

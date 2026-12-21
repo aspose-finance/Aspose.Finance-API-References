@@ -1,7 +1,7 @@
 ---
-title: ReferencePart.Value
-second_title: Aspose.Finance for .NET API Reference
-description: ReferencePart ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή.
+title: "Value"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/referencepart/value/
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Δείτε επίσης
 
-* class [ReferencePart](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../referencepart/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* namespace [Aspose.Finance.Xbrl](../../referencepart)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

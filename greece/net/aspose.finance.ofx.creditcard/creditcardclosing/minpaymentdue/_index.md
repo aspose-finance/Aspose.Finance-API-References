@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.MinPaymentDue
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το ελάχιστο οφειλόμενο ποσό.
+title: "MinPaymentDue"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ελάχιστο ποσό που οφείλεται."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/minpaymentdue/
 ---
 ## CreditCardClosing.MinPaymentDue property
 
-Λαμβάνει ή ορίζει το ελάχιστο οφειλόμενο ποσό.
+Λαμβάνει ή ορίζει το ελάχιστο ποσό που οφείλεται.
 
 ```csharp
 public string MinPaymentDue { get; set; }
@@ -16,8 +16,8 @@ public string MinPaymentDue { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

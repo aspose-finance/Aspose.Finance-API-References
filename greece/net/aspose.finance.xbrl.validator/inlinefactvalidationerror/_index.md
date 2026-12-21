@@ -1,7 +1,7 @@
 ---
-title: Class InlineFactValidationError
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Validator.InlineFactValidationError τάξη. 
+title: "InlineFactValidationError"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 8160
 url: /el/net/aspose.finance.xbrl.validator/inlinefactvalidationerror/
@@ -14,16 +14,16 @@ public class InlineFactValidationError : ValidationError
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
-| [Object](../../aspose.finance.xbrl.validator/inlinefactvalidationerror/object/) { get; } | Λαμβάνει το[`Fact`](../../aspose.finance.xbrl/fact/)αντικείμενο που έχει σφάλμα επικύρωσης. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
+| [Object](../../aspose.finance.xbrl.validator/inlinefactvalidationerror/object) { get; } | Λαμβάνει το αντικείμενο [`Fact`](../../aspose.finance.xbrl/fact) που έχει σφάλμα επικύρωσης. |
 
 ### Δείτε επίσης
 
-* class [ValidationError](../validationerror/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* συνέλευση [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

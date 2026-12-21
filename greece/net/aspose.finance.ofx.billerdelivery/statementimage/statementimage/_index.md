@@ -1,14 +1,14 @@
 ---
-title: StatementImage.StatementImage
-second_title: Aspose.Finance for .NET API Reference
-description: StatementImage κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStatementImage τάξη.
+title: "StatementImage"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της StatementImageaspose.finance.ofx.billerdelivery/statementimage της κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/statementimage/statementimage/
 ---
 ## StatementImage constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StatementImage`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία του [`StatementImage`](../../statementimage) της κλάσης.
 
 ```csharp
 public StatementImage()
@@ -16,8 +16,8 @@ public StatementImage()
 
 ### Δείτε επίσης
 
-* class [StatementImage](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

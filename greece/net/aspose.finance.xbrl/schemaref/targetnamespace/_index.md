@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.TargetNamespace
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef ιδιοκτησία. Λαμβάνει ή ορίζει τον χώρο ονομάτων προορισμού του σχήματος.
+title: "TargetNamespace"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το στοχευόμενο ονοματοχώρο του σχήματος."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.xbrl/schemaref/targetnamespace/
 ---
 ## SchemaRef.TargetNamespace property
 
-Λαμβάνει ή ορίζει τον χώρο ονομάτων προορισμού του σχήματος.
+Λαμβάνει ή ορίζει το στοχευόμενο ονοματοχώρο του σχήματος.
 
 ```csharp
 public string TargetNamespace { get; set; }
@@ -16,8 +16,8 @@ public string TargetNamespace { get; set; }
 
 ### Δείτε επίσης
 
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

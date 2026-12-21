@@ -1,14 +1,14 @@
 ---
-title: Context.Entity
-second_title: Aspose.Finance for .NET API Reference
-description: Context ιδιοκτησία. Λαμβάνει ή ορίζει την οντότητα του περιβάλλοντος.
+title: "Entity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την οντότητα του πλαισίου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/context/entity/
 ---
 ## Context.Entity property
 
-Λαμβάνει ή ορίζει την οντότητα του περιβάλλοντος.
+Λαμβάνει ή ορίζει την οντότητα του πλαισίου.
 
 ```csharp
 public ContextEntity Entity { get; set; }
@@ -16,9 +16,9 @@ public ContextEntity Entity { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContextEntity](../../contextentity/)
-* class [Context](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../context/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

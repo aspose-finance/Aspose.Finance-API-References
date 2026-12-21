@@ -1,14 +1,14 @@
 ---
-title: RewardInfoType.RewardInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: RewardInfoType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRewardInfoType τάξη.
+title: "RewardInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης RewardInfoTypeaspose.finance.ofx/rewardinfotype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/rewardinfotype/rewardinfotype/
 ---
 ## RewardInfoType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RewardInfoType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RewardInfoType`](../../rewardinfotype).
 
 ```csharp
 public RewardInfoType()
@@ -16,8 +16,8 @@ public RewardInfoType()
 
 ### Δείτε επίσης
 
-* class [RewardInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../rewardinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

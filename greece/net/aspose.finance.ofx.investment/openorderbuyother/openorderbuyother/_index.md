@@ -1,14 +1,14 @@
 ---
-title: OpenOrderBuyOther.OpenOrderBuyOther
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderBuyOther κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOpenOrderBuyOther τάξη.
+title: "OpenOrderBuyOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης OpenOrderBuyOtheraspose.finance.ofx.investment/openorderbuyother."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/openorderbuyother/openorderbuyother/
 ---
 ## OpenOrderBuyOther constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`OpenOrderBuyOther`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OpenOrderBuyOther`](../../openorderbuyother).
 
 ```csharp
 public OpenOrderBuyOther()
@@ -16,8 +16,8 @@ public OpenOrderBuyOther()
 
 ### Δείτε επίσης
 
-* class [OpenOrderBuyOther](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openorderbuyother/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OpenOrderBuyOther](../../openorderbuyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

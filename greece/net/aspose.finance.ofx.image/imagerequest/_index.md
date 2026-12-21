@@ -1,14 +1,14 @@
 ---
-title: Class ImageRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Image.ImageRequest τάξη. Κατηγορία αιτήματος εικόνας.
+title: "ImageRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος εικόνας."
 type: docs
 weight: 2290
 url: /el/net/aspose.finance.ofx.image/imagerequest/
 ---
 ## ImageRequest class
 
-Κατηγορία αιτήματος εικόνας.
+Κλάση αιτήματος εικόνας.
 
 ```csharp
 public class ImageRequest
@@ -16,19 +16,19 @@ public class ImageRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageRequest](imagerequest/)() | Αρχικοποιεί μια νέα παρουσία του`ImageRequest` τάξη. |
+| [ImageRequest](imagerequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ImageRequest`](../imagerequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εικόνας. |
+| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εικόνας. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

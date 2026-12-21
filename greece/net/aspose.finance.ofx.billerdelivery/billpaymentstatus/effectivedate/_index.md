@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatus.EffectiveDate
-second_title: Aspose.Finance for .NET API Reference
-description: BillPaymentStatus ιδιοκτησία. Λαμβάνει ή ορίζει την Ημερομηνία/Ώρα κατά την οποία τέθηκε σε ισχύ η κατάσταση.
+title: "EffectiveDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει την ημερομηνία/ώρα κατά την οποία η κατάσταση έγινε αποτελεσματική."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/
 ---
 ## BillPaymentStatus.EffectiveDate property
 
-Λαμβάνει ή ορίζει την Ημερομηνία/Ώρα κατά την οποία τέθηκε σε ισχύ η κατάσταση.
+Ανακτά ή ορίζει την ημερομηνία/ώρα κατά την οποία η κατάσταση έγινε αποτελεσματική.
 
 ```csharp
 public string EffectiveDate { get; set; }
@@ -16,8 +16,8 @@ public string EffectiveDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPaymentStatus](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

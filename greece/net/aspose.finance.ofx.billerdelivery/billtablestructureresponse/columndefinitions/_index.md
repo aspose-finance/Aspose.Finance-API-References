@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureResponse.ColumnDefinitions
-second_title: Aspose.Finance for .NET API Reference
-description: BillTableStructureResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουColumnDefinition .
+title: "ColumnDefinitions"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τη συλλογή του ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions/
 ---
 ## BillTableStructureResponse.ColumnDefinitions property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`ColumnDefinition`](../../columndefinition/) .
+Αποκτά ή ορίζει τη συλλογή του [`ColumnDefinition`](../../columndefinition).
 
 ```csharp
 public List<ColumnDefinition> ColumnDefinitions { get; set; }
@@ -16,9 +16,9 @@ public List<ColumnDefinition> ColumnDefinitions { get; set; }
 
 ### Δείτε επίσης
 
-* class [ColumnDefinition](../../columndefinition/)
-* class [BillTableStructureResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

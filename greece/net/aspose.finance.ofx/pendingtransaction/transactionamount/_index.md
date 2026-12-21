@@ -1,7 +1,7 @@
 ---
-title: PendingTransaction.TransactionAmount
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της συναλλαγής.
+title: "TransactionAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό της συναλλαγής."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx/pendingtransaction/transactionamount/
@@ -16,8 +16,8 @@ public string TransactionAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

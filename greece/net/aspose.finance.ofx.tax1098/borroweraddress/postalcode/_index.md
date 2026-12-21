@@ -1,14 +1,14 @@
 ---
-title: BorrowerAddress.PostalCode
-second_title: Aspose.Finance for .NET API Reference
-description: BorrowerAddress ιδιοκτησία. Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη ταχυδρομικός κώδικας.
+title: "Ταχυδρομικός Κώδικας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα της διεύθυνσης του δανειολήπτη."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.tax1098/borroweraddress/postalcode/
 ---
 ## BorrowerAddress.PostalCode property
 
-Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη ταχυδρομικός κώδικας.
+Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα της διεύθυνσης του δανειολήπτη.
 
 ```csharp
 public string PostalCode { get; set; }
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Δείτε επίσης
 
-* class [BorrowerAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

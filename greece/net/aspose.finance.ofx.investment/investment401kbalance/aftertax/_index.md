@@ -1,14 +1,14 @@
 ---
-title: Investment401kBalance.AfterTax
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401kBalance ιδιοκτησία. Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με εισφορές εργαζομένων μετά τη φορολογία.
+title: "AfterTax"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με συνεισφορές υπαλλήλου μετά τη φορολογία."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investment401kbalance/aftertax/
 ---
 ## Investment401kBalance.AfterTax property
 
-Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με εισφορές εργαζομένων μετά τη φορολογία.
+Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με συνεισφορές υπαλλήλου μετά τη φορολογία.
 
 ```csharp
 public string AfterTax { get; set; }
@@ -16,8 +16,8 @@ public string AfterTax { get; set; }
 
 ### Δείτε επίσης
 
-* class [Investment401kBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401kbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

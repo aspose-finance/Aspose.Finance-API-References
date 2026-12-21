@@ -1,14 +1,14 @@
 ---
-title: Class Portion
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.Portion τάξη. Τμήμα του αμοιβαίου κεφαλαίου με συγκεκριμένη ταξινόμηση περιουσιακών στοιχείων.
+title: "Μέρος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Μέρος του αμοιβαίου κεφαλαίου με συγκεκριμένη ταξινόμηση περιουσιακού στοιχείου."
 type: docs
 weight: 5150
 url: /el/net/aspose.finance.ofx.securitieslist/portion/
 ---
 ## Portion class
 
-Τμήμα του αμοιβαίου κεφαλαίου με συγκεκριμένη ταξινόμηση περιουσιακών στοιχείων.
+Μέρος του αμοιβαίου κεφαλαίου με συγκεκριμένη ταξινόμηση περιουσιακού στοιχείου.
 
 ```csharp
 public class Portion
@@ -16,20 +16,20 @@ public class Portion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Portion](portion/)() | Αρχικοποιεί μια νέα παρουσία του`Portion` τάξη. |
+| [Portion](portion)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`Portion`](../portion). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/portion/assetclass/) { get; set; } | Λαμβάνει ή ορίζει την κατηγορία στοιχείων. |
-| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent/) { get; set; } | Λαμβάνει ή ορίζει το ποσοστό του κεφαλαίου που εμπίπτει σε αυτήν την κατηγορία περιουσιακών στοιχείων. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/portion/assetclass) { get; set; } | Λαμβάνει ή ορίζει την κατηγορία περιουσιακού στοιχείου. |
+| [Percent](../../aspose.finance.ofx.securitieslist/portion/percent) { get; set; } | Λαμβάνει ή ορίζει το ποσοστό του κεφαλαίου που ανήκει σε αυτήν την κατηγορία περιουσιακών στοιχείων. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

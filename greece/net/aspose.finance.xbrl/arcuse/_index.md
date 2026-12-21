@@ -1,22 +1,22 @@
 ---
-title: Enum ArcUse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ArcUse αρίθμηση. Το τόξο χρησιμοποιεί enum.
+title: "ArcUse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η enum χρήσης arc."
 type: docs
 weight: 6500
 url: /el/net/aspose.finance.xbrl/arcuse/
 ---
 ## ArcUse enumeration
 
-Το τόξο χρησιμοποιεί enum.
+Η enum χρήσης arc.
 
 ```csharp
 public enum ArcUse
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | Unspecified | `0` | Η χρήση αυτού του τόξου δεν έχει καθοριστεί. |
 | Optional | `1` | Η χρήση αυτού του τόξου είναι προαιρετική. |
@@ -24,7 +24,7 @@ public enum ArcUse
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

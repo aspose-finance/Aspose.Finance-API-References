@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentClosing
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentClosing τάξη. Αυτή η κλάση παρέχει πληροφορίες εικόνας για την ανάκτηση εικόνων δήλωσης επένδυσης από τον πελάτη.
+title: "InvestmentClosing"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση παρέχει πληροφορίες εικόνας για την ανάκτηση από τον πελάτη των εικόνων investment statement."
 type: docs
 weight: 2960
 url: /el/net/aspose.finance.ofx.investment/investmentclosing/
 ---
 ## InvestmentClosing class
 
-Αυτή η κλάση παρέχει πληροφορίες εικόνας για την ανάκτηση εικόνων δήλωσης επένδυσης από τον πελάτη.
+Αυτή η κλάση παρέχει πληροφορίες εικόνας για την ανάκτηση από τον πελάτη των εικόνων investment statement.
 
 ```csharp
 public class InvestmentClosing
@@ -16,20 +16,20 @@ public class InvestmentClosing
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentClosing](investmentclosing/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentClosing` τάξη. |
+| [InvestmentClosing](investmentclosing)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`InvestmentClosing`](../investmentclosing). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid/) { get; set; } | Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτήν τη δήλωση. |
-| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata/) { get; set; } | Λαμβάνει ή ορίζει το[`ImageData`](./imagedata/) . |
+| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid) { get; set; } | Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτή τη δήλωση. |
+| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata) { get; set; } | Λαμβάνει ή ορίζει το [`ImageData`](./imagedata). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

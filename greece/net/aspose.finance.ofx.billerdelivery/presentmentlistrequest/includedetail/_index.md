@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest.IncludeDetail
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη σημαία που υποδεικνύει ότι πρέπει να συμπεριληφθούν και λεπτομέρειες λογαριασμού.
+title: "IncludeDetail"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη σημαία που υποδεικνύει ότι οι λεπτομέρειες του τιμολογίου πρέπει επίσης να συμπεριληφθούν."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includedetail/
 ---
 ## PresentmentListRequest.IncludeDetail property
 
-Λαμβάνει ή ορίζει τη σημαία που υποδεικνύει ότι πρέπει να συμπεριληφθούν και λεπτομέρειες λογαριασμού.
+Λαμβάνει ή ορίζει τη σημαία που υποδεικνύει ότι οι λεπτομέρειες του τιμολογίου πρέπει επίσης να συμπεριληφθούν.
 
 ```csharp
 public bool IncludeDetail { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeDetail { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentListRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

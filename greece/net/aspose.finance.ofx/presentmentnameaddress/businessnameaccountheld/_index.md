@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.BusinessNameAccountHeld
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress ιδιοκτησία. Λαμβάνει ή ορίζει το προαιρετικό όνομα Does Business As που σχετίζεται με αυτόν τον λογαριασμό.
+title: "BusinessNameAccountHeld"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το προαιρετικό όνομα Does Business As που σχετίζεται με αυτόν τον λογαριασμό."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/businessnameaccountheld/
 ---
 ## PresentmentNameAddress.BusinessNameAccountHeld property
 
-Λαμβάνει ή ορίζει το προαιρετικό όνομα "Does Business As" που σχετίζεται με αυτόν τον λογαριασμό.
+Λαμβάνει ή ορίζει το προαιρετικό όνομα «Δρα ως» που σχετίζεται με αυτόν τον λογαριασμό.
 
 ```csharp
 public string BusinessNameAccountHeld { get; set; }
@@ -16,8 +16,8 @@ public string BusinessNameAccountHeld { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

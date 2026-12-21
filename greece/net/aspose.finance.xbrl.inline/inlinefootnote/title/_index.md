@@ -1,14 +1,14 @@
 ---
-title: InlineFootnote.Title
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFootnote ιδιοκτησία. Παίρνει ή ορίζει τον τίτλο τουInlineFootnote .
+title: "Τίτλος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τίτλο του InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.xbrl.inline/inlinefootnote/title/
 ---
 ## InlineFootnote.Title property
 
-Παίρνει ή ορίζει τον τίτλο του[`InlineFootnote`](../) .
+Λαμβάνει ή ορίζει τον τίτλο του [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string Title { get; set; }
@@ -16,8 +16,8 @@ public string Title { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineFootnote](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

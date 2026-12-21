@@ -1,14 +1,14 @@
 ---
-title: ServiceAdd.ServiceAdd
-second_title: Aspose.Finance for .NET API Reference
-description: ServiceAdd κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουServiceAdd τάξη.
+title: "ServiceAdd"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης ServiceAddaspose.finance.ofx.signup/serviceadd."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/serviceadd/serviceadd/
 ---
 ## ServiceAdd constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ServiceAdd`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`ServiceAdd`](../../serviceadd).
 
 ```csharp
 public ServiceAdd()
@@ -16,8 +16,8 @@ public ServiceAdd()
 
 ### Δείτε επίσης
 
-* class [ServiceAdd](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../serviceadd/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ServiceAdd](../../serviceadd)
+* namespace [Aspose.Finance.Ofx.Signup](../../serviceadd)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

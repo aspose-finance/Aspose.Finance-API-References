@@ -1,14 +1,14 @@
 ---
-title: LocalCacheService.Enable
-second_title: Aspose.Finance for .NET API Reference
-description: LocalCacheService ιδιοκτησία. Βρίσκει εάν η υπηρεσία είναι ενεργοποιημένη.
+title: "Ενεργοποίηση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει αν η υπηρεσία είναι ενεργοποιημένη."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/localcacheservice/enable/
 ---
 ## LocalCacheService.Enable property
 
-Βρίσκει εάν η υπηρεσία είναι ενεργοποιημένη.
+Λαμβάνει αν η υπηρεσία είναι ενεργοποιημένη.
 
 ```csharp
 public static bool Enable { get; }
@@ -16,8 +16,8 @@ public static bool Enable { get; }
 
 ### Δείτε επίσης
 
-* class [LocalCacheService](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../localcacheservice/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

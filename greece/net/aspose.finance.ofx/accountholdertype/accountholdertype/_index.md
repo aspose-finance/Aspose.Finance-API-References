@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.AccountHolderType
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAccountHolderType τάξη.
+title: "AccountHolderType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης AccountHolderTypeaspose.finance.ofx/accountholdertype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/accountholdertype/accountholdertype/
 ---
 ## AccountHolderType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AccountHolderType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`AccountHolderType`](../../accountholdertype).
 
 ```csharp
 public AccountHolderType()
@@ -16,8 +16,8 @@ public AccountHolderType()
 
 ### Δείτε επίσης
 
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

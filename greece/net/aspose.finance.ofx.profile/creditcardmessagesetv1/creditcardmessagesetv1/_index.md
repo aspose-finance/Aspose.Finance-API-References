@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSetV1.CreditcardMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditcardMessageSetV1 τάξη.
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/creditcardmessagesetv1/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditcardMessageSetV1`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`CreditcardMessageSetV1`](../../creditcardmessagesetv1).
 
 ```csharp
 public CreditcardMessageSetV1()
@@ -16,8 +16,8 @@ public CreditcardMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [CreditcardMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

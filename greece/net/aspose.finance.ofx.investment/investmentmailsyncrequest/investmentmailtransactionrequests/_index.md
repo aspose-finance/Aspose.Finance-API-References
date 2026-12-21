@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailSyncRequest.InvestmentMailTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουInvestmentMailTransactionRequest .
+title: "InvestmentMailTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του InvestmentMailTransactionRequestaspose.finance.ofx.investment/investmentmailtransactionrequest."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/investmentmailsyncrequest/investmentmailtransactionrequests/
 ---
 ## InvestmentMailSyncRequest.InvestmentMailTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`InvestmentMailTransactionRequest`](../../investmentmailtransactionrequest/) .
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentMailSyncRequestaspose.finance.ofx.investment/investmentmailsyncrequest.
 
 ```csharp
 public List<InvestmentMailTransactionRequest> InvestmentMailTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<InvestmentMailTransactionRequest> InvestmentMailTransactionRequests 
 
 ### Δείτε επίσης
 
-* class [InvestmentMailTransactionRequest](../../investmentmailtransactionrequest/)
-* class [InvestmentMailSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentMailTransactionRequest](../../investmentmailtransactionrequest)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

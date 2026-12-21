@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitutionPortion.FIAssetClass
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitutionPortion ιδιοκτησία. Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κλάση στοιχείων καθορισμένη από FI.
+title: "FIAssetClass"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κατηγορία περιουσιακού στοιχείου ορισμένη από FI."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/fiassetclass/
 ---
 ## FinancialInstitutionPortion.FIAssetClass property
 
-Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κλάση στοιχείων καθορισμένη από FI.
+Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κατηγορία περιουσιακού στοιχείου ορισμένη από FI.
 
 ```csharp
 public string FIAssetClass { get; set; }
@@ -16,8 +16,8 @@ public string FIAssetClass { get; set; }
 
 ### Δείτε επίσης
 
-* class [FinancialInstitutionPortion](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

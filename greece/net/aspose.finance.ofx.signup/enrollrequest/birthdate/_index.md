@@ -1,7 +1,7 @@
 ---
-title: EnrollRequest.BirthDate
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία γέννησης.
+title: "BirthDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία γέννησης."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/birthdate/
@@ -16,8 +16,8 @@ public string BirthDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

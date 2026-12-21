@@ -1,14 +1,14 @@
 ---
-title: TaxW2_V200.StateInfos
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2_V200 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουStateInfo .
+title: "StateInfos"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του StateInfoaspose.finance.ofx.taxw2/stateinfo."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.ofx.taxw2/taxw2_v200/stateinfos/
 ---
 ## TaxW2_V200.StateInfos property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`StateInfo`](../../stateinfo/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`StateInfo`](../../stateinfo).
 
 ```csharp
 public List<StateInfo> StateInfos { get; set; }
@@ -16,9 +16,9 @@ public List<StateInfo> StateInfos { get; set; }
 
 ### Δείτε επίσης
 
-* class [StateInfo](../../stateinfo/)
-* class [TaxW2_V200](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* class [TaxW2_V200](../../taxw2_v200)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

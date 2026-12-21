@@ -1,14 +1,14 @@
 ---
-title: ChallengeTransactionRequest.ChallengeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουChallengeTransactionRequest τάξη.
+title: "ChallengeTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signon/challengetransactionrequest/challengetransactionrequest/
 ---
 ## ChallengeTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ChallengeTransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ChallengeTransactionRequest`](../../challengetransactionrequest).
 
 ```csharp
 public ChallengeTransactionRequest()
@@ -16,8 +16,8 @@ public ChallengeTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [ChallengeTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

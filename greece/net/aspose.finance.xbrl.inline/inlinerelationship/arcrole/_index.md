@@ -1,14 +1,14 @@
 ---
-title: InlineRelationship.Arcrole
-second_title: Aspose.Finance for .NET API Reference
-description: InlineRelationship ιδιοκτησία. Παίρνει ή ορίζει το τόξο τουInlineRelationship .
+title: "Arcrole"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το arcrole του InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.inline/inlinerelationship/arcrole/
 ---
 ## InlineRelationship.Arcrole property
 
-Παίρνει ή ορίζει το τόξο του[`InlineRelationship`](../) .
+Λαμβάνει ή ορίζει το arcrole του [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string Arcrole { get; set; }
@@ -16,8 +16,8 @@ public string Arcrole { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineRelationship](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinerelationship/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineRelationship](../../inlinerelationship)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

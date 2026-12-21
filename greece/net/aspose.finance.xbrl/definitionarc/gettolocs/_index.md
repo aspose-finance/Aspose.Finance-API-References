@@ -1,28 +1,28 @@
 ---
-title: DefinitionArc.GetToLocs
-second_title: Aspose.Finance for .NET API Reference
-description: DefinitionArc μέθοδος. Λαμβάνει τη συλλογή των toLoc στοDefinitionArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή προς Locaspose.finance.xbrl/loc στο DefinitionArcaspose.finance.xbrl/definitionarc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/definitionarc/gettolocs/
 ---
 ## DefinitionArc.GetToLocs method
 
-Λαμβάνει τη συλλογή των to[`Loc`](../../loc/) στο[`DefinitionArc`](../) .
+Λαμβάνει τη συλλογή προς [`Loc`](../../loc) στο [`DefinitionArc`](../../definitionarc).
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συλλογή του να[`Loc`](../../loc/).
+Η συλλογή προς [`Loc`](../../loc).
 
 ### Δείτε επίσης
 
-* class [Loc](../../loc/)
-* class [DefinitionArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../definitionarc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionArc](../../definitionarc)
+* namespace [Aspose.Finance.Xbrl](../../definitionarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

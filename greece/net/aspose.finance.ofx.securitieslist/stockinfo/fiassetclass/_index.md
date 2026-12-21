@@ -1,14 +1,14 @@
 ---
-title: StockInfo.FIAssetClass
-second_title: Aspose.Finance for .NET API Reference
-description: StockInfo ιδιοκτησία. Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κλάση στοιχείων καθορισμένη από FI.
+title: "FIAssetClass"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κατηγορία περιουσιακού στοιχείου ορισμένη από FI."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.securitieslist/stockinfo/fiassetclass/
 ---
 ## StockInfo.FIAssetClass property
 
-Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κλάση στοιχείων καθορισμένη από FI.
+Λαμβάνει ή ορίζει τη συμβολοσειρά κειμένου που περιέχει μια κατηγορία περιουσιακού στοιχείου ορισμένη από FI.
 
 ```csharp
 public string FIAssetClass { get; set; }
@@ -16,8 +16,8 @@ public string FIAssetClass { get; set; }
 
 ### Δείτε επίσης
 
-* class [StockInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

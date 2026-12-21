@@ -1,14 +1,14 @@
 ---
-title: FootnoteLink.FootnoteArcs
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink ιδιοκτησία. Λαμβάνει τη συλλογή τουFootnoteArc .
+title: "FootnoteArcs"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/footnotelink/footnotearcs/
 ---
 ## FootnoteLink.FootnoteArcs property
 
-Λαμβάνει τη συλλογή του[`FootnoteArc`](../../footnotearc/) .
+Λαμβάνει τη συλλογή του [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public List<FootnoteArc> FootnoteArcs { get; }
@@ -16,9 +16,9 @@ public List<FootnoteArc> FootnoteArcs { get; }
 
 ### Δείτε επίσης
 
-* class [FootnoteArc](../../footnotearc/)
-* class [FootnoteLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

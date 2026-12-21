@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryId.PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryId κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentDeliveryId τάξη.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentdeliveryid."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentDeliveryId`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PresentmentDeliveryId`](../../presentmentdeliveryid).
 
 ```csharp
 public PresentmentDeliveryId()
@@ -16,8 +16,8 @@ public PresentmentDeliveryId()
 
 ### Δείτε επίσης
 
-* class [PresentmentDeliveryId](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

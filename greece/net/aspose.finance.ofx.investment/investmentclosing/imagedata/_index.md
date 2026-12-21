@@ -1,14 +1,14 @@
 ---
-title: InvestmentClosing.ImageData
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentClosing ιδιοκτησία. Λαμβάνει ή ορίζει τοImageData .
+title: "ImageData"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ImageDataaspose.finance.ofx.investment/investmentclosing/imagedata."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/investmentclosing/imagedata/
 ---
 ## InvestmentClosing.ImageData property
 
-Λαμβάνει ή ορίζει το`ImageData` .
+Λαμβάνει ή ορίζει το `ImageData`.
 
 ```csharp
 public ImageData ImageData { get; set; }
@@ -16,9 +16,9 @@ public ImageData ImageData { get; set; }
 
 ### Δείτε επίσης
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [InvestmentClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [InvestmentClosing](../../investmentclosing)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

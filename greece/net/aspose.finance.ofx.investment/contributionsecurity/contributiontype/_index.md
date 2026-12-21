@@ -1,14 +1,14 @@
 ---
-title: ContributionSecurity.ContributionType
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionSecurity ιδιοκτησία. Λαμβάνει ή ορίζει ότι η τρέχουσα κατανομή συνεισφοράς είναι Ποσοστό ή Ποσό.
+title: "ContributionType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν η τρέχουσα κατανομή συνεισφοράς είναι Ποσοστό ή Ποσό."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/contributionsecurity/contributiontype/
 ---
 ## ContributionSecurity.ContributionType property
 
-Λαμβάνει ή ορίζει ότι η τρέχουσα κατανομή συνεισφοράς είναι Ποσοστό ή Ποσό.
+Λαμβάνει ή ορίζει εάν η τρέχουσα κατανομή συνεισφοράς είναι Ποσοστό ή Ποσό.
 
 ```csharp
 public ContributionTypeEnum ContributionType { get; set; }
@@ -16,9 +16,9 @@ public ContributionTypeEnum ContributionType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ContributionTypeEnum](../../contributiontypeenum/)
-* class [ContributionSecurity](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ContributionTypeEnum](../../contributiontypeenum)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

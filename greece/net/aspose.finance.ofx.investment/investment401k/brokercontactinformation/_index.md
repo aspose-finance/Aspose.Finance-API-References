@@ -1,14 +1,14 @@
 ---
-title: Investment401k.BrokerContactInformation
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του υπεύθυνου επικοινωνίας στον μεσίτη καθώς και τυχόν διαθέσιμα στοιχεία επικοινωνίας όπως τον αριθμό τηλεφώνου.
+title: "BrokerContactInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του ατόμου επαφής στον μεσίτη, καθώς και τυχόν διαθέσιμες πληροφορίες επαφής όπως αριθμός τηλεφώνου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investment401k/brokercontactinformation/
 ---
 ## Investment401k.BrokerContactInformation property
 
-Λαμβάνει ή ορίζει το όνομα του υπεύθυνου επικοινωνίας στον μεσίτη, καθώς και τυχόν διαθέσιμα στοιχεία επικοινωνίας, όπως τον αριθμό τηλεφώνου.
+Λαμβάνει ή ορίζει το όνομα του ατόμου επαφής στον μεσίτη, καθώς και τυχόν διαθέσιμες πληροφορίες επαφής, όπως αριθμό τηλεφώνου.
 
 ```csharp
 public string BrokerContactInformation { get; set; }
@@ -16,8 +16,8 @@ public string BrokerContactInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [Investment401k](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

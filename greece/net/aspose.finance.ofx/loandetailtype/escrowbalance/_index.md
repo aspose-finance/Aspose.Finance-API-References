@@ -1,14 +1,14 @@
 ---
-title: LoanDetailType.EscrowBalance
-second_title: Aspose.Finance for .NET API Reference
-description: LoanDetailType ιδιοκτησία. Λαμβάνει ή ορίζει το συνολικό ποσό που διατηρείται σε μεσεγγύηση.
+title: "EscrowBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το συνολικό ποσό που κρατείται σε εγγυητικό λογαριασμό."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/loandetailtype/escrowbalance/
 ---
 ## LoanDetailType.EscrowBalance property
 
-Λαμβάνει ή ορίζει το συνολικό ποσό που διατηρείται σε μεσεγγύηση.
+Λαμβάνει ή ορίζει το συνολικό ποσό που κρατείται σε εγγυητικό λογαριασμό.
 
 ```csharp
 public string EscrowBalance { get; set; }
@@ -16,8 +16,8 @@ public string EscrowBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanDetailType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loandetailtype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

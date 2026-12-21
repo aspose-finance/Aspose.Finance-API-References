@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.Contexts
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument ιδιοκτησία. Λαμβάνει τη συλλογή τουContext στο ενσωματωμένο έγγραφο XBRL.
+title: "Contexts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή των Contextaspose.finance.xbrl/context στο ενσωματωμένο έγγραφο XBRL."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/contexts/
 ---
 ## InlineXbrlDocument.Contexts property
 
-Λαμβάνει τη συλλογή του[`Context`](../../../aspose.finance.xbrl/context/) στο ενσωματωμένο έγγραφο XBRL.
+Λαμβάνει τη συλλογή των [`Context`](../../../aspose.finance.xbrl/context) στο ενσωματωμένο έγγραφο XBRL.
 
 ```csharp
 public List<Context> Contexts { get; }
@@ -16,9 +16,9 @@ public List<Context> Contexts { get; }
 
 ### Δείτε επίσης
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ProfileResponse.Address2
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη διεύθυνση FI γραμμή 2.
+title: "Διεύθυνση2"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης FI 2."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.profile/profileresponse/address2/
@@ -16,8 +16,8 @@ public string Address2 { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProfileResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

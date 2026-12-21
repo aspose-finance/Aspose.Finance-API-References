@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.CanModificationTransfers
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει εάν επιτρέπουν τροποποιήσεις σε μεταφορές.
+title: "CanModificationTransfers"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν επιτρέπεται η τροποποίηση των μεταφορών."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.profile/transferprofile/canmodificationtransfers/
 ---
 ## TransferProfile.CanModificationTransfers property
 
-Λαμβάνει ή ορίζει εάν επιτρέπουν τροποποιήσεις σε μεταφορές.
+Λαμβάνει ή ορίζει αν επιτρέπεται η τροποποίηση των μεταφορών.
 
 ```csharp
 public bool CanModificationTransfers { get; set; }
@@ -16,8 +16,8 @@ public bool CanModificationTransfers { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

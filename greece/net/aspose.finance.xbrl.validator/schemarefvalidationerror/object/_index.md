@@ -1,14 +1,14 @@
 ---
-title: SchemaRefValidationError.Object
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRefValidationError ιδιοκτησία. Λαμβάνει τοSchemaRefαντικείμενο που έχει σφάλμα επικύρωσης.
+title: "Αντικείμενο"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το αντικείμενο SchemaRefaspose.finance.xbrl/schemaref που έχει σφάλμα επικύρωσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.validator/schemarefvalidationerror/object/
 ---
 ## SchemaRefValidationError.Object property
 
-Λαμβάνει το[`SchemaRef`](../../../aspose.finance.xbrl/schemaref/)αντικείμενο που έχει σφάλμα επικύρωσης.
+Λαμβάνει το αντικείμενο [`SchemaRef`](../../../aspose.finance.xbrl/schemaref) που έχει σφάλμα επικύρωσης.
 
 ```csharp
 public SchemaRef Object { get; }
@@ -16,9 +16,9 @@ public SchemaRef Object { get; }
 
 ### Δείτε επίσης
 
-* class [SchemaRef](../../../aspose.finance.xbrl/schemaref/)
-* class [SchemaRefValidationError](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../schemarefvalidationerror/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SchemaRef](../../../aspose.finance.xbrl/schemaref)
+* class [SchemaRefValidationError](../../schemarefvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../schemarefvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

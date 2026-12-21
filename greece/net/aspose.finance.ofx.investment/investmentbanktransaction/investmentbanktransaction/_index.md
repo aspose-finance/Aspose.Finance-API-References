@@ -1,14 +1,14 @@
 ---
-title: InvestmentBankTransaction.InvestmentBankTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBankTransaction κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentBankTransaction τάξη.
+title: "InvestmentBankTransaction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentbanktransaction/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentBankTransaction`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentBankTransaction`](../../investmentbanktransaction).
 
 ```csharp
 public InvestmentBankTransaction()
@@ -16,8 +16,8 @@ public InvestmentBankTransaction()
 
 ### Δείτε επίσης
 
-* class [InvestmentBankTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

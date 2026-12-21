@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.Restrict
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo ιδιοκτησία. Λαμβάνει ή ορίζει την αναγνώσιμη από τον άνθρωπο περιγραφή τυχόν περιορισμών σχετικά με το ποιος μπορεί να εγγραφεί σε αυτόν τον λογαριασμό χρέωσης.
+title: "Περιορισμός"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή σε ανθρώπινη μορφή για τυχόν περιορισμούς σχετικά με το ποιος μπορεί να εγγραφεί σε αυτόν τον χρεωστή."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/restrict/
 ---
 ## BillerInfo.Restrict property
 
-Λαμβάνει ή ορίζει την αναγνώσιμη από τον άνθρωπο περιγραφή τυχόν περιορισμών σχετικά με το ποιος μπορεί να εγγραφεί σε αυτόν τον λογαριασμό χρέωσης.
+Λαμβάνει ή ορίζει την περιγραφή σε ανθρώπινη μορφή για τυχόν περιορισμούς σχετικά με το ποιος μπορεί να εγγραφεί σε αυτόν τον χρεωστή.
 
 ```csharp
 public string Restrict { get; set; }
@@ -16,8 +16,8 @@ public string Restrict { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

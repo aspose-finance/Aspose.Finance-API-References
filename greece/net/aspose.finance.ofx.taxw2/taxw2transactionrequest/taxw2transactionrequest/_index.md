@@ -1,14 +1,14 @@
 ---
-title: TaxW2TransactionRequest.TaxW2TransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2TransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTaxW2TransactionRequest τάξη.
+title: "TaxW2TransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης TaxW2TransactionRequestaspose.finance.ofx.taxw2/taxw2transactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.taxw2/taxw2transactionrequest/taxw2transactionrequest/
 ---
 ## TaxW2TransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`TaxW2TransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`TaxW2TransactionRequest`](../../taxw2transactionrequest).
 
 ```csharp
 public TaxW2TransactionRequest()
@@ -16,8 +16,8 @@ public TaxW2TransactionRequest()
 
 ### Δείτε επίσης
 
-* class [TaxW2TransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2TransactionRequest](../../taxw2transactionrequest)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

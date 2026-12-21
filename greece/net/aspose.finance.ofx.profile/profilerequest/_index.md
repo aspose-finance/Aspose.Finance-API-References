@@ -1,14 +1,14 @@
 ---
-title: Class ProfileRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ProfileRequest τάξη. Ένα αίτημα προφίλ υποδεικνύει ποια στοιχεία προφίλ επιθυμεί ένας πελάτης. Υποδεικνύει επίσης ποια είναι η ικανότητα δρομολόγησης του πελάτη. Τα προφίλ που επιστρέφονται από το FI πρέπει να είναι συμβατά με το ζητούμενο στυλ δρομολόγησης διαφορετικά ο διακομιστής επιστρέφει σφάλμα.
+title: "ProfileRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ένα αίτημα προφίλ υποδεικνύει ποια στοιχεία προφίλ επιθυμεί ο πελάτης. Επίσης υποδεικνύει ποια είναι η δυνατότητα δρομολόγησης του πελάτη. Τα προφίλ που επιστρέφει το FI πρέπει να είναι συμβατά με το ζητούμενο στυλ δρομολόγησης ή ο διακομιστής επιστρέφει σφάλμα."
 type: docs
 weight: 4720
 url: /el/net/aspose.finance.ofx.profile/profilerequest/
 ---
 ## ProfileRequest class
 
-Ένα αίτημα προφίλ υποδεικνύει ποια στοιχεία προφίλ επιθυμεί ένας πελάτης. Υποδεικνύει επίσης ποια είναι η ικανότητα δρομολόγησης του πελάτη. Τα προφίλ που επιστρέφονται από το FI πρέπει να είναι συμβατά με το ζητούμενο στυλ δρομολόγησης, διαφορετικά ο διακομιστής επιστρέφει σφάλμα.
+Αίτηση προφίλ υποδεικνύει ποια στοιχεία προφίλ επιθυμεί ένας πελάτης. Υποδεικνύει επίσης ποια είναι η δυνατότητα δρομολόγησης του πελάτη. Τα προφίλ που επιστρέφει το FI πρέπει να είναι συμβατά με το ζητούμενο στυλ δρομολόγησης, διαφορετικά ο διακομιστής επιστρέφει σφάλμα.
 
 ```csharp
 public class ProfileRequest
@@ -16,20 +16,20 @@ public class ProfileRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ProfileRequest](profilerequest/)() | Αρχικοποιεί μια νέα παρουσία του`ProfileRequest` τάξη. |
+| [ProfileRequest](profilerequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`ProfileRequest`](../profilerequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting/) { get; set; } | Λαμβάνει ή ορίζει τις δυνατότητες δρομολόγησης των πελατών. |
-| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα που ο πελάτης έλαβε τελευταία ενημέρωση προφίλ. |
+| [ClientRouting](../../aspose.finance.ofx.profile/profilerequest/clientrouting) { get; set; } | Λαμβάνει ή ορίζει τις δυνατότητες δρομολόγησης του πελάτη. |
+| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profilerequest/profileupdatedate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα που ο πελάτης έλαβε τελευταία ενημέρωση προφίλ. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

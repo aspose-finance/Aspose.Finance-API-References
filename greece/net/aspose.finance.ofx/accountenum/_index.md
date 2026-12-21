@@ -1,32 +1,32 @@
 ---
-title: Enum AccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AccountEnum αρίθμηση. Ο τύπος λογαριασμού enum.
+title: "AccountEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο απαριθμός τύπου λογαριασμού."
 type: docs
 weight: 160
 url: /el/net/aspose.finance.ofx/accountenum/
 ---
 ## AccountEnum enumeration
 
-Ο τύπος λογαριασμού enum.
+Ο απαριθμός τύπου λογαριασμού.
 
 ```csharp
 public enum AccountEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| CHECKING | `0` | Έλεγχος τύπου |
+| CHECKING | `0` | Τύπος τρεχούμενου λογαριασμού |
 | SAVINGS | `1` | Τύπος αποταμίευσης |
 | MONEYMRKT | `2` | Τύπος χρηματαγοράς |
-| CREDITLINE | `3` | Πιστωτικό όριο Τύπος |
-| CD | `4` | Τύπος Πιστοποιητικού Κατάθεσης |
+| CREDITLINE | `3` | Τύπος γραμμής πίστωσης |
+| CD | `4` | Τύπος πιστοποιητικού κατάθεσης |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

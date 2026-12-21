@@ -1,7 +1,7 @@
 ---
-title: TransferProfile.DefaultDaysToPay
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει τον προεπιλεγμένο αριθμό ημερών για πληρωμή.
+title: "DefaultDaysToPay"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον προεπιλεγμένο αριθμό ημερών για πληρωμή."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.profile/transferprofile/defaultdaystopay/
@@ -16,8 +16,8 @@ public string DefaultDaysToPay { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

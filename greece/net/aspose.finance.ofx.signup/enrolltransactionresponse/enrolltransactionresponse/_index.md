@@ -1,14 +1,14 @@
 ---
-title: EnrollTransactionResponse.EnrollTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEnrollTransactionResponse τάξη.
+title: "EnrollTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία του EnrollTransactionResponseaspose.finance.ofx.signup/enrolltransactionresponse class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/enrolltransactionresponse/enrolltransactionresponse/
 ---
 ## EnrollTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`EnrollTransactionResponse`](../) τάξη.
+Δημιουργεί μια νέα παρουσία του [`EnrollTransactionResponse`](../../enrolltransactionresponse) class.
 
 ```csharp
 public EnrollTransactionResponse()
@@ -16,8 +16,8 @@ public EnrollTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [EnrollTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollTransactionResponse](../../enrolltransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

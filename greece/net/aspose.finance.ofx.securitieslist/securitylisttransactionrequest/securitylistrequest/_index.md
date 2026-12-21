@@ -1,14 +1,14 @@
 ---
-title: SecurityListTransactionRequest.SecurityListRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοSecurityListRequest .
+title: "SecurityListRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το SecurityListRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest/
 ---
 ## SecurityListTransactionRequest.SecurityListRequest property
 
-Λαμβάνει ή ορίζει το`SecurityListRequest` .
+Λαμβάνει ή ορίζει το `SecurityListRequest`.
 
 ```csharp
 public SecurityListRequest SecurityListRequest { get; set; }
@@ -16,9 +16,9 @@ public SecurityListRequest SecurityListRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [SecurityListRequest](../../securitylistrequest/)
-* class [SecurityListTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* class [SecurityListTransactionRequest](../../securitylisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

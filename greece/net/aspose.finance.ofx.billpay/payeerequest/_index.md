@@ -1,14 +1,14 @@
 ---
-title: Class PayeeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeRequest τάξη. Κατηγορία αιτήματος προσθήκης δικαιούχου πληρωμής.
+title: "PayeeRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος προσθήκης δικαιούχου."
 type: docs
 weight: 990
 url: /el/net/aspose.finance.ofx.billpay/payeerequest/
 ---
 ## PayeeRequest class
 
-Κατηγορία αιτήματος προσθήκης δικαιούχου πληρωμής.
+Κλάση αιτήματος προσθήκης δικαιούχου.
 
 ```csharp
 public class PayeeRequest : AbstractPayeeRequest
@@ -16,23 +16,23 @@ public class PayeeRequest : AbstractPayeeRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeRequest](payeerequest/)() | Αρχικοποιεί μια νέα παρουσία του`PayeeRequest` τάξη. |
+| [PayeeRequest](payeerequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PayeeRequest`](../payeerequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto/) { get; set; } | Λαμβάνει ή ορίζει τον προορισμό[`BankAccount`](../../aspose.finance.ofx/bankaccount/) , καθορίζεται σε χώρες που πληρώνουν χρησιμοποιώντας transfers |
-| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee/) { get; set; } | Λαμβάνει ή ορίζει την πλήρη[`Payee`](../../aspose.finance.ofx/payee/) πληροφορίες. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη συλλογής με τον δικαιούχο πληρωμής. |
-| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου πληρωμής που έχει εκχωρηθεί στον διακομιστή. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | Λαμβάνει ή ορίζει τον προορισμό [`BankAccount`](../../aspose.finance.ofx/bankaccount), που καθορίζεται σε χώρες που πληρώνουν με μεταφορές. |
+| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee) { get; set; } | Λαμβάνει ή ορίζει τις πλήρεις πληροφορίες !:Common.Payee. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη στη συλλογή με τον δικαιούχο. |
+| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου που εκχωρήθηκε από τον διακομιστή. |
 
 ### Δείτε επίσης
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

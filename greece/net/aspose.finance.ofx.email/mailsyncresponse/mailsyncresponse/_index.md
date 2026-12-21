@@ -1,14 +1,14 @@
 ---
-title: MailSyncResponse.MailSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: MailSyncResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMailSyncResponse τάξη.
+title: "MailSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MailSyncResponseaspose.finance.ofx.email/mailsyncresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.email/mailsyncresponse/mailsyncresponse/
 ---
 ## MailSyncResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MailSyncResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MailSyncResponse`](../../mailsyncresponse).
 
 ```csharp
 public MailSyncResponse()
@@ -16,8 +16,8 @@ public MailSyncResponse()
 
 ### Δείτε επίσης
 
-* class [MailSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../mailsyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MailSyncResponse](../../mailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../mailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,32 +1,32 @@
 ---
-title: Enum ElementSubstitutionGroup
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ElementSubstitutionGroup αρίθμηση. Concept τύπος αντικατάστασης enum.
+title: "ElementSubstitutionGroup"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου αντικατάστασης Concept./concept."
 type: docs
 weight: 7640
 url: /el/net/aspose.finance.xbrl/elementsubstitutiongroup/
 ---
 ## ElementSubstitutionGroup enumeration
 
-[`Concept`](../concept/) τύπος αντικατάστασης enum.
+[`Concept`](../concept) substitution type enum.
 
 ```csharp
 public enum ElementSubstitutionGroup
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| Unknown | `0` | Μια άγνωστη ομάδα αντικατάστασης. |
-| Item | `1` | Μια ομάδα αντικατάστασης στοιχείων. |
-| Tuple | `2` | Μια ομάδα πολλαπλής αντικατάστασης. |
-| DimensionItem | `3` | Μια ομάδα αντικατάστασης στοιχείων διάστασης. |
-| HypercubeItem | `4` | Μια ομάδα αντικατάστασης στοιχείων υπερκύβου. |
+| Unknown | `0` | Άγνωστη ομάδα αντικατάστασης. |
+| Item | `1` | Ομάδα αντικατάστασης στοιχείου. |
+| Tuple | `2` | Ομάδα αντικατάστασης πλειάδας. |
+| DimensionItem | `3` | Ομάδα αντικατάστασης διαστατικού στοιχείου. |
+| HypercubeItem | `4` | Ομάδα αντικατάστασης στοιχείου υπερκύβου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

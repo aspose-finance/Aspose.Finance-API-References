@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowTotal
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowAmount ιδιοκτησία. Λαμβάνει ή ορίζει το συνολικό ποσό πληρωμής που εφαρμόζεται στο Escrow.
+title: "EscrowTotal"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το συνολικό ποσό της πληρωμής που εφαρμόζεται σε Escrow."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/escrowamount/escrowtotal/
 ---
 ## EscrowAmount.EscrowTotal property
 
-Λαμβάνει ή ορίζει το συνολικό ποσό πληρωμής που εφαρμόζεται στο Escrow.
+Λαμβάνει ή ορίζει το συνολικό ποσό της πληρωμής που εφαρμόζεται σε Escrow.
 
 ```csharp
 public string EscrowTotal { get; set; }
@@ -16,8 +16,8 @@ public string EscrowTotal { get; set; }
 
 ### Δείτε επίσης
 
-* class [EscrowAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../escrowamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

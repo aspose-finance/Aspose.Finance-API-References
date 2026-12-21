@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.OfxRequestDocument
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOfxRequestDocument τάξη.
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxRequestDocument`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument()
@@ -16,15 +16,15 @@ public OfxRequestDocument()
 
 ### Δείτε επίσης
 
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string) {#constructor_3}
+## OfxRequestDocument(string) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxRequestDocument`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName)
@@ -36,35 +36,15 @@ public OfxRequestDocument(string fileName)
 
 ### Δείτε επίσης
 
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(Stream) {#constructor_1}
+## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxRequestDocument`](../) τάξη.
-
-```csharp
-public OfxRequestDocument(Stream stream)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Η ροή αρχείου ofx. |
-
-### Δείτε επίσης
-
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
----
-
-## OfxRequestDocument(string, LoadOptions) {#constructor_4}
-
-Αρχικοποιεί μια νέα παρουσία του[`OfxRequestDocument`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
@@ -77,31 +57,9 @@ public OfxRequestDocument(string fileName, LoadOptions options)
 
 ### Δείτε επίσης
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxRequestDocument(Stream, LoadOptions) {#constructor_2}
-
-Αρχικοποιεί μια νέα παρουσία του[`OfxRequestDocument`](../) τάξη.
-
-```csharp
-public OfxRequestDocument(Stream stream, LoadOptions options)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Η ροή του αρχείου. |
-| options | LoadOptions | Οι επιλογές φόρτωσης. |
-
-### Δείτε επίσης
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

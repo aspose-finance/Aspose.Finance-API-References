@@ -1,14 +1,14 @@
 ---
-title: PositionStock.UnitsUser
-second_title: Aspose.Finance for .NET API Reference
-description: PositionStock ιδιοκτησία. Λαμβάνει ή ορίζει τις μονάδες στο όνομα του χρήστη απευθείας.
+title: "UnitsUser"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις μονάδες στο όνομα του χρήστη απευθείας."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/positionstock/unitsuser/
 ---
 ## PositionStock.UnitsUser property
 
-Λαμβάνει ή ορίζει τις μονάδες στο όνομα του χρήστη απευθείας.
+Ανακτά ή ορίζει τις μονάδες απευθείας στο όνομα του χρήστη.
 
 ```csharp
 public string UnitsUser { get; set; }
@@ -16,8 +16,8 @@ public string UnitsUser { get; set; }
 
 ### Δείτε επίσης
 
-* class [PositionStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

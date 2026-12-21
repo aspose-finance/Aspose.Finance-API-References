@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailTransactionRequest.PresentmentMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentMailTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοPresentmentMailRequest .
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το PresentmentMailRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest/
 ---
 ## PresentmentMailTransactionRequest.PresentmentMailRequest property
 
-Λαμβάνει ή ορίζει το`PresentmentMailRequest` .
+Λαμβάνει ή ορίζει το `PresentmentMailRequest`.
 
 ```csharp
 public PresentmentMailRequest PresentmentMailRequest { get; set; }
@@ -16,9 +16,9 @@ public PresentmentMailRequest PresentmentMailRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentMailRequest](../../presentmentmailrequest/)
-* class [PresentmentMailTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentMailRequest](../../presentmentmailrequest)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransaction.PrincipalBalance
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τοPrincipalBalanceType .
+title: "PrincipalBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.loan/amortizationtransaction/principalbalance/
 ---
 ## AmortizationTransaction.PrincipalBalance property
 
-Λαμβάνει ή ορίζει το[`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype/) .
+Λαμβάνει ή ορίζει το [`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType PrincipalBalance { get; set; }
@@ -16,9 +16,9 @@ public PrincipalBalanceType PrincipalBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype/)
-* class [AmortizationTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

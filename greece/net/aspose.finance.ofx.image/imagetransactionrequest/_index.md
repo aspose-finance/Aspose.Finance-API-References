@@ -1,14 +1,14 @@
 ---
-title: Class ImageTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Image.ImageTransactionRequest τάξη. Κατηγορία αιτήματος συναλλαγής εικόνας.
+title: "ImageTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής εικόνας."
 type: docs
 weight: 2300
 url: /el/net/aspose.finance.ofx.image/imagetransactionrequest/
 ---
 ## ImageTransactionRequest class
 
-Κατηγορία αιτήματος συναλλαγής εικόνας.
+Κλάση αιτήματος συναλλαγής εικόνας.
 
 ```csharp
 public class ImageTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class ImageTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageTransactionRequest](imagetransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`ImageTransactionRequest` τάξη. |
+| [ImageTransactionRequest](imagetransactionrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ImageTransactionRequest`](../imagetransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest/) { get; set; } | Λαμβάνει ή ορίζει το[`ImageRequest`](./imagerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest) { get; set; } | Λαμβάνει ή ορίζει το [`ImageRequest`](./imagerequest). |
+| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

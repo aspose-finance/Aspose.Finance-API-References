@@ -1,14 +1,14 @@
 ---
-title: CheckDescription.CheckDescription
-second_title: Aspose.Finance for .NET API Reference
-description: CheckDescription κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCheckDescription τάξη.
+title: "CheckDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης CheckDescriptionaspose.finance.ofx.bank/checkdescription."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/checkdescription/checkdescription/
 ---
 ## CheckDescription constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CheckDescription`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`CheckDescription`](../../checkdescription).
 
 ```csharp
 public CheckDescription()
@@ -16,8 +16,8 @@ public CheckDescription()
 
 ### Δείτε επίσης
 
-* class [CheckDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

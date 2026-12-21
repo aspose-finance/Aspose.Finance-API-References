@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.State
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerRequest ιδιοκτησία. Λαμβάνει ή ρυθμίζει την κατάσταση του χρεώστη.
+title: "State"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πολιτεία του χρεωστού."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.billerdirectory/findbillerrequest/state/
 ---
 ## FindBillerRequest.State property
 
-Λαμβάνει ή ρυθμίζει την κατάσταση του χρεώστη.
+Λαμβάνει ή ορίζει την πολιτεία του χρεωστή.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Δείτε επίσης
 
-* class [FindBillerRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

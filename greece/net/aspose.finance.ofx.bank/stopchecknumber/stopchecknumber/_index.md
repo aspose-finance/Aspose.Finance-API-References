@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.StopCheckNumber
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckNumber κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStopCheckNumber τάξη.
+title: "StopCheckNumber"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης StopCheckNumberaspose.finance.ofx.bank/stopchecknumber."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/stopchecknumber/stopchecknumber/
 ---
 ## StopCheckNumber constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StopCheckNumber`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`StopCheckNumber`](../../stopchecknumber).
 
 ```csharp
 public StopCheckNumber()
@@ -16,8 +16,8 @@ public StopCheckNumber()
 
 ### Δείτε επίσης
 
-* class [StopCheckNumber](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentListTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentListTransactionRequest τάξη. Κατηγορία αιτήματος συναλλαγής λίστας λογαριασμών.
+title: "PresentmentListTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής λίστας τιμολογίων."
 type: docs
 weight: 1710
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/
 ---
 ## PresentmentListTransactionRequest class
 
-Κατηγορία αιτήματος συναλλαγής λίστας λογαριασμών.
+Κλάση αιτήματος συναλλαγής λίστας τιμολογίων.
 
 ```csharp
 public class PresentmentListTransactionRequest : AbstractTransactionRequest
@@ -16,26 +16,26 @@ public class PresentmentListTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentListTransactionRequest](presentmentlisttransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentListTransactionRequest` τάξη. |
+| [PresentmentListTransactionRequest](presentmentlisttransactionrequest)() | Δημιουργεί μια νέα παρουσία της κλάσης [`PresentmentListTransactionRequest`](../presentmentlisttransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/groupid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό ομάδας. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [PresentmentListRequest](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/presentmentlistrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`PresentmentListRequest`](./presentmentlistrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/userid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό χρήστη. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/groupid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της ομάδας. |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PresentmentListRequest](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/presentmentlistrequest) { get; set; } | Λαμβάνει ή ορίζει το [`PresentmentListRequest`](./presentmentlistrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/userid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό χρήστη. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

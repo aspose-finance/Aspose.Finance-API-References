@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentNotifyTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryResponseMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουPresentmentNotifyTransactionResponse .
+title: "PresentmentNotifyTransactionResponses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του PresentmentNotifyTransactionResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentNotifyTransactionResponses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentNotifyTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`PresentmentNotifyTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse).
 
 ```csharp
 public List<PresentmentNotifyTransactionResponse> 
@@ -17,9 +17,9 @@ public List<PresentmentNotifyTransactionResponse>
 
 ### Δείτε επίσης
 
-* class [PresentmentNotifyTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNotifyTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

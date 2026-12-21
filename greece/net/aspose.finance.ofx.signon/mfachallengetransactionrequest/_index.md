@@ -1,14 +1,14 @@
 ---
-title: Class MFAChallengeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.MFAChallengeTransactionRequest τάξη. Αίτημα πρόκλησης συναλλαγής MFA class
+title: "MFAChallengeTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αίτησης συναλλαγής πρόκλησης MFA"
 type: docs
 weight: 5380
 url: /el/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/
 ---
 ## MFAChallengeTransactionRequest class
 
-Αίτημα πρόκλησης συναλλαγής MFA class
+Κλάση αίτησης συναλλαγής πρόκλησης MFA
 
 ```csharp
 public class MFAChallengeTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class MFAChallengeTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MFAChallengeTransactionRequest](mfachallengetransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`MFAChallengeTransactionRequest` τάξη. |
+| [MFAChallengeTransactionRequest](mfachallengetransactionrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`MFAChallengeTransactionRequest`](../mfachallengetransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/) { get; set; } | Λαμβάνει ή ορίζει το[`MFAChallengeRequest`](./mfachallengerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest) { get; set; } | Λαμβάνει ή ορίζει το [`MFAChallengeRequest`](./mfachallengerequest). |
+| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

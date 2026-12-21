@@ -1,14 +1,14 @@
 ---
-title: InlineValidationError.Object
-second_title: Aspose.Finance for .NET API Reference
-description: InlineValidationError ιδιοκτησία. Λαμβάνει τοFactαντικείμενο που έχει σφάλμα επικύρωσης.
+title: "Αντικείμενο"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το αντικείμενο Factaspose.finance.xbrl/fact που έχει σφάλμα επικύρωσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.validator/inlinevalidationerror/object/
 ---
 ## InlineValidationError.Object property
 
-Λαμβάνει το[`Fact`](../../../aspose.finance.xbrl/fact/)αντικείμενο που έχει σφάλμα επικύρωσης.
+Λαμβάνει το αντικείμενο [`Fact`](../../../aspose.finance.xbrl/fact) που έχει σφάλμα επικύρωσης.
 
 ```csharp
 public InlineXbrlDocument Object { get; }
@@ -16,9 +16,9 @@ public InlineXbrlDocument Object { get; }
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../../../aspose.finance.xbrl.inline/inlinexbrldocument/)
-* class [InlineValidationError](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../inlinevalidationerror/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../../aspose.finance.xbrl.inline/inlinexbrldocument)
+* class [InlineValidationError](../../inlinevalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../inlinevalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

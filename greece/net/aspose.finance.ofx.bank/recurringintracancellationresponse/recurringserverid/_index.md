@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraCancellationResponse.RecurringServerId
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraCancellationResponse ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στο μοντέλο που ακυρώνεται.
+title: "RecurringServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στο μοντέλο που ακυρώνεται."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringserverid/
 ---
 ## RecurringIntraCancellationResponse.RecurringServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στο μοντέλο που ακυρώνεται.
+Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στο μοντέλο που ακυρώνεται.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -16,8 +16,8 @@ public string RecurringServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringIntraCancellationResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

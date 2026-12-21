@@ -1,14 +1,14 @@
 ---
-title: Class FinancialInstitution
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.FinancialInstitution τάξη. Κατηγορία χρηματοπιστωτικού ιδρύματος.
+title: "FinancialInstitution"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση χρηματοπιστωτικού ιδρύματος."
 type: docs
 weight: 5330
 url: /el/net/aspose.finance.ofx.signon/financialinstitution/
 ---
 ## FinancialInstitution class
 
-Κατηγορία χρηματοπιστωτικού ιδρύματος.
+Κλάση χρηματοπιστωτικού ιδρύματος.
 
 ```csharp
 public class FinancialInstitution
@@ -16,20 +16,20 @@ public class FinancialInstitution
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FinancialInstitution](financialinstitution/)() | Αρχικοποιεί μια νέα παρουσία του`FinancialInstitution` τάξη. |
+| [FinancialInstitution](financialinstitution)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`FinancialInstitution`](../financialinstitution). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό χρηματοπιστωτικού ιδρύματος (μοναδικό εντός του οργανισμού) |
-| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization/) { get; set; } | Λαμβάνει ή ορίζει τον οργανισμό που ορίζει αυτόν τον χώρο ονόματος FI. |
+| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid) { get; set; } | Λαμβάνει ή ορίζει το Financial Institution ID (μοναδικό εντός του Οργανισμού) |
+| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization) { get; set; } | Λαμβάνει ή ορίζει τον οργανισμό που ορίζει αυτόν τον χώρο ονομάτων FI. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

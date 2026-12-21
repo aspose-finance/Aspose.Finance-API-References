@@ -1,28 +1,28 @@
 ---
-title: LinkbaseRefCollection.GetEnumerator
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "GetEnumerator"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει έναν enumerator που διατρέχει τη συλλογή."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.xbrl/linkbaserefcollection/getenumerator/
 ---
 ## LinkbaseRefCollection.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν enumerator που διατρέχει τη συλλογή.
 
 ```csharp
 public IEnumerator<LinkbaseRef> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για την επανάληψη στη συλλογή.
 
 ### Δείτε επίσης
 
-* class [LinkbaseRef](../../linkbaseref/)
-* class [LinkbaseRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

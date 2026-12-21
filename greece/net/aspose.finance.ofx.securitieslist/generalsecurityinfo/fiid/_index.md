@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.FIId
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralSecurityInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό αναγνωριστικού FI για αυτήν την ασφάλεια.
+title: "FIId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό FI ID για αυτό το τίτλο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/fiid/
 ---
 ## GeneralSecurityInfo.FIId property
 
-Λαμβάνει ή ορίζει τον αριθμό αναγνωριστικού FI για αυτήν την ασφάλεια.
+Λαμβάνει ή ορίζει τον αριθμό FI ID για αυτό το τίτλο.
 
 ```csharp
 public string FIId { get; set; }
@@ -16,8 +16,8 @@ public string FIId { get; set; }
 
 ### Δείτε επίσης
 
-* class [GeneralSecurityInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

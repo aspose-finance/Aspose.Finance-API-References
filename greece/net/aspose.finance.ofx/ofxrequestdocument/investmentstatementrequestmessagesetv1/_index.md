@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.InvestmentStatementRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument ιδιοκτησία. Λαμβάνει ή ορίζει τοInvestmentStatementRequestMessageSetV1 .
+title: "InvestmentStatementRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το InvestmentStatementRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1/
 ---
 ## OfxRequestDocument.InvestmentStatementRequestMessageSetV1 property
 
-Λαμβάνει ή ορίζει το`InvestmentStatementRequestMessageSetV1` .
+Λαμβάνει ή ορίζει το `InvestmentStatementRequestMessageSetV1`.
 
 ```csharp
 public InvestmentStatementRequestMessageSetV1 InvestmentStatementRequestMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public InvestmentStatementRequestMessageSetV1 InvestmentStatementRequestMessageS
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

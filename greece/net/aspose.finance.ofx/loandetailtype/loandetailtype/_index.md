@@ -1,14 +1,14 @@
 ---
-title: LoanDetailType.LoanDetailType
-second_title: Aspose.Finance for .NET API Reference
-description: LoanDetailType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanDetailType τάξη.
+title: "LoanDetailType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LoanDetailTypeaspose.finance.ofx/loandetailtype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/loandetailtype/loandetailtype/
 ---
 ## LoanDetailType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanDetailType`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LoanDetailType`](../../loandetailtype).
 
 ```csharp
 public LoanDetailType()
@@ -16,8 +16,8 @@ public LoanDetailType()
 
 ### Δείτε επίσης
 
-* class [LoanDetailType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loandetailtype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

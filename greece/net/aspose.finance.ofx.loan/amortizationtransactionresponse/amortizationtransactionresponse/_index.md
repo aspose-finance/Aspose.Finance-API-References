@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionResponse.AmortizationTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAmortizationTransactionResponse τάξη.
+title: "AmortizationTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizationtransactionresponse/
 ---
 ## AmortizationTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AmortizationTransactionResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`AmortizationTransactionResponse`](../../amortizationtransactionresponse).
 
 ```csharp
 public AmortizationTransactionResponse()
@@ -16,8 +16,8 @@ public AmortizationTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [AmortizationTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AmortizationTransactionResponse](../../amortizationtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

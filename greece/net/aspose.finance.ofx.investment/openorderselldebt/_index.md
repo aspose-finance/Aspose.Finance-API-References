@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellDebt τάξη. Ανοικτή εντολή πώλησης κατηγορία χρέους.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή πώλησης χρέους κατηγορίας."
 type: docs
 weight: 3280
 url: /el/net/aspose.finance.ofx.investment/openorderselldebt/
 ---
 ## OpenOrderSellDebt class
 
-Ανοικτή εντολή πώλησης κατηγορία χρέους.
+Ανοιχτή εντολή πώλησης χρέους κατηγορίας.
 
 ```csharp
 public class OpenOrderSellDebt : AbstractOpenOrder
@@ -16,20 +16,20 @@ public class OpenOrderSellDebt : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderSellDebt](openorderselldebt/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderSellDebt` τάξη. |
+| [OpenOrderSellDebt](openorderselldebt)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OpenOrderSellDebt`](../openorderselldebt). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

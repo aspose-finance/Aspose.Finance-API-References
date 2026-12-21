@@ -1,7 +1,7 @@
 ---
-title: YearToDate.StartDate
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία έναρξης για αυτό το ημερολογιακό έτος.
+title: "StartDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία έναρξης για αυτό το ημερολογιακό έτος."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.investment/yeartodate/startdate/
@@ -16,8 +16,8 @@ public string StartDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [YearToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

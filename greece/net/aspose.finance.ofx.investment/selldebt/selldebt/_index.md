@@ -1,14 +1,14 @@
 ---
-title: SellDebt.SellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: SellDebt κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSellDebt τάξη.
+title: "SellDebt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SellDebtaspose.finance.ofx.investment/selldebt."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/selldebt/selldebt/
 ---
 ## SellDebt constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SellDebt`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SellDebt`](../../selldebt).
 
 ```csharp
 public SellDebt()
@@ -16,8 +16,8 @@ public SellDebt()
 
 ### Δείτε επίσης
 
-* class [SellDebt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

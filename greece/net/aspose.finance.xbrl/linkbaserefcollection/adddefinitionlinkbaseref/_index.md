@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.AddDefinitionLinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection μέθοδος. Προσθήκη αDefinitionLinkbaseRefστη συλλογή.
+title: "AddDefinitionLinkbaseRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέστε ένα DefinitionLinkbaseRefaspose.finance.xbrl/definitionlinkbaseref στη συλλογή."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/linkbaserefcollection/adddefinitionlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddDefinitionLinkbaseRef method
 
-Προσθήκη α[`DefinitionLinkbaseRef`](../../definitionlinkbaseref/)στη συλλογή.
+Προσθέστε ένα [`DefinitionLinkbaseRef`](../../definitionlinkbaseref) στη συλλογή.
 
 ```csharp
 public void AddDefinitionLinkbaseRef(string href)
@@ -16,12 +16,12 @@ public void AddDefinitionLinkbaseRef(string href)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| href | String | Ο ορισμός της βάσης συνδέσεων href. |
+| href | String | Το href του definition linkbase. |
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OfxExtensionType.OfxExtensionType
-second_title: Aspose.Finance for .NET API Reference
-description: OfxExtensionType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOfxExtensionType τάξη.
+title: "OfxExtensionType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/ofxextensiontype/ofxextensiontype/
 ---
 ## OfxExtensionType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxExtensionType`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`OfxExtensionType`](../../ofxextensiontype).
 
 ```csharp
 public OfxExtensionType()
@@ -16,8 +16,8 @@ public OfxExtensionType()
 
 ### Δείτε επίσης
 
-* class [OfxExtensionType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxextensiontype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../ofxextensiontype)
+* namespace [Aspose.Finance.Ofx](../../ofxextensiontype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

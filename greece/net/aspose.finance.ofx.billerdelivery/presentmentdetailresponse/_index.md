@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDetailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailResponse τάξη. Κατηγορία απάντησης λεπτομερειών λογαριασμού.
+title: "PresentmentDetailResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης λεπτομερειών λογαριασμού."
 type: docs
 weight: 1640
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/
 ---
 ## PresentmentDetailResponse class
 
-Κατηγορία απάντησης λεπτομερειών λογαριασμού.
+Κλάση απάντησης λεπτομερειών λογαριασμού.
 
 ```csharp
 public class PresentmentDetailResponse
@@ -16,19 +16,19 @@ public class PresentmentDetailResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDetailResponse](presentmentdetailresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDetailResponse` τάξη. |
+| [PresentmentDetailResponse](presentmentdetailresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentDetailResponse`](../presentmentdetailresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentDetail`](../presentmentdetail/) . |
+| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentDetail`](../presentmentdetail). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayee.Name
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayee ιδιοκτησία. Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου πληρωμής.
+title: "Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billpay/extendedpayee/name/
 ---
 ## ExtendedPayee.Name property
 
-Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου πληρωμής.
+Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου.
 
 ```csharp
 public string Name { get; set; }
@@ -16,8 +16,8 @@ public string Name { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtendedPayee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PaymentModResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentModResponse τάξη. Κατηγορία απάντησης τροποποίησης πληρωμής.
+title: "PaymentModResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης τροποποίησης πληρωμής."
 type: docs
 weight: 1190
 url: /el/net/aspose.finance.ofx.billpay/paymentmodresponse/
 ---
 ## PaymentModResponse class
 
-Κατηγορία απάντησης τροποποίησης πληρωμής.
+Κλάση απόκρισης τροποποίησης πληρωμής.
 
 ```csharp
 public class PaymentModResponse : AbstractPaymentResponse
@@ -16,22 +16,22 @@ public class PaymentModResponse : AbstractPaymentResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentModResponse](paymentmodresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentModResponse` τάξη. |
+| [PaymentModResponse](paymentmodresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PaymentModResponse`](../paymentmodresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentInfo`](./paymentinfo/) . |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentprocessingstatus/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentProcessingStatus`](./paymentprocessingstatus/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentinfo) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentInfo`](./paymentinfo). |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentprocessingstatus) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentProcessingStatus`](./paymentprocessingstatus). |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή. |
 
 ### Δείτε επίσης
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

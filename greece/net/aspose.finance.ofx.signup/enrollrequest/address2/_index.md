@@ -1,7 +1,7 @@
 ---
-title: EnrollRequest.Address2
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2.
+title: "Διεύθυνση2"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/address2/
@@ -16,8 +16,8 @@ public string Address2 { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

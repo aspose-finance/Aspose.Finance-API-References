@@ -1,14 +1,14 @@
 ---
-title: PinChangeResponse.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: PinChangeResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη συμβολοσειρά αναγνώρισης χρήστη.
+title: "UserId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συμβολοσειρά ταυτοποίησης χρήστη."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.signon/pinchangeresponse/userid/
 ---
 ## PinChangeResponse.UserId property
 
-Λαμβάνει ή ορίζει τη συμβολοσειρά αναγνώρισης χρήστη.
+Λαμβάνει ή ορίζει τη συμβολοσειρά ταυτοποίησης χρήστη.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PinChangeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../pinchangeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PinChangeResponse](../../pinchangeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

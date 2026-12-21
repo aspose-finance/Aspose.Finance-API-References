@@ -1,7 +1,7 @@
 ---
-title: CharacterData.AppendData
-second_title: Aspose.Finance for .NET API Reference
-description: CharacterData μέθοδος. Προσθέτει τη συμβολοσειρά στο τέλος των δεδομένων χαρακτήρων του κόμβου.
+title: "AppendData"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέτει τη συμβολοσειρά στο τέλος των δεδομένων χαρακτήρων του κόμβου."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.dom/characterdata/appenddata/
@@ -20,8 +20,8 @@ public virtual void AppendData(string data)
 
 ### Δείτε επίσης
 
-* class [CharacterData](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

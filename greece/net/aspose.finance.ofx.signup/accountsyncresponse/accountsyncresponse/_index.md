@@ -1,14 +1,14 @@
 ---
-title: AccountSyncResponse.AccountSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: AccountSyncResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAccountSyncResponse τάξη.
+title: "AccountSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης AccountSyncResponseaspose.finance.ofx.signup/accountsyncresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/accountsyncresponse/accountsyncresponse/
 ---
 ## AccountSyncResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AccountSyncResponse`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`AccountSyncResponse`](../../accountsyncresponse).
 
 ```csharp
 public AccountSyncResponse()
@@ -16,8 +16,8 @@ public AccountSyncResponse()
 
 ### Δείτε επίσης
 
-* class [AccountSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accountsyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountSyncResponse](../../accountsyncresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

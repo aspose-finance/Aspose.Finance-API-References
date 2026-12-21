@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentPositionList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentPositionList τάξη. Κατηγορία λίστας επενδυτικών θέσεων.
+title: "InvestmentPositionList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Investment position list κλάση."
 type: docs
 weight: 3060
 url: /el/net/aspose.finance.ofx.investment/investmentpositionlist/
 ---
 ## InvestmentPositionList class
 
-Κατηγορία λίστας επενδυτικών θέσεων.
+Investment position list κλάση.
 
 ```csharp
 public class InvestmentPositionList
@@ -16,19 +16,19 @@ public class InvestmentPositionList
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPositionList](investmentpositionlist/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentPositionList` τάξη. |
+| [InvestmentPositionList](investmentpositionlist)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentPositionList`](../investmentpositionlist) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PositionMutualFund`](../positionmutualfund/) ή[`PositionStock`](../positionstock/) ή[`PositionDebt`](../positiondebt/) ή[`PositionOption`](../positionoption/) ή[`PositionOther`](../positionother/) . |
+| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PositionMutualFund`](../positionmutualfund) ή [`PositionStock`](../positionstock) ή [`PositionDebt`](../positiondebt) ή [`PositionOption`](../positionoption) ή [`PositionOther`](../positionother). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementResponse.InterestRateCash
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementResponse ιδιοκτησία. Λαμβάνει ή ορίζει το τρέχον επιτόκιο για προκαταβολές μετρητών σε ισχύ τη στιγμή της λήψης.
+title: "InterestRateCash"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τρέχον επιτόκιο για προπληρωμές μετρητών που ισχύει τη στιγμή της λήψης."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash/
 ---
 ## CreditCardStatementResponse.InterestRateCash property
 
-Λαμβάνει ή ορίζει το τρέχον επιτόκιο για προκαταβολές μετρητών σε ισχύ τη στιγμή της λήψης.
+Λαμβάνει ή ορίζει το τρέχον επιτόκιο για προπληρωμές μετρητών που ισχύει τη στιγμή της λήψης.
 
 ```csharp
 public string InterestRateCash { get; set; }
@@ -16,8 +16,8 @@ public string InterestRateCash { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

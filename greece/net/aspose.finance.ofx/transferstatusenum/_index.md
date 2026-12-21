@@ -1,32 +1,32 @@
 ---
-title: Enum TransferStatusEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TransferStatusEnum αρίθμηση. Μεταφορά τιμών κατάστασης επεξεργασίας enum.
+title: "TransferStatusEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τιμών κατάστασης επεξεργασίας μεταφοράς."
 type: docs
 weight: 6320
 url: /el/net/aspose.finance.ofx/transferstatusenum/
 ---
 ## TransferStatusEnum enumeration
 
-Μεταφορά τιμών κατάστασης επεξεργασίας enum.
+Enum τιμών κατάστασης επεξεργασίας μεταφοράς.
 
 ```csharp
 public enum TransferStatusEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | WILLPROCESSON | `0` | Θα υποβληθεί σε επεξεργασία |
-| POSTEDON | `1` | Δημοσιεύτηκε |
-| NOFUNDSON | `2` | Μη διαθέσιμα κεφάλαια για μεταφορά |
+| POSTEDON | `1` | Καταχωρήθηκε |
+| NOFUNDSON | `2` | Τα κεφάλαια δεν είναι διαθέσιμα για τη μεταφορά. |
 | CANCELEDON | `3` | Ο χρήστης ακύρωσε την πληρωμή |
-| FAILEDON | `4` | Δεν είναι δυνατή η πραγματοποίηση μεταφοράς για απροσδιόριστους λόγους |
+| FAILEDON | `4` | Αδυναμία εκτέλεσης της μεταφοράς για ακαθόριστους λόγους |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

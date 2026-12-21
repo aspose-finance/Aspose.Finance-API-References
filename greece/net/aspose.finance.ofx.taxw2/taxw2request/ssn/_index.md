@@ -1,14 +1,14 @@
 ---
-title: TaxW2Request.SSN
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2Request ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό κοινωνικής ασφάλισης του υπαλλήλου.
+title: "SSN"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον Αριθμό Κοινωνικής Ασφάλισης του υπαλλήλου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.taxw2/taxw2request/ssn/
 ---
 ## TaxW2Request.SSN property
 
-Λαμβάνει ή ορίζει τον αριθμό κοινωνικής ασφάλισης του υπαλλήλου.
+Λαμβάνει ή ορίζει τον Αριθμό Κοινωνικής Ασφάλισης του υπαλλήλου.
 
 ```csharp
 public string SSN { get; set; }
@@ -16,8 +16,8 @@ public string SSN { get; set; }
 
 ### Δείτε επίσης
 
-* class [TaxW2Request](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../taxw2request/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2Request](../../taxw2request)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2request)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

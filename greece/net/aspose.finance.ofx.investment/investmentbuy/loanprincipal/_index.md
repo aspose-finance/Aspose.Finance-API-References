@@ -1,14 +1,14 @@
 ---
-title: InvestmentBuy.LoanPrincipal
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBuy ιδιοκτησία. Λαμβάνει ή ορίζει πόσο από την αποπληρωμή του δανείου ήταν το κεφάλαιο. Μόνο για λογαριασμούς 401k.
+title: "LoanPrincipal"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του κύριου τμήματος της αποπληρωμής του δανείου. Μόνο για λογαριασμούς 401k."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.investment/investmentbuy/loanprincipal/
 ---
 ## InvestmentBuy.LoanPrincipal property
 
-Λαμβάνει ή ορίζει πόσο από την αποπληρωμή του δανείου ήταν το κεφάλαιο. Μόνο για λογαριασμούς 401(k).
+Λαμβάνει ή ορίζει το ποσό του κεφαλαίου στην αποπληρωμή δανείου. Μόνο για λογαριασμούς 401(k).
 
 ```csharp
 public string LoanPrincipal { get; set; }
@@ -16,8 +16,8 @@ public string LoanPrincipal { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentBuy](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

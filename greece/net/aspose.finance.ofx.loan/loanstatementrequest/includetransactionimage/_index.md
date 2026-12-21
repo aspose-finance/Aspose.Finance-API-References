@@ -1,14 +1,14 @@
 ---
-title: LoanStatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementRequest ιδιοκτησία. Λαμβάνει ή ορίζει εάν περιλαμβάνει δεδομένα για εικόνες συναλλαγών
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν θα συμπεριληφθούν δεδομένα για εικόνες συναλλαγών"
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/
 ---
 ## LoanStatementRequest.IncludeTransactionImage property
 
-Λαμβάνει ή ορίζει εάν περιλαμβάνει δεδομένα για εικόνες συναλλαγών
+Λαμβάνει ή ορίζει αν θα συμπεριληφθούν δεδομένα για εικόνες συναλλαγών
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeTransactionImage { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

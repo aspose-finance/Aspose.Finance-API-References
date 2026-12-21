@@ -1,14 +1,14 @@
 ---
-title: PresentationLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationLinkbaseRef ιδιοκτησία. Λαμβάνει τη συλλογή τουPresentationLink .
+title: "Σύνδεσμοι"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του PresentationLinkaspose.finance.xbrl/presentationlink."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 ---
 ## PresentationLinkbaseRef.Links property
 
-Λαμβάνει τη συλλογή του[`PresentationLink`](../../presentationlink/) .
+Λαμβάνει τη συλλογή του [`PresentationLink`](../../presentationlink).
 
 ```csharp
 public List<PresentationLink> Links { get; }
@@ -16,9 +16,9 @@ public List<PresentationLink> Links { get; }
 
 ### Δείτε επίσης
 
-* class [PresentationLink](../../presentationlink/)
-* class [PresentationLinkbaseRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../presentationlinkbaseref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [PresentationLinkbaseRef](../../presentationlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../presentationlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

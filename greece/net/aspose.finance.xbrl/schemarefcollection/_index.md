@@ -1,7 +1,7 @@
 ---
-title: Class SchemaRefCollection
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.SchemaRefCollection τάξη. Συλλογή αναφορών σχήματος.
+title: "SchemaRefCollection"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Συλλογή αναφορών σχήματος."
 type: docs
 weight: 8070
 url: /el/net/aspose.finance.xbrl/schemarefcollection/
@@ -16,23 +16,23 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/schemarefcollection/count/) { get; } | Ο αριθμός αναφοράς σχήματος σε αυτήν τη συλλογή. |
-| [Item](../../aspose.finance.xbrl/schemarefcollection/item/) { get; } | Λαμβάνει το[`SchemaRef`](../schemaref/) στοιχείο στο καθορισμένο ευρετήριο της συλλογής. |
+| [Count](../../aspose.finance.xbrl/schemarefcollection/count) { get; } | Ο αριθμός των αναφορών σχήματος σε αυτή τη συλλογή. |
+| [Item](../../aspose.finance.xbrl/schemarefcollection/item) { get; } | Λαμβάνει το στοιχείο [`SchemaRef`](../schemaref) στον καθορισμένο δείκτη στη συλλογή. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add)(string, string) | Προσθήκη α[`SchemaRef`](../schemaref/)στη συλλογή. |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add_1)(string, string, string) | Προσθήκη α[`SchemaRef`](../schemaref/)στη συλλογή. |
-| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator/)() | Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add)(string, string) | Προσθέτει ένα [`SchemaRef`](../schemaref) στη συλλογή. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | Προσθέτει ένα [`SchemaRef`](../schemaref) στη συλλογή. |
+| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator)() | Επιστρέφει έναν enumerator που διατρέχει τη συλλογή. |
 
 ### Δείτε επίσης
 
-* class [SchemaRef](../schemaref/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* class [SchemaRef](../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

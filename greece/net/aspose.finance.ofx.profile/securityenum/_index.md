@@ -1,29 +1,29 @@
 ---
-title: Enum SecurityEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SecurityEnum αρίθμηση. Αριθμός επιπέδου ασφαλείας.
+title: "SecurityEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμητικός τύπος επιπέδου ασφαλείας."
 type: docs
 weight: 4760
 url: /el/net/aspose.finance.ofx.profile/securityenum/
 ---
 ## SecurityEnum enumeration
 
-Αριθμός επιπέδου ασφαλείας.
+Απαριθμητικός τύπος επιπέδου ασφαλείας.
 
 ```csharp
 public enum SecurityEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| NONE | `0` | Μην χρησιμοποιείτε ασφάλεια σε επίπεδο εφαρμογής. |
-| TYPE1 | `1` | Χρησιμοποιήστε ασφάλεια σε επίπεδο εφαρμογής τύπου 1. |
+| NONE | `0` | Μην χρησιμοποιείτε καμία ασφάλεια σε επίπεδο εφαρμογής. |
+| TYPE1 | `1` | Χρησιμοποιήστε την ασφάλεια σε επίπεδο εφαρμογής τύπου 1. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

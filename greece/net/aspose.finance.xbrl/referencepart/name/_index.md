@@ -1,14 +1,14 @@
 ---
-title: ReferencePart.Name
-second_title: Aspose.Finance for .NET API Reference
-description: ReferencePart ιδιοκτησία. Παίρνει ή ορίζει το όνομα.
+title: "Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/referencepart/name/
 ---
 ## ReferencePart.Name property
 
-Παίρνει ή ορίζει το όνομα.
+Λαμβάνει ή ορίζει το όνομα.
 
 ```csharp
 public string Name { get; set; }
@@ -16,8 +16,8 @@ public string Name { get; set; }
 
 ### Δείτε επίσης
 
-* class [ReferencePart](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../referencepart/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* namespace [Aspose.Finance.Xbrl](../../referencepart)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Element.HasAttributeNS
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Επιστρέφει true όταν ένα χαρακτηριστικό με ένα δεδομένο τοπικό όνομα και ένα URI χώρου ονομάτων καθορίζεται σε αυτό το στοιχείο ή έχει μια προεπιλεγμένη τιμή αλλιώς false.
+title: "HasAttributeNS"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει αληθές όταν ένα χαρακτηριστικό με συγκεκριμένο τοπικό όνομα και namespace URI έχει οριστεί σε αυτό το στοιχείο ή έχει προεπιλεγμένη τιμή, ψευδές διαφορετικά."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.xbrl.dom/element/hasattributens/
 ---
 ## Element.HasAttributeNS method
 
-Επιστρέφει true όταν ένα χαρακτηριστικό με ένα δεδομένο τοπικό όνομα και ένα URI χώρου ονομάτων καθορίζεται σε αυτό το στοιχείο ή έχει μια προεπιλεγμένη τιμή, αλλιώς false.
+Επιστρέφει true όταν ένα χαρακτηριστικό με το συγκεκριμένο τοπικό όνομα και το URI του χώρου ονομάτων έχει οριστεί σε αυτό το στοιχείο ή έχει προεπιλεγμένη τιμή, αλλιώς false.
 
 ```csharp
 public bool HasAttributeNS(string namespaceURI, string localName)
@@ -16,17 +16,17 @@ public bool HasAttributeNS(string namespaceURI, string localName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| namespaceURI | String | Το χαρακτηριστικό URI χώρου ονομάτων. |
-| localName | String | Το τοπικό όνομα του χαρακτηριστικού. |
+| namespaceURI | String | Το URI του χώρου ονομάτων της ιδιότητας. |
+| localName | String | Το τοπικό όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-True αν έχει χαρακτηριστικό με το URI του χώρου ονομάτων και το τοπικό όνομα. διαφορετικά, ψευδής.
+Αληθές εάν υπάρχει χαρακτηριστικό με το namespace URI και το local name· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

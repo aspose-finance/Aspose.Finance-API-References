@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractRequest τάξη. Αφηρημένη βασική κλάση για όλες τις κλάσεις που σχετίζονται με αιτήματα.
+title: "AbstractRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με αιτήματα."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/abstractrequest/
 ---
 ## AbstractRequest class
 
-Αφηρημένη βασική κλάση για όλες τις κλάσεις που σχετίζονται με αιτήματα.
+Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με αιτήματα.
 
 ```csharp
 public abstract class AbstractRequest
@@ -16,7 +16,7 @@ public abstract class AbstractRequest
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

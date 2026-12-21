@@ -1,14 +1,14 @@
 ---
-title: Employee.Employee
-second_title: Aspose.Finance for .NET API Reference
-description: Employee κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEmployee τάξη.
+title: "Employee"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της Employeeaspose.finance.ofx.taxw2/employee κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.taxw2/employee/employee/
 ---
 ## Employee constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Employee`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Employee`](../../employee).
 
 ```csharp
 public Employee()
@@ -16,8 +16,8 @@ public Employee()
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

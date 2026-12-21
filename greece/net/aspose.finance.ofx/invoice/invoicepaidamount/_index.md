@@ -1,14 +1,14 @@
 ---
-title: Invoice.InvoicePaidAmount
-second_title: Aspose.Finance for .NET API Reference
-description: Invoice ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό του τιμολογίου που θα πληρωθεί
+title: "InvoicePaidAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του τιμολογίου που πληρώνεται"
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/invoice/invoicepaidamount/
 ---
 ## Invoice.InvoicePaidAmount property
 
-Λαμβάνει ή ορίζει το ποσό του τιμολογίου που θα πληρωθεί
+Λαμβάνει ή ορίζει το ποσό του τιμολογίου που πληρώνεται
 
 ```csharp
 public string InvoicePaidAmount { get; set; }
@@ -16,8 +16,8 @@ public string InvoicePaidAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [Invoice](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../invoice/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDirResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.PresentmentDirResponseMessageSetV1 τάξη. Μηνύματα απόκρισης καταλόγου Biller set έκδοση 1 class.
+title: "PresentmentDirResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συνόλου μηνυμάτων απόκρισης καταλόγου χρεωστή έκδοση 1."
 type: docs
 weight: 4340
 url: /el/net/aspose.finance.ofx/presentmentdirresponsemessagesetv1/
 ---
 ## PresentmentDirResponseMessageSetV1 class
 
-Μηνύματα απόκρισης καταλόγου Biller set έκδοση 1 class.
+Κλάση συνόλου μηνυμάτων απόκρισης καταλόγου χρεωστή έκδοση 1.
 
 ```csharp
 public class PresentmentDirResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class PresentmentDirResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDirResponseMessageSetV1](presentmentdirresponsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDirResponseMessageSetV1` τάξη. |
+| [PresentmentDirResponseMessageSetV1](presentmentdirresponsemessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDirResponseMessageSetV1`](../presentmentdirresponsemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FindBillerTransactionResponses](../../aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`FindBillerTransactionResponse`](../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse/) . |
+| [FindBillerTransactionResponses](../../aspose.finance.ofx/presentmentdirresponsemessagesetv1/findbillertransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`FindBillerTransactionResponse`](../../aspose.finance.ofx.billerdirectory/findbillertransactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

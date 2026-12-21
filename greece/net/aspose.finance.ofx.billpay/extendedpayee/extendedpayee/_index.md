@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayee.ExtendedPayee
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayee κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουExtendedPayee τάξη.
+title: "ExtendedPayee"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης ExtendedPayeeaspose.finance.ofx.billpay/extendedpayee."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/extendedpayee/extendedpayee/
 ---
 ## ExtendedPayee constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ExtendedPayee`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`ExtendedPayee`](../../extendedpayee).
 
 ```csharp
 public ExtendedPayee()
@@ -16,8 +16,8 @@ public ExtendedPayee()
 
 ### Δείτε επίσης
 
-* class [ExtendedPayee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

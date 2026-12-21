@@ -1,14 +1,14 @@
 ---
-title: Class XbrlDocument
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XbrlDocument τάξη. Ένα έγγραφο XBRL που περιέχει ένα ή περισσότερα στιγμιότυπα XBRL.
+title: "XbrlDocument"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ένα έγγραφο XBRL που περιέχει μία ή περισσότερες XBRL instance."
 type: docs
 weight: 8220
 url: /el/net/aspose.finance.xbrl/xbrldocument/
 ---
 ## XbrlDocument class
 
-Ένα έγγραφο XBRL που περιέχει ένα ή περισσότερα στιγμιότυπα XBRL.
+Ένα έγγραφο XBRL που περιέχει μία ή περισσότερες XBRL instance.
 
 ```csharp
 public class XbrlDocument
@@ -16,31 +16,29 @@ public class XbrlDocument
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [XbrlDocument](xbrldocument/#constructor)() | Αρχικοποιεί μια νέα παρουσία του XbrlDocument class |
-| [XbrlDocument](xbrldocument/#constructor_1)(Stream) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και την ανοίγει με μια ροή.. |
-| [XbrlDocument](xbrldocument/#constructor_3)(string) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και ανοίγει ένα αρχείο. |
-| [XbrlDocument](xbrldocument/#constructor_2)(Stream, LoadOptions) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και την ανοίγει με μια ροή.. |
-| [XbrlDocument](xbrldocument/#constructor_4)(string, LoadOptions) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και ανοίγει ένα αρχείο. |
+| [XbrlDocument](xbrldocument#constructor)() | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument. |
+| [XbrlDocument](xbrldocument#constructor_1)(string) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και ανοίγει ένα αρχείο. |
+| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | Αρχικοποιεί μια νέα παρουσία της κλάσης XbrlDocument και ανοίγει ένα αρχείο. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances/) { get; } | Λαμβάνει συλλογή παρουσίας XBRL |
+| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances) { get; } | Λαμβάνει τη συλλογή των αντικειμένων XBRL. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_1)(string) | Δημιουργεί και αποθηκεύει το αρχείο XBRL στο δίσκο. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save)(Stream, SaveOptions) | Αποθηκεύστε το XbrlDocument στη ροή. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_2)(string, SaveOptions) | Αποθηκεύστε το XbrlDocument στο δίσκο. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_1)(string) | Δημιουργεί και αποθηκεύει το αρχείο XBRL στο δίσκο. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save)(Stream, SaveOptions) | Αποθηκεύστε το XbrlDocument στη ροή. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_2)(string, SaveOptions) | Αποθηκεύστε το XbrlDocument στο δίσκο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

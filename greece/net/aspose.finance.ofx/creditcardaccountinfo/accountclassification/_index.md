@@ -1,7 +1,7 @@
 ---
-title: CreditCardAccountInfo.AccountClassification
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει την ταξινόμηση λογαριασμού.
+title: "AccountClassification"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ταξινόμηση λογαριασμού."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/creditcardaccountinfo/accountclassification/
@@ -16,9 +16,9 @@ public AccountClassificationEnum AccountClassification { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AccountClassificationEnum](../../accountclassificationenum/)
-* class [CreditCardAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AccountClassificationEnum](../../accountclassificationenum)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

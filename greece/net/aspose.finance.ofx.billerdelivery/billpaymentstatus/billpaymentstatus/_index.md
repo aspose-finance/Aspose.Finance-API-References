@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatus.BillPaymentStatus
-second_title: Aspose.Finance for .NET API Reference
-description: BillPaymentStatus κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillPaymentStatus τάξη.
+title: "BillPaymentStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatus/
 ---
 ## BillPaymentStatus constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillPaymentStatus`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`BillPaymentStatus`](../../billpaymentstatus) class.
 
 ```csharp
 public BillPaymentStatus()
@@ -16,8 +16,8 @@ public BillPaymentStatus()
 
 ### Δείτε επίσης
 
-* class [BillPaymentStatus](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

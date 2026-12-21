@@ -1,14 +1,14 @@
 ---
-title: ContributionSecurity.ContributionSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionSecurity κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουContributionSecurity τάξη.
+title: "ContributionSecurity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης ContributionSecurityaspose.finance.ofx.investment/contributionsecurity."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/contributionsecurity/contributionsecurity/
 ---
 ## ContributionSecurity constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ContributionSecurity`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ContributionSecurity`](../../contributionsecurity).
 
 ```csharp
 public ContributionSecurity()
@@ -16,8 +16,8 @@ public ContributionSecurity()
 
 ### Δείτε επίσης
 
-* class [ContributionSecurity](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

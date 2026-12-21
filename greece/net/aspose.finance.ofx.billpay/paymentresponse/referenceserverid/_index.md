@@ -1,14 +1,14 @@
 ---
-title: PaymentResponse.ReferenceServerId
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentResponse ιδιοκτησία. Λαμβάνει ή ορίζει τις αναφορές της πληρωμής εάν δημιουργήθηκε από μια πληρωμή.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις αναφορές στην πληρωμή εάν δημιουργήθηκε από μια πληρωμή."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.billpay/paymentresponse/referenceserverid/
 ---
 ## PaymentResponse.ReferenceServerId property
 
-Λαμβάνει ή ορίζει τις αναφορές της πληρωμής, εάν δημιουργήθηκε από μια πληρωμή.
+Λαμβάνει ή ορίζει τις αναφορές στην πληρωμή εάν δημιουργήθηκε από μια πληρωμή.
 
 ```csharp
 public string ReferenceServerId { get; set; }
@@ -16,8 +16,8 @@ public string ReferenceServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

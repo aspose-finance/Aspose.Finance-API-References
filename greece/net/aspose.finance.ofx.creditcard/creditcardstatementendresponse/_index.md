@@ -1,14 +1,14 @@
 ---
-title: Class CreditCardStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndResponse τάξη. Κατηγορία απάντησης δήλωσης κλεισίματος πιστωτικής κάρτας.
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης κλεισίματος λογαριασμού πιστωτικής κάρτας."
 type: docs
 weight: 1970
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndResponse class
 
-Κατηγορία απάντησης δήλωσης κλεισίματος πιστωτικής κάρτας.
+Κλάση απάντησης κλεισίματος λογαριασμού πιστωτικής κάρτας.
 
 ```csharp
 public class CreditCardStatementEndResponse
@@ -16,21 +16,21 @@ public class CreditCardStatementEndResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardStatementEndResponse](creditcardstatementendresponse/)() | Αρχικοποιεί μια νέα παρουσία του`CreditCardStatementEndResponse` τάξη. |
+| [CreditCardStatementEndResponse](creditcardstatementendresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`CreditCardStatementEndResponse`](../creditcardstatementendresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount/) { get; set; } | Λαμβάνει ή ορίζει το από του[`CreditCardAccount`](./creditcardaccount/) . |
-| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`CreditCardClosing`](../creditcardclosing/) . |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency/) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για πληροφορίες κλεισίματος. |
+| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`CreditCardAccount`](./creditcardaccount). |
+| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`CreditCardClosing`](../creditcardclosing). |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για τις πληροφορίες κλεισίματος. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

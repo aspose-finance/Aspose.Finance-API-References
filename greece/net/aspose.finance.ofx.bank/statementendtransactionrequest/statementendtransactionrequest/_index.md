@@ -1,14 +1,14 @@
 ---
-title: StatementEndTransactionRequest.StatementEndTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StatementEndTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStatementEndTransactionRequest τάξη.
+title: "StatementEndTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο στιγμιότυπο της κλάσης StatementEndTransactionRequestaspose.finance.ofx.bank/statementendtransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendtransactionrequest/
 ---
 ## StatementEndTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StatementEndTransactionRequest`](../) τάξη.
+Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`StatementEndTransactionRequest`](../../statementendtransactionrequest).
 
 ```csharp
 public StatementEndTransactionRequest()
@@ -16,8 +16,8 @@ public StatementEndTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [StatementEndTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

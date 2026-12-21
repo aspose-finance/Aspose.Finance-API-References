@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.StandardIndustrialCode
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον Τυπικό Βιομηχανικό Κώδικα.
+title: "StandardIndustrialCode"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τον Standard Industrial Code."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.ofx/statementtransaction/standardindustrialcode/
 ---
 ## StatementTransaction.StandardIndustrialCode property
 
-Λαμβάνει ή ορίζει τον Τυπικό Βιομηχανικό Κώδικα.
+Αποκτά ή ορίζει τον Standard Industrial Code.
 
 ```csharp
 public string StandardIndustrialCode { get; set; }
@@ -16,8 +16,8 @@ public string StandardIndustrialCode { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

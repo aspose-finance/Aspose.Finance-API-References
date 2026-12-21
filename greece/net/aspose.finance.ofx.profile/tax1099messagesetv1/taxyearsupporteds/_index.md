@@ -1,14 +1,14 @@
 ---
-title: Tax1099MessageSetV1.TaxYearSupporteds
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει έτη που υποστηρίζονται για λήψη 1099 για αυτόν τον διακομιστή.
+title: "TaxYearSupporteds"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα έτη που υποστηρίζονται για λήψη 1099 από αυτόν τον διακομιστή."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.profile/tax1099messagesetv1/taxyearsupporteds/
 ---
 ## Tax1099MessageSetV1.TaxYearSupporteds property
 
-Λαμβάνει ή ορίζει έτη που υποστηρίζονται για λήψη 1099 για αυτόν τον διακομιστή.
+Λαμβάνει ή ορίζει τα έτη που υποστηρίζονται για λήψη 1099 από αυτόν τον διακομιστή.
 
 ```csharp
 public List<string> TaxYearSupporteds { get; set; }
@@ -16,8 +16,8 @@ public List<string> TaxYearSupporteds { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099MessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../tax1099messagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099MessageSetV1](../../tax1099messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../tax1099messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

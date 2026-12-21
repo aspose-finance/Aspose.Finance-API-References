@@ -1,14 +1,14 @@
 ---
-title: Class ValidationError
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Validator.ValidationError τάξη. αυτή η κλάση είναι για βασική κατηγορία σφάλματος που σχετίζεται με την επικύρωση.
+title: "ValidationError"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση είναι για τη βασική κλάση του σφάλματος που σχετίζεται με την επικύρωση."
 type: docs
 weight: 8200
 url: /el/net/aspose.finance.xbrl.validator/validationerror/
 ---
 ## ValidationError class
 
-αυτή η κλάση είναι για βασική κατηγορία σφάλματος που σχετίζεται με την επικύρωση.
+Αυτή η κλάση είναι για τη βασική κλάση του σφάλματος που σχετίζεται με την επικύρωση.
 
 ```csharp
 public abstract class ValidationError
@@ -16,14 +16,14 @@ public abstract class ValidationError
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

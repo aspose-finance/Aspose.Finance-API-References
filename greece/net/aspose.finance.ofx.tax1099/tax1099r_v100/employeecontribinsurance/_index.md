@@ -1,14 +1,14 @@
 ---
-title: Tax1099R_V100.EmployeeContribInsurance
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099R_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τη συνεισφορά του εργαζομένου/καθορισμένου Roth τα ασφάλιστρα.
+title: "EmployeeContribInsurance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα ασφάλιστρα συνεισφοράς υπαλλήλου/ορισμένου Roth."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.tax1099/tax1099r_v100/employeecontribinsurance/
 ---
 ## Tax1099R_V100.EmployeeContribInsurance property
 
-Λαμβάνει ή ορίζει τη συνεισφορά του εργαζομένου/καθορισμένου Roth, τα ασφάλιστρα.
+Λαμβάνει ή ορίζει τη συνεισφορά υπαλλήλου/ορισμένη Roth, τα ασφάλιστρα.
 
 ```csharp
 public string EmployeeContribInsurance { get; set; }
@@ -16,8 +16,8 @@ public string EmployeeContribInsurance { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099R_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

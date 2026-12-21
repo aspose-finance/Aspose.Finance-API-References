@@ -1,14 +1,14 @@
 ---
-title: HolderInfoType.HolderInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: HolderInfoType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουHolderInfoType τάξη.
+title: "HolderInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης HolderInfoTypeaspose.finance.ofx/holderinfotype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/holderinfotype/holderinfotype/
 ---
 ## HolderInfoType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`HolderInfoType`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`HolderInfoType`](../../holderinfotype).
 
 ```csharp
 public HolderInfoType()
@@ -16,8 +16,8 @@ public HolderInfoType()
 
 ### Δείτε επίσης
 
-* class [HolderInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../holderinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

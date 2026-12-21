@@ -1,31 +1,31 @@
 ---
-title: Enum LoanTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanTypeEnum αρίθμηση. Αριθμός τύπου δανείου.
+title: "LoanTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου δανείου."
 type: docs
 weight: 4160
 url: /el/net/aspose.finance.ofx/loantypeenum/
 ---
 ## LoanTypeEnum enumeration
 
-Αριθμός τύπου δανείου.
+Enum τύπου δανείου.
 
 ```csharp
 public enum LoanTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| FIXED | `0` | Πληρωμές που γίνονται σε σταθερά χρονικά διαστήματα, γνωστές και ως "δόσεις" |
-| REVOLVE | `1` | Περιστρεφόμενος όρος |
-| OPEN | `2` | Δάνειο αορίστου χρόνου όπως πιστωτικό όριο, πιστωτικό όριο μετοχών κατοικίας κ.λπ. |
-| COMBO | `3` | Συνδυασμός παραπάνω |
+| FIXED | `0` | Πληρωμές που γίνονται σε σταθερά διαστήματα, επίσης γνωστές ως "installment" |
+| REVOLVE | `1` | Ανανεώσιμος όρος |
+| OPEN | `2` | Δάνειο ανοιχτού τύπου, όπως γραμμή πίστωσης, γραμμή πίστωσης με εξασφάλιση κατοικίας, κ.ά. |
+| COMBO | `3` | Συνδυασμός των παραπάνω |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

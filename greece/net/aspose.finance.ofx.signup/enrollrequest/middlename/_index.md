@@ -1,7 +1,7 @@
 ---
-title: EnrollRequest.MiddleName
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη.
+title: "Μεσαίο Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/middlename/
@@ -16,8 +16,8 @@ public string MiddleName { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class MarginInterest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.MarginInterest τάξη. Κατηγορία ενδιαφέροντος περιθωρίου επένδυσης.
+title: "MarginInterest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία επιτοκίου περιθωρίου επένδυσης."
 type: docs
 weight: 3210
 url: /el/net/aspose.finance.ofx.investment/margininterest/
 ---
 ## MarginInterest class
 
-Κατηγορία ενδιαφέροντος περιθωρίου επένδυσης.
+Κατηγορία επιτοκίου περιθωρίου επένδυσης.
 
 ```csharp
 public class MarginInterest : AbstractInvestmentTransaction
@@ -16,24 +16,24 @@ public class MarginInterest : AbstractInvestmentTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MarginInterest](margininterest/)() | Αρχικοποιεί μια νέα παρουσία του`MarginInterest` τάξη. |
+| [MarginInterest](margininterest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`MarginInterest`](../margininterest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/margininterest/currency/) { get; set; } | Λαμβάνει ή ορίζει το[`Currency`](./currency/) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency/) { get; set; } | Λαμβάνει ή ορίζει την αρχή[`Currency`](./currency/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund/) { get; set; } | Παίρνει ή ορίζει από πού προήλθαν ή πήγαν τα χρήματα για τη συναλλαγή. |
-| [Total](../../aspose.finance.ofx.investment/margininterest/total/) { get; set; } | Λαμβάνει ή ορίζει το σύνολο της συναλλαγής. |
+| [Currency](../../aspose.finance.ofx.investment/margininterest/currency) { get; set; } | Λαμβάνει ή ορίζει το [`Currency`](./currency). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
+| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency) { get; set; } | Λαμβάνει ή ορίζει την προέλευση του [`Currency`](./currency). |
+| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund) { get; set; } | Λαμβάνει ή ορίζει από πού προήλθε ή πού πήγε το χρήμα για τη συναλλαγή. |
+| [Total](../../aspose.finance.ofx.investment/margininterest/total) { get; set; } | Λαμβάνει ή ορίζει το σύνολο της συναλλαγής. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

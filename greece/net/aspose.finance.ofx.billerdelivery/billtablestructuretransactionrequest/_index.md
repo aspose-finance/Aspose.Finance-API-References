@@ -1,14 +1,14 @@
 ---
-title: Class BillTableStructureTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureTransactionRequest τάξη. Κατηγορία αιτήματος συναλλαγής δομής πίνακα λογαριασμών.
+title: "BillTableStructureTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής δομής πίνακα λογαριασμού."
 type: docs
 weight: 1550
 url: /el/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/
 ---
 ## BillTableStructureTransactionRequest class
 
-Κατηγορία αιτήματος συναλλαγής δομής πίνακα λογαριασμών.
+Κλάση αιτήματος συναλλαγής δομής πίνακα λογαριασμού.
 
 ```csharp
 public class BillTableStructureTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class BillTableStructureTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillTableStructureTransactionRequest](billtablestructuretransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`BillTableStructureTransactionRequest` τάξη. |
+| [BillTableStructureTransactionRequest](billtablestructuretransactionrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillTableStructureTransactionRequest`](../billtablestructuretransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillTableStructureRequest](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest/) { get; set; } | Λαμβάνει ή ορίζει το[`BillTableStructureRequest`](./billtablestructurerequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [BillTableStructureRequest](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest) { get; set; } | Λαμβάνει ή ορίζει το [`BillTableStructureRequest`](./billtablestructurerequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

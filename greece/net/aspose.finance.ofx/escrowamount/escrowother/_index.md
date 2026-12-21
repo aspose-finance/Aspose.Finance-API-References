@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowOther
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowAmount ιδιοκτησία. Λαμβάνει ή καθορίζει το ποσό του άλλου ποσού που έχει δεσμευτεί στο Escrow.
+title: "EscrowOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του άλλου ποσού που έχει αποθηκευτεί σε Escrow."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/escrowamount/escrowother/
 ---
 ## EscrowAmount.EscrowOther property
 
-Λαμβάνει ή καθορίζει το ποσό του άλλου ποσού που έχει δεσμευτεί στο Escrow.
+Λαμβάνει ή ορίζει το ποσό του άλλου ποσού που έχει αποθηκευτεί σε Escrow.
 
 ```csharp
 public string EscrowOther { get; set; }
@@ -16,8 +16,8 @@ public string EscrowOther { get; set; }
 
 ### Δείτε επίσης
 
-* class [EscrowAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../escrowamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

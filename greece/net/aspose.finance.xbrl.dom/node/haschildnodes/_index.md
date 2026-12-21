@@ -1,14 +1,14 @@
 ---
-title: Node.HasChildNodes
-second_title: Aspose.Finance for .NET API Reference
-description: Node ιδιοκτησία. Βρίσκει εάν αυτός ο κόμβος έχει παιδιά.
+title: "HasChildNodes"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει αν αυτός ο κόμβος έχει παιδιά."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl.dom/node/haschildnodes/
 ---
 ## Node.HasChildNodes property
 
-Βρίσκει εάν αυτός ο κόμβος έχει παιδιά.
+Λαμβάνει αν αυτός ο κόμβος έχει παιδιά.
 
 ```csharp
 public bool HasChildNodes { get; }
@@ -16,8 +16,8 @@ public bool HasChildNodes { get; }
 
 ### Δείτε επίσης
 
-* class [Node](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../node/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

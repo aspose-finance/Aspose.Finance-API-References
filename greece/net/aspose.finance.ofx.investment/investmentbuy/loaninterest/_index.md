@@ -1,14 +1,14 @@
 ---
-title: InvestmentBuy.LoanInterest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBuy ιδιοκτησία. Λαμβάνει ή ορίζει πόσο από την αποπληρωμή του δανείου ήταν τόκοι. Μόνο για λογαριασμούς 401k.
+title: "LoanInterest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του τόκου στην αποπληρωμή του δανείου. Μόνο για λογαριασμούς 401k."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.investment/investmentbuy/loaninterest/
 ---
 ## InvestmentBuy.LoanInterest property
 
-Λαμβάνει ή ορίζει πόσο από την αποπληρωμή του δανείου ήταν τόκοι. Μόνο για λογαριασμούς 401(k).
+Λαμβάνει ή ορίζει το ποσό του τόκου στην αποπληρωμή δανείου. Μόνο για λογαριασμούς 401(k).
 
 ```csharp
 public string LoanInterest { get; set; }
@@ -16,8 +16,8 @@ public string LoanInterest { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentBuy](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

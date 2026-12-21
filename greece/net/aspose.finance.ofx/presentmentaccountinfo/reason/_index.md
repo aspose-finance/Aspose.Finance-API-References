@@ -1,7 +1,7 @@
 ---
-title: PresentmentAccountInfo.Reason
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον λόγο απόρριψης.
+title: "Αιτία"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον λόγο απόρριψης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/presentmentaccountinfo/reason/
@@ -16,8 +16,8 @@ public string Reason { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

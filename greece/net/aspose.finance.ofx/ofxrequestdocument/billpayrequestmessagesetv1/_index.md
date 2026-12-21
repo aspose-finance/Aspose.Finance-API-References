@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.BillPayRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument ιδιοκτησία. Λαμβάνει ή ορίζει τοBillPayRequestMessageSetV1 .
+title: "BillPayRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το BillPayRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1/
 ---
 ## OfxRequestDocument.BillPayRequestMessageSetV1 property
 
-Λαμβάνει ή ορίζει το`BillPayRequestMessageSetV1` .
+Λαμβάνει ή ορίζει το `BillPayRequestMessageSetV1`.
 
 ```csharp
 public BillPayRequestMessageSetV1 BillPayRequestMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public BillPayRequestMessageSetV1 BillPayRequestMessageSetV1 { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

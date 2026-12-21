@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeAnswer.MFAChallengeAnswer
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeAnswer κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMFAChallengeAnswer τάξη.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signon/mfachallengeanswer/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MFAChallengeAnswer`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`MFAChallengeAnswer`](../../mfachallengeanswer).
 
 ```csharp
 public MFAChallengeAnswer()
@@ -16,8 +16,8 @@ public MFAChallengeAnswer()
 
 ### Δείτε επίσης
 
-* class [MFAChallengeAnswer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

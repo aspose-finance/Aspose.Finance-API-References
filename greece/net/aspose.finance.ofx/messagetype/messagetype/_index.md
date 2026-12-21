@@ -1,14 +1,14 @@
 ---
-title: MessageType.MessageType
-second_title: Aspose.Finance for .NET API Reference
-description: MessageType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMessageType τάξη.
+title: "MessageType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MessageTypeaspose.finance.ofx/messagetype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/messagetype/messagetype/
 ---
 ## MessageType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MessageType`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MessageType`](../../messagetype).
 
 ```csharp
 public MessageType()
@@ -16,8 +16,8 @@ public MessageType()
 
 ### Δείτε επίσης
 
-* class [MessageType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../messagetype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MessageType](../../messagetype)
+* namespace [Aspose.Finance.Ofx](../../messagetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

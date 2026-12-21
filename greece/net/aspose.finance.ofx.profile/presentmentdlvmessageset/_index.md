@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDlvMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.PresentmentDlvMessageSet τάξη. Σύνολο μηνυμάτων παράδοσης χρεογράφων.
+title: "PresentmentDlvMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων παράδοσης χρεωστών."
 type: docs
 weight: 4670
 url: /el/net/aspose.finance.ofx.profile/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet class
 
-Σύνολο μηνυμάτων παράδοσης χρεογράφων.
+Σύνολο μηνυμάτων παράδοσης χρεωστών.
 
 ```csharp
 public class PresentmentDlvMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class PresentmentDlvMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDlvMessageSet](presentmentdlvmessageset/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDlvMessageSet` τάξη. |
+| [PresentmentDlvMessageSet](presentmentdlvmessageset)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDlvMessageSet`](../presentmentdlvmessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDlvMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentDlvMessageSetV1`](../presentmentdlvmessagesetv1/) . |
+| [PresentmentDlvMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`PresentmentDlvMessageSetV1`](../presentmentdlvmessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Adjustment.AdjustmentDescription
-second_title: Aspose.Finance for .NET API Reference
-description: Adjustment ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή προσαρμογής.
+title: "AdjustmentDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή της διόρθωσης."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/adjustment/adjustmentdescription/
 ---
 ## Adjustment.AdjustmentDescription property
 
-Λαμβάνει ή ορίζει την περιγραφή προσαρμογής.
+Λαμβάνει ή ορίζει την περιγραφή της διόρθωσης.
 
 ```csharp
 public string AdjustmentDescription { get; set; }
@@ -16,8 +16,8 @@ public string AdjustmentDescription { get; set; }
 
 ### Δείτε επίσης
 
-* class [Adjustment](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../adjustment/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

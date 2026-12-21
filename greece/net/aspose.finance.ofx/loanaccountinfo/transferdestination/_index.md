@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.TransferDestination
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. εάν ο λογαριασμός είναι ενεργοποιημένος ως προορισμός για ενδοτραπεζική ή διατραπεζική μεταφορά ναι διαφορετικά όχι.
+title: "TransferDestination"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "εάν ο λογαριασμός είναι ενεργοποιημένος ως προορισμός για ενδοτραπεζική ή διατραπεζική μεταφορά ναι, διαφορετικά όχι."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.ofx/loanaccountinfo/transferdestination/
 ---
 ## LoanAccountInfo.TransferDestination property
 
-εάν ο λογαριασμός είναι ενεργοποιημένος ως προορισμός για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
+αν ο λογαριασμός είναι ενεργοποιημένος ως προορισμός για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
 
 ```csharp
 public bool TransferDestination { get; set; }
@@ -16,8 +16,8 @@ public bool TransferDestination { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class OfxException
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxException τάξη. Κατηγορία εξαίρεσης Ofx.
+title: "OfxException"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση εξαίρεσης Ofx."
 type: docs
 weight: 4200
 url: /el/net/aspose.finance.ofx/ofxexception/
 ---
 ## OfxException class
 
-Κατηγορία εξαίρεσης Ofx.
+Κλάση εξαίρεσης Ofx.
 
 ```csharp
 public class OfxException : ApplicationException
@@ -16,13 +16,13 @@ public class OfxException : ApplicationException
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/ofxexception/code/) { get; } | Αντιπροσωπεύει προσαρμοσμένο κωδικό εξαίρεσης. |
+| [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | Αντιπροσωπεύει τον κωδικό προσαρμοσμένης εξαίρεσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

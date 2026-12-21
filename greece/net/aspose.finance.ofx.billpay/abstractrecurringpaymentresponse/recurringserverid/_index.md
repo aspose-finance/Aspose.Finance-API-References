@@ -1,14 +1,14 @@
 ---
-title: AbstractRecurringPaymentResponse.RecurringServerId
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractRecurringPaymentResponse ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από διακομιστή για αυτήν τη συναλλαγή.
+title: "RecurringServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής για αυτή τη συναλλαγή."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/
 ---
 ## AbstractRecurringPaymentResponse.RecurringServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από διακομιστή για αυτήν τη συναλλαγή.
+Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής για αυτή τη συναλλαγή.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -16,8 +16,8 @@ public string RecurringServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractRecurringPaymentResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

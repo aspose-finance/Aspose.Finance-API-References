@@ -1,14 +1,14 @@
 ---
-title: CharType.CharType
-second_title: Aspose.Finance for .NET API Reference
-description: CharType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCharType τάξη.
+title: "CharType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης CharTypeaspose.finance.ofx/chartype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/chartype/chartype/
 ---
 ## CharType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CharType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`CharType`](../../chartype).
 
 ```csharp
 public CharType()
@@ -16,8 +16,8 @@ public CharType()
 
 ### Δείτε επίσης
 
-* class [CharType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../chartype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CharType](../../chartype)
+* namespace [Aspose.Finance.Ofx](../../chartype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

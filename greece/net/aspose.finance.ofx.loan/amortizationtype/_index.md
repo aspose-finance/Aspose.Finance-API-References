@@ -1,22 +1,22 @@
 ---
-title: Enum AmortizationType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.AmortizationType αρίθμηση. Αριθμός τύπου απόσβεσης.
+title: "AmortizationType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου αποσβέσεων."
 type: docs
 weight: 3820
 url: /el/net/aspose.finance.ofx.loan/amortizationtype/
 ---
 ## AmortizationType enumeration
 
-Αριθμός τύπου απόσβεσης.
+Enum τύπου αποσβέσεων.
 
 ```csharp
 public enum AmortizationType
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | ORIGINAL | `0` | Αρχική απόσβεση |
 | ADJUSTED | `1` | Προσαρμοσμένη απόσβεση |
@@ -24,7 +24,7 @@ public enum AmortizationType
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

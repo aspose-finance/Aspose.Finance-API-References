@@ -1,14 +1,14 @@
 ---
-title: Class LoanStatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndRequest τάξη. Κατηγορία αιτήματος δήλωσης κλεισίματος δανείου.
+title: "LoanStatementEndRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος κλεισίματος δήλωσης δανείου."
 type: docs
 weight: 3920
 url: /el/net/aspose.finance.ofx.loan/loanstatementendrequest/
 ---
 ## LoanStatementEndRequest class
 
-Κατηγορία αιτήματος δήλωσης κλεισίματος δανείου.
+Κλάση αιτήματος κλεισίματος δήλωσης δανείου.
 
 ```csharp
 public class LoanStatementEndRequest
@@ -16,21 +16,21 @@ public class LoanStatementEndRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanStatementEndRequest](loanstatementendrequest/)() | Αρχικοποιεί μια νέα παρουσία του`LoanStatementEndRequest` τάξη. |
+| [LoanStatementEndRequest](loanstatementendrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LoanStatementEndRequest`](../loanstatementendrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος της δήλωσης. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης για τις πληροφορίες κλεισίματος της δήλωσης. |
+| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος δήλωσης. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης των πληροφοριών κλεισίματος δήλωσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

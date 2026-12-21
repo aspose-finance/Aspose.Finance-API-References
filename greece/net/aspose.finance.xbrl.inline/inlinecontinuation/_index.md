@@ -1,14 +1,14 @@
 ---
-title: Class InlineContinuation
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Inline.InlineContinuation τάξη. Αυτή η κλάση προορίζεται για συνέχεια σε ενσωματωμένο έγγραφο XBRL.
+title: "InlineContinuation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση προορίζεται για συνέχιση σε inline XBRL document."
 type: docs
 weight: 7700
 url: /el/net/aspose.finance.xbrl.inline/inlinecontinuation/
 ---
 ## InlineContinuation class
 
-Αυτή η κλάση προορίζεται για συνέχεια σε ενσωματωμένο έγγραφο XBRL.
+Αυτή η κλάση προορίζεται για συνέχιση σε inline XBRL document.
 
 ```csharp
 public class InlineContinuation
@@ -16,15 +16,15 @@ public class InlineContinuation
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinecontinuation/continuedat/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς συνέχειας του`InlineContinuation` . |
-| [Id](../../aspose.finance.xbrl.inline/inlinecontinuation/id/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό του`InlineContinuation` . |
-| [Value](../../aspose.finance.xbrl.inline/inlinecontinuation/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή του`InlineContinuation` . |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinecontinuation/continuedat) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς συνέχειας του [`InlineContinuation`](../inlinecontinuation). |
+| [Id](../../aspose.finance.xbrl.inline/inlinecontinuation/id) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό του [`InlineContinuation`](../inlinecontinuation). |
+| [Value](../../aspose.finance.xbrl.inline/inlinecontinuation/value) { get; set; } | Λαμβάνει ή ορίζει την τιμή του [`InlineContinuation`](../inlinecontinuation). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

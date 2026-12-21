@@ -1,14 +1,14 @@
 ---
-title: ReferenceLink.Role
-second_title: Aspose.Finance for .NET API Reference
-description: ReferenceLink ιδιοκτησία. Παίρνει ή ορίζει το ρόλο.
+title: "Ρόλος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ρόλο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/referencelink/role/
 ---
 ## ReferenceLink.Role property
 
-Παίρνει ή ορίζει το ρόλο.
+Λαμβάνει ή ορίζει το ρόλο.
 
 ```csharp
 public string Role { get; set; }
@@ -16,8 +16,8 @@ public string Role { get; set; }
 
 ### Δείτε επίσης
 
-* class [ReferenceLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../referencelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ReferenceLink](../../referencelink)
+* namespace [Aspose.Finance.Xbrl](../../referencelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

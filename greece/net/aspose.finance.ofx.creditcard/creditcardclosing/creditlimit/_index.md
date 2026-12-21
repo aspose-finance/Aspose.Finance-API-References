@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.CreditLimit
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το τρέχον πιστωτικό όριο.
+title: "CreditLimit"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τρέχον όριο πίστωσης."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/creditlimit/
 ---
 ## CreditCardClosing.CreditLimit property
 
-Λαμβάνει ή ορίζει το τρέχον πιστωτικό όριο.
+Λαμβάνει ή ορίζει το τρέχον όριο πίστωσης.
 
 ```csharp
 public string CreditLimit { get; set; }
@@ -16,8 +16,8 @@ public string CreditLimit { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

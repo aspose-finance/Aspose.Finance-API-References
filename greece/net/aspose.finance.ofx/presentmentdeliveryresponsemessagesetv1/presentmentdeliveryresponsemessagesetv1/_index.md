@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentDeliveryResponseMessageSetV1 τάξη.
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα του PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1 κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdeliveryresponsemessagesetv1/
 ---
 ## PresentmentDeliveryResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentDeliveryResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα του [`PresentmentDeliveryResponseMessageSetV1`](../../presentmentdeliveryresponsemessagesetv1) κλάση.
 
 ```csharp
 public PresentmentDeliveryResponseMessageSetV1()
@@ -16,8 +16,8 @@ public PresentmentDeliveryResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Tax1099INT_V100.TaxExemptBondPremium
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099INT_V100 ιδιοκτησία. Λαμβάνει ή ορίζει το ασφάλιστρο για ομόλογα που απαλλάσσονται από φόρους.
+title: "TaxExemptBondPremium"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το προαύξημα ομολόγου σε αφορολόγητα ομόλογα."
 type: docs
 weight: 240
 url: /el/net/aspose.finance.ofx.tax1099/tax1099int_v100/taxexemptbondpremium/
 ---
 ## Tax1099INT_V100.TaxExemptBondPremium property
 
-Λαμβάνει ή ορίζει το ασφάλιστρο για ομόλογα που απαλλάσσονται από φόρους.
+Λαμβάνει ή ορίζει το προαύξημα ομολόγου σε αφορολόγητα ομόλογα.
 
 ```csharp
 public string TaxExemptBondPremium { get; set; }
@@ -16,8 +16,8 @@ public string TaxExemptBondPremium { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099INT_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099INT_V100](../../tax1099int_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

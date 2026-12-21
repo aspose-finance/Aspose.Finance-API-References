@@ -1,14 +1,14 @@
 ---
-title: Class LoanStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndResponse τάξη. Κλάση απάντησης δήλωσης κλεισίματος δανείου.
+title: "LoanStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης δήλωσης κλεισίματος δανείου."
 type: docs
 weight: 3930
 url: /el/net/aspose.finance.ofx.loan/loanstatementendresponse/
 ---
 ## LoanStatementEndResponse class
 
-Κλάση απάντησης δήλωσης κλεισίματος δανείου.
+Κλάση απόκρισης δήλωσης κλεισίματος δανείου.
 
 ```csharp
 public class LoanStatementEndResponse
@@ -16,21 +16,21 @@ public class LoanStatementEndResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanStatementEndResponse](loanstatementendresponse/)() | Αρχικοποιεί μια νέα παρουσία του`LoanStatementEndResponse` τάξη. |
+| [LoanStatementEndResponse](loanstatementendresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LoanStatementEndResponse`](../loanstatementendresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency/) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για πληροφορίες κλεισίματος. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`LoanClosing`](../loanclosing/) . |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα που χρησιμοποιείται για τις πληροφορίες κλεισίματος. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`LoanClosing`](../loanclosing). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

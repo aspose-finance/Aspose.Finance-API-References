@@ -1,14 +1,14 @@
 ---
-title: SchemaRefCollection.Count
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRefCollection ιδιοκτησία. Ο αριθμός αναφοράς σχήματος σε αυτήν τη συλλογή.
+title: "Count"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο αριθμός των αναφορών σχήματος σε αυτή τη συλλογή."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/schemarefcollection/count/
 ---
 ## SchemaRefCollection.Count property
 
-Ο αριθμός αναφοράς σχήματος σε αυτήν τη συλλογή.
+Ο αριθμός των αναφορών σχήματος σε αυτή τη συλλογή.
 
 ```csharp
 public int Count { get; }
@@ -16,8 +16,8 @@ public int Count { get; }
 
 ### Δείτε επίσης
 
-* class [SchemaRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

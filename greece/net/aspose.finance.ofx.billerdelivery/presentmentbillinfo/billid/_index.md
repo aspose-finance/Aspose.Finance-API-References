@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό για αυτόν τον λογαριασμό στον εκδότη του λογαριασμού.
+title: "BillId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό για αυτό το τιμολόγιο εντός του εκδότη τιμολογίων."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billid/
 ---
 ## PresentmentBillInfo.BillId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό για αυτόν τον λογαριασμό στον εκδότη του λογαριασμού.
+Λαμβάνει ή ορίζει το αναγνωριστικό για αυτό το τιμολόγιο εντός του εκδότη τιμολογίων.
 
 ```csharp
 public string BillId { get; set; }
@@ -16,8 +16,8 @@ public string BillId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

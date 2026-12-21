@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoRequest.Address2
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2.
+title: "Διεύθυνση2"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.signup/changeuserinforequest/address2/
@@ -16,8 +16,8 @@ public string Address2 { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

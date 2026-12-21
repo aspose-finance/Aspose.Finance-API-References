@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureResponse.BillTableStructureResponse
-second_title: Aspose.Finance for .NET API Reference
-description: BillTableStructureResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillTableStructureResponse τάξη.
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructureresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billtablestructureresponse/
 ---
 ## BillTableStructureResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillTableStructureResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillTableStructureResponse`](../../billtablestructureresponse).
 
 ```csharp
 public BillTableStructureResponse()
@@ -16,8 +16,8 @@ public BillTableStructureResponse()
 
 ### Δείτε επίσης
 
-* class [BillTableStructureResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

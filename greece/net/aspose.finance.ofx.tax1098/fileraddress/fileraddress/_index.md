@@ -1,14 +1,14 @@
 ---
-title: FilerAddress.FilerAddress
-second_title: Aspose.Finance for .NET API Reference
-description: FilerAddress κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFilerAddress τάξη.
+title: "FilerAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης FilerAddressaspose.finance.ofx.tax1098/fileraddress."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1098/fileraddress/fileraddress/
 ---
 ## FilerAddress constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`FilerAddress`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`FilerAddress`](../../fileraddress).
 
 ```csharp
 public FilerAddress()
@@ -16,8 +16,8 @@ public FilerAddress()
 
 ### Δείτε επίσης
 
-* class [FilerAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../fileraddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FilerAddress](../../fileraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

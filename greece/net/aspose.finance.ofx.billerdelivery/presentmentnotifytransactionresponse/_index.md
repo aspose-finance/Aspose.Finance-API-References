@@ -1,7 +1,7 @@
 ---
-title: Class PresentmentNotifyTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyTransactionResponse τάξη. Κλάση απόκρισης συναλλαγής ειδοποίησης παράδοσης.
+title: "PresentmentNotifyTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης συναλλαγής ειδοποίησης παράδοσης."
 type: docs
 weight: 1820
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/
@@ -16,24 +16,24 @@ public class PresentmentNotifyTransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentNotifyTransactionResponse](presentmentnotifytransactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentNotifyTransactionResponse` τάξη. |
+| [PresentmentNotifyTransactionResponse](presentmentnotifytransactionresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentNotifyTransactionResponse`](../presentmentnotifytransactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [PresentmentNotifyResponse](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse/) { get; set; } | Λαμβάνει ή ορίζει το[`PresentmentNotifyResponse`](./presentmentnotifyresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PresentmentNotifyResponse](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse) { get; set; } | Ανακτά ή ορίζει το [`PresentmentNotifyResponse`](./presentmentnotifyresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

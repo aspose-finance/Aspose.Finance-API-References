@@ -1,14 +1,14 @@
 ---
-title: LoanClosing.CloseDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanClosing ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία δήλωσης κλεισίματος.
+title: "CloseDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία κλεισίματος δήλωσης."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.loan/loanclosing/closedate/
 ---
 ## LoanClosing.CloseDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία δήλωσης κλεισίματος.
+Λαμβάνει ή ορίζει την ημερομηνία κλεισίματος δήλωσης.
 
 ```csharp
 public string CloseDate { get; set; }
@@ -16,8 +16,8 @@ public string CloseDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

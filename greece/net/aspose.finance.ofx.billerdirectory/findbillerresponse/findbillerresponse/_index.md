@@ -1,14 +1,14 @@
 ---
-title: FindBillerResponse.FindBillerResponse
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFindBillerResponse τάξη.
+title: "FindBillerResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης FindBillerResponseaspose.finance.ofx.billerdirectory/findbillerresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdirectory/findbillerresponse/findbillerresponse/
 ---
 ## FindBillerResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`FindBillerResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`FindBillerResponse`](../../findbillerresponse).
 
 ```csharp
 public FindBillerResponse()
@@ -16,8 +16,8 @@ public FindBillerResponse()
 
 ### Δείτε επίσης
 
-* class [FindBillerResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FindBillerResponse](../../findbillerresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

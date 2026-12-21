@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentCounts
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentCounts τάξη. Κατηγορία Bill Counts.
+title: "PresentmentCounts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση καταμέτρησης λογαριασμών."
 type: docs
 weight: 1600
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentcounts/
 ---
 ## PresentmentCounts class
 
-Κατηγορία Bill Counts.
+Κλάση καταμέτρησης λογαριασμών.
 
 ```csharp
 public class PresentmentCounts
@@ -16,20 +16,20 @@ public class PresentmentCounts
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentCounts](presentmentcounts/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentCounts` τάξη. |
+| [PresentmentCounts](presentmentcounts)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentCounts`](../presentmentcounts). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillPaymentStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billpaymentstatuscounts/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillPaymentStatusCounts`](../billpaymentstatuscounts/) . |
-| [BillStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillStatusCounts`](../billstatuscounts/) . |
+| [BillPaymentStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billpaymentstatuscounts) { get; set; } | Ανακτά ή ορίζει τη συλλογή των [`BillPaymentStatusCounts`](../billpaymentstatuscounts). |
+| [BillStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts) { get; set; } | Ανακτά ή ορίζει τη συλλογή των [`BillStatusCounts`](../billstatuscounts). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

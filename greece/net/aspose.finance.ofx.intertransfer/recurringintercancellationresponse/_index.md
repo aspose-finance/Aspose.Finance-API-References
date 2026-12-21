@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterCancellationResponse τάξη. Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς.
+title: "RecurringInterCancellationResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς."
 type: docs
 weight: 2510
 url: /el/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/
 ---
 ## RecurringInterCancellationResponse class
 
-Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς.
+Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς.
 
 ```csharp
 public class RecurringInterCancellationResponse : AbstractRecurringInterResponse
@@ -16,21 +16,21 @@ public class RecurringInterCancellationResponse : AbstractRecurringInterResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringInterCancellationResponse](recurringintercancellationresponse/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringInterCancellationResponse` τάξη. |
+| [RecurringInterCancellationResponse](recurringintercancellationresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringInterCancellationResponse`](../recurringintercancellationresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending/) { get; set; } | Λαμβάνει ή ορίζει τη σημαία ακύρωσης σε εκκρεμότητα. Ναι, εάν ο πελάτης ζήτησε από τον διακομιστή να ακυρώσει όλες τις εκκρεμείς και μη αναπαραγωγικές μεταφορές. Όχι, εάν ο πελάτης ζήτησε από τον διακομιστή να ακυρώσει μόνο μη αναπαραγόμενες μεταφορές. |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από διακομιστή για αυτό το μοντέλο. |
+| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending) { get; set; } | Λαμβάνει ή ορίζει τη σημαία cancel pending. Ναι εάν ο πελάτης ζήτησε ο διακομιστής να ακυρώσει όλες τις εκκρεμείς και μη δημιουργημένες μεταφορές. Όχι εάν ο πελάτης ζήτησε ο διακομιστής να ακυρώσει μόνο τις μη δημιουργημένες μεταφορές. |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | Λαμβάνει ή ορίζει το ID που έχει εκχωρηθεί από τον διακομιστή για αυτό το μοντέλο. |
 
 ### Δείτε επίσης
 
-* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

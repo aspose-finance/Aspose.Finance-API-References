@@ -1,14 +1,14 @@
 ---
-title: Class LoanStatementTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementTransactionResponse τάξη. Κατηγορία απόκρισης συναλλαγής λήψης δανείου.
+title: "LoanStatementTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης συναλλαγής λήψης δανείου."
 type: docs
 weight: 4000
 url: /el/net/aspose.finance.ofx.loan/loanstatementtransactionresponse/
 ---
 ## LoanStatementTransactionResponse class
 
-Κατηγορία απόκρισης συναλλαγής λήψης δανείου.
+Κλάση απόκρισης συναλλαγής λήψης δανείου.
 
 ```csharp
 public class LoanStatementTransactionResponse : AbstractTransactionResponse
@@ -16,24 +16,24 @@ public class LoanStatementTransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanStatementTransactionResponse](loanstatementtransactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`LoanStatementTransactionResponse` τάξη. |
+| [LoanStatementTransactionResponse](loanstatementtransactionresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`LoanStatementTransactionResponse`](../loanstatementtransactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [LoanStatementResponse](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse/) { get; set; } | Λαμβάνει ή ορίζει το[`LoanStatementResponse`](./loanstatementresponse/) . |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [LoanStatementResponse](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse) { get; set; } | Λαμβάνει ή ορίζει το [`LoanStatementResponse`](./loanstatementresponse). |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

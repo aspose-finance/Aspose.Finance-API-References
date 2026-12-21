@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowAmount
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowAmount κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEscrowAmount τάξη.
+title: "EscrowAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης EscrowAmountaspose.finance.ofx/escrowamount."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/escrowamount/escrowamount/
 ---
 ## EscrowAmount constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`EscrowAmount`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`EscrowAmount`](../../escrowamount).
 
 ```csharp
 public EscrowAmount()
@@ -16,8 +16,8 @@ public EscrowAmount()
 
 ### Δείτε επίσης
 
-* class [EscrowAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../escrowamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

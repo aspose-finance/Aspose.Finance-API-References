@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.PrincipalBalance
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο υπολοίπου κεφαλαίου του δανείου.
+title: "PrincipalBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο υπολοίπου κύριου δανείου."
 type: docs
 weight: 150
 url: /el/net/aspose.finance.ofx/loanaccountinfo/principalbalance/
 ---
 ## LoanAccountInfo.PrincipalBalance property
 
-Λαμβάνει ή ορίζει τον τύπο υπολοίπου κεφαλαίου του δανείου.
+Λαμβάνει ή ορίζει τον τύπο υπολοίπου κύριου δανείου.
 
 ```csharp
 public PrincipalBalanceType PrincipalBalance { get; set; }
@@ -16,9 +16,9 @@ public PrincipalBalanceType PrincipalBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [PrincipalBalanceType](../../principalbalancetype/)
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

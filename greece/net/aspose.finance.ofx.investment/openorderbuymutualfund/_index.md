@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderBuyMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyMutualFund τάξη. Ανοικτή παραγγελία κατηγορίας αγοράς αμοιβαίων κεφαλαίων.
+title: "OpenOrderBuyMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή αγοράς αμοιβαίου κεφαλαίου κατηγορίας."
 type: docs
 weight: 3240
 url: /el/net/aspose.finance.ofx.investment/openorderbuymutualfund/
 ---
 ## OpenOrderBuyMutualFund class
 
-Ανοικτή παραγγελία κατηγορίας αγοράς αμοιβαίων κεφαλαίων.
+Ανοιχτή εντολή αγοράς αμοιβαίου κεφαλαίου κατηγορίας.
 
 ```csharp
 public class OpenOrderBuyMutualFund : AbstractOpenOrder
@@ -16,22 +16,22 @@ public class OpenOrderBuyMutualFund : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderBuyMutualFund](openorderbuymutualfund/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderBuyMutualFund` τάξη. |
+| [OpenOrderBuyMutualFund](openorderbuymutualfund)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OpenOrderBuyMutualFund`](../openorderbuymutualfund). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuymutualfund/buytype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
-| [UnitType](../../aspose.finance.ofx.investment/openorderbuymutualfund/unittype/) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuymutualfund/buytype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
+| [UnitType](../../aspose.finance.ofx.investment/openorderbuymutualfund/unittype) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

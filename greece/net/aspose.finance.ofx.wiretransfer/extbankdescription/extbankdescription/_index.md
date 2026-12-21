@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.ExtBankDescription
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουExtBankDescription τάξη.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ExtBankDescription`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`ExtBankDescription`](../../extbankdescription) κλάση.
 
 ```csharp
 public ExtBankDescription()
@@ -16,8 +16,8 @@ public ExtBankDescription()
 
 ### Δείτε επίσης
 
-* class [ExtBankDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

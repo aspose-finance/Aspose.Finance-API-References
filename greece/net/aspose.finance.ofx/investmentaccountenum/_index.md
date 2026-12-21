@@ -1,22 +1,22 @@
 ---
-title: Enum InvestmentAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InvestmentAccountEnum αρίθμηση. Αριθμός τύπου επενδυτικού λογαριασμού.
+title: "InvestmentAccountEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμός τύπου επενδυτικού λογαριασμού."
 type: docs
 weight: 3650
 url: /el/net/aspose.finance.ofx/investmentaccountenum/
 ---
 ## InvestmentAccountEnum enumeration
 
-Αριθμός τύπου επενδυτικού λογαριασμού.
+Απαριθμός τύπου επενδυτικού λογαριασμού.
 
 ```csharp
 public enum InvestmentAccountEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | Ατομικός λογαριασμός. |
 | JOINT | `1` | Κοινός λογαριασμός. |
@@ -25,7 +25,7 @@ public enum InvestmentAccountEnum
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

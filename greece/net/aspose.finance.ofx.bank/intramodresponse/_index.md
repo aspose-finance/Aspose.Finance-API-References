@@ -1,14 +1,14 @@
 ---
-title: Class IntraModResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraModResponse τάξη. Κατηγορία απάντησης τροποποίησης ενδοτραπεζικής μεταφοράς.
+title: "IntraModResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης τροποποίησης ενδοτραπεζικής μεταφοράς."
 type: docs
 weight: 460
 url: /el/net/aspose.finance.ofx.bank/intramodresponse/
 ---
 ## IntraModResponse class
 
-Κατηγορία απάντησης τροποποίησης ενδοτραπεζικής μεταφοράς.
+Κλάση απόκρισης τροποποίησης ενδοτραπεζικής μεταφοράς.
 
 ```csharp
 public class IntraModResponse : AbstractIntraResponse
@@ -16,22 +16,22 @@ public class IntraModResponse : AbstractIntraResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IntraModResponse](intramodresponse/)() | Αρχικοποιεί μια νέα παρουσία του`IntraModResponse` τάξη. |
+| [IntraModResponse](intramodresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`IntraModResponse`](../intramodresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στη μεταφορά που τροποποιείται. |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus/) { get; set; } | Λαμβάνει ή ορίζει το[`TransferProcessingStatus`](./transferprocessingstatus/) . |
+| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στη μεταφορά που τροποποιείται. |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo) { get; set; } | Λαμβάνει ή ορίζει το [`TransferInfo`](./transferinfo). |
+| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus) { get; set; } | Λαμβάνει ή ορίζει το [`TransferProcessingStatus`](./transferprocessingstatus). |
 
 ### Δείτε επίσης
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

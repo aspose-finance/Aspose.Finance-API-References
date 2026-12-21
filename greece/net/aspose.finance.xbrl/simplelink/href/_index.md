@@ -1,14 +1,14 @@
 ---
-title: SimpleLink.Href
-second_title: Aspose.Finance for .NET API Reference
-description: SimpleLink ιδιοκτησία. Λαμβάνει ή ορίζει τον απλό σύνδεσμο href URI.
+title: "Href"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το href URI του απλού συνδέσμου."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/simplelink/href/
 ---
 ## SimpleLink.Href property
 
-Λαμβάνει ή ορίζει τον απλό σύνδεσμο href URI.
+Αποκτά ή ορίζει το href URI του απλού συνδέσμου.
 
 ```csharp
 public string Href { get; set; }
@@ -16,8 +16,8 @@ public string Href { get; set; }
 
 ### Δείτε επίσης
 
-* class [SimpleLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../simplelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

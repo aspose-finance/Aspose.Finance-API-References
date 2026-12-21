@@ -1,14 +1,14 @@
 ---
-title: ImageProfile.ClosingImageAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: ImageProfile ιδιοκτησία. Λαμβάνει ή ορίζει εάν ο διακομιστής υποστηρίζει εικόνες δήλωσης κλεισίματος.
+title: "ClosingImageAvailable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν ο διακομιστής υποστηρίζει εικόνες κλεισίματος λογαριασμού."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
 ---
 ## ImageProfile.ClosingImageAvailable property
 
-Λαμβάνει ή ορίζει εάν ο διακομιστής υποστηρίζει εικόνες δήλωσης κλεισίματος.
+Λαμβάνει ή ορίζει εάν ο διακομιστής υποστηρίζει εικόνες κλεισίματος λογαριασμού.
 
 ```csharp
 public bool ClosingImageAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool ClosingImageAvailable { get; set; }
 
 ### Δείτε επίσης
 
-* class [ImageProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

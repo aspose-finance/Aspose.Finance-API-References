@@ -1,14 +1,14 @@
 ---
-title: Class ContextPeriod
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ContextPeriod τάξη. Το περοειδές τουContext .
+title: "ContextPeriod"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η περίοδος του Context./context."
 type: docs
 weight: 6590
 url: /el/net/aspose.finance.xbrl/contextperiod/
 ---
 ## ContextPeriod class
 
-Το περοειδές του[`Context`](../context/) .
+Η περίοδος του [`Context`](../context).
 
 ```csharp
 public class ContextPeriod
@@ -16,24 +16,24 @@ public class ContextPeriod
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ContextPeriod](contextperiod/#constructor)(ContextPeriodType) | Αρχικοποιεί μια νέα παρουσία του`ContextPeriod` τάξη. |
-| [ContextPeriod](contextperiod/#constructor_1)(DateTime) | Αρχικοποιεί μια νέα παρουσία του`ContextPeriod` τάξη με τύπο Instant. |
-| [ContextPeriod](contextperiod/#constructor_2)(DateTime, DateTime) | Αρχικοποιεί μια νέα παρουσία του`ContextPeriod` τάξη με τύπο διάρκειας. |
+| [ContextPeriod](contextperiod#constructor)(ContextPeriodType) | Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`ContextPeriod`](../contextperiod). |
+| [ContextPeriod](contextperiod#constructor_1)(DateTime) | Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`ContextPeriod`](../contextperiod) με τύπο Instant. |
+| [ContextPeriod](contextperiod#constructor_2)(DateTime, DateTime) | Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`ContextPeriod`](../contextperiod) με τύπο Duration. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InstantDate](../../aspose.finance.xbrl/contextperiod/instantdate/) { get; set; } | Λαμβάνει ή ορίζει τη στιγμιαία ημερομηνία περιόδου. |
-| [PeriodEndDate](../../aspose.finance.xbrl/contextperiod/periodenddate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης περιόδου. |
-| [PeriodStartDate](../../aspose.finance.xbrl/contextperiod/periodstartdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης περιόδου. |
-| [PeriodType](../../aspose.finance.xbrl/contextperiod/periodtype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο περιόδου περιβάλλοντος. |
+| [InstantDate](../../aspose.finance.xbrl/contextperiod/instantdate) { get; set; } | Επιστρέφει ή ορίζει την ημερομηνία στιγμιαίας περιόδου. |
+| [PeriodEndDate](../../aspose.finance.xbrl/contextperiod/periodenddate) { get; set; } | Επιστρέφει ή ορίζει την ημερομηνία λήξης περιόδου. |
+| [PeriodStartDate](../../aspose.finance.xbrl/contextperiod/periodstartdate) { get; set; } | Επιστρέφει ή ορίζει την ημερομηνία έναρξης περιόδου. |
+| [PeriodType](../../aspose.finance.xbrl/contextperiod/periodtype) { get; set; } | Επιστρέφει ή ορίζει τον τύπο περιόδου του context. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

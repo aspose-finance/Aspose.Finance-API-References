@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSellOption
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellOption τάξη. Κατηγορία επιλογής πώλησης ανοικτής παραγγελίας.
+title: "OpenOrderSellOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή πώλησης επιλογής κατηγορίας."
 type: docs
 weight: 3300
 url: /el/net/aspose.finance.ofx.investment/openorderselloption/
 ---
 ## OpenOrderSellOption class
 
-Κατηγορία επιλογής πώλησης ανοικτής παραγγελίας.
+Ανοιχτή εντολή πώλησης επιλογής κατηγορίας.
 
 ```csharp
 public class OpenOrderSellOption : AbstractOpenOrder
@@ -16,21 +16,21 @@ public class OpenOrderSellOption : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderSellOption](openorderselloption/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderSellOption` τάξη. |
+| [OpenOrderSellOption](openorderselloption)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OpenOrderSellOption`](../openorderselloption). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
-| [OptionSellType](../../aspose.finance.ofx.investment/openorderselloption/optionselltype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο της πώλησης. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
+| [OptionSellType](../../aspose.finance.ofx.investment/openorderselloption/optionselltype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο της πώλησης. |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

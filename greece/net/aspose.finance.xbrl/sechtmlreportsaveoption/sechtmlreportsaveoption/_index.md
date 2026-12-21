@@ -1,14 +1,14 @@
 ---
-title: SecHtmlReportSaveOption.SecHtmlReportSaveOption
-second_title: Aspose.Finance for .NET API Reference
-description: SecHtmlReportSaveOption κατασκευαστής. Δημιουργεί επιλογές για δευτερογενή αναφορά html.
+title: "SecHtmlReportSaveOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί επιλογές για την αναφορά sec html."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/sechtmlreportsaveoption/sechtmlreportsaveoption/
 ---
 ## SecHtmlReportSaveOption constructor
 
-Δημιουργεί επιλογές για δευτερογενή αναφορά html.
+Δημιουργεί επιλογές για την αναφορά sec html.
 
 ```csharp
 public SecHtmlReportSaveOption()
@@ -16,8 +16,8 @@ public SecHtmlReportSaveOption()
 
 ### Δείτε επίσης
 
-* class [SecHtmlReportSaveOption](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SecHtmlReportSaveOption](../../sechtmlreportsaveoption)
+* namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

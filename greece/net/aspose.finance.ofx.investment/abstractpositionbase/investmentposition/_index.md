@@ -1,14 +1,14 @@
 ---
-title: AbstractPositionBase.InvestmentPosition
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractPositionBase ιδιοκτησία. Λαμβάνει ή ορίζει τοInvestmentPosition .
+title: "InvestmentPosition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/abstractpositionbase/investmentposition/
 ---
 ## AbstractPositionBase.InvestmentPosition property
 
-Λαμβάνει ή ορίζει το`InvestmentPosition` .
+Αποκτά ή ορίζει το `InvestmentPosition`.
 
 ```csharp
 public InvestmentPosition InvestmentPosition { get; set; }
@@ -16,9 +16,9 @@ public InvestmentPosition InvestmentPosition { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentPosition](../../investmentposition/)
-* class [AbstractPositionBase](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../abstractpositionbase/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* class [AbstractPositionBase](../../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractpositionbase)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

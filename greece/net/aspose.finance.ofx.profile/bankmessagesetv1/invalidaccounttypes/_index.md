@@ -1,14 +1,14 @@
 ---
-title: BankMessageSetV1.InvalidAccountTypes
-second_title: Aspose.Finance for .NET API Reference
-description: BankMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή του τύπου λογαριασμού που δεν υποστηρίζεται.
+title: "InvalidAccountTypes"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή των τύπων λογαριασμού που δεν υποστηρίζονται."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/
 ---
 ## BankMessageSetV1.InvalidAccountTypes property
 
-Λαμβάνει ή ορίζει τη συλλογή του τύπου λογαριασμού που δεν υποστηρίζεται.
+Λαμβάνει ή ορίζει τη συλλογή των τύπων λογαριασμού που δεν υποστηρίζονται.
 
 ```csharp
 public List<AccountEnum> InvalidAccountTypes { get; set; }
@@ -16,9 +16,9 @@ public List<AccountEnum> InvalidAccountTypes { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AccountEnum](../../../aspose.finance.ofx/accountenum/)
-* class [BankMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AccountEnum](../../../aspose.finance.ofx/accountenum)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

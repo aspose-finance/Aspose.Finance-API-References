@@ -1,14 +1,14 @@
 ---
-title: TaxW2_V200.MedicareTaxWithheld
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2_V200 ιδιοκτησία. Λαμβάνει ή ορίζει τον παρακρατούμενο φόρο ιατρικής βοήθειας.
+title: "MedicareTaxWithheld"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον παρακρατημένο φόρο Medicare."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.taxw2/taxw2_v200/medicaretaxwithheld/
 ---
 ## TaxW2_V200.MedicareTaxWithheld property
 
-Λαμβάνει ή ορίζει τον παρακρατούμενο φόρο ιατρικής βοήθειας.
+Λαμβάνει ή ορίζει τον παρακρατημένο φόρο Medicare.
 
 ```csharp
 public string MedicareTaxWithheld { get; set; }
@@ -16,8 +16,8 @@ public string MedicareTaxWithheld { get; set; }
 
 ### Δείτε επίσης
 
-* class [TaxW2_V200](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2_V200](../../taxw2_v200)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

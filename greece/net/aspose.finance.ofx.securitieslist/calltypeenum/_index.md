@@ -1,31 +1,31 @@
 ---
-title: Enum CallTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.CallTypeEnum αρίθμηση. Αριθμός τύπου κλήσης.
+title: "CallTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου κλήσης."
 type: docs
 weight: 5030
 url: /el/net/aspose.finance.ofx.securitieslist/calltypeenum/
 ---
 ## CallTypeEnum enumeration
 
-Αριθμός τύπου κλήσης.
+Enum τύπου κλήσης.
 
 ```csharp
 public enum CallTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | CALL | `0` | Call |
 | PUT | `1` | Put |
-| PREFUND | `2` | Προκαταβολή |
-| MATURITY | `3` | Λήξη |
+| PREFUND | `2` | Prefund |
+| MATURITY | `3` | Maturity |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

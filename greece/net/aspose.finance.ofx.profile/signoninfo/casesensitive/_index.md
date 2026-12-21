@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.CaseSensitive
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo ιδιοκτησία. Λαμβάνει ή ορίζει εάν ο κωδικός πρόσβασης γίνεται διάκριση πεζώνκεφαλαίων.
+title: "CaseSensitive"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει αν ο κωδικός είναι ευαίσθητος σε πεζά/κεφαλαία."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.profile/signoninfo/casesensitive/
 ---
 ## SignonInfo.CaseSensitive property
 
-Λαμβάνει ή ορίζει εάν ο κωδικός πρόσβασης γίνεται διάκριση πεζών-κεφαλαίων.
+Αποκτά ή ορίζει αν ο κωδικός είναι ευαίσθητος σε πεζά/κεφαλαία.
 
 ```csharp
 public bool CaseSensitive { get; set; }
@@ -16,8 +16,8 @@ public bool CaseSensitive { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

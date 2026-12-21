@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModRequest.RecurringInstructions
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentModRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοRecurringInstructions .
+title: "RecurringInstructions"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το RecurringInstructionsaspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/recurringinstructions/
 ---
 ## RecurringPaymentModRequest.RecurringInstructions property
 
-Λαμβάνει ή ορίζει το`RecurringInstructions` .
+Λαμβάνει ή ορίζει το `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
@@ -16,9 +16,9 @@ public RecurringInstructions RecurringInstructions { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions/)
-* class [RecurringPaymentModRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
+* class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

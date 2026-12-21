@@ -1,14 +1,14 @@
 ---
-title: Concept.PeriodType
-second_title: Aspose.Finance for .NET API Reference
-description: Concept ιδιοκτησία. Λήψη ή ορίζει τον τύπο περιόδου της έννοιας.
+title: "PeriodType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο περιόδου του concept."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.xbrl/concept/periodtype/
 ---
 ## Concept.PeriodType property
 
-Λήψη ή ορίζει τον τύπο περιόδου της έννοιας.
+Λαμβάνει ή ορίζει τον τύπο περιόδου του concept.
 
 ```csharp
 public ElementPeriodType PeriodType { get; set; }
@@ -16,9 +16,9 @@ public ElementPeriodType PeriodType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ElementPeriodType](../../elementperiodtype/)
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ElementPeriodType](../../elementperiodtype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

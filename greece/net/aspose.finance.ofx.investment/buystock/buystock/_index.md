@@ -1,14 +1,14 @@
 ---
-title: BuyStock.BuyStock
-second_title: Aspose.Finance for .NET API Reference
-description: BuyStock κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBuyStock τάξη.
+title: "BuyStock"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της BuyStockaspose.finance.ofx.investment/buystock κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/buystock/buystock/
 ---
 ## BuyStock constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BuyStock`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`BuyStock`](../../buystock) κλάσης.
 
 ```csharp
 public BuyStock()
@@ -16,8 +16,8 @@ public BuyStock()
 
 ### Δείτε επίσης
 
-* class [BuyStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../buystock/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BuyStock](../../buystock)
+* namespace [Aspose.Finance.Ofx.Investment](../../buystock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

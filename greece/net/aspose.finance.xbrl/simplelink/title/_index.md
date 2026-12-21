@@ -1,14 +1,14 @@
 ---
-title: SimpleLink.Title
-second_title: Aspose.Finance for .NET API Reference
-description: SimpleLink ιδιοκτησία. Λαμβάνει ή ορίζει τον τίτλο του απλού συνδέσμου.
+title: "Τίτλος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τον τίτλο του απλού συνδέσμου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.xbrl/simplelink/title/
 ---
 ## SimpleLink.Title property
 
-Λαμβάνει ή ορίζει τον τίτλο του απλού συνδέσμου.
+Αποκτά ή ορίζει τον τίτλο του απλού συνδέσμου.
 
 ```csharp
 public string Title { get; set; }
@@ -16,8 +16,8 @@ public string Title { get; set; }
 
 ### Δείτε επίσης
 
-* class [SimpleLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../simplelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

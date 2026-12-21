@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDetail
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetail τάξη. Κατηγορία λεπτομερειών παρουσίασης.
+title: "PresentmentDetail"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση λεπτομερειών παρουσίασης."
 type: docs
 weight: 1620
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdetail/
 ---
 ## PresentmentDetail class
 
-Κατηγορία λεπτομερειών παρουσίασης.
+Κλάση λεπτομερειών παρουσίασης.
 
 ```csharp
 public class PresentmentDetail
@@ -16,21 +16,21 @@ public class PresentmentDetail
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDetail](presentmentdetail/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDetail` τάξη. |
+| [PresentmentDetail](presentmentdetail)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDetail`](../presentmentdetail). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillDetailTables](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillDetailTable`](../billdetailtable/) . |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δήλωσης. |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [BillDetailTables](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`BillDetailTable`](../billdetailtable). |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της δήλωσης. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

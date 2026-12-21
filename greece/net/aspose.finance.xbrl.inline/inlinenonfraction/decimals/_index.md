@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction.Decimals
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonfraction ιδιοκτησία. Παίρνει ή ορίζει το δεκαδικό τουInlineNonfraction .
+title: "Decimals"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το δεκαδικό του InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl.inline/inlinenonfraction/decimals/
 ---
 ## InlineNonfraction.Decimals property
 
-Παίρνει ή ορίζει το δεκαδικό του[`InlineNonfraction`](../) .
+Λαμβάνει ή ορίζει το δεκαδικό του [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public int Decimals { get; set; }
@@ -16,8 +16,8 @@ public int Decimals { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineNonfraction](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

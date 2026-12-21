@@ -1,14 +1,14 @@
 ---
-title: SignupMessageSetV1.ClientActivationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SignupMessageSetV1 ιδιοκτησία. Σωστό εάν ο διακομιστής επιτρέπει στους πελάτες να κάνουν αιτήματα ενεργοποίησης υπηρεσίας Λάθος εάν ο διακομιστής θα συμβουλεύει τους πελάτες μόνο μέσω συγχρονισμού προσθηκών αλλαγών ή διαγραφών υπηρεσιών.
+title: "ClientActivationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "True εάν ο διακομιστής επιτρέπει στους πελάτες να κάνουν αιτήματα ενεργοποίησης υπηρεσίας. False εάν ο διακομιστής θα συμβουλεύει μόνο τους πελάτες μέσω συγχρονισμού προσθήκων, αλλαγών ή διαγραφών υπηρεσίας."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.profile/signupmessagesetv1/clientactivationrequest/
 ---
 ## SignupMessageSetV1.ClientActivationRequest property
 
-Σωστό εάν ο διακομιστής επιτρέπει στους πελάτες να κάνουν αιτήματα ενεργοποίησης υπηρεσίας, Λάθος εάν ο διακομιστής θα συμβουλεύει τους πελάτες μόνο μέσω συγχρονισμού προσθηκών, αλλαγών ή διαγραφών υπηρεσιών.
+Αληθές εάν ο διακομιστής επιτρέπει στους πελάτες να κάνουν αιτήματα ενεργοποίησης υπηρεσίας, Ψευδές εάν ο διακομιστής θα συμβουλεύει μόνο τους πελάτες μέσω συγχρονισμού προσθήκων, αλλαγών ή διαγραφών υπηρεσίας.
 
 ```csharp
 public bool ClientActivationRequest { get; set; }
@@ -16,8 +16,8 @@ public bool ClientActivationRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignupMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

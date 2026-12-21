@@ -1,14 +1,14 @@
 ---
-title: PresentmentDlvProfile.PresentmentDlvProfile
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDlvProfile κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentDlvProfile τάξη.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvprofile."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/presentmentdlvprofile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentDlvProfile`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDlvProfile`](../../presentmentdlvprofile).
 
 ```csharp
 public PresentmentDlvProfile()
@@ -16,8 +16,8 @@ public PresentmentDlvProfile()
 
 ### Δείτε επίσης
 
-* class [PresentmentDlvProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

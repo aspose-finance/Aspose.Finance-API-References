@@ -1,14 +1,14 @@
 ---
-title: InvestmentPosition.InvestmentPosition
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentPosition κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentPosition τάξη.
+title: "InvestmentPosition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentPositionaspose.finance.ofx.investment/investmentposition."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentposition/investmentposition/
 ---
 ## InvestmentPosition constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentPosition`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentPosition`](../../investmentposition).
 
 ```csharp
 public InvestmentPosition()
@@ -16,8 +16,8 @@ public InvestmentPosition()
 
 ### Δείτε επίσης
 
-* class [InvestmentPosition](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

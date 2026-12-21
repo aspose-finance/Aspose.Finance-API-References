@@ -1,14 +1,14 @@
 ---
-title: RecipientAddress.RecipientAddress
-second_title: Aspose.Finance for .NET API Reference
-description: RecipientAddress κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecipientAddress τάξη.
+title: "RecipientAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της RecipientAddressaspose.finance.ofx.tax1099/recipientaddress κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1099/recipientaddress/recipientaddress/
 ---
 ## RecipientAddress constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecipientAddress`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`RecipientAddress`](../../recipientaddress) κλάσης.
 
 ```csharp
 public RecipientAddress()
@@ -16,8 +16,8 @@ public RecipientAddress()
 
 ### Δείτε επίσης
 
-* class [RecipientAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

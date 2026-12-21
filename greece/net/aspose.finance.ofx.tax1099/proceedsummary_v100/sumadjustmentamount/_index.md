@@ -1,14 +1,14 @@
 ---
-title: ProceedSummary_V100.SumAdjustmentAmount
-second_title: Aspose.Finance for .NET API Reference
-description: ProceedSummary_V100 ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της συνοπτικής προσαρμογής. Αυτό θα πρέπει να περιλαμβάνει τυχόν ισχύουσα έκπτωση αγοράς ή απώλεια πώλησης πλύσης που δεν επιτρέπεται.
+title: "SumAdjustmentAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό προσαρμογής σύνοψης. Αυτό πρέπει να περιλαμβάνει τυχόν εφαρμόσιμη συσσωρευμένη έκπτωση αγοράς ή απαγορευμένη ζημία από πώληση με πλύση."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.tax1099/proceedsummary_v100/sumadjustmentamount/
 ---
 ## ProceedSummary_V100.SumAdjustmentAmount property
 
-Λαμβάνει ή ορίζει το ποσό της συνοπτικής προσαρμογής. Αυτό θα πρέπει να περιλαμβάνει τυχόν ισχύουσα έκπτωση αγοράς ή απώλεια πώλησης πλύσης που δεν επιτρέπεται.
+Λαμβάνει ή ορίζει το ποσό προσαρμογής σύνοψης. Αυτό πρέπει να περιλαμβάνει τυχόν εφαρμόσιμη συσσωρευμένη έκπτωση αγοράς ή απαγορευμένη ζημία από πώληση με πλύση.
 
 ```csharp
 public string SumAdjustmentAmount { get; set; }
@@ -16,8 +16,8 @@ public string SumAdjustmentAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProceedSummary_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProceedSummary_V100](../../proceedsummary_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

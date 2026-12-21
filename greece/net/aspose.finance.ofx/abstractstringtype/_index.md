@@ -1,14 +1,14 @@
 ---
-title: Class AbstractStringType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractStringType τάξη. Αφηρημένη βασική κλάση κλάσεων που σχετίζονται με συμβολοσειρές.
+title: "AbstractStringType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κατηγορία των κλάσεων σχετικών με συμβολοσειρές."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx/abstractstringtype/
 ---
 ## AbstractStringType class
 
-Αφηρημένη βασική κλάση κλάσεων που σχετίζονται με συμβολοσειρές.
+Αφηρημένη βασική κατηγορία των κλάσεων σχετικών με συμβολοσειρές.
 
 ```csharp
 public abstract class AbstractStringType
@@ -16,13 +16,13 @@ public abstract class AbstractStringType
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

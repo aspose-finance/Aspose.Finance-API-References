@@ -1,14 +1,14 @@
 ---
-title: PrincipalBalanceType.PrincipalBalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: PrincipalBalanceType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPrincipalBalanceType τάξη.
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
 ---
 ## PrincipalBalanceType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PrincipalBalanceType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PrincipalBalanceType`](../../principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType()
@@ -16,8 +16,8 @@ public PrincipalBalanceType()
 
 ### Δείτε επίσης
 
-* class [PrincipalBalanceType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../principalbalancetype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OfxElementType.OfxElementType
-second_title: Aspose.Finance for .NET API Reference
-description: OfxElementType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOfxElementType τάξη.
+title: "OfxElementType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης OfxElementTypeaspose.finance.ofx/ofxelementtype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
 ---
 ## OfxElementType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`OfxElementType`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OfxElementType`](../../ofxelementtype).
 
 ```csharp
 public OfxElementType()
@@ -16,8 +16,8 @@ public OfxElementType()
 
 ### Δείτε επίσης
 
-* class [OfxElementType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ofxelementtype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

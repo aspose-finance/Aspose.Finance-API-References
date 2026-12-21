@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentSyncResponse.RecurringPaymentSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentSyncResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringPaymentSyncResponse τάξη.
+title: "RecurringPaymentSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του RecurringPaymentSyncResponseaspose.finance.ofx.billpay/recurringpaymentsyncresponse class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/recurringpaymentsyncresponse/
 ---
 ## RecurringPaymentSyncResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringPaymentSyncResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`RecurringPaymentSyncResponse`](../../recurringpaymentsyncresponse) class.
 
 ```csharp
 public RecurringPaymentSyncResponse()
@@ -16,8 +16,8 @@ public RecurringPaymentSyncResponse()
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentSyncResponse](../../recurringpaymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

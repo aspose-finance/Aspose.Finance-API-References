@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSetV1.InvestmentStatementMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentStatementMessageSetV1 τάξη.
+title: "InvestmentStatementMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investmentstatementmessagesetv1/
 ---
 ## InvestmentStatementMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentStatementMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentStatementMessageSetV1`](../../investmentstatementmessagesetv1).
 
 ```csharp
 public InvestmentStatementMessageSetV1()
@@ -16,8 +16,8 @@ public InvestmentStatementMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

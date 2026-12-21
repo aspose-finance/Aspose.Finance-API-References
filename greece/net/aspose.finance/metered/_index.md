@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Metered τάξη. Παρέχει μεθόδους για τον ορισμό μετρημένου κλειδιού.
+title: "Μετρημένο"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Παρέχει μεθόδους για τον ορισμό κλειδιού με μέτρηση."
 type: docs
 weight: 20
 url: /el/net/aspose.finance/metered/
 ---
 ## Metered class
 
-Παρέχει μεθόδους για τον ορισμό μετρημένου κλειδιού.
+Παρέχει μεθόδους για τον ορισμό κλειδιού με μέτρηση.
 
 ```csharp
 public class Metered
@@ -16,21 +16,21 @@ public class Metered
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Metered](metered/)() | Αρχικοποιεί μια νέα παρουσία αυτής της κλάσης. |
+| [Metered](metered)() | Αρχικοποιεί ένα νέο αντικείμενο αυτής της κλάσης. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey/)(string, string) | Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί |
-| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit/)() | Λαμβάνει πίστωση κατανάλωσης |
-| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity/)() | Λαμβάνει μέγεθος αρχείου κατανάλωσης |
+| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey)(string, string) | Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί |
+| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit)() | Λαμβάνει πίστωση κατανάλωσης |
+| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity)() | Λαμβάνει το μέγεθος αρχείου κατανάλωσης |
 
 ### Παραδείγματα
 
-Σε αυτό το παράδειγμα, θα γίνει μια προσπάθεια να οριστεί το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Σε αυτό το παράδειγμα, θα γίνει προσπάθεια να οριστεί το μετρημένο δημόσιο και ιδιωτικό κλειδί
 
 ```csharp
 [C#]
@@ -54,7 +54,7 @@ matered.setMeteredKey("PublicKey", "PrivateKey");
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance](../../aspose.finance/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance](../../aspose.finance)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LastPmtInfoType.LastPmtInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: LastPmtInfoType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLastPmtInfoType τάξη.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/lastpmtinfotype/lastpmtinfotype/
 ---
 ## LastPmtInfoType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LastPmtInfoType`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LastPmtInfoType`](../../lastpmtinfotype).
 
 ```csharp
 public LastPmtInfoType()
@@ -16,8 +16,8 @@ public LastPmtInfoType()
 
 ### Δείτε επίσης
 
-* class [LastPmtInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

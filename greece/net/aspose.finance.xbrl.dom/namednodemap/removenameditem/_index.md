@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.RemoveNamedItem
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap μέθοδος. Καταργεί ένα χαρακτηριστικό που καθορίζεται με το όνομα.
+title: "RemoveNamedItem"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφαιρεί ένα χαρακτηριστικό που καθορίζεται με το όνομα."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
 ---
 ## NamedNodeMap.RemoveNamedItem method
 
-Καταργεί ένα χαρακτηριστικό που καθορίζεται με το όνομα.
+Αφαιρεί ένα χαρακτηριστικό που καθορίζεται με το όνομα.
 
 ```csharp
 public Attr RemoveNamedItem(string name)
@@ -16,17 +16,17 @@ public Attr RemoveNamedItem(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| name | String | Το όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το χαρακτηριστικό που αφαιρέθηκε.
+Η αφαιρεμένη ιδιότητα.
 
 ### Δείτε επίσης
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

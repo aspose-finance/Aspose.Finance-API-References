@@ -1,14 +1,14 @@
 ---
-title: BillPayRequestMessageSetV1.BillPayRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayRequestMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillPayRequestMessageSetV1 τάξη.
+title: "BillPayRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της BillPayRequestMessageSetV1aspose.finance.ofx/billpayrequestmessagesetv1 κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/billpayrequestmessagesetv1/billpayrequestmessagesetv1/
 ---
 ## BillPayRequestMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillPayRequestMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της [`BillPayRequestMessageSetV1`](../../billpayrequestmessagesetv1) κλάσης.
 
 ```csharp
 public BillPayRequestMessageSetV1()
@@ -16,8 +16,8 @@ public BillPayRequestMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [BillPayRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

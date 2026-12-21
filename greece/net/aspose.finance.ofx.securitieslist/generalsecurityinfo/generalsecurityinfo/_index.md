@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.GeneralSecurityInfo
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralSecurityInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουGeneralSecurityInfo τάξη.
+title: "GeneralSecurityInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/generalsecurityinfo/
 ---
 ## GeneralSecurityInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`GeneralSecurityInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της [`GeneralSecurityInfo`](../../generalsecurityinfo) κλάσης.
 
 ```csharp
 public GeneralSecurityInfo()
@@ -16,8 +16,8 @@ public GeneralSecurityInfo()
 
 ### Δείτε επίσης
 
-* class [GeneralSecurityInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

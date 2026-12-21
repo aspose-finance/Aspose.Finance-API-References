@@ -1,14 +1,14 @@
 ---
-title: Element.HasAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Επιστρέφει true όταν ένα χαρακτηριστικό με ένα δεδομένο όνομα καθορίζεται σε αυτό το στοιχείο ή έχει μια προεπιλεγμένη τιμή false διαφορετικά.
+title: "HasAttribute"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει αληθές όταν ένα χαρακτηριστικό με συγκεκριμένο όνομα έχει οριστεί σε αυτό το στοιχείο ή έχει προεπιλεγμένη τιμή, ψευδές διαφορετικά."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.xbrl.dom/element/hasattribute/
 ---
 ## Element.HasAttribute method
 
-Επιστρέφει true όταν ένα χαρακτηριστικό με ένα δεδομένο όνομα καθορίζεται σε αυτό το στοιχείο ή έχει μια προεπιλεγμένη τιμή, false διαφορετικά.
+Επιστρέφει true όταν ένα χαρακτηριστικό με το συγκεκριμένο όνομα έχει οριστεί σε αυτό το στοιχείο ή έχει προεπιλεγμένη τιμή, αλλιώς false.
 
 ```csharp
 public bool HasAttribute(string name)
@@ -16,16 +16,16 @@ public bool HasAttribute(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| name | String | Το όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-True αν έχει χαρακτηριστικό με το όνομα. διαφορετικά, ψευδής.
+Αληθές εάν υπάρχει χαρακτηριστικό με το όνομα· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

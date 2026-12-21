@@ -1,7 +1,7 @@
 ---
-title: ColumnDefinition.ColumnName
-second_title: Aspose.Finance for .NET API Reference
-description: ColumnDefinition ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα της στήλης.
+title: "ColumnName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα της στήλης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdelivery/columndefinition/columnname/
@@ -16,8 +16,8 @@ public string ColumnName { get; set; }
 
 ### Δείτε επίσης
 
-* class [ColumnDefinition](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

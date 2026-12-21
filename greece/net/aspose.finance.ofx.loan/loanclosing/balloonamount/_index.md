@@ -1,14 +1,14 @@
 ---
-title: LoanClosing.BalloonAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanClosing ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό πληρωμής με μπαλόνι. Δεν περιλαμβάνεται ή μηδενίζεται για τακτικά δάνεια διαφορετικά ποσό πληρωμής με μπαλόνι.
+title: "BalloonAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του balloon payment. Δεν περιλαμβάνεται ή είναι μηδέν για κανονικά δάνεια, διαφορετικά το ποσό του balloon payment."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.loan/loanclosing/balloonamount/
 ---
 ## LoanClosing.BalloonAmount property
 
-Λαμβάνει ή ορίζει το ποσό πληρωμής με μπαλόνι. Δεν περιλαμβάνεται ή μηδενίζεται για τακτικά δάνεια, διαφορετικά ποσό πληρωμής με μπαλόνι.
+Λαμβάνει ή ορίζει το ποσό της τελικής (balloon) πληρωμής. Δεν περιλαμβάνεται ή είναι μηδέν για κανονικά δάνεια, διαφορετικά είναι το ποσό της τελικής πληρωμής.
 
 ```csharp
 public string BalloonAmount { get; set; }
@@ -16,8 +16,8 @@ public string BalloonAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

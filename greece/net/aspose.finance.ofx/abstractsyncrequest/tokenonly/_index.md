@@ -1,14 +1,14 @@
 ---
-title: AbstractSyncRequest.TokenOnly
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractSyncRequest ιδιοκτησία. Λαμβάνει ή ορίζει εάν θα ζητηθεί μόνο το τρέχον διακριτικό χωρίς το ιστορικό.
+title: "TokenOnly"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν υπάρχει αίτημα μόνο για το τρέχον διακριτικό χωρίς το ιστορικό."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/abstractsyncrequest/tokenonly/
 ---
 ## AbstractSyncRequest.TokenOnly property
 
-Λαμβάνει ή ορίζει εάν θα ζητηθεί μόνο το τρέχον διακριτικό χωρίς το ιστορικό.
+Λαμβάνει ή ορίζει αν υπάρχει αίτημα μόνο για το τρέχον διακριτικό χωρίς το ιστορικό.
 
 ```csharp
 public bool TokenOnly { get; set; }
@@ -16,8 +16,8 @@ public bool TokenOnly { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

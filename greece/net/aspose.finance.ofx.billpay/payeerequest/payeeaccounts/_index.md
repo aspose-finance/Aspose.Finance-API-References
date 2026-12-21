@@ -1,14 +1,14 @@
 ---
-title: PayeeRequest.PayeeAccounts
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη συλλογής με τον δικαιούχο πληρωμής.
+title: "PayeeAccounts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του αριθμού λογαριασμού των χρηστών με τον δικαιούχο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billpay/payeerequest/payeeaccounts/
 ---
 ## PayeeRequest.PayeeAccounts property
 
-Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη συλλογής με τον δικαιούχο πληρωμής.
+Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη στη συλλογή με τον δικαιούχο.
 
 ```csharp
 public List<string> PayeeAccounts { get; set; }
@@ -16,8 +16,8 @@ public List<string> PayeeAccounts { get; set; }
 
 ### Δείτε επίσης
 
-* class [PayeeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

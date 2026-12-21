@@ -1,7 +1,7 @@
 ---
-title: Class IOConfig
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.IOConfig τάξη. 
+title: "IOConfig"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 7690
 url: /el/net/aspose.finance.xbrl/ioconfig/
@@ -14,13 +14,13 @@ public class IOConfig
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IOConfig](ioconfig/)() | Ο προεπιλεγμένος κατασκευαστής. |
+| [IOConfig](ioconfig)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

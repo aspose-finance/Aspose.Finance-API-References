@@ -1,14 +1,14 @@
 ---
-title: Class PrincipalBalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.PrincipalBalanceType τάξη. Υπόλοιπο κεφαλαίου δανείου.
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Υπόλοιπο κύριου δανείου."
 type: docs
 weight: 4360
 url: /el/net/aspose.finance.ofx/principalbalancetype/
 ---
 ## PrincipalBalanceType class
 
-Υπόλοιπο κεφαλαίου δανείου.
+Υπόλοιπο κύριου δανείου.
 
 ```csharp
 public class PrincipalBalanceType
@@ -16,22 +16,22 @@ public class PrincipalBalanceType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PrincipalBalanceType](principalbalancetype/)() | Αρχικοποιεί μια νέα παρουσία του`PrincipalBalanceType` τάξη. |
+| [PrincipalBalanceType](principalbalancetype)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PrincipalBalanceType`](../principalbalancetype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/principalbalancetype/balanceamount/) { get; set; } | Λαμβάνει ή ορίζει το τρέχον υπόλοιπο κεφαλαίου του δανείου |
-| [DateAsOf](../../aspose.finance.ofx/principalbalancetype/dateasof/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα του τρέχοντος υπολοίπου του δανείου. |
-| [PrincipalLoanToDate](../../aspose.finance.ofx/principalbalancetype/principalloantodate/) { get; set; } | Λαμβάνει ή καθορίζει το συνολικό δάνειο που έχει πληρωθεί μέχρι σήμερα. |
-| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate/) { get; set; } | Λαμβάνει ή ορίζει το συνολικό έτος καταβολής κεφαλαίου μέχρι σήμερα. |
+| [BalanceAmount](../../aspose.finance.ofx/principalbalancetype/balanceamount) { get; set; } | Λαμβάνει ή ορίζει το τρέχον κύριο υπόλοιπο δανείου |
+| [DateAsOf](../../aspose.finance.ofx/principalbalancetype/dateasof) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα του τρέχοντος υπολοίπου δανείου. |
+| [PrincipalLoanToDate](../../aspose.finance.ofx/principalbalancetype/principalloantodate) { get; set; } | Λαμβάνει ή ορίζει το συνολικό κύριο ποσό που έχει πληρωθεί μέχρι σήμερα του δανείου. |
+| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate) { get; set; } | Λαμβάνει ή ορίζει το συνολικό κύριο ποσό που έχει πληρωθεί μέχρι σήμερα του έτους. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModResponse.ModifyPending
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentModResponse ιδιοκτησία. True εάν ο πελάτης ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές. False εάν ο πελάτης δεν ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές.
+title: "ModifyPending"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αληθές εάν ο πελάτης ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές. Ψευδές εάν ο πελάτης δεν ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/
 ---
 ## RecurringPaymentModResponse.ModifyPending property
 
-True εάν ο πελάτης ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές. False εάν ο πελάτης δεν ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές.
+Αληθές εάν ο πελάτης ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές. Ψευδές εάν ο πελάτης δεν ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές πληρωμές.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

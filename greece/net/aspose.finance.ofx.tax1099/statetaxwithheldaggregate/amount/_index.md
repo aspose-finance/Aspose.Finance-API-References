@@ -1,7 +1,7 @@
 ---
-title: StateTaxWithheldAggregate.Amount
-second_title: Aspose.Finance for .NET API Reference
-description: StateTaxWithheldAggregate ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό που παρακρατήθηκε.
+title: "Ποσό"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό που παρακρατήθηκε."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount/
@@ -16,8 +16,8 @@ public string Amount { get; set; }
 
 ### Δείτε επίσης
 
-* class [StateTaxWithheldAggregate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

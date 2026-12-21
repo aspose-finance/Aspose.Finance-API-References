@@ -1,14 +1,14 @@
 ---
-title: EstimatedPayoff.EstimatedPayoffBalance
-second_title: Aspose.Finance for .NET API Reference
-description: EstimatedPayoff ιδιοκτησία. Λαμβάνει ή ορίζει το εκτιμώμενο ποσό πληρωμής.
+title: "EstimatedPayoffBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το εκτιμώμενο ποσό εξόφλησης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoffbalance/
 ---
 ## EstimatedPayoff.EstimatedPayoffBalance property
 
-Λαμβάνει ή ορίζει το εκτιμώμενο ποσό πληρωμής.
+Λαμβάνει ή ορίζει το εκτιμώμενο ποσό εξόφλησης.
 
 ```csharp
 public string EstimatedPayoffBalance { get; set; }
@@ -16,8 +16,8 @@ public string EstimatedPayoffBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [EstimatedPayoff](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../estimatedpayoff/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EstimatedPayoff](../../estimatedpayoff)
+* namespace [Aspose.Finance.Ofx.Loan](../../estimatedpayoff)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

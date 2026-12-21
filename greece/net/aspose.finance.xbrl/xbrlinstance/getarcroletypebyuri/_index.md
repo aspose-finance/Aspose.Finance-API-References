@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetArcroleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Λαμβάνει το ArcroleType που έχει το καθορισμένο uri.
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το ArcroleType που έχει το συγκεκριμένο uri."
 type: docs
 weight: 150
 url: /el/net/aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri/
 ---
 ## XbrlInstance.GetArcroleTypeByURI method
 
-Λαμβάνει το ArcroleType που έχει το καθορισμένο uri.
+Λαμβάνει το ArcroleType που έχει το συγκεκριμένο uri.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
@@ -16,17 +16,17 @@ public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| arcroleTypeUri | String | Ο ρόλος τόξου τύπου uri. |
+| arcroleTypeUri | String | Το URI τύπου arc role. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το ArcroleType.
+Ο ArcroleType.
 
 ### Δείτε επίσης
 
-* class [ArcroleType](../../arcroletype/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

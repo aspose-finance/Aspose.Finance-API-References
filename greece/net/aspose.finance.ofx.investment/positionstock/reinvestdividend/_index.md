@@ -1,14 +1,14 @@
 ---
-title: PositionStock.ReinvestDividend
-second_title: Aspose.Finance for .NET API Reference
-description: PositionStock ιδιοκτησία. Λαμβάνει ή καθορίζει εάν επανεπενδύει μερίσματα.
+title: "ReinvestDividend"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει αν επανεπενδύονται τα μερίσματα."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/positionstock/reinvestdividend/
 ---
 ## PositionStock.ReinvestDividend property
 
-Λαμβάνει ή καθορίζει εάν επανεπενδύει μερίσματα.
+Ανακτά ή ορίζει αν επανεπενδύονται τα μερίσματα.
 
 ```csharp
 public bool ReinvestDividend { get; set; }
@@ -16,8 +16,8 @@ public bool ReinvestDividend { get; set; }
 
 ### Δείτε επίσης
 
-* class [PositionStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

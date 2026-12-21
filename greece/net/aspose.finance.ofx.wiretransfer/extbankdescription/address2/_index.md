@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.Address2
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription ιδιοκτησία. Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης της τράπεζας 2.
+title: "Διεύθυνση2"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2 της τράπεζας."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.wiretransfer/extbankdescription/address2/
 ---
 ## ExtBankDescription.Address2 property
 
-Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης της τράπεζας 2.
+Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης 2 της τράπεζας.
 
 ```csharp
 public string Address2 { get; set; }
@@ -16,8 +16,8 @@ public string Address2 { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtBankDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

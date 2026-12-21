@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterModRequest τάξη. Κατηγορία επαναλαμβανόμενων διατραπεζικών αιτημάτων τροποποίησης.
+title: "RecurringInterModRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος επαναλαμβανόμενης διατραπεζικής τροποποίησης."
 type: docs
 weight: 2520
 url: /el/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/
 ---
 ## RecurringInterModRequest class
 
-Κατηγορία επαναλαμβανόμενων διατραπεζικών αιτημάτων τροποποίησης.
+Κλάση αιτήματος επαναλαμβανόμενης διατραπεζικής τροποποίησης.
 
 ```csharp
 public class RecurringInterModRequest : AbstractRecurringInterRequest
@@ -16,23 +16,23 @@ public class RecurringInterModRequest : AbstractRecurringInterRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringInterModRequest](recurringintermodrequest/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringInterModRequest` τάξη. |
+| [RecurringInterModRequest](recurringintermodrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringInterModRequest`](../recurringintermodrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`InterRequest`](./interrequest/) . |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending/) { get; set; } | Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα. Εάν ο πελάτης ορίσει αυτήν τη σημαία, ο διακομιστής πρέπει να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions/) { get; set; } | Λαμβάνει ή ορίζει το[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στο μοντέλο που τροποποιείται. |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest) { get; set; } | Λαμβάνει ή ορίζει το [`InterRequest`](./interrequest). |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending) { get; set; } | Λαμβάνει ή ορίζει τη σημαία modify pending. Εάν ο πελάτης ορίσει αυτή τη σημαία, ο διακομιστής πρέπει να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions) { get; set; } | Λαμβάνει ή ορίζει το [`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στο μοντέλο που τροποποιείται. |
 
 ### Δείτε επίσης
 
-* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

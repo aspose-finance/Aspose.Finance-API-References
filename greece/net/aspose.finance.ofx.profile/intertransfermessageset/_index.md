@@ -1,14 +1,14 @@
 ---
-title: Class InterTransferMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.InterTransferMessageSet τάξη. Σετ μηνυμάτων διατραπεζικών μεταφορών.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων διατραπεζικών μεταφορών."
 type: docs
 weight: 4550
 url: /el/net/aspose.finance.ofx.profile/intertransfermessageset/
 ---
 ## InterTransferMessageSet class
 
-Σετ μηνυμάτων διατραπεζικών μεταφορών.
+Σύνολο μηνυμάτων διατραπεζικών μεταφορών.
 
 ```csharp
 public class InterTransferMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class InterTransferMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterTransferMessageSet](intertransfermessageset/)() | Αρχικοποιεί μια νέα παρουσία του`InterTransferMessageSet` τάξη. |
+| [InterTransferMessageSet](intertransfermessageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`InterTransferMessageSet`](../intertransfermessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`InterTransferMessageSetV1`](./intertransfermessagesetv1/) . |
+| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`InterTransferMessageSetV1`](./intertransfermessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

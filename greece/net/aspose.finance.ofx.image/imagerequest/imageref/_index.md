@@ -1,7 +1,7 @@
 ---
-title: ImageRequest.ImageRef
-second_title: Aspose.Finance for .NET API Reference
-description: ImageRequest ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό εικόνας.
+title: "ImageRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό εικόνας."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.image/imagerequest/imageref/
@@ -16,8 +16,8 @@ public string ImageRef { get; set; }
 
 ### Δείτε επίσης
 
-* class [ImageRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

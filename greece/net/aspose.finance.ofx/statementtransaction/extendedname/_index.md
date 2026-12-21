@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.ExtendedName
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει το διευρυμένο όνομα του δικαιούχου πληρωμής ή την περιγραφή της συναλλαγής.
+title: "ExtendedName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το εκτεταμένο όνομα του δικαιούχου ή την περιγραφή της συναλλαγής."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/statementtransaction/extendedname/
 ---
 ## StatementTransaction.ExtendedName property
 
-Λαμβάνει ή ορίζει το διευρυμένο όνομα του δικαιούχου πληρωμής ή την περιγραφή της συναλλαγής.
+Λαμβάνει ή ορίζει το εκτεταμένο όνομα του δικαιούχου ή την περιγραφή της συναλλαγής.
 
 ```csharp
 public string ExtendedName { get; set; }
@@ -16,8 +16,8 @@ public string ExtendedName { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

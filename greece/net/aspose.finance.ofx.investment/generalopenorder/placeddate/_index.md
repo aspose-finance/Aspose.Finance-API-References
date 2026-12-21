@@ -1,14 +1,14 @@
 ---
-title: GeneralOpenOrder.PlacedDate
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνίαώρα της παραγγελίας.
+title: "PlacedDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία-ώρα κατά την οποία υποβλήθηκε η εντολή."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.investment/generalopenorder/placeddate/
 ---
 ## GeneralOpenOrder.PlacedDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία-ώρα της παραγγελίας.
+Λαμβάνει ή ορίζει την ημερομηνία-ώρα κατά την οποία υποβλήθηκε η εντολή.
 
 ```csharp
 public string PlacedDate { get; set; }
@@ -16,8 +16,8 @@ public string PlacedDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [GeneralOpenOrder](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

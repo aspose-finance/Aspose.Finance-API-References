@@ -1,14 +1,14 @@
 ---
-title: SellDebt.SellReason
-second_title: Aspose.Finance for .NET API Reference
-description: SellDebt ιδιοκτησία. Λαμβάνει ή καθορίζει τον λόγο που δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου.
+title: "SellReason"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον λόγο για τον οποίο δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/selldebt/sellreason/
 ---
 ## SellDebt.SellReason property
 
-Λαμβάνει ή καθορίζει τον λόγο που δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου.
+Λαμβάνει ή ορίζει τον λόγο για τον οποίο δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου.
 
 ```csharp
 public SellReasonEnum SellReason { get; set; }
@@ -16,9 +16,9 @@ public SellReasonEnum SellReason { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SellReasonEnum](../../sellreasonenum/)
-* class [SellDebt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SellReasonEnum](../../sellreasonenum)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

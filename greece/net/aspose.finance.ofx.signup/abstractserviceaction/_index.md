@@ -1,14 +1,14 @@
 ---
-title: Class AbstractServiceAction
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.AbstractServiceAction τάξη. Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με ενέργειες υπηρεσίας.
+title: "AbstractServiceAction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για κλάσεις σχετικές με ενέργειες υπηρεσίας."
 type: docs
 weight: 5480
 url: /el/net/aspose.finance.ofx.signup/abstractserviceaction/
 ---
 ## AbstractServiceAction class
 
-Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με ενέργειες υπηρεσίας.
+Αφηρημένη βασική κλάση για κλάσεις σχετικές με ενέργειες υπηρεσίας.
 
 ```csharp
 public abstract class AbstractServiceAction
@@ -16,7 +16,7 @@ public abstract class AbstractServiceAction
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

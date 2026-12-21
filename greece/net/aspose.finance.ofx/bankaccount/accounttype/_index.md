@@ -1,7 +1,7 @@
 ---
-title: BankAccount.AccountType
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccount ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο λογαριασμού
+title: "AccountType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο λογαριασμού"
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/bankaccount/accounttype/
@@ -16,9 +16,9 @@ public AccountEnum AccountType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AccountEnum](../../accountenum/)
-* class [BankAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../bankaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AccountEnum](../../accountenum)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

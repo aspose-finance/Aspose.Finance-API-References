@@ -1,14 +1,14 @@
 ---
-title: Class BillStatus
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatus τάξη. Κατηγορία κατάστασης λογαριασμού.
+title: "BillStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση κατάστασης λογαριασμού."
 type: docs
 weight: 1460
 url: /el/net/aspose.finance.ofx.billerdelivery/billstatus/
 ---
 ## BillStatus class
 
-Κατηγορία κατάστασης λογαριασμού.
+Κλάση κατάστασης λογαριασμού.
 
 ```csharp
 public class BillStatus
@@ -16,21 +16,21 @@ public class BillStatus
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillStatus](billstatus/)() | Αρχικοποιεί μια νέα παρουσία του`BillStatus` τάξη. |
+| [BillStatus](billstatus)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillStatus`](../billstatus). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό κατάστασης λογαριασμού. |
-| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate/) { get; set; } | Λαμβάνει ή ορίζει την Ημερομηνία/Ώρα κατά την οποία τέθηκε σε ισχύ η κατάσταση. |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby/) { get; set; } | Λαμβάνει ή ορίζει την κατάσταση που τροποποιήθηκε από. Οι διακομιστές δεν απαιτούνται για την αποθήκευση αυτών των πληροφοριών. |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode) { get; set; } | Ανακτά ή ορίζει τον κωδικό κατάστασης του τιμολογίου. |
+| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate) { get; set; } | Ανακτά ή ορίζει την ημερομηνία/ώρα κατά την οποία η κατάσταση έγινε αποτελεσματική. |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby) { get; set; } | Ανακτά ή ορίζει το χρήστη που τροποποίησε την κατάσταση. Οι διακομιστές δεν απαιτείται να αποθηκεύουν αυτήν την πληροφορία. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

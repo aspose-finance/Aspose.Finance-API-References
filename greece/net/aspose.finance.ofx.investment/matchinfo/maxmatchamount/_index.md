@@ -1,14 +1,14 @@
 ---
-title: MatchInfo.MaxMatchAmount
-second_title: Aspose.Finance for .NET API Reference
-description: MatchInfo ιδιοκτησία. Λαμβάνει ή ορίζει το μέγιστο ποσό εισφοράς εργοδότη ανά έτος.
+title: "MaxMatchAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μέγιστο ποσό συνεισφοράς του εργοδότη σε οποιοδήποτε έτος."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.investment/matchinfo/maxmatchamount/
 ---
 ## MatchInfo.MaxMatchAmount property
 
-Λαμβάνει ή ορίζει το μέγιστο ποσό εισφοράς εργοδότη ανά έτος.
+Λαμβάνει ή ορίζει το μέγιστο ποσό συνεισφοράς του εργοδότη σε οποιοδήποτε έτος.
 
 ```csharp
 public string MaxMatchAmount { get; set; }
@@ -16,8 +16,8 @@ public string MaxMatchAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [MatchInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

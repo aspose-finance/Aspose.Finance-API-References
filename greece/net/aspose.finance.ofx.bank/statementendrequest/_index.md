@@ -1,14 +1,14 @@
 ---
-title: Class StatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StatementEndRequest τάξη. Κλάση αιτήματος δήλωσης κλεισίματος.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος κλεισίματος δήλωσης."
 type: docs
 weight: 630
 url: /el/net/aspose.finance.ofx.bank/statementendrequest/
 ---
 ## StatementEndRequest class
 
-Κλάση αιτήματος δήλωσης κλεισίματος.
+Κλάση αιτήματος κλεισίματος δήλωσης.
 
 ```csharp
 public class StatementEndRequest
@@ -16,22 +16,22 @@ public class StatementEndRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StatementEndRequest](statementendrequest/)() | Αρχικοποιεί μια νέα παρουσία του`StatementEndRequest` τάξη. |
+| [StatementEndRequest](statementendrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`StatementEndRequest`](../statementendrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος της δήλωσης. |
-| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage/) { get; set; } | Λαμβάνει ή ορίζει εάν περιλαμβάνει δεδομένα για εικόνες κλεισίματος δηλώσεων. |
-| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης για τις πληροφορίες κλεισίματος της δήλωσης. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος δήλωσης. |
+| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage) { get; set; } | Λαμβάνει ή ορίζει εάν θα συμπεριληφθούν δεδομένα για εικόνες κλεισίματος δήλωσης. |
+| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης των πληροφοριών κλεισίματος δήλωσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

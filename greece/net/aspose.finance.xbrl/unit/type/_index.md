@@ -1,14 +1,14 @@
 ---
-title: Unit.Type
-second_title: Aspose.Finance for .NET API Reference
-description: Unit ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο μονάδας.
+title: "Τύπος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τον τύπο μονάδας."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/unit/type/
 ---
 ## Unit.Type property
 
-Λαμβάνει ή ορίζει τον τύπο μονάδας.
+Αποκτά ή ορίζει τον τύπο μονάδας.
 
 ```csharp
 public UnitType Type { get; set; }
@@ -16,9 +16,9 @@ public UnitType Type { get; set; }
 
 ### Δείτε επίσης
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../unit/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: AbstractStringType.Value
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractStringType ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή συμβολοσειράς.
+title: "Value"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή συμβολοσειράς."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/abstractstringtype/value/
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractStringType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../abstractstringtype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractStringType](../../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../abstractstringtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

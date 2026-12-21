@@ -1,29 +1,29 @@
 ---
-title: Enum OptionTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.OptionTypeEnum αρίθμηση. Αριθμός τύπου επιλογής.
+title: "OptionTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου επιλογής."
 type: docs
 weight: 5130
 url: /el/net/aspose.finance.ofx.securitieslist/optiontypeenum/
 ---
 ## OptionTypeEnum enumeration
 
-Αριθμός τύπου επιλογής.
+Enum τύπου επιλογής.
 
 ```csharp
 public enum OptionTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | CALL | `0` | Call |
 | PUT | `1` | Put |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

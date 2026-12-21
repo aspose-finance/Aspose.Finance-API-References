@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.Address3
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress ιδιοκτησία. Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης του πελάτη 3.
+title: "Διεύθυνση3"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης του πελάτη 3."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/address3/
 ---
 ## PresentmentNameAddress.Address3 property
 
-Λαμβάνει ή ορίζει τη γραμμή διεύθυνσης του πελάτη 3.
+Λαμβάνει ή ορίζει τη γραμμή 3 της διεύθυνσης του πελάτη.
 
 ```csharp
 public string Address3 { get; set; }
@@ -16,8 +16,8 @@ public string Address3 { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

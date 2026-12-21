@@ -1,14 +1,14 @@
 ---
-title: Class AmortizationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.AmortizationRequest τάξη. Κατηγορία αιτήματος δήλωσης απόσβεσης.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος αποπληρωματικής δήλωσης."
 type: docs
 weight: 3760
 url: /el/net/aspose.finance.ofx.loan/amortizationrequest/
 ---
 ## AmortizationRequest class
 
-Κατηγορία αιτήματος δήλωσης απόσβεσης.
+Κλάση αιτήματος αποπληρωματικής δήλωσης.
 
 ```csharp
 public class AmortizationRequest
@@ -16,21 +16,21 @@ public class AmortizationRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest/)() | Αρχικοποιεί μια νέα παρουσία του`AmortizationRequest` τάξη. |
+| [AmortizationRequest](amortizationrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`AmortizationRequest`](../amortizationrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης για τα δεδομένα συναλλαγής. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης για τα δεδομένα συναλλαγής. |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης για τα δεδομένα συναλλαγών. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης για τα δεδομένα συναλλαγών. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

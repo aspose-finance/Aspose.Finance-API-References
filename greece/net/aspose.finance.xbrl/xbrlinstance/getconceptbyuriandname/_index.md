@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetConceptByUriAndName
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Λαμβάνει την έννοια που έχει το καθορισμένο uri και το όνομα.
+title: "GetConceptByUriAndName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια που έχει το καθορισμένο uri και όνομα."
 type: docs
 weight: 190
 url: /el/net/aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname/
 ---
 ## XbrlInstance.GetConceptByUriAndName method
 
-Λαμβάνει την έννοια που έχει το καθορισμένο uri και το όνομα.
+Λαμβάνει την έννοια που έχει το καθορισμένο uri και όνομα.
 
 ```csharp
 public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
@@ -16,18 +16,18 @@ public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| conceptUri | String | Έννοια Uri. |
+| conceptUri | String | URI έννοιας. |
 | conceptName | String | Όνομα έννοιας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ιδέα.
+Η έννοια.
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

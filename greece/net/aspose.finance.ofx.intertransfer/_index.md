@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.InterTransfer
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.InterTransfer"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 100
@@ -8,33 +8,33 @@ url: /el/net/aspose.finance.ofx.intertransfer/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [AbstractInterRequest](./abstractinterrequest/) | Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με διατραπεζικά αιτήματα. |
-| [AbstractInterResponse](./abstractinterresponse/) | Αφηρημένη βασική κλάση για όλες τις σχετικές κατηγορίες διατραπεζικών απαντήσεων. |
-| [AbstractRecurringInterRequest](./abstractrecurringinterrequest/) | Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κλάσεις που σχετίζονται με διατραπεζικά αιτήματα. |
-| [AbstractRecurringInterResponse](./abstractrecurringinterresponse/) | Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες σχετικών με τις διατραπεζικές απαντήσεις. |
-| [InterCancellationRequest](./intercancellationrequest/) | Κατηγορία αιτήματος ακύρωσης διατραπεζικής μεταφοράς. |
-| [InterCancellationResponse](./intercancellationresponse/) | Κατηγορία απόκρισης ακύρωσης διατραπεζικής μεταφοράς. |
-| [InterModRequest](./intermodrequest/) | Κατηγορία αιτήματος τροποποίησης διατραπεζικής μεταφοράς. |
-| [InterModResponse](./intermodresponse/) | Κατηγορία απάντησης τροποποίησης διατραπεζικής μεταφοράς. |
-| [InterRequest](./interrequest/) | Κατηγορία αιτήματος διατραπεζικής μεταφοράς. |
-| [InterResponse](./interresponse/) | Κατηγορία απάντησης διατραπεζικής μεταφοράς. |
-| [InterSyncRequest](./intersyncrequest/) | Κατηγορία αιτήματος συγχρονισμού διατραπεζικών συναλλαγών. |
-| [InterSyncResponse](./intersyncresponse/) | Κλάση απόκρισης συγχρονισμού διατραπεζικών συναλλαγών. |
-| [InterTransactionRequest](./intertransactionrequest/) | Κατηγορία αιτήματος συναλλαγής διατραπεζικής μεταφοράς. |
-| [InterTransactionResponse](./intertransactionresponse/) | Κατηγορία απάντησης συναλλαγής διατραπεζικής μεταφοράς. |
-| [RecurringInterCancellationRequest](./recurringintercancellationrequest/) | Κατηγορία αιτήματος ακύρωσης επαναλαμβανόμενων διατραπεζικών μεταφορών. |
-| [RecurringInterCancellationResponse](./recurringintercancellationresponse/) | Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
-| [RecurringInterModRequest](./recurringintermodrequest/) | Κατηγορία επαναλαμβανόμενων διατραπεζικών αιτημάτων τροποποίησης. |
-| [RecurringInterModResponse](./recurringintermodresponse/) | Επαναλαμβανόμενη κλάση απόκρισης διατραπεζικής τροποποίησης. |
-| [RecurringInterRequest](./recurringinterrequest/) | Κατηγορία επαναλαμβανόμενων αιτημάτων διατραπεζικής μεταφοράς. |
-| [RecurringInterResponse](./recurringinterresponse/) | Κατηγορία απόκρισης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
-| [RecurringInterSyncRequest](./recurringintersyncrequest/) | Κατηγορία αιτήματος συγχρονισμού επαναλαμβανόμενων διατραπεζικών συναλλαγών. |
-| [RecurringInterSyncResponse](./recurringintersyncresponse/) | Κλάση απόκρισης συγχρονισμού επαναλαμβανόμενων διατραπεζικών συναλλαγών. |
-| [RecurringInterTransactionRequest](./recurringintertransactionrequest/) | Κατηγορία αιτημάτων επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
-| [RecurringInterTransactionResponse](./recurringintertransactionresponse/) | Κατηγορία απόκρισης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [AbstractInterRequest](./abstractinterrequest) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα ενδοτραπεζικών συναλλαγών. |
+| [AbstractInterResponse](./abstractinterresponse) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αποκρίσεις ενδοτραπεζικών συναλλαγών. |
+| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με επαναλαμβανόμενα αιτήματα ενδοτραπεζικών συναλλαγών. |
+| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με επαναλαμβανόμενες αποκρίσεις ενδοτραπεζικών συναλλαγών. |
+| [InterCancellationRequest](./intercancellationrequest) | Κλάση αιτήματος ακύρωσης ενδοτραπεζικής μεταφοράς. |
+| [InterCancellationResponse](./intercancellationresponse) | Κλάση απόκρισης ακύρωσης ενδοτραπεζικής μεταφοράς. |
+| [InterModRequest](./intermodrequest) | Κλάση αιτήματος τροποποίησης διατραπεζικής μεταφοράς. |
+| [InterModResponse](./intermodresponse) | Κλάση απόκρισης τροποποίησης διατραπεζικής μεταφοράς. |
+| [InterRequest](./interrequest) | Κλάση αιτήματος διατραπεζικής μεταφοράς. |
+| [InterResponse](./interresponse) | Κλάση απόκρισης διατραπεζικής μεταφοράς. |
+| [InterSyncRequest](./intersyncrequest) | Κλάση αιτήματος συγχρονισμού διατραπεζικής συναλλαγής. |
+| [InterSyncResponse](./intersyncresponse) | Κλάση απόκρισης συγχρονισμού διατραπεζικής συναλλαγής. |
+| [InterTransactionRequest](./intertransactionrequest) | Κλάση αιτήματος συναλλαγής διατραπεζικής μεταφοράς. |
+| [InterTransactionResponse](./intertransactionresponse) | Κλάση απόκρισης συναλλαγής διατραπεζικής μεταφοράς. |
+| [RecurringInterCancellationRequest](./recurringintercancellationrequest) | Κλάση αιτήματος ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [RecurringInterCancellationResponse](./recurringintercancellationresponse) | Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [RecurringInterModRequest](./recurringintermodrequest) | Κλάση αιτήματος επαναλαμβανόμενης διατραπεζικής τροποποίησης. |
+| [RecurringInterModResponse](./recurringintermodresponse) | Κλάση απόκρισης επαναλαμβανόμενης διατραπεζικής τροποποίησης. |
+| [RecurringInterRequest](./recurringinterrequest) | Κλάση αιτήματος επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [RecurringInterResponse](./recurringinterresponse) | Κλάση απόκρισης επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [RecurringInterSyncRequest](./recurringintersyncrequest) | Κλάση αιτήματος συγχρονισμού επαναλαμβανόμενης διατραπεζικής συναλλαγής. |
+| [RecurringInterSyncResponse](./recurringintersyncresponse) | Κλάση απόκρισης συγχρονισμού επαναλαμβανόμενης διατραπεζικής συναλλαγής. |
+| [RecurringInterTransactionRequest](./recurringintertransactionrequest) | Κλάση αιτήματος συναλλαγής επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
+| [RecurringInterTransactionResponse](./recurringintertransactionresponse) | Κλάση απόκρισης συναλλαγής επαναλαμβανόμενης διατραπεζικής μεταφοράς. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

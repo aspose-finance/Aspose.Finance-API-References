@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDeliveryId τάξη. Αυτή η κλάση προσδιορίζει μια περίπτωση παράδοσης λογαριασμού και προτείνει πότε εμφανίστηκε ο λογαριασμός.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση προσδιορίζει μια περίπτωση παράδοσης λογαριασμού και υποδεικνύει πότε ο λογαριασμός ελήφθη."
 type: docs
 weight: 1610
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId class
 
-Αυτή η κλάση προσδιορίζει μια περίπτωση παράδοσης λογαριασμού και προτείνει πότε εμφανίστηκε ο λογαριασμός.
+Αυτή η κλάση προσδιορίζει μια περίπτωση παράδοσης λογαριασμού και υποδεικνύει πότε ο λογαριασμός ελήφθη.
 
 ```csharp
 public class PresentmentDeliveryId
@@ -16,21 +16,21 @@ public class PresentmentDeliveryId
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDeliveryId](presentmentdeliveryid/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDeliveryId` τάξη. |
+| [PresentmentDeliveryId](presentmentdeliveryid)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDeliveryId`](../presentmentdeliveryid). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/) { get; set; } | Λαμβάνει ή ορίζει το λογαριασμό από το δεδομένο biler |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
-| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα κατά την οποία ο λογαριασμός έγινε διαθέσιμος στον πελάτη του αιτούντος. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid) { get; set; } | Λαμβάνει ή ορίζει το τιμολόγιο από τον δεδομένο χρεωστή. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα κατά την οποία το τιμολόγιο διατέθηκε στον πελάτη του αιτούντος. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

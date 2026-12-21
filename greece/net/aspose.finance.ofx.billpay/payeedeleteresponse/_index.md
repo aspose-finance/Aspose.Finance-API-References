@@ -1,14 +1,14 @@
 ---
-title: Class PayeeDeleteResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeDeleteResponse τάξη. Κατηγορία απόκρισης διαγραφής δικαιούχου πληρωμής.
+title: "PayeeDeleteResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης διαγραφής δικαιούχου."
 type: docs
 weight: 960
 url: /el/net/aspose.finance.ofx.billpay/payeedeleteresponse/
 ---
 ## PayeeDeleteResponse class
 
-Κατηγορία απόκρισης διαγραφής δικαιούχου πληρωμής.
+Κλάση απάντησης διαγραφής δικαιούχου.
 
 ```csharp
 public class PayeeDeleteResponse : AbstractPayeeResponse
@@ -16,20 +16,20 @@ public class PayeeDeleteResponse : AbstractPayeeResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeDeleteResponse](payeedeleteresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PayeeDeleteResponse` τάξη. |
+| [PayeeDeleteResponse](payeedeleteresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PayeeDeleteResponse`](../payeedeleteresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εγγραφής που έχει εκχωρηθεί στον διακομιστή για αυτήν την εγγραφή δικαιούχου πληρωμής. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | Λαμβάνει ή ορίζει το ID εγγραφής που εκχωρεί ο διακομιστής για αυτήν την εγγραφή δικαιούχου. |
 
 ### Δείτε επίσης
 
-* class [AbstractPayeeResponse](../abstractpayeeresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPayeeResponse](../abstractpayeeresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

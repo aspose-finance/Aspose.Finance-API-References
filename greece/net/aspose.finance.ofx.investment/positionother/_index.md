@@ -1,14 +1,14 @@
 ---
-title: Class PositionOther
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionOther τάξη. Επενδυτική θέση άλλη κατηγορία.
+title: "PositionOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία θέσης επένδυσης άλλης."
 type: docs
 weight: 3410
 url: /el/net/aspose.finance.ofx.investment/positionother/
 ---
 ## PositionOther class
 
-Επενδυτική θέση άλλη κατηγορία.
+Κατηγορία θέσης επένδυσης άλλης.
 
 ```csharp
 public class PositionOther : AbstractPositionBase
@@ -16,20 +16,20 @@ public class PositionOther : AbstractPositionBase
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PositionOther](positionother/)() | Αρχικοποιεί μια νέα παρουσία του`PositionOther` τάξη. |
+| [PositionOther](positionother)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PositionOther`](../positionother). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Ανακτά ή ορίζει το [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
 
 ### Δείτε επίσης
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

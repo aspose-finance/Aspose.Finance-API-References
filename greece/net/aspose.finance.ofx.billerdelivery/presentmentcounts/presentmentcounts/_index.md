@@ -1,14 +1,14 @@
 ---
-title: PresentmentCounts.PresentmentCounts
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentCounts κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentCounts τάξη.
+title: "PresentmentCounts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentcounts κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentcounts/presentmentcounts/
 ---
 ## PresentmentCounts constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentCounts`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`PresentmentCounts`](../../presentmentcounts) κλάσης.
 
 ```csharp
 public PresentmentCounts()
@@ -16,8 +16,8 @@ public PresentmentCounts()
 
 ### Δείτε επίσης
 
-* class [PresentmentCounts](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

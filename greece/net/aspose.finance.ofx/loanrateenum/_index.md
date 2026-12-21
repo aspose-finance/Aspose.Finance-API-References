@@ -1,30 +1,30 @@
 ---
-title: Enum LoanRateEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanRateEnum αρίθμηση. Αριθμός τύπου επιτόκιο δανείου.
+title: "LoanRateEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου επιτοκίου δανείου."
 type: docs
 weight: 4110
 url: /el/net/aspose.finance.ofx/loanrateenum/
 ---
 ## LoanRateEnum enumeration
 
-Αριθμός τύπου επιτόκιο δανείου.
+Enum τύπου επιτοκίου δανείου.
 
 ```csharp
 public enum LoanRateEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| FIXED | `0` | Σταθερό επιτόκιο για τη διάρκεια ζωής του δανείου |
-| FLOATING | `1` | Κυμαινόμενο επιτόκιο |
-| ARM | `2` | Ρυθμιζόμενο επιτόκιο υποθήκη |
+| FIXED | `0` | Σταθερό επιτόκιο για όλη τη διάρκεια του δανείου |
+| FLOATING | `1` | Μεταβλητό επιτόκιο |
+| ARM | `2` | Δάνειο με ρυθμιζόμενο επιτόκιο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

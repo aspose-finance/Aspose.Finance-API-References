@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.EveningPhone
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον απογευματινό αριθμό τηλεφώνου.
+title: "Τηλέφωνο Βραδιάς"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον βραδινό τηλεφωνικό αριθμό."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/eveningphone/
 ---
 ## EnrollRequest.EveningPhone property
 
-Λαμβάνει ή ορίζει τον απογευματινό αριθμό τηλεφώνου.
+Λαμβάνει ή ορίζει τον βραδινό τηλεφωνικό αριθμό.
 
 ```csharp
 public string EveningPhone { get; set; }
@@ -16,8 +16,8 @@ public string EveningPhone { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class IntraCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraCancellationResponse τάξη. Κατηγορία απάντησης ακύρωσης ενδοτραπεζικής μεταφοράς.
+title: "IntraCancellationResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης ακύρωσης ενδοτραπεζικής μεταφοράς."
 type: docs
 weight: 440
 url: /el/net/aspose.finance.ofx.bank/intracancellationresponse/
 ---
 ## IntraCancellationResponse class
 
-Κατηγορία απάντησης ακύρωσης ενδοτραπεζικής μεταφοράς.
+Κλάση απόκρισης ακύρωσης ενδοτραπεζικής μεταφοράς.
 
 ```csharp
 public class IntraCancellationResponse : AbstractIntraResponse
@@ -16,20 +16,20 @@ public class IntraCancellationResponse : AbstractIntraResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IntraCancellationResponse](intracancellationresponse/)() | Αρχικοποιεί μια νέα παρουσία του`IntraCancellationResponse` τάξη. |
+| [IntraCancellationResponse](intracancellationresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`IntraCancellationResponse`](../intracancellationresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της μεταφοράς που θέλει να ακυρώσει ο χρήστης. |
+| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID της μεταφοράς που θέλει να ακυρώσει ο χρήστης. |
 
 ### Δείτε επίσης
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Invoice.InvoiceDescription
-second_title: Aspose.Finance for .NET API Reference
-description: Invoice ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή του τιμολογίου.
+title: "InvoiceDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή του τιμολογίου."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/invoice/invoicedescription/
@@ -16,8 +16,8 @@ public string InvoiceDescription { get; set; }
 
 ### Δείτε επίσης
 
-* class [Invoice](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../invoice/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

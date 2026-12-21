@@ -1,31 +1,31 @@
 ---
-title: Enum PaymentInstrumentEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrumentEnum αρίθμηση. Αριθμός τύπου μέσου πληρωμής.
+title: "PaymentInstrumentEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαρίθμηση τύπου μέσου πληρωμής."
 type: docs
 weight: 1910
 url: /el/net/aspose.finance.ofx.billerdirectory/paymentinstrumentenum/
 ---
 ## PaymentInstrumentEnum enumeration
 
-Αριθμός τύπου μέσου πληρωμής.
+Απαρίθμηση τύπου μέσου πληρωμής.
 
 ```csharp
 public enum PaymentInstrumentEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| CONCENTRATOR | `0` | Οργανισμός που έχει συνάψει επιχειρηματική συμφωνία με τον χρεώστη για να στείλει κεφάλαια στον χρεώστη και συμβουλές για εμβάσματα. |
-| CHECKINGACCOUNT | `1` | Προσχέδιο σε λογαριασμό κατάθεσης όψεως (ΗΠΑ) |
-| CREDITCARD | `2` | Πληρωμή με Auth/Διακανονισμός με χρήση δικτύων πιστωτικών καρτών |
-| ECOIN | `3` | Πρωτόκολλο πληρωμής με ηλεκτρονικά μετρητά |
+| CONCENTRATOR | `0` | Οργανισμός που έχει επιχειρηματική συμφωνία με τον χρεωστή για την αποστολή κεφαλαίων και ειδοποιήσεων πληρωμής στον χρεωστή. |
+| CHECKINGACCOUNT | `1` | Πρόχειρο σε λογαριασμό κατάθεσης κατά απαίτηση (ΗΠΑ). |
+| CREDITCARD | `2` | Πληρωμή με Auth/Settle χρησιμοποιώντας δίκτυα πιστωτικών καρτών. |
+| ECOIN | `3` | Πρωτόκολλο πληρωμής με ηλεκτρονικό χρήμα. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

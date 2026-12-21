@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeRequest.ClientDate
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeRequest ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της αίτησης από τον υπολογιστήπελάτη.
+title: "ClientDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία και ώρα του αιτήματος από τον υπολογιστή του πελάτη."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signon/mfachallengerequest/clientdate/
 ---
 ## MFAChallengeRequest.ClientDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της αίτησης από τον υπολογιστή-πελάτη.
+Λαμβάνει ή ορίζει την ημερομηνία και ώρα του αιτήματος από τον υπολογιστή του πελάτη.
 
 ```csharp
 public string ClientDate { get; set; }
@@ -16,8 +16,8 @@ public string ClientDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [MFAChallengeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../mfachallengerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

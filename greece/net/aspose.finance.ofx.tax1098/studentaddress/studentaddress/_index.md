@@ -1,14 +1,14 @@
 ---
-title: StudentAddress.StudentAddress
-second_title: Aspose.Finance for .NET API Reference
-description: StudentAddress κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStudentAddress τάξη.
+title: "StudentAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης StudentAddressaspose.finance.ofx.tax1098/studentaddress."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1098/studentaddress/studentaddress/
 ---
 ## StudentAddress constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StudentAddress`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`StudentAddress`](../../studentaddress).
 
 ```csharp
 public StudentAddress()
@@ -16,8 +16,8 @@ public StudentAddress()
 
 ### Δείτε επίσης
 
-* class [StudentAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

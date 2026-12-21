@@ -1,7 +1,7 @@
 ---
-title: Status.Code
-second_title: Aspose.Finance for .NET API Reference
-description: Status ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό σφάλματος.
+title: "Code"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κωδικό σφάλματος."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/status/code/
@@ -16,8 +16,8 @@ public string Code { get; set; }
 
 ### Δείτε επίσης
 
-* class [Status](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../status/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

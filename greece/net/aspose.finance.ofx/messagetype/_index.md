@@ -1,14 +1,14 @@
 ---
-title: Class MessageType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.MessageType τάξη. Κατηγορία τύπου συμβολοσειράς μηνύματος.
+title: "MessageType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση τύπου συμβολοσειράς μηνύματος."
 type: docs
 weight: 4180
 url: /el/net/aspose.finance.ofx/messagetype/
 ---
 ## MessageType class
 
-Κατηγορία τύπου συμβολοσειράς μηνύματος.
+Κλάση τύπου συμβολοσειράς μηνύματος.
 
 ```csharp
 public class MessageType : AbstractStringType
@@ -16,20 +16,20 @@ public class MessageType : AbstractStringType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageType](messagetype/)() | Αρχικοποιεί μια νέα παρουσία του`MessageType` τάξη. |
+| [MessageType](messagetype)() | Δημιουργεί μια νέα παρουσία της κλάσης [`MessageType`](../messagetype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Λαμβάνει ή ορίζει την τιμή συμβολοσειράς. |
 
 ### Δείτε επίσης
 
-* class [AbstractStringType](../abstractstringtype/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

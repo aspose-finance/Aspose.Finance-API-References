@@ -1,14 +1,14 @@
 ---
-title: WireRequest.WireRequest
-second_title: Aspose.Finance for .NET API Reference
-description: WireRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWireRequest τάξη.
+title: "WireRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης WireRequestaspose.finance.ofx.wiretransfer/wirerequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.wiretransfer/wirerequest/wirerequest/
 ---
 ## WireRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`WireRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`WireRequest`](../../wirerequest).
 
 ```csharp
 public WireRequest()
@@ -16,8 +16,8 @@ public WireRequest()
 
 ### Δείτε επίσης
 
-* class [WireRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

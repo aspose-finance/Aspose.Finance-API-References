@@ -1,14 +1,14 @@
 ---
-title: InlineFootnote.ContinuedAt
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFootnote ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς συνέχειας τουInlineFootnote .
+title: "ContinuedAt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το id συνέχειας αναφοράς του InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.inline/inlinefootnote/continuedat/
 ---
 ## InlineFootnote.ContinuedAt property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς συνέχειας του[`InlineFootnote`](../) .
+Λαμβάνει ή ορίζει το id συνέχειας αναφοράς του [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string ContinuedAt { get; set; }
@@ -16,8 +16,8 @@ public string ContinuedAt { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineFootnote](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

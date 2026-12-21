@@ -1,29 +1,29 @@
 ---
-title: Enum PositionTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionTypeEnum αρίθμηση. Αριθμός τύπου θέσης.
+title: "PositionTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος θέσης enum."
 type: docs
 weight: 3430
 url: /el/net/aspose.finance.ofx.investment/positiontypeenum/
 ---
 ## PositionTypeEnum enumeration
 
-Αριθμός τύπου θέσης.
+Τύπος θέσης enum.
 
 ```csharp
 public enum PositionTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| LONG | `0` | Στήριγμα για επιλογές, Long για όλα τα άλλα. |
-| SHORT | `1` | Writer για επιλογές, Short για όλα τα άλλα. |
+| LONG | `0` | Κάτοχος για επιλογές, Long για όλες τις άλλες. |
+| SHORT | `1` | Writer για επιλογές, Short για όλες τις άλλες. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

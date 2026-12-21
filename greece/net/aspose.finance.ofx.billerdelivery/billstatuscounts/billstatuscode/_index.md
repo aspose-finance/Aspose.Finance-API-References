@@ -1,14 +1,14 @@
 ---
-title: BillStatusCounts.BillStatusCode
-second_title: Aspose.Finance for .NET API Reference
-description: BillStatusCounts ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό κατάστασης λογαριασμού.
+title: "BillStatusCode"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει τον κωδικό κατάστασης του τιμολογίου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/
 ---
 ## BillStatusCounts.BillStatusCode property
 
-Λαμβάνει ή ορίζει τον κωδικό κατάστασης λογαριασμού.
+Ανακτά ή ορίζει τον κωδικό κατάστασης του τιμολογίου.
 
 ```csharp
 public BillStatusCodeEnum BillStatusCode { get; set; }
@@ -16,9 +16,9 @@ public BillStatusCodeEnum BillStatusCode { get; set; }
 
 ### Δείτε επίσης
 
-* enum [BillStatusCodeEnum](../../billstatuscodeenum/)
-* class [BillStatusCounts](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [BillStatusCodeEnum](../../billstatuscodeenum)
+* class [BillStatusCounts](../../billstatuscounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

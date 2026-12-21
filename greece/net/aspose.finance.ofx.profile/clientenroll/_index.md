@@ -1,14 +1,14 @@
 ---
-title: Class ClientEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ClientEnroll τάξη. Υποστηρίζεται η εγγραφή βάσει πελάτη.
+title: "ClientEnroll"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Υποστηρίζεται εγγραφή βασισμένη σε πελάτη."
 type: docs
 weight: 4440
 url: /el/net/aspose.finance.ofx.profile/clientenroll/
 ---
 ## ClientEnroll class
 
-Υποστηρίζεται η εγγραφή βάσει πελάτη.
+Υποστηρίζεται εγγραφή βασισμένη σε πελάτη.
 
 ```csharp
 public class ClientEnroll
@@ -16,19 +16,19 @@ public class ClientEnroll
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientEnroll](clientenroll/)() | Αρχικοποιεί μια νέα παρουσία του`ClientEnroll` τάξη. |
+| [ClientEnroll](clientenroll)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`ClientEnroll`](../clientenroll). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired/) { get; set; } | Λαμβάνει ή ορίζει εάν απαιτείται αριθμός λογαριασμού ως μέρος της εγγραφής. |
+| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired) { get; set; } | Λαμβάνει ή ορίζει εάν απαιτείται αριθμός λογαριασμού ως μέρος της εγγραφής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

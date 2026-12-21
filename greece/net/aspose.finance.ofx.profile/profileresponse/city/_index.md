@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.City
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse ιδιοκτησία. Λαμβάνει ή ορίζει την πόλη διεύθυνσης FI.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη της διεύθυνσης FI."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.profile/profileresponse/city/
 ---
 ## ProfileResponse.City property
 
-Λαμβάνει ή ορίζει την πόλη διεύθυνσης FI.
+Λαμβάνει ή ορίζει την πόλη της διεύθυνσης FI.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProfileResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

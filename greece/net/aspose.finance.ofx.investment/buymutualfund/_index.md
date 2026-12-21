@@ -1,14 +1,14 @@
 ---
-title: Class BuyMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.BuyMutualFund τάξη. Κατηγορία συναλλαγών αγοράς αμοιβαίων κεφαλαίων επένδυσης.
+title: "BuyMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συναλλαγής αγοράς αμοιβαίου κεφαλαίου επένδυσης."
 type: docs
 weight: 2700
 url: /el/net/aspose.finance.ofx.investment/buymutualfund/
 ---
 ## BuyMutualFund class
 
-Κατηγορία συναλλαγών αγοράς αμοιβαίων κεφαλαίων επένδυσης.
+Κλάση συναλλαγής αγοράς αμοιβαίου κεφαλαίου επένδυσης.
 
 ```csharp
 public class BuyMutualFund : AbstractInvestmentBuyTransaction
@@ -16,22 +16,22 @@ public class BuyMutualFund : AbstractInvestmentBuyTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BuyMutualFund](buymutualfund/)() | Αρχικοποιεί μια νέα παρουσία του`BuyMutualFund` τάξη. |
+| [BuyMutualFund](buymutualfund)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BuyMutualFund`](../buymutualfund). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/buymutualfund/buytype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/buymutualfund/relatefitransactionid/) { get; set; } | Λαμβάνει ή ορίζει τις σχετικές συναλλαγές που σχετίζονται με ανταλλαγές αμοιβαίων κεφαλαίων. |
+| [BuyType](../../aspose.finance.ofx.investment/buymutualfund/buytype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/buymutualfund/relatefitransactionid) { get; set; } | Λαμβάνει ή ορίζει τις συναφείς συναλλαγές που σχετίζονται με ανταλλαγές αμοιβαίων κεφαλαίων. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

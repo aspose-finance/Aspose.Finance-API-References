@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetContextById
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Λαμβάνει το περιβάλλον που έχει το καθορισμένο αναγνωριστικό.
+title: "GetContextById"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το context που έχει το συγκεκριμένο id."
 type: docs
 weight: 210
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontextbyid/
 ---
 ## InlineXbrlDocument.GetContextById method
 
-Λαμβάνει το περιβάλλον που έχει το καθορισμένο αναγνωριστικό.
+Λαμβάνει το context που έχει το συγκεκριμένο id.
 
 ```csharp
 public Context GetContextById(string id)
@@ -18,15 +18,15 @@ public Context GetContextById(string id)
 | --- | --- | --- |
 | id | String | Αναγνωριστικό περιβάλλοντος |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το περιεχόμενο.
+Το περιβάλλον.
 
 ### Δείτε επίσης
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

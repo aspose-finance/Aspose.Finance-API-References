@@ -1,14 +1,14 @@
 ---
-title: BankMailResponse.BankMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBankMailResponse τάξη.
+title: "BankMailResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο στιγμιότυπο της κλάσης BankMailResponseaspose.finance.ofx.bank/bankmailresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
 ---
 ## BankMailResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BankMailResponse`](../) τάξη.
+Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`BankMailResponse`](../../bankmailresponse).
 
 ```csharp
 public BankMailResponse()
@@ -16,8 +16,8 @@ public BankMailResponse()
 
 ### Δείτε επίσης
 
-* class [BankMailResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../bankmailresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankMailResponse](../../bankmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

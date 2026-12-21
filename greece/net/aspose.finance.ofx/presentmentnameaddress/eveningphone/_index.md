@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.EveningPhone
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress ιδιοκτησία. Λαμβάνει ή ορίζει τον απογευματινό αριθμό τηλεφώνου του πελάτη.
+title: "Τηλέφωνο Βραδιάς"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον βραδινό αριθμό τηλεφώνου του πελάτη."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/eveningphone/
 ---
 ## PresentmentNameAddress.EveningPhone property
 
-Λαμβάνει ή ορίζει τον απογευματινό αριθμό τηλεφώνου του πελάτη.
+Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου βραδιάς του πελάτη.
 
 ```csharp
 public string EveningPhone { get; set; }
@@ -16,8 +16,8 @@ public string EveningPhone { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

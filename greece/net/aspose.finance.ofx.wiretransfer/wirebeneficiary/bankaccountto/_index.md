@@ -1,14 +1,14 @@
 ---
-title: WireBeneficiary.BankAccountTo
-second_title: Aspose.Finance for .NET API Reference
-description: WireBeneficiary ιδιοκτησία. Λαμβάνει ή ορίζει το σεBankAccount .
+title: "BankAccountTo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το to του BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto/
 ---
 ## WireBeneficiary.BankAccountTo property
 
-Λαμβάνει ή ορίζει το σε[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+Λαμβάνει ή ορίζει το to του [`BankAccount`](../../../aspose.finance.ofx/bankaccount).
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
@@ -16,9 +16,9 @@ public BankAccount BankAccountTo { get; set; }
 
 ### Δείτε επίσης
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [WireBeneficiary](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [WireBeneficiary](../../wirebeneficiary)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

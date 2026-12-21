@@ -1,31 +1,31 @@
 ---
-title: Enum DebtClassEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.DebtClassEnum αρίθμηση. Αριθμός ταξινόμησης χρέους.
+title: "DebtClassEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum ταξινόμησης χρέους."
 type: docs
 weight: 5050
 url: /el/net/aspose.finance.ofx.securitieslist/debtclassenum/
 ---
 ## DebtClassEnum enumeration
 
-Αριθμός ταξινόμησης χρέους.
+Enum ταξινόμησης χρέους.
 
 ```csharp
 public enum DebtClassEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| TREASURY | `0` | Treasury |
+| TREASURY | `0` | Κυβερνητικό |
 | MUNICIPAL | `1` | Δημοτικό |
-| CORPORATE | `2` | Εταιρική |
+| CORPORATE | `2` | Εταιρικό |
 | OTHER | `3` | Άλλο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

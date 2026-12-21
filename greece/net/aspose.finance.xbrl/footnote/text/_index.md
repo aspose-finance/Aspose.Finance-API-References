@@ -1,7 +1,7 @@
 ---
-title: Footnote.Text
-second_title: Aspose.Finance for .NET API Reference
-description: Footnote ιδιοκτησία. Λαμβάνει ή ορίζει το κείμενο της υποσημείωσης.
+title: "Text"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το κείμενο της υποσημείωσης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/footnote/text/
@@ -16,8 +16,8 @@ public string Text { get; set; }
 
 ### Δείτε επίσης
 
-* class [Footnote](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnote/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

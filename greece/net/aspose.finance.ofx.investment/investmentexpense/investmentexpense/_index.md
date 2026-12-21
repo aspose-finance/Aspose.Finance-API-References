@@ -1,14 +1,14 @@
 ---
-title: InvestmentExpense.InvestmentExpense
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentExpense κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentExpense τάξη.
+title: "InvestmentExpense"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της InvestmentExpenseaspose.finance.ofx.investment/investmentexpense κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentexpense/investmentexpense/
 ---
 ## InvestmentExpense constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentExpense`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`InvestmentExpense`](../../investmentexpense) κλάσης.
 
 ```csharp
 public InvestmentExpense()
@@ -16,8 +16,8 @@ public InvestmentExpense()
 
 ### Δείτε επίσης
 
-* class [InvestmentExpense](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentexpense/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentExpense](../../investmentexpense)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,29 +1,29 @@
 ---
-title: Enum CorrectiveActionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CorrectiveActionEnum αρίθμηση. Αριθμός διορθωτικών ενεργειών.
+title: "CorrectiveActionEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμός διορθωτικής ενέργειας."
 type: docs
 weight: 1940
 url: /el/net/aspose.finance.ofx/correctiveactionenum/
 ---
 ## CorrectiveActionEnum enumeration
 
-Αριθμός διορθωτικών ενεργειών.
+Απαριθμός διορθωτικής ενέργειας.
 
 ```csharp
 public enum CorrectiveActionEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| REPLACE | `0` | Αντικατάσταση |
+| REPLACE | `0` | Replace |
 | DELETE | `1` | Delete |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

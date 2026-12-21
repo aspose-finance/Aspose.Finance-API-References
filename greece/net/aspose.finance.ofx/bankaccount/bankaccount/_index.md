@@ -1,14 +1,14 @@
 ---
-title: BankAccount.BankAccount
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccount κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBankAccount τάξη.
+title: "BankAccount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/bankaccount/bankaccount/
 ---
 ## BankAccount constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BankAccount`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`BankAccount`](../../bankaccount).
 
 ```csharp
 public BankAccount()
@@ -16,8 +16,8 @@ public BankAccount()
 
 ### Δείτε επίσης
 
-* class [BankAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../bankaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

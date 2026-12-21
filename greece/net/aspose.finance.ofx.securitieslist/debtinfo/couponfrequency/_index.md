@@ -1,7 +1,7 @@
 ---
-title: DebtInfo.CouponFrequency
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo ιδιοκτησία. Λαμβάνει ή ορίζει τη συχνότητα του κουπονιού.
+title: "CouponFrequency"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συχνότητα του κουπονιού."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/couponfrequency/
@@ -16,9 +16,9 @@ public CouponFrequencyEnum CouponFrequency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CouponFrequencyEnum](../../couponfrequencyenum/)
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CouponFrequencyEnum](../../couponfrequencyenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

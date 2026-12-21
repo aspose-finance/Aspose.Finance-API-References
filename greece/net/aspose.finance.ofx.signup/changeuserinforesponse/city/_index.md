@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoResponse.City
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoResponse ιδιοκτησία. Παίρνει ή ρυθμίζει την πόλη.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.signup/changeuserinforesponse/city/
 ---
 ## ChangeUserInfoResponse.City property
 
-Παίρνει ή ρυθμίζει την πόλη.
+Λαμβάνει ή ορίζει την πόλη.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

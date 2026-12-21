@@ -1,14 +1,14 @@
 ---
-title: CreditLineInfoType.CreditLineInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditLineInfoType τάξη.
+title: "CreditLineInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της CreditLineInfoTypeaspose.finance.ofx/creditlineinfotype κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/creditlineinfotype/creditlineinfotype/
 ---
 ## CreditLineInfoType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditLineInfoType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία του [`CreditLineInfoType`](../../creditlineinfotype) κλάσης.
 
 ```csharp
 public CreditLineInfoType()
@@ -16,8 +16,8 @@ public CreditLineInfoType()
 
 ### Δείτε επίσης
 
-* class [CreditLineInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AbstractSecurityInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.AbstractSecurityInfo τάξη. Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με πληροφορίες ασφαλείας.
+title: "AbstractSecurityInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για κλάσεις σχετικές με πληροφορίες ασφαλείας."
 type: docs
 weight: 5010
 url: /el/net/aspose.finance.ofx.securitieslist/abstractsecurityinfo/
 ---
 ## AbstractSecurityInfo class
 
-Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με πληροφορίες ασφαλείας.
+Αφηρημένη βασική κλάση για κλάσεις σχετικές με πληροφορίες ασφαλείας.
 
 ```csharp
 public abstract class AbstractSecurityInfo
@@ -16,13 +16,13 @@ public abstract class AbstractSecurityInfo
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralSecurityInfo`](../generalsecurityinfo/) . |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralSecurityInfo`](../generalsecurityinfo). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

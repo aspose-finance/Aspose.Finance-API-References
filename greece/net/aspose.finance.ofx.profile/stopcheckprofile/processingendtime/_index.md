@@ -1,14 +1,14 @@
 ---
-title: StopCheckProfile.ProcessingEndTime
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckProfile ιδιοκτησία. Λαμβάνει ή ορίζει την ώρα της ημέρας που τελειώνει η επεξεργασία εκείνης της ημέρας.
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ώρα της ημέρας που ολοκληρώνεται η επεξεργασία των ημερών."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.profile/stopcheckprofile/processingendtime/
 ---
 ## StopCheckProfile.ProcessingEndTime property
 
-Λαμβάνει ή ορίζει την ώρα της ημέρας που τελειώνει η επεξεργασία εκείνης της ημέρας.
+Λαμβάνει ή ορίζει την ώρα της ημέρας που λήγει η επεξεργασία της ημέρας.
 
 ```csharp
 public string ProcessingEndTime { get; set; }
@@ -16,8 +16,8 @@ public string ProcessingEndTime { get; set; }
 
 ### Δείτε επίσης
 
-* class [StopCheckProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

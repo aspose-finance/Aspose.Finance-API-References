@@ -1,14 +1,14 @@
 ---
-title: WireCancellationRequest.WireCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: WireCancellationRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWireCancellationRequest τάξη.
+title: "WireCancellationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.wiretransfer/wirecancellationrequest/wirecancellationrequest/
 ---
 ## WireCancellationRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`WireCancellationRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`WireCancellationRequest`](../../wirecancellationrequest) κλάση.
 
 ```csharp
 public WireCancellationRequest()
@@ -16,8 +16,8 @@ public WireCancellationRequest()
 
 ### Δείτε επίσης
 
-* class [WireCancellationRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireCancellationRequest](../../wirecancellationrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

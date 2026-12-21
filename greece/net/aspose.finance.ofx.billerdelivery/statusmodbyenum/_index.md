@@ -1,35 +1,35 @@
 ---
-title: Enum StatusModByEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.StatusModByEnum αρίθμηση. Η κατάσταση τροποποιήθηκε από τον αριθμό.
+title: "StatusModByEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαρίθμηση τροποποίησης κατάστασης από."
 type: docs
 weight: 1840
 url: /el/net/aspose.finance.ofx.billerdelivery/statusmodbyenum/
 ---
 ## StatusModByEnum enumeration
 
-Η κατάσταση τροποποιήθηκε από τον αριθμό.
+Απαρίθμηση τροποποίησης κατάστασης από.
 
 ```csharp
 public enum StatusModByEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| BILLPUBLISHERSR | `0` | Αντιπρόσωπος υπηρεσιών που ενεργεί για λογαριασμό του παρόχου πληρωμών. |
-| PMTPROVIDER | `1` | Πάροχος πληρωμών. |
-| PMTPROVIDERSR | `2` | Αντιπρόσωπος υπηρεσιών που ενεργεί για λογαριασμό του παρόχου πληρωμών. |
-| BILLER | `3` | Biller. |
-| BILLERSR | `4` | Αντιπρόσωπος σέρβις που ενεργεί για λογαριασμό του χρεώστη. |
+| BILLPUBLISHERSR | `0` | Αντιπρόσωπος υπηρεσίας που ενεργεί εκ μέρους του παρόχου πληρωμών. |
+| PMTPROVIDER | `1` | Πάροχος Πληρωμών. |
+| PMTPROVIDERSR | `2` | Αντιπρόσωπος υπηρεσίας που ενεργεί εκ μέρους του παρόχου πληρωμών. |
+| BILLER | `3` | Χρεωστής. |
+| BILLERSR | `4` | Αντιπρόσωπος υπηρεσίας που ενεργεί εκ μέρους του χρεωστή. |
 | CUSTOMER | `5` | πελάτης. |
-| CUSTAGENT | `6` | Ένας αυτοματοποιημένος πράκτορας λογισμικού που ενεργεί για λογαριασμό του πελάτη. |
-| BILLPUBLISHER | `7` | Bill Publisher. |
+| CUSTAGENT | `6` | Ένας αυτοματοποιημένος λογισμικός πράκτορας που ενεργεί εκ μέρους του πελάτη. |
+| BILLPUBLISHER | `7` | Εκδότης τιμολογίου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

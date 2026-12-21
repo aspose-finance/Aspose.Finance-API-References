@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest ιδιοκτησία. Λαμβάνει ή ορίζει την πιο πρόσφατη ημερομηνία για την οποία θα συμπεριληφθούν οι λογαριασμοί.
+title: "EndDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πιο πρόσφατη ημερομηνία για την οποία θα συμπεριληφθούν τα τιμολόγια."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/enddate/
 ---
 ## PresentmentListRequest.EndDate property
 
-Λαμβάνει ή ορίζει την πιο πρόσφατη ημερομηνία για την οποία θα συμπεριληφθούν οι λογαριασμοί.
+Λαμβάνει ή ορίζει την πιο πρόσφατη ημερομηνία για την οποία θα συμπεριληφθούν τα τιμολόγια.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentListRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ImageRequest.ImageRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ImageRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουImageRequest τάξη.
+title: "ImageRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ImageRequestaspose.finance.ofx.image/imagerequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.image/imagerequest/imagerequest/
 ---
 ## ImageRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ImageRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ImageRequest`](../../imagerequest).
 
 ```csharp
 public ImageRequest()
@@ -16,8 +16,8 @@ public ImageRequest()
 
 ### Δείτε επίσης
 
-* class [ImageRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Split.Split
-second_title: Aspose.Finance for .NET API Reference
-description: Split κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSplit τάξη.
+title: "Split"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης Splitaspose.finance.ofx.investment/split."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/split/split/
 ---
 ## Split constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Split`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Split`](../../split).
 
 ```csharp
 public Split()
@@ -16,8 +16,8 @@ public Split()
 
 ### Δείτε επίσης
 
-* class [Split](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../split/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

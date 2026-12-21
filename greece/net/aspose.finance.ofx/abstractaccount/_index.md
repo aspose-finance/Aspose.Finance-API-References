@@ -1,14 +1,14 @@
 ---
-title: Class AbstractAccount
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractAccount τάξη. Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με λογαριασμό.
+title: "AbstractAccount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με λογαριασμούς."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/abstractaccount/
 ---
 ## AbstractAccount class
 
-Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με λογαριασμό.
+Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με λογαριασμούς.
 
 ```csharp
 public abstract class AbstractAccount
@@ -16,7 +16,7 @@ public abstract class AbstractAccount
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

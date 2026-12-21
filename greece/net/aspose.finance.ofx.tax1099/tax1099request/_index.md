@@ -1,14 +1,14 @@
 ---
-title: Class Tax1099Request
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.Tax1099Request τάξη. Κατηγορία αιτήματος φόρου 1099. Αυτό ζητά όλους τους τύπους φορολογικών εντύπων 1099 από τον διακομιστή.
+title: "Tax1099Request"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αίτησης 1099. Αυτό ζητά όλα τα είδη φόρμας φόρου 1099 από τον διακομιστή."
 type: docs
 weight: 6080
 url: /el/net/aspose.finance.ofx.tax1099/tax1099request/
 ---
 ## Tax1099Request class
 
-Κατηγορία αιτήματος φόρου 1099. Αυτό ζητά όλους τους τύπους φορολογικών εντύπων 1099 από τον διακομιστή.
+Κλάση αίτησης 1099. Αυτό ζητά όλα τα είδη φόρμας φόρου 1099 από τον διακομιστή.
 
 ```csharp
 public class Tax1099Request
@@ -16,21 +16,21 @@ public class Tax1099Request
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1099Request](tax1099request/)() | Αρχικοποιεί μια νέα παρουσία του`Tax1099Request` τάξη. |
+| [Tax1099Request](tax1099request)() | Αρχικοποιεί μια νέα παρουσία της [`Tax1099Request`](../tax1099request) κλάσης. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1099/tax1099request/accountnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του παραλήπτη. |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099request/recipientid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό του παραλήπτη. |
-| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears/) { get; set; } | Λαμβάνει ή ορίζει το φορολογικό έτος των αιτούμενων εντύπων. |
+| [AccountNumber](../../aspose.finance.ofx.tax1099/tax1099request/accountnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του παραλήπτη. |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099request/recipientid) { get; set; } | Λαμβάνει ή ορίζει το ID του παραλήπτη. |
+| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears) { get; set; } | Λαμβάνει ή ορίζει το φορολογικό έτος των ζητούμενων εντύπων. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

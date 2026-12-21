@@ -1,14 +1,14 @@
 ---
-title: Class PaymentMailSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentMailSyncResponse τάξη. Κλάση απάντησης συγχρονισμού αλληλογραφίας πληρωμής.
+title: "PaymentMailSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης συγχρονισμού αλληλογραφίας πληρωμής."
 type: docs
 weight: 1150
 url: /el/net/aspose.finance.ofx.billpay/paymentmailsyncresponse/
 ---
 ## PaymentMailSyncResponse class
 
-Κλάση απάντησης συγχρονισμού αλληλογραφίας πληρωμής.
+Κλάση απόκρισης συγχρονισμού αλληλογραφίας πληρωμής.
 
 ```csharp
 public class PaymentMailSyncResponse : AbstractSyncResponse
@@ -16,23 +16,23 @@ public class PaymentMailSyncResponse : AbstractSyncResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentMailSyncResponse](paymentmailsyncresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentMailSyncResponse` τάξη. |
+| [PaymentMailSyncResponse](paymentmailsyncresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PaymentMailSyncResponse`](../paymentmailsyncresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | Ναι, εάν το διακριτικό στο αίτημα συγχρονισμού είναι παλαιότερο από την παλαιότερη καταχώριση στον πίνακα ιστορικού του διακομιστή. Σε αυτήν την περίπτωση, ορισμένες απαντήσεις έχουν χαθεί. Όχι εάν το διακριτικό στο αίτημα συγχρονισμού είναι νεότερο ή ταιριάζει με ένα διακριτικό στον διακομιστή πίνακας ιστορικού. |
-| [OfxExtension](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [PaymentMailTransactionResponses](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/paymentmailtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PaymentMailTransactionResponse`](../paymentmailtransactionresponse/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | Λαμβάνει ή ορίζει το νέο διακριτικό συγχρονισμού. |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | Ναι εάν το διακριτικό στο αίτημα συγχρονισμού είναι παλαιότερο από την πιο πρώιμη εγγραφή στον πίνακα ιστορικού του διακομιστή. Σε αυτήν την περίπτωση, κάποιες απαντήσεις έχουν χαθεί. Όχι εάν το διακριτικό στο αίτημα συγχρονισμού είναι νεότερο ή ταιριάζει με ένα διακριτικό στον πίνακα ιστορικού του διακομιστή. |
+| [OfxExtension](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [PaymentMailTransactionResponses](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/paymentmailtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PaymentMailTransactionResponse`](../paymentmailtransactionresponse). |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | Λαμβάνει ή ορίζει το νέο διακριτικό συγχρονισμού. |
 
 ### Δείτε επίσης
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

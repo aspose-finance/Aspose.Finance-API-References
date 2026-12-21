@@ -1,28 +1,28 @@
 ---
-title: XbrlInstance.GetAllLinkbaseRefCollections
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Λάβετε όλες τις συλλογές αναφοράς της βάσης σύνδεσης σε αναφορές παρουσίας xbrl και σχήματος.
+title: "GetAllLinkbaseRefCollections"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει όλες τις συλλογές αναφορών linkbase στο στιγμιότυπο XBRL και τις αναφορές σχήματος."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
 ---
 ## XbrlInstance.GetAllLinkbaseRefCollections method
 
-Λάβετε όλες τις συλλογές αναφοράς της βάσης σύνδεσης σε αναφορές παρουσίας xbrl και σχήματος.
+Λαμβάνει όλες τις συλλογές αναφορών linkbase στο στιγμιότυπο XBRL και τις αναφορές σχήματος.
 
 ```csharp
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Όλες οι συλλογές αναφοράς της βάσης σύνδεσης σε αναφορές στιγμιότυπων xbrl και σχημάτων.
+Όλες οι συλλογές αναφορών βάσης συνδέσμου στην παρουσία XBRL και στις αναφορές σχήματος.
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

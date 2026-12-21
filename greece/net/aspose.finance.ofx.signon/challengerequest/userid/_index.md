@@ -1,14 +1,14 @@
 ---
-title: ChallengeRequest.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη συμβολοσειρά αναγνώρισης χρήστη.
+title: "UserId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συμβολοσειρά ταυτοποίησης χρήστη."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.signon/challengerequest/userid/
 ---
 ## ChallengeRequest.UserId property
 
-Λαμβάνει ή ορίζει τη συμβολοσειρά αναγνώρισης χρήστη.
+Λαμβάνει ή ορίζει τη συμβολοσειρά ταυτοποίησης χρήστη.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChallengeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

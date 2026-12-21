@@ -1,7 +1,7 @@
 ---
-title: Employee.PostalCode
-second_title: Aspose.Finance for .NET API Reference
-description: Employee ιδιοκτησία. Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα του υπαλλήλου.
+title: "Ταχυδρομικός Κώδικας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα του υπαλλήλου."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.taxw2/employee/postalcode/
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ContextEntity.Identifier
-second_title: Aspose.Finance for .NET API Reference
-description: ContextEntity ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό οντότητας περιβάλλοντος.
+title: "Identifier"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό οντότητας περιβάλλοντος."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/contextentity/identifier/
@@ -16,8 +16,8 @@ public string Identifier { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContextEntity](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextentity/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

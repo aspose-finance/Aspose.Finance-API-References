@@ -1,14 +1,14 @@
 ---
-title: Class PayeeDeleteRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeDeleteRequest τάξη. Κατηγορία αιτήματος διαγραφής δικαιούχου πληρωμής.
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος διαγραφής δικαιούχου."
 type: docs
 weight: 950
 url: /el/net/aspose.finance.ofx.billpay/payeedeleterequest/
 ---
 ## PayeeDeleteRequest class
 
-Κατηγορία αιτήματος διαγραφής δικαιούχου πληρωμής.
+Κλάση αιτήματος διαγραφής δικαιούχου.
 
 ```csharp
 public class PayeeDeleteRequest : AbstractPayeeRequest
@@ -16,20 +16,20 @@ public class PayeeDeleteRequest : AbstractPayeeRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeDeleteRequest](payeedeleterequest/)() | Αρχικοποιεί μια νέα παρουσία του`PayeeDeleteRequest` τάξη. |
+| [PayeeDeleteRequest](payeedeleterequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PayeeDeleteRequest`](../payeedeleterequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeedeleterequest/payeelistid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εγγραφής που έχει εκχωρηθεί στον διακομιστή για αυτήν την εγγραφή δικαιούχου πληρωμής. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeedeleterequest/payeelistid) { get; set; } | Λαμβάνει ή ορίζει το ID εγγραφής που εκχωρεί ο διακομιστής για αυτήν την εγγραφή δικαιούχου. |
 
 ### Δείτε επίσης
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

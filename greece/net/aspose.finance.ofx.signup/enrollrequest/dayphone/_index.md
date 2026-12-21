@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.DayPhone
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ρυθμίζει τον αριθμό τηλεφώνου της ημέρας.
+title: "Τηλέφωνο Ημέρας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τηλεφωνικό αριθμό ημέρας."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/dayphone/
 ---
 ## EnrollRequest.DayPhone property
 
-Λαμβάνει ή ρυθμίζει τον αριθμό τηλεφώνου της ημέρας.
+Λαμβάνει ή ορίζει τον τηλεφωνικό αριθμό ημέρας.
 
 ```csharp
 public string DayPhone { get; set; }
@@ -16,8 +16,8 @@ public string DayPhone { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

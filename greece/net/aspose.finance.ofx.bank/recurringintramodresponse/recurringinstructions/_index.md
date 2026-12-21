@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraModResponse.RecurringInstructions
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraModResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοRecurringInstructions .
+title: "RecurringInstructions"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το RecurringInstructionsaspose.finance.ofx.bank/recurringintramodresponse/recurringinstructions."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.bank/recurringintramodresponse/recurringinstructions/
 ---
 ## RecurringIntraModResponse.RecurringInstructions property
 
-Λαμβάνει ή ορίζει το`RecurringInstructions` .
+Λαμβάνει ή ορίζει το `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
@@ -16,9 +16,9 @@ public RecurringInstructions RecurringInstructions { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions/)
-* class [RecurringIntraModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
+* class [RecurringIntraModResponse](../../recurringintramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

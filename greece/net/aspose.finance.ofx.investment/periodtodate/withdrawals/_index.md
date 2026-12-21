@@ -1,7 +1,7 @@
 ---
-title: PeriodToDate.Withdrawals
-second_title: Aspose.Finance for .NET API Reference
-description: PeriodToDate ιδιοκτησία. 
+title: "Withdrawals"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
@@ -14,9 +14,9 @@ public Withdrawals Withdrawals { get; set; }
 
 ### Δείτε επίσης
 
-* class [Withdrawals](../../withdrawals/)
-* class [PeriodToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

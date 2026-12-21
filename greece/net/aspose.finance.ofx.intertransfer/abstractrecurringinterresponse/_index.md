@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRecurringInterResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.AbstractRecurringInterResponse τάξη. Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες σχετικών με τις διατραπεζικές απαντήσεις.
+title: "AbstractRecurringInterResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με επαναλαμβανόμενες αποκρίσεις ενδοτραπεζικών συναλλαγών."
 type: docs
 weight: 2390
 url: /el/net/aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/
 ---
 ## AbstractRecurringInterResponse class
 
-Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες σχετικών με τις διατραπεζικές απαντήσεις.
+Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με επαναλαμβανόμενες αποκρίσεις ενδοτραπεζικών συναλλαγών.
 
 ```csharp
 public abstract class AbstractRecurringInterResponse
@@ -16,13 +16,13 @@ public abstract class AbstractRecurringInterResponse
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από διακομιστή για αυτό το μοντέλο. |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | Λαμβάνει ή ορίζει το ID που έχει εκχωρηθεί από τον διακομιστή για αυτό το μοντέλο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

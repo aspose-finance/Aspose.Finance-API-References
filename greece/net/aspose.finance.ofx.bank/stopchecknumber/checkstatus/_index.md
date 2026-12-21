@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.CheckStatus
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckNumber ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό κατάστασης για μεμονωμένο αίτημα ελέγχου διακοπής.
+title: "CheckStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κωδικό κατάστασης για το μεμονωμένο αίτημα διακοπής επιταγής."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.bank/stopchecknumber/checkstatus/
 ---
 ## StopCheckNumber.CheckStatus property
 
-Λαμβάνει ή ορίζει τον κωδικό κατάστασης για μεμονωμένο αίτημα ελέγχου διακοπής.
+Λαμβάνει ή ορίζει τον κωδικό κατάστασης για το μεμονωμένο αίτημα διακοπής επιταγής.
 
 ```csharp
 public CheckStatusEnum CheckStatus { get; set; }
@@ -16,9 +16,9 @@ public CheckStatusEnum CheckStatus { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CheckStatusEnum](../../checkstatusenum/)
-* class [StopCheckNumber](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CheckStatusEnum](../../checkstatusenum)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

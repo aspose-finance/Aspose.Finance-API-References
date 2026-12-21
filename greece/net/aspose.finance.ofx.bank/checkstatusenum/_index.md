@@ -1,31 +1,31 @@
 ---
-title: Enum CheckStatusEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.CheckStatusEnum αρίθμηση. Ελέγξτε τον αριθμό κατάστασης.
+title: "CheckStatusEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαρίθμηση κατάστασης ελέγχου."
 type: docs
 weight: 400
 url: /el/net/aspose.finance.ofx.bank/checkstatusenum/
 ---
 ## CheckStatusEnum enumeration
 
-Ελέγξτε τον αριθμό κατάστασης.
+Απαρίθμηση κατάστασης ελέγχου.
 
 ```csharp
 public enum CheckStatusEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| Status0 | `0` | OK |
-| Status1 | `1` | rejected |
-| Status100 | `2` | έλεγχος δεν βρέθηκε |
-| Status101 | `3` | έλεγχος έχει ήδη αναρτηθεί |
+| Status0 | `0` | Εντάξει |
+| Status1 | `1` | Απορρίφθηκε |
+| Status100 | `2` | η επιταγή δεν βρέθηκε |
+| Status101 | `3` | η επιταγή έχει ήδη καταχωρηθεί |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

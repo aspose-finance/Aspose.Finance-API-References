@@ -1,14 +1,14 @@
 ---
-title: Tax1099OID_V100.OriginalIssueDiscount
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099OID_V100 ιδιοκτησία. Λαμβάνει ή ορίζει την αρχική έκπτωση έκδοσης.
+title: "OriginalIssueDiscount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την έκπτωση αρχικής έκδοσης."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.tax1099/tax1099oid_v100/originalissuediscount/
 ---
 ## Tax1099OID_V100.OriginalIssueDiscount property
 
-Λαμβάνει ή ορίζει την αρχική έκπτωση έκδοσης.
+Λαμβάνει ή ορίζει την έκπτωση αρχικής έκδοσης.
 
 ```csharp
 public string OriginalIssueDiscount { get; set; }
@@ -16,8 +16,8 @@ public string OriginalIssueDiscount { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099OID_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

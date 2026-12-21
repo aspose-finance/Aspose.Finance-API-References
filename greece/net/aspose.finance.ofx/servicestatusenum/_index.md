@@ -1,30 +1,30 @@
 ---
-title: Enum ServiceStatusEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ServiceStatusEnum αρίθμηση. Κατάσταση υπηρεσίας enum
+title: "ServiceStatusEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum κατάστασης υπηρεσίας"
 type: docs
 weight: 5270
 url: /el/net/aspose.finance.ofx/servicestatusenum/
 ---
 ## ServiceStatusEnum enumeration
 
-Κατάσταση υπηρεσίας enum
+Enum κατάστασης υπηρεσίας
 
 ```csharp
 public enum ServiceStatusEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| AVAIL | `0` | Διαθέσιμο, αλλά δεν έχει ζητηθεί ακόμη |
-| PEND | `1` | Ζητήθηκε, αλλά δεν είναι ακόμη διαθέσιμο |
+| AVAIL | `0` | Διαθέσιμο, αλλά ακόμη δεν έχει ζητηθεί |
+| PEND | `1` | Ζητημένο, αλλά ακόμη δεν είναι διαθέσιμο |
 | ACTIVE | `2` | Σε χρήση |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

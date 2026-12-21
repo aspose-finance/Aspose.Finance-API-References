@@ -1,14 +1,14 @@
 ---
-title: Investment401k.LoanInfos
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουLoanInfo .
+title: "LoanInfos"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του LoanInfoaspose.finance.ofx.investment/loaninfo."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.investment/investment401k/loaninfos/
 ---
 ## Investment401k.LoanInfos property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`LoanInfo`](../../loaninfo/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`LoanInfo`](../../loaninfo).
 
 ```csharp
 public List<LoanInfo> LoanInfos { get; set; }
@@ -16,9 +16,9 @@ public List<LoanInfo> LoanInfos { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInfo](../../loaninfo/)
-* class [Investment401k](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

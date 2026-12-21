@@ -1,7 +1,7 @@
 ---
-title: Class AccountInfoResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AccountInfoResponse τάξη. Κατηγορία απόκρισης πληροφοριών λογαριασμού.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία απόκρισης πληροφοριών λογαριασμού."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.ofx/accountinforesponse/
@@ -16,20 +16,20 @@ public class AccountInfoResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountInfoResponse](accountinforesponse/)() | Αρχικοποιεί μια νέα παρουσία του`AccountInfoResponse` τάξη. |
+| [AccountInfoResponse](accountinforesponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`AccountInfoResponse`](../accountinforesponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`AccountInfo`](../accountinfo/) . |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της τελευταίας ενημέρωσης στις πληροφορίες λογαριασμού στο διακομιστή. |
+| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`AccountInfo`](../accountinfo). |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα της τελευταίας ενημέρωσης των πληροφοριών λογαριασμού στον διακομιστή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

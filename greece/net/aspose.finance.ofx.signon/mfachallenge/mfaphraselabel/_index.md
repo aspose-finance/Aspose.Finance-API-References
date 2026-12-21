@@ -1,7 +1,7 @@
 ---
-title: MFAChallenge.MFAPhraseLabel
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallenge ιδιοκτησία. Λαμβάνει ή ορίζει την ερώτηση πρόκλησης κειμένου. Αυτό θα πρέπει να είναι όσο το δυνατόν πιο κατάλληλο για εμφάνιση στον χρήστη.
+title: "MFAPhraseLabel"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ερώτηση πρόκλησης κειμένου. Αυτό θα πρέπει να είναι όσο το δυνατόν πιο κατάλληλο για εμφάνιση στον χρήστη."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
@@ -16,8 +16,8 @@ public string MFAPhraseLabel { get; set; }
 
 ### Δείτε επίσης
 
-* class [MFAChallenge](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

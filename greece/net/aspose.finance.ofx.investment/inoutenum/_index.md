@@ -1,29 +1,29 @@
 ---
-title: Enum InOutEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InOutEnum αρίθμηση. Αριθμός τύπου ενέργειας μεταφοράς.
+title: "InOutEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος ενέργειας μεταφοράς enum."
 type: docs
 weight: 2850
 url: /el/net/aspose.finance.ofx.investment/inoutenum/
 ---
 ## InOutEnum enumeration
 
-Αριθμός τύπου ενέργειας μεταφοράς.
+Τύπος ενέργειας μεταφοράς enum.
 
 ```csharp
 public enum InOutEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| IN | `0` | Σε |
+| IN | `0` | In |
 | OUT | `1` | Out |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

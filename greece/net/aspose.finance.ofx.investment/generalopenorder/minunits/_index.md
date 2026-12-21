@@ -1,14 +1,14 @@
 ---
-title: GeneralOpenOrder.MinUnits
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder ιδιοκτησία. Λαμβάνει ή ορίζει τον ελάχιστο αριθμό μονάδων που πρέπει να συμπληρωθούν για την παραγγελία.
+title: "MinUnits"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον ελάχιστο αριθμό μονάδων που πρέπει να εκπληρωθούν για την εντολή."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.investment/generalopenorder/minunits/
 ---
 ## GeneralOpenOrder.MinUnits property
 
-Λαμβάνει ή ορίζει τον ελάχιστο αριθμό μονάδων που πρέπει να συμπληρωθούν για την παραγγελία.
+Λαμβάνει ή ορίζει τον ελάχιστο αριθμό μονάδων που πρέπει να εκπληρωθούν για την εντολή.
 
 ```csharp
 public string MinUnits { get; set; }
@@ -16,8 +16,8 @@ public string MinUnits { get; set; }
 
 ### Δείτε επίσης
 
-* class [GeneralOpenOrder](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

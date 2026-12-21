@@ -1,14 +1,14 @@
 ---
-title: Class Transfer
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.Transfer τάξη. Κατηγορία μεταφοράς επένδυσης.
+title: "Μεταφορά"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επένδυση μεταφορά class."
 type: docs
 weight: 3580
 url: /el/net/aspose.finance.ofx.investment/transfer/
 ---
 ## Transfer class
 
-Κατηγορία μεταφοράς επένδυσης.
+Επένδυση μεταφορά class.
 
 ```csharp
 public class Transfer : AbstractInvestmentTransaction
@@ -16,30 +16,30 @@ public class Transfer : AbstractInvestmentTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Transfer](transfer/)() | Αρχικοποιεί μια νέα παρουσία του`Transfer` τάξη. |
+| [Transfer](transfer)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`Transfer`](../transfer). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis/) { get; set; } | Λαμβάνει ή ορίζει τη βάση του μέσου κόστους αυτής της θέσης. |
-| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource/) { get; set; } | Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτήν την ασφάλεια σε αυτήν τη θέση. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο θέσης. |
-| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate/) { get; set; } | Λαμβάνει ή ορίζει την αρχική ημερομηνία αγοράς του τίτλου. |
-| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid/) { get; set; } | Λαμβάνει ή ορίζει το[`SecurityId`](./securityid/) . |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο δευτερεύοντος λογαριασμού για την ασφάλεια. |
-| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction/) { get; set; } | Λαμβάνει ή ορίζει την ενέργεια για μεταφορές. |
-| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice/) { get; set; } | Λαμβάνει ή ορίζει την τιμή ανά μονάδα που αναφέρεται συνήθως. Δεν περιλαμβάνει σήμανση/μαρκάρισμα. Τιμή μετοχής για μετοχές, αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή (όχι συμβόλαιο) για δικαιώματα προαίρεσης. |
-| [Units](../../aspose.finance.ofx.investment/transfer/units/) { get; set; } | Λαμβάνει ή ορίζει τις μονάδες. Για ενέργειες που βασίζονται σε ασφάλεια εκτός από τις διασπάσεις αποθεμάτων. Μετοχές για μετοχές, αμοιβαία κεφάλαια και άλλα. Ονομαστική αξία για ομόλογα. Συμβόλαια για επιλογές. |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis) { get; set; } | Λαμβάνει ή ορίζει τη μέση βάση κόστους αυτής της θέσης. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource) { get; set; } | Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτό το security σε αυτή τη θέση. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
+| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο θέσης. |
+| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate) { get; set; } | Λαμβάνει ή ορίζει την αρχική ημερομηνία αγοράς του τίτλου. |
+| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid) { get; set; } | Λαμβάνει ή ορίζει το [`SecurityId`](./securityid). |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity) { get; set; } | Λαμβάνει ή ορίζει τον τύπο υπολογαριασμού για το security. |
+| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction) { get; set; } | Λαμβάνει ή ορίζει τη δράση για τις μεταφορές. |
+| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice) { get; set; } | Λαμβάνει ή ορίζει την τιμή ανά κοινά αναφερόμενη μονάδα. Δεν περιλαμβάνει περιθώριο κέρδους/ζημίας. Τιμή μετοχής για μετοχές, αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή (όχι σύμβαση) για επιλογές. |
+| [Units](../../aspose.finance.ofx.investment/transfer/units) { get; set; } | Λαμβάνει ή ορίζει τις μονάδες. Για ενέργειες βάσει security εκτός από διαίρεση μετοχών. Μετοχές για μετοχές, αμοιβαία κεφάλαια και άλλα. Ονομαστική αξία για ομόλογα. Συμβάσεις για επιλογές. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

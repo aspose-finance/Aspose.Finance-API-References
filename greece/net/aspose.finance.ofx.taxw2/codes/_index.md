@@ -1,14 +1,14 @@
 ---
-title: Class Codes
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TaxW2.Codes τάξη. Κατηγορία κωδικού κωδικός και ποσό για το πλαίσιο 12.
+title: "Κώδικες"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κώδικας κλάσης και ποσό για το Πλαίσιο 12."
 type: docs
 weight: 6150
 url: /el/net/aspose.finance.ofx.taxw2/codes/
 ---
 ## Codes class
 
-Κατηγορία κωδικού, κωδικός και ποσό για το πλαίσιο 12.
+Κλάση κώδικα, κώδικας και ποσό για το Πλαίσιο 12.
 
 ```csharp
 public class Codes
@@ -16,20 +16,20 @@ public class Codes
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Codes](codes/)() | Αρχικοποιεί μια νέα παρουσία του`Codes` τάξη. |
+| [Codes](codes)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Codes`](../codes). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.ofx.taxw2/codes/code/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό πλαισίου 12. |
-| [CodeAmount](../../aspose.finance.ofx.taxw2/codes/codeamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό δολαρίων καταχώρισης πλαισίου 12. |
+| [Code](../../aspose.finance.ofx.taxw2/codes/code) { get; set; } | Λαμβάνει ή ορίζει τον κώδικα του πλαισίου 12. |
+| [CodeAmount](../../aspose.finance.ofx.taxw2/codes/codeamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό σε δολάρια της εγγραφής του πλαισίου 12. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

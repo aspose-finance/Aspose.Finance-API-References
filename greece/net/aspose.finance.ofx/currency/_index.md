@@ -1,14 +1,14 @@
 ---
-title: Class Currency
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Currency τάξη. Κατηγορία νομίσματος.
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Currency κλάση."
 type: docs
 weight: 2090
 url: /el/net/aspose.finance.ofx/currency/
 ---
 ## Currency class
 
-Κατηγορία νομίσματος.
+Currency κλάση.
 
 ```csharp
 public class Currency
@@ -16,20 +16,20 @@ public class Currency
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Currency](currency/)() | Αρχικοποιεί μια νέα παρουσία του`Currency` τάξη. |
+| [Currency](currency)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`Currency`](../currency). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate/) { get; set; } | Λαμβάνει ή ορίζει την αναλογία, με δεκαδικό συμβολισμό. |
-| [CurSym](../../aspose.finance.ofx/currency/cursym/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό νομίσματος. |
+| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | Λαμβάνει ή ορίζει το λόγο, σε δεκαδική μορφή. |
+| [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό του νομίσματος. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ContributionAmt.Value
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionAmt ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή.
+title: "Value"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/contributionamt/value/
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContributionAmt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

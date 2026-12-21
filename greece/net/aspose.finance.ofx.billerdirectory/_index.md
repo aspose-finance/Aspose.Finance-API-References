@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDirectory
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.BillerDirectory"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 50
@@ -8,20 +8,20 @@ url: /el/net/aspose.finance.ofx.billerdirectory/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [BillerInfo](./billerinfo/) | Αυτή η κλάση περιλαμβάνει πληροφορίες για έναν μεμονωμένο χρεώστη. |
-| [FindBillerRequest](./findbillerrequest/) | Εύρεση κλάσης αιτήματος χρεώστη. |
-| [FindBillerResponse](./findbillerresponse/) | Εύρεση κλάσης απόκρισης χρεώστη. |
-| [FindBillerTransactionRequest](./findbillertransactionrequest/) | Εύρεση κλάσης αιτήματος συναλλαγής χρεώστη. |
-| [FindBillerTransactionResponse](./findbillertransactionresponse/) | Εύρεση κλάσης απόκρισης συναλλαγής χρεώστη. |
-| [PaymentInstrument](./paymentinstrument/) | Κατηγορία μέσων πληρωμής. |
+| [BillerInfo](./billerinfo) | Αυτή η κλάση περιλαμβάνει πληροφορίες για έναν μόνο χρεωστή. |
+| [FindBillerRequest](./findbillerrequest) | Κλάση αιτήματος εύρεσης χρεωστή. |
+| [FindBillerResponse](./findbillerresponse) | Κλάση απάντησης εύρεσης χρεωστή. |
+| [FindBillerTransactionRequest](./findbillertransactionrequest) | Κλάση αιτήματος συναλλαγής εύρεσης χρεωστή. |
+| [FindBillerTransactionResponse](./findbillertransactionresponse) | Κλάση απάντησης συναλλαγής εύρεσης χρεωστή. |
+| [PaymentInstrument](./paymentinstrument) | Κλάση μέσου πληρωμής. |
 ## Απαρίθμηση
 
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
-| [PaymentInstrumentEnum](./paymentinstrumentenum/) | Αριθμός τύπου μέσου πληρωμής. |
+| [PaymentInstrumentEnum](./paymentinstrumentenum) | Απαρίθμηση τύπου μέσου πληρωμής. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

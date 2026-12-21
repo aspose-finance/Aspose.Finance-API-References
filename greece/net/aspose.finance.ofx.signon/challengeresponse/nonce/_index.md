@@ -1,14 +1,14 @@
 ---
-title: ChallengeResponse.Nonce
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeResponse ιδιοκτησία. Λαμβάνει ή ορίζει τα τυχαία δεδομένα που δημιουργούνται από τον διακομιστή.
+title: "Nonce"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα τυχαία δεδομένα που παράγονται από τον διακομιστή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.signon/challengeresponse/nonce/
 ---
 ## ChallengeResponse.Nonce property
 
-Λαμβάνει ή ορίζει τα τυχαία δεδομένα που δημιουργούνται από τον διακομιστή.
+Λαμβάνει ή ορίζει τα τυχαία δεδομένα που παράγονται από τον διακομιστή.
 
 ```csharp
 public string Nonce { get; set; }
@@ -16,8 +16,8 @@ public string Nonce { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChallengeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeResponse](../../challengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

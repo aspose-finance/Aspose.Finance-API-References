@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoRequest.Country
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό χώρας. Κωδικός χώρας 3 γραμμάτων από ISO/DIS3166.
+title: "Χώρα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κωδικό χώρας. 3-γράμματος κωδικός χώρας από το ISO/DIS-3166."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.signup/changeuserinforequest/country/
 ---
 ## ChangeUserInfoRequest.Country property
 
-Λαμβάνει ή ορίζει τον κωδικό χώρας. Κωδικός χώρας 3 γραμμάτων από ISO/DIS-3166.
+Λαμβάνει ή ορίζει τον κωδικό χώρας. 3-γράμματος κωδικός χώρας από το ISO/DIS-3166.
 
 ```csharp
 public string Country { get; set; }
@@ -16,8 +16,8 @@ public string Country { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

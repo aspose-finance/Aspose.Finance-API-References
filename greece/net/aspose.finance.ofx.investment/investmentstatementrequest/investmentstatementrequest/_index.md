@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequest.InvestmentStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentStatementRequest τάξη.
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της InvestmentStatementRequestaspose.finance.ofx.investment/investmentstatementrequest κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentstatementrequest/investmentstatementrequest/
 ---
 ## InvestmentStatementRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentStatementRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα της [`InvestmentStatementRequest`](../../investmentstatementrequest) κλάσης.
 
 ```csharp
 public InvestmentStatementRequest()
@@ -16,8 +16,8 @@ public InvestmentStatementRequest()
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

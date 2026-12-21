@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.ExportToXbrl
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Εξαγωγή σε αρχείο xbrl.
+title: "ExportToXbrl"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εξαγωγή σε αρχείο xbrl."
 type: docs
 weight: 160
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
@@ -16,13 +16,13 @@ public void ExportToXbrl(string fileName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου εγγράφου xbrl. |
+| fileName | String | Το όνομα αρχείου του εγγράφου xbrl. |
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -36,13 +36,13 @@ public void ExportToXbrl(Stream stream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | Stream | Η ροή του αρχείου εγγράφου xbrl. |
+| fileName | Ροή | Η ροή αρχείου του εγγράφου xbrl. |
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -54,15 +54,15 @@ public void ExportToXbrl(Stream stream)
 public XbrlDocument ExportToXbrl()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το αντικείμενο XbrlDocument.
 
 ### Δείτε επίσης
 
-* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

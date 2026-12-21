@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailSyncRequest.InvestmentMailSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentMailSyncRequest τάξη.
+title: "InvestmentMailSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης InvestmentMailSyncRequestaspose.finance.ofx.investment/investmentmailsyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentmailsyncrequest/investmentmailsyncrequest/
 ---
 ## InvestmentMailSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentMailSyncRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`InvestmentMailSyncRequest`](../../investmentmailsyncrequest).
 
 ```csharp
 public InvestmentMailSyncRequest()
@@ -16,8 +16,8 @@ public InvestmentMailSyncRequest()
 
 ### Δείτε επίσης
 
-* class [InvestmentMailSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

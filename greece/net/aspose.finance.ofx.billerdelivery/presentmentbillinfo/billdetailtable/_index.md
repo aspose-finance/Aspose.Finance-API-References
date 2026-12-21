@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillDetailTable
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει τοBillDetailTable .
+title: "BillDetailTable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το BillDetailTableaspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable/
 ---
 ## PresentmentBillInfo.BillDetailTable property
 
-Λαμβάνει ή ορίζει το`BillDetailTable` .
+Αποκτά ή ορίζει το `BillDetailTable`.
 
 ```csharp
 public BillDetailTable BillDetailTable { get; set; }
@@ -16,9 +16,9 @@ public BillDetailTable BillDetailTable { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillDetailTable](../../billdetailtable/)
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

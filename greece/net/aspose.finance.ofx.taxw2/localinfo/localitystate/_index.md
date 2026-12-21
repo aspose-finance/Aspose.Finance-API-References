@@ -1,14 +1,14 @@
 ---
-title: LocalInfo.LocalityState
-second_title: Aspose.Finance for .NET API Reference
-description: LocalInfo ιδιοκτησία. Λαμβάνει ή ορίζει την κατάσταση δύο χαρακτήρων που σχετίζεται με αυτήν την τοποθεσία.
+title: "LocalityState"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το διψήφιο κράτος που σχετίζεται με αυτήν την τοπική περιοχή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.taxw2/localinfo/localitystate/
 ---
 ## LocalInfo.LocalityState property
 
-Λαμβάνει ή ορίζει την κατάσταση δύο χαρακτήρων που σχετίζεται με αυτήν την τοποθεσία.
+Λαμβάνει ή ορίζει το διψήφιο κράτος που σχετίζεται με αυτήν την τοπική περιοχή.
 
 ```csharp
 public string LocalityState { get; set; }
@@ -16,8 +16,8 @@ public string LocalityState { get; set; }
 
 ### Δείτε επίσης
 
-* class [LocalInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

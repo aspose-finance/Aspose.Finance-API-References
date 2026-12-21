@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDetailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailRequest τάξη. Κατηγορία αιτήματος λεπτομερειών λογαριασμού.
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος λεπτομερειών λογαριασμού."
 type: docs
 weight: 1630
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/
 ---
 ## PresentmentDetailRequest class
 
-Κατηγορία αιτήματος λεπτομερειών λογαριασμού.
+Κλάση αιτήματος λεπτομερειών λογαριασμού.
 
 ```csharp
 public class PresentmentDetailRequest
@@ -16,20 +16,20 @@ public class PresentmentDetailRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDetailRequest](presentmentdetailrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDetailRequest` τάξη. |
+| [PresentmentDetailRequest](presentmentdetailrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDetailRequest`](../presentmentdetailrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του πίνακα λεπτομερειών λογαριασμού. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δήλωσης. |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του πίνακα λεπτομερειών λογαριασμού. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της δήλωσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

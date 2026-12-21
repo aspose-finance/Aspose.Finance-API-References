@@ -1,14 +1,14 @@
 ---
-title: RecurringInterSyncResponse.RecurringInterTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterSyncResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουRecurringInterTransactionResponse .
+title: "RecurringInterTransactionResponses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurringintertransactionresponses/
 ---
 ## RecurringInterSyncResponse.RecurringInterTransactionResponses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`RecurringInterTransactionResponse`](../../recurringintertransactionresponse/) .
+Λαμβάνει ή ορίζει τη συλλογή των [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse).
 
 ```csharp
 public List<RecurringInterTransactionResponse> RecurringInterTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<RecurringInterTransactionResponse> RecurringInterTransactionResponse
 
 ### Δείτε επίσης
 
-* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse/)
-* class [RecurringInterSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse)
+* class [RecurringInterSyncResponse](../../recurringintersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

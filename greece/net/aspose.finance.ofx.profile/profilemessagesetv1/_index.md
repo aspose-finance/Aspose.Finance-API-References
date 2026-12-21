@@ -1,7 +1,7 @@
 ---
-title: Class ProfileMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSetV1 τάξη. 
+title: "ProfileMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 4710
 url: /el/net/aspose.finance.ofx.profile/profilemessagesetv1/
@@ -14,20 +14,20 @@ public class ProfileMessageSetV1 : AbstractMessageSetVersion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ProfileMessageSetV1](profilemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`ProfileMessageSetV1` τάξη. |
+| [ProfileMessageSetV1](profilemessagesetv1)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`ProfileMessageSetV1`](../profilemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Λαμβάνει ή ορίζει το[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Λαμβάνει ή ορίζει το [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanNextPaymentDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInfo ιδιοκτησία. Λαμβάνει ή ορίζει την επόμενη ημερομηνία λήξης πληρωμής.
+title: "LoanNextPaymentDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει την ημερομηνία λήξης της επόμενης πληρωμής."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.investment/loaninfo/loannextpaymentdate/
 ---
 ## LoanInfo.LoanNextPaymentDate property
 
-Λαμβάνει ή ορίζει την επόμενη ημερομηνία λήξης πληρωμής.
+Αποκτά ή ορίζει την ημερομηνία λήξης της επόμενης πληρωμής.
 
 ```csharp
 public string LoanNextPaymentDate { get; set; }
@@ -16,8 +16,8 @@ public string LoanNextPaymentDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

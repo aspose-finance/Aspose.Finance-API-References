@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Aspose.Finance for .NET API Reference
-description: Metered μέθοδος. Λαμβάνει πίστωση κατανάλωσης
+title: "GetConsumptionCredit"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει πίστωση κατανάλωσης"
 type: docs
 weight: 30
 url: /el/net/aspose.finance/metered/getconsumptioncredit/
@@ -14,14 +14,14 @@ url: /el/net/aspose.finance/metered/getconsumptioncredit/
 public static decimal GetConsumptionCredit()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 ποσότητα κατανάλωσης
 
 ### Δείτε επίσης
 
-* class [Metered](../)
-* χώρος ονομάτων [Aspose.Finance](../../metered/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

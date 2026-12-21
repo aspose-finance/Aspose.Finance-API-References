@@ -1,14 +1,14 @@
 ---
-title: LoanTransactionList.LoanTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: LoanTransactionList κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanTransactionList τάξη.
+title: "LoanTransactionList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης LoanTransactionListaspose.finance.ofx.loan/loantransactionlist."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loantransactionlist/loantransactionlist/
 ---
 ## LoanTransactionList constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanTransactionList`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LoanTransactionList`](../../loantransactionlist).
 
 ```csharp
 public LoanTransactionList()
@@ -16,8 +16,8 @@ public LoanTransactionList()
 
 ### Δείτε επίσης
 
-* class [LoanTransactionList](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

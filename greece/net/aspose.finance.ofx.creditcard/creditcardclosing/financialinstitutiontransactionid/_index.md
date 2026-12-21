@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.FinancialInstitutionTransactionId
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτήν τη δήλωση.
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτή τη δήλωση."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/financialinstitutiontransactionid/
 ---
 ## CreditCardClosing.FinancialInstitutionTransactionId property
 
-Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτήν τη δήλωση.
+Λαμβάνει ή ορίζει το μοναδικό αναγνωριστικό για αυτή τη δήλωση.
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
@@ -16,8 +16,8 @@ public string FinancialInstitutionTransactionId { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

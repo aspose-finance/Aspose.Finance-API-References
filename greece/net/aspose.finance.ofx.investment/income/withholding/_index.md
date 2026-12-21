@@ -1,14 +1,14 @@
 ---
-title: Income.Withholding
-second_title: Aspose.Finance for .NET API Reference
-description: Income ιδιοκτησία. Λαμβάνει ή ορίζει τις ομοσπονδιακές παρακρατήσεις φόρου.
+title: "Παρακράτηση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις ομοσπονδιακές κρατήσεις φόρου."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.investment/income/withholding/
 ---
 ## Income.Withholding property
 
-Λαμβάνει ή ορίζει τις ομοσπονδιακές παρακρατήσεις φόρου.
+Λαμβάνει ή ορίζει τις ομοσπονδιακές κρατήσεις φόρου.
 
 ```csharp
 public string Withholding { get; set; }
@@ -16,8 +16,8 @@ public string Withholding { get; set; }
 
 ### Δείτε επίσης
 
-* class [Income](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../income/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

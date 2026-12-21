@@ -1,14 +1,14 @@
 ---
-title: RewardInfoType.Name
-second_title: Aspose.Finance for .NET API Reference
-description: RewardInfoType ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του προγράμματος επιβράβευσης.
+title: "Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του προγράμματος ανταμοιβής."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/rewardinfotype/name/
 ---
 ## RewardInfoType.Name property
 
-Λαμβάνει ή ορίζει το όνομα του προγράμματος επιβράβευσης.
+Λαμβάνει ή ορίζει το όνομα του προγράμματος ανταμοιβής.
 
 ```csharp
 public string Name { get; set; }
@@ -16,8 +16,8 @@ public string Name { get; set; }
 
 ### Δείτε επίσης
 
-* class [RewardInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../rewardinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

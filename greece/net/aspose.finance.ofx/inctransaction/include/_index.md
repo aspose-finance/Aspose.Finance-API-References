@@ -1,14 +1,14 @@
 ---
-title: IncTransaction.Include
-second_title: Aspose.Finance for .NET API Reference
-description: IncTransaction ιδιοκτησία. Λαμβάνει ή ορίζει εάν περιλαμβάνουν συναλλαγές flag
+title: "Include"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν η σημαία περιλαμβάνει συναλλαγές"
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/inctransaction/include/
 ---
 ## IncTransaction.Include property
 
-Λαμβάνει ή ορίζει εάν περιλαμβάνουν συναλλαγές flag
+Λαμβάνει ή ορίζει αν η σημαία περιλαμβάνει συναλλαγές
 
 ```csharp
 public bool Include { get; set; }
@@ -16,8 +16,8 @@ public bool Include { get; set; }
 
 ### Δείτε επίσης
 
-* class [IncTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../inctransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

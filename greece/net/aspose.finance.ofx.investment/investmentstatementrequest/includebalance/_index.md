@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequest.IncludeBalance
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest ιδιοκτησία. Λαμβάνει ή ορίζει εάν περιλαμβάνει το υπόλοιπο της επένδυσης ως απάντηση.
+title: "IncludeBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν θα συμπεριληφθεί το υπόλοιπο επένδυσης στην απόκριση."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/investmentstatementrequest/includebalance/
 ---
 ## InvestmentStatementRequest.IncludeBalance property
 
-Λαμβάνει ή ορίζει εάν περιλαμβάνει το υπόλοιπο της επένδυσης ως απάντηση.
+Λαμβάνει ή ορίζει εάν θα συμπεριληφθεί το υπόλοιπο επένδυσης στην απόκριση.
 
 ```csharp
 public bool IncludeBalance { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OpenOrderSellDebt.OpenOrderSellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderSellDebt κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOpenOrderSellDebt τάξη.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της OpenOrderSellDebtaspose.finance.ofx.investment/openorderselldebt κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/openorderselldebt/openorderselldebt/
 ---
 ## OpenOrderSellDebt constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`OpenOrderSellDebt`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της [`OpenOrderSellDebt`](../../openorderselldebt) κλάσης.
 
 ```csharp
 public OpenOrderSellDebt()
@@ -16,8 +16,8 @@ public OpenOrderSellDebt()
 
 ### Δείτε επίσης
 
-* class [OpenOrderSellDebt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openorderselldebt/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OpenOrderSellDebt](../../openorderselldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

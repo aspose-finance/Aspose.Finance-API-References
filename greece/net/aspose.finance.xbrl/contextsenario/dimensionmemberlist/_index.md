@@ -1,14 +1,14 @@
 ---
-title: ContextSenario.DimensionMemberList
-second_title: Aspose.Finance for .NET API Reference
-description: ContextSenario ιδιοκτησία. Λαμβάνει τη λίστα μελών ιδιοτήτων που ορίζεται στο σενάριο.
+title: "DimensionMemberList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη λίστα μελών διάστασης που ορίζεται στο σενάριο."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/contextsenario/dimensionmemberlist/
 ---
 ## ContextSenario.DimensionMemberList property
 
-Λαμβάνει τη λίστα μελών ιδιοτήτων που ορίζεται στο σενάριο.
+Λαμβάνει τη λίστα μελών διάστασης που ορίζεται στο σενάριο.
 
 ```csharp
 public List<DimensionMember> DimensionMemberList { get; }
@@ -16,9 +16,9 @@ public List<DimensionMember> DimensionMemberList { get; }
 
 ### Δείτε επίσης
 
-* class [DimensionMember](../../dimensionmember/)
-* class [ContextSenario](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextsenario/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DimensionMember](../../dimensionmember)
+* class [ContextSenario](../../contextsenario)
+* namespace [Aspose.Finance.Xbrl](../../contextsenario)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

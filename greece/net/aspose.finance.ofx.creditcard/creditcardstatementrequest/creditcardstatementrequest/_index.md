@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementRequest.CreditCardStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditCardStatementRequest τάξη.
+title: "CreditCardStatementRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementrequest κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardstatementrequest/
 ---
 ## CreditCardStatementRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditCardStatementRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα του [`CreditCardStatementRequest`](../../creditcardstatementrequest) κλάσης.
 
 ```csharp
 public CreditCardStatementRequest()
@@ -16,8 +16,8 @@ public CreditCardStatementRequest()
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

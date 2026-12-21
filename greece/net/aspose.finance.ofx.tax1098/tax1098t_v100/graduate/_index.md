@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100.Graduate
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098T_V100 ιδιοκτησία. Λαμβάνει ή ορίζει εάν μεταπτυχιακός φοιτητής.
+title: "Graduate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν είναι μεταπτυχιακός φοιτητής."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.tax1098/tax1098t_v100/graduate/
 ---
 ## Tax1098T_V100.Graduate property
 
-Λαμβάνει ή ορίζει εάν μεταπτυχιακός φοιτητής.
+Λαμβάνει ή ορίζει εάν είναι μεταπτυχιακός φοιτητής.
 
 ```csharp
 public bool Graduate { get; set; }
@@ -16,8 +16,8 @@ public bool Graduate { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1098T_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

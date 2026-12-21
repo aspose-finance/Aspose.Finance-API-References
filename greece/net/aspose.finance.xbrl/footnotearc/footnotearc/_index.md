@@ -1,14 +1,14 @@
 ---
-title: FootnoteArc.FootnoteArc
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteArc κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFootnoteArc τάξη.
+title: "FootnoteArc"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/footnotearc/footnotearc/
 ---
 ## FootnoteArc constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`FootnoteArc`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public FootnoteArc(string fromLabel, string toLabel)
@@ -17,12 +17,12 @@ public FootnoteArc(string fromLabel, string toLabel)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | fromLabel | String | Η ετικέτα από Loc. |
-| toLabel | String | Η ετικέτα στην υποσημείωση. |
+| toLabel | String | Η ετικέτα υποσημείωσης to. |
 
 ### Δείτε επίσης
 
-* class [FootnoteArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotearc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

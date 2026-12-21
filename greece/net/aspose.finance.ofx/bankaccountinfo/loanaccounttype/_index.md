@@ -1,7 +1,7 @@
 ---
-title: BankAccountInfo.LoanAccountType
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο λογαριασμού δανείου
+title: "LoanAccountType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο λογαριασμού δανείου"
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/bankaccountinfo/loanaccounttype/
@@ -16,9 +16,9 @@ public LoanAccountEnum LoanAccountType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [LoanAccountEnum](../../loanaccountenum/)
-* class [BankAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [LoanAccountEnum](../../loanaccountenum)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ValidationError.Code
-second_title: Aspose.Finance for .NET API Reference
-description: ValidationError ιδιοκτησία. Λαμβάνει τον κωδικό σφάλματος επικύρωσης.
+title: "Code"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τον κωδικό σφάλματος επικύρωσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.validator/validationerror/code/
@@ -16,9 +16,9 @@ public ValidationErrorCode Code { get; }
 
 ### Δείτε επίσης
 
-* enum [ValidationErrorCode](../../validationerrorcode/)
-* class [ValidationError](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../validationerror/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ValidationErrorCode](../../validationerrorcode)
+* class [ValidationError](../../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

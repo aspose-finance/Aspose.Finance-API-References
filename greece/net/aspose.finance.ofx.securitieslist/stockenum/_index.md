@@ -1,22 +1,22 @@
 ---
-title: Enum StockEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.StockEnum αρίθμηση. Αριθμός τύπου μετοχής.
+title: "StockEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου μετοχής."
 type: docs
 weight: 5210
 url: /el/net/aspose.finance.ofx.securitieslist/stockenum/
 ---
 ## StockEnum enumeration
 
-Αριθμός τύπου μετοχής.
+Enum τύπου μετοχής.
 
 ```csharp
 public enum StockEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | COMMON | `0` | Common |
 | PREFERRED | `1` | Preferred |
@@ -25,7 +25,7 @@ public enum StockEnum
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

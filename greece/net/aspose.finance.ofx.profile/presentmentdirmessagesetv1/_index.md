@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDirMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.PresentmentDirMessageSetV1 τάξη. Έκδοση 1 του συνόλου μηνυμάτων καταλόγου χρεογράφων.
+title: "PresentmentDirMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Έκδοση 1 του συνόλου μηνυμάτων καταλόγου χρεωστών."
 type: docs
 weight: 4650
 url: /el/net/aspose.finance.ofx.profile/presentmentdirmessagesetv1/
 ---
 ## PresentmentDirMessageSetV1 class
 
-Έκδοση 1 του συνόλου μηνυμάτων καταλόγου χρεογράφων.
+Έκδοση 1 του συνόλου μηνυμάτων καταλόγου χρεωστών.
 
 ```csharp
 public class PresentmentDirMessageSetV1 : AbstractMessageSetVersion
@@ -16,21 +16,21 @@ public class PresentmentDirMessageSetV1 : AbstractMessageSetVersion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDirMessageSetV1` τάξη. |
+| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Λαμβάνει ή ορίζει το[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`PresentmentDirProfile`](./presentmentdirprofile/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Λαμβάνει ή ορίζει το [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile) { get; set; } | Λαμβάνει ή ορίζει το [`PresentmentDirProfile`](./presentmentdirprofile). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

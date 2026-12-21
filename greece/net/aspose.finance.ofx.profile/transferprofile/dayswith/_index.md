@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.DaysWith
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό των ημερών πριν από την ημερομηνία επεξεργασίας που αποσύρονται τα χρήματα
+title: "DaysWith"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό ημερών πριν από την ημερομηνία επεξεργασίας που τα κεφάλαια αποσύρονται"
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.profile/transferprofile/dayswith/
 ---
 ## TransferProfile.DaysWith property
 
-Λαμβάνει ή ορίζει τον αριθμό των ημερών πριν από την ημερομηνία επεξεργασίας που αποσύρονται τα χρήματα,
+Λαμβάνει ή ορίζει τον αριθμό ημερών πριν από την ημερομηνία επεξεργασίας που τα κεφάλαια αποσύρονται,
 
 ```csharp
 public string DaysWith { get; set; }
@@ -16,8 +16,8 @@ public string DaysWith { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

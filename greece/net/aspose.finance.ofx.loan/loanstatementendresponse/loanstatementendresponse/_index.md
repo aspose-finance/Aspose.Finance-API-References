@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndResponse.LoanStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanStatementEndResponse τάξη.
+title: "LoanStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης LoanStatementEndResponseaspose.finance.ofx.loan/loanstatementendresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loanstatementendresponse/loanstatementendresponse/
 ---
 ## LoanStatementEndResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanStatementEndResponse`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`LoanStatementEndResponse`](../../loanstatementendresponse).
 
 ```csharp
 public LoanStatementEndResponse()
@@ -16,8 +16,8 @@ public LoanStatementEndResponse()
 
 ### Δείτε επίσης
 
-* class [LoanStatementEndResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementendresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementEndResponse](../../loanstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

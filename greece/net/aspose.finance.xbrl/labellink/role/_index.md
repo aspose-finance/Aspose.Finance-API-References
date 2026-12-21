@@ -1,14 +1,14 @@
 ---
-title: LabelLink.Role
-second_title: Aspose.Finance for .NET API Reference
-description: LabelLink ιδιοκτησία. Παίρνει ή ορίζει το ρόλο.
+title: "Ρόλος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ρόλο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/labellink/role/
 ---
 ## LabelLink.Role property
 
-Παίρνει ή ορίζει το ρόλο.
+Λαμβάνει ή ορίζει το ρόλο.
 
 ```csharp
 public string Role { get; set; }
@@ -16,8 +16,8 @@ public string Role { get; set; }
 
 ### Δείτε επίσης
 
-* class [LabelLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../labellink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

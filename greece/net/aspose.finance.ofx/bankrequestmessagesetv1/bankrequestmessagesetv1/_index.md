@@ -1,14 +1,14 @@
 ---
-title: BankRequestMessageSetV1.BankRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: BankRequestMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBankRequestMessageSetV1 τάξη.
+title: "BankRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BankRequestMessageSetV1aspose.finance.ofx/bankrequestmessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/bankrequestmessagesetv1/bankrequestmessagesetv1/
 ---
 ## BankRequestMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BankRequestMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`BankRequestMessageSetV1`](../../bankrequestmessagesetv1).
 
 ```csharp
 public BankRequestMessageSetV1()
@@ -16,8 +16,8 @@ public BankRequestMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [BankRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

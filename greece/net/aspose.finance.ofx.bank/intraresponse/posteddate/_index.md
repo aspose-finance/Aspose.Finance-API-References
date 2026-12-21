@@ -1,7 +1,7 @@
 ---
-title: IntraResponse.PostedDate
-second_title: Aspose.Finance for .NET API Reference
-description: IntraResponse ιδιοκτησία. Λαμβάνει ή ορίζει την πραγματική ημερομηνία της μεταφοράς.
+title: "PostedDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πραγματική ημερομηνία της μεταφοράς."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/intraresponse/posteddate/
@@ -16,8 +16,8 @@ public string PostedDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [IntraResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

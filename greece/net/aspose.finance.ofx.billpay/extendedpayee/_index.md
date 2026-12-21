@@ -1,14 +1,14 @@
 ---
-title: Class ExtendedPayee
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.ExtendedPayee τάξη. Η κλάση κοινοποιεί ένα αναγνωριστικό δικαιούχου πληρωμής στον πελάτη. Περιέχει επίσης τις παραμέτρους της ημέρας επεξεργασίας για έναν δικαιούχο πληρωμής. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο πληρωμής του οποίου οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή ακόμη και για δικαιούχους χωρίς πληρωμή.
+title: "ExtendedPayee"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η κλάση μεταδίδει ένα αναγνωριστικό δικαιούχου στον πελάτη. Περιέχει επίσης τις παραμέτρους ημέρας επεξεργασίας για έναν δικαιούχο. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο των οποίων οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή, ακόμη και για δικαιούχους χωρίς payeeid."
 type: docs
 weight: 900
 url: /el/net/aspose.finance.ofx.billpay/extendedpayee/
 ---
 ## ExtendedPayee class
 
-Η κλάση κοινοποιεί ένα αναγνωριστικό δικαιούχου πληρωμής στον πελάτη. Περιέχει επίσης τις παραμέτρους της ημέρας επεξεργασίας για έναν δικαιούχο πληρωμής. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο πληρωμής του οποίου οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή, ακόμη και για δικαιούχους χωρίς πληρωμή.
+Η κλάση επικοινωνεί ένα αναγνωριστικό δικαιούχου στον πελάτη. Περιέχει επίσης τις παραμέτρους ημέρας επεξεργασίας για έναν δικαιούχο. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο των οποίων οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή, ακόμη και για δικαιούχους χωρίς payeeid.
 
 ```csharp
 public class ExtendedPayee
@@ -16,22 +16,22 @@ public class ExtendedPayee
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ExtendedPayee](extendedpayee/)() | Αρχικοποιεί μια νέα παρουσία του`ExtendedPayee` τάξη. |
+| [ExtendedPayee](extendedpayee)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`ExtendedPayee`](../extendedpayee). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [DaysToPay](../../aspose.finance.ofx.billpay/extendedpayee/daystopay/) { get; set; } | Λαμβάνει ή ορίζει τον ελάχιστο αριθμό εργάσιμων ημερών που απαιτούνται για την επεξεργασία. |
-| [IdScope](../../aspose.finance.ofx.billpay/extendedpayee/idscope/) { get; set; } | Λαμβάνει ή ορίζει το εύρος του αναγνωριστικού δικαιούχου πληρωμής. |
-| [Name](../../aspose.finance.ofx.billpay/extendedpayee/name/) { get; set; } | Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου πληρωμής. |
-| [PayeeId](../../aspose.finance.ofx.billpay/extendedpayee/payeeid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου πληρωμής που έχει εκχωρηθεί στον διακομιστή. |
+| [DaysToPay](../../aspose.finance.ofx.billpay/extendedpayee/daystopay) { get; set; } | Λαμβάνει ή ορίζει τον ελάχιστο αριθμό εργάσιμων ημερών που απαιτούνται για την επεξεργασία. |
+| [IdScope](../../aspose.finance.ofx.billpay/extendedpayee/idscope) { get; set; } | Λαμβάνει ή ορίζει το πεδίο εφαρμογής του αναγνωριστικού δικαιούχου. |
+| [Name](../../aspose.finance.ofx.billpay/extendedpayee/name) { get; set; } | Λαμβάνει ή ορίζει το τυπικό όνομα δικαιούχου. |
+| [PayeeId](../../aspose.finance.ofx.billpay/extendedpayee/payeeid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου που εκχωρήθηκε από τον διακομιστή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

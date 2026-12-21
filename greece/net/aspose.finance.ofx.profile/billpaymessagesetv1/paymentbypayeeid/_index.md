@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.PaymentByPayeeId
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν υποστηρίζει πληρωμές σε δικαιούχους πληρωμής που προσδιορίζονται από ένα αναγνωριστικό δικαιούχου πληρωμής που παρέχεται από διακομιστή.
+title: "PaymentByPayeeId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν υποστηρίζονται πληρωμές σε δικαιούχους που προσδιορίζονται με αναγνωριστικό δικαιούχου που παρέχεται από τον διακομιστή."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid/
 ---
 ## BillPayMessageSetV1.PaymentByPayeeId property
 
-Λαμβάνει ή ορίζει εάν υποστηρίζει πληρωμές σε δικαιούχους πληρωμής που προσδιορίζονται από ένα αναγνωριστικό δικαιούχου πληρωμής που παρέχεται από διακομιστή.
+Λαμβάνει ή ορίζει εάν υποστηρίζονται πληρωμές σε δικαιούχους που προσδιορίζονται με αναγνωριστικό δικαιούχου που παρέχεται από τον διακομιστή.
 
 ```csharp
 public bool PaymentByPayeeId { get; set; }
@@ -16,8 +16,8 @@ public bool PaymentByPayeeId { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPayMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoResponse.MiddleName
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoResponse ιδιοκτησία. Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη.
+title: "Μεσαίο Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.signup/changeuserinforesponse/middlename/
@@ -16,8 +16,8 @@ public string MiddleName { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

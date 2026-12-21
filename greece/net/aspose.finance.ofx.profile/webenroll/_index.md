@@ -1,14 +1,14 @@
 ---
-title: Class WebEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.WebEnroll τάξη. Υποστηρίζεται η εγγραφή μέσω web.
+title: "WebEnroll"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Υποστηρίζεται η εγγραφή μέσω διαδικτύου."
 type: docs
 weight: 4930
 url: /el/net/aspose.finance.ofx.profile/webenroll/
 ---
 ## WebEnroll class
 
-Υποστηρίζεται η εγγραφή μέσω web.
+Υποστηρίζεται η εγγραφή μέσω διαδικτύου.
 
 ```csharp
 public class WebEnroll
@@ -16,19 +16,19 @@ public class WebEnroll
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [WebEnroll](webenroll/)() | Αρχικοποιεί μια νέα παρουσία του`WebEnroll` τάξη. |
+| [WebEnroll](webenroll)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`WebEnroll`](../webenroll). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.profile/webenroll/url/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση URL για την έναρξη της διαδικασίας εγγραφής. |
+| [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | Λαμβάνει ή ορίζει το URL για την έναρξη της διαδικασίας εγγραφής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.GetRoleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Λαμβάνει το RoleType που έχει το καθορισμένο uri.
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το RoleType που έχει το καθορισμένο uri."
 type: docs
 weight: 220
 url: /el/net/aspose.finance.xbrl/xbrlinstance/getroletypebyuri/
@@ -16,17 +16,17 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| roleTypeUri | String | Ο τύπος ρόλου uri. |
+| roleTypeUri | String | Το URI του τύπου ρόλου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το RoleType.
+Ο τύπος ρόλου.
 
 ### Δείτε επίσης
 
-* class [RoleType](../../roletype/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

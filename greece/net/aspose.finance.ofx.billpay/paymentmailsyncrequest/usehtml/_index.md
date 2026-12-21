@@ -1,14 +1,14 @@
 ---
-title: PaymentMailSyncRequest.UseHtml
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentMailSyncRequest ιδιοκτησία. True εάν ο πελάτης θέλει μια απάντηση HTML false εάν ο πελάτης θέλει απλό κείμενο.
+title: "UseHtml"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αληθές εάν ο πελάτης θέλει απάντηση HTML, ψευδές εάν ο πελάτης θέλει απλό κείμενο."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/usehtml/
 ---
 ## PaymentMailSyncRequest.UseHtml property
 
-True εάν ο πελάτης θέλει μια απάντηση HTML, false εάν ο πελάτης θέλει απλό κείμενο.
+Αληθές εάν ο πελάτης θέλει απάντηση HTML, ψευδές εάν ο πελάτης θέλει απλό κείμενο.
 
 ```csharp
 public bool UseHtml { get; set; }
@@ -16,8 +16,8 @@ public bool UseHtml { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentMailSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

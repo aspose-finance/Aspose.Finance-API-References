@@ -1,7 +1,7 @@
 ---
-title: Class TaxW2MessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.TaxW2MessageSet τάξη. Σύνολο μηνυμάτων φόρου W2.
+title: "TaxW2MessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων φόρου W2."
 type: docs
 weight: 4900
 url: /el/net/aspose.finance.ofx.profile/taxw2messageset/
@@ -16,20 +16,20 @@ public class TaxW2MessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2MessageSet](taxw2messageset/)() | Αρχικοποιεί μια νέα παρουσία του`TaxW2MessageSet` τάξη. |
+| [TaxW2MessageSet](taxw2messageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`TaxW2MessageSet`](../taxw2messageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2MessageSetV1](../../aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`TaxW2MessageSetV1`](./taxw2messagesetv1/) . |
+| [TaxW2MessageSetV1](../../aspose.finance.ofx.profile/taxw2messageset/taxw2messagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`TaxW2MessageSetV1`](./taxw2messagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

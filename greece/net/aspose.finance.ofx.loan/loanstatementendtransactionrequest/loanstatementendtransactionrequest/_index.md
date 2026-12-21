@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndTransactionRequest.LoanStatementEndTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanStatementEndTransactionRequest τάξη.
+title: "LoanStatementEndTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της LoanStatementEndTransactionRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendtransactionrequest/
 ---
 ## LoanStatementEndTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanStatementEndTransactionRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`LoanStatementEndTransactionRequest`](../../loanstatementendtransactionrequest) κλάσης.
 
 ```csharp
 public LoanStatementEndTransactionRequest()
@@ -16,8 +16,8 @@ public LoanStatementEndTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [LoanStatementEndTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementEndTransactionRequest](../../loanstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

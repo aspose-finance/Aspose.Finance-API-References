@@ -1,14 +1,14 @@
 ---
-title: Class SellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellDebt τάξη. Κατηγορία χρέους πώλησης επενδύσεων.
+title: "SellDebt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία πώλησης επένδυσης χρέους."
 type: docs
 weight: 3490
 url: /el/net/aspose.finance.ofx.investment/selldebt/
 ---
 ## SellDebt class
 
-Κατηγορία χρέους πώλησης επενδύσεων.
+Κατηγορία πώλησης επένδυσης χρέους.
 
 ```csharp
 public class SellDebt : AbstractInvestmentSellTransaction
@@ -16,22 +16,22 @@ public class SellDebt : AbstractInvestmentSellTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SellDebt](selldebt/)() | Αρχικοποιεί μια νέα παρουσία του`SellDebt` τάξη. |
+| [SellDebt](selldebt)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`SellDebt`](../selldebt). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest/) { get; set; } | Λαμβάνει ή ορίζει τους δεδουλευμένους τόκους. |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason/) { get; set; } | Λαμβάνει ή καθορίζει τον λόγο που δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου. |
+| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest) { get; set; } | Λαμβάνει ή ορίζει το συσσωρευμένο επιτόκιο. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason) { get; set; } | Λαμβάνει ή ορίζει τον λόγο για τον οποίο δημιουργήθηκε η πώληση ενός χρεωστικού τίτλου. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

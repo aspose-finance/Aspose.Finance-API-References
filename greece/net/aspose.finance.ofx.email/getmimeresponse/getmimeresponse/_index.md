@@ -1,14 +1,14 @@
 ---
-title: GetMimeResponse.GetMimeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: GetMimeResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουGetMimeResponse τάξη.
+title: "GetMimeResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης GetMimeResponseaspose.finance.ofx.email/getmimeresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.email/getmimeresponse/getmimeresponse/
 ---
 ## GetMimeResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`GetMimeResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`GetMimeResponse`](../../getmimeresponse).
 
 ```csharp
 public GetMimeResponse()
@@ -16,8 +16,8 @@ public GetMimeResponse()
 
 ### Δείτε επίσης
 
-* class [GetMimeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../getmimeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GetMimeResponse](../../getmimeresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

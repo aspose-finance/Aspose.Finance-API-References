@@ -1,14 +1,14 @@
 ---
-title: LedgerBalance.LedgerBalance
-second_title: Aspose.Finance for .NET API Reference
-description: LedgerBalance κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLedgerBalance τάξη.
+title: "LedgerBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LedgerBalanceaspose.finance.ofx/ledgerbalance."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/ledgerbalance/ledgerbalance/
 ---
 ## LedgerBalance constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LedgerBalance`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LedgerBalance`](../../ledgerbalance).
 
 ```csharp
 public LedgerBalance()
@@ -16,8 +16,8 @@ public LedgerBalance()
 
 ### Δείτε επίσης
 
-* class [LedgerBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../ledgerbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LedgerBalance](../../ledgerbalance)
+* namespace [Aspose.Finance.Ofx](../../ledgerbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

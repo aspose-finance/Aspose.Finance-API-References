@@ -1,14 +1,14 @@
 ---
-title: Class BillPayMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.BillPayMessageSet τάξη. Σύνολο μηνυμάτων πληρωμής λογαριασμού.
+title: "BillPayMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων πληρωμής λογαριασμών."
 type: docs
 weight: 4410
 url: /el/net/aspose.finance.ofx.profile/billpaymessageset/
 ---
 ## BillPayMessageSet class
 
-Σύνολο μηνυμάτων πληρωμής λογαριασμού.
+Σύνολο μηνυμάτων πληρωμής λογαριασμών.
 
 ```csharp
 public class BillPayMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class BillPayMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillPayMessageSet](billpaymessageset/)() | Αρχικοποιεί μια νέα παρουσία του`BillPayMessageSet` τάξη. |
+| [BillPayMessageSet](billpaymessageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillPayMessageSet`](../billpaymessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`BillPayMessageSetV1`](./billpaymessagesetv1/) . |
+| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`BillPayMessageSetV1`](./billpaymessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

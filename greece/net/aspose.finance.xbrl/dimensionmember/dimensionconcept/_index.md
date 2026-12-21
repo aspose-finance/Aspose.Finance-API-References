@@ -1,14 +1,14 @@
 ---
-title: DimensionMember.DimensionConcept
-second_title: Aspose.Finance for .NET API Reference
-description: DimensionMember ιδιοκτησία. Λαμβάνει την έννοια της διάστασης.
+title: "DimensionConcept"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια διάστασης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
 ---
 ## DimensionMember.DimensionConcept property
 
-Λαμβάνει την έννοια της διάστασης.
+Λαμβάνει την έννοια διάστασης.
 
 ```csharp
 public Concept DimensionConcept { get; }
@@ -16,9 +16,9 @@ public Concept DimensionConcept { get; }
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../dimensionmember/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SellMutualFund.AverageCostBasis
-second_title: Aspose.Finance for .NET API Reference
-description: SellMutualFund ιδιοκτησία. Λαμβάνει ή ορίζει τη βάση του μέσου κόστους.
+title: "AverageCostBasis"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη μέση βάση κόστους."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/sellmutualfund/averagecostbasis/
 ---
 ## SellMutualFund.AverageCostBasis property
 
-Λαμβάνει ή ορίζει τη βάση του μέσου κόστους.
+Λαμβάνει ή ορίζει τη μέση βάση κόστους.
 
 ```csharp
 public string AverageCostBasis { get; set; }
@@ -16,8 +16,8 @@ public string AverageCostBasis { get; set; }
 
 ### Δείτε επίσης
 
-* class [SellMutualFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

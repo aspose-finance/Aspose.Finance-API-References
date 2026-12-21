@@ -1,14 +1,14 @@
 ---
-title: LoanClosing.BalanceOpen
-second_title: Aspose.Finance for .NET API Reference
-description: LoanClosing ιδιοκτησία. Λαμβάνει ή ορίζει το υπόλοιπο της κίνησης.
+title: "BalanceOpen"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το υπόλοιπο έναρξης δήλωσης."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.loan/loanclosing/balanceopen/
 ---
 ## LoanClosing.BalanceOpen property
 
-Λαμβάνει ή ορίζει το υπόλοιπο της κίνησης.
+Λαμβάνει ή ορίζει το υπόλοιπο έναρξης δήλωσης.
 
 ```csharp
 public string BalanceOpen { get; set; }
@@ -16,8 +16,8 @@ public string BalanceOpen { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

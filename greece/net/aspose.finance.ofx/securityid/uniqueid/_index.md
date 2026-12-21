@@ -1,14 +1,14 @@
 ---
-title: SecurityId.UniqueId
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityId ιδιοκτησία. Λαμβάνει ή ορίζει το Μοναδικό αναγνωριστικό για την ασφάλεια. CUSIP για FI ΗΠΑ.
+title: "UniqueId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το Μοναδικό αναγνωριστικό για το χρηματοοικονομικό μέσο. CUSIP για US FIs."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/securityid/uniqueid/
 ---
 ## SecurityId.UniqueId property
 
-Λαμβάνει ή ορίζει το Μοναδικό αναγνωριστικό για την ασφάλεια. CUSIP για FI ΗΠΑ.
+Λαμβάνει ή ορίζει το Μοναδικό αναγνωριστικό για το χρηματοοικονομικό μέσο. CUSIP για US FIs.
 
 ```csharp
 public string UniqueId { get; set; }
@@ -16,8 +16,8 @@ public string UniqueId { get; set; }
 
 ### Δείτε επίσης
 
-* class [SecurityId](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../securityid/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

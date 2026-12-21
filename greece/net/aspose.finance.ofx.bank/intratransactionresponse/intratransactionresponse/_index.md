@@ -1,14 +1,14 @@
 ---
-title: IntraTransactionResponse.IntraTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: IntraTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIntraTransactionResponse τάξη.
+title: "IntraTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο στιγμιότυπο της κλάσης IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/intratransactionresponse/intratransactionresponse/
 ---
 ## IntraTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`IntraTransactionResponse`](../) τάξη.
+Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`IntraTransactionResponse`](../../intratransactionresponse).
 
 ```csharp
 public IntraTransactionResponse()
@@ -16,8 +16,8 @@ public IntraTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [IntraTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intratransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraTransactionResponse](../../intratransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intratransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

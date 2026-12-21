@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2RequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TaxW2RequestMessageSetV1 τάξη. Tax W2 αιτήματα μηνυμάτων σειρά έκδοσης 1 κατηγορίας.
+title: "TaxW2RequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η κλάση του συνόλου μηνυμάτων αιτήματος Tax W2 έκδοση 1."
 type: docs
 weight: 6270
 url: /el/net/aspose.finance.ofx/taxw2requestmessagesetv1/
 ---
 ## TaxW2RequestMessageSetV1 class
 
-Tax W2 αιτήματα μηνυμάτων σειρά έκδοσης 1 κατηγορίας.
+Η κλάση του συνόλου μηνυμάτων αιτήματος Tax W2 έκδοση 1.
 
 ```csharp
 public class TaxW2RequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class TaxW2RequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2RequestMessageSetV1](taxw2requestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`TaxW2RequestMessageSetV1` τάξη. |
+| [TaxW2RequestMessageSetV1](taxw2requestmessagesetv1)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`TaxW2RequestMessageSetV1`](../taxw2requestmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2TransactionRequests](../../aspose.finance.ofx/taxw2requestmessagesetv1/taxw2transactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`TaxW2TransactionRequest`](../../aspose.finance.ofx.taxw2/taxw2transactionrequest/) . |
+| [TaxW2TransactionRequests](../../aspose.finance.ofx/taxw2requestmessagesetv1/taxw2transactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`TaxW2TransactionRequest`](../../aspose.finance.ofx.taxw2/taxw2transactionrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

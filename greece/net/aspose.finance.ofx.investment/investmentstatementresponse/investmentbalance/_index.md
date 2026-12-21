@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementResponse.InvestmentBalance
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοInvestmentBalance .
+title: "InvestmentBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το InvestmentBalanceaspose.finance.ofx.investment/investmentstatementresponse/investmentbalance."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance/
 ---
 ## InvestmentStatementResponse.InvestmentBalance property
 
-Λαμβάνει ή ορίζει το`InvestmentBalance` .
+Λαμβάνει ή ορίζει το `InvestmentBalance`.
 
 ```csharp
 public InvestmentBalance InvestmentBalance { get; set; }
@@ -16,9 +16,9 @@ public InvestmentBalance InvestmentBalance { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentBalance](../../investmentbalance/)
-* class [InvestmentStatementResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

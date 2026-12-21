@@ -1,14 +1,14 @@
 ---
-title: StopCheckTransactionResponse.StopCheckTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStopCheckTransactionResponse τάξη.
+title: "StopCheckTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopchecktransactionresponse/
 ---
 ## StopCheckTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StopCheckTransactionResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`StopCheckTransactionResponse`](../../stopchecktransactionresponse).
 
 ```csharp
 public StopCheckTransactionResponse()
@@ -16,8 +16,8 @@ public StopCheckTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [StopCheckTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

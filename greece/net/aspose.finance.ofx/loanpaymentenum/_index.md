@@ -1,30 +1,30 @@
 ---
-title: Enum LoanPaymentEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanPaymentEnum αρίθμηση. Αριθμός τύπου πληρωμής δανείου.
+title: "LoanPaymentEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου πληρωμής δανείου."
 type: docs
 weight: 4100
 url: /el/net/aspose.finance.ofx/loanpaymentenum/
 ---
 ## LoanPaymentEnum enumeration
 
-Αριθμός τύπου πληρωμής δανείου.
+Enum τύπου πληρωμής δανείου.
 
 ```csharp
 public enum LoanPaymentEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | INTONLY | `0` | Απαιτούνται πληρωμές μόνο τόκων. |
-| PRNANDINT | `1` | Στην καθορισμένη πληρωμή περιλαμβάνονται κεφάλαιο και τόκοι. |
-| PRNPLUSINT | `2` | Κεφάλαιο συν τους δεδουλευμένους οφειλόμενους τόκους. |
+| PRNANDINT | `1` | Το κύριο κεφάλαιο και ο τόκος περιλαμβάνονται στην καθορισμένη πληρωμή. |
+| PRNPLUSINT | `2` | Κύριο κεφάλαιο συν συσσωρευμένο τόκο που οφείλεται. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

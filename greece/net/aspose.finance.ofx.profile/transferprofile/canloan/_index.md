@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.CanLoan
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει εάν υποστηρίζει μεταφορές δανείων.
+title: "CanLoan"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν υποστηρίζει μεταφορές δανείων."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/transferprofile/canloan/
 ---
 ## TransferProfile.CanLoan property
 
-Λαμβάνει ή ορίζει εάν υποστηρίζει μεταφορές δανείων.
+Λαμβάνει ή ορίζει αν υποστηρίζει μεταφορές δανείων.
 
 ```csharp
 public bool CanLoan { get; set; }
@@ -16,8 +16,8 @@ public bool CanLoan { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

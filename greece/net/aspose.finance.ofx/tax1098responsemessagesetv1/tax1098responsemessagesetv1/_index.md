@@ -1,14 +1,14 @@
 ---
-title: Tax1098ResponseMessageSetV1.Tax1098ResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098ResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTax1098ResponseMessageSetV1 τάξη.
+title: "Tax1098ResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα του Tax1098ResponseMessageSetV1aspose.finance.ofx/tax1098responsemessagesetv1 της κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/tax1098responsemessagesetv1/tax1098responsemessagesetv1/
 ---
 ## Tax1098ResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Tax1098ResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα του [`Tax1098ResponseMessageSetV1`](../../tax1098responsemessagesetv1) της κλάσης.
 
 ```csharp
 public Tax1098ResponseMessageSetV1()
@@ -16,8 +16,8 @@ public Tax1098ResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [Tax1098ResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../tax1098responsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1098ResponseMessageSetV1](../../tax1098responsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../tax1098responsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

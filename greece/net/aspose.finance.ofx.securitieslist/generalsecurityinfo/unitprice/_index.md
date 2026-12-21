@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.UnitPrice
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralSecurityInfo ιδιοκτησία. Λαμβάνει ή ορίζει την τρέχουσα τιμή της ασφάλειας.
+title: "UnitPrice"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τρέχουσα τιμή του τίτλου."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/unitprice/
 ---
 ## GeneralSecurityInfo.UnitPrice property
 
-Λαμβάνει ή ορίζει την τρέχουσα τιμή της ασφάλειας.
+Λαμβάνει ή ορίζει την τρέχουσα τιμή του τίτλου.
 
 ```csharp
 public string UnitPrice { get; set; }
@@ -16,8 +16,8 @@ public string UnitPrice { get; set; }
 
 ### Δείτε επίσης
 
-* class [GeneralSecurityInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

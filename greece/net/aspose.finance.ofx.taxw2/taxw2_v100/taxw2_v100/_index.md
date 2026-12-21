@@ -1,14 +1,14 @@
 ---
-title: TaxW2_V100.TaxW2_V100
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2_V100 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTaxW2_V100 τάξη.
+title: "TaxW2_V100"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TaxW2_V100aspose.finance.ofx.taxw2/taxw2_v100."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.taxw2/taxw2_v100/taxw2_v100/
 ---
 ## TaxW2_V100 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`TaxW2_V100`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TaxW2_V100`](../../taxw2_v100).
 
 ```csharp
 public TaxW2_V100()
@@ -16,8 +16,8 @@ public TaxW2_V100()
 
 ### Δείτε επίσης
 
-* class [TaxW2_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2_V100](../../taxw2_v100)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

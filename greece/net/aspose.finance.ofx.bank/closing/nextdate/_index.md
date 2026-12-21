@@ -1,7 +1,7 @@
 ---
-title: Closing.NextDate
-second_title: Aspose.Finance for .NET API Reference
-description: Closing ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία κλεισίματος της επόμενης δήλωσης.
+title: "NextDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία κλεισίματος της επόμενης δήλωσης."
 type: docs
 weight: 150
 url: /el/net/aspose.finance.ofx.bank/closing/nextdate/
@@ -16,8 +16,8 @@ public string NextDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [Closing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../closing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ContextSenario.ContextSenario
-second_title: Aspose.Finance for .NET API Reference
-description: ContextSenario κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "ContextSenario"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/contextsenario/contextsenario/
@@ -16,8 +16,8 @@ public ContextSenario()
 
 ### Δείτε επίσης
 
-* class [ContextSenario](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextsenario/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextSenario](../../contextsenario)
+* namespace [Aspose.Finance.Xbrl](../../contextsenario)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

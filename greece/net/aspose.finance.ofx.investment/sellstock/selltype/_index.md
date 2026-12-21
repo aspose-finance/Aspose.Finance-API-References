@@ -1,7 +1,7 @@
 ---
-title: SellStock.SellType
-second_title: Aspose.Finance for .NET API Reference
-description: SellStock ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο πώλησης.
+title: "SellType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο πώλησης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/sellstock/selltype/
@@ -16,9 +16,9 @@ public SellTypeEnum SellType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SellTypeEnum](../../selltypeenum/)
-* class [SellStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../sellstock/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SellTypeEnum](../../selltypeenum)
+* class [SellStock](../../sellstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

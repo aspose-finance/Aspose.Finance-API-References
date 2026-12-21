@@ -1,7 +1,7 @@
 ---
-title: PendingTransaction.ReferenceNumber
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό αναφοράς εάν υπάρχει για τη συναλλαγή.
+title: "ReferenceNumber"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό αναφοράς, εάν υπάρχει, για τη συναλλαγή."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx/pendingtransaction/referencenumber/
@@ -16,8 +16,8 @@ public string ReferenceNumber { get; set; }
 
 ### Δείτε επίσης
 
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

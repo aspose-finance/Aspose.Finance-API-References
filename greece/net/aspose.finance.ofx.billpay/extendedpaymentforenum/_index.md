@@ -1,29 +1,29 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum αρίθμηση. Πληρωμή για τον τύπο enum.
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαρίθμηση τύπου πληρωμής."
 type: docs
 weight: 920
 url: /el/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-Πληρωμή για τον τύπο enum.
+Απαρίθμηση τύπου πληρωμής.
 
 ```csharp
 public enum ExtendedPaymentForEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | Ατομικό |
-| BUSINESS | `1` | Business |
+| INDIVIDUAL | `0` | Ατομικός |
+| BUSINESS | `1` | Επιχείρηση |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class ServiceChange
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.ServiceChange τάξη. Κλάση αλλαγής υπηρεσίας.
+title: "ServiceChange"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αλλαγής υπηρεσίας."
 type: docs
 weight: 5680
 url: /el/net/aspose.finance.ofx.signup/servicechange/
@@ -16,21 +16,21 @@ public class ServiceChange : AbstractServiceAction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServiceChange](servicechange/)() | Αρχικοποιεί μια νέα παρουσία του`ServiceChange` τάξη. |
+| [ServiceChange](servicechange)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`ServiceChange`](../servicechange). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.signup/servicechange/accountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) ή[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) ή[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
-| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto/) { get; set; } | Λαμβάνει ή ορίζει το σε[`BankAccount`](../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) ή[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) ή[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [AccountFrom](../../aspose.finance.ofx.signup/servicechange/accountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) ή του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) ή του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [AccountTo](../../aspose.finance.ofx.signup/servicechange/accountto) { get; set; } | Λαμβάνει ή ορίζει το to του [`BankAccount`](../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) ή του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) ή του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### Δείτε επίσης
 
-* class [AbstractServiceAction](../abstractserviceaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractServiceAction](../abstractserviceaction)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

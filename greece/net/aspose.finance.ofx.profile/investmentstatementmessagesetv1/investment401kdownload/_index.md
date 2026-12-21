@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSetV1.Investment401KDownload
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν ο διακομιστής FI πραγματοποιεί λήψη πληροφοριών λογαριασμού 401k.
+title: "Investment401KDownload"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν ο διακομιστής FI κατεβάζει πληροφορίες λογαριασμού 401k."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investment401kdownload/
 ---
 ## InvestmentStatementMessageSetV1.Investment401KDownload property
 
-Λαμβάνει ή ορίζει εάν ο διακομιστής FI πραγματοποιεί λήψη πληροφοριών λογαριασμού 401(k).
+Λαμβάνει ή ορίζει αν ο διακομιστής FI κατεβάζει πληροφορίες λογαριασμού 401(k).
 
 ```csharp
 public bool Investment401KDownload { get; set; }
@@ -16,8 +16,8 @@ public bool Investment401KDownload { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

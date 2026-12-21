@@ -1,14 +1,14 @@
 ---
-title: AbstractInvestmentTransaction.InvestmentTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractInvestmentTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τοInvestmentTransaction .
+title: "InvestmentTransaction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/
 ---
 ## AbstractInvestmentTransaction.InvestmentTransaction property
 
-Λαμβάνει ή ορίζει το`InvestmentTransaction` .
+Λαμβάνει ή ορίζει το `InvestmentTransaction`.
 
 ```csharp
 public InvestmentTransaction InvestmentTransaction { get; set; }
@@ -16,9 +16,9 @@ public InvestmentTransaction InvestmentTransaction { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentTransaction](../../investmenttransaction/)
-* class [AbstractInvestmentTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../abstractinvestmenttransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* class [AbstractInvestmentTransaction](../../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InlineFact.Id
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFact ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό του ενσωματωμένου γεγονότος.
+title: "Id"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το id του inline γεγονότος."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl.inline/inlinefact/id/
 ---
 ## InlineFact.Id property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό του ενσωματωμένου γεγονότος.
+Λαμβάνει ή ορίζει το id του inline γεγονότος.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineFact](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinefact/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

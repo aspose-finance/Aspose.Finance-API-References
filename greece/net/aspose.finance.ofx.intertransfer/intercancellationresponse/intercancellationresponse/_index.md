@@ -1,14 +1,14 @@
 ---
-title: InterCancellationResponse.InterCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InterCancellationResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInterCancellationResponse τάξη.
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercancellationresponse/
 ---
 ## InterCancellationResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InterCancellationResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InterCancellationResponse`](../../intercancellationresponse).
 
 ```csharp
 public InterCancellationResponse()
@@ -16,8 +16,8 @@ public InterCancellationResponse()
 
 ### Δείτε επίσης
 
-* class [InterCancellationResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InterCancellationResponse](../../intercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

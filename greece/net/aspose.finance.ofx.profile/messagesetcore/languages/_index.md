@@ -1,7 +1,7 @@
 ---
-title: MessageSetCore.Languages
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore ιδιοκτησία. Λαμβάνει ή ορίζει τις υποστηριζόμενες γλώσσες.
+title: "Languages"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις υποστηριζόμενες γλώσσες."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/messagesetcore/languages/
@@ -16,9 +16,9 @@ public List<LanguageEnum> Languages { get; set; }
 
 ### Δείτε επίσης
 
-* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum/)
-* class [MessageSetCore](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

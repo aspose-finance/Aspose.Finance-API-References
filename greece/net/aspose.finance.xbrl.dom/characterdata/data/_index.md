@@ -1,14 +1,14 @@
 ---
-title: CharacterData.Data
-second_title: Aspose.Finance for .NET API Reference
-description: CharacterData ιδιοκτησία. Λαμβάνει ή ορίζει τα δεδομένα χαρακτήρων του κόμβου που υλοποιεί αυτήν τη διεπαφή.
+title: "Data"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα δεδομένα χαρακτήρων του κόμβου που υλοποιεί αυτή τη διεπαφή."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.dom/characterdata/data/
 ---
 ## CharacterData.Data property
 
-Λαμβάνει ή ορίζει τα δεδομένα χαρακτήρων του κόμβου που υλοποιεί αυτήν τη διεπαφή.
+Λαμβάνει ή ορίζει τα δεδομένα χαρακτήρων του κόμβου που υλοποιεί αυτή τη διεπαφή.
 
 ```csharp
 public string Data { get; set; }
@@ -16,8 +16,8 @@ public string Data { get; set; }
 
 ### Δείτε επίσης
 
-* class [CharacterData](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

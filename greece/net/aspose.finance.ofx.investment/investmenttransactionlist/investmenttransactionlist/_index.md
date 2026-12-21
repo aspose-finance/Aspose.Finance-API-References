@@ -1,14 +1,14 @@
 ---
-title: InvestmentTransactionList.InvestmentTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransactionList κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentTransactionList τάξη.
+title: "InvestmentTransactionList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης InvestmentTransactionListaspose.finance.ofx.investment/investmenttransactionlist."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmenttransactionlist/investmenttransactionlist/
 ---
 ## InvestmentTransactionList constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentTransactionList`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`InvestmentTransactionList`](../../investmenttransactionlist).
 
 ```csharp
 public InvestmentTransactionList()
@@ -16,8 +16,8 @@ public InvestmentTransactionList()
 
 ### Δείτε επίσης
 
-* class [InvestmentTransactionList](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: TransferProcessingStatus.TransferProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProcessingStatus κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTransferProcessingStatus τάξη.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TransferProcessingStatusaspose.finance.ofx/transferprocessingstatus."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingstatus/
 ---
 ## TransferProcessingStatus constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`TransferProcessingStatus`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TransferProcessingStatus`](../../transferprocessingstatus).
 
 ```csharp
 public TransferProcessingStatus()
@@ -16,8 +16,8 @@ public TransferProcessingStatus()
 
 ### Δείτε επίσης
 
-* class [TransferProcessingStatus](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

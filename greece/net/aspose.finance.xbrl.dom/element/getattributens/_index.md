@@ -1,14 +1,14 @@
 ---
-title: Element.GetAttributeNS
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Λαμβάνει μια τιμή χαρακτηριστικού βάσει τοπικού ονόματος και χώρου ονομάτων URI.
+title: "GetAttributeNS"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την τιμή ενός χαρακτηριστικού με βάση το τοπικό όνομα και το URI του χώρου ονομάτων."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.xbrl.dom/element/getattributens/
 ---
 ## Element.GetAttributeNS method
 
-Λαμβάνει μια τιμή χαρακτηριστικού βάσει τοπικού ονόματος και χώρου ονομάτων URI.
+Λαμβάνει την τιμή ενός χαρακτηριστικού με βάση το τοπικό όνομα και το URI του χώρου ονομάτων.
 
 ```csharp
 public string GetAttributeNS(string namespaceURI, string localName)
@@ -16,17 +16,17 @@ public string GetAttributeNS(string namespaceURI, string localName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| namespaceURI | String | Το χαρακτηριστικό URI χώρου ονομάτων. |
-| localName | String | Το τοπικό όνομα του χαρακτηριστικού. |
+| namespaceURI | String | Το URI του χώρου ονομάτων της ιδιότητας. |
+| localName | String | Το τοπικό όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η τιμή του χαρακτηριστικού.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

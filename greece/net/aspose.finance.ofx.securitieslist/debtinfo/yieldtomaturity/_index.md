@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.YieldToMaturity
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo ιδιοκτησία. Λαμβάνει ή ορίζει την απόδοση στη λήξη.
+title: "YieldToMaturity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την απόδοση μέχρι τη λήξη."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity/
 ---
 ## DebtInfo.YieldToMaturity property
 
-Λαμβάνει ή ορίζει την απόδοση στη λήξη.
+Λαμβάνει ή ορίζει την απόδοση μέχρι τη λήξη.
 
 ```csharp
 public string YieldToMaturity { get; set; }
@@ -16,8 +16,8 @@ public string YieldToMaturity { get; set; }
 
 ### Δείτε επίσης
 
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

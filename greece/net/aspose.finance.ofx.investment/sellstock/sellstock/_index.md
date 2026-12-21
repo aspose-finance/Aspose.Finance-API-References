@@ -1,14 +1,14 @@
 ---
-title: SellStock.SellStock
-second_title: Aspose.Finance for .NET API Reference
-description: SellStock κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSellStock τάξη.
+title: "SellStock"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης SellStockaspose.finance.ofx.investment/sellstock."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/sellstock/sellstock/
 ---
 ## SellStock constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SellStock`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SellStock`](../../sellstock).
 
 ```csharp
 public SellStock()
@@ -16,8 +16,8 @@ public SellStock()
 
 ### Δείτε επίσης
 
-* class [SellStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../sellstock/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SellStock](../../sellstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

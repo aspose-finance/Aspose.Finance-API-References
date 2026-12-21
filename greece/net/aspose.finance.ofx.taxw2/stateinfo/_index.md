@@ -1,14 +1,14 @@
 ---
-title: Class StateInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TaxW2.StateInfo τάξη. Κλάση πληροφοριών κατάστασης.
+title: "StateInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση πληροφοριών πολιτείας."
 type: docs
 weight: 6200
 url: /el/net/aspose.finance.ofx.taxw2/stateinfo/
 ---
 ## StateInfo class
 
-Κλάση πληροφοριών κατάστασης.
+Κλάση πληροφοριών πολιτείας.
 
 ```csharp
 public class StateInfo
@@ -16,22 +16,22 @@ public class StateInfo
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StateInfo](stateinfo/)() | Αρχικοποιεί μια νέα παρουσία του`StateInfo` τάξη. |
+| [StateInfo](stateinfo)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`StateInfo`](../stateinfo). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό κατάστασης εργοδότη. |
-| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό κατάστασης. |
-| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld/) { get; set; } | Λαμβάνει ή ορίζει τον κρατικό φόρο εισοδήματος που παρακρατείται. |
-| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages/) { get; set; } | Λαμβάνει ή ορίζει τους κρατικούς μισθούς, φιλοδωρήματα κ.λπ. |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό πολιτείας του εργοδότη. |
+| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό πολιτείας. |
+| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | Λαμβάνει ή ορίζει τον κρατικό φόρο εισοδήματος που παρακρατήθηκε. |
+| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | Λαμβάνει ή ορίζει το κρατικό μισθό, τα φιλοδωρήματα κ.λπ. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

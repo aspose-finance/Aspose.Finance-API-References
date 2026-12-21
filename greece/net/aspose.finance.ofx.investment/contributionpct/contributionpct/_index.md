@@ -1,14 +1,14 @@
 ---
-title: ContributionPct.ContributionPct
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionPct κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουContributionPct τάξη.
+title: "ContributionPct"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της ContributionPctaspose.finance.ofx.investment/contributionpct class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/contributionpct/contributionpct/
 ---
 ## ContributionPct constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ContributionPct`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`ContributionPct`](../../contributionpct) class.
 
 ```csharp
 public ContributionPct()
@@ -16,8 +16,8 @@ public ContributionPct()
 
 ### Δείτε επίσης
 
-* class [ContributionPct](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionpct/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContributionPct](../../contributionpct)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

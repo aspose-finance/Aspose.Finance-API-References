@@ -1,7 +1,7 @@
 ---
-title: PendingTransaction.TransactionDate
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία έναρξης της συναλλαγής.
+title: "TransactionDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία έναρξης της συναλλαγής."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx/pendingtransaction/transactiondate/
@@ -16,8 +16,8 @@ public string TransactionDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

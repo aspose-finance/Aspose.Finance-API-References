@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.City
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Παίρνει ή ρυθμίζει την πόλη.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/city/
 ---
 ## EnrollRequest.City property
 
-Παίρνει ή ρυθμίζει την πόλη.
+Λαμβάνει ή ορίζει την πόλη.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

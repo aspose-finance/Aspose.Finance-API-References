@@ -1,14 +1,14 @@
 ---
-title: LoanMailTransactionResponse.LoanMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: LoanMailTransactionResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοLoanMailResponse .
+title: "LoanMailResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το LoanMailResponseaspose.finance.ofx.loan/loanmailtransactionresponse/loanmailresponse."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailresponse/
 ---
 ## LoanMailTransactionResponse.LoanMailResponse property
 
-Λαμβάνει ή ορίζει το`LoanMailResponse` .
+Λαμβάνει ή ορίζει το `LoanMailResponse`.
 
 ```csharp
 public LoanMailResponse LoanMailResponse { get; set; }
@@ -16,9 +16,9 @@ public LoanMailResponse LoanMailResponse { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanMailResponse](../../loanmailresponse/)
-* class [LoanMailTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanmailtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanMailResponse](../../loanmailresponse)
+* class [LoanMailTransactionResponse](../../loanmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

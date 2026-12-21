@@ -1,14 +1,14 @@
 ---
-title: ImageProfile.ImageProfile
-second_title: Aspose.Finance for .NET API Reference
-description: ImageProfile κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουImageProfile τάξη.
+title: "ImageProfile"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ImageProfileaspose.finance.ofx.profile/imageprofile."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/imageprofile/imageprofile/
 ---
 ## ImageProfile constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ImageProfile`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ImageProfile`](../../imageprofile).
 
 ```csharp
 public ImageProfile()
@@ -16,8 +16,8 @@ public ImageProfile()
 
 ### Δείτε επίσης
 
-* class [ImageProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

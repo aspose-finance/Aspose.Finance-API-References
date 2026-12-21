@@ -1,14 +1,14 @@
 ---
-title: ProceedSummary_V100.ProceedSummary_V100
-second_title: Aspose.Finance for .NET API Reference
-description: ProceedSummary_V100 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουProceedSummary_V100 τάξη.
+title: "ProceedSummary_V100"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της ProceedSummary_V100aspose.finance.ofx.tax1099/proceedsummary_v100 κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1099/proceedsummary_v100/proceedsummary_v100/
 ---
 ## ProceedSummary_V100 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ProceedSummary_V100`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα της [`ProceedSummary_V100`](../../proceedsummary_v100) κλάση.
 
 ```csharp
 public ProceedSummary_V100()
@@ -16,8 +16,8 @@ public ProceedSummary_V100()
 
 ### Δείτε επίσης
 
-* class [ProceedSummary_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProceedSummary_V100](../../proceedsummary_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

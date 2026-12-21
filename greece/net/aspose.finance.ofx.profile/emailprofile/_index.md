@@ -1,14 +1,14 @@
 ---
-title: Class EmailProfile
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.EmailProfile τάξη. Κατηγορία προφίλ email.
+title: "EmailProfile"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση προφίλ ηλεκτρονικού ταχυδρομείου."
 type: docs
 weight: 4510
 url: /el/net/aspose.finance.ofx.profile/emailprofile/
 ---
 ## EmailProfile class
 
-Κατηγορία προφίλ email.
+Κλάση προφίλ ηλεκτρονικού ταχυδρομείου.
 
 ```csharp
 public class EmailProfile
@@ -16,20 +16,20 @@ public class EmailProfile
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EmailProfile](emailprofile/)() | Αρχικοποιεί μια νέα παρουσία του`EmailProfile` τάξη. |
+| [EmailProfile](emailprofile)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`EmailProfile`](../emailprofile). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail/) { get; set; } | Λαμβάνει ή ορίζει εάν υποστηρίζει γενικευμένη τραπεζική e-mail |
-| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify/) { get; set; } | Λαμβάνει ή ορίζει εάν ο διακομιστής επιστρέφει DepositMailResponse ή CheckMailResponse στις απαντήσεις συγχρονισμού. |
+| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | Λαμβάνει ή ορίζει εάν υποστηρίζει γενικευμένο τραπεζικό ηλεκτρονικό ταχυδρομείο |
+| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify) { get; set; } | Λαμβάνει ή ορίζει εάν ο διακομιστής επιστρέφει !:DepositMailResponse ή !:CheckMailResponse στις απαντήσεις συγχρονισμού. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

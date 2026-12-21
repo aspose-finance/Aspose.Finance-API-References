@@ -1,7 +1,7 @@
 ---
-title: PresentmentBillInfo.PaymentDueDate
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία λήξης πληρωμής.
+title: "PaymentDueDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία λήξης πληρωμής."
 type: docs
 weight: 190
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/paymentduedate/
@@ -16,8 +16,8 @@ public string PaymentDueDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

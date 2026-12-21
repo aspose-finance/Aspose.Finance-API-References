@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderBuyOther
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyOther τάξη. Ανοιχτή παραγγελία αγορά άλλης κατηγορίας.
+title: "OpenOrderBuyOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή αγοράς άλλης κατηγορίας."
 type: docs
 weight: 3260
 url: /el/net/aspose.finance.ofx.investment/openorderbuyother/
 ---
 ## OpenOrderBuyOther class
 
-Ανοιχτή παραγγελία αγορά άλλης κατηγορίας.
+Ανοιχτή εντολή αγοράς άλλης κατηγορίας.
 
 ```csharp
 public class OpenOrderBuyOther : AbstractOpenOrder
@@ -16,21 +16,21 @@ public class OpenOrderBuyOther : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderBuyOther](openorderbuyother/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderBuyOther` τάξη. |
+| [OpenOrderBuyOther](openorderbuyother)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`OpenOrderBuyOther`](../openorderbuyother). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
-| [UnitType](../../aspose.finance.ofx.investment/openorderbuyother/unittype/) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
+| [UnitType](../../aspose.finance.ofx.investment/openorderbuyother/unittype) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

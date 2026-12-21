@@ -1,14 +1,14 @@
 ---
-title: DepositMailResponse.UserDate
-second_title: Aspose.Finance for .NET API Reference
-description: DepositMailResponse ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία κατάθεσης του πελάτη.
+title: "UserDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία πελάτη της κατάθεσης."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.bank/depositmailresponse/userdate/
 ---
 ## DepositMailResponse.UserDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία κατάθεσης του πελάτη.
+Λαμβάνει ή ορίζει την ημερομηνία πελάτη της κατάθεσης.
 
 ```csharp
 public string UserDate { get; set; }
@@ -16,8 +16,8 @@ public string UserDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [DepositMailResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AccountSyncRequest.AccountSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAccountSyncRequest τάξη.
+title: "AccountSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης AccountSyncRequestaspose.finance.ofx.signup/accountsyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/accountsyncrequest/accountsyncrequest/
 ---
 ## AccountSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AccountSyncRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`AccountSyncRequest`](../../accountsyncrequest).
 
 ```csharp
 public AccountSyncRequest()
@@ -16,8 +16,8 @@ public AccountSyncRequest()
 
 ### Δείτε επίσης
 
-* class [AccountSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accountsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountSyncRequest](../../accountsyncrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

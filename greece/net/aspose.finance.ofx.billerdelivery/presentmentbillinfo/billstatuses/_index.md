@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillStatuses
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουBillStatus .
+title: "BillStatuses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τη συλλογή του BillStatusaspose.finance.ofx.billerdelivery/billstatus."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billstatuses/
 ---
 ## PresentmentBillInfo.BillStatuses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`BillStatus`](../../billstatus/) .
+Αποκτά ή ορίζει τη συλλογή του [`BillStatus`](../../billstatus).
 
 ```csharp
 public List<BillStatus> BillStatuses { get; set; }
@@ -16,9 +16,9 @@ public List<BillStatus> BillStatuses { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillStatus](../../billstatus/)
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillStatus](../../billstatus)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

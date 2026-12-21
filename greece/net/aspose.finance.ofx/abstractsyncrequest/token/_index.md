@@ -1,14 +1,14 @@
 ---
-title: AbstractSyncRequest.Token
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractSyncRequest ιδιοκτησία. Παίρνει ή ορίζει το διακριτικό.
+title: "Token"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το διακριτικό."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/abstractsyncrequest/token/
 ---
 ## AbstractSyncRequest.Token property
 
-Παίρνει ή ορίζει το διακριτικό.
+Λαμβάνει ή ορίζει το διακριτικό.
 
 ```csharp
 public string Token { get; set; }
@@ -16,8 +16,8 @@ public string Token { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Employer.State
-second_title: Aspose.Finance for .NET API Reference
-description: Employer ιδιοκτησία. Λαμβάνει ή ορίζει την πολιτεία ή την επαρχία εργοδότη.
+title: "State"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πολιτεία ή επαρχία του εργοδότη."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.taxw2/employer/state/
 ---
 ## Employer.State property
 
-Λαμβάνει ή ορίζει την πολιτεία ή την επαρχία εργοδότη.
+Λαμβάνει ή ορίζει την πολιτεία ή επαρχία του εργοδότη.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employer/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

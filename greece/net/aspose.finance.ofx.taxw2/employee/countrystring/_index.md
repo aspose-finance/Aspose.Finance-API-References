@@ -1,14 +1,14 @@
 ---
-title: Employee.CountryString
-second_title: Aspose.Finance for .NET API Reference
-description: Employee ιδιοκτησία. Λαμβάνει ή ορίζει τη χώρα των εργαζομένων μη συντομογραφείτε.
+title: "CountryString"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη χώρα του υπαλλήλου, χωρίς συντομογραφίες."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.taxw2/employee/countrystring/
 ---
 ## Employee.CountryString property
 
-Λαμβάνει ή ορίζει τη χώρα των εργαζομένων, μη συντομογραφείτε.
+Λαμβάνει ή ορίζει τη χώρα του υπαλλήλου, χωρίς συντομογραφίες.
 
 ```csharp
 public string CountryString { get; set; }
@@ -16,8 +16,8 @@ public string CountryString { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

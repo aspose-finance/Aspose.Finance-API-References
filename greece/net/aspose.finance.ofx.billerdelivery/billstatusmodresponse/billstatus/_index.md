@@ -1,14 +1,14 @@
 ---
-title: BillStatusModResponse.BillStatus
-second_title: Aspose.Finance for .NET API Reference
-description: BillStatusModResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοBillStatus .
+title: "BillStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το BillStatusaspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus/
 ---
 ## BillStatusModResponse.BillStatus property
 
-Λαμβάνει ή ορίζει το`BillStatus` .
+Λαμβάνει ή ορίζει το `BillStatus`.
 
 ```csharp
 public BillStatus BillStatus { get; set; }
@@ -16,9 +16,9 @@ public BillStatus BillStatus { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillStatus](../../billstatus/)
-* class [BillStatusModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillStatus](../../billstatus)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

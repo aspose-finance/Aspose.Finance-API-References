@@ -1,31 +1,31 @@
 ---
-title: Enum RelatedEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.RelatedEnum αρίθμηση. Σχετική επιλογή τύπου συναλλαγής enum.
+title: "RelatedEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος συναλλαγής σχετικής επιλογής enum."
 type: docs
 weight: 3450
 url: /el/net/aspose.finance.ofx.investment/relatedenum/
 ---
 ## RelatedEnum enumeration
 
-Σχετική επιλογή τύπου συναλλαγής enum.
+Τύπος συναλλαγής σχετικής επιλογής enum.
 
 ```csharp
 public enum RelatedEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | SPREAD | `0` | Spread |
 | STRADDLE | `1` | Straddle |
-| NONE | `2` | Κανένα |
+| NONE | `2` | None |
 | OTHER | `3` | Άλλο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

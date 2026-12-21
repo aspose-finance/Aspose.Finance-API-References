@@ -1,27 +1,27 @@
 ---
-title: XbrlInstance.IsValid
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Ελέγχει εάν αυτή η παρουσία XBRL είναι έγκυρη.
+title: "IsValid"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ελέγχει εάν αυτό το στιγμιότυπο XBRL είναι έγκυρο."
 type: docs
 weight: 240
 url: /el/net/aspose.finance.xbrl/xbrlinstance/isvalid/
 ---
 ## XbrlInstance.IsValid method
 
-Ελέγχει εάν αυτή η παρουσία XBRL είναι έγκυρη.
+Ελέγχει εάν αυτό το στιγμιότυπο XBRL είναι έγκυρο.
 
 ```csharp
 public bool IsValid()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Εάν ισχύει, επιστρέψτε true, διαφορετικά false.
+Εάν είναι έγκυρο, επιστρέφει true, διαφορετικά false.
 
 ### Δείτε επίσης
 
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

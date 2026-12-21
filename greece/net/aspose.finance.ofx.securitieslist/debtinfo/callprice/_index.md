@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.CallPrice
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή κλήσης ομολόγου.
+title: "CallPrice"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή κλήσης του ομολόγου."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/callprice/
 ---
 ## DebtInfo.CallPrice property
 
-Λαμβάνει ή ορίζει την τιμή κλήσης ομολόγου.
+Λαμβάνει ή ορίζει την τιμή κλήσης του ομολόγου.
 
 ```csharp
 public string CallPrice { get; set; }
@@ -16,8 +16,8 @@ public string CallPrice { get; set; }
 
 ### Δείτε επίσης
 
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

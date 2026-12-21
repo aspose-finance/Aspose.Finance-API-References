@@ -1,14 +1,14 @@
 ---
-title: Investment401kBalance.Rollover
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401kBalance ιδιοκτησία. Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με εισφορές Rollover.
+title: "Rollover"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με συνεισφορές μεταφοράς."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.investment/investment401kbalance/rollover/
 ---
 ## Investment401kBalance.Rollover property
 
-Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με εισφορές Rollover.
+Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με συνεισφορές μεταφοράς.
 
 ```csharp
 public string Rollover { get; set; }
@@ -16,8 +16,8 @@ public string Rollover { get; set; }
 
 ### Δείτε επίσης
 
-* class [Investment401kBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401kbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Unit.Unit
-second_title: Aspose.Finance for .NET API Reference
-description: Unit κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουUnit τάξη.
+title: "Unit"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Unitaspose.finance.xbrl/unit."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/unit/unit/
 ---
 ## Unit constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Unit`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Unit`](../../unit).
 
 ```csharp
 public Unit(UnitType type)
@@ -20,9 +20,9 @@ public Unit(UnitType type)
 
 ### Δείτε επίσης
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../unit/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

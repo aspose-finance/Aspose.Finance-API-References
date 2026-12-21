@@ -1,14 +1,14 @@
 ---
-title: IncPosition.DateAsOf
-second_title: Aspose.Finance for .NET API Reference
-description: IncPosition ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία αποστολής των θέσεων.
+title: "DateAsOf"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία για την οποία πρέπει να σταλούν οι θέσεις."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/incposition/dateasof/
 ---
 ## IncPosition.DateAsOf property
 
-Λαμβάνει ή ορίζει την ημερομηνία αποστολής των θέσεων.
+Λαμβάνει ή ορίζει την ημερομηνία για την οποία πρέπει να σταλούν οι θέσεις.
 
 ```csharp
 public string DateAsOf { get; set; }
@@ -16,8 +16,8 @@ public string DateAsOf { get; set; }
 
 ### Δείτε επίσης
 
-* class [IncPosition](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../incposition/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../incposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

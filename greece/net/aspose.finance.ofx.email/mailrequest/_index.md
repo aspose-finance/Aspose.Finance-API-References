@@ -1,14 +1,14 @@
 ---
-title: Class MailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Email.MailRequest τάξη. Κατηγορία αιτήματος μηνύματος ηλεκτρονικού ταχυδρομείου.
+title: "MailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αίτησης μηνύματος email."
 type: docs
 weight: 2160
 url: /el/net/aspose.finance.ofx.email/mailrequest/
 ---
 ## MailRequest class
 
-Κατηγορία αιτήματος μηνύματος ηλεκτρονικού ταχυδρομείου.
+Κλάση αίτησης μηνύματος email.
 
 ```csharp
 public class MailRequest
@@ -16,19 +16,19 @@ public class MailRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MailRequest](mailrequest/)() | Αρχικοποιεί μια νέα παρουσία του`MailRequest` τάξη. |
+| [MailRequest](mailrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`MailRequest`](../mailrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailrequest/mail/) { get; set; } | Λαμβάνει ή ορίζει το[`Mail`](./mail/) . |
+| [Mail](../../aspose.finance.ofx.email/mailrequest/mail) { get; set; } | Λαμβάνει ή ορίζει το [`Mail`](./mail). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

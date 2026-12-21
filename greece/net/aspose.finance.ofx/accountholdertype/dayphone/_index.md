@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.DayPhone
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType ιδιοκτησία. Λαμβάνει ή ρυθμίζει τον αριθμό τηλεφώνου της ημέρας.
+title: "Τηλέφωνο Ημέρας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τηλεφωνικό αριθμό ημέρας."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/accountholdertype/dayphone/
 ---
 ## AccountHolderType.DayPhone property
 
-Λαμβάνει ή ρυθμίζει τον αριθμό τηλεφώνου της ημέρας.
+Λαμβάνει ή ορίζει τον τηλεφωνικό αριθμό ημέρας.
 
 ```csharp
 public string DayPhone { get; set; }
@@ -16,8 +16,8 @@ public string DayPhone { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

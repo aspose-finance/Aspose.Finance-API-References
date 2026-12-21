@@ -1,14 +1,14 @@
 ---
-title: PaymentInfo.BillReferenceInformation
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInfo ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες αναφοράς που παρέχονται από τον χρεώστη κατά την πληρωμή ενός λογαριασμού εάν υπάρχουν.
+title: "BillReferenceInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες αναφοράς που παρέχονται από τον χρεωστή κατά την πληρωμή ενός λογαριασμού, εάν είναι διαθέσιμες."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation/
 ---
 ## PaymentInfo.BillReferenceInformation property
 
-Λαμβάνει ή ορίζει τις πληροφορίες αναφοράς που παρέχονται από τον χρεώστη κατά την πληρωμή ενός λογαριασμού, εάν υπάρχουν.
+Λαμβάνει ή ορίζει τις πληροφορίες αναφοράς που παρέχονται από τον χρεωστή κατά την πληρωμή λογαριασμού, εάν είναι διαθέσιμες.
 
 ```csharp
 public string BillReferenceInformation { get; set; }
@@ -16,8 +16,8 @@ public string BillReferenceInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Concept.IsTypedDimension
-second_title: Aspose.Finance for .NET API Reference
-description: Concept ιδιοκτησία. Βρίσκει αν είναι πληκτρολογημένη έννοια διάστασης.
+title: "IsTypedDimension"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει αν είναι typed dimension concept."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl/concept/istypeddimension/
 ---
 ## Concept.IsTypedDimension property
 
-Βρίσκει αν είναι πληκτρολογημένη έννοια διάστασης.
+Λαμβάνει αν είναι typed dimension concept.
 
 ```csharp
 public bool IsTypedDimension { get; }
@@ -16,8 +16,8 @@ public bool IsTypedDimension { get; }
 
 ### Δείτε επίσης
 
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class ImageMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ImageMessageSet τάξη. Σύνολο μηνυμάτων εικόνας.
+title: "ImageMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων εικόνας."
 type: docs
 weight: 4520
 url: /el/net/aspose.finance.ofx.profile/imagemessageset/
@@ -16,20 +16,20 @@ public class ImageMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageMessageSet](imagemessageset/)() | Αρχικοποιεί μια νέα παρουσία του`ImageMessageSet` τάξη. |
+| [ImageMessageSet](imagemessageset)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ImageMessageSet`](../imagemessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ImageMessageSetV1](../../aspose.finance.ofx.profile/imagemessageset/imagemessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`ImageMessageSetV1`](./imagemessagesetv1/) . |
+| [ImageMessageSetV1](../../aspose.finance.ofx.profile/imagemessageset/imagemessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`ImageMessageSetV1`](./imagemessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: CreditLineInfoType.PaymentDueDate
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία λήξης πληρωμής.
+title: "PaymentDueDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία λήξης πληρωμής."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx/creditlineinfotype/paymentduedate/
@@ -16,8 +16,8 @@ public string PaymentDueDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditLineInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

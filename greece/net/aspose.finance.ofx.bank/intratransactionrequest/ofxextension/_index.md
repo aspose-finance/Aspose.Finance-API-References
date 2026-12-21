@@ -1,14 +1,14 @@
 ---
-title: IntraTransactionRequest.OfxExtension
-second_title: Aspose.Finance for .NET API Reference
-description: IntraTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.bank/intratransactionrequest/ofxextension/
 ---
 ## IntraTransactionRequest.OfxExtension property
 
-Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -16,9 +16,9 @@ public OfxExtensionType OfxExtension { get; set; }
 
 ### Δείτε επίσης
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [IntraTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intratransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [IntraTransactionRequest](../../intratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

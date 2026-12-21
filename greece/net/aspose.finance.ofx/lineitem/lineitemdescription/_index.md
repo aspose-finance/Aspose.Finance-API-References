@@ -1,7 +1,7 @@
 ---
-title: LineItem.LineItemDescription
-second_title: Aspose.Finance for .NET API Reference
-description: LineItem ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή του στοιχείου γραμμής.
+title: "LineItemDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή του στοιχείου γραμμής."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/lineitem/lineitemdescription/
@@ -16,8 +16,8 @@ public string LineItemDescription { get; set; }
 
 ### Δείτε επίσης
 
-* class [LineItem](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../lineitem/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

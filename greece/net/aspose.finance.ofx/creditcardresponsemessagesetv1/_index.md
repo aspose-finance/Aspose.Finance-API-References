@@ -1,14 +1,14 @@
 ---
-title: Class CreditcardResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditcardResponseMessageSetV1 τάξη. Τα μηνύματα απάντησης πιστωτικής κάρτας σετ έκδοσης 1 κατηγορίας.
+title: "CreditcardResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Creditcard response messages set version 1 κλάση."
 type: docs
 weight: 2080
 url: /el/net/aspose.finance.ofx/creditcardresponsemessagesetv1/
 ---
 ## CreditcardResponseMessageSetV1 class
 
-Τα μηνύματα απάντησης πιστωτικής κάρτας σετ έκδοσης 1 κατηγορίας.
+Creditcard response messages set version 1 κλάση.
 
 ```csharp
 public class CreditcardResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,21 +16,21 @@ public class CreditcardResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditcardResponseMessageSetV1](creditcardresponsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`CreditcardResponseMessageSetV1` τάξη. |
+| [CreditcardResponseMessageSetV1](creditcardresponsemessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`CreditcardResponseMessageSetV1`](../creditcardresponsemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardStatementEndTransactionResponses](../../aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementendtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`CreditCardStatementEndTransactionResponse`](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/) . |
-| [CreditCardStatementTransactionResponses](../../aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`CreditCardStatementTransactionResponse`](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/) . |
+| [CreditCardStatementEndTransactionResponses](../../aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementendtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`CreditCardStatementEndTransactionResponse`](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse). |
+| [CreditCardStatementTransactionResponses](../../aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`CreditCardStatementTransactionResponse`](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

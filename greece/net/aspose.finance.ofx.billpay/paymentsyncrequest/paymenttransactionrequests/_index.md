@@ -1,14 +1,14 @@
 ---
-title: PaymentSyncRequest.PaymentTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentSyncRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουPaymentTransactionRequest .
+title: "PaymentTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του PaymentTransactionRequestaspose.finance.ofx.billpay/paymenttransactionrequest."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymenttransactionrequests/
 ---
 ## PaymentSyncRequest.PaymentTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`PaymentTransactionRequest`](../../paymenttransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`PaymentTransactionRequest`](../../paymenttransactionrequest).
 
 ```csharp
 public List<PaymentTransactionRequest> PaymentTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<PaymentTransactionRequest> PaymentTransactionRequests { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentTransactionRequest](../../paymenttransactionrequest/)
-* class [PaymentSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentTransactionRequest](../../paymenttransactionrequest)
+* class [PaymentSyncRequest](../../paymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

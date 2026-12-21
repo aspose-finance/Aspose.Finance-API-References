@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.PayeeId
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου πληρωμής εάν είναι διαθέσιμο.
+title: "PayeeId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το αναγνωριστικό του δικαιούχου εάν είναι διαθέσιμο."
 type: docs
 weight: 160
 url: /el/net/aspose.finance.ofx/statementtransaction/payeeid/
 ---
 ## StatementTransaction.PayeeId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό δικαιούχου πληρωμής εάν είναι διαθέσιμο.
+Αποκτά ή ορίζει το αναγνωριστικό του δικαιούχου εάν είναι διαθέσιμο.
 
 ```csharp
 public string PayeeId { get; set; }
@@ -16,8 +16,8 @@ public string PayeeId { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

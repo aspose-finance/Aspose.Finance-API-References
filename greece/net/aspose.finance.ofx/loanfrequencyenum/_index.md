@@ -1,37 +1,37 @@
 ---
-title: Enum LoanFrequencyEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanFrequencyEnum αρίθμηση. Αριθμός συχνότητας δανείου.
+title: "LoanFrequencyEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum συχνότητας δανείου."
 type: docs
 weight: 4070
 url: /el/net/aspose.finance.ofx/loanfrequencyenum/
 ---
 ## LoanFrequencyEnum enumeration
 
-Αριθμός συχνότητας δανείου.
+Enum συχνότητας δανείου.
 
 ```csharp
 public enum LoanFrequencyEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| WEEKLY | `0` | Weekly |
-| BIWEEKLY | `1` | Biweekly |
+| WEEKLY | `0` | Εβδομαδιαία |
+| BIWEEKLY | `1` | Δυοεβδομαδιαία |
 | TWICEMONTHLY | `2` | Δύο φορές το μήνα |
-| MONTHLY | `3` | Μηνιαίο |
+| MONTHLY | `3` | Μηνιαία |
 | FOURWEEKS | `4` | Κάθε τέσσερις εβδομάδες |
-| BIMONTHLY | `5` | Διμηνιαίο |
+| BIMONTHLY | `5` | Δυομηνιαία |
 | QUARTERLY | `6` | Τριμηνιαία |
-| SEMIANNUALLY | `7` | Εξαμηνιαία |
-| ANNUALLY | `8` | Ετήσια |
+| SEMIANNUALLY | `7` | Ανά εξάμηνο |
+| ANNUALLY | `8` | Ετησίως |
 | MATURITY | `9` | Η πληρωμή οφείλεται μόνο κατά τη λήξη του δανείου |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

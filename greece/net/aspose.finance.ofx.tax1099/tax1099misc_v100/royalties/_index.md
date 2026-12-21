@@ -1,14 +1,14 @@
 ---
-title: Tax1099MISC_V100.Royalties
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MISC_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τα δικαιώματα.
+title: "Royalties"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα δικαιώματα (royalties)."
 type: docs
 weight: 210
 url: /el/net/aspose.finance.ofx.tax1099/tax1099misc_v100/royalties/
 ---
 ## Tax1099MISC_V100.Royalties property
 
-Λαμβάνει ή ορίζει τα δικαιώματα.
+Λαμβάνει ή ορίζει τα δικαιώματα (royalties).
 
 ```csharp
 public string Royalties { get; set; }
@@ -16,8 +16,8 @@ public string Royalties { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099MISC_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

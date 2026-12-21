@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentBankTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentBankTransaction τάξη. Αυτή η κλάση χρησιμοποιείται για τη λήψη τραπεζικών συναλλαγών στη λήψη μιας κατάστασης επένδυσης.
+title: "InvestmentBankTransaction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση χρησιμοποιείται για τη λήψη συναλλαγών τράπεζας σε λήψη investment statement."
 type: docs
 weight: 2940
 url: /el/net/aspose.finance.ofx.investment/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction class
 
-Αυτή η κλάση χρησιμοποιείται για τη λήψη τραπεζικών συναλλαγών στη λήψη μιας κατάστασης επένδυσης.
+Αυτή η κλάση χρησιμοποιείται για τη λήψη συναλλαγών τράπεζας σε λήψη investment statement.
 
 ```csharp
 public class InvestmentBankTransaction
@@ -16,20 +16,20 @@ public class InvestmentBankTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentBankTransaction](investmentbanktransaction/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentBankTransaction` τάξη. |
+| [InvestmentBankTransaction](investmentbanktransaction)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`InvestmentBankTransaction`](../investmentbanktransaction). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction/) { get; set; } | Λαμβάνει ή ορίζει το[`StatementTransaction`](./statementtransaction/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund/) { get; set; } | Αποκτά ή ορίζει τον δευτερεύοντα λογαριασμό που σχετίζεται με τα χρήματα για τη συναλλαγή. |
+| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction) { get; set; } | Λαμβάνει ή ορίζει το [`StatementTransaction`](./statementtransaction). |
+| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | Λαμβάνει ή ορίζει τον υπολογαριασμό που σχετίζεται με τα κεφάλαια για τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

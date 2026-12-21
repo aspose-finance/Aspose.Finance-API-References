@@ -1,14 +1,14 @@
 ---
-title: Transfer.Investment401kSource
-second_title: Aspose.Finance for .NET API Reference
-description: Transfer ιδιοκτησία. Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτήν την ασφάλεια σε αυτήν τη θέση.
+title: "Investment401kSource"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτό το security σε αυτή τη θέση."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/transfer/investment401ksource/
 ---
 ## Transfer.Investment401kSource property
 
-Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτήν την ασφάλεια σε αυτήν τη θέση.
+Λαμβάνει ή ορίζει την πηγή χρημάτων για αυτό το security σε αυτή τη θέση.
 
 ```csharp
 public Investment401kSourceEnum Investment401kSource { get; set; }
@@ -16,9 +16,9 @@ public Investment401kSourceEnum Investment401kSource { get; set; }
 
 ### Δείτε επίσης
 
-* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum/)
-* class [Transfer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../transfer/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

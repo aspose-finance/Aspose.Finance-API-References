@@ -1,28 +1,28 @@
 ---
-title: NamedNodeMap.GetEnumerator
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνεται μέσω του χάρτη.
+title: "GetEnumerator"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει έναν απαριθμητή που διατρέχει τον χάρτη."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.dom/namednodemap/getenumerator/
 ---
 ## NamedNodeMap.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνεται μέσω του χάρτη.
+Επιστρέφει έναν απαριθμητή που διατρέχει τον χάρτη.
 
 ```csharp
 public IEnumerator<Attr> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη μέσω του χάρτη.
 
 ### Δείτε επίσης
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ChallengeTransactionRequest.ChallengeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοChallengeRequest .
+title: "ChallengeRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signon/challengetransactionrequest/challengerequest/
 ---
 ## ChallengeTransactionRequest.ChallengeRequest property
 
-Λαμβάνει ή ορίζει το`ChallengeRequest` .
+Λαμβάνει ή ορίζει το `ChallengeRequest`.
 
 ```csharp
 public ChallengeRequest ChallengeRequest { get; set; }
@@ -16,9 +16,9 @@ public ChallengeRequest ChallengeRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChallengeRequest](../../challengerequest/)
-* class [ChallengeTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

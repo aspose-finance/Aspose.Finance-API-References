@@ -1,14 +1,14 @@
 ---
-title: RecipientAddress.City
-second_title: Aspose.Finance for .NET API Reference
-description: RecipientAddress ιδιοκτησία. Αποκτά ή ορίζει την πόλη παραλήπτη.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη του παραλήπτη."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.tax1099/recipientaddress/city/
 ---
 ## RecipientAddress.City property
 
-Αποκτά ή ορίζει την πόλη παραλήπτη.
+Λαμβάνει ή ορίζει την πόλη του παραλήπτη.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecipientAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PinChangeResponse.ChangedDate
-second_title: Aspose.Finance for .NET API Reference
-description: PinChangeResponse ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία και την ώρα αλλαγής του κωδικού πρόσβασης.
+title: "ChangedDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία και ώρα που άλλαξε ο κωδικός πρόσβασης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signon/pinchangeresponse/changeddate/
 ---
 ## PinChangeResponse.ChangedDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία και την ώρα αλλαγής του κωδικού πρόσβασης.
+Λαμβάνει ή ορίζει την ημερομηνία και ώρα που άλλαξε ο κωδικός πρόσβασης.
 
 ```csharp
 public string ChangedDate { get; set; }
@@ -16,8 +16,8 @@ public string ChangedDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [PinChangeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../pinchangeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PinChangeResponse](../../pinchangeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

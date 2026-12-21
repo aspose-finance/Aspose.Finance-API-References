@@ -1,7 +1,7 @@
 ---
-title: RecurringPaymentModResponse.FinalAmount
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentModResponse ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της τελικής πληρωμής.
+title: "FinalAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό της τελικής πληρωμής."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount/
@@ -16,8 +16,8 @@ public string FinalAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

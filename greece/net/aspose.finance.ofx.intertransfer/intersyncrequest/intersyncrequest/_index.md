@@ -1,14 +1,14 @@
 ---
-title: InterSyncRequest.InterSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InterSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInterSyncRequest τάξη.
+title: "InterSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.intertransfer/intersyncrequest/intersyncrequest/
 ---
 ## InterSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InterSyncRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`InterSyncRequest`](../../intersyncrequest).
 
 ```csharp
 public InterSyncRequest()
@@ -16,8 +16,8 @@ public InterSyncRequest()
 
 ### Δείτε επίσης
 
-* class [InterSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

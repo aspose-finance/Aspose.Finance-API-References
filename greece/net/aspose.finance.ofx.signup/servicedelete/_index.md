@@ -1,14 +1,14 @@
 ---
-title: Class ServiceDelete
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.ServiceDelete τάξη. Κατηγορία διαγραφής υπηρεσίας.
+title: "ServiceDelete"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση διαγραφής υπηρεσίας."
 type: docs
 weight: 5690
 url: /el/net/aspose.finance.ofx.signup/servicedelete/
 ---
 ## ServiceDelete class
 
-Κατηγορία διαγραφής υπηρεσίας.
+Κλάση διαγραφής υπηρεσίας.
 
 ```csharp
 public class ServiceDelete : AbstractServiceAction
@@ -16,20 +16,20 @@ public class ServiceDelete : AbstractServiceAction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServiceDelete](servicedelete/)() | Αρχικοποιεί μια νέα παρουσία του`ServiceDelete` τάξη. |
+| [ServiceDelete](servicedelete)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`ServiceDelete`](../servicedelete). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.signup/servicedelete/accountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) ή[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) ή[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [AccountFrom](../../aspose.finance.ofx.signup/servicedelete/accountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) ή του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) ή του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### Δείτε επίσης
 
-* class [AbstractServiceAction](../abstractserviceaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractServiceAction](../abstractserviceaction)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

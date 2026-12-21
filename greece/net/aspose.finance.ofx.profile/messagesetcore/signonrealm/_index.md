@@ -1,14 +1,14 @@
 ---
-title: MessageSetCore.SignonRealm
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore ιδιοκτησία. Λαμβάνει ή ορίζει το πεδίο σύνδεσης για χρήση με αυτό το σύνολο μηνυμάτων.
+title: "SignonRealm"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιοχή σύνδεσης που θα χρησιμοποιηθεί με αυτό το σύνολο μηνυμάτων."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.profile/messagesetcore/signonrealm/
 ---
 ## MessageSetCore.SignonRealm property
 
-Λαμβάνει ή ορίζει το πεδίο σύνδεσης για χρήση με αυτό το σύνολο μηνυμάτων.
+Λαμβάνει ή ορίζει την περιοχή σύνδεσης που θα χρησιμοποιηθεί με αυτό το σύνολο μηνυμάτων.
 
 ```csharp
 public string SignonRealm { get; set; }
@@ -16,8 +16,8 @@ public string SignonRealm { get; set; }
 
 ### Δείτε επίσης
 
-* class [MessageSetCore](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

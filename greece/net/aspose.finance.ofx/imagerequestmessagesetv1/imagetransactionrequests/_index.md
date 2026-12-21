@@ -1,14 +1,14 @@
 ---
-title: ImageRequestMessageSetV1.ImageTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: ImageRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουImageTransactionRequest .
+title: "ImageTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τη συλλογή του ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/
 ---
 ## ImageRequestMessageSetV1.ImageTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest/) .
+Αποκτά ή ορίζει τη συλλογή του [`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest).
 
 ```csharp
 public List<ImageTransactionRequest> ImageTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<ImageTransactionRequest> ImageTransactionRequests { get; set; }
 
 ### Δείτε επίσης
 
-* class [ImageTransactionRequest](../../../aspose.finance.ofx.image/imagetransactionrequest/)
-* class [ImageRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../imagerequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageTransactionRequest](../../../aspose.finance.ofx.image/imagetransactionrequest)
+* class [ImageRequestMessageSetV1](../../imagerequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../imagerequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

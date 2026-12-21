@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.CanModificationModels
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν επιτρέπει τροποποιήσεις σε μοντέλα.
+title: "CanModificationModels"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν επιτρέπονται τροποποιήσεις στα μοντέλα."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels/
 ---
 ## BillPayMessageSetV1.CanModificationModels property
 
-Λαμβάνει ή ορίζει εάν επιτρέπει τροποποιήσεις σε μοντέλα.
+Λαμβάνει ή ορίζει αν επιτρέπονται τροποποιήσεις στα μοντέλα.
 
 ```csharp
 public bool CanModificationModels { get; set; }
@@ -16,8 +16,8 @@ public bool CanModificationModels { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPayMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->
