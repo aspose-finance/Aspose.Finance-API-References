@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatusCodeEnum
-second_title: Referencia de API de Aspose.Finance para .NET
-description: Código de estado de pago de factura enum.
+title: "BillPaymentStatusCodeEnum"
+second_title: "Referencia de la API de Aspose.Finance para .NET"
+description: "Enumeración de códigos de estado de pago de factura."
 type: docs
 weight: 1440
 url: /es/net/aspose.finance.ofx.billerdelivery/billpaymentstatuscodeenum/
 ---
 ## BillPaymentStatusCodeEnum enumeration
 
-Código de estado de pago de factura enum.
+Enumeración de códigos de estado de pago de factura.
 
 ```csharp
 public enum BillPaymentStatusCodeEnum
@@ -18,18 +18,18 @@ public enum BillPaymentStatusCodeEnum
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-| PAIDOUTOFBAND | `0` | Se ha iniciado un pago para esta factura a través de un mecanismo que no informa el estado a través de OFX. Este estado tiene por objeto indicar que el cliente ha pagado directamente al emisor de la factura en efectivo o con cheque o ha iniciado un pago electrónico a través de un mecanismo que no informa el estado de pago a través de OFX. |
-| AUTOPAY | `1` | El emisor de facturas o el proveedor de servicios iniciará el pago en función de una autorización previa del cliente, normalmente una instrucción "válida hasta que se cancele" sin fecha de finalización definida. En los EE. UU., esto a menudo se implementa mediante un débito ACH preautorizado recurrente, aunque algunos emisores de facturas ofrecen pagos automáticos preautorizados a través de tarjeta de crédito. Los ejemplos incluyen deducciones mensuales para cubrir una hipoteca, pagos regulares de una cuenta corriente a una tarjeta de crédito y el pago automático Servicio de pago (APS) ofrecido por muchas empresas de servicios públicos. Como NINGUNO, este puede ser el estado de pago inicial de la factura. |
-| CANCELLED | `2` | El cliente canceló el pago que estaba programado previamente. |
-| UNPAYABLE | `3` | Ninguno de los Instrumentos de Pago permitidos para esta factura son compatibles con el Proveedor de Pago. Esto está diseñado para usarse donde la factura restringe el pago a un subconjunto de los Instrumentos de pago permitidos en la entrada del Directorio de emisores de facturas. Esto podría ocurrir si el proveedor de pago o el facturador cambiaron sus tipos de instrumentos de pago admitidos después de la inscripción y activación de la cuenta. |
-| NONE | `4` | No hay pago programado ni realizado contra esta factura. Este puede ser el estado de pago inicial de una factura. |
+| PAIDOUTOFBAND | `0` | Se ha iniciado un pago para esta factura mediante un mecanismo que no informa el estado a través de OFX. Este estado está destinado a indicar que el cliente ha pagado al facturador directamente con efectivo o un cheque, o ha iniciado un pago electrónico mediante un mecanismo que no informa el estado del pago a través de OFX. |
+| AUTOPAY | `1` | El facturador o proveedor de servicios iniciará el pago basándose en una preautorización del cliente, típicamente una instrucción “válida hasta cancelación” sin fecha de finalización definida. En EE. UU. esto a menudo se implementa mediante un débito ACH preautorizado recurrente, aunque algunos facturadores ofrecen pago automático preautorizado mediante tarjeta de crédito. Los ejemplos incluyen deducciones mensuales para cubrir una hipoteca, pagos regulares de una cuenta corriente a una tarjeta de crédito, y el Servicio de Pago Automático (APS) ofrecido por muchas compañías de servicios públicos. Al igual que NONE, este puede ser el estado de pago inicial de la factura. |
+| CANCELLED | `2` | El cliente canceló el pago que había sido programado previamente. |
+| UNPAYABLE | `3` | Ninguno de los instrumentos de pago permitidos para esta factura es compatible con el Proveedor de Pago. Esto está destinado a usarse cuando la factura restringe el pago a un subconjunto de los instrumentos de pago permitidos en la entrada del Directorio del Facturador. Esto podría ocurrir si el Proveedor de Pago o el Facturador cambiaron sus tipos de instrumentos de pago compatibles después de la inscripción y activación de la cuenta. |
+| NONE | `4` | No hay ningún pago programado, ni se ha realizado uno contra esta factura. Este puede ser el estado de pago inicial de una factura. |
 | SCHEDULED | `5` | Se ha programado un pago, pero aún no se ha procesado contra esta factura. |
-| PROCESSED | `6` | Se procesó el pago de esta factura y ya no se puede cancelar. |
-| POSTED | `7` | El facturador ha contabilizado el pago de esta factura. |
+| PROCESSED | `6` | El pago ha sido procesado contra esta factura y ya no puede cancelarse. |
+| POSTED | `7` | El facturador ha registrado el pago contra esta factura. |
 
 ### Ver también
 
-* espacio de nombres [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
-* asamblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NO EDITAR: generado por xmldocmd para Aspose.Finance.dll -->

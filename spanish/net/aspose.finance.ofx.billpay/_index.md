@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillPay
-second_title: Referencia de API de Aspose.Finance para .NET
+title: "Aspose.Finance.Ofx.BillPay"
+second_title: "Referencia de la API de Aspose.Finance para .NET"
 description: 
 type: docs
 weight: 60
@@ -13,28 +13,28 @@ url: /es/net/aspose.finance.ofx.billpay/
 | Clase | Descripción |
 | --- | --- |
 | [AbstractPayeeRequest](./abstractpayeerequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de beneficiario. |
-| [AbstractPayeeResponse](./abstractpayeeresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta del beneficiario. |
-| [AbstractPaymentRequest](./abstractpaymentrequest) | Clase base abstracta para todas las clases relacionadas con la solicitud de pago. |
-| [AbstractPaymentResponse](./abstractpaymentresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta del beneficiario. |
-| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de pago recurrentes. |
-| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta de pago recurrente. |
-| [BillPubInfo](./billpubinfo) | Información del editor de la factura para el pago. |
-| [ExtendedPayee](./extendedpayee) | La clase comunica un identificador de beneficiario al cliente. También contiene los parámetros del día de procesamiento para un beneficiario. Se puede enviar al cliente para cualquier beneficiario cuyos parámetros de día de procesamiento sean diferentes de los valores predeterminados del procesador, incluso para beneficiarios sin payeeid. |
-| [ExtendedPayment](./extendedpayment) | La clase proporciona al beneficiario información para aplicar un pago en varias facturas. Está estructurada para permitir el procesamiento electrónico de los datos de la factura y permite especificar varias facturas, así como varios elementos de línea por factura. |
-| [ExtendedPaymentInvoice](./extendedpaymentinvoice) | Clase de factura de pago extendido. |
+| [AbstractPayeeResponse](./abstractpayeeresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de beneficiario. |
+| [AbstractPaymentRequest](./abstractpaymentrequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de pago. |
+| [AbstractPaymentResponse](./abstractpaymentresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de beneficiario. |
+| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de pago recurrente. |
+| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de pago recurrente. |
+| [BillPubInfo](./billpubinfo) | Información del publicador de facturas para el pago. |
+| [ExtendedPayee](./extendedpayee) | La clase comunica un identificador de beneficiario al cliente. También contiene los parámetros del día de procesamiento para un beneficiario. Puede enviarse al cliente para cualquier beneficiario cuyos parámetros del día de procesamiento sean diferentes de los valores predeterminados del procesador, incluso para beneficiarios sin identificador de beneficiario. |
+| [ExtendedPayment](./extendedpayment) | La clase proporciona al beneficiario información para aplicar un pago a través de múltiples facturas. Está estructurada para permitir el procesamiento electrónico de los datos de facturación, y permite especificar múltiples facturas, así como múltiples líneas por factura. |
+| [ExtendedPaymentInvoice](./extendedpaymentinvoice) | Clase de factura de pago extendida. |
 | [PayeeDeleteRequest](./payeedeleterequest) | Clase de solicitud de eliminación de beneficiario. |
 | [PayeeDeleteResponse](./payeedeleteresponse) | Clase de respuesta de eliminación de beneficiario. |
 | [PayeeModRequest](./payeemodrequest) | Clase de solicitud de modificación de beneficiario. |
-| [PayeeModResponse](./payeemodresponse) | Clase de respuesta de modificación del beneficiario. |
+| [PayeeModResponse](./payeemodresponse) | Clase de respuesta de modificación de beneficiario. |
 | [PayeeRequest](./payeerequest) | Clase de solicitud de adición de beneficiario. |
 | [PayeeResponse](./payeeresponse) | Clase de respuesta de adición de beneficiario. |
 | [PayeeSyncRequest](./payeesyncrequest) | Clase de solicitud de sincronización de lista de beneficiarios. |
 | [PayeeSyncResponse](./payeesyncresponse) | Clase de respuesta de sincronización de lista de beneficiarios. |
-| [PayeeTransactionRequest](./payeetransactionrequest) | Clase de solicitud de transacción del beneficiario. |
-| [PayeeTransactionResponse](./payeetransactionresponse) | Clase de respuesta de transacción del beneficiario. |
+| [PayeeTransactionRequest](./payeetransactionrequest) | Clase de solicitud de transacción de beneficiario. |
+| [PayeeTransactionResponse](./payeetransactionresponse) | Clase de respuesta de transacción de beneficiario. |
 | [PaymentCancelRequest](./paymentcancelrequest) | Clase de solicitud de cancelación de pago. |
 | [PaymentCancelResponse](./paymentcancelresponse) | Clase de respuesta de cancelación de pago. |
-| [PaymentInfo](./paymentinfo) | La clase Información de pago se utiliza para especificar información de pago detallada. Se utiliza tanto para pagos únicos como para pagos recurrentes. |
+| [PaymentInfo](./paymentinfo) | La clase Payment Information se utiliza para especificar información detallada de pago. Se usa tanto para pagos únicos como para pagos recurrentes. |
 | [PaymentInquiryRequest](./paymentinquiryrequest) | Clase de solicitud de consulta de estado de pago. |
 | [PaymentInquiryResponse](./paymentinquiryresponse) | Clase de respuesta de consulta de estado de pago. |
 | [PaymentInquiryTransactionRequest](./paymentinquirytransactionrequest) | Clase de solicitud de transacción de consulta de estado de pago. |
@@ -47,7 +47,7 @@ url: /es/net/aspose.finance.ofx.billpay/
 | [PaymentMailTransactionResponse](./paymentmailtransactionresponse) | Clase de respuesta de transacción de correo electrónico de pago. |
 | [PaymentModRequest](./paymentmodrequest) | Clase de solicitud de modificación de pago. |
 | [PaymentModResponse](./paymentmodresponse) | Clase de respuesta de modificación de pago. |
-| [PaymentProcessingStatus](./paymentprocessingstatus) | La clase contiene el estado de procesamiento actual de un pago. Esta clase está destinada a describir los cambios de estado del pago asociado después de la creación. |
+| [PaymentProcessingStatus](./paymentprocessingstatus) | La clase contiene el estado de procesamiento actual de un pago. Esta clase está destinada a describir los cambios de estado del pago asociado después de su creación. |
 | [PaymentRequest](./paymentrequest) | Clase de solicitud de pago. |
 | [PaymentResponse](./paymentresponse) | Clase de respuesta de pago. |
 | [PaymentSyncRequest](./paymentsyncrequest) | Clase de solicitud de sincronización de pago. |
@@ -68,8 +68,8 @@ url: /es/net/aspose.finance.ofx.billpay/
 
 | Enumeración | Descripción |
 | --- | --- |
-| [ExtendedPaymentForEnum](./extendedpaymentforenum) | Pago por tipo enum. |
-| [IdScopeEnum](./idscopeenum) | tipo de alcance de ID de beneficiario enum. |
-| [PaymentProcessStatusEnum](./paymentprocessstatusenum) | Enumeración de estado de procesamiento de pago |
+| [ExtendedPaymentForEnum](./extendedpaymentforenum) | Enumeración de tipo de pago. |
+| [IdScopeEnum](./idscopeenum) | Enumeración de tipo de alcance de ID del beneficiario. |
+| [PaymentProcessStatusEnum](./paymentprocessstatusenum) | Enumeración de estado del procesamiento de pagos. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NO EDITAR: generado por xmldocmd para Aspose.Finance.dll -->
