@@ -1,14 +1,14 @@
 ---
-title: Investment401kBalance
-second_title: Aspose.Finance för .NET API-referens
-description: Klassen innehåller ett valfritt kassasaldo. Den innehåller även saldon för standard 401k underkonton.
+title: "Investment401kBalance"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Klassen innehåller ett valfritt kontantsaldo. Den innehåller också balanserna för de standard 401k-underkontona."
 type: docs
-weight: 2900
+weight: 2910
 url: /sv/net/aspose.finance.ofx.investment/investment401kbalance/
 ---
 ## Investment401kBalance class
 
-Klassen innehåller ett valfritt kassasaldo. Den innehåller även saldon för standard 401(k) underkonton.
+Klassen innehåller ett valfritt kassasaldo. Den innehåller också saldon för de standard 401(k)-underkontona.
 
 ```csharp
 public class Investment401kBalance
@@ -16,28 +16,28 @@ public class Investment401kBalance
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Investment401kBalance](investment401kbalance)() | Initierar en ny instans av[`Investment401kBalance`](../investment401kbalance) class. |
+| [Investment401kBalance](investment401kbalance)() | Initierar en ny instans av klassen [`Investment401kBalance`](../investment401kbalance). |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AfterTax](../../aspose.finance.ofx.investment/investment401kbalance/aftertax) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med anställdas bidrag efter skatt. |
-| [BalanceList](../../aspose.finance.ofx.investment/investment401kbalance/balancelist) { get; set; } | Hämtar eller ställer in samlingen av[`Balance`](../../aspose.finance.ofx/balance) . |
-| [CashBalance](../../aspose.finance.ofx.investment/investment401kbalance/cashbalance) { get; set; } | Hämtar eller ställer in det tillgängliga kassasaldot för 401(k)-kontot. |
-| [Match](../../aspose.finance.ofx.investment/investment401kbalance/match) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med arbetsgivarmatchningsbidrag. |
-| [OtherNonvest](../../aspose.finance.ofx.investment/investment401kbalance/othernonvest) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med andra (icke-intjänande) arbetsgivaravgifter. |
-| [OtherVest](../../aspose.finance.ofx.investment/investment401kbalance/othervest) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med andra (intjänande) arbetsgivaravgifter. |
-| [PreTax](../../aspose.finance.ofx.investment/investment401kbalance/pretax) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med anställdas avgifter före skatt |
-| [ProfitSharing](../../aspose.finance.ofx.investment/investment401kbalance/profitsharing) { get; set; } | Får eller ställer in det aktuella värdet av alla värdepapper som köpts med arbetsgivarbidrag för vinstdelning |
-| [Rollover](../../aspose.finance.ofx.investment/investment401kbalance/rollover) { get; set; } | Hämtar eller ställer in det aktuella värdet av alla värdepapper som köpts med Rollover-bidrag. |
-| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | Hämtar eller ställer in det aktuella värdet av alla köpta värdepapper med alla bidrag. |
+| [AfterTax](../../aspose.finance.ofx.investment/investment401kbalance/aftertax) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med efter skatt-anställdas bidrag. |
+| [BalanceList](../../aspose.finance.ofx.investment/investment401kbalance/balancelist) { get; set; } | Hämtar eller anger samlingen av [`Balance`](../../aspose.finance.ofx/balance). |
+| [CashBalance](../../aspose.finance.ofx.investment/investment401kbalance/cashbalance) { get; set; } | Hämtar eller anger det kontantsaldo som är tillgängligt för 401(k)-kontot. |
+| [Match](../../aspose.finance.ofx.investment/investment401kbalance/match) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med arbetsgivarens matchningsbidrag. |
+| [OtherNonvest](../../aspose.finance.ofx.investment/investment401kbalance/othernonvest) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med andra (icke-förtjänst) arbetsgivarbidrag. |
+| [OtherVest](../../aspose.finance.ofx.investment/investment401kbalance/othervest) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med andra (förtjänstbaserade) arbetsgivarbidrag. |
+| [PreTax](../../aspose.finance.ofx.investment/investment401kbalance/pretax) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med före skatt-anställdas bidrag |
+| [ProfitSharing](../../aspose.finance.ofx.investment/investment401kbalance/profitsharing) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med arbetsgivarens vinstdelningsbidrag |
+| [Rollover](../../aspose.finance.ofx.investment/investment401kbalance/rollover) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med rullningsbidrag. |
+| [Total](../../aspose.finance.ofx.investment/investment401kbalance/total) { get; set; } | Hämtar eller anger det aktuella värdet av alla värdepapper som köpts med alla bidrag. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

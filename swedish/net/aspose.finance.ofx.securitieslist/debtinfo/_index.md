@@ -1,9 +1,9 @@
 ---
-title: DebtInfo
-second_title: Aspose.Finance för .NET API-referens
-description: Skuldinformationsklass.
+title: "DebtInfo"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Skuldinformationsklass."
 type: docs
-weight: 5040
+weight: 5070
 url: /sv/net/aspose.finance.ofx.securitieslist/debtinfo/
 ---
 ## DebtInfo class
@@ -16,33 +16,33 @@ public class DebtInfo : AbstractSecurityInfo
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [DebtInfo](debtinfo)() | Initierar en ny instans av[`DebtInfo`](../debtinfo) class. |
+| [DebtInfo](debtinfo)() | Initierar en ny instans av klassen [`DebtInfo`](../debtinfo). |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/assetclass) { get; set; } | Hämtar eller ställer in tillgångsklassen. |
-| [CallDate](../../aspose.finance.ofx.securitieslist/debtinfo/calldate) { get; set; } | Hämtar eller ställer in nästa samtalsdatum. |
-| [CallPrice](../../aspose.finance.ofx.securitieslist/debtinfo/callprice) { get; set; } | Får eller ställer in obligationsköppriset. |
-| [CallType](../../aspose.finance.ofx.securitieslist/debtinfo/calltype) { get; set; } | Hämtar eller ställer in typen av nästa samtal. |
-| [CouponFrequency](../../aspose.finance.ofx.securitieslist/debtinfo/couponfrequency) { get; set; } | Hämtar eller ställer in kupongfrekvensen. |
-| [CouponRate](../../aspose.finance.ofx.securitieslist/debtinfo/couponrate) { get; set; } | Får eller ställer in obligationskupongräntan för nästa närmsta köpdatum . |
-| [DebtClass](../../aspose.finance.ofx.securitieslist/debtinfo/debtclass) { get; set; } | Får eller ställer in klassificeringen av skuld. |
-| [DebtType](../../aspose.finance.ofx.securitieslist/debtinfo/debttype) { get; set; } | Hämtar eller ställer in skuldtypen. |
-| [FIAssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/fiassetclass) { get; set; } | Hämtar eller ställer in textsträngen som innehåller en FI-definierad tillgångsklass. |
-| [MaturityDate](../../aspose.finance.ofx.securitieslist/debtinfo/maturitydate) { get; set; } | Hämtar eller ställer in skuldens förfallodatum. |
-| [ParValue](../../aspose.finance.ofx.securitieslist/debtinfo/parvalue) { get; set; } | Hämtar eller ställer in nominellt värde. |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Hämtar eller ställer in[`GeneralSecurityInfo`](../generalsecurityinfo) . |
-| [YieldToCall](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtocall) { get; set; } | Hämtar eller ställer in avkastningen till nästa samtal. |
-| [YieldToMaturity](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity) { get; set; } | Hämtar eller ställer in avkastningen till löptid. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/assetclass) { get; set; } | Hämtar eller anger tillgångsklassen. |
+| [CallDate](../../aspose.finance.ofx.securitieslist/debtinfo/calldate) { get; set; } | Hämtar eller anger nästa inkallningsdatum. |
+| [CallPrice](../../aspose.finance.ofx.securitieslist/debtinfo/callprice) { get; set; } | Hämtar eller anger obligationsinkallningspris. |
+| [CallType](../../aspose.finance.ofx.securitieslist/debtinfo/calltype) { get; set; } | Hämtar eller anger typen av nästa inkallning. |
+| [CouponFrequency](../../aspose.finance.ofx.securitieslist/debtinfo/couponfrequency) { get; set; } | Hämtar eller anger kupongfrekvensen. |
+| [CouponRate](../../aspose.finance.ofx.securitieslist/debtinfo/couponrate) { get; set; } | Hämtar eller anger obligationskupongräntan för nästa närmaste inkallningsdatum. |
+| [DebtClass](../../aspose.finance.ofx.securitieslist/debtinfo/debtclass) { get; set; } | Hämtar eller anger skuldkategorin. |
+| [DebtType](../../aspose.finance.ofx.securitieslist/debtinfo/debttype) { get; set; } | Hämtar eller anger skuldtypen. |
+| [FIAssetClass](../../aspose.finance.ofx.securitieslist/debtinfo/fiassetclass) { get; set; } | Hämtar eller anger textsträngen som innehåller en FI-definierad tillgångsklass. |
+| [MaturityDate](../../aspose.finance.ofx.securitieslist/debtinfo/maturitydate) { get; set; } | Hämtar eller anger förfallodatum för skulden. |
+| [ParValue](../../aspose.finance.ofx.securitieslist/debtinfo/parvalue) { get; set; } | Hämtar eller anger nominellt värde. |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Hämtar eller anger [`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [YieldToCall](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtocall) { get; set; } | Hämtar eller anger avkastning till nästa inkallning. |
+| [YieldToMaturity](../../aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity) { get; set; } | Hämtar eller anger avkastning till förfall. |
 
 ### Se även
 
 * class [AbstractSecurityInfo](../abstractsecurityinfo)
-* namnutrymme [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

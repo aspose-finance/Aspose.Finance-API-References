@@ -1,14 +1,14 @@
 ---
-title: Node
-second_title: Aspose.Finance för .NET API-referens
-description: Nodeklassen är den primära datatypen för hela dokumentobjektmodellen. Den representerar en enda nod i dokumentträdet.
+title: "Node"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Node‑klassen är den primära datatypen för hela Document‑objektmodellen. Den representerar en enskild nod i dokumentträdet."
 type: docs
-weight: 7430
+weight: 7460
 url: /sv/net/aspose.finance.xbrl.dom/node/
 ---
 ## Node class
 
-Node-klassen är den primära datatypen för hela dokumentobjektmodellen. Den representerar en enda nod i dokumentträdet.
+Node‑klassen är den primära datatypen för hela Document‑objektmodellen. Den representerar en enskild nod i dokumentträdet.
 
 ```csharp
 public abstract class Node
@@ -16,47 +16,47 @@ public abstract class Node
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Får den absoluta bas-URI för denna nod eller noll om implementeringen inte kunde erhålla en absolut URI. |
-| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Hämtar barnnoderna. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Får det första barnet till denna nod. Om det inte finns någon sådan nod, returnerar detta null. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Hämtar om denna nod har några barn. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Hämtar det sista barnet till denna nod. Om det inte finns någon sådan nod, returnerar detta null. |
-| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Hämtar den lokala delen av det kvalificerade namnet på denna nod. |
-| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Hämtar namnområdets URI för denna nod. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Hämtar noden omedelbart efter denna nod. Om det inte finns någon sådan nod, returnerar detta null. |
-| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Hämtar nodnamnet, beroende på dess typ. |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Hämtar den absoluta bas-URI:n för denna nod eller null om implementationen inte kunde erhålla en absolut URI. |
+| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Hämtar underordnade noder. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Hämtar den första underordnade noden för denna nod. Om det inte finns någon sådan nod returneras null. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Hämtar om denna nod har några underordnade. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Hämtar den sista underordnade noden för denna nod. Om det inte finns någon sådan nod returneras null. |
+| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Hämtar den lokala delen av det kvalificerade namnet för denna nod. |
+| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Hämtar namnrymdens URI för denna nod. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Hämtar noden som omedelbart följer denna nod. Om det inte finns någon sådan nod returneras null. |
+| abstract [NodeName](../../aspose.finance.xbrl.dom/node/nodename) { get; } | Hämtar nodens namn, beroende på dess typ. |
 | [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Hämtar nodtypen. |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Hämtar eller ställer in värdet för denna nod, beroende på dess typ. |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Hämtar eller anger värdet för denna nod, beroende på dess typ. |
 | [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Hämtar dokumentobjektet som är associerat med denna nod. |
-| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Hämtar den överordnade noden. |
-| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Hämtar eller ställer in namnområdesprefixet för denna nod. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Hämtar noden omedelbart före denna nod. Om det inte finns någon sådan nod, returnerar detta null. |
-| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Hämtar eller ställer in textinnehållet för denna nod och dess avkomlingar. |
+| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Hämtar föräldranoden. |
+| virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Hämtar eller anger namnrymdsprefixet för denna nod. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Hämtar noden som omedelbart föregår denna nod. Om det inte finns någon sådan nod returneras null. |
+| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Hämtar eller anger textinnehållet för denna nod och dess undernoder. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Lägger till noden newChild i slutet av listan över underordnade till denna nod. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Tar bort den underordnade noden som indikeras av gammalt barn från listan över barn. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersätter det gamla underordnade barnet med nytt underordnat i listan över underordnade och returnerar den gamla underordnade noden. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Lägger till noden newChild i slutet av listan med barn till denna nod. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Tar bort barnnoden som anges av old child från listan med barn. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Ersätter barnnoden old child med new child i listan med barn och returnerar den gamla barnnoden. |
 
 ## Fält
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| const [COMMENT_NODE](../../aspose.finance.xbrl.dom/node/comment_node) | Kommentarsnodtyp. |
+| const [COMMENT_NODE](../../aspose.finance.xbrl.dom/node/comment_node) | Kommentarnodtyp. |
 | const [DOCUMENT_NODE](../../aspose.finance.xbrl.dom/node/document_node) | Dokumentnodtyp. |
-| const [DOCUMENT_TYPE_NODE](../../aspose.finance.xbrl.dom/node/document_type_node) | Dokumenttyp nodtyp. |
-| const [ELEMENT_NODE](../../aspose.finance.xbrl.dom/node/element_node) | Element nodtyp. |
-| const [PROCESSING_INSTRUCTION_NODE](../../aspose.finance.xbrl.dom/node/processing_instruction_node) | Bearbetningsinstruktionsnodtyp. |
+| const [DOCUMENT_TYPE_NODE](../../aspose.finance.xbrl.dom/node/document_type_node) | Dokumenttypnodtyp. |
+| const [ELEMENT_NODE](../../aspose.finance.xbrl.dom/node/element_node) | Elementnodtyp. |
+| const [PROCESSING_INSTRUCTION_NODE](../../aspose.finance.xbrl.dom/node/processing_instruction_node) | Processinstruktionsnodtyp. |
 | const [TEXT_NODE](../../aspose.finance.xbrl.dom/node/text_node) | Textnodtyp. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

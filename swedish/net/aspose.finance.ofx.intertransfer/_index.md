@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.InterTransfer
-second_title: Aspose.Finance för .NET API-referens
+title: "Aspose.Finance.Ofx.InterTransfer"
+second_title: "Aspose.Finance för .NET API-referens"
 description: 
 type: docs
 weight: 100
@@ -12,29 +12,29 @@ url: /sv/net/aspose.finance.ofx.intertransfer/
 
 | Klass | Beskrivning |
 | --- | --- |
-| [AbstractInterRequest](./abstractinterrequest) | Abstrakt basklass för alla interbankbegäranrelaterade klasser. |
-| [AbstractInterResponse](./abstractinterresponse) | Abstrakt basklass för alla interbanksvarsrelaterade klasser. |
-| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | Abstrakt basklass för alla återkommande interbankbegäranrelaterade klasser. |
-| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | Abstrakt basklass för alla återkommande interbanksvarsrelaterade klasser. |
-| [InterCancellationRequest](./intercancellationrequest) | Klass för avbokning av interbanköverföring. |
-| [InterCancellationResponse](./intercancellationresponse) | Svarsklass för annullering av interbanköverföring. |
-| [InterModRequest](./intermodrequest) | Klass för begäran om ändring av interbanköverföring. |
-| [InterModResponse](./intermodresponse) | Svarsklass för ändring av interbanköverföring. |
-| [InterRequest](./interrequest) | Klass för begäran om interbanköverföring. |
-| [InterResponse](./interresponse) | Svarsklass för interbanköverföring. |
-| [InterSyncRequest](./intersyncrequest) | Klass för begäran om synkronisering av interbanktransaktioner. |
-| [InterSyncResponse](./intersyncresponse) | Svarsklass för interbanktransaktionssynkronisering. |
-| [InterTransactionRequest](./intertransactionrequest) | Klass för begäran om transaktioner mellan banköverföringar. |
-| [InterTransactionResponse](./intertransactionresponse) | Svarsklass för interbanköverföringstransaktioner. |
-| [RecurringInterCancellationRequest](./recurringintercancellationrequest) | Klass för återkommande avbokning av interbanköverföring. |
-| [RecurringInterCancellationResponse](./recurringintercancellationresponse) | Svarsklass för återkommande avbokning av interbanköverföring. |
-| [RecurringInterModRequest](./recurringintermodrequest) | Klass för återkommande interbankändringsbegäran. |
-| [RecurringInterModResponse](./recurringintermodresponse) | Återkommande svarsklass för interbankmodifiering. |
-| [RecurringInterRequest](./recurringinterrequest) | Klass för återkommande begäran om interbanköverföring. |
-| [RecurringInterResponse](./recurringinterresponse) | Återkommande svarsklass för interbanköverföring. |
-| [RecurringInterSyncRequest](./recurringintersyncrequest) | Klass för begäran om återkommande interbanktransaktionssynkronisering. |
-| [RecurringInterSyncResponse](./recurringintersyncresponse) | Svarsklass för återkommande interbanktransaktionssynkronisering. |
-| [RecurringInterTransactionRequest](./recurringintertransactionrequest) | Klass för begäran om återkommande interbanköverföringstransaktioner. |
-| [RecurringInterTransactionResponse](./recurringintertransactionresponse) | Svarsklass för återkommande interbanköverföringstransaktioner. |
+| [AbstractInterRequest](./abstractinterrequest) | Abstrakt basklass för alla klasser relaterade till interbankbegäran. |
+| [AbstractInterResponse](./abstractinterresponse) | Abstrakt basklass för alla klasser relaterade till interbankssvar. |
+| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | Abstrakt basklass för alla återkommande klasser relaterade till interbankbegäran. |
+| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | Abstrakt basklass för alla återkommande klasser relaterade till interbankssvar. |
+| [InterCancellationRequest](./intercancellationrequest) | Klass för begäran om avbokning av interbanköverföring. |
+| [InterCancellationResponse](./intercancellationresponse) | Klass för svar på avbokning av interbanköverföring. |
+| [InterModRequest](./intermodrequest) | Interbank-överföringsmodifieringsförfrågningsklass. |
+| [InterModResponse](./intermodresponse) | Interbank-överföringsmodifieringsresponsklass. |
+| [InterRequest](./interrequest) | Interbank-överföringsförfrågningsklass. |
+| [InterResponse](./interresponse) | Interbank-överföringsresponsklass. |
+| [InterSyncRequest](./intersyncrequest) | Interbank-transaktionssynkroniseringsförfrågningsklass. |
+| [InterSyncResponse](./intersyncresponse) | Interbank-transaktionssynkroniseringsresponsklass. |
+| [InterTransactionRequest](./intertransactionrequest) | Interbank-överföringstransaktionsförfrågningsklass. |
+| [InterTransactionResponse](./intertransactionresponse) | Interbank-överföringstransaktionsresponsklass. |
+| [RecurringInterCancellationRequest](./recurringintercancellationrequest) | Återkommande Interbank-överföringsavbokningsförfrågningsklass. |
+| [RecurringInterCancellationResponse](./recurringintercancellationresponse) | Återkommande Interbank-överföringsavbokningsresponsklass. |
+| [RecurringInterModRequest](./recurringintermodrequest) | Återkommande Interbank-modifieringsförfrågningsklass. |
+| [RecurringInterModResponse](./recurringintermodresponse) | Återkommande Interbank-modifieringsresponsklass. |
+| [RecurringInterRequest](./recurringinterrequest) | Återkommande Interbank-överföringsförfrågningsklass. |
+| [RecurringInterResponse](./recurringinterresponse) | Återkommande Interbank-överföringsresponsklass. |
+| [RecurringInterSyncRequest](./recurringintersyncrequest) | Återkommande interbank-transaktionssynkroniseringsförfrågningsklass. |
+| [RecurringInterSyncResponse](./recurringintersyncresponse) | Återkommande interbank-transaktionssynkroniseringsresponsklass. |
+| [RecurringInterTransactionRequest](./recurringintertransactionrequest) | Återkommande Interbank-överföringstransaktionsförfrågningsklass. |
+| [RecurringInterTransactionResponse](./recurringintertransactionresponse) | Återkommande Interbank-överföringstransaktionsresponsklass. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

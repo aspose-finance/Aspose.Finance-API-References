@@ -1,14 +1,14 @@
 ---
-title: TransferProfile
-second_title: Aspose.Finance för .NET API-referens
-description: Intrabanköverföringsprofilklass.
+title: "TransferProfile"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Intrabank transfer profilklass."
 type: docs
-weight: 4900
+weight: 4920
 url: /sv/net/aspose.finance.ofx.profile/transferprofile/
 ---
 ## TransferProfile class
 
-Intrabanköverföringsprofilklass.
+Intrabank transfer profilklass.
 
 ```csharp
 public class TransferProfile
@@ -16,30 +16,30 @@ public class TransferProfile
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [TransferProfile](transferprofile)() | Initierar en ny instans av[`TransferProfile`](../transferprofile) class. |
+| [TransferProfile](transferprofile)() | Initierar en ny instans av [`TransferProfile`](../transferprofile) klass. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CanLoan](../../aspose.finance.ofx.profile/transferprofile/canloan) { get; set; } | Hämtar eller ställer in om stöd för lånöverföringar. |
-| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Hämtar eller ställer in om det är tillåtet att modifiera modeller. |
-| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Hämtar eller ställer in om tillåtelse av ändringar av överföringar. |
-| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Hämtar eller ställer in om stöd för återkommande överföringar. |
-| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Hämtar eller ställer in om stöd för återkommande överföringar av lån. |
-| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Hämtar eller ställer in om stöder schemalagda överföringar. |
-| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Hämtar eller ställer in om stöder planerade överföringar av lån. |
-| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Hämtar eller ställer in antalet dagar före behandlingsdatum som pengar dras ut, |
-| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Hämtar eller ställer in standardantal dagar att betala. |
-| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Hämtar eller ställer in modellfönstret, antalet dagar innan en återkommande transaktion planeras att bearbetas som den instansieras på system |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | Hämtar eller ställer in veckodagar som ingen bearbetning sker. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | Hämtar eller ställer in tiden på dagen då dagens bearbetning slutar. |
+| [CanLoan](../../aspose.finance.ofx.profile/transferprofile/canloan) { get; set; } | Hämtar eller anger om låneöverföringar stöds. |
+| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Hämtar eller anger om modifieringar av modeller tillåts. |
+| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Hämtar eller anger om modifieringar av överföringar tillåts. |
+| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Hämtar eller anger om återkommande överföringar stöds. |
+| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Hämtar eller anger om återkommande låneöverföringar stöds. |
+| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Hämtar eller anger om schemalagda överföringar stöds. |
+| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Hämtar eller anger om schemalagda låneöverföringar stöds. |
+| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Hämtar eller anger antalet dagar före bearbetningsdatum då medel dras, |
+| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Hämtar eller anger standardantalet dagar för betalning. |
+| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Hämtar eller anger modellfönstret, antalet dagar före en återkommande transaktion är schemalagd för bearbetning då den skapas i systemet |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | Hämtar eller anger veckodagarna då ingen bearbetning sker. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | Hämtar eller anger tidpunkten på dagen då dagens bearbetning avslutas. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

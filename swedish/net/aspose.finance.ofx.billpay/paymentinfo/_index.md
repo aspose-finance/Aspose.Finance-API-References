@@ -1,14 +1,14 @@
 ---
-title: PaymentInfo
-second_title: Aspose.Finance för .NET API-referens
-description: Klassen Betalningsinformation används för att specificera detaljerad betalningsinformation. Den används för både enstaka betalningar och återkommande betalningar.
+title: "PaymentInfo"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Payment Information-klassen används för att specificera detaljerad betalningsinformation. Den används för både engångsbetalningar och återkommande betalningar."
 type: docs
 weight: 1070
 url: /sv/net/aspose.finance.ofx.billpay/paymentinfo/
 ---
 ## PaymentInfo class
 
-Klassen Betalningsinformation används för att specificera detaljerad betalningsinformation. Den används för både enstaka betalningar och återkommande betalningar.
+Payment Information-klassen används för att specificera detaljerad betalningsinformation. Den används för både engångsbetalningar och återkommande betalningar.
 
 ```csharp
 public class PaymentInfo
@@ -16,30 +16,30 @@ public class PaymentInfo
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [PaymentInfo](paymentinfo)() | Initierar en ny instans av[`PaymentInfo`](../paymentinfo) class. |
+| [PaymentInfo](paymentinfo)() | Initierar en ny instans av [`PaymentInfo`](../paymentinfo) klass. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom) { get; set; } | Hämtar eller ställer in från av[`BankAccount`](../../aspose.finance.ofx/bankaccount) . |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto) { get; set; } | Hämtar eller ställer in till av[`BankAccount`](../../aspose.finance.ofx/bankaccount) . |
-| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo) { get; set; } | Hämtar eller ställer in[`BillPubInfo`](./billpubinfo) . |
-| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation) { get; set; } | Hämtar eller ställer in referensinformationen som tillhandahålls av fakturautställaren vid betalning av en faktura, om tillgänglig. |
-| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate) { get; set; } | Hämtar eller ställer in betalningens förfallodatum eller det datum då betalningen måste vara mottagen av betalningsmottagaren. |
-| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments) { get; set; } | Hämtar eller ställer in samlingen av[`ExtendedPayment`](../extendedpayment) . |
-| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo) { get; set; } | Hämtar eller ställer in memo från användare till betalningsmottagare. |
-| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee) { get; set; } | Hämtar eller ställer in komplett[`Payee`](./payee) faktureringsinformation. |
-| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount) { get; set; } | Hämtar eller ställer in användarkontonumret hos betalningsmottagaren. |
-| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid) { get; set; } | Hämtar eller ställer in serverns betalningsmottagares identifierare (krävs om tilldelad). |
-| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid) { get; set; } | Hämtar eller ställer in betalningsmottagarens lista-ID (krävs om det tilldelas), |
-| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount) { get; set; } | Hämtar eller ställer in betalningsbeloppet. |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountfrom) { get; set; } | Hämtar eller anger avsändaren för [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/paymentinfo/bankaccountto) { get; set; } | Hämtar eller anger to för [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [BillPubInfo](../../aspose.finance.ofx.billpay/paymentinfo/billpubinfo) { get; set; } | Hämtar eller anger [`BillPubInfo`](./billpubinfo). |
+| [BillReferenceInformation](../../aspose.finance.ofx.billpay/paymentinfo/billreferenceinformation) { get; set; } | Hämtar eller anger den fakturautgivarens referensinformation vid betalning av en faktura, om tillgänglig. |
+| [DueDate](../../aspose.finance.ofx.billpay/paymentinfo/duedate) { get; set; } | Hämtar eller anger förfallodatum för betalning eller datumet då betalning måste mottas av mottagaren. |
+| [ExtendedPayments](../../aspose.finance.ofx.billpay/paymentinfo/extendedpayments) { get; set; } | Hämtar eller anger samlingen av [`ExtendedPayment`](../extendedpayment). |
+| [Memo](../../aspose.finance.ofx.billpay/paymentinfo/memo) { get; set; } | Hämtar eller anger memo från användaren till mottagaren. |
+| [Payee](../../aspose.finance.ofx.billpay/paymentinfo/payee) { get; set; } | Hämtar eller anger den kompletta [`Payee`](./payee) faktureringsinformationen. |
+| [PayeeAccount](../../aspose.finance.ofx.billpay/paymentinfo/payeeaccount) { get; set; } | Hämtar eller anger användarens kontonummer med mottagaren. |
+| [PayeeId](../../aspose.finance.ofx.billpay/paymentinfo/payeeid) { get; set; } | Hämtar eller anger serverns mottagaridentifierare (krävs om tilldelad). |
+| [PayeeListId](../../aspose.finance.ofx.billpay/paymentinfo/payeelistid) { get; set; } | Hämtar eller anger mottagarlistans ID (krävs om tilldelad), |
+| [TransferAmount](../../aspose.finance.ofx.billpay/paymentinfo/transferamount) { get; set; } | Hämtar eller anger betalningsbeloppet. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

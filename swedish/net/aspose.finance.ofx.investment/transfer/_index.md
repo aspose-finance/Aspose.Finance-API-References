@@ -1,14 +1,14 @@
 ---
-title: Transfer
-second_title: Aspose.Finance för .NET API-referens
-description: Klass för investeringsöverföring.
+title: "Överföring"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Investering överföringsklass."
 type: docs
-weight: 3570
+weight: 3580
 url: /sv/net/aspose.finance.ofx.investment/transfer/
 ---
 ## Transfer class
 
-Klass för investeringsöverföring.
+Investering överföringsklass.
 
 ```csharp
 public class Transfer : AbstractInvestmentTransaction
@@ -16,30 +16,30 @@ public class Transfer : AbstractInvestmentTransaction
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Transfer](transfer)() | Initierar en ny instans av[`Transfer`](../transfer) class. |
+| [Transfer](transfer)() | Initierar en ny instans av [`Transfer`](../transfer) klass. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis) { get; set; } | Hämtar eller ställer in den genomsnittliga kostnadsbasen för denna position. |
-| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource) { get; set; } | Får eller ställer in källan till pengar för denna säkerhet i denna position. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom) { get; set; } | Hämtar eller ställer in från av[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Hämtar eller ställer in[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) . |
-| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype) { get; set; } | Hämtar eller ställer in positionstypen. |
-| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate) { get; set; } | Hämtar eller ställer in värdepapperets ursprungliga inköpsdatum. |
-| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid) { get; set; } | Hämtar eller ställer in[`SecurityId`](./securityid) . |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity) { get; set; } | Hämtar eller ställer in underkontotypen för säkerheten. |
-| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction) { get; set; } | Hämtar eller ställer in åtgärden för överföringar. |
-| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice) { get; set; } | Hämtar eller ställer in priset per vanligen noterad enhet. Inkluderar inte markup/markdown. Aktiekurs för aktier, fonder och andra. Andel av pari för obligationer. Per aktie (ej kontrakt) för optioner. |
-| [Units](../../aspose.finance.ofx.investment/transfer/units) { get; set; } | Hämtar eller ställer in enheterna. För andra säkerhetsbaserade åtgärder än aktiesplit. Aktier för aktier, fonder och andra. Nominellt värde för obligationer. Kontrakt för optioner. |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/transfer/averagecostbasis) { get; set; } | Hämtar eller anger det genomsnittliga kostnadsunderlaget för denna position. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/transfer/investment401ksource) { get; set; } | Hämtar eller anger källan till pengar för detta värdepapper i denna position. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/transfer/investmentaccountfrom) { get; set; } | Hämtar eller anger från-fältet för [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Hämtar eller anger [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction). |
+| [PositionType](../../aspose.finance.ofx.investment/transfer/positiontype) { get; set; } | Hämtar eller anger positionstypen. |
+| [PurchaseDate](../../aspose.finance.ofx.investment/transfer/purchasedate) { get; set; } | Hämtar eller anger värdepapirets ursprungliga inköpsdatum. |
+| [SecurityId](../../aspose.finance.ofx.investment/transfer/securityid) { get; set; } | Hämtar eller anger [`SecurityId`](./securityid). |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/transfer/subaccountsecurity) { get; set; } | Hämtar eller anger subkontotypen för säkerheten. |
+| [TransferAction](../../aspose.finance.ofx.investment/transfer/transferaction) { get; set; } | Hämtar eller anger åtgärden för överföringar. |
+| [UnitPrice](../../aspose.finance.ofx.investment/transfer/unitprice) { get; set; } | Hämtar eller anger priset per vanligt citerad enhet. Inkluderar inte påslag/nedsättning. Aktiekurs för aktier, fonder och andra. Procent av nominellt värde för obligationer. Per aktie (inte kontrakt) för optioner. |
+| [Units](../../aspose.finance.ofx.investment/transfer/units) { get; set; } | Hämtar eller anger enheterna. För värdepappersbaserade åtgärder förutom aktiesplitar. Aktier för aktier, fonder och andra. Nominellt värde för obligationer. Kontrakt för optioner. |
 
 ### Se även
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
-* namnutrymme [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

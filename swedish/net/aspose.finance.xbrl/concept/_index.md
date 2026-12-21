@@ -1,14 +1,14 @@
 ---
-title: Concept
-second_title: Aspose.Finance för .NET API-referens
-description: Begrepp definieras på två likvärdiga sätt. I syntaktisk mening är ett koncept en XML Schemaelementdefinition definierar elementet att vara i objektelementsubstitutionsgruppen eller i tupelelementsubstitutionsgruppen. På en semantisk nivå är ett begrepp en definition av ett slags fakta som kan rapporteras om verksamheten eller arten av en affärsverksamhet.
+title: "Concept"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Concepts definieras på två ekvivalenta sätt. I en syntaktisk bemärkelse är ett koncept en XML Schema-elementdefinition som definierar elementet att vara i item-elementets substitutionsgrupp eller i tuple-elementets substitutionsgrupp. På en semantisk nivå är ett koncept en definition av en typ av faktum som kan rapporteras om verksamhetens aktiviteter eller naturen av en affärsaktivitet."
 type: docs
-weight: 6530
+weight: 6560
 url: /sv/net/aspose.finance.xbrl/concept/
 ---
 ## Concept class
 
-Begrepp definieras på två likvärdiga sätt. I syntaktisk mening är ett koncept en XML Schema-elementdefinition, definierar elementet att vara i objektelementsubstitutionsgruppen eller i tupelelementsubstitutionsgruppen. På en semantisk nivå är ett begrepp en definition av ett slags fakta som kan rapporteras om verksamheten eller arten av en affärsverksamhet.
+Concepts definieras på två motsvarande sätt. I en syntaktisk mening är ett koncept en XML Schema-elementdefinition som definierar att elementet ska vara i item-elementets substitutionsgrupp eller i tuple-elementets substitutionsgrupp. På en semantisk nivå är ett koncept en definition av en typ av faktum som kan rapporteras om verksamhetens aktiviteter eller natur.
 
 ```csharp
 public class Concept
@@ -16,28 +16,28 @@ public class Concept
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BalanceType](../../aspose.finance.xbrl/concept/balancetype) { get; set; } | Hämta eller ställer in balanstypen för konceptet. |
-| [Id](../../aspose.finance.xbrl/concept/id) { get; set; } | Hämta eller ställer in id för konceptet. |
-| [IsAbstract](../../aspose.finance.xbrl/concept/isabstract) { get; set; } | Få eller ställer in om detta koncept är abstrakt. |
-| [IsDimension](../../aspose.finance.xbrl/concept/isdimension) { get; } | Får om det är dimensionskoncept. |
-| [IsExplicitDimension](../../aspose.finance.xbrl/concept/isexplicitdimension) { get; } | Hämtar om det är explicit dimensionskoncept. |
-| [IsTypedDimension](../../aspose.finance.xbrl/concept/istypeddimension) { get; } | Hämtar om det är skrivet dimensionskoncept. |
-| [Name](../../aspose.finance.xbrl/concept/name) { get; set; } | Hämtar eller ställer in namnet på konceptet. |
-| [NamespaceUri](../../aspose.finance.xbrl/concept/namespaceuri) { get; } | Hämtar namnutrymmets URI för konceptet. |
-| [PeriodType](../../aspose.finance.xbrl/concept/periodtype) { get; set; } | Hämta eller ställer in periodtypen för konceptet. |
-| [SubstitutionGroup](../../aspose.finance.xbrl/concept/substitutiongroup) { get; set; } | Hämtar eller ställer in ersättningsgruppen för konceptet. |
+| [BalanceType](../../aspose.finance.xbrl/concept/balancetype) { get; set; } | Hämtar eller anger balanstypen för konceptet. |
+| [Id](../../aspose.finance.xbrl/concept/id) { get; set; } | Hämtar eller anger id:t för konceptet. |
+| [IsAbstract](../../aspose.finance.xbrl/concept/isabstract) { get; set; } | Hämtar eller anger om detta koncept är abstrakt. |
+| [IsDimension](../../aspose.finance.xbrl/concept/isdimension) { get; } | Hämtar om det är ett dimensionskoncept. |
+| [IsExplicitDimension](../../aspose.finance.xbrl/concept/isexplicitdimension) { get; } | Hämtar om det är ett explicit dimensionskoncept. |
+| [IsTypedDimension](../../aspose.finance.xbrl/concept/istypeddimension) { get; } | Hämtar om det är ett typat dimensionskoncept. |
+| [Name](../../aspose.finance.xbrl/concept/name) { get; set; } | Hämtar eller anger namnet på konceptet. |
+| [NamespaceUri](../../aspose.finance.xbrl/concept/namespaceuri) { get; } | Hämtar namnrymdens URI för konceptet. |
+| [PeriodType](../../aspose.finance.xbrl/concept/periodtype) { get; set; } | Hämtar eller anger periodtypen för konceptet. |
+| [SubstitutionGroup](../../aspose.finance.xbrl/concept/substitutiongroup) { get; set; } | Hämtar eller anger substitutionsgruppen för konceptet. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [GetLabel](../../aspose.finance.xbrl/concept/getlabel)(string) | Får etiketten för konceptet från Label-länkarna. |
+| [GetLabel](../../aspose.finance.xbrl/concept/getlabel)(string) | Hämtar etiketten för konceptet från etikettlänkarna. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

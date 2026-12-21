@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100
-second_title: Aspose.Finance för .NET API-referens
-description: Skatt 1098T V100 blankettklass undervisningsuppgift.
+title: "Tax1098T_V100"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Tax 1098T V100 formulärklass för studieavgiftsutdrag."
 type: docs
-weight: 5800
+weight: 5830
 url: /sv/net/aspose.finance.ofx.tax1098/tax1098t_v100/
 ---
 ## Tax1098T_V100 class
 
-Skatt 1098T V100 blankettklass, undervisningsuppgift.
+Skatteformulär 1098T V100-klass, studieavgiftsstatement.
 
 ```csharp
 public class Tax1098T_V100 : AbstractTax1098
@@ -16,36 +16,36 @@ public class Tax1098T_V100 : AbstractTax1098
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Tax1098T_V100](tax1098t_v100)() | Initierar en ny instans av[`Tax1098T_V100`](../tax1098t_v100) class. |
+| [Tax1098T_V100](tax1098t_v100)() | Initierar en ny instans av [`Tax1098T_V100`](../tax1098t_v100) klass. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber) { get; set; } | Hämtar eller ställer in kontonumret. |
-| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Hämtar eller ställer in justeringarna för föregående år. |
-| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Får eller ställer in justeringar av stipendier eller anslag. |
-| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Får eller ställer in beloppet som faktureras för undervisning och utgifter. |
-| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Hämtar eller ställer in om ändring av rapporteringsmetod |
-| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Hämtar eller ställer in[`FilerAddress`](./fileraddress) . |
-| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Hämtar eller ställer in filens federala identifieringsnummer. |
-| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Hämtar eller ställer in om doktorand. |
-| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Hämtar eller ställer in om minst halvtidsstudent. |
-| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Hämtar eller ställer in om beloppen inkluderar januari och mars. |
-| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Får eller ställer in försäkringsersättningen/återbetalningen. |
-| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Får eller sätter den mottagna betalningen för kvalificerad undervisning och utgifter. |
-| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Får eller sätter ut stipendier eller anslag. |
-| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Hämtar eller ställer in ID som tilldelats av värdservern till formuläret. |
-| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Hämtar eller ställer in[`StudentAddress`](./studentaddress) . |
-| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Hämtar eller ställer in elevens personnummer. |
-| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Hämtar eller ställer in skatteåret för detta formulär, i formatet "ÅÅÅÅ". |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber) { get; set; } | Hämtar eller anger kontonumret. |
+| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Hämtar eller anger justeringarna för föregående år. |
+| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Hämtar eller anger justeringarna för stipendier eller bidrag. |
+| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Hämtar eller anger det fakturerade beloppet för studieavgift och utgifter. |
+| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Hämtar eller anger om rapporteringsmetoden ska ändras |
+| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Hämtar eller anger [`FilerAddress`](./fileraddress). |
+| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Hämtar eller anger filarens federala identifikationsnummer. |
+| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Hämtar eller anger om det är en avancerad student. |
+| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Hämtar eller anger om det är minst halvtidsstudent. |
+| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Hämtar eller anger om beloppen för januari och mars inkluderas. |
+| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Hämtar eller anger försäkringsersättning/återbetalning. |
+| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Hämtar eller anger betalningen som mottagits för kvalificerad studieavgift och utgifter. |
+| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Hämtar eller anger stipendierna eller bidragen. |
+| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Hämtar eller anger ID som tilldelats av värdservern till formuläret. |
+| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Hämtar eller anger [`StudentAddress`](./studentaddress). |
+| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Hämtar eller anger studentens personnummer. |
+| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Hämtar eller anger skatteåret för detta formulär, i formatet “YYYY”. |
 
 ### Se även
 
 * class [AbstractTax1098](../abstracttax1098)
-* namnutrymme [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

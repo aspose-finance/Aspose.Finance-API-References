@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance för .NET API-referens
-description: Leveranssvarsmeddelanden från bokförare set version 1 klass.
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Klass för meddelandeset version 1 för fakturautgivarens leveranssvar."
 type: docs
-weight: 4300
+weight: 4320
 url: /sv/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/
 ---
 ## PresentmentDeliveryResponseMessageSetV1 class
 
-Leveranssvarsmeddelanden från bokförare set version 1 klass.
+Klass för meddelandeset version 1 för fakturautgivarens leveranssvar.
 
 ```csharp
 public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,27 +16,27 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1)() | Initierar en ny instans av[`PresentmentDeliveryResponseMessageSetV1`](../presentmentdeliveryresponsemessagesetv1) class. |
+| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1)() | Initierar en ny instans av [`PresentmentDeliveryResponseMessageSetV1`](../presentmentdeliveryresponsemessagesetv1)-klassen. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse) . |
-| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse) . |
-| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse) . |
-| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse) . |
-| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse) . |
-| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse) . |
-| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse) . |
-| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | Hämtar eller ställer in samlingen av[`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse) . |
+| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse). |
+| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse). |
+| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse). |
+| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse). |
+| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse). |
+| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse). |
+| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse). |
+| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | Hämtar eller anger samlingen av [`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse). |
 
 ### Se även
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
-* namnutrymme [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

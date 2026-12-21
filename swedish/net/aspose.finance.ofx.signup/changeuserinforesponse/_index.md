@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoResponse
-second_title: Aspose.Finance för .NET API-referens
-description: Ändra svarsklass för användarinformation.
+title: "ChangeUserInfoResponse"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Klass för svar på ändring av användarinformation."
 type: docs
-weight: 5550
+weight: 5580
 url: /sv/net/aspose.finance.ofx.signup/changeuserinforesponse/
 ---
 ## ChangeUserInfoResponse class
 
-Ändra svarsklass för användarinformation.
+Klass för svar på ändring av användarinformation.
 
 ```csharp
 public class ChangeUserInfoResponse
@@ -16,32 +16,32 @@ public class ChangeUserInfoResponse
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ChangeUserInfoResponse](changeuserinforesponse)() | Initierar en ny instans av[`ChangeUserInfoResponse`](../changeuserinforesponse) class. |
+| [ChangeUserInfoResponse](changeuserinforesponse)() | Initierar en ny instans av [`ChangeUserInfoResponse`](../changeuserinforesponse) klass. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.signup/changeuserinforesponse/address1) { get; set; } | Hämtar eller ställer in adressraden 1. |
-| [Address2](../../aspose.finance.ofx.signup/changeuserinforesponse/address2) { get; set; } | Hämtar eller ställer in adressraden 2. |
-| [Address3](../../aspose.finance.ofx.signup/changeuserinforesponse/address3) { get; set; } | Hämtar eller ställer in adressraden 3. |
-| [City](../../aspose.finance.ofx.signup/changeuserinforesponse/city) { get; set; } | Får eller ställer in staden. |
-| [Country](../../aspose.finance.ofx.signup/changeuserinforesponse/country) { get; set; } | Hämtar eller ställer in landskoden. Landskod på tre bokstäver från ISO/DIS-3166. |
-| [DayPhone](../../aspose.finance.ofx.signup/changeuserinforesponse/dayphone) { get; set; } | Hämtar eller ställer in telefonnumret för dagtid. |
-| [Email](../../aspose.finance.ofx.signup/changeuserinforesponse/email) { get; set; } | Hämtar eller ställer in den elektroniska e-postadressen. |
-| [EveningPhone](../../aspose.finance.ofx.signup/changeuserinforesponse/eveningphone) { get; set; } | Hämtar eller ställer in kvällstelefonnumret. |
-| [FirstName](../../aspose.finance.ofx.signup/changeuserinforesponse/firstname) { get; set; } | Hämtar eller ställer in användarens förnamn. |
-| [InfoChangeDate](../../aspose.finance.ofx.signup/changeuserinforesponse/infochangedate) { get; set; } | Hämtar eller ställer in datum och tid för uppdatering. |
-| [LastName](../../aspose.finance.ofx.signup/changeuserinforesponse/lastname) { get; set; } | Hämtar eller ställer in användarens efternamn. |
-| [MiddleName](../../aspose.finance.ofx.signup/changeuserinforesponse/middlename) { get; set; } | Hämtar eller ställer in mellannamnet på användaren. |
-| [PostalCode](../../aspose.finance.ofx.signup/changeuserinforesponse/postalcode) { get; set; } | Hämtar eller ställer in postnumret. |
-| [State](../../aspose.finance.ofx.signup/changeuserinforesponse/state) { get; set; } | Hämtar eller ställer in staten eller provinsen. |
+| [Address1](../../aspose.finance.ofx.signup/changeuserinforesponse/address1) { get; set; } | Hämtar eller anger adressrad 1. |
+| [Address2](../../aspose.finance.ofx.signup/changeuserinforesponse/address2) { get; set; } | Hämtar eller anger adressrad 2. |
+| [Address3](../../aspose.finance.ofx.signup/changeuserinforesponse/address3) { get; set; } | Hämtar eller anger adressrad 3. |
+| [City](../../aspose.finance.ofx.signup/changeuserinforesponse/city) { get; set; } | Hämtar eller anger stad. |
+| [Country](../../aspose.finance.ofx.signup/changeuserinforesponse/country) { get; set; } | Hämtar eller anger landskoden. 3‑bokstavskod för land enligt ISO/DIS-3166. |
+| [DayPhone](../../aspose.finance.ofx.signup/changeuserinforesponse/dayphone) { get; set; } | Hämtar eller anger dagtidstelefonnummer. |
+| [Email](../../aspose.finance.ofx.signup/changeuserinforesponse/email) { get; set; } | Hämtar eller anger den elektroniska e‑postadressen. |
+| [EveningPhone](../../aspose.finance.ofx.signup/changeuserinforesponse/eveningphone) { get; set; } | Hämtar eller anger kvällstelefonnummer. |
+| [FirstName](../../aspose.finance.ofx.signup/changeuserinforesponse/firstname) { get; set; } | Hämtar eller anger användarens förnamn. |
+| [InfoChangeDate](../../aspose.finance.ofx.signup/changeuserinforesponse/infochangedate) { get; set; } | Hämtar eller anger datum och tid för uppdatering. |
+| [LastName](../../aspose.finance.ofx.signup/changeuserinforesponse/lastname) { get; set; } | Hämtar eller anger användarens efternamn. |
+| [MiddleName](../../aspose.finance.ofx.signup/changeuserinforesponse/middlename) { get; set; } | Hämtar eller anger användarens mellannamn. |
+| [PostalCode](../../aspose.finance.ofx.signup/changeuserinforesponse/postalcode) { get; set; } | Hämtar eller anger postnumret. |
+| [State](../../aspose.finance.ofx.signup/changeuserinforesponse/state) { get; set; } | Hämtar eller anger delstat eller provins. |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

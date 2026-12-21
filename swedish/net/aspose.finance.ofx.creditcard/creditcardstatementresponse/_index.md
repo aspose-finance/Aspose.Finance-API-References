@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementResponse
-second_title: Aspose.Finance för .NET API-referens
-description: Svarsklass för nedladdning av kreditkort.
+title: "CreditCardStatementResponse"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Kreditkortsnedladdningssvar klass."
 type: docs
 weight: 2010
 url: /sv/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/
 ---
 ## CreditCardStatementResponse class
 
-Svarsklass för nedladdning av kreditkort.
+Kreditkortsnedladdningssvar klass.
 
 ```csharp
 public class CreditCardStatementResponse
@@ -16,31 +16,31 @@ public class CreditCardStatementResponse
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CreditCardStatementResponse](creditcardstatementresponse)() | Initierar en ny instans av[`CreditCardStatementResponse`](../creditcardstatementresponse) class. |
+| [CreditCardStatementResponse](creditcardstatementresponse)() | Initierar en ny instans av klassen [`CreditCardStatementResponse`](../creditcardstatementresponse). |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance) { get; set; } | Hämtar eller ställer in från av[`AvailableBalance`](./availablebalance) . |
-| [BalanceList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/balancelist) { get; set; } | Hämtar eller ställer in samlingen av[`Balance`](../../aspose.finance.ofx/balance) . |
-| [BankTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist) { get; set; } | Hämtar eller ställer in från av[`BankTransactionList`](./banktransactionlist) . |
-| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount) { get; set; } | Hämtar eller ställer in det aktuella saldobeloppet för kontantförskott vid tidpunkten för nedladdningen. |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardaccountfrom) { get; set; } | Hämtar eller ställer in från av[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) . |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/currency) { get; set; } | Hämtar eller ställer in standardvalutan för uttalandet. |
-| [InterestRateCash](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash) { get; set; } | Hämtar eller ställer in den aktuella räntan för kontantförskott som gäller vid nedladdningstillfället. |
-| [InterestRatePurchases](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratepurchases) { get; set; } | Hämtar eller ställer in den aktuella räntan för köp som gäller vid nedladdningstillfället. |
-| [InterestRateTransfer](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratetransfer) { get; set; } | Hämtar eller ställer in den aktuella räntan för saldoöverföringar som gäller vid nedladdningstillfället. |
-| [LedgerBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance) { get; set; } | Hämtar eller ställer in från av[`LedgerBalance`](./ledgerbalance) . |
-| [MarketingInformation](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/marketinginformation) { get; set; } | Hämtar eller ställer in marknadsföringsinformationen. |
-| [PendingTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist) { get; set; } | Hämtar eller ställer in från av[`PendingTransactionList`](./pendingtransactionlist) . |
-| [RewardInfo](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo) { get; set; } | Hämtar eller ställer in[`RewardInfoType`](../../aspose.finance.ofx/rewardinfotype) . |
+| [AvailableBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance) { get; set; } | Hämtar eller anger från för [`AvailableBalance`](./availablebalance). |
+| [BalanceList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/balancelist) { get; set; } | Hämtar eller anger samlingen av [`Balance`](../../aspose.finance.ofx/balance). |
+| [BankTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist) { get; set; } | Hämtar eller anger från för [`BankTransactionList`](./banktransactionlist). |
+| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount) { get; set; } | Hämtar eller anger det aktuella saldobeloppet för kontantuttag vid tidpunkten för nedladdningen. |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardaccountfrom) { get; set; } | Hämtar eller anger från för [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/currency) { get; set; } | Hämtar eller anger standardvalutan för utskriften. |
+| [InterestRateCash](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash) { get; set; } | Hämtar eller anger den aktuella räntesatsen för kontantuttag som gäller vid nedladdningstillfället. |
+| [InterestRatePurchases](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratepurchases) { get; set; } | Hämtar eller anger den aktuella räntesatsen för köp som gäller vid nedladdningstillfället. |
+| [InterestRateTransfer](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratetransfer) { get; set; } | Hämtar eller anger den aktuella räntesatsen för saldoöverföringar som gäller vid nedladdningstillfället. |
+| [LedgerBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance) { get; set; } | Hämtar eller anger från för [`LedgerBalance`](./ledgerbalance). |
+| [MarketingInformation](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/marketinginformation) { get; set; } | Hämtar eller anger marknadsföringsinformationen. |
+| [PendingTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist) { get; set; } | Hämtar eller anger från för [`PendingTransactionList`](./pendingtransactionlist). |
+| [RewardInfo](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo) { get; set; } | Hämtar eller anger [`RewardInfoType`](../../aspose.finance.ofx/rewardinfotype). |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->
