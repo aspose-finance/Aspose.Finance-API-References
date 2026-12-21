@@ -1,14 +1,14 @@
 ---
-title: Class StateInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.TaxW2.StateInfo 수업. 상태 정보 클래스.
+title: "StateInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "주 정보 클래스."
 type: docs
 weight: 6200
 url: /ko/net/aspose.finance.ofx.taxw2/stateinfo/
 ---
 ## StateInfo class
 
-상태 정보 클래스.
+주 정보 클래스.
 
 ```csharp
 public class StateInfo
@@ -18,20 +18,20 @@ public class StateInfo
 
 | 이름 | 설명 |
 | --- | --- |
-| [StateInfo](stateinfo/)() | 의 새 인스턴스를 초기화합니다.`StateInfo` 클래스. |
+| [StateInfo](stateinfo)() | [`StateInfo`](../stateinfo) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid/) { get; set; } | 고용주 상태 ID를 가져오거나 설정합니다. |
-| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode/) { get; set; } | 상태 코드를 가져오거나 설정합니다. |
-| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld/) { get; set; } | 원천징수된 주 소득세를 가져오거나 설정합니다. |
-| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages/) { get; set; } | 주 임금, 팁 등을 가져오거나 설정합니다. |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | 고용주의 주 ID를 가져오거나 설정합니다. |
+| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | 주 코드를 가져오거나 설정합니다. |
+| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | 주 소득세 원천징수를 가져오거나 설정합니다. |
+| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | 주 급여, 팁 등을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

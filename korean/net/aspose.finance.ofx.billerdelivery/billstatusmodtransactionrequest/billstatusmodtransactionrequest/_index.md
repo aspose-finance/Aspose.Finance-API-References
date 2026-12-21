@@ -1,23 +1,23 @@
 ---
-title: BillStatusModTransactionRequest.BillStatusModTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: BillStatusModTransactionRequest 건설자. 의 새 인스턴스를 초기화합니다.BillStatusModTransactionRequest 클래스.
+title: "BillStatusModTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BillStatusModTransactionRequestaspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodtransactionrequest/
 ---
 ## BillStatusModTransactionRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`BillStatusModTransactionRequest`](../) 클래스.
+[`BillStatusModTransactionRequest`](../../billstatusmodtransactionrequest) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public BillStatusModTransactionRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillStatusModTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillStatusModTransactionRequest](../../billstatusmodtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

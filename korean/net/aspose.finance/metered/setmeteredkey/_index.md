@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: .NET API 참조용 Aspose.Finance
-description: Metered 방법. 측정된 공개 및 개인 키를 설정합니다
+title: "SetMeteredKey"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "계량된 공개 키와 개인 키를 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-측정된 공개 및 개인 키를 설정합니다
+계량된 공개 키와 개인 키를 설정합니다.
 
 ```csharp
 public void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| publicKey | String | 공개 키 |
-| privateKey | String | 개인 키 |
+| publicKey | 문자열 | 공개 키 |
+| privateKey | 문자열 | 비공개 키 |
 
-### 또한보십시오
+### 또 보기
 
-* class [Metered](../)
-* 네임스페이스 [Aspose.Finance](../../metered/)
-* 집회 [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

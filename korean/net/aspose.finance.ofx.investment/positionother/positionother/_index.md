@@ -1,23 +1,23 @@
 ---
-title: PositionOther.PositionOther
-second_title: .NET API 참조용 Aspose.Finance
-description: PositionOther 건설자. 의 새 인스턴스를 초기화합니다.PositionOther 클래스.
+title: "PositionOther"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PositionOtheraspose.finance.ofx.investment/positionother 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/positionother/positionother/
 ---
 ## PositionOther constructor
 
-의 새 인스턴스를 초기화합니다.[`PositionOther`](../) 클래스.
+[`PositionOther`](../../positionother) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public PositionOther()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PositionOther](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../positionother/)
-* 집회 [Aspose.Finance](../../../)
+* class [PositionOther](../../positionother)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

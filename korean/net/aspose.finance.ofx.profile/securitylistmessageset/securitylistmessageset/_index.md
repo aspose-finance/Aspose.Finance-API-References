@@ -1,23 +1,23 @@
 ---
-title: SecurityListMessageSet.SecurityListMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: SecurityListMessageSet 건설자. 의 새 인스턴스를 초기화합니다.SecurityListMessageSet 클래스.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SecurityListMessageSetaspose.finance.ofx.profile/securitylistmessageset 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessageset/
 ---
 ## SecurityListMessageSet constructor
 
-의 새 인스턴스를 초기화합니다.[`SecurityListMessageSet`](../) 클래스.
+`[`SecurityListMessageSet`](../../securitylistmessageset)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SecurityListMessageSet()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SecurityListMessageSet](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../securitylistmessageset/)
-* 집회 [Aspose.Finance](../../../)
+* class [SecurityListMessageSet](../../securitylistmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../securitylistmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

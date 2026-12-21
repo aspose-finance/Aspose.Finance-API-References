@@ -1,23 +1,23 @@
 ---
-title: InterCancellationResponse.InterCancellationResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: InterCancellationResponse 건설자. 의 새 인스턴스를 초기화합니다.InterCancellationResponse 클래스.
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercancellationresponse/
 ---
 ## InterCancellationResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`InterCancellationResponse`](../) 클래스.
+[`InterCancellationResponse`](../../intercancellationresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InterCancellationResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InterCancellationResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InterCancellationResponse](../../intercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

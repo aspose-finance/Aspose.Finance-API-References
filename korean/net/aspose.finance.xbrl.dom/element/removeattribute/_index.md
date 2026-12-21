@@ -1,7 +1,7 @@
 ---
-title: Element.RemoveAttribute
-second_title: .NET API 참조용 Aspose.Finance
-description: Element 방법. 이름으로 속성을 제거합니다.
+title: "RemoveAttribute"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이름으로 속성을 제거합니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.finance.xbrl.dom/element/removeattribute/
@@ -14,18 +14,18 @@ url: /ko/net/aspose.finance.xbrl.dom/element/removeattribute/
 public bool RemoveAttribute(string name)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| name | String | 속성 이름입니다. |
+| 이름 | 문자열 | 속성 이름입니다. |
 
 ### 반환 값
 
-속성을 찾아서 제거하면 True이고, 그렇지 않으면 False입니다.
+속성을 찾고 제거하면 true, 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
-* class [Element](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../element/)
-* 집회 [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

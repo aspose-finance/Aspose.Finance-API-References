@@ -1,23 +1,23 @@
 ---
-title: ImageData.ImageRef
-second_title: .NET API 참조용 Aspose.Finance
-description: ImageData 재산. 이미지를 요청하는 동안 사용할 이미지의 서버 지정 고유 식별자를 가져오거나 설정합니다.
+title: "ImageRef"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이미지 요청 중에 사용할 이미지에 대한 서버 지정 고유 식별자를 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx/imagedata/imageref/
 ---
 ## ImageData.ImageRef property
 
-이미지를 요청하는 동안 사용할 이미지의 서버 지정 고유 식별자를 가져오거나 설정합니다.
+이미지 요청 중에 사용할 이미지에 대한 서버 지정 고유 식별자를 가져오거나 설정합니다.
 
 ```csharp
 public string ImageRef { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ImageData](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../imagedata/)
-* 집회 [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,14 +1,14 @@
 ---
-title: Class EscrowAmount
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.EscrowAmount 수업. 에스크로 금액 등급.
+title: "EscrowAmount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "에스크로 금액 클래스."
 type: docs
 weight: 2240
 url: /ko/net/aspose.finance.ofx/escrowamount/
 ---
 ## EscrowAmount class
 
-에스크로 금액 등급.
+에스크로 금액 클래스.
 
 ```csharp
 public class EscrowAmount
@@ -18,22 +18,22 @@ public class EscrowAmount
 
 | 이름 | 설명 |
 | --- | --- |
-| [EscrowAmount](escrowamount/)() | 의 새 인스턴스를 초기화합니다.`EscrowAmount` 클래스. |
+| [EscrowAmount](escrowamount)() | `[`EscrowAmount`](../escrowamount)` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [EscrowFees](../../aspose.finance.ofx/escrowamount/escrowfees/) { get; set; } | 에스크로에 예치된 수수료 금액을 가져오거나 설정합니다. |
-| [EscrowInsurance](../../aspose.finance.ofx/escrowamount/escrowinsurance/) { get; set; } | 에스크로에 예치된 보험 금액을 가져오거나 설정합니다. |
-| [EscrowOther](../../aspose.finance.ofx/escrowamount/escrowother/) { get; set; } | 에스크로에 예치된 다른 금액을 가져오거나 설정합니다. |
-| [EscrowPmi](../../aspose.finance.ofx/escrowamount/escrowpmi/) { get; set; } | 에스크로에 예치된 PMI의 양을 가져오거나 설정합니다. |
-| [EscrowTax](../../aspose.finance.ofx/escrowamount/escrowtax/) { get; set; } | 에스크로에 예치된 세액을 가져오거나 설정합니다. |
-| [EscrowTotal](../../aspose.finance.ofx/escrowamount/escrowtotal/) { get; set; } | 에스크로에 적용된 총 결제 금액을 가져오거나 설정합니다. |
+| [EscrowFees](../../aspose.finance.ofx/escrowamount/escrowfees) { get; set; } | Escrow에 별도로 적립된 수수료 금액을 가져오거나 설정합니다. |
+| [EscrowInsurance](../../aspose.finance.ofx/escrowamount/escrowinsurance) { get; set; } | Escrow에 별도로 적립된 보험 금액을 가져오거나 설정합니다. |
+| [EscrowOther](../../aspose.finance.ofx/escrowamount/escrowother) { get; set; } | Escrow에 별도로 적립된 기타 금액을 가져오거나 설정합니다. |
+| [EscrowPmi](../../aspose.finance.ofx/escrowamount/escrowpmi) { get; set; } | Escrow에 별도로 적립된 PMI 금액을 가져오거나 설정합니다. |
+| [EscrowTax](../../aspose.finance.ofx/escrowamount/escrowtax) { get; set; } | Escrow에 별도로 적립된 세금 금액을 가져오거나 설정합니다. |
+| [EscrowTotal](../../aspose.finance.ofx/escrowamount/escrowtotal) { get; set; } | Escrow에 적용된 총 지급 금액을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

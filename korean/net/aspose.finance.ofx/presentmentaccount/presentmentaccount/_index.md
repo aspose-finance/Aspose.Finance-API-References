@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.PresentmentAccount
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentAccount 건설자. 의 새 인스턴스를 초기화합니다.PresentmentAccount 클래스.
+title: "PresentmentAccount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PresentmentAccountaspose.finance.ofx/presentmentaccount 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/presentmentaccount/presentmentaccount/
 ---
 ## PresentmentAccount constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentAccount`](../) 클래스.
+[`PresentmentAccount`](../../presentmentaccount) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PresentmentAccount()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentAccount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../presentmentaccount/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.LoanId
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentBuy 재산. 거래가 대출 또는 대출 상환으로 인한 것인지 그리고 어떤 대출인지 가져오거나 설정합니다. 401k 계정에만 해당됩니다.
+title: "LoanId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "401k 계정에만 해당되는 거래가 대출 또는 대출 상환 때문인지와 해당 대출이 무엇인지에 대한 정보를 가져오거나 설정합니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.finance.ofx.investment/investmentbuy/loanid/
 ---
 ## InvestmentBuy.LoanId property
 
-거래가 대출 또는 대출 상환으로 인한 것인지, 그리고 어떤 대출인지 가져오거나 설정합니다. 401(k) 계정에만 해당됩니다.
+거래가 대출 또는 대출 상환으로 인한 것인지, 그리고 어떤 대출인지 가져오거나 설정합니다. 401(k) 계정에만 적용됩니다.
 
 ```csharp
 public string LoanId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentBuy](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.LinkbaseRefCollection
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstance 재산. 가져오기LinkbaseRefCollection 에서XbrlInstance .
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "XbrlInstanceaspose.finance.xbrl/xbrlinstance 에서 LinkbaseRefCollectionaspose.finance.xbrl/xbrlinstance/linkbaserefcollection 를 가져옵니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.xbrl/xbrlinstance/linkbaserefcollection/
 ---
 ## XbrlInstance.LinkbaseRefCollection property
 
-가져오기`LinkbaseRefCollection` 에서[`XbrlInstance`](../) .
+`LinkbaseRefCollection` 를 [`XbrlInstance`](../../xbrlinstance) 에서 가져옵니다.
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 집회 [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

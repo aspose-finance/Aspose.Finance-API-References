@@ -1,24 +1,24 @@
 ---
-title: RecurringInterTransactionRequest.Request
-second_title: .NET API 참조용 Aspose.Finance
-description: RecurringInterTransactionRequest 재산. 가져오거나 설정합니다.RecurringInterRequest 또는RecurringInterModRequest 또는RecurringInterCancellationRequest .
+title: "요청"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "RecurringInterRequestaspose.finance.ofx.intertransfer/recurringinterrequest 또는 RecurringInterModRequestaspose.finance.ofx.intertransfer/recurringintermodrequest 또는 RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/request/
 ---
 ## RecurringInterTransactionRequest.Request property
 
-가져오거나 설정합니다.[`RecurringInterRequest`](../../recurringinterrequest/) 또는[`RecurringInterModRequest`](../../recurringintermodrequest/) 또는[`RecurringInterCancellationRequest`](../../recurringintercancellationrequest/) .
+[`RecurringInterRequest`](../../recurringinterrequest) 또는 [`RecurringInterModRequest`](../../recurringintermodrequest) 또는 [`RecurringInterCancellationRequest`](../../recurringintercancellationrequest)를 가져오거나 설정합니다.
 
 ```csharp
 public AbstractRecurringInterRequest Request { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractRecurringInterRequest](../../abstractrecurringinterrequest/)
-* class [RecurringInterTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractRecurringInterRequest](../../abstractrecurringinterrequest)
+* class [RecurringInterTransactionRequest](../../recurringintertransactionrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

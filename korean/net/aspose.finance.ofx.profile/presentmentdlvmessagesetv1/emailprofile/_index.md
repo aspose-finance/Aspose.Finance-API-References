@@ -1,24 +1,24 @@
 ---
-title: PresentmentDlvMessageSetV1.EmailProfile
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDlvMessageSetV1 재산. 가져오거나 설정합니다.EmailProfile .
+title: "EmailProfile"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "EmailProfileaspose.finance.ofx.profile/presentmentdlvmessagesetv1/emailprofile를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/emailprofile/
 ---
 ## PresentmentDlvMessageSetV1.EmailProfile property
 
-가져오거나 설정합니다.`EmailProfile` .
+`EmailProfile`를 가져오거나 설정합니다.
 
 ```csharp
 public EmailProfile EmailProfile { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EmailProfile](../../emailprofile/)
-* class [PresentmentDlvMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [EmailProfile](../../emailprofile)
+* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

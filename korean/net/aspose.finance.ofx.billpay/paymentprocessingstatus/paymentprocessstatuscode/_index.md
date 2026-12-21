@@ -1,7 +1,7 @@
 ---
-title: PaymentProcessingStatus.PaymentProcessStatusCode
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentProcessingStatus 재산. 결제 처리 상태 코드를 가져오거나 설정합니다.
+title: "`PaymentProcessStatusCode`"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 처리 상태 코드를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessst
 public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [PaymentProcessStatusEnum](../../paymentprocessstatusenum/)
-* class [PaymentProcessingStatus](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus/)
-* 집회 [Aspose.Finance](../../../)
+* enum [PaymentProcessStatusEnum](../../paymentprocessstatusenum)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

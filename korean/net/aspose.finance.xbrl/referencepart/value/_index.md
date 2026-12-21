@@ -1,7 +1,7 @@
 ---
-title: ReferencePart.Value
-second_title: .NET API 참조용 Aspose.Finance
-description: ReferencePart 재산. 값을 가져오거나 설정합니다.
+title: "값"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "값을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/referencepart/value/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/referencepart/value/
 public string Value { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ReferencePart](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../referencepart/)
-* 집회 [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* namespace [Aspose.Finance.Xbrl](../../referencepart)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

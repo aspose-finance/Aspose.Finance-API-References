@@ -1,7 +1,7 @@
 ---
-title: Enum RestrictionEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.RestrictionEnum 열거형. 제한 열거형.
+title: "RestrictionEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "제한 열거형."
 type: docs
 weight: 3460
 url: /ko/net/aspose.finance.ofx.investment/restrictionenum/
@@ -14,17 +14,17 @@ url: /ko/net/aspose.finance.ofx.investment/restrictionenum/
 public enum RestrictionEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| ALLORNONE | `0` | 모두 또는 없음 |
+| ALLORNONE | `0` | 전부 또는 없음 |
 | MINUNITS | `1` | 최소 단위 |
-| NONE | `2` | 없음 |
+| NONE | `2` | None |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentDeliveryId.PresentmentDeliveryId
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDeliveryId 건설자. 의 새 인스턴스를 초기화합니다.PresentmentDeliveryId 클래스.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다. PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentdeliveryid 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentDeliveryId`](../) 클래스.
+새 인스턴스를 초기화합니다. [`PresentmentDeliveryId`](../../presentmentdeliveryid) 클래스.
 
 ```csharp
 public PresentmentDeliveryId()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentDeliveryId](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: BankAccountInfo.LoanAccountType
-second_title: .NET API 참조용 Aspose.Finance
-description: BankAccountInfo 재산. 대출 계정 유형 을 가져오거나 설정합니다.
+title: "LoanAccountType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출 계정 유형을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/bankaccountinfo/loanaccounttype/
 ---
 ## BankAccountInfo.LoanAccountType property
 
-대출 계정 유형 을 가져오거나 설정합니다.
+대출 계정 유형을 가져오거나 설정합니다.
 
 ```csharp
 public LoanAccountEnum LoanAccountType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [LoanAccountEnum](../../loanaccountenum/)
-* class [BankAccountInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* 집회 [Aspose.Finance](../../../)
+* enum [LoanAccountEnum](../../loanaccountenum)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

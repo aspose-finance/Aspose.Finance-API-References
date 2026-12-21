@@ -1,23 +1,23 @@
 ---
-title: Other.Other
-second_title: .NET API 참조용 Aspose.Finance
-description: Other 건설자. 의 새 인스턴스를 초기화합니다.Other 클래스.
+title: "기타"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Otheraspose.finance.ofx.taxw2/other 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.taxw2/other/other/
 ---
 ## Other constructor
 
-의 새 인스턴스를 초기화합니다.[`Other`](../) 클래스.
+[`Other`](../../other) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Other()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Other](../)
-* 네임스페이스 [Aspose.Finance.Ofx.TaxW2](../../other/)
-* 집회 [Aspose.Finance](../../../)
+* class [Other](../../other)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../other)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

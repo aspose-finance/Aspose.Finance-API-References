@@ -1,23 +1,23 @@
 ---
-title: Tax1099DIV_V100.ForeignTaxPaid
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1099DIV_V100 재산. 해외에서 납부한 세금을 가져오거나 설정합니다.
+title: "ForeignTaxPaid"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지불된 외국 세금을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.tax1099/tax1099div_v100/foreigntaxpaid/
 ---
 ## Tax1099DIV_V100.ForeignTaxPaid property
 
-해외에서 납부한 세금을 가져오거나 설정합니다.
+지불된 외국 세금을 가져오거나 설정합니다.
 
 ```csharp
 public string ForeignTaxPaid { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1099DIV_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1099DIV_V100](../../tax1099div_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.DaysWithdrawal
-second_title: .NET API 참조용 Aspose.Finance
-description: BillPayMessageSetV1 재산. 인출 날짜에 대한 오프셋을 가져오거나 설정합니다.
+title: "DaysWithdrawal"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "출금 날짜에 대한 오프셋을 가져오거나 설정합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal/
 ---
 ## BillPayMessageSetV1.DaysWithdrawal property
 
-인출 날짜에 대한 오프셋을 가져오거나 설정합니다.
+출금 날짜에 대한 오프셋을 가져오거나 설정합니다.
 
 ```csharp
 public string DaysWithdrawal { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillPayMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

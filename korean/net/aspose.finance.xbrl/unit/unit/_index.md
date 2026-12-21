@@ -1,28 +1,28 @@
 ---
-title: Unit.Unit
-second_title: .NET API 참조용 Aspose.Finance
-description: Unit 건설자. 의 새 인스턴스를 초기화합니다.Unit 클래스.
+title: "Unit"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Unitaspose.finance.xbrl/unit 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/unit/unit/
 ---
 ## Unit constructor
 
-의 새 인스턴스를 초기화합니다.[`Unit`](../) 클래스.
+[`Unit`](../../unit) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Unit(UnitType type)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| type | UnitType | 단위 유형입니다. |
+| type | UnitType | 해당 단위 유형. |
 
-### 또한보십시오
+### 또 보기
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../unit/)
-* 집회 [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

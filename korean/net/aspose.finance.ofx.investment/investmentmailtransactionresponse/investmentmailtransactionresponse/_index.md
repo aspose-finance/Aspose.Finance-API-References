@@ -1,23 +1,23 @@
 ---
-title: InvestmentMailTransactionResponse.InvestmentMailTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentMailTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.InvestmentMailTransactionResponse 클래스.
+title: "InvestmentMailTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailtransactionresponse/
 ---
 ## InvestmentMailTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`InvestmentMailTransactionResponse`](../) 클래스.
+[`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InvestmentMailTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentMailTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

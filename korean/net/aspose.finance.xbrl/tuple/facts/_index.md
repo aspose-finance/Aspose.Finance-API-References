@@ -1,24 +1,24 @@
 ---
-title: Tuple.Facts
-second_title: .NET API 참조용 Aspose.Finance
-description: Tuple 재산. 컬렉션을 가져옵니다.Fact tuple. 의 개체
+title: "Facts"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "튜플에서 Factaspose.finance.xbrl/fact 객체의 컬렉션을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/tuple/facts/
 ---
 ## Tuple.Facts property
 
-컬렉션을 가져옵니다.[`Fact`](../../fact/) tuple. 의 개체
+튜플에서 [`Fact`](../../fact) 객체의 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Fact> Facts { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Fact](../../fact/)
-* class [Tuple](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../tuple/)
-* 집회 [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* class [Tuple](../../tuple)
+* namespace [Aspose.Finance.Xbrl](../../tuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

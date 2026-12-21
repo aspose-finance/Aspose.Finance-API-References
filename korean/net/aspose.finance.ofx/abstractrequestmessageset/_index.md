@@ -1,7 +1,7 @@
 ---
-title: Class AbstractRequestMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.AbstractRequestMessageSet 수업. 모든 요청 메시지 세트 클래스에 대한 추상 기본 클래스.
+title: "AbstractRequestMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "모든 요청 메시지 세트 클래스에 대한 추상 기본 클래스."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx/abstractrequestmessageset/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx/abstractrequestmessageset/
 public abstract class AbstractRequestMessageSet : AbstractTopLevelMessageSet
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset/)
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

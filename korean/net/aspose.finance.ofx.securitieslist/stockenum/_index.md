@@ -1,31 +1,31 @@
 ---
-title: Enum StockEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.SecuritiesList.StockEnum 열거형. 재고 유형 열거형.
+title: "StockEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "주식 유형 열거형."
 type: docs
 weight: 5210
 url: /ko/net/aspose.finance.ofx.securitieslist/stockenum/
 ---
 ## StockEnum enumeration
 
-재고 유형 열거형.
+주식 유형 열거형.
 
 ```csharp
 public enum StockEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| COMMON | `0` | 공통 |
-| PREFERRED | `1` | 선호 |
-| CONVERTIBLE | `2` | 컨버터블 |
+| COMMON | `0` | Common |
+| PREFERRED | `1` | Preferred |
+| CONVERTIBLE | `2` | Convertible |
 | OTHER | `3` | 기타 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

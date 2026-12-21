@@ -1,23 +1,23 @@
 ---
-title: ProfileRequestMessageSetV1.ProfileRequestMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: ProfileRequestMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.ProfileRequestMessageSetV1 클래스.
+title: "ProfileRequestMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ProfileRequestMessageSetV1aspose.finance.ofx/profilerequestmessagesetv1 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/profilerequestmessagesetv1/profilerequestmessagesetv1/
 ---
 ## ProfileRequestMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`ProfileRequestMessageSetV1`](../) 클래스.
+[`ProfileRequestMessageSetV1`](../../profilerequestmessagesetv1) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ProfileRequestMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ProfileRequestMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../profilerequestmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [ProfileRequestMessageSetV1](../../profilerequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../profilerequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

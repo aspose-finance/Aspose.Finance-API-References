@@ -1,7 +1,7 @@
 ---
-title: Item.Value
-second_title: .NET API 참조용 Aspose.Finance
-description: Item 재산. 값을 가져오거나 설정합니다.
+title: "값"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "값을 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.xbrl/item/value/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/item/value/
 public string Value { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Item](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../item/)
-* 집회 [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

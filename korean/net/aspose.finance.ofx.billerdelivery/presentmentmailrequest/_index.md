@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentMailRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentMailRequest 수업. 청구서 제출 메일 요청 클래스.
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "청구서 제시 메일 요청 클래스."
 type: docs
 weight: 1730
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/
 ---
 ## PresentmentMailRequest class
 
-청구서 제출 메일 요청 클래스.
+청구서 제시 메일 요청 클래스.
 
 ```csharp
 public class PresentmentMailRequest
@@ -18,18 +18,18 @@ public class PresentmentMailRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [PresentmentMailRequest](presentmentmailrequest/)() | 의 새 인스턴스를 초기화합니다.`PresentmentMailRequest` 클래스. |
+| [PresentmentMailRequest](presentmentmailrequest)() | `[`PresentmentMailRequest`](../presentmentmailrequest)` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail/) { get; set; } | 가져오거나 설정합니다.[`Mail`](./mail/) . |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom/) { get; set; } | 에서 가져오거나 설정합니다.[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail) { get; set; } | [`Mail`](./mail)을 가져오거나 설정합니다. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom) { get; set; } | `[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount)`의 from을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

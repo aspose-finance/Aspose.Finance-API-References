@@ -1,23 +1,23 @@
 ---
-title: EscrowBalance.EscrowBalance
-second_title: .NET API 참조용 Aspose.Finance
-description: EscrowBalance 건설자. 의 새 인스턴스를 초기화합니다.EscrowBalance 클래스.
+title: "EscrowBalance"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "EscrowBalanceaspose.finance.ofx.loan/escrowbalance 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.loan/escrowbalance/escrowbalance/
 ---
 ## EscrowBalance constructor
 
-의 새 인스턴스를 초기화합니다.[`EscrowBalance`](../) 클래스.
+새 인스턴스를 초기화합니다 [`EscrowBalance`](../../escrowbalance) 클래스.
 
 ```csharp
 public EscrowBalance()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EscrowBalance](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* 집회 [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

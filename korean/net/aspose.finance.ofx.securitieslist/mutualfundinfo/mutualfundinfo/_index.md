@@ -1,23 +1,23 @@
 ---
-title: MutualFundInfo.MutualFundInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: MutualFundInfo 건설자. 의 새 인스턴스를 초기화합니다.MutualFundInfo 클래스.
+title: "MutualFundInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundinfo/
 ---
 ## MutualFundInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`MutualFundInfo`](../) 클래스.
+[`MutualFundInfo`](../../mutualfundinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MutualFundInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MutualFundInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

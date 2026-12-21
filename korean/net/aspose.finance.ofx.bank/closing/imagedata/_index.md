@@ -1,24 +1,24 @@
 ---
-title: Closing.ImageData
-second_title: .NET API 참조용 Aspose.Finance
-description: Closing 재산. 가져오거나 설정합니다.ImageData .
+title: "ImageData"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 ImageDataaspose.finance.ofx.bank/closing/imagedata."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.bank/closing/imagedata/
 ---
 ## Closing.ImageData property
 
-가져오거나 설정합니다.`ImageData` .
+가져오거나 설정합니다 `ImageData`.
 
 ```csharp
 public ImageData ImageData { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [Closing](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 집회 [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureTransactionResponse.BillTableStructureTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: BillTableStructureTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.BillTableStructureTransactionResponse 클래스.
+title: "BillTableStructureTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructuretransactionresponse/
 ---
 ## BillTableStructureTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`BillTableStructureTransactionResponse`](../) 클래스.
+새 인스턴스를 초기화합니다 [`BillTableStructureTransactionResponse`](../../billtablestructuretransactionresponse) 클래스.
 
 ```csharp
 public BillTableStructureTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillTableStructureTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionResponse](../../billtablestructuretransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

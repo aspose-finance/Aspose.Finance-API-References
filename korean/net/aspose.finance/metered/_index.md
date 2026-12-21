@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Metered 수업. 측정 키를 설정하는 방법을 제공합니다.
+title: "계량"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "계량 키를 설정하는 메서드를 제공합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance/metered/
 ---
 ## Metered class
 
-측정 키를 설정하는 방법을 제공합니다.
+계량 키를 설정하는 메서드를 제공합니다.
 
 ```csharp
 public class Metered
@@ -18,19 +18,19 @@ public class Metered
 
 | 이름 | 설명 |
 | --- | --- |
-| [Metered](metered/)() | 이 클래스의 새 인스턴스를 초기화합니다. |
+| [Metered](metered)() | 이 클래스의 새 인스턴스를 초기화합니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey/)(string, string) | 측정된 공개 및 개인 키를 설정합니다 |
-| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit/)() | 소비 credit 가져오기 |
-| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity/)() | 소비 파일 크기 가져오기 |
+| [SetMeteredKey](../../aspose.finance/metered/setmeteredkey)(string, string) | 계량된 공개 키와 개인 키를 설정합니다. |
+| static [GetConsumptionCredit](../../aspose.finance/metered/getconsumptioncredit)() | 소비 크레딧을 가져옵니다. |
+| static [GetConsumptionQuantity](../../aspose.finance/metered/getconsumptionquantity)() | 소비 파일 크기를 가져옵니다. |
 
-### 예
+### 예제
 
-이 예에서는 측정된 공용 및 개인 키 를 설정하려고 시도합니다.
+이 예제에서는 계량된 공개 키와 개인 키를 설정하려고 시도합니다.
 
 ```csharp
 [C#]
@@ -52,9 +52,9 @@ Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance](../../aspose.finance/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance](../../aspose.finance)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: ElementList.Length
-second_title: .NET API 참조용 Aspose.Finance
-description: ElementList 재산. 목록의 요소 수를 가져옵니다.
+title: "Length"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "목록에 있는 요소의 수를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl.dom/elementlist/length/
 ---
 ## ElementList.Length property
 
-목록의 요소 수를 가져옵니다.
+목록에 있는 요소의 수를 가져옵니다.
 
 ```csharp
 public int Length { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ElementList](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* 집회 [Aspose.Finance](../../../)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

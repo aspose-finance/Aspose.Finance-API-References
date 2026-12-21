@@ -1,23 +1,23 @@
 ---
-title: Resource.Resource
-second_title: .NET API 참조용 Aspose.Finance
-description: Resource 건설자. 의 새 인스턴스를 초기화합니다.Resource 클래스.
+title: "리소스"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Resourceaspose.finance.xbrl/resource 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/resource/resource/
 ---
 ## Resource constructor
 
-의 새 인스턴스를 초기화합니다.[`Resource`](../) 클래스.
+[`Resource`](../../resource) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Resource()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Resource](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../resource/)
-* 집회 [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

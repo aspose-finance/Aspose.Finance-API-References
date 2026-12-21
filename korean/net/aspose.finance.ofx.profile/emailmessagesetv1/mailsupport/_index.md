@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSetV1.MailSupport
-second_title: .NET API 참조용 Aspose.Finance
-description: EmailMessageSetV1 재산. 서버가 지원하는 경우 참MailRequest 요구. 서버가MailSyncRequest 요청.
+title: "MailSupport"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "서버가 MailRequestaspose.finance.ofx.email/mailrequest 요청을 지원하는 경우 true, 서버가 MailSyncRequestaspose.finance.ofx.email/mailsyncrequest 요청만 지원하는 경우 false."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/emailmessagesetv1/mailsupport/
 ---
 ## EmailMessageSetV1.MailSupport property
 
-서버가 지원하는 경우 참[`MailRequest`](../../../aspose.finance.ofx.email/mailrequest/) 요구. 서버가[`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest/) 요청.
+서버가 [`MailRequest`](../../../aspose.finance.ofx.email/mailrequest) 요청을 지원하는 경우 true, 서버가 [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest) 요청만 지원하는 경우 false.
 
 ```csharp
 public bool MailSupport { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EmailMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [EmailMessageSetV1](../../emailmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

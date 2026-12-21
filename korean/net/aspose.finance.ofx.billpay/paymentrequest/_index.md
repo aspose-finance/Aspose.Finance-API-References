@@ -1,14 +1,14 @@
 ---
-title: Class PaymentRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.PaymentRequest 수업. 지불 요청 클래스.
+title: "PaymentRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 요청 클래스."
 type: docs
 weight: 1220
 url: /ko/net/aspose.finance.ofx.billpay/paymentrequest/
 ---
 ## PaymentRequest class
 
-지불 요청 클래스.
+결제 요청 클래스.
 
 ```csharp
 public class PaymentRequest : AbstractPaymentRequest
@@ -18,18 +18,18 @@ public class PaymentRequest : AbstractPaymentRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [PaymentRequest](paymentrequest/)() | 의 새 인스턴스를 초기화합니다.`PaymentRequest` 클래스. |
+| [PaymentRequest](paymentrequest)() | 새 인스턴스를 초기화합니다 [`PaymentRequest`](../paymentrequest) 클래스. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo/) { get; set; } | 가져오거나 설정합니다.[`PaymentInfo`](./paymentinfo/) . |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo)을(를) 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractPaymentRequest](../abstractpaymentrequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractPaymentRequest](../abstractpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

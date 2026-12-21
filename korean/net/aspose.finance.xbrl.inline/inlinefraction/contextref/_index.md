@@ -1,24 +1,24 @@
 ---
-title: InlineFraction.ContextRef
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineFraction 재산. 에 대한 참조를 가져오거나 설정합니다.Context 의InlineFraction .
+title: "ContextRef"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InlineFractionaspose.finance.xbrl.inline/inlinefraction의 Contextaspose.finance.xbrl/context에 대한 참조를 가져오거나 설정합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.inline/inlinefraction/contextref/
 ---
 ## InlineFraction.ContextRef property
 
-에 대한 참조를 가져오거나 설정합니다.[`Context`](../../../aspose.finance.xbrl/context/) 의[`InlineFraction`](../) .
+[`InlineFraction`](../../inlinefraction)의 [`Context`](../../../aspose.finance.xbrl/context)에 대한 참조를 가져오거나 설정합니다.
 
 ```csharp
 public Context ContextRef { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineFraction](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* 집회 [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

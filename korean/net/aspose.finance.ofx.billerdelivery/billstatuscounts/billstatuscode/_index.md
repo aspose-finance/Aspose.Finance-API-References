@@ -1,7 +1,7 @@
 ---
-title: BillStatusCounts.BillStatusCode
-second_title: .NET API 참조용 Aspose.Finance
-description: BillStatusCounts 재산. 청구 상태 코드를 가져오거나 설정합니다.
+title: "BillStatusCode"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "청구 상태 코드를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/
 public BillStatusCodeEnum BillStatusCode { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [BillStatusCodeEnum](../../billstatuscodeenum/)
-* class [BillStatusCounts](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts/)
-* 집회 [Aspose.Finance](../../../)
+* enum [BillStatusCodeEnum](../../billstatuscodeenum)
+* class [BillStatusCounts](../../billstatuscounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument.Save
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlDocument 방법. XBRL 파일을 생성하고 디스크에 저장합니다.
+title: "저장"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "XBRL 파일을 생성하고 디스크에 저장합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl/xbrldocument/save/
@@ -14,15 +14,15 @@ XBRL 파일을 생성하고 디스크에 저장합니다.
 public void Save(string fileName)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| fileName | String | 생성된 파일의 이름입니다. |
+| fileName | 문자열 | 생성된 파일의 이름입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [XbrlDocument](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 집회 [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -34,17 +34,17 @@ XbrlDocument를 디스크에 저장합니다.
 public void Save(string fileName, SaveOptions saveOptions)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| fileName | String | 파일 이름입니다. |
-| saveOptions | SaveOptions | 저장 옵션. |
+| fileName | 문자열 | 파일 이름. |
+| saveOptions | SaveOptions | 저장 옵션입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 집회 [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -56,16 +56,16 @@ XbrlDocument를 스트림에 저장합니다.
 public void Save(Stream stream, SaveOptions saveOptions)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| stream | Stream | 파일 스트림. |
-| saveOptions | SaveOptions | 저장 옵션. |
+| 스트림 | 스트림 | 파일 스트림. |
+| saveOptions | SaveOptions | 저장 옵션입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 집회 [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

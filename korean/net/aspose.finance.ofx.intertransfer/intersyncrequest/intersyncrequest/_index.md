@@ -1,23 +1,23 @@
 ---
-title: InterSyncRequest.InterSyncRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: InterSyncRequest 건설자. 의 새 인스턴스를 초기화합니다.InterSyncRequest 클래스.
+title: "InterSyncRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다. InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.intertransfer/intersyncrequest/intersyncrequest/
 ---
 ## InterSyncRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`InterSyncRequest`](../) 클래스.
+새 인스턴스를 초기화합니다 [`InterSyncRequest`](../../intersyncrequest) 클래스.
 
 ```csharp
 public InterSyncRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InterSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

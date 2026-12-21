@@ -1,23 +1,23 @@
 ---
-title: Status.Status
-second_title: .NET API 참조용 Aspose.Finance
-description: Status 건설자. 의 새 인스턴스를 초기화합니다.Status 클래스.
+title: "상태"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Statusaspose.finance.ofx/status 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/status/status/
 ---
 ## Status constructor
 
-의 새 인스턴스를 초기화합니다.[`Status`](../) 클래스.
+[`Status`](../../status) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Status()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Status](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../status/)
-* 집회 [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

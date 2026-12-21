@@ -1,23 +1,23 @@
 ---
-title: SignonMessageSetV1.SignonMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.SignonMessageSetV1 클래스.
+title: "SignonMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SignonMessageSetV1aspose.finance.ofx.profile/signonmessagesetv1 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/signonmessagesetv1/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`SignonMessageSetV1`](../) 클래스.
+[`SignonMessageSetV1`](../../signonmessagesetv1) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SignonMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignonMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../signonmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignonMessageSetV1](../../signonmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signonmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

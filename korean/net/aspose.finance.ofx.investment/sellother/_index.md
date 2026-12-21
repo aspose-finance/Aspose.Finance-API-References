@@ -1,14 +1,14 @@
 ---
-title: Class SellOther
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.SellOther 수업. 투자는 다른 유형의 보안 클래스를 판매합니다.
+title: "SellOther"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "투자 매도 기타 유형 증권 클래스."
 type: docs
 weight: 3520
 url: /ko/net/aspose.finance.ofx.investment/sellother/
 ---
 ## SellOther class
 
-투자는 다른 유형의 보안 클래스를 판매합니다.
+투자 매도 기타 유형 증권 클래스.
 
 ```csharp
 public class SellOther : AbstractInvestmentSellTransaction
@@ -18,18 +18,18 @@ public class SellOther : AbstractInvestmentSellTransaction
 
 | 이름 | 설명 |
 | --- | --- |
-| [SellOther](sellother/)() | 의 새 인스턴스를 초기화합니다.`SellOther` 클래스. |
+| [SellOther](sellother)() | 새 인스턴스를 초기화합니다 [`SellOther`](../sellother) 클래스. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | 가져오거나 설정합니다.[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell)을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

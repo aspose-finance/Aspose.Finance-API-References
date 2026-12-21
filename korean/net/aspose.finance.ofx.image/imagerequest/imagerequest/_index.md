@@ -1,23 +1,23 @@
 ---
-title: ImageRequest.ImageRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: ImageRequest 건설자. 의 새 인스턴스를 초기화합니다.ImageRequest 클래스.
+title: "ImageRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ImageRequestaspose.finance.ofx.image/imagerequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.image/imagerequest/imagerequest/
 ---
 ## ImageRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`ImageRequest`](../) 클래스.
+[`ImageRequest`](../../imagerequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ImageRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ImageRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

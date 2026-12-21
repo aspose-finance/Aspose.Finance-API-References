@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.Match
-second_title: .NET API 참조용 Aspose.Finance
-description: Withdrawals 재산. 인출과 일치하는 고용주를 가져오거나 설정합니다.
+title: "Match"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "고용주 매칭 인출을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.investment/withdrawals/match/
 ---
 ## Withdrawals.Match property
 
-인출과 일치하는 고용주를 가져오거나 설정합니다.
+고용주 매칭 인출을 가져오거나 설정합니다.
 
 ```csharp
 public string Match { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Withdrawals](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* 집회 [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: SignonResponse.SignonResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonResponse 건설자. 의 새 인스턴스를 초기화합니다.SignonResponse 클래스.
+title: "SignonResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SignonResponseaspose.finance.ofx.signon/signonresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signon/signonresponse/signonresponse/
 ---
 ## SignonResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`SignonResponse`](../) 클래스.
+새 인스턴스를 초기화합니다 [`SignonResponse`](../../signonresponse) 클래스의.
 
 ```csharp
 public SignonResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignonResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: Document.NodeName
-second_title: .NET API 참조용 Aspose.Finance
-description: Document 재산. 문서의 노드 이름을 가져옵니다.
+title: "NodeName"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "문서의 노드 이름을 가져옵니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.finance.xbrl.dom/document/nodename/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl.dom/document/nodename/
 public override string NodeName { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Document](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 집회 [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

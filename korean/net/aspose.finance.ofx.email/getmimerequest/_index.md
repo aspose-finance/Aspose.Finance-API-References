@@ -1,14 +1,14 @@
 ---
-title: Class GetMimeRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Email.GetMimeRequest 수업. MIME 요청 클래스 가져오기.
+title: "GetMimeRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MIME GET 요청 클래스."
 type: docs
 weight: 2120
 url: /ko/net/aspose.finance.ofx.email/getmimerequest/
 ---
 ## GetMimeRequest class
 
-MIME 요청 클래스 가져오기.
+MIME GET 요청 클래스.
 
 ```csharp
 public class GetMimeRequest
@@ -18,17 +18,17 @@ public class GetMimeRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [GetMimeRequest](getmimerequest/)() | 의 새 인스턴스를 초기화합니다.`GetMimeRequest` 클래스. |
+| [GetMimeRequest](getmimerequest)() | 새 인스턴스를 초기화합니다 [`GetMimeRequest`](../getmimerequest) 클래스. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimerequest/url/) { get; set; } | URL을 가져오거나 설정합니다. |
+| [Url](../../aspose.finance.ofx.email/getmimerequest/url) { get; set; } | URL을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

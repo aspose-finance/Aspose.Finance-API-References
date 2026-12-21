@@ -1,23 +1,23 @@
 ---
-title: Contributions.Contributions
-second_title: .NET API 참조용 Aspose.Finance
-description: Contributions 건설자. 의 새 인스턴스를 초기화합니다.Contributions 클래스.
+title: "기여금"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 Contributionsaspose.finance.ofx.investment/contributions 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/contributions/contributions/
 ---
 ## Contributions constructor
 
-의 새 인스턴스를 초기화합니다.[`Contributions`](../) 클래스.
+새 인스턴스를 초기화합니다 [`Contributions`](../../contributions) 클래스.
 
 ```csharp
 public Contributions()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Contributions](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../contributions/)
-* 집회 [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

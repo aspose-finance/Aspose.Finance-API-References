@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyOther.OpenOrderBuyOther
-second_title: .NET API 참조용 Aspose.Finance
-description: OpenOrderBuyOther 건설자. 의 새 인스턴스를 초기화합니다.OpenOrderBuyOther 클래스.
+title: "OpenOrderBuyOther"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "OpenOrderBuyOtheraspose.finance.ofx.investment/openorderbuyother 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/openorderbuyother/openorderbuyother/
 ---
 ## OpenOrderBuyOther constructor
 
-의 새 인스턴스를 초기화합니다.[`OpenOrderBuyOther`](../) 클래스.
+[`OpenOrderBuyOther`](../../openorderbuyother) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public OpenOrderBuyOther()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OpenOrderBuyOther](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../openorderbuyother/)
-* 집회 [Aspose.Finance](../../../)
+* class [OpenOrderBuyOther](../../openorderbuyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

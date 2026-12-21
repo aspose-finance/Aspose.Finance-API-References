@@ -1,14 +1,14 @@
 ---
-title: Class AccountInfoTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Signup.AccountInfoTransactionRequest 수업. 계정 정보 거래 요청 클래스.
+title: "AccountInfoTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "계정 정보 트랜잭션 요청 클래스."
 type: docs
 weight: 5490
 url: /ko/net/aspose.finance.ofx.signup/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest class
 
-계정 정보 거래 요청 클래스.
+계정 정보 트랜잭션 요청 클래스.
 
 ```csharp
 public class AccountInfoTransactionRequest : AbstractTransactionRequest
@@ -18,22 +18,22 @@ public class AccountInfoTransactionRequest : AbstractTransactionRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [AccountInfoTransactionRequest](accountinfotransactionrequest/)() | 의 새 인스턴스를 초기화합니다.`AccountInfoTransactionRequest` 클래스. |
+| [AccountInfoTransactionRequest](accountinfotransactionrequest)() | 새로운 [`AccountInfoTransactionRequest`](../accountinfotransactionrequest) 클래스 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [AccountInfoRequest](../../aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest/) { get; set; } | 가져오거나 설정합니다.[`AccountInfoRequest`](./accountinforequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | 트랜잭션 response 에서 반향될 데이터를 가져오거나 설정합니다. |
-| [OfxExtension](../../aspose.finance.ofx.signup/accountinfotransactionrequest/ofxextension/) { get; set; } | 가져오거나 설정합니다.[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | 거래 승인 번호를 가져오거나 설정합니다. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | 이 transaction 에 대해 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다. |
+| [AccountInfoRequest](../../aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest) { get; set; } | [`AccountInfoRequest`](./accountinforequest)을(를) 가져오거나 설정합니다. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | 거래 응답에 에코될 데이터를 가져오거나 설정합니다 |
+| [OfxExtension](../../aspose.finance.ofx.signup/accountinfotransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)을 가져오거나 설정합니다. |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 거래 승인 번호를 가져오거나 설정합니다. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 이 거래에 대한 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

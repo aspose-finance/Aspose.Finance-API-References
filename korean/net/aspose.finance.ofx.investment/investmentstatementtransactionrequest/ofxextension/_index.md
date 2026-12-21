@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementTransactionRequest.OfxExtension
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementTransactionRequest 재산. 가져오거나 설정합니다.OfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementtransactionrequest/ofxextension/
 ---
 ## InvestmentStatementTransactionRequest.OfxExtension property
 
-가져오거나 설정합니다.[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+가져오거나 설정합니다 [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [InvestmentStatementTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [InvestmentStatementTransactionRequest](../../investmentstatementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

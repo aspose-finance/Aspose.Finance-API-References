@@ -1,7 +1,7 @@
 ---
-title: Class SaveOptions
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.SaveOptions 수업. 저장 옵션을 나타냅니다.
+title: "SaveOptions"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "저장 옵션을 나타냅니다."
 type: docs
 weight: 5000
 url: /ko/net/aspose.finance.ofx/saveoptions/
@@ -18,18 +18,18 @@ public class SaveOptions : IOConfig
 
 | 이름 | 설명 |
 | --- | --- |
-| [SaveOptions](saveoptions/)() | 기본 생성자입니다. |
+| [SaveOptions](saveoptions)() | 기본 생성자입니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion/) { get; set; } | 저장 파일 형식을 가져오고 설정합니다. |
+| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion) { get; set; } | 저장 파일 형식을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [IOConfig](../ioconfig/)
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* class [IOConfig](../ioconfig)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

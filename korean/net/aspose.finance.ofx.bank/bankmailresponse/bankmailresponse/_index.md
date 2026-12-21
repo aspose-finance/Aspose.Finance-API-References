@@ -1,23 +1,23 @@
 ---
-title: BankMailResponse.BankMailResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: BankMailResponse 건설자. 의 새 인스턴스를 초기화합니다.BankMailResponse 클래스.
+title: "BankMailResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BankMailResponseaspose.finance.ofx.bank/bankmailresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
 ---
 ## BankMailResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`BankMailResponse`](../) 클래스.
+[`BankMailResponse`](../../bankmailresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public BankMailResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankMailResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../bankmailresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankMailResponse](../../bankmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

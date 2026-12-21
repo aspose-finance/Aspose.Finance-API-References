@@ -1,14 +1,14 @@
 ---
-title: Class ReferencePart
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Xbrl.ReferencePart 수업. 의 하위 구성원Reference .
+title: "ReferencePart"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Reference./reference.의 하위 멤버."
 type: docs
 weight: 7990
 url: /ko/net/aspose.finance.xbrl/referencepart/
 ---
 ## ReferencePart class
 
-의 하위 구성원[`Reference`](../reference/) .
+[`Reference`](../reference)의 하위 멤버.
 
 ```csharp
 public class ReferencePart
@@ -18,12 +18,12 @@ public class ReferencePart
 
 | 이름 | 설명 |
 | --- | --- |
-| [Name](../../aspose.finance.xbrl/referencepart/name/) { get; set; } | 이름을 가져오거나 설정합니다. |
-| [Value](../../aspose.finance.xbrl/referencepart/value/) { get; set; } | 값을 가져오거나 설정합니다. |
+| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | 이름을 가져오거나 설정합니다. |
+| [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | 값을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

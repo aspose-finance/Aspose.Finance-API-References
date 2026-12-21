@@ -1,23 +1,23 @@
 ---
-title: AmortizationResponse.AmortizationResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: AmortizationResponse 건설자. 의 새 인스턴스를 초기화합니다.AmortizationResponse 클래스.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AmortizationResponseaspose.finance.ofx.loan/amortizationresponse 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.loan/amortizationresponse/amortizationresponse/
 ---
 ## AmortizationResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`AmortizationResponse`](../) 클래스.
+[`AmortizationResponse`](../../amortizationresponse) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public AmortizationResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AmortizationResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

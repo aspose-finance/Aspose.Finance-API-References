@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.EnrollRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: EnrollRequest 건설자. 의 새 인스턴스를 초기화합니다.EnrollRequest 클래스.
+title: "EnrollRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "EnrollRequestaspose.finance.ofx.signup/enrollrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signup/enrollrequest/enrollrequest/
 ---
 ## EnrollRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`EnrollRequest`](../) 클래스.
+[`EnrollRequest`](../../enrollrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public EnrollRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EnrollRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

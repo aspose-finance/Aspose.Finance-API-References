@@ -1,23 +1,23 @@
 ---
-title: RecurringInterTransactionResponse.RecurringInterTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: RecurringInterTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.RecurringInterTransactionResponse 클래스.
+title: "RecurringInterTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.intertransfer/recurringintertransactionresponse/recurringintertransactionresponse/
 ---
 ## RecurringInterTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`RecurringInterTransactionResponse`](../) 클래스.
+[`RecurringInterTransactionResponse`](../../recurringintertransactionresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public RecurringInterTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [RecurringInterTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

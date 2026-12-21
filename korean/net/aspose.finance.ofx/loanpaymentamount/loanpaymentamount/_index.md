@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.LoanPaymentAmount
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanPaymentAmount 건설자. 의 새 인스턴스를 초기화합니다.LoanPaymentAmount 클래스.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LoanPaymentAmountaspose.finance.ofx/loanpaymentamount 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
 ---
 ## LoanPaymentAmount constructor
 
-의 새 인스턴스를 초기화합니다.[`LoanPaymentAmount`](../) 클래스.
+[`LoanPaymentAmount`](../../loanpaymentamount) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public LoanPaymentAmount()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanPaymentAmount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

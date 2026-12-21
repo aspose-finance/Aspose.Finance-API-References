@@ -1,24 +1,24 @@
 ---
-title: SecurityRequest.SecurityId
-second_title: .NET API 참조용 Aspose.Finance
-description: SecurityRequest 재산. 가져오거나 설정합니다.SecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SecurityIdaspose.finance.ofx.securitieslist/securityrequest/securityid을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.securitieslist/securityrequest/securityid/
 ---
 ## SecurityRequest.SecurityId property
 
-가져오거나 설정합니다.`SecurityId` .
+`SecurityId`을(를) 가져오거나 설정합니다.
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [SecurityRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [SecurityRequest](../../securityrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

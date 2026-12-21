@@ -1,23 +1,23 @@
 ---
-title: IncTransaction.EndDate
-second_title: .NET API 참조용 Aspose.Finance
-description: IncTransaction 재산. 요청된 문의 종료 날짜를 얻거나 설정합니다
+title: "EndDate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "요청된 명세서의 종료 날짜를 가져오거나 설정합니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/inctransaction/enddate/
 ---
 ## IncTransaction.EndDate property
 
-요청된 문의 종료 날짜를 얻거나 설정합니다
+요청된 명세서의 종료 날짜를 가져오거나 설정합니다
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IncTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../inctransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

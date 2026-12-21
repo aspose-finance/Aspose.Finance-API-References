@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementResponse.InvestmentOpenOrderList
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementResponse 재산. 가져오거나 설정합니다.InvestmentOpenOrderList .
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InvestmentOpenOrderListaspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist를 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist/
 ---
 ## InvestmentStatementResponse.InvestmentOpenOrderList property
 
-가져오거나 설정합니다.`InvestmentOpenOrderList` .
+`InvestmentOpenOrderList`를 가져오거나 설정합니다.
 
 ```csharp
 public InvestmentOpenOrderList InvestmentOpenOrderList { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentOpenOrderList](../../investmentopenorderlist/)
-* class [InvestmentStatementResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentOpenOrderList](../../investmentopenorderlist)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

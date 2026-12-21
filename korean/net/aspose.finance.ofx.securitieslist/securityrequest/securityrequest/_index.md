@@ -1,23 +1,23 @@
 ---
-title: SecurityRequest.SecurityRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: SecurityRequest 건설자. 의 새 인스턴스를 초기화합니다.SecurityRequest 클래스.
+title: "SecurityRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SecurityRequestaspose.finance.ofx.securitieslist/securityrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.securitieslist/securityrequest/securityrequest/
 ---
 ## SecurityRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`SecurityRequest`](../) 클래스.
+[`SecurityRequest`](../../securityrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SecurityRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SecurityRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [SecurityRequest](../../securityrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,14 +1,14 @@
 ---
-title: Class LabelLink
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Xbrl.LabelLink 수업. 이 클래스는 개념과 해당 개념에 대한 텍스트 문서 및 레이블 간의 관계를 포함하기 위한 것입니다.
+title: "LabelLink"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 클래스는 개념과 해당 개념에 대한 텍스트 문서 및 레이블 간의 관계를 포함하도록 설계되었습니다."
 type: docs
 weight: 7830
 url: /ko/net/aspose.finance.xbrl/labellink/
 ---
 ## LabelLink class
 
-이 클래스는 개념과 해당 개념에 대한 텍스트 문서 및 레이블 간의 관계를 포함하기 위한 것입니다.
+이 클래스는 개념과 해당 개념에 대한 텍스트 문서 및 레이블 간의 관계를 포함하도록 설계되었습니다.
 
 ```csharp
 public class LabelLink
@@ -18,14 +18,14 @@ public class LabelLink
 
 | 이름 | 설명 |
 | --- | --- |
-| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs/) { get; } | 컬렉션을 가져옵니다.[`LabelArc`](../labelarc/) . |
-| [Labels](../../aspose.finance.xbrl/labellink/labels/) { get; } | 컬렉션을 가져옵니다.[`Label`](../label/) . |
-| [Locators](../../aspose.finance.xbrl/labellink/locators/) { get; } | 컬렉션을 가져옵니다.[`Loc`](../loc/) . |
-| [Role](../../aspose.finance.xbrl/labellink/role/) { get; set; } | 역할을 가져오거나 설정합니다. |
+| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs) { get; } | [`LabelArc`](../labelarc) 컬렉션을 가져옵니다. |
+| [Labels](../../aspose.finance.xbrl/labellink/labels) { get; } | [`Label`](../label) 컬렉션을 가져옵니다. |
+| [Locators](../../aspose.finance.xbrl/labellink/locators) { get; } | [`Loc`](../loc)의 컬렉션을 가져옵니다. |
+| [Role](../../aspose.finance.xbrl/labellink/role) { get; set; } | role을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

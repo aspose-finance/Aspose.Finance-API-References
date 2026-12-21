@@ -1,23 +1,23 @@
 ---
-title: BankAccount.BankAccount
-second_title: .NET API 참조용 Aspose.Finance
-description: BankAccount 건설자. 의 새 인스턴스를 초기화합니다.BankAccount 클래스.
+title: "BankAccount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 BankAccountaspose.finance.ofx/bankaccount 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/bankaccount/bankaccount/
 ---
 ## BankAccount constructor
 
-의 새 인스턴스를 초기화합니다.[`BankAccount`](../) 클래스.
+새 인스턴스를 초기화합니다 [`BankAccount`](../../bankaccount) 클래스.
 
 ```csharp
 public BankAccount()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankAccount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../bankaccount/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

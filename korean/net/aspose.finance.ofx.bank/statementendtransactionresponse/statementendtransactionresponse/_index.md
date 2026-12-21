@@ -1,23 +1,23 @@
 ---
-title: StatementEndTransactionResponse.StatementEndTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementEndTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.StatementEndTransactionResponse 클래스.
+title: "StatementEndTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "StatementEndTransactionResponseaspose.finance.ofx.bank/statementendtransactionresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementendtransactionresponse/
 ---
 ## StatementEndTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`StatementEndTransactionResponse`](../) 클래스.
+[`StatementEndTransactionResponse`](../../statementendtransactionresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public StatementEndTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StatementEndTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [StatementEndTransactionResponse](../../statementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

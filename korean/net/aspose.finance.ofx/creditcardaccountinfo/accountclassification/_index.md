@@ -1,7 +1,7 @@
 ---
-title: CreditCardAccountInfo.AccountClassification
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardAccountInfo 재산. 계정 분류를 가져오거나 설정합니다.
+title: "AccountClassification"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "계정 분류를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/creditcardaccountinfo/accountclassification/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx/creditcardaccountinfo/accountclassification/
 public AccountClassificationEnum AccountClassification { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [AccountClassificationEnum](../../accountclassificationenum/)
-* class [CreditCardAccountInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* 집회 [Aspose.Finance](../../../)
+* enum [AccountClassificationEnum](../../accountclassificationenum)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

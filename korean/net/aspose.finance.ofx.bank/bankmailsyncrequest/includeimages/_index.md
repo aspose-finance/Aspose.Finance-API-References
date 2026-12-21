@@ -1,23 +1,23 @@
 ---
-title: BankMailSyncRequest.IncludeImages
-second_title: .NET API 참조용 Aspose.Finance
-description: BankMailSyncRequest 재산. 클라이언트가 메시지 본문에 이미지가 포함된 메일을 수락하면 참입니다. 클라이언트가 메시지 본문에 이미지가 포함된 메일을 수락하지 않는 경우 False입니다.
+title: "IncludeImages"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "클라이언트가 메시지 본문에 이미지가 포함된 메일을 허용하는 경우 True. 클라이언트가 메시지 본문에 이미지가 포함된 메일을 허용하지 않는 경우 False."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.bank/bankmailsyncrequest/includeimages/
 ---
 ## BankMailSyncRequest.IncludeImages property
 
-클라이언트가 메시지 본문에 이미지가 포함된 메일을 수락하면 참입니다. 클라이언트가 메시지 본문에 이미지가 포함된 메일을 수락하지 않는 경우 False입니다.
+클라이언트가 메시지 본문에 이미지가 포함된 메일을 허용하는 경우 True. 클라이언트가 메시지 본문에 이미지가 포함된 메일을 허용하지 않는 경우 False.
 
 ```csharp
 public bool IncludeImages { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankMailSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

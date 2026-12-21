@@ -1,23 +1,23 @@
 ---
-title: SellOther.SellOther
-second_title: .NET API 참조용 Aspose.Finance
-description: SellOther 건설자. 의 새 인스턴스를 초기화합니다.SellOther 클래스.
+title: "SellOther"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SellOtheraspose.finance.ofx.investment/sellother 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/sellother/sellother/
 ---
 ## SellOther constructor
 
-의 새 인스턴스를 초기화합니다.[`SellOther`](../) 클래스.
+[`SellOther`](../../sellother) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SellOther()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SellOther](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../sellother/)
-* 집회 [Aspose.Finance](../../../)
+* class [SellOther](../../sellother)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

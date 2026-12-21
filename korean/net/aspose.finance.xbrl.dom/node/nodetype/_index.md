@@ -1,7 +1,7 @@
 ---
-title: Node.NodeType
-second_title: .NET API 참조용 Aspose.Finance
-description: Node 재산. 노드 유형을 가져옵니다.
+title: "NodeType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "노드 유형을 가져옵니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.xbrl.dom/node/nodetype/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl.dom/node/nodetype/
 public ushort NodeType { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Node](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 집회 [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

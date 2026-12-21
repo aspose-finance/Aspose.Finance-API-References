@@ -1,7 +1,7 @@
 ---
-title: ImageData.ImageType
-second_title: .NET API 참조용 Aspose.Finance
-description: ImageData 재산. 이미지 유형을 가져오거나 설정합니다.
+title: "ImageType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이미지 유형을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx/imagedata/imagetype/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx/imagedata/imagetype/
 public ImageTypeEnum ImageType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [ImageTypeEnum](../../imagetypeenum/)
-* class [ImageData](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../imagedata/)
-* 집회 [Aspose.Finance](../../../)
+* enum [ImageTypeEnum](../../imagetypeenum)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

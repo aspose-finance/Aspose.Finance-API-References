@@ -1,23 +1,23 @@
 ---
-title: Footnote.Language
-second_title: .NET API 참조용 Aspose.Finance
-description: Footnote 재산. 각주의 언어를 가져오거나 설정합니다.
+title: "Language"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "각주 언어를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/footnote/language/
 ---
 ## Footnote.Language property
 
-각주의 언어를 가져오거나 설정합니다.
+각주 언어를 가져오거나 설정합니다.
 
 ```csharp
 public string Language { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Footnote](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../footnote/)
-* 집회 [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

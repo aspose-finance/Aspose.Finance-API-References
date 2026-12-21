@@ -1,23 +1,23 @@
 ---
-title: TransferInfo.TransferInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: TransferInfo 건설자. 의 새 인스턴스를 초기화합니다.TransferInfo 클래스.
+title: "TransferInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "TransferInfoaspose.finance.ofx/transferinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/transferinfo/transferinfo/
 ---
 ## TransferInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`TransferInfo`](../) 클래스.
+[`TransferInfo`](../../transferinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public TransferInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [TransferInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../transferinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [TransferInfo](../../transferinfo)
+* namespace [Aspose.Finance.Ofx](../../transferinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

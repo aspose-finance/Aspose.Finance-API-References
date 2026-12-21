@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.ProfileResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: ProfileResponse 건설자. 의 새 인스턴스를 초기화합니다.ProfileResponse 클래스.
+title: "ProfileResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 ProfileResponseaspose.finance.ofx.profile/profileresponse 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/profileresponse/profileresponse/
 ---
 ## ProfileResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`ProfileResponse`](../) 클래스.
+새 인스턴스를 초기화합니다 [`ProfileResponse`](../../profileresponse) 클래스.
 
 ```csharp
 public ProfileResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ProfileResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

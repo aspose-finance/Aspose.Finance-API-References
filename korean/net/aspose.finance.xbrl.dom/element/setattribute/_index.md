@@ -1,28 +1,28 @@
 ---
-title: Element.SetAttribute
-second_title: .NET API 참조용 Aspose.Finance
-description: Element 방법. 새 속성을 추가합니다. 해당 이름의 속성이 이미 요소에 있는 경우 해당 값은 value 매개변수의 값으로 변경됩니다.
+title: "SetAttribute"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 속성을 추가합니다. 해당 이름을 가진 속성이 이미 요소에 존재하면 그 값이 value 매개변수의 값으로 변경됩니다."
 type: docs
 weight: 150
 url: /ko/net/aspose.finance.xbrl.dom/element/setattribute/
 ---
 ## Element.SetAttribute method
 
-새 속성을 추가합니다. 해당 이름의 속성이 이미 요소에 있는 경우 해당 값은 value 매개변수의 값으로 변경됩니다.
+새 속성을 추가합니다. 해당 이름의 속성이 이미 요소에 존재하면, 그 값이 value 매개변수의 값으로 변경됩니다.
 
 ```csharp
 public void SetAttribute(string name, string value)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| name | String | 속성 이름입니다. |
-| value | String | 속성 값입니다. |
+| 이름 | 문자열 | 속성 이름입니다. |
+| value | 문자열 | 속성 값. |
 
-### 또한보십시오
+### 또 보기
 
-* class [Element](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../element/)
-* 집회 [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

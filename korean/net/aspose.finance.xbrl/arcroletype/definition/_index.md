@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.Definition
-second_title: .NET API 참조용 Aspose.Finance
-description: ArcroleType 재산. 에서 정의를 가져옵니다.ArcroleType .
+title: "Definition"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ArcroleTypeaspose.finance.xbrl/arcroletype의 정의를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/arcroletype/definition/
 ---
 ## ArcroleType.Definition property
 
-에서 정의를 가져옵니다.[`ArcroleType`](../) .
+[`ArcroleType`](../../arcroletype)의 정의를 가져옵니다.
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ArcroleType](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../arcroletype/)
-* 집회 [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

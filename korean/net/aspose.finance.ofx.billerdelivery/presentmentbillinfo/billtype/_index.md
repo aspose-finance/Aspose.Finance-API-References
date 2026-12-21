@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.BillType
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentBillInfo 재산. 청구서 유형을 가져오거나 설정합니다.
+title: "BillType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "청구 유형을 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype/
 ---
 ## PresentmentBillInfo.BillType property
 
-청구서 유형을 가져오거나 설정합니다.
+청구 유형을 가져오거나 설정합니다.
 
 ```csharp
 public BillTypeEnum BillType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [BillTypeEnum](../../billtypeenum/)
-* class [PresentmentBillInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 집회 [Aspose.Finance](../../../)
+* enum [BillTypeEnum](../../billtypeenum)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

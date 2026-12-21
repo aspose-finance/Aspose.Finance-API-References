@@ -1,30 +1,30 @@
 ---
-title: Enum LoanPaymentEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.LoanPaymentEnum 열거형. 대출 지불 유형 enum.
+title: "LoanPaymentEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출 지급 유형 열거형."
 type: docs
 weight: 4100
 url: /ko/net/aspose.finance.ofx/loanpaymentenum/
 ---
 ## LoanPaymentEnum enumeration
 
-대출 지불 유형 enum.
+대출 지급 유형 열거형.
 
 ```csharp
 public enum LoanPaymentEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| INTONLY | `0` | 이자만 지불해야 합니다. |
-| PRNANDINT | `1` | 정해진 지불액에 원금과 이자가 포함됩니다. |
-| PRNPLUSINT | `2` | 원금과 미지급 이자. |
+| INTONLY | `0` | 이자만 지불이 필요합니다. |
+| PRNANDINT | `1` | 원금과 이자가 설정된 지불에 포함됩니다. |
+| PRNPLUSINT | `2` | 원금에 누적된 이자를 더한 금액이 남아 있습니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

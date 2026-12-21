@@ -1,24 +1,24 @@
 ---
-title: AccountTransactionResponse.AccountResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: AccountTransactionResponse 재산. 가져오거나 설정합니다.AccountResponse .
+title: "AccountResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountResponseaspose.finance.ofx.signup/accounttransactionresponse/accountresponse의 값을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.signup/accounttransactionresponse/accountresponse/
 ---
 ## AccountTransactionResponse.AccountResponse property
 
-가져오거나 설정합니다.`AccountResponse` .
+`AccountResponse`의 값을 가져오거나 설정합니다.
 
 ```csharp
 public AccountResponse AccountResponse { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountResponse](../../accountresponse/)
-* class [AccountTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../accounttransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountResponse](../../accountresponse)
+* class [AccountTransactionResponse](../../accounttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

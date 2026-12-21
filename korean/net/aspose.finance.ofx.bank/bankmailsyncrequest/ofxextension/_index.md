@@ -1,24 +1,24 @@
 ---
-title: BankMailSyncRequest.OfxExtension
-second_title: .NET API 참조용 Aspose.Finance
-description: BankMailSyncRequest 재산. 가져오거나 설정합니다.OfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.bank/bankmailsyncrequest/ofxextension/
 ---
 ## BankMailSyncRequest.OfxExtension property
 
-가져오거나 설정합니다.[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+가져오거나 설정합니다 [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [BankMailSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: ColumnDefinition.ColumnDefinition
-second_title: .NET API 참조용 Aspose.Finance
-description: ColumnDefinition 건설자. 의 새 인스턴스를 초기화합니다.ColumnDefinition 클래스.
+title: "ColumnDefinition"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/columndefinition/columndefinition/
 ---
 ## ColumnDefinition constructor
 
-의 새 인스턴스를 초기화합니다.[`ColumnDefinition`](../) 클래스.
+새 인스턴스를 초기화합니다 [`ColumnDefinition`](../../columndefinition) 클래스.
 
 ```csharp
 public ColumnDefinition()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ColumnDefinition](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* 집회 [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

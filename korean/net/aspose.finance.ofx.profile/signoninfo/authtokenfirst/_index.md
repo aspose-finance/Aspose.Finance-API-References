@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.AuthTokenFirst
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonInfo 재산. 클라이언트가 첫 번째 사인온의 일부로 AUTHTOKEN을 보내도록 서버가 요구하는지 여부를 가져오거나 설정합니다.
+title: "AuthTokenFirst"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "서버가 첫 로그인 시 클라이언트가 AUTHTOKEN을 전송하도록 요구하는지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/signoninfo/authtokenfirst/
 ---
 ## SignonInfo.AuthTokenFirst property
 
-클라이언트가 첫 번째 사인온의 일부로 AUTHTOKEN을 보내도록 서버가 요구하는지 여부를 가져오거나 설정합니다.
+서버가 첫 로그인 시 클라이언트가 AUTHTOKEN을 전송하도록 요구하는지 여부를 가져오거나 설정합니다.
 
 ```csharp
 public bool AuthTokenFirst { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignonInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: ContextValidationError.Object
-second_title: .NET API 참조용 Aspose.Finance
-description: ContextValidationError 재산. 가져오기Context유효성 검사 오류가 있는 개체입니다.
+title: "Object"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "검증 오류가 있는 Contextaspose.finance.xbrl/context 객체를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.validator/contextvalidationerror/object/
 ---
 ## ContextValidationError.Object property
 
-가져오기[`Context`](../../../aspose.finance.xbrl/context/)유효성 검사 오류가 있는 개체입니다.
+[`Context`](../../../aspose.finance.xbrl/context) 객체를 가져옵니다. 검증 오류가 있습니다.
 
 ```csharp
 public Context Object { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [ContextValidationError](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Validator](../../contextvalidationerror/)
-* 집회 [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [ContextValidationError](../../contextvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../contextvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.DebtInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: DebtInfo 건설자. 의 새 인스턴스를 초기화합니다.DebtInfo 클래스.
+title: "DebtInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "DebtInfoaspose.finance.ofx.securitieslist/debtinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.securitieslist/debtinfo/debtinfo/
 ---
 ## DebtInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`DebtInfo`](../) 클래스.
+[`DebtInfo`](../../debtinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public DebtInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [DebtInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

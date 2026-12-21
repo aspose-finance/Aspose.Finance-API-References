@@ -1,24 +1,24 @@
 ---
-title: HolderInfoType.PrimaryHolder
-second_title: .NET API 참조용 Aspose.Finance
-description: HolderInfoType 재산. 기본을 가져오거나 설정합니다.AccountHolderType .
+title: "주보유자"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountHolderTypeaspose.finance.ofx/accountholdertype의 주요 항목을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/holderinfotype/primaryholder/
 ---
 ## HolderInfoType.PrimaryHolder property
 
-기본을 가져오거나 설정합니다.[`AccountHolderType`](../../accountholdertype/) .
+[`AccountHolderType`](../../accountholdertype)의 주요 항목을 가져오거나 설정합니다.
 
 ```csharp
 public AccountHolderType PrimaryHolder { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountHolderType](../../accountholdertype/)
-* class [HolderInfoType](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../holderinfotype/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

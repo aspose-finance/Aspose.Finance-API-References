@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.PendingTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: PendingTransaction 건설자. 의 새 인스턴스를 초기화합니다.PendingTransaction 클래스.
+title: "PendingTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PendingTransactionaspose.finance.ofx/pendingtransaction 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/pendingtransaction/pendingtransaction/
 ---
 ## PendingTransaction constructor
 
-의 새 인스턴스를 초기화합니다.[`PendingTransaction`](../) 클래스.
+[`PendingTransaction`](../../pendingtransaction) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PendingTransaction()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PendingTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../pendingtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: BillStatusModRequest.BillStatus
-second_title: .NET API 참조용 Aspose.Finance
-description: BillStatusModRequest 재산. 가져오거나 설정합니다.BillStatus .
+title: "BillStatus"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BillStatusaspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatus를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatus/
 ---
 ## BillStatusModRequest.BillStatus property
 
-가져오거나 설정합니다.`BillStatus` .
+`BillStatus` 를 가져오거나 설정합니다.
 
 ```csharp
 public BillStatus BillStatus { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillStatus](../../billstatus/)
-* class [BillStatusModRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillStatus](../../billstatus)
+* class [BillStatusModRequest](../../billstatusmodrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

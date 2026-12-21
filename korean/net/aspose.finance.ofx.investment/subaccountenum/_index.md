@@ -1,31 +1,31 @@
 ---
-title: Enum SubAccountEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.SubAccountEnum 열거형. 서브계정 유형 enum.
+title: "SubAccountEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "하위 계정 유형 열거형."
 type: docs
 weight: 3570
 url: /ko/net/aspose.finance.ofx.investment/subaccountenum/
 ---
 ## SubAccountEnum enumeration
 
-서브계정 유형 enum.
+하위 계정 유형 열거형.
 
 ```csharp
 public enum SubAccountEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| CASH | `0` | 현금 |
-| MARGIN | `1` | 여백 |
-| SHORT | `2` | 쇼트 |
+| CASH | `0` | Cash |
+| MARGIN | `1` | Margin |
+| SHORT | `2` | Short |
 | OTHER | `3` | 기타 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

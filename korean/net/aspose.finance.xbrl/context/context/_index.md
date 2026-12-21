@@ -1,30 +1,30 @@
 ---
-title: Context.Context
-second_title: .NET API 참조용 Aspose.Finance
-description: Context 건설자. 의 새 인스턴스를 초기화합니다.Context 클래스.
+title: "Context"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Contextaspose.finance.xbrl/context 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/context/context/
 ---
 ## Context constructor
 
-의 새 인스턴스를 초기화합니다.[`Context`](../) 클래스.
+[`Context`](../../context) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Context(ContextPeriod period, ContextEntity entity)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| period | ContextPeriod | 컨텍스트 기간입니다. |
-| entity | ContextEntity | 컨텍스트 엔터티입니다. |
+| period | ContextPeriod | 컨텍스트 기간. |
+| entity | ContextEntity | 컨텍스트 엔터티. |
 
-### 또한보십시오
+### 또 보기
 
-* class [ContextPeriod](../../contextperiod/)
-* class [ContextEntity](../../contextentity/)
-* class [Context](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../context/)
-* 집회 [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* class [ContextEntity](../../contextentity)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

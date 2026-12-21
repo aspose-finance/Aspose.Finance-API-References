@@ -1,24 +1,24 @@
 ---
-title: StopCheckSyncRequest.BankAccountFrom
-second_title: .NET API 참조용 Aspose.Finance
-description: StopCheckSyncRequest 재산. 에서 가져오거나 설정합니다.BankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 BankAccountaspose.finance.ofx/bankaccount 의 from."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.bank/stopchecksyncrequest/bankaccountfrom/
 ---
 ## StopCheckSyncRequest.BankAccountFrom property
 
-에서 가져오거나 설정합니다.[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+가져오거나 설정합니다 [`BankAccount`](../../../aspose.finance.ofx/bankaccount) 의 from.
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [StopCheckSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../stopchecksyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [StopCheckSyncRequest](../../stopchecksyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecksyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

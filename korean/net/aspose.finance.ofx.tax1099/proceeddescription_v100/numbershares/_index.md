@@ -1,23 +1,23 @@
 ---
-title: ProceedDescription_V100.NumberShares
-second_title: .NET API 참조용 Aspose.Finance
-description: ProceedDescription_V100 재산. 공유 수를 가져오거나 설정합니다.
+title: "NumberShares"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "주식 수를 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.tax1099/proceeddescription_v100/numbershares/
 ---
 ## ProceedDescription_V100.NumberShares property
 
-공유 수를 가져오거나 설정합니다.
+주식 수를 가져오거나 설정합니다.
 
 ```csharp
 public string NumberShares { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ProceedDescription_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

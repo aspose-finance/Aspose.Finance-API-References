@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.TransactionUniqueId
-second_title: .NET API 참조용 Aspose.Finance
-description: AbstractTransactionRequest 재산. 이 transaction 에 대해 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다.
+title: "TransactionUniqueId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 거래에 대한 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/
 ---
 ## AbstractTransactionRequest.TransactionUniqueId property
 
-이 transaction 에 대해 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다.
+이 거래에 대한 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다.
 
 ```csharp
 public string TransactionUniqueId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

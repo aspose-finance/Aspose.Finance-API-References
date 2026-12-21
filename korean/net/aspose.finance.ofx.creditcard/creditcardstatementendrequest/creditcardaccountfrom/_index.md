@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementEndRequest.CreditCardAccountFrom
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardStatementEndRequest 재산. 에서 가져오거나 설정합니다.CreditCardAccount .
+title: "CreditCardAccountFrom"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "CreditCardAccountaspose.finance.ofx/creditcardaccount의 from을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom/
 ---
 ## CreditCardStatementEndRequest.CreditCardAccountFrom property
 
-에서 가져오거나 설정합니다.[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) .
+[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount)의 from을 가져오거나 설정합니다.
 
 ```csharp
 public CreditCardAccount CreditCardAccountFrom { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount/)
-* class [CreditCardStatementEndRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount)
+* class [CreditCardStatementEndRequest](../../creditcardstatementendrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

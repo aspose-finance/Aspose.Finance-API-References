@@ -1,14 +1,14 @@
 ---
-title: Class Fact
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Xbrl.Fact 수업. 팩트는 단순할 수 있으며 이 경우 해당 값은 단순한 내용으로 표현되어야 하며 팩트는 복합적일 수 있으며 이 경우 해당 값은 다른 단순 및/또는 복합 팩트로 구성됩니다. 간단한 사실은 다음을 사용하여 표현됩니다.Item . 복합 사실은 다음을 사용하여 표현됩니다.Tuple 튜플.
+title: "사실"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Fact는 단순할 수 있으며, 이 경우 값은 단순 콘텐츠로 표현되어야 하고, Fact는 복합적일 수도 있으며, 이 경우 값은 다른 단순 및/또는 복합 Fact로 구성됩니다. 단순 Fact는 Item./item을 사용하여 표현됩니다. 복합 Fact는 Tuple./tupletuple을 사용하여 표현됩니다."
 type: docs
 weight: 7650
 url: /ko/net/aspose.finance.xbrl/fact/
 ---
 ## Fact class
 
-팩트는 단순할 수 있으며, 이 경우 해당 값은 단순한 내용으로 표현되어야 하며, 팩트는 복합적일 수 있으며, 이 경우 해당 값은 다른 단순 및/또는 복합 팩트로 구성됩니다. 간단한 사실은 다음을 사용하여 표현됩니다.[`Item`](../item/) . 복합 사실은 다음을 사용하여 표현됩니다.[`Tuple`](../tuple/) 튜플.
+Fact는 단순할 수 있으며, 이 경우 값은 단순 콘텐츠로 표현되어야 하고, Fact는 복합적일 수도 있으며, 이 경우 값은 다른 단순 및/또는 복합 Fact로 구성됩니다. 단순 Fact는 [`Item`](../item)를 사용하여 표현됩니다. 복합 Fact는 [`Tuple`](../tuple)tuple를 사용하여 표현됩니다.
 
 ```csharp
 public abstract class Fact
@@ -18,12 +18,12 @@ public abstract class Fact
 
 | 이름 | 설명 |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/fact/id/) { get; set; } | 팩트의 ID를 가져오거나 설정합니다. |
-| [Name](../../aspose.finance.xbrl/fact/name/) { get; set; } | 팩트의 정규화된 이름을 가져오거나 설정합니다. |
+| [Id](../../aspose.finance.xbrl/fact/id) { get; set; } | Fact의 id를 가져오거나 설정합니다. |
+| [Name](../../aspose.finance.xbrl/fact/name) { get; set; } | Fact의 정규화된 이름을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

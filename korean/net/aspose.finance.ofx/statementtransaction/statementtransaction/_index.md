@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.StatementTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementTransaction 건설자. 의 새 인스턴스를 초기화합니다.StatementTransaction 클래스.
+title: "StatementTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "StatementTransactionaspose.finance.ofx/statementtransaction 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/statementtransaction/statementtransaction/
 ---
 ## StatementTransaction constructor
 
-의 새 인스턴스를 초기화합니다.[`StatementTransaction`](../) 클래스.
+[`StatementTransaction`](../../statementtransaction) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public StatementTransaction()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StatementTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../statementtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

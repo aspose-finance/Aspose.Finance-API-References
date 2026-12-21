@@ -1,23 +1,23 @@
 ---
-title: PinChangeTransactionResponse.PinChangeTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: PinChangeTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.PinChangeTransactionResponse 클래스.
+title: "PinChangeTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PinChangeTransactionResponseaspose.finance.ofx.signon/pinchangetransactionresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signon/pinchangetransactionresponse/pinchangetransactionresponse/
 ---
 ## PinChangeTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`PinChangeTransactionResponse`](../) 클래스.
+새 인스턴스를 초기화합니다 [`PinChangeTransactionResponse`](../../pinchangetransactionresponse) 클래스의.
 
 ```csharp
 public PinChangeTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PinChangeTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PinChangeTransactionResponse](../../pinchangetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

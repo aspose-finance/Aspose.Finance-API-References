@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.GetConceptById
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineXbrlDocument 방법. 지정된 ID를 가진 컨텍스트를 가져옵니다.
+title: "GetConceptById"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지정된 ID를 가진 컨텍스트를 가져옵니다."
 type: docs
 weight: 180
 url: /ko/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
@@ -14,19 +14,19 @@ url: /ko/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
 public Concept GetConceptById(string conceptId)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| conceptId | String | 컨텍스트 ID |
+| conceptId | 문자열 | 컨텍스트 ID |
 
 ### 반환 값
 
-문맥.
+컨텍스트.
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

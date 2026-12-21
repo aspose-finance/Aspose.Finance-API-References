@@ -1,7 +1,7 @@
 ---
-title: SellMutualFund.RelateFITransactionID
-second_title: .NET API 참조용 Aspose.Finance
-description: SellMutualFund 재산. 관련 거래의 ID를 가져오거나 설정합니다.
+title: "RelateFITransactionID"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "관련 거래의 ID를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/
 public string RelateFITransactionID { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SellMutualFund](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* 집회 [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

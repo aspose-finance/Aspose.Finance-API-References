@@ -1,23 +1,23 @@
 ---
-title: IntraResponse.PostedDate
-second_title: .NET API 참조용 Aspose.Finance
-description: IntraResponse 재산. 실제 전송 날짜를 가져오거나 설정합니다.
+title: "게시 날짜"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이체의 실제 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.bank/intraresponse/posteddate/
 ---
 ## IntraResponse.PostedDate property
 
-실제 전송 날짜를 가져오거나 설정합니다.
+이체의 실제 날짜를 가져오거나 설정합니다.
 
 ```csharp
 public string PostedDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IntraResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: GeneralSecurityInfo.SecurityName
-second_title: .NET API 참조용 Aspose.Finance
-description: GeneralSecurityInfo 재산. 보안의 전체 이름을 가져오거나 설정합니다.
+title: "SecurityName"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "증권의 전체 이름을 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/securityname/
 ---
 ## GeneralSecurityInfo.SecurityName property
 
-보안의 전체 이름을 가져오거나 설정합니다.
+증권의 전체 이름을 가져오거나 설정합니다.
 
 ```csharp
 public string SecurityName { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [GeneralSecurityInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

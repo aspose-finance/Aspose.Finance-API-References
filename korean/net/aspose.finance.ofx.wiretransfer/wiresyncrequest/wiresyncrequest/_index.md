@@ -1,23 +1,23 @@
 ---
-title: WireSyncRequest.WireSyncRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: WireSyncRequest 건설자. 의 새 인스턴스를 초기화합니다.WireSyncRequest 클래스.
+title: "WireSyncRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/wiresyncrequest/
 ---
 ## WireSyncRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`WireSyncRequest`](../) 클래스.
+새 인스턴스를 초기화합니다 [`WireSyncRequest`](../../wiresyncrequest) 클래스.
 
 ```csharp
 public WireSyncRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [WireSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [WireSyncRequest](../../wiresyncrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

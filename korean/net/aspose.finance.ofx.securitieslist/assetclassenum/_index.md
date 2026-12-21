@@ -1,7 +1,7 @@
 ---
-title: Enum AssetClassEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.SecuritiesList.AssetClassEnum 열거형. 자산 클래스 열거형.
+title: "AssetClassEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "자산 클래스 열거형."
 type: docs
 weight: 5020
 url: /ko/net/aspose.finance.ofx.securitieslist/assetclassenum/
@@ -14,21 +14,21 @@ url: /ko/net/aspose.finance.ofx.securitieslist/assetclassenum/
 public enum AssetClassEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| DOMESTICBOND | `0` | 국내 채권 자산 클래스는 미국에서 발행된 국채 또는 회사채로 구성됩니다 |
-| INTLBOND | `1` | 국제 채권 자산 클래스는 외국이나 미국에서 발행된 국채 또는 회사채로 구성됩니다. |
-| LARGESTOCK | `2` | 대형주 주식 자산 클래스는 시가총액이 20억 달러 이상인 미국 기업의 주식으로 구성됩니다. |
-| SMALLSTOCK | `3` | Small Cap Stocks 자산 클래스는 시가 총액이 약 1억 달러에서 20억 달러인 미국 기업의 주식으로 구성됩니다. |
-| INTLSTOCK | `4` | International Stocks 자산 클래스는 외국에 기반을 둔 회사의 공개 거래 주식으로 구성됩니다. |
-| MONEYMRKT | `5` | 머니 마켓 자산 클래스는 단기 이자율에 따라 오르락내리락하는 소득을 제공하는 안정적인 단기 투자로 구성됩니다. |
-| OTHER | `6` | 기타 자산 클래스는 다른 자산 클래스에 맞지 않는 투자로 구성됩니다. |
+| DOMESTICBOND | `0` | Domestic Bonds 자산 클래스는 미국에서 발행된 정부 또는 기업 채권으로 구성됩니다. |
+| INTLBOND | `1` | International Bonds 자산 클래스는 해외 국가 또는 미국에서 발행된 정부 또는 기업 채권으로 구성됩니다. |
+| LARGESTOCK | `2` | Large Cap Stocks 자산 클래스는 시가총액이 20억 달러 이상인 미국 기업의 주식으로 구성됩니다. |
+| SMALLSTOCK | `3` | Small Cap Stocks 자산 클래스는 시가총액이 약 1억 달러에서 20억 달러 사이인 미국 기업의 주식으로 구성됩니다. |
+| INTLSTOCK | `4` | International Stocks 자산 클래스는 해외 국가에 기반을 둔 기업의 상장 주식으로 구성됩니다. |
+| MONEYMRKT | `5` | Money Market 자산 클래스는 안정적이며 단기 투자로, 단기 금리 변동에 따라 수익이 상승하고 하락합니다. |
+| OTHER | `6` | Other 자산 클래스는 다른 자산 클래스에 속하지 않는 투자로 구성됩니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

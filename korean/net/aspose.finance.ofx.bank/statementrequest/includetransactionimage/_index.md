@@ -1,23 +1,23 @@
 ---
-title: StatementRequest.IncludeTransactionImage
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementRequest 재산. 트랜잭션 이미지 정보 포함 여부를 가져오거나 설정합니다.
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "거래 이미지 정보를 포함할지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.bank/statementrequest/includetransactionimage/
 ---
 ## StatementRequest.IncludeTransactionImage property
 
-트랜잭션 이미지 정보 포함 여부를 가져오거나 설정합니다.
+거래 이미지 정보를 포함할지 여부를 가져오거나 설정합니다.
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StatementRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../statementrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

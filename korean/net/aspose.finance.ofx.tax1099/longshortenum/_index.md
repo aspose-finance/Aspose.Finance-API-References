@@ -1,30 +1,30 @@
 ---
-title: Enum LongShortEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Tax1099.LongShortEnum 열거형. 길고 짧은 열거형.
+title: "LongShortEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Long short 열거형."
 type: docs
 weight: 5950
 url: /ko/net/aspose.finance.ofx.tax1099/longshortenum/
 ---
 ## LongShortEnum enumeration
 
-길고 짧은 열거형.
+Long short 열거형.
 
 ```csharp
 public enum LongShortEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| LONG | `0` | 긴 |
-| SHORT | `1` | 쇼트 |
+| LONG | `0` | Long |
+| SHORT | `1` | Short |
 | QUAL5YEAR | `2` | Qual5Year |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

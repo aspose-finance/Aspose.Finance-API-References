@@ -1,29 +1,29 @@
 ---
-title: Enum SellTypeEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.SellTypeEnum 열거형. 판매 유형 enum.
+title: "SellTypeEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "매도 유형 열거형."
 type: docs
 weight: 3550
 url: /ko/net/aspose.finance.ofx.investment/selltypeenum/
 ---
 ## SellTypeEnum enumeration
 
-판매 유형 enum.
+매도 유형 열거형.
 
 ```csharp
 public enum SellTypeEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| SELL | `0` | 매도 |
-| SELLSHORT | `1` | 매도 매도 |
+| SELL | `0` | Sell |
+| SELLSHORT | `1` | Sell Short |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

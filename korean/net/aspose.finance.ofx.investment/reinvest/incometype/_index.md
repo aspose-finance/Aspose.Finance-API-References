@@ -1,24 +1,24 @@
 ---
-title: Reinvest.IncomeType
-second_title: .NET API 참조용 Aspose.Finance
-description: Reinvest 재산. 투자수익의 종류를 가져오거나 설정합니다.
+title: "IncomeType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "투자 소득 유형을 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.investment/reinvest/incometype/
 ---
 ## Reinvest.IncomeType property
 
-투자수익의 종류를 가져오거나 설정합니다.
+투자 소득 유형을 가져오거나 설정합니다.
 
 ```csharp
 public IncomeEnum IncomeType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [IncomeEnum](../../incomeenum/)
-* class [Reinvest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* 집회 [Aspose.Finance](../../../)
+* enum [IncomeEnum](../../incomeenum)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.FootnoteArc
-second_title: .NET API 참조용 Aspose.Finance
-description: FootnoteArc 건설자. 의 새 인스턴스를 초기화합니다.FootnoteArc 클래스.
+title: "FootnoteArc"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "FootnoteArcaspose.finance.xbrl/footnotearc 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/footnotearc/footnotearc/
 ---
 ## FootnoteArc constructor
 
-의 새 인스턴스를 초기화합니다.[`FootnoteArc`](../) 클래스.
+[`FootnoteArc`](../../footnotearc) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public FootnoteArc(string fromLabel, string toLabel)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| fromLabel | String | from Loc 레이블입니다. |
-| toLabel | String | 각주 레이블입니다. |
+| fromLabel | 문자열 | 해당 from Loc 레이블. |
+| toLabel | 문자열 | 해당 to footnote 레이블. |
 
-### 또한보십시오
+### 또 보기
 
-* class [FootnoteArc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../footnotearc/)
-* 집회 [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

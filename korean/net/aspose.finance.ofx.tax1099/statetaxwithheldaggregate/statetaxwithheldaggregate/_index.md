@@ -1,23 +1,23 @@
 ---
-title: StateTaxWithheldAggregate.StateTaxWithheldAggregate
-second_title: .NET API 참조용 Aspose.Finance
-description: StateTaxWithheldAggregate 건설자. 의 새 인스턴스를 초기화합니다.StateTaxWithheldAggregate 클래스.
+title: "StateTaxWithheldAggregate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statetaxwithheldaggregate/
 ---
 ## StateTaxWithheldAggregate constructor
 
-의 새 인스턴스를 초기화합니다.[`StateTaxWithheldAggregate`](../) 클래스.
+새 인스턴스를 초기화합니다 [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) 클래스.
 
 ```csharp
 public StateTaxWithheldAggregate()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StateTaxWithheldAggregate](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* 집회 [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

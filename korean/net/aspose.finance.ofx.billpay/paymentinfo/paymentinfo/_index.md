@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.PaymentInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentInfo 건설자. 의 새 인스턴스를 초기화합니다.PaymentInfo 클래스.
+title: "PaymentInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PaymentInfoaspose.finance.ofx.billpay/paymentinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/paymentinfo/paymentinfo/
 ---
 ## PaymentInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`PaymentInfo`](../) 클래스.
+[`PaymentInfo`](../../paymentinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PaymentInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

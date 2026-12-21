@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementResponse.CreditCardStatementResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardStatementResponse 건설자. 의 새 인스턴스를 초기화합니다.CreditCardStatementResponse 클래스.
+title: "CreditCardStatementResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 CreditCardStatementResponseaspose.finance.ofx.creditcard/creditcardstatementresponse class."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardstatementresponse/
 ---
 ## CreditCardStatementResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`CreditCardStatementResponse`](../) 클래스.
+새 인스턴스를 초기화합니다 [`CreditCardStatementResponse`](../../creditcardstatementresponse) class.
 
 ```csharp
 public CreditCardStatementResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardStatementResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

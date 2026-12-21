@@ -1,7 +1,7 @@
 ---
-title: Class SignonMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Profile.SignonMessageSet 수업. 사인온 메시지 세트.
+title: "SignonMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사인온 메시지 세트."
 type: docs
 weight: 4800
 url: /ko/net/aspose.finance.ofx.profile/signonmessageset/
@@ -18,18 +18,18 @@ public class SignonMessageSet : AbstractMessageSet
 
 | 이름 | 설명 |
 | --- | --- |
-| [SignonMessageSet](signonmessageset/)() | 의 새 인스턴스를 초기화합니다.`SignonMessageSet` 클래스. |
+| [SignonMessageSet](signonmessageset)() | 새 [`SignonMessageSet`](../signonmessageset) 클래스 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1/) { get; set; } | 가져오거나 설정합니다.[`SignonMessageSetV1`](./signonmessagesetv1/) . |
+| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | [`SignonMessageSetV1`](./signonmessagesetv1)을(를) 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

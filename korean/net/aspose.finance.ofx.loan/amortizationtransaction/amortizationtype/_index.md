@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: .NET API 참조용 Aspose.Finance
-description: AmortizationTransaction 재산. 상각 유형을 가져오거나 설정합니다.
+title: "AmortizationType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "상환 유형을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
 ---
 ## AmortizationTransaction.AmortizationType property
 
-상각 유형을 가져오거나 설정합니다.
+상환 유형을 가져오거나 설정합니다.
 
 ```csharp
 public AmortizationType AmortizationType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

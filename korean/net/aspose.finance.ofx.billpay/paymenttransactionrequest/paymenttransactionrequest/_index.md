@@ -1,23 +1,23 @@
 ---
-title: PaymentTransactionRequest.PaymentTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentTransactionRequest 건설자. 의 새 인스턴스를 초기화합니다.PaymentTransactionRequest 클래스.
+title: "PaymentTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PaymentTransactionRequestaspose.finance.ofx.billpay/paymenttransactionrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/paymenttransactionrequest/paymenttransactionrequest/
 ---
 ## PaymentTransactionRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`PaymentTransactionRequest`](../) 클래스.
+[`PaymentTransactionRequest`](../../paymenttransactionrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PaymentTransactionRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymenttransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentTransactionRequest](../../paymenttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymenttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: EmailResponseMessageSetV1.GetMimeTransactionResponses
-second_title: .NET API 참조용 Aspose.Finance
-description: EmailResponseMessageSetV1 재산. 컬렉션을 가져오거나 설정합니다.GetMimeTransactionResponse .
+title: "GetMimeTransactionResponses"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "GetMimeTransactionResponseaspose.finance.ofx.email/getmimetransactionresponse의 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses/
 ---
 ## EmailResponseMessageSetV1.GetMimeTransactionResponses property
 
-컬렉션을 가져오거나 설정합니다.[`GetMimeTransactionResponse`](../../../aspose.finance.ofx.email/getmimetransactionresponse/) .
+[`GetMimeTransactionResponse`](../../../aspose.finance.ofx.email/getmimetransactionresponse)의 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<GetMimeTransactionResponse> GetMimeTransactionResponses { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [GetMimeTransactionResponse](../../../aspose.finance.ofx.email/getmimetransactionresponse/)
-* class [EmailResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../emailresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [GetMimeTransactionResponse](../../../aspose.finance.ofx.email/getmimetransactionresponse)
+* class [EmailResponseMessageSetV1](../../emailresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

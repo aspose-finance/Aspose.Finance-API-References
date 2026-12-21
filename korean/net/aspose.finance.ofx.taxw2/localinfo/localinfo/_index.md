@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.LocalInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: LocalInfo 건설자. 의 새 인스턴스를 초기화합니다.LocalInfo 클래스.
+title: "LocalInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LocalInfoaspose.finance.ofx.taxw2/localinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.taxw2/localinfo/localinfo/
 ---
 ## LocalInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`LocalInfo`](../) 클래스.
+[`LocalInfo`](../../localinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public LocalInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LocalInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

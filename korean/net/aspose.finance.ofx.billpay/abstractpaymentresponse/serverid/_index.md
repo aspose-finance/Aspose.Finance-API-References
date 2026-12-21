@@ -1,23 +1,23 @@
 ---
-title: AbstractPaymentResponse.ServerId
-second_title: .NET API 참조용 Aspose.Finance
-description: AbstractPaymentResponse 재산. 서버에서 결제에 할당한 ID를 가져오거나 설정합니다.
+title: "ServerId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제에 대해 서버가 할당한 ID를 가져오거나 설정합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/
 ---
 ## AbstractPaymentResponse.ServerId property
 
-서버에서 결제에 할당한 ID를 가져오거나 설정합니다.
+결제에 대해 서버가 할당한 ID를 가져오거나 설정합니다.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractPaymentResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../abstractpaymentresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractPaymentResponse](../../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

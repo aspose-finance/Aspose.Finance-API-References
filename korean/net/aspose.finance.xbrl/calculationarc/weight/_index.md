@@ -1,7 +1,7 @@
 ---
-title: CalculationArc.Weight
-second_title: .NET API 참조용 Aspose.Finance
-description: CalculationArc 재산. 가중치를 가져오거나 설정합니다.
+title: "가중치"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가중치를 가져오거나 설정합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/calculationarc/weight/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/calculationarc/weight/
 public decimal Weight { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CalculationArc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../calculationarc/)
-* 집회 [Aspose.Finance](../../../)
+* class [CalculationArc](../../calculationarc)
+* namespace [Aspose.Finance.Xbrl](../../calculationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

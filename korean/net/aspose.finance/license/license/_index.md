@@ -1,7 +1,7 @@
 ---
-title: License.License
-second_title: .NET API 참조용 Aspose.Finance
-description: License 건설자. 이 클래스의 새 인스턴스를 초기화합니다.
+title: "라이선스"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance/license/license/
@@ -14,9 +14,9 @@ url: /ko/net/aspose.finance/license/license/
 public License()
 ```
 
-### 예
+### 예제
 
-이 예에서는 가 포함된 폴더에서 MyLicense.lic 라는 라이선스 파일을 찾으려고 시도합니다. 호출 어셈블리가 포함된 폴더의 구성 요소, 항목 어셈블리의 폴더 및 호출 어셈블리의 포함 리소스.
+이 예제에서는 구성 요소가 포함된 폴더, 호출 어셈블리가 포함된 폴더, 엔트리 어셈블리 폴더, 그리고 호출 어셈블리의 임베디드 리소스에서 MyLicense.lic이라는 라이선스 파일을 찾으려고 시도합니다.
 
 ```csharp
 [C#]
@@ -38,10 +38,10 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [License](../)
-* 네임스페이스 [Aspose.Finance](../../license/)
-* 집회 [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

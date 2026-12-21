@@ -1,7 +1,7 @@
 ---
-title: Class BuyStock
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.BuyStock 수업. 투자 매수 주식 거래 클래스.
+title: "BuyStock"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "투자 매수 주식 거래 클래스."
 type: docs
 weight: 2730
 url: /ko/net/aspose.finance.ofx.investment/buystock/
@@ -18,19 +18,19 @@ public class BuyStock : AbstractInvestmentBuyTransaction
 
 | 이름 | 설명 |
 | --- | --- |
-| [BuyStock](buystock/)() | 의 새 인스턴스를 초기화합니다.`BuyStock` 클래스. |
+| [BuyStock](buystock)() | 새로운 [`BuyStock`](../buystock) 클래스 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/buystock/buytype/) { get; set; } | 구매 유형을 가져오거나 설정합니다. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | 가져오거나 설정합니다.[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
+| [BuyType](../../aspose.finance.ofx.investment/buystock/buytype) { get; set; } | 구매 유형을 가져오거나 설정합니다. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy)을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

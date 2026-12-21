@@ -1,24 +1,24 @@
 ---
-title: SecurityListResponseMessageSetV1.SecurityList
-second_title: .NET API 참조용 Aspose.Finance
-description: SecurityListResponseMessageSetV1 재산. 가져오거나 설정합니다.SecurityList .
+title: "SecurityList"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SecurityListaspose.finance.ofx.securitieslist/securitylist를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist/
 ---
 ## SecurityListResponseMessageSetV1.SecurityList property
 
-가져오거나 설정합니다.[`SecurityList`](../../../aspose.finance.ofx.securitieslist/securitylist/) .
+[`SecurityList`](../../../aspose.finance.ofx.securitieslist/securitylist)를 가져오거나 설정합니다.
 
 ```csharp
 public SecurityList SecurityList { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SecurityList](../../../aspose.finance.ofx.securitieslist/securitylist/)
-* class [SecurityListResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [SecurityList](../../../aspose.finance.ofx.securitieslist/securitylist)
+* class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

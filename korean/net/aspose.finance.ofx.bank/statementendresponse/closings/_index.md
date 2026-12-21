@@ -1,24 +1,24 @@
 ---
-title: StatementEndResponse.Closings
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementEndResponse 재산. 컬렉션을 가져오거나 설정합니다.Closing .
+title: "마감"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Closingaspose.finance.ofx.bank/closing의 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.bank/statementendresponse/closings/
 ---
 ## StatementEndResponse.Closings property
 
-컬렉션을 가져오거나 설정합니다.[`Closing`](../../closing/) .
+[`Closing`](../../closing)의 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<Closing> Closings { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Closing](../../closing/)
-* class [StatementEndResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../statementendresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* class [StatementEndResponse](../../statementendresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

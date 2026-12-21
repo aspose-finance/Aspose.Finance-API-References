@@ -1,24 +1,24 @@
 ---
-title: InterRequest.TransferInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: InterRequest 재산. 가져오거나 설정합니다.TransferInfo .
+title: "TransferInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "TransferInfoaspose.finance.ofx.intertransfer/interrequest/transferinfo을(를) 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.intertransfer/interrequest/transferinfo/
 ---
 ## InterRequest.TransferInfo property
 
-가져오거나 설정합니다.`TransferInfo` .
+`TransferInfo`를 가져오거나 설정합니다.
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [TransferInfo](../../../aspose.finance.ofx/transferinfo/)
-* class [InterRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../interrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
+* class [InterRequest](../../interrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

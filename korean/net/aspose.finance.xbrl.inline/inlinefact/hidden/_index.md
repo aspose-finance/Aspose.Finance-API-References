@@ -1,23 +1,23 @@
 ---
-title: InlineFact.Hidden
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineFact 재산. 이 사실이 숨겨져 있는지 여부를 가져오거나 설정합니다.
+title: "숨김"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 fact가 숨겨져 있는지 가져오거나 설정합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.inline/inlinefact/hidden/
 ---
 ## InlineFact.Hidden property
 
-이 사실이 숨겨져 있는지 여부를 가져오거나 설정합니다.
+이 fact가 숨겨져 있는지 가져오거나 설정합니다.
 
 ```csharp
 public bool Hidden { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InlineFact](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinefact/)
-* 집회 [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

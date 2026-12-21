@@ -1,24 +1,24 @@
 ---
-title: FactValidationError.Object
-second_title: .NET API 참조용 Aspose.Finance
-description: FactValidationError 재산. 가져오기Fact유효성 검사 오류가 있는 개체입니다.
+title: "Object"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "검증 오류가 있는 Factaspose.finance.xbrl/fact 객체를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.validator/factvalidationerror/object/
 ---
 ## FactValidationError.Object property
 
-가져오기[`Fact`](../../../aspose.finance.xbrl/fact/)유효성 검사 오류가 있는 개체입니다.
+[`Fact`](../../../aspose.finance.xbrl/fact) 객체를 가져옵니다. 검증 오류가 있습니다.
 
 ```csharp
 public Fact Object { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Fact](../../../aspose.finance.xbrl/fact/)
-* class [FactValidationError](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Validator](../../factvalidationerror/)
-* 집회 [Aspose.Finance](../../../)
+* class [Fact](../../../aspose.finance.xbrl/fact)
+* class [FactValidationError](../../factvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../factvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: SimpleLink.SimpleLink
-second_title: .NET API 참조용 Aspose.Finance
-description: SimpleLink 건설자. 의 새 인스턴스를 초기화합니다.SimpleLink 클래스.
+title: "SimpleLink"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SimpleLinkaspose.finance.xbrl/simplelink 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/simplelink/simplelink/
 ---
 ## SimpleLink constructor
 
-의 새 인스턴스를 초기화합니다.[`SimpleLink`](../) 클래스.
+[`SimpleLink`](../../simplelink) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SimpleLink()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SimpleLink](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../simplelink/)
-* 집회 [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

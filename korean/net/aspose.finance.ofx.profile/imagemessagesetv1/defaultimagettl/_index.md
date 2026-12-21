@@ -1,23 +1,23 @@
 ---
-title: ImageMessageSetV1.DefaultImageTtl
-second_title: .NET API 참조용 Aspose.Finance
-description: ImageMessageSetV1 재산. 이미지를 사용할 수 있게 되면 호스트에서 이미지를 사용할 수 있는 기본 일수를 가져오거나 설정합니다.
+title: "DefaultImageTtl"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이미지가 사용 가능해진 후 호스트에 이미지가 유지되는 기본 캘린더 일수를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl/
 ---
 ## ImageMessageSetV1.DefaultImageTtl property
 
-이미지를 사용할 수 있게 되면 호스트에서 이미지를 사용할 수 있는 기본 일수를 가져오거나 설정합니다.
+이미지가 사용 가능해진 후 호스트에 이미지가 유지되는 기본 캘린더 일수를 가져오거나 설정합니다.
 
 ```csharp
 public string DefaultImageTtl { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ImageMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [ImageMessageSetV1](../../imagemessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

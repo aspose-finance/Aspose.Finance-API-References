@@ -1,23 +1,23 @@
 ---
-title: LocalTaxWithheldAggregate.LocalDistribution
-second_title: .NET API 참조용 Aspose.Finance
-description: LocalTaxWithheldAggregate 재산. 로컬 배포를 가져오거나 설정합니다.
+title: "LocalDistribution"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지역 배분을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/
 ---
 ## LocalTaxWithheldAggregate.LocalDistribution property
 
-로컬 배포를 가져오거나 설정합니다.
+지역 배분을 가져오거나 설정합니다.
 
 ```csharp
 public string LocalDistribution { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LocalTaxWithheldAggregate](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate/)
-* 집회 [Aspose.Finance](../../../)
+* class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

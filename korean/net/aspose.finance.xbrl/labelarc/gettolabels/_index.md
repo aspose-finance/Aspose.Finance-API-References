@@ -1,14 +1,14 @@
 ---
-title: LabelArc.GetToLabels
-second_title: .NET API 참조용 Aspose.Finance
-description: LabelArc 방법. 에 대한 컬렉션을 가져옵니다.Label 에서LabelArc .
+title: "GetToLabels"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LabelArcaspose.finance.xbrl/labelarc에서 Labelaspose.finance.xbrl/label에 대한 컬렉션을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/labelarc/gettolabels/
 ---
 ## LabelArc.GetToLabels method
 
-에 대한 컬렉션을 가져옵니다.[`Label`](../../label/) 에서[`LabelArc`](../) .
+[`LabelArc`](../../labelarc)에서 [`Label`](../../label)에 대한 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Label> GetToLabels()
@@ -16,13 +16,13 @@ public List<Label> GetToLabels()
 
 ### 반환 값
 
-의 컬렉션[`Label`](../../label/).
+[`Label`](../../label)에 대한 컬렉션입니다.
 
-### 또한보십시오
+### 또 보기
 
-* class [Label](../../label/)
-* class [LabelArc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../labelarc/)
-* 집회 [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelArc](../../labelarc)
+* namespace [Aspose.Finance.Xbrl](../../labelarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: XbrlException.Code
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlException 재산. 사용자 지정 예외 코드를 나타냅니다.
+title: "Code"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용자 정의 예외 코드를 나타냅니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/xbrlexception/code/
 ---
 ## XbrlException.Code property
 
-사용자 지정 예외 코드를 나타냅니다.
+사용자 정의 예외 코드를 나타냅니다.
 
 ```csharp
 public XbrlExceptionType Code { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [XbrlExceptionType](../../xbrlexceptiontype/)
-* class [XbrlException](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlexception/)
-* 집회 [Aspose.Finance](../../../)
+* enum [XbrlExceptionType](../../xbrlexceptiontype)
+* class [XbrlException](../../xbrlexception)
+* namespace [Aspose.Finance.Xbrl](../../xbrlexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

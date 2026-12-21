@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetConceptById
-second_title: .NET API 참조용 Aspose.Finance
-description: SchemaRef 방법. 지정된 id를 가진 개념을 가져옵니다.
+title: "GetConceptById"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지정된 ID를 가진 개념을 가져옵니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.xbrl/schemaref/getconceptbyid/
 ---
 ## SchemaRef.GetConceptById method
 
-지정된 id를 가진 개념을 가져옵니다.
+지정된 ID를 가진 개념을 가져옵니다.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| conceptId | String | 컨셉아이디. |
+| conceptId | 문자열 | Concept ID. |
 
 ### 반환 값
 
 개념.
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../schemaref/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

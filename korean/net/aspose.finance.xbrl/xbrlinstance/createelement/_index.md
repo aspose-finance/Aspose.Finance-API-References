@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.CreateElement
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstance 방법. 새 요소를 생성합니다.
+title: "CreateElement"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 요소를 생성합니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.finance.xbrl/xbrlinstance/createelement/
@@ -14,21 +14,21 @@ url: /ko/net/aspose.finance.xbrl/xbrlinstance/createelement/
 public Element CreateElement(string namespaceUri, string name, string prefix = null)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| namespaceUri | String | 네임스페이스 URI입니다. |
-| name | String | 로컬 이름입니다. |
-| prefix | String | 네임스페이스 접두사입니다. |
+| namespaceUri | 문자열 | 네임스페이스 URI입니다. |
+| 이름 | 문자열 | 로컬 이름입니다. |
+| 접두사 | 문자열 | 네임스페이스 접두사. |
 
 ### 반환 값
 
 요소.
 
-### 또한보십시오
+### 또 보기
 
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [XbrlInstance](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 집회 [Aspose.Finance](../../../)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentationLink
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Xbrl.PresentationLink 수업. 이 클래스는 분류법에서 개념 간의 표시 관계를 설명하기 위한 것입니다.
+title: "PresentationLink"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 클래스는 분류 체계의 개념들 간의 프레젠테이션 관계를 설명하도록 설계되었습니다."
 type: docs
 weight: 7920
 url: /ko/net/aspose.finance.xbrl/presentationlink/
 ---
 ## PresentationLink class
 
-이 클래스는 분류법에서 개념 간의 표시 관계를 설명하기 위한 것입니다.
+이 클래스는 분류 체계의 개념들 간의 프레젠테이션 관계를 설명하도록 설계되었습니다.
 
 ```csharp
 public class PresentationLink
@@ -18,13 +18,13 @@ public class PresentationLink
 
 | 이름 | 설명 |
 | --- | --- |
-| [Locators](../../aspose.finance.xbrl/presentationlink/locators/) { get; } | 컬렉션을 가져옵니다.[`Loc`](../loc/) . |
-| [PresentationArcs](../../aspose.finance.xbrl/presentationlink/presentationarcs/) { get; } | 컬렉션을 가져옵니다.[`PresentationArc`](../presentationarc/) . |
-| [Role](../../aspose.finance.xbrl/presentationlink/role/) { get; set; } | 역할을 가져오거나 설정합니다. |
+| [Locators](../../aspose.finance.xbrl/presentationlink/locators) { get; } | [`Loc`](../loc)의 컬렉션을 가져옵니다. |
+| [PresentationArcs](../../aspose.finance.xbrl/presentationlink/presentationarcs) { get; } | [`PresentationArc`](../presentationarc)의 컬렉션을 가져옵니다. |
+| [Role](../../aspose.finance.xbrl/presentationlink/role) { get; set; } | role을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

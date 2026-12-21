@@ -1,24 +1,24 @@
 ---
-title: PaymentInquiryTransactionResponse.OfxExtension
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentInquiryTransactionResponse 재산. 가져오거나 설정합니다.OfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/ofxextension/
 ---
 ## PaymentInquiryTransactionResponse.OfxExtension property
 
-가져오거나 설정합니다.[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+가져오거나 설정합니다 [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [PaymentInquiryTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [PaymentInquiryTransactionResponse](../../paymentinquirytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

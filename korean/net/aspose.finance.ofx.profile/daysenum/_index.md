@@ -1,20 +1,20 @@
 ---
-title: Enum DaysEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Profile.DaysEnum 열거형. 요일 enum.
+title: "DaysEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "요일 열거형."
 type: docs
 weight: 4480
 url: /ko/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-요일 enum.
+요일 열거형.
 
 ```csharp
 public enum DaysEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
@@ -26,9 +26,9 @@ public enum DaysEnum
 | SATURDAY | `5` | 토요일 |
 | SUNDAY | `6` | 일요일 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

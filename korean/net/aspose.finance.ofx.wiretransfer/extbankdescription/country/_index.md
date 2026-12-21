@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Country
-second_title: .NET API 참조용 Aspose.Finance
-description: ExtBankDescription 재산. ISO/DIS3166. 에서 은행의 국가.3자 국가 코드를 가져오거나 설정합니다.
+title: "Country"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "은행 국가를 가져오거나 설정합니다. ISO/DIS-3166의 3자리 국가 코드."
 type: docs
 weight: 70
 url: /ko/net/aspose.finance.ofx.wiretransfer/extbankdescription/country/
 ---
 ## ExtBankDescription.Country property
 
-ISO/DIS-3166. 에서 은행의 국가.3자 국가 코드를 가져오거나 설정합니다.
+은행의 국가를 가져오거나 설정합니다. ISO/DIS-3166의 3자리 국가 코드.
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ExtBankDescription](../)
-* 네임스페이스 [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* 집회 [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

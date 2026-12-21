@@ -1,25 +1,25 @@
 ---
-title: CreditcardResponseMessageSetV1.CreditCardStatementEndTransactionResponses
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditcardResponseMessageSetV1 재산. 컬렉션을 가져오거나 설정합니다.CreditCardStatementEndTransactionResponse .
+title: "CreditCardStatementEndTransactionResponses"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "CreditCardStatementEndTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementendtransactionresponses/
 ---
 ## CreditcardResponseMessageSetV1.CreditCardStatementEndTransactionResponses property
 
-컬렉션을 가져오거나 설정합니다.[`CreditCardStatementEndTransactionResponse`](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/) .
+[`CreditCardStatementEndTransactionResponse`](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse) 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<CreditCardStatementEndTransactionResponse> 
     CreditCardStatementEndTransactionResponses { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardStatementEndTransactionResponse](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/)
-* class [CreditcardResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardStatementEndTransactionResponse](../../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse)
+* class [CreditcardResponseMessageSetV1](../../creditcardresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

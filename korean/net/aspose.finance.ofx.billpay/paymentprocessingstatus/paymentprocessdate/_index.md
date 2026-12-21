@@ -1,7 +1,7 @@
 ---
-title: PaymentProcessingStatus.PaymentProcessDate
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentProcessingStatus 재산. 결제 처리 날짜를 가져오거나 설정합니다.
+title: "`PaymentProcessDate`"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 처리 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessda
 public string PaymentProcessDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentProcessingStatus](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

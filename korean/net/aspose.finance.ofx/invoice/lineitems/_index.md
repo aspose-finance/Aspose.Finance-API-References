@@ -1,24 +1,24 @@
 ---
-title: Invoice.LineItems
-second_title: .NET API 참조용 Aspose.Finance
-description: Invoice 재산. 컬렉션을 가져오거나 설정합니다.LineItem .
+title: "LineItems"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 LineItemaspose.finance.ofx/lineitem 컬렉션을."
 type: docs
 weight: 90
 url: /ko/net/aspose.finance.ofx/invoice/lineitems/
 ---
 ## Invoice.LineItems property
 
-컬렉션을 가져오거나 설정합니다.[`LineItem`](../../lineitem/) .
+가져오거나 설정합니다 [`LineItem`](../../lineitem) 컬렉션을.
 
 ```csharp
 public List<LineItem> LineItems { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LineItem](../../lineitem/)
-* class [Invoice](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../invoice/)
-* 집회 [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

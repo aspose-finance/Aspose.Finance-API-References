@@ -1,7 +1,7 @@
 ---
-title: DimensionMember.DimensionConcept
-second_title: .NET API 참조용 Aspose.Finance
-description: DimensionMember 재산. 차원 개념을 가져옵니다.
+title: "DimensionConcept"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "차원 개념을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.xbrl/dimensionmember/dimensionconcept/
 public Concept DimensionConcept { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../dimensionmember/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

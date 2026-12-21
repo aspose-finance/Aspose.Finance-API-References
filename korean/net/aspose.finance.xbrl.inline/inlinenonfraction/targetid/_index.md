@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.TargetId
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineNonfraction 재산. 대상 ID를 가져오거나 설정합니다.InlineNonfraction .
+title: "TargetId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction의 대상 ID를 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.xbrl.inline/inlinenonfraction/targetid/
 ---
 ## InlineNonfraction.TargetId property
 
-대상 ID를 가져오거나 설정합니다.[`InlineNonfraction`](../) .
+[`InlineNonfraction`](../../inlinenonfraction)의 대상 ID를 가져오거나 설정합니다.
 
 ```csharp
 public string TargetId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InlineNonfraction](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* 집회 [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

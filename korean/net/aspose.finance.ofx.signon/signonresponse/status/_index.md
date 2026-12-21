@@ -1,24 +1,24 @@
 ---
-title: SignonResponse.Status
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonResponse 재산. 가져오거나 설정합니다.Status .
+title: "상태"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Statusaspose.finance.ofx.signon/signonresponse/status 를 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.signon/signonresponse/status/
 ---
 ## SignonResponse.Status property
 
-가져오거나 설정합니다.`Status` .
+`Status`를 가져오거나 설정합니다.
 
 ```csharp
 public Status Status { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Status](../../../aspose.finance.ofx/status/)
-* class [SignonResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [Status](../../../aspose.finance.ofx/status)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

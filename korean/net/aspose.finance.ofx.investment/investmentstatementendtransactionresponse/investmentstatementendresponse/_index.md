@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndTransactionResponse.InvestmentStatementEndResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementEndTransactionResponse 재산. 가져오거나 설정합니다.InvestmentStatementEndResponse .
+title: "InvestmentStatementEndResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InvestmentStatementEndResponseaspose.finance.ofx.investment/investmentstatementendtransactionresponse/investmentstatementendresponse를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementendtransactionresponse/investmentstatementendresponse/
 ---
 ## InvestmentStatementEndTransactionResponse.InvestmentStatementEndResponse property
 
-가져오거나 설정합니다.`InvestmentStatementEndResponse` .
+`InvestmentStatementEndResponse`를 가져오거나 설정합니다.
 
 ```csharp
 public InvestmentStatementEndResponse InvestmentStatementEndResponse { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentStatementEndResponse](../../investmentstatementendresponse/)
-* class [InvestmentStatementEndTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* class [InvestmentStatementEndTransactionResponse](../../investmentstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: Currency.CurrencyRate
-second_title: .NET API 참조용 Aspose.Finance
-description: Currency 재산. 십진법으로 비율을 가져오거나 설정합니다.
+title: "CurrencyRate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "소수 표기법으로 비율을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/currency/currencyrate/
 ---
 ## Currency.CurrencyRate property
 
-십진법으로 비율을 가져오거나 설정합니다.
+비율을 소수 표기법으로 가져오거나 설정합니다.
 
 ```csharp
 public string CurrencyRate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Currency](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../currency/)
-* 집회 [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

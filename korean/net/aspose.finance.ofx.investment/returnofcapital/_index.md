@@ -1,14 +1,14 @@
 ---
-title: Class ReturnOfCapital
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.ReturnOfCapital 수업. 자본금 반환.
+title: "ReturnOfCapital"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "자본 반환 클래스."
 type: docs
 weight: 3470
 url: /ko/net/aspose.finance.ofx.investment/returnofcapital/
 ---
 ## ReturnOfCapital class
 
-자본금 반환.
+자본 반환 클래스.
 
 ```csharp
 public class ReturnOfCapital : AbstractInvestmentTransaction
@@ -18,25 +18,25 @@ public class ReturnOfCapital : AbstractInvestmentTransaction
 
 | 이름 | 설명 |
 | --- | --- |
-| [ReturnOfCapital](returnofcapital/)() | 의 새 인스턴스를 초기화합니다.`ReturnOfCapital` 클래스. |
+| [ReturnOfCapital](returnofcapital)() | 새 인스턴스를 초기화합니다 [`ReturnOfCapital`](../returnofcapital) 클래스. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/returnofcapital/currency/) { get; set; } | 가져오거나 설정합니다.[`Currency`](./currency/) . |
-| [Investment401kSource](../../aspose.finance.ofx.investment/returnofcapital/investment401ksource/) { get; set; } | 이 거래의 자금 출처를 가져오거나 설정합니다. |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | 가져오거나 설정합니다.[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [OriginCurrency](../../aspose.finance.ofx.investment/returnofcapital/origincurrency/) { get; set; } | 원점을 가져오거나 설정합니다.[`Currency`](./currency/) . |
-| [SecurityId](../../aspose.finance.ofx.investment/returnofcapital/securityid/) { get; set; } | 가져오거나 설정합니다.[`SecurityId`](./securityid/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/returnofcapital/subaccountfund/) { get; set; } | 거래 금액이 어디서 오거나 어디로 갔는지 가져오거나 설정합니다. |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/returnofcapital/subaccountsecurity/) { get; set; } | 유가 증권의 하위 계정 유형을 가져오거나 설정합니다. |
-| [Total](../../aspose.finance.ofx.investment/returnofcapital/total/) { get; set; } | 거래 총계를 가져오거나 설정합니다. |
+| [Currency](../../aspose.finance.ofx.investment/returnofcapital/currency) { get; set; } | [`Currency`](./currency)을(를) 가져오거나 설정합니다. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/returnofcapital/investment401ksource) { get; set; } | 이 거래에 대한 자금 출처를 가져오거나 설정합니다. |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)을 가져오거나 설정합니다. |
+| [OriginCurrency](../../aspose.finance.ofx.investment/returnofcapital/origincurrency) { get; set; } | 원본 [`Currency`](./currency)을 가져오거나 설정합니다. |
+| [SecurityId](../../aspose.finance.ofx.investment/returnofcapital/securityid) { get; set; } | [`SecurityId`](./securityid)을 가져오거나 설정합니다. |
+| [SubAccountFund](../../aspose.finance.ofx.investment/returnofcapital/subaccountfund) { get; set; } | 거래에 대한 자금이 어디에서 왔는지 또는 어디로 갔는지를 가져오거나 설정합니다. |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/returnofcapital/subaccountsecurity) { get; set; } | 증권에 대한 하위 계정 유형을 가져오거나 설정합니다. |
+| [Total](../../aspose.finance.ofx.investment/returnofcapital/total) { get; set; } | 거래 총액을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

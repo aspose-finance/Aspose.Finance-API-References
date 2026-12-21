@@ -1,24 +1,24 @@
 ---
-title: PaymentSyncResponse.PaymentTransactionResponses
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentSyncResponse 재산. 컬렉션을 가져오거나 설정합니다.PaymentTransactionResponse .
+title: "PaymentTransactionResponses"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "컬렉션을 가져오거나 설정합니다 PaymentTransactionResponseaspose.finance.ofx.billpay/paymenttransactionresponse."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.billpay/paymentsyncresponse/paymenttransactionresponses/
 ---
 ## PaymentSyncResponse.PaymentTransactionResponses property
 
-컬렉션을 가져오거나 설정합니다.[`PaymentTransactionResponse`](../../paymenttransactionresponse/) .
+[`PaymentTransactionResponse`](../../paymenttransactionresponse) 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<PaymentTransactionResponse> PaymentTransactionResponses { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentTransactionResponse](../../paymenttransactionresponse/)
-* class [PaymentSyncResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentsyncresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentTransactionResponse](../../paymenttransactionresponse)
+* class [PaymentSyncResponse](../../paymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

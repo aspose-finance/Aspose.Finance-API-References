@@ -1,7 +1,7 @@
 ---
-title: BillStatusModResponse.BillId
-second_title: .NET API 참조용 Aspose.Finance
-description: BillStatusModResponse 재산. 청구서 ID를 가져오거나 설정합니다.
+title: "`BillId`"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "청구서 ID를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid/
 public string BillId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillStatusModResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

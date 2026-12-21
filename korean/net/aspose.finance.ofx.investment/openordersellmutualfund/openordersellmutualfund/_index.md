@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellMutualFund.OpenOrderSellMutualFund
-second_title: .NET API 참조용 Aspose.Finance
-description: OpenOrderSellMutualFund 건설자. 의 새 인스턴스를 초기화합니다.OpenOrderSellMutualFund 클래스.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/openordersellmutualfund/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund constructor
 
-의 새 인스턴스를 초기화합니다.[`OpenOrderSellMutualFund`](../) 클래스.
+[`OpenOrderSellMutualFund`](../../openordersellmutualfund) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public OpenOrderSellMutualFund()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OpenOrderSellMutualFund](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* 집회 [Aspose.Finance](../../../)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

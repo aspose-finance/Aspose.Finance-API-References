@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeAnswer.MFAChallengeAnswer
-second_title: .NET API 참조용 Aspose.Finance
-description: MFAChallengeAnswer 건설자. 의 새 인스턴스를 초기화합니다.MFAChallengeAnswer 클래스.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signon/mfachallengeanswer/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer constructor
 
-의 새 인스턴스를 초기화합니다.[`MFAChallengeAnswer`](../) 클래스.
+새 인스턴스를 초기화합니다 [`MFAChallengeAnswer`](../../mfachallengeanswer) 클래스의.
 
 ```csharp
 public MFAChallengeAnswer()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MFAChallengeAnswer](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* 집회 [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

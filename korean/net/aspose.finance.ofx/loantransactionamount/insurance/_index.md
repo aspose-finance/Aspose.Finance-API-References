@@ -1,23 +1,23 @@
 ---
-title: LoanTransactionAmount.Insurance
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanTransactionAmount 재산. 생명 사고 건강 보험 대출을 받거나 설정합니다.
+title: "보험"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출에 대한 생명·사고·건강 보험을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx/loantransactionamount/insurance/
 ---
 ## LoanTransactionAmount.Insurance property
 
-생명, 사고, 건강 보험 대출을 받거나 설정합니다.
+대출에 대한 생명, 사고, 건강 보험을 가져오거나 설정합니다.
 
 ```csharp
 public string Insurance { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanTransactionAmount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../loantransactionamount/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* namespace [Aspose.Finance.Ofx](../../loantransactionamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

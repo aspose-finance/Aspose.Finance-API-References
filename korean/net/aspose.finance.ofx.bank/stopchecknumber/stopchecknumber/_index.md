@@ -1,23 +1,23 @@
 ---
-title: StopCheckNumber.StopCheckNumber
-second_title: .NET API 참조용 Aspose.Finance
-description: StopCheckNumber 건설자. 의 새 인스턴스를 초기화합니다.StopCheckNumber 클래스.
+title: "StopCheckNumber"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "StopCheckNumberaspose.finance.ofx.bank/stopchecknumber 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/stopchecknumber/stopchecknumber/
 ---
 ## StopCheckNumber constructor
 
-의 새 인스턴스를 초기화합니다.[`StopCheckNumber`](../) 클래스.
+[`StopCheckNumber`](../../stopchecknumber) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public StopCheckNumber()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StopCheckNumber](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* 집회 [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: IncTransaction.StartDate
-second_title: .NET API 참조용 Aspose.Finance
-description: IncTransaction 재산. 요청된 문의 시작 날짜를 가져오거나 설정합니다.
+title: "StartDate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "요청된 명세서의 시작 날짜를 가져오거나 설정합니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/inctransaction/startdate/
 ---
 ## IncTransaction.StartDate property
 
-요청된 문의 시작 날짜를 가져오거나 설정합니다.
+요청된 명세서의 시작 날짜를 가져오거나 설정합니다
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IncTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../inctransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

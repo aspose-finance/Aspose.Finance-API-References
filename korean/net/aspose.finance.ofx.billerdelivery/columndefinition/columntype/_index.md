@@ -1,7 +1,7 @@
 ---
-title: ColumnDefinition.ColumnType
-second_title: .NET API 참조용 Aspose.Finance
-description: ColumnDefinition 재산. 열 유형을 가져오거나 설정합니다.
+title: "ColumnType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "열 유형을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billerdelivery/columndefinition/columntype/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billerdelivery/columndefinition/columntype/
 public string ColumnType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ColumnDefinition](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* 집회 [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

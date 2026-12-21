@@ -1,23 +1,23 @@
 ---
-title: CheckRange.CheckRange
-second_title: .NET API 참조용 Aspose.Finance
-description: CheckRange 건설자. 의 새 인스턴스를 초기화합니다.CheckRange 클래스.
+title: "CheckRange"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "CheckRangeaspose.finance.ofx.bank/checkrange 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/checkrange/checkrange/
 ---
 ## CheckRange constructor
 
-의 새 인스턴스를 초기화합니다.[`CheckRange`](../) 클래스.
+[`CheckRange`](../../checkrange) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public CheckRange()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CheckRange](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../checkrange/)
-* 집회 [Aspose.Finance](../../../)
+* class [CheckRange](../../checkrange)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkrange)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

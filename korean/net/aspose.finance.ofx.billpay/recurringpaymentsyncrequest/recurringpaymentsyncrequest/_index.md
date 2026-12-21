@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentSyncRequest.RecurringPaymentSyncRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: RecurringPaymentSyncRequest 건설자. 의 새 인스턴스를 초기화합니다.RecurringPaymentSyncRequest 클래스.
+title: "RecurringPaymentSyncRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "RecurringPaymentSyncRequestaspose.finance.ofx.billpay/recurringpaymentsyncrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymentsyncrequest/
 ---
 ## RecurringPaymentSyncRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`RecurringPaymentSyncRequest`](../) 클래스.
+새 인스턴스를 초기화합니다 [`RecurringPaymentSyncRequest`](../../recurringpaymentsyncrequest) 클래스.
 
 ```csharp
 public RecurringPaymentSyncRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [RecurringPaymentSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [RecurringPaymentSyncRequest](../../recurringpaymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

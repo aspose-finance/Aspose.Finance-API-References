@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementRequest.IncTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardStatementRequest 재산. 가져오거나 설정합니다.IncTransaction .
+title: "IncTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "IncTransaction을 가져오거나 설정합니다 aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction/
 ---
 ## CreditCardStatementRequest.IncTransaction property
 
-가져오거나 설정합니다.`IncTransaction` .
+`IncTransaction`를 가져오거나 설정합니다.
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IncTransaction](../../../aspose.finance.ofx/inctransaction/)
-* class [CreditCardStatementRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

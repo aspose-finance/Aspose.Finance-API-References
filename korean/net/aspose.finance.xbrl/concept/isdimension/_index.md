@@ -1,7 +1,7 @@
 ---
-title: Concept.IsDimension
-second_title: .NET API 참조용 Aspose.Finance
-description: Concept 재산. 차원 개념인지 여부를 가져옵니다.
+title: "IsDimension"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "차원 개념인지 여부를 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.xbrl/concept/isdimension/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/concept/isdimension/
 public bool IsDimension { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../concept/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

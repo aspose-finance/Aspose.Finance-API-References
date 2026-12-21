@@ -1,23 +1,23 @@
 ---
-title: RoleType.Definition
-second_title: .NET API 참조용 Aspose.Finance
-description: RoleType 재산. 에서 정의를 가져옵니다.RoleType .
+title: "Definition"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "RoleTypeaspose.finance.xbrl/roletype에서 정의를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/roletype/definition/
 ---
 ## RoleType.Definition property
 
-에서 정의를 가져옵니다.[`RoleType`](../) .
+[`RoleType`](../../roletype)에서 정의를 가져옵니다.
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [RoleType](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../roletype/)
-* 집회 [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

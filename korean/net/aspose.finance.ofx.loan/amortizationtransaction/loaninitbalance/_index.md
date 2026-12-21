@@ -1,23 +1,23 @@
 ---
-title: AmortizationTransaction.LoanInitBalance
-second_title: .NET API 참조용 Aspose.Finance
-description: AmortizationTransaction 재산. 결제 전 기초 잔액을 가져오거나 설정합니다.
+title: "LoanInitBalance"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지불 전 시작 잔액을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance/
 ---
 ## AmortizationTransaction.LoanInitBalance property
 
-결제 전 기초 잔액을 가져오거나 설정합니다.
+지불 전 시작 잔액을 가져오거나 설정합니다.
 
 ```csharp
 public string LoanInitBalance { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AmortizationTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

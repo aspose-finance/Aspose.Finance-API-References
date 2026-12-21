@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.BalanceAmount
-second_title: .NET API 참조용 Aspose.Finance
-description: AvailableBalance 재산. 사용 가능한 잔액을 가져오거나 설정합니다.
+title: "BalanceAmount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용 가능한 잔액 금액을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/availablebalance/balanceamount/
 ---
 ## AvailableBalance.BalanceAmount property
 
-사용 가능한 잔액을 가져오거나 설정합니다.
+사용 가능한 잔액 금액을 가져오거나 설정합니다.
 
 ```csharp
 public string BalanceAmount { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AvailableBalance](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../availablebalance/)
-* 집회 [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

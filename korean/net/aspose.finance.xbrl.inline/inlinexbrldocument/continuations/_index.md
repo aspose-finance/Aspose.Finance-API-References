@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Continuations
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineXbrlDocument 재산. 컬렉션을 가져옵니다.InlineContinuation 인라인 XBRL 문서에서.
+title: "Continuations"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "인라인 XBRL 문서에서 InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation 컬렉션을 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.xbrl.inline/inlinexbrldocument/continuations/
 ---
 ## InlineXbrlDocument.Continuations property
 
-컬렉션을 가져옵니다.[`InlineContinuation`](../../inlinecontinuation/) 인라인 XBRL 문서에서.
+인라인 XBRL 문서에서 [`InlineContinuation`](../../inlinecontinuation) 컬렉션을 가져옵니다.
 
 ```csharp
 public List<InlineContinuation> Continuations { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InlineContinuation](../../inlinecontinuation/)
-* class [InlineXbrlDocument](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 집회 [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

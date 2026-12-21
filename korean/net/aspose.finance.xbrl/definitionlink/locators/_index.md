@@ -1,24 +1,24 @@
 ---
-title: DefinitionLink.Locators
-second_title: .NET API 참조용 Aspose.Finance
-description: DefinitionLink 재산. 컬렉션을 가져옵니다.Loc .
+title: "Locators"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Locaspose.finance.xbrl/loc의 컬렉션을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/definitionlink/locators/
 ---
 ## DefinitionLink.Locators property
 
-컬렉션을 가져옵니다.[`Loc`](../../loc/) .
+[`Loc`](../../loc)의 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Loc> Locators { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Loc](../../loc/)
-* class [DefinitionLink](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../definitionlink/)
-* 집회 [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionLink](../../definitionlink)
+* namespace [Aspose.Finance.Xbrl](../../definitionlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

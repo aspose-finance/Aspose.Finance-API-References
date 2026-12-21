@@ -1,33 +1,33 @@
 ---
-title: XbrlInstance.GetPresentationLinks
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstance 방법. xbrl 인스턴스의 프레젠테이션 링크를 가져옵니다.
+title: "GetPresentationLinks"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "XBRL 인스턴스의 프레젠테이션 링크를 가져옵니다."
 type: docs
 weight: 210
 url: /ko/net/aspose.finance.xbrl/xbrlinstance/getpresentationlinks/
 ---
 ## XbrlInstance.GetPresentationLinks method
 
-xbrl 인스턴스의 프레젠테이션 링크를 가져옵니다.
+XBRL 인스턴스의 프레젠테이션 링크를 가져옵니다.
 
 ```csharp
 public List<PresentationLink> GetPresentationLinks(string roleURI, string arcroleURI)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| roleURI | String | 프레젠테이션 링크 역할 URI입니다. |
-| arcroleURI | String | 프리젠테이션 링크 arcrole URI |
+| roleURI | 문자열 | 프레젠테이션 링크 역할 URI. |
+| arcroleURI | 문자열 | 프레젠테이션 링크 아크롤 URI |
 
 ### 반환 값
 
-역할 URI 및 arcrole URI가 있는 프리젠테이션 링크
+역할 URI와 아크롤 URI를 가진 프레젠테이션 링크
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentationLink](../../presentationlink/)
-* class [XbrlInstance](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

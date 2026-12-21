@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.FinancialInstitutionTransactionId
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardClosing 재산. 이 문의 고유 식별자를 가져오거나 설정합니다.
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 명세서에 대한 고유 식별자를 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.creditcard/creditcardclosing/financialinstitutiontransactionid/
 ---
 ## CreditCardClosing.FinancialInstitutionTransactionId property
 
-이 문의 고유 식별자를 가져오거나 설정합니다.
+이 명세서에 대한 고유 식별자를 가져오거나 설정합니다.
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardClosing](../)
-* 네임스페이스 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

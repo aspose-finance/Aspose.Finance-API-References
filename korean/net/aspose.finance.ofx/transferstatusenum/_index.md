@@ -1,32 +1,32 @@
 ---
-title: Enum TransferStatusEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.TransferStatusEnum 열거형. 전송 처리 상태 값 enum.
+title: "TransferStatusEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이체 처리 상태 값 열거형."
 type: docs
 weight: 6320
 url: /ko/net/aspose.finance.ofx/transferstatusenum/
 ---
 ## TransferStatusEnum enumeration
 
-전송 처리 상태 값 enum.
+이체 처리 상태 값 열거형.
 
 ```csharp
 public enum TransferStatusEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| WILLPROCESSON | `0` | 처리됨 |
-| POSTEDON | `1` | 게시됨 |
-| NOFUNDSON | `2` | transfer 에 자금을 사용할 수 없습니다. |
-| CANCELEDON | `3` | 사용자가 지불을 취소함 |
-| FAILEDON | `4` | 알 수 없는 이유로 전송할 수 없습니다 |
+| WILLPROCESSON | `0` | 처리 예정. |
+| POSTEDON | `1` | 게시됨. |
+| NOFUNDSON | `2` | 이체에 사용할 자금이 부족합니다. |
+| CANCELEDON | `3` | 사용자가 결제를 취소했습니다. |
+| FAILEDON | `4` | 특정되지 않은 이유로 이체를 수행할 수 없습니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

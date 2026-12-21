@@ -1,24 +1,24 @@
 ---
-title: ProceedDescription_V100.LongShort
-second_title: .NET API 참조용 Aspose.Finance
-description: ProceedDescription_V100 재산. 롱숏을 가져오거나 설정합니다. 기간 계산에 취득일을 사용하지 않아야 하는 판매의 보유 기간을 나타냅니다.
+title: "LongShort"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "롱-숏을 가져오거나 설정합니다. 취득 날짜를 기간 계산에 사용하지 않아야 할 때 매매 보유 기간을 나타냅니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.tax1099/proceeddescription_v100/longshort/
 ---
 ## ProceedDescription_V100.LongShort property
 
-롱-숏을 가져오거나 설정합니다. 기간 계산에 취득일을 사용하지 않아야 하는 판매의 보유 기간을 나타냅니다.
+롱-숏을 가져오거나 설정합니다. 취득 날짜를 기간 계산에 사용하지 않아야 할 때 매매 보유 기간을 나타냅니다.
 
 ```csharp
 public LongShortEnum LongShort { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [LongShortEnum](../../longshortenum/)
-* class [ProceedDescription_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* 집회 [Aspose.Finance](../../../)
+* enum [LongShortEnum](../../longshortenum)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

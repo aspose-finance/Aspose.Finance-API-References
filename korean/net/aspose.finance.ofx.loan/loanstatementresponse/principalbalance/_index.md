@@ -1,24 +1,24 @@
 ---
-title: LoanStatementResponse.PrincipalBalance
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanStatementResponse 재산. 가져오거나 설정합니다.PrincipalBalanceType .
+title: "PrincipalBalance"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 70
 url: /ko/net/aspose.finance.ofx.loan/loanstatementresponse/principalbalance/
 ---
 ## LoanStatementResponse.PrincipalBalance property
 
-가져오거나 설정합니다.[`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype/) .
+가져오거나 설정합니다 [`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType PrincipalBalance { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype/)
-* class [LoanStatementResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

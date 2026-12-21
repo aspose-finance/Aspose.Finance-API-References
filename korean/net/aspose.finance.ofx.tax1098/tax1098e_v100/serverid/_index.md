@@ -1,23 +1,23 @@
 ---
-title: Tax1098E_V100.ServerId
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098E_V100 재산. 형식으로 호스트 서버에서 할당한 ID를 가져오거나 설정합니다.
+title: "ServerId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "호스트 서버가 양식에 할당한 ID를 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.tax1098/tax1098e_v100/serverid/
 ---
 ## Tax1098E_V100.ServerId property
 
-형식으로 호스트 서버에서 할당한 ID를 가져오거나 설정합니다.
+호스트 서버가 양식에 할당한 ID를 가져오거나 설정합니다.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1098E_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1098E_V100](../../tax1098e_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: PayeeModRequest.PayeeModRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PayeeModRequest 건설자. 의 새 인스턴스를 초기화합니다.PayeeModRequest 클래스.
+title: "PayeeModRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PayeeModRequestaspose.finance.ofx.billpay/payeemodrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/payeemodrequest/payeemodrequest/
 ---
 ## PayeeModRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`PayeeModRequest`](../) 클래스.
+[`PayeeModRequest`](../../payeemodrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PayeeModRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PayeeModRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../payeemodrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PayeeModRequest](../../payeemodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

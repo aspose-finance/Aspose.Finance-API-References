@@ -1,23 +1,23 @@
 ---
-title: Tax1098T_V100.HalfTime
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098T_V100 재산. 하프타임 학생인지 가져오거나 설정합니다.
+title: "HalfTime"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "반시간 이상 학생 여부를 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.ofx.tax1098/tax1098t_v100/halftime/
 ---
 ## Tax1098T_V100.HalfTime property
 
-하프타임 학생인지 가져오거나 설정합니다.
+반시간 이상 학생 여부를 가져오거나 설정합니다.
 
 ```csharp
 public bool HalfTime { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1098T_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.DetailAvailable
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentBillInfo 재산. 구조화된 세부 정보를 사용할 수 있는지 여부를 가져오거나 설정합니다.
+title: "DetailAvailable"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "구조화된 세부 정보가 있는지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable/
 ---
 ## PresentmentBillInfo.DetailAvailable property
 
-구조화된 세부 정보를 사용할 수 있는지 여부를 가져오거나 설정합니다.
+구조화된 세부 정보가 있는지 여부를 가져오거나 설정합니다.
 
 ```csharp
 public bool DetailAvailable { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentBillInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->
