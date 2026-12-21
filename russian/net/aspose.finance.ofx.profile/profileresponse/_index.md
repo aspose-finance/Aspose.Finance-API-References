@@ -1,9 +1,9 @@
 ---
-title: ProfileResponse
-second_title: Справочник по API Aspose.Finance для .NET
-description: Класс ответа профиля.
+title: "ProfileResponse"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Класс ответа профиля."
 type: docs
-weight: 4710
+weight: 4730
 url: /ru/net/aspose.finance.ofx.profile/profileresponse/
 ---
 ## ProfileResponse class
@@ -18,32 +18,32 @@ public class ProfileResponse
 
 | Имя | Описание |
 | --- | --- |
-| [ProfileResponse](profileresponse)() | Инициализирует новый экземпляр[`ProfileResponse`](../profileresponse) класс. |
+| [ProfileResponse](profileresponse)() | Инициализирует новый экземпляр класса [`ProfileResponse`](../profileresponse). |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.profile/profileresponse/address1) { get; set; } | Получает или задает адрес FI, строка 1. |
-| [Address2](../../aspose.finance.ofx.profile/profileresponse/address2) { get; set; } | Получает или задает адрес FI, строка 2. |
-| [Address3](../../aspose.finance.ofx.profile/profileresponse/address3) { get; set; } | Получает или задает адрес FI, строка 3. |
-| [City](../../aspose.finance.ofx.profile/profileresponse/city) { get; set; } | Получает или задает адрес FI city. |
-| [Country](../../aspose.finance.ofx.profile/profileresponse/country) { get; set; } | Получает или задает страну адреса FI. Трехбуквенный код страны из ISO/DIS-3166. |
-| [CustomerServicePhone](../../aspose.finance.ofx.profile/profileresponse/customerservicephone) { get; set; } | Получает или устанавливает номер телефона службы поддержки клиентов. |
-| [Email](../../aspose.finance.ofx.profile/profileresponse/email) { get; set; } | Получает или задает адрес электронной почты для FI. |
-| [FaxPhone](../../aspose.finance.ofx.profile/profileresponse/faxphone) { get; set; } | Получает или задает номер факса. |
-| [FIName](../../aspose.finance.ofx.profile/profileresponse/finame) { get; set; } | Получает или задает название учреждения. |
-| [MessageSetList](../../aspose.finance.ofx.profile/profileresponse/messagesetlist) { get; set; } | Получает или задает[`MessageSetList`](./messagesetlist) . |
-| [PostalCode](../../aspose.finance.ofx.profile/profileresponse/postalcode) { get; set; } | Получает или задает почтовый индекс адреса FI. |
-| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profileresponse/profileupdatedate) { get; set; } | Получает или задает время обновления на сервере. |
-| [SignonInfos](../../aspose.finance.ofx.profile/profileresponse/signoninfos) { get; set; } | Получает или задает коллекцию[`SignonInfo`](../signoninfo) . |
+| [Address1](../../aspose.finance.ofx.profile/profileresponse/address1) { get; set; } | Получает или задаёт адрес FI, строка 1. |
+| [Address2](../../aspose.finance.ofx.profile/profileresponse/address2) { get; set; } | Получает или задаёт адрес FI, строка 2. |
+| [Address3](../../aspose.finance.ofx.profile/profileresponse/address3) { get; set; } | Получает или задаёт адрес FI, строка 3. |
+| [City](../../aspose.finance.ofx.profile/profileresponse/city) { get; set; } | Получает или задаёт город адреса FI. |
+| [Country](../../aspose.finance.ofx.profile/profileresponse/country) { get; set; } | Получает или задаёт страну адреса FI. 3-буквенный код страны согласно ISO/DIS-3166. |
+| [CustomerServicePhone](../../aspose.finance.ofx.profile/profileresponse/customerservicephone) { get; set; } | Получает или задаёт телефонный номер службы поддержки клиентов. |
+| [Email](../../aspose.finance.ofx.profile/profileresponse/email) { get; set; } | Получает или задаёт адрес электронной почты для FI. |
+| [FaxPhone](../../aspose.finance.ofx.profile/profileresponse/faxphone) { get; set; } | Получает или задаёт номер факса. |
+| [FIName](../../aspose.finance.ofx.profile/profileresponse/finame) { get; set; } | Получает или задаёт название учреждения. |
+| [MessageSetList](../../aspose.finance.ofx.profile/profileresponse/messagesetlist) { get; set; } | Получает или задаёт [`MessageSetList`](./messagesetlist). |
+| [PostalCode](../../aspose.finance.ofx.profile/profileresponse/postalcode) { get; set; } | Получает или задаёт почтовый индекс адреса FI. |
+| [ProfileUpdateDate](../../aspose.finance.ofx.profile/profileresponse/profileupdatedate) { get; set; } | Получает или задаёт время последнего обновления на сервере. |
+| [SignonInfos](../../aspose.finance.ofx.profile/profileresponse/signoninfos) { get; set; } | Получает или задаёт коллекцию [`SignonInfo`](../signoninfo). |
 | [State](../../aspose.finance.ofx.profile/profileresponse/state) { get; set; } | Получает или задает состояние адреса FI. |
 | [TechnicalSupportPhone](../../aspose.finance.ofx.profile/profileresponse/technicalsupportphone) { get; set; } | Получает или задает номер телефона технической поддержки. |
-| [Url](../../aspose.finance.ofx.profile/profileresponse/url) { get; set; } | Получает или задает URL-адрес для общей информации о FI (не для отправки данных). |
+| [Url](../../aspose.finance.ofx.profile/profileresponse/url) { get; set; } | Получает или задает URL для общей информации о FI (не для отправки данных). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

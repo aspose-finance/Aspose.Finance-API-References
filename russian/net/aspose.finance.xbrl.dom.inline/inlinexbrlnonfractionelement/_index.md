@@ -1,20 +1,20 @@
 ---
-title: InlineXbrlNonFractionElement
-second_title: Справочник по API Aspose.Finance для .NET
-description: Класс представляет встроенный элемент xbrl nonFraction.
+title: "InlineXbrlNonFractionElement"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Класс представляет элемент inline xbrl nonFraction."
 type: docs
-weight: 7360
+weight: 7390
 url: /ru/net/aspose.finance.xbrl.dom.inline/inlinexbrlnonfractionelement/
 ---
 ## InlineXbrlNonFractionElement class
 
-Класс представляет встроенный элемент xbrl nonFraction.
+Класс представляет элемент inline xbrl nonFraction.
 
 ```csharp
 public class InlineXbrlNonFractionElement : InlineXbrlElement
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -22,12 +22,12 @@ public class InlineXbrlNonFractionElement : InlineXbrlElement
 | virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Получает абсолютный базовый URI этого узла или null, если реализация не смогла получить абсолютный URI. |
 | [ChildElements](../../aspose.finance.xbrl.dom/element/childelements) { get; } | Получает дочерние элементы элемента. |
 | [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Получает дочерние узлы. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Получает первый дочерний элемент этого узла. Если такого узла нет, возвращается null. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Получает, есть ли у этого узла дочерние элементы. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Получает последний дочерний элемент этого узла. Если такого узла нет, возвращается null. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Получает первый дочерний узел этого узла. Если такого узла нет, возвращается null. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Определяет, есть ли у этого узла дочерние элементы. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Получает последний дочерний узел этого узла. Если такого узла нет, возвращается null. |
 | override [LocalName](../../aspose.finance.xbrl.dom/element/localname) { get; } | Получает локальное имя элемента. |
 | override [NamespaceURI](../../aspose.finance.xbrl.dom/element/namespaceuri) { get; } | Получает URI пространства имен элемента. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Получает узел, следующий сразу за этим узлом. Если такого узла нет, возвращается null. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Получает узел, непосредственно следующий за этим узлом. Если такого узла нет, возвращается null. |
 | override [NodeName](../../aspose.finance.xbrl.dom/element/nodename) { get; } | Получает имя узла элемента. |
 | [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Получает тип узла. |
 | virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Получает или задает значение этого узла в зависимости от его типа. |
@@ -35,29 +35,29 @@ public class InlineXbrlNonFractionElement : InlineXbrlElement
 | [ParentElement](../../aspose.finance.xbrl.dom/element/parentelement) { get; } | Получает родительский элемент элемента. |
 | [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Получает родительский узел. |
 | override [Prefix](../../aspose.finance.xbrl.dom/element/prefix) { get; } | Получает префикс элемента. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Получает узел, непосредственно предшествующий этому узлу. Если такого узла нет, возвращается null. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Получает узел, непосредственно предшествующий этому узлу. Если такого узла нет, возвращает null. |
 | override [TextContent](../../aspose.finance.xbrl.dom/element/textcontent) { get; set; } | Получает текстовое содержимое элемента. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Добавляет узел newChild в конец списка дочерних элементов этого узла. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | Добавляет узел newChild в конец списка дочерних узлов этого узла. |
 | [GetAttribute](../../aspose.finance.xbrl.dom/element/getattribute)(string) | Получает значение атрибута по имени. |
-| [GetAttributeNS](../../aspose.finance.xbrl.dom/element/getattributens)(string, string) | Получает значение атрибута по локальному имени и URI пространства имен. |
-| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute)(string) | Возвращает значение true, если атрибут с заданным именем указан в этом элементе или имеет значение по умолчанию, в противном случае — значение false. |
-| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens)(string, string) | Возвращает значение true, если атрибут с заданным локальным именем и URI пространства имен указан в этом элементе или имеет значение по умолчанию, в противном случае — значение false. |
+| [GetAttributeNS](../../aspose.finance.xbrl.dom/element/getattributens)(string, string) | Получает значение атрибута по локальному имени и URI пространства имён. |
+| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute)(string) | Возвращает true, если атрибут с заданным именем указан в этом элементе или имеет значение по умолчанию, в противном случае возвращает false. |
+| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens)(string, string) | Возвращает true, если атрибут с заданным локальным именем и URI пространства имён указан в этом элементе или имеет значение по умолчанию, в противном случае возвращает false. |
 | [RemoveAttribute](../../aspose.finance.xbrl.dom/element/removeattribute)(string) | Удаляет атрибут по имени. |
-| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens)(string, string) | Удаляет атрибут по локальному имени и URI пространства имен. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Удаляет дочерний узел, указанный старым дочерним элементом, из списка дочерних элементов. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Заменяет дочерний узел old child новым дочерним элементом в списке дочерних элементов и возвращает старый дочерний узел. |
-| [SetAttribute](../../aspose.finance.xbrl.dom/element/setattribute)(string, string) | Добавляет новый атрибут. Если атрибут с таким именем уже присутствует в элементе, его значение изменяется на значение параметра value. |
-| [SetAttributeNS](../../aspose.finance.xbrl.dom/element/setattributens)(string, string, string) | Добавляет новый атрибут. Если атрибут с тем же локальным именем и URI пространства имен уже присутствует в элементе, его префикс изменяется на префиксную часть квалифицированного имени, а его значение изменяется на параметр значения. |
+| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens)(string, string) | Удаляет атрибут по локальному имени и URI пространства имён. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Удаляет дочерний узел, указанный как old child, из списка дочерних узлов. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Заменяет дочерний узел old child на new child в списке дочерних узлов и возвращает узел old child. |
+| [SetAttribute](../../aspose.finance.xbrl.dom/element/setattribute)(string, string) | Добавляет новый атрибут. Если атрибут с этим именем уже присутствует в элементе, его значение изменяется на значение параметра value. |
+| [SetAttributeNS](../../aspose.finance.xbrl.dom/element/setattributens)(string, string, string) | Добавляет новый атрибут. Если атрибут с тем же локальным именем и URI пространства имён уже присутствует в элементе, его префикс изменяется на префикс из qualifiedName, а значение изменяется на значение параметра value. |
 
-### Смотрите также
+### См. также
 
 * class [InlineXbrlElement](../inlinexbrlelement)
-* пространство имен [Aspose.Finance.Xbrl.Dom.Inline](../../aspose.finance.xbrl.dom.inline)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Dom.Inline](../../aspose.finance.xbrl.dom.inline)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillPayRequestMessageSetV1
-second_title: Справочник по API Aspose.Finance для .NET
-description: Сообщения с запросами на оплату счетов устанавливают класс версии 1.
+title: "BillPayRequestMessageSetV1"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Класс набора сообщений запроса оплаты счетов версии 1."
 type: docs
 weight: 1380
 url: /ru/net/aspose.finance.ofx/billpayrequestmessagesetv1/
 ---
 ## BillPayRequestMessageSetV1 class
 
-Сообщения с запросами на оплату счетов устанавливают класс версии 1.
+Класс набора сообщений запроса оплаты счетов версии 1.
 
 ```csharp
 public class BillPayRequestMessageSetV1 : AbstractRequestMessageSet
@@ -18,26 +18,26 @@ public class BillPayRequestMessageSetV1 : AbstractRequestMessageSet
 
 | Имя | Описание |
 | --- | --- |
-| [BillPayRequestMessageSetV1](billpayrequestmessagesetv1)() | Инициализирует новый экземпляр[`BillPayRequestMessageSetV1`](../billpayrequestmessagesetv1) класс. |
+| [BillPayRequestMessageSetV1](billpayrequestmessagesetv1)() | Инициализирует новый экземпляр класса [`BillPayRequestMessageSetV1`](../billpayrequestmessagesetv1) class. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [PayeeSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeesyncrequests) { get; set; } | Получает или задает коллекцию[`PayeeSyncRequest`](../../aspose.finance.ofx.billpay/payeesyncrequest) . |
-| [PayeeTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeetransactionrequests) { get; set; } | Получает или задает коллекцию[`PayeeTransactionRequest`](../../aspose.finance.ofx.billpay/payeetransactionrequest) . |
-| [PaymentInquiryTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentinquirytransactionrequests) { get; set; } | Получает или задает коллекцию[`PaymentInquiryTransactionRequest`](../../aspose.finance.ofx.billpay/paymentinquirytransactionrequest) . |
-| [PaymentMailSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailsyncrequests) { get; set; } | Получает или задает коллекцию[`PaymentMailSyncRequest`](../../aspose.finance.ofx.billpay/paymentmailsyncrequest) . |
-| [PaymentMailTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailtransactionrequests) { get; set; } | Получает или задает коллекцию[`PaymentMailTransactionRequest`](../../aspose.finance.ofx.billpay/paymentmailtransactionrequest) . |
-| [PaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests) { get; set; } | Получает или задает коллекцию[`PaymentSyncRequest`](../../aspose.finance.ofx.billpay/paymentsyncrequest) . |
-| [PaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymenttransactionrequests) { get; set; } | Получает или задает коллекцию[`PaymentTransactionRequest`](../../aspose.finance.ofx.billpay/paymenttransactionrequest) . |
-| [RecurringPaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncrequests) { get; set; } | Получает или задает коллекцию[`RecurringPaymentSyncRequest`](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest) . |
-| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymenttransactionrequests) { get; set; } | Получает или задает коллекцию[`RecurringPaymentTransactionRequest`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest) . |
+| [PayeeSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeesyncrequests) { get; set; } | Получает или задает коллекцию [`PayeeSyncRequest`](../../aspose.finance.ofx.billpay/payeesyncrequest). |
+| [PayeeTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeetransactionrequests) { get; set; } | Получает или задает коллекцию [`PayeeTransactionRequest`](../../aspose.finance.ofx.billpay/payeetransactionrequest). |
+| [PaymentInquiryTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentinquirytransactionrequests) { get; set; } | Получает или задает коллекцию [`PaymentInquiryTransactionRequest`](../../aspose.finance.ofx.billpay/paymentinquirytransactionrequest). |
+| [PaymentMailSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailsyncrequests) { get; set; } | Получает или задает коллекцию [`PaymentMailSyncRequest`](../../aspose.finance.ofx.billpay/paymentmailsyncrequest). |
+| [PaymentMailTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailtransactionrequests) { get; set; } | Получает или задает коллекцию [`PaymentMailTransactionRequest`](../../aspose.finance.ofx.billpay/paymentmailtransactionrequest). |
+| [PaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests) { get; set; } | Получает или задает коллекцию [`PaymentSyncRequest`](../../aspose.finance.ofx.billpay/paymentsyncrequest). |
+| [PaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymenttransactionrequests) { get; set; } | Получает или задает коллекцию [`PaymentTransactionRequest`](../../aspose.finance.ofx.billpay/paymenttransactionrequest). |
+| [RecurringPaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncrequests) { get; set; } | Получает или задает коллекцию [`RecurringPaymentSyncRequest`](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest). |
+| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymenttransactionrequests) { get; set; } | Получает или задает коллекцию [`RecurringPaymentTransactionRequest`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest). |
 
-### Смотрите также
+### См. также
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
-* пространство имен [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

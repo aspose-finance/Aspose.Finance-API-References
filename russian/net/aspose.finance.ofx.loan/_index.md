@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Loan
-second_title: Справочник по API Aspose.Finance для .NET
+title: "Aspose.Finance.Ofx.Loan"
+second_title: "Aspose.Finance для .NET справочник API"
 description: 
 type: docs
 weight: 120
@@ -10,38 +10,38 @@ url: /ru/net/aspose.finance.ofx.loan/
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AmortizationRequest](./amortizationrequest) | Класс запроса отчета об амортизации. |
-| [AmortizationResponse](./amortizationresponse) | Класс ответов на заявление об амортизации. |
-| [AmortizationTransaction](./amortizationtransaction) | Класс операции амортизации. |
-| [AmortizationTransactionList](./amortizationtransactionlist) | Класс списка отчетов об амортизации. |
-| [AmortizationTransactionRequest](./amortizationtransactionrequest) | Класс запроса операции отчета об амортизации. |
-| [AmortizationTransactionResponse](./amortizationtransactionresponse) | Класс ответа транзакции заявления об амортизации. |
-| [EscrowBalance](./escrowbalance) | Класс условного депонирования. |
-| [EstimatedPayoff](./estimatedpayoff) | Расчетный класс баланса выплат. |
-| [LoanClosing](./loanclosing) | Ссудный счет использует класс LoanClosing для описания информации о закрытии выписки. |
-| [LoanMailRequest](./loanmailrequest) | Класс запроса кредита по электронной почте. |
-| [LoanMailResponse](./loanmailresponse) | Класс ответа по электронной почте о кредите. |
-| [LoanMailSyncRequest](./loanmailsyncrequest) | Класс запроса на синхронизацию почты по займу. |
-| [LoanMailSyncResponse](./loanmailsyncresponse) | Класс ответа синхронизации почты займа. |
-| [LoanMailTransactionRequest](./loanmailtransactionrequest) | Класс запроса на получение кредита по электронной почте. |
-| [LoanMailTransactionResponse](./loanmailtransactionresponse) | Класс ответа по электронной почте о кредитной транзакции. |
-| [LoanStatementEndRequest](./loanstatementendrequest) | Класс запроса выписки о закрытии кредита. |
-| [LoanStatementEndResponse](./loanstatementendresponse) | Класс ответа на заявление о закрытии кредита. |
-| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | Класс запроса транзакции выписки о закрытии ссуды. |
-| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | Класс ответа транзакции заявления о закрытии ссуды. |
-| [LoanStatementRequest](./loanstatementrequest) | Класс запроса на загрузку кредита. |
-| [LoanStatementResponse](./loanstatementresponse) | Класс запроса на загрузку кредита. |
-| [LoanStatementTransaction](./loanstatementtransaction) | Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату ее публикации. Класс также может предоставлять дополнительную информацию, помогающую покупателю распознать транзакцию: номер чека, имя, памятку и изображения. |
-| [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | Класс запроса транзакции загрузки ссуды. |
-| [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | Класс ответа транзакции загрузки ссуды. |
-| [LoanTransactionList](./loantransactionlist) | Класс сбора данных о транзакциях по выписке по кредиту. |
-## перечисление
+| [AmortizationRequest](./amortizationrequest) | Класс запроса амортизационной выписки. |
+| [AmortizationResponse](./amortizationresponse) | Класс ответа амортизационной выписки. |
+| [AmortizationTransaction](./amortizationtransaction) | Класс амортизационной транзакции. |
+| [AmortizationTransactionList](./amortizationtransactionlist) | Класс списка амортизационных выписок. |
+| [AmortizationTransactionRequest](./amortizationtransactionrequest) | Класс запроса транзакции амортизационной выписки. |
+| [AmortizationTransactionResponse](./amortizationtransactionresponse) | Класс ответа транзакции амортизационной выписки. |
+| [EscrowBalance](./escrowbalance) | Класс баланса эскроу. |
+| [EstimatedPayoff](./estimatedpayoff) | Класс оценки баланса погашения. |
+| [LoanClosing](./loanclosing) | Счет кредита использует класс LoanClosing для описания информации о закрытии выписки. |
+| [LoanMailRequest](./loanmailrequest) | Класс запроса email‑сообщения по кредиту. |
+| [LoanMailResponse](./loanmailresponse) | Класс ответа email‑сообщения по кредиту. |
+| [LoanMailSyncRequest](./loanmailsyncrequest) | Класс запроса синхронизации почты по кредиту. |
+| [LoanMailSyncResponse](./loanmailsyncresponse) | Класс ответа синхронизации почты по кредиту. |
+| [LoanMailTransactionRequest](./loanmailtransactionrequest) | Класс запроса транзакции email‑сообщения по кредиту. |
+| [LoanMailTransactionResponse](./loanmailtransactionresponse) | Класс ответа транзакции email‑сообщения по кредиту. |
+| [LoanStatementEndRequest](./loanstatementendrequest) | Класс запроса закрывающей выписки по кредиту. |
+| [LoanStatementEndResponse](./loanstatementendresponse) | Класс ответа закрывающего заявления по займу. |
+| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | Класс запроса транзакции закрывающего заявления по займу. |
+| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | Класс ответа транзакции закрывающего заявления по займу. |
+| [LoanStatementRequest](./loanstatementrequest) | Класс запроса загрузки займа. |
+| [LoanStatementResponse](./loanstatementresponse) | Класс запроса загрузки займа. |
+| [LoanStatementTransaction](./loanstatementtransaction) | Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату её публикации. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию: номер чека, имя, примечание и изображения. |
+| [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | Класс запроса транзакции загрузки займа. |
+| [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | Класс ответа транзакции загрузки займа. |
+| [LoanTransactionList](./loantransactionlist) | Класс коллекции данных транзакций по заявлению займа. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [AmortizationType](./amortizationtype) | Тип амортизации enum. |
-| [LoanTransactionEnum](./loantransactionenum) | Тип операции ссуды enum. |
+| [AmortizationType](./amortizationtype) | Перечисление типа амортизации. |
+| [LoanTransactionEnum](./loantransactionenum) | Перечисление типа транзакции займа. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

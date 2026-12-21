@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100
-second_title: Справочник по API Aspose.Finance для .NET
-description: Налоговая форма 1098T V100 отчет об оплате обучения.
+title: "Tax1098T_V100"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Класс формы Tax 1098T V100 — заявление о плате за обучение."
 type: docs
-weight: 5800
+weight: 5830
 url: /ru/net/aspose.finance.ofx.tax1098/tax1098t_v100/
 ---
 ## Tax1098T_V100 class
 
-Налоговая форма 1098T V100, отчет об оплате обучения.
+Класс формы Tax 1098T V100, выписка о плате за обучение.
 
 ```csharp
 public class Tax1098T_V100 : AbstractTax1098
@@ -18,9 +18,9 @@ public class Tax1098T_V100 : AbstractTax1098
 
 | Имя | Описание |
 | --- | --- |
-| [Tax1098T_V100](tax1098t_v100)() | Инициализирует новый экземпляр[`Tax1098T_V100`](../tax1098t_v100) класс. |
+| [Tax1098T_V100](tax1098t_v100)() | Инициализирует новый экземпляр класса [`Tax1098T_V100`](../tax1098t_v100). |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -28,24 +28,24 @@ public class Tax1098T_V100 : AbstractTax1098
 | [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Получает или задает корректировки за предыдущий год. |
 | [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Получает или задает корректировки стипендий или грантов. |
 | [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Получает или задает сумму, выставленную за обучение и расходы. |
-| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Получает или задает изменение метода отчетности |
-| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Получает или задает[`FilerAddress`](./fileraddress) . |
-| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Получает или задает федеральный идентификационный номер заявителя. |
-| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Получает или задает, является ли аспирант. |
-| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Получает или задает, является ли студент хотя бы на полставки. |
-| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Получает или задает, включает ли суммы январь и март. |
-| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Получает или задает страховое возмещение/возврат. |
-| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Получает или устанавливает платеж, полученный за квалифицированное обучение и расходы. |
-| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Получает или устанавливает стипендии или гранты. |
-| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Получает или задает идентификатор, присвоенный хост-сервером форме. |
-| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Получает или задает[`StudentAddress`](./studentaddress) . |
-| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Получает или задает номер социального страхования учащегося. |
-| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Получает или задает налоговый год этой формы в формате «ГГГГ». |
+| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Получает или задает, изменяется ли метод отчетности |
+| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Получает или задает [`FilerAddress`](./fileraddress). |
+| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Получает или задает федеральный идентификационный номер налогоплательщика. |
+| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Получает или задает, является ли студентом магистратуры. |
+| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Получает или задает, является ли студентом минимум полуторного обучения. |
+| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Получает или задает, включает ли суммы за январь и март. |
+| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Получает или задает возмещение/возврат страховки. |
+| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Получает или задает платеж, полученный за квалифицированное обучение и расходы. |
+| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Получает или задает стипендии или гранты. |
+| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Получает или задает идентификатор, назначенный хост‑сервером форме. |
+| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Получает или задает [`StudentAddress`](./studentaddress). |
+| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Получает или задает номер социального страхования студента. |
+| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Получает или задает налоговый год этой формы в формате «YYYY». |
 
-### Смотрите также
+### См. также
 
 * class [AbstractTax1098](../abstracttax1098)
-* пространство имен [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

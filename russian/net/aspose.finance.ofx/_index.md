@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx
-second_title: Справочник по API Aspose.Finance для .NET
+title: "Aspose.Finance.Ofx"
+second_title: "Aspose.Finance для .NET справочник API"
 description: 
 type: docs
 weight: 20
@@ -10,140 +10,143 @@ url: /ru/net/aspose.finance.ofx/
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AbstractAccount](./abstractaccount) | Абстрактный базовый класс для всех классов, связанных с учетной записью. |
-| [AbstractAccountInfo](./abstractaccountinfo) | Абстрактный базовый класс для всех классов, связанных с информацией об учетной записи. |
+| [AbstractAccount](./abstractaccount) | Абстрактный базовый класс для всех связанных с аккаунтом классов. |
+| [AbstractAccountInfo](./abstractaccountinfo) | Абстрактный базовый класс для всех классов, связанных с информацией об аккаунте. |
 | [AbstractRequest](./abstractrequest) | Абстрактный базовый класс для всех классов, связанных с запросами. |
-| [AbstractRequestMessageSet](./abstractrequestmessageset) | Абстрактный базовый класс для всех классов набора сообщений запроса. |
+| [AbstractRequestMessageSet](./abstractrequestmessageset) | Абстрактный базовый класс для всех классов наборов сообщений запросов. |
 | [AbstractResponse](./abstractresponse) | Абстрактный базовый класс для всех классов, связанных с ответами. |
-| [AbstractResponseMessageSet](./abstractresponsemessageset) | Абстрактный базовый класс для всех классов наборов ответных сообщений. |
-| [AbstractStringType](./abstractstringtype) | Абстрактный базовый класс классов, связанных со строками. |
-| [AbstractSyncRequest](./abstractsyncrequest) | Абстрактный базовый класс классов, связанных с запросом на синхронизацию |
-| [AbstractSyncResponse](./abstractsyncresponse) | Абстрактный базовый класс ответа на синхронизацию, связанный с class |
-| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset) | Абстрактный базовый класс для всех классов набора сообщений запроса и ответа. |
-| [AbstractTransactionRequest](./abstracttransactionrequest) | Абстрактный базовый класс для классов, связанных с запросом транзакции. |
-| [AbstractTransactionResponse](./abstracttransactionresponse) | Абстрактный базовый класс для классов, связанных с откликом на транзакцию. |
-| [AccountHolderType](./accountholdertype) | Класс информации о владельце учетной записи. |
-| [AccountInfo](./accountinfo) | Класс информации об учетной записи. |
-| [AccountInfoRequest](./accountinforequest) | Клиент использует этот класс для запроса информации об учетных записях, статус которых изменился с момента последнего запроса. Этот запрос обычно используется для получения списка учетных записей, статус которых изменился с PEND на ACTIVE. |
-| [AccountInfoResponse](./accountinforesponse) | Класс ответа информации об учетной записи. |
+| [AbstractResponseMessageSet](./abstractresponsemessageset) | Абстрактный базовый класс для всех классов наборов сообщений ответов. |
+| [AbstractStringType](./abstractstringtype) | Абстрактный базовый класс строковых классов. |
+| [AbstractSyncRequest](./abstractsyncrequest) | Абстрактный базовый класс классов, связанных с запросами синхронизации |
+| [AbstractSyncResponse](./abstractsyncresponse) | Абстрактный базовый класс классов, связанных с ответами синхронизации |
+| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset) | Абстрактный базовый класс для всех классов наборов сообщений запросов и ответов. |
+| [AbstractTransactionRequest](./abstracttransactionrequest) | Абстрактный базовый класс для всех классов, связанных с запросами транзакций. |
+| [AbstractTransactionResponse](./abstracttransactionresponse) | Абстрактный базовый класс для всех классов, связанных с ответами транзакций. |
+| [AccountHolderType](./accountholdertype) | Класс информации о держателе счета. |
+| [AccountInfo](./accountinfo) | Класс информации о счете. |
+| [AccountInfoRequest](./accountinforequest) | Клиент использует этот класс для запроса информации о счетах, статус которых изменился с момента последнего запроса. Обычно такой запрос используется для получения списка счетов, статус которых изменился с PEND на ACTIVE. |
+| [AccountInfoResponse](./accountinforesponse) | Класс ответа с информацией о счете. |
 | [Adjustment](./adjustment) | Класс корректировки. |
-| [AvailableBalance](./availablebalance) | Доступный класс балансировки. |
-| [Balance](./balance) | Некоторые ответы позволяют ФО отправлять произвольный набор информации об остатках как часть ответа, например, загрузку банковской выписки. ФО могут захотеть отправить информацию о непогашенных остатках, датах платежей, процентных ставках и т. д. |
-| [BankAccount](./bankaccount) | OFX использует агрегаты банковского счета для идентификации счета в FI. Агрегаты содержат достаточно информации для однозначной идентификации учетной записи в целях загрузки выписки, оплаты счетов и перевода средств. |
-| [BankAccountInfo](./bankaccountinfo) | OFX использует сводную информацию о банковском счете для загрузки информации о счете из FI. |
-| [BankRequestMessageSetV1](./bankrequestmessagesetv1) | Сообщения банковского запроса устанавливают класс версии 1. |
-| [BankResponseMessageSetV1](./bankresponsemessagesetv1) | Ответные сообщения банка устанавливают класс версии 1. |
-| [BankTransactionList](./banktransactionlist) | Класс сбора данных транзакций выписки. |
-| [BillPaymentAccountInfo](./billpaymentaccountinfo) | OFX использует класс информации платежного счета для загрузки информации об учетной записи из FI. |
-| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1) | Сообщения с запросами на оплату счетов устанавливают класс версии 1. |
-| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1) | Сообщения ответа на оплату счета устанавливают класс версии 1. |
-| [CharType](./chartype) | Класс типа строки Char. |
-| [CreditCardAccount](./creditcardaccount) | OFX использует совокупность счета кредитной карты для идентификации счета кредитной карты в финансовой организации. Агрегат содержит достаточно информации для однозначной идентификации учетной записи в целях загрузки выписок и перевода средств. |
-| [CreditCardAccountInfo](./creditcardaccountinfo) | OFX использует сводную информацию об учетной записи кредитной карты для загрузки информации об учетной записи из FI. |
-| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1) | Сообщения запроса кредитной карты устанавливают класс версии 1. |
-| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1) | Ответные сообщения кредитной карты устанавливают класс версии 1. |
-| [CreditLineInfoType](./creditlineinfotype) | Сбор информации, предоставляющей дополнительную информацию для учетных записей CREDITLINE. Не используется для других типов учетных записей. |
+| [AvailableBalance](./availablebalance) | Класс доступного баланса. |
+| [Balance](./balance) | Некоторые ответы позволяют финансовым учреждениям отправлять произвольный набор информации о балансе в составе ответа, например загрузку банковской выписки. Финансовые учреждения могут захотеть передать информацию о непогашенных балансах, датах платежей, процентных ставках и т.д. |
+| [BankAccount](./bankaccount) | OFX использует агрегаты банковского счёта для иденфикации счёта в финансовом учреждении. Агрегаты содержат достаточно информации, чтобы однозначно идентифицировать счёт для загрузки выписок, оплаты счетов и перевода средств. |
+| [BankAccountInfo](./bankaccountinfo) | OFX использует агрегат информации о банковском счёте для загрузки информации о счёте из финансового учреждения. |
+| [BankRequestMessageSetV1](./bankrequestmessagesetv1) | Класс набора сообщений запроса банка версии 1. |
+| [BankResponseMessageSetV1](./bankresponsemessagesetv1) | Класс набора сообщений ответа банка версии 1. |
+| [BankTransactionList](./banktransactionlist) | Класс коллекции данных транзакций выписки. |
+| [BillPaymentAccountInfo](./billpaymentaccountinfo) | OFX использует класс информации о платёжном счёте для загрузки информации о счёте из финансового учреждения. |
+| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1) | Класс набора сообщений запроса оплаты счетов версии 1. |
+| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1) | Класс набора сообщений ответа оплаты счетов версии 1. |
+| [CharType](./chartype) | Класс типа строкового символа. |
+| [CreditCardAccount](./creditcardaccount) | OFX использует агрегат кредитной карточной учётной записи для идентификации кредитной карты в финансовом учреждении. Агрегат содержит достаточно информации, чтобы однозначно идентифицировать счёт для загрузки выписок и перевода средств. |
+| [CreditCardAccountInfo](./creditcardaccountinfo) | OFX использует агрегат информации о кредитной карточной учётной записи для загрузки информации о счёте из финансового учреждения. |
+| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1) | Класс набора сообщений запроса кредитной карты версии 1. |
+| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1) | Класс набора сообщений ответа кредитной карты версии 1. |
+| [CreditLineInfoType](./creditlineinfotype) | Коллекция данных, предоставляющая дополнительную информацию для аккаунтов CREDITLINE. Не используется для других типов счетов. |
 | [Currency](./currency) | Класс валюты. |
 | [Discount](./discount) | Класс скидки. |
-| [EmailRequestMessageSetV1](./emailrequestmessagesetv1) | Сообщения с запросами по электронной почте устанавливают класс версии 1. |
-| [EmailResponseMessageSetV1](./emailresponsemessagesetv1) | Ответные сообщения электронной почты устанавливают класс версии 1. |
+| [EmailRequestMessageSetV1](./emailrequestmessagesetv1) | Класс набора сообщений запроса электронной почты версии 1. |
+| [EmailResponseMessageSetV1](./emailresponsemessagesetv1) | Класс набора сообщений ответа электронной почты версии 1. |
 | [EscrowAmount](./escrowamount) | Класс суммы условного депонирования. |
-| [HolderInfoType](./holderinfotype) | Информация о владельце учетной записи, включая информацию об основном и вторичном владельце. |
+| [HolderInfoType](./holderinfotype) | Информация о держателе счёта, включает данные о основном и вторичном держателе. |
 | [ImageData](./imagedata) | Класс информации об изображении. |
-| [ImageRequestMessageSetV1](./imagerequestmessagesetv1) | Сообщения запроса изображения устанавливают класс версии 1. |
-| [IncTransaction](./inctransaction) | Включить транзакции class |
-| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1) | Сообщения запроса межбанковского перевода устанавливают класс версии 1. |
-| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1) | Ответные сообщения межбанковского перевода устанавливают класс версии 1. |
-| [InvestmentAccount](./investmentaccount) | Класс инвестиционного счета. |
-| [InvestmentAccountInfo](./investmentaccountinfo) | Класс информации инвестиционного счета. |
-| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1) | Сообщения запроса отчета об инвестициях устанавливают класс версии 1. |
-| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1) | Ответные сообщения отчета об инвестициях устанавливают класс версии 1. |
-| [Invoice](./invoice) | Класс счета-фактуры. |
+| [ImageRequestMessageSetV1](./imagerequestmessagesetv1) | Класс набора сообщений запроса изображения версии 1. |
+| [IncTransaction](./inctransaction) | Класс включения транзакций |
+| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1) | Класс набора сообщений запроса межбанковского перевода версии 1. |
+| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1) | Класс набора сообщений ответа межбанковского перевода версии 1. |
+| [InvestmentAccount](./investmentaccount) | Класс инвестиционного счёта. |
+| [InvestmentAccountInfo](./investmentaccountinfo) | Класс информации об инвестиционном счёте. |
+| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1) | Класс набора сообщений запроса инвестиционной выписки версии 1. |
+| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1) | Класс набора сообщений ответа инвестиционной выписки версии 1. |
+| [Invoice](./invoice) | Класс счёта-фактуры. |
+| [IOConfig](./ioconfig) |  |
 | [LastPmtInfoType](./lastpmtinfotype) | Класс типа информации о последнем платеже. |
-| [LedgerBalance](./ledgerbalance) | Класс сальдо главной книги. |
-| [LineItem](./lineitem) | Класс позиции. |
-| [LoanAccount](./loanaccount) | Open Financial Exchange использует ссудный счет для идентификации ссудного счета в финансовом учреждении. Класс содержит достаточно информации для уникальной идентификации счета с целью загрузки выписки и перевода средств. |
-| [LoanAccountInfo](./loanaccountinfo) | Информация о ссудном счете. |
-| [LoanDetailType](./loandetailtype) | Детальный класс кредита. |
-| [LoanInterestType](./loaninteresttype) | Проценты по кредиту выплачены. |
+| [LedgerBalance](./ledgerbalance) | Класс баланса главной книги. |
+| [LineItem](./lineitem) | Класс позиции строки. |
+| [LoadOptions](./loadoptions) | Базовый класс для настройки параметров загрузки файлов для разных типов |
+| [LoanAccount](./loanaccount) | Open Financial Exchange использует Loan Account для идентификации кредитного счёта в финансовом учреждении. Класс содержит достаточно информации для уникальной идентификации счёта с целью загрузки выписки и перевода средств. |
+| [LoanAccountInfo](./loanaccountinfo) | Информация о кредитном счёте. |
+| [LoanDetailType](./loandetailtype) | Класс деталей кредита. |
+| [LoanInterestType](./loaninteresttype) | Выплаченные проценты по кредиту. |
 | [LoanPaymentAmount](./loanpaymentamount) | Класс суммы платежа по кредиту. |
-| [LoanRateType](./loanratetype) | Класс кредитной ставки. |
-| [LoanRequestMessageSetV1](./loanrequestmessagesetv1) | Сообщения с запросом на получение кредита устанавливают класс версии 1. |
-| [LoanResponseMessageSetV1](./loanresponsemessagesetv1) | Ответные сообщения о займе устанавливают класс версии 1. |
-| [LoanTransactionAmount](./loantransactionamount) | Класс суммы кредитной операции. |
-| [Mail](./mail) | Почтовый класс. |
-| [MessageType](./messagetype) | Класс типа строки сообщения. |
+| [LoanRateType](./loanratetype) | Класс процентной ставки кредита. |
+| [LoanRequestMessageSetV1](./loanrequestmessagesetv1) | Класс набора сообщений запроса кредита версии 1. |
+| [LoanResponseMessageSetV1](./loanresponsemessagesetv1) | Класс набора сообщений ответа кредита версии 1. |
+| [LoanTransactionAmount](./loantransactionamount) | Класс суммы транзакции по кредиту. |
+| [Mail](./mail) | Класс почты. |
+| [MessageType](./messagetype) | Класс типа строкового сообщения. |
 | [OfxElementType](./ofxelementtype) | Класс пользовательского элемента Ofx. |
-| [OfxException](./ofxexception) | Класс исключений Ofx. |
+| [OfxException](./ofxexception) | Класс исключения Ofx. |
 | [OfxExtensionType](./ofxextensiontype) | Класс расширения OFX. |
 | [OfxRequestDocument](./ofxrequestdocument) | Класс документа запроса Ofx. |
 | [OfxResponseDocument](./ofxresponsedocument) | Класс документа ответа Ofx. |
-| [Payee](./payee) | Этот класс определяет полный платежный адрес для получателя платежа. |
-| [PendingTransaction](./pendingtransaction) | Этот класс описывает одну незавершенную транзакцию. Он определяет тип транзакции и дату ее инициирования. Класс также может предоставлять дополнительную информацию, помогающую покупателю распознать транзакцию: номер чека, имя получателя платежа и памятку. |
-| [PendingTransactionList](./pendingtransactionlist) | Отложенный сбор данных транзакций выписки class |
-| [PresentmentAccount](./presentmentaccount) | Этот класс однозначно идентифицирует учетную запись клиента у биллера с помощью комбинации издателя счета, идентификатора биллера и номера учетной записи. |
-| [PresentmentAccountInfo](./presentmentaccountinfo) | Класс информации об учетной записи для выставления счетов. |
-| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1) | Сообщения запроса на доставку биллера устанавливают класс версии 1. |
-| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1) | Ответные сообщения о доставке биллера устанавливают класс версии 1. |
-| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1) | Сообщения запроса каталога биллера устанавливают класс версии 1. |
-| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1) | Ответные сообщения каталога биллера устанавливают класс версии 1. |
-| [PresentmentNameAddress](./presentmentnameaddress) | Информация о клиенте у биллера. |
-| [PrincipalBalanceType](./principalbalancetype) | Остаток основного долга. |
-| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1) | Сообщения запроса профиля устанавливают класс версии 1. |
-| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1) | Ответные сообщения профиля устанавливают класс версии 1. |
+| [Payee](./payee) | Этот класс задает полный платёжный адрес получателя. |
+| [PendingTransaction](./pendingtransaction) | Этот класс описывает одну ожидающую транзакцию. Он определяет тип транзакции и дату её инициирования. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию: номер чека, имя получателя и примечание. |
+| [PendingTransactionList](./pendingtransactionlist) | Класс сбора данных о транзакциях в ожидающем выписке. |
+| [PresentmentAccount](./presentmentaccount) | Этот класс уникально идентифицирует счёт клиента у плательщика с помощью комбинации издателя счета, идентификатора плательщика и номера счёта. |
+| [PresentmentAccountInfo](./presentmentaccountinfo) | Класс информации о счёте представления счета. |
+| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1) | Класс набора сообщений запроса доставки плательщика версии 1. |
+| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1) | Класс набора сообщений ответа доставки плательщика версии 1. |
+| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1) | Класс набора сообщений запроса каталога плательщика версии 1. |
+| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1) | Класс набора сообщений ответа каталога плательщика версии 1. |
+| [PresentmentNameAddress](./presentmentnameaddress) | Информация о клиенте у плательщика. |
+| [PrincipalBalanceType](./principalbalancetype) | Основная сумма кредита. |
+| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1) | Класс набора сообщений запроса профиля версии 1. |
+| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1) | Класс набора сообщений ответа профиля версии 1. |
 | [RecurringInstructions](./recurringinstructions) | Класс повторяющихся инструкций. |
-| [RewardInfoType](./rewardinfotype) | Открытие агрегата текущей информации о программе вознаграждений/баллов. |
-| [SecurityId](./securityid) | Ценные бумаги должны быть последовательно идентифицированы, чтобы клиентские приложения могли подготавливать точные отчеты об инвестициях по всем инвестиционным счетам пользователей, даже в нескольких финансовых учреждениях. В настоящее время ни имя ценной бумаги, ни ее символ не стандартизированы. -digit alphanumeric идентификатор) для идентификации ценных бумаг. Номера CUSIP доступны для подавляющего большинства ценных бумаг, торгуемых сегодня , в том числе без символов, таких как облигации. Для ценной бумаги, не имеющей CUSIP, финансовое учреждение должно следовать стандартной процедуре присвоения CUSIP, используя себя в качестве эмитента , чтобы избежать конфликта с любым другим CUSIP. |
-| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1) | Сообщения запроса списка безопасности устанавливают класс версии 1. |
-| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1) | Ответные сообщения списка безопасности устанавливают класс версии 1. |
-| [SignonRequestMessageSetV1](./signonrequestmessagesetv1) | Сообщения запроса на вход в систему устанавливают класс версии 1. |
-| [SignonResponseMessageSetV1](./signonresponsemessagesetv1) | Ответные сообщения входа в систему устанавливают класс версии 1. |
-| [SignupRequestMessageSetV1](./signuprequestmessagesetv1) | Сообщения с запросом на регистрацию устанавливают класс версии 1. |
-| [SignupResponseMessageSetV1](./signupresponsemessagesetv1) | Ответные сообщения о регистрации устанавливают класс версии 1. |
-| [StatementTransaction](./statementtransaction) | Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату ее публикации. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию: номер чека, имя получателя платежа и памятку. Транзакция может иметь стандартный промышленный код, который клиент может использовать для классификации транзакции. |
-| [Status](./status) | Класс отчетов об ошибках. |
-| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1) | Сообщения запроса Tax 1098 устанавливают класс версии 1. |
-| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1) | Ответные сообщения Tax 1098 устанавливают класс версии 1. |
-| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1) | Сообщения запроса Tax 1099 устанавливают класс версии 1. |
-| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1) | Ответные сообщения Tax 1099 устанавливают класс версии 1. |
-| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1) | Сообщения запроса Tax W2 устанавливают класс версии 1. |
-| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1) | Ответные сообщения Tax W2 устанавливают класс версии 1. |
-| [TransferInfo](./transferinfo) | Этот класс определяет счета, которые являются частью перевода, сумму денег, которую необходимо перевести, и дату перевода. |
-| [TransferProcessingStatus](./transferprocessingstatus) | Статус обработки перевода содержит текущий статус обработки перевода. Этот класс предназначен для описания изменений состояния связанной передачи после создания. |
-| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1) | Сообщения запроса банковского перевода устанавливают класс версии 1. |
-| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1) | Ответные сообщения банковского перевода устанавливают класс версии 1. |
-## перечисление
+| [RewardInfoType](./rewardinfotype) | Открывающий агрегат текущей информации программы вознаграждений/баллов. |
+| [SaveOptions](./saveoptions) | Представляет параметры сохранения. |
+| [SecurityId](./securityid) | Ценные бумаги должны быть последовательно идентифицированы, чтобы клиентские приложения могли готовить точные инвестиционные отчёты по всем инвестиционным счетам пользователей, даже в нескольких финансовых учреждениях. В настоящее время ни название ценной бумаги, ни её символ не стандартизированы. Поэтому OFX использует номера CUSIP (уникальный 9‑символьный буквенно-цифровой идентификатор) для идентификации ценных бумаг. Номера CUSIP доступны для подавляющего большинства торгуемых сегодня ценных бумаг, включая те, у которых нет символов, например облигаций. Для ценной бумаги, не имеющей CUSIP, финансовое учреждение должно следовать стандартной процедуре назначения CUSIP, используя себя в качестве эмитента, чтобы избежать конфликта с другими CUSIP. |
+| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1) | Класс набора сообщений запроса списка ценных бумаг версии 1. |
+| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1) | Класс набора сообщений ответа списка ценных бумаг версии 1. |
+| [SignonRequestMessageSetV1](./signonrequestmessagesetv1) | Класс набора сообщений запроса входа версии 1. |
+| [SignonResponseMessageSetV1](./signonresponsemessagesetv1) | Класс набора сообщений ответа входа версии 1. |
+| [SignupRequestMessageSetV1](./signuprequestmessagesetv1) | Класс набора сообщений запроса регистрации версии 1. |
+| [SignupResponseMessageSetV1](./signupresponsemessagesetv1) | Класс набора сообщений ответа регистрации версии 1. |
+| [StatementTransaction](./statementtransaction) | Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату её публикации. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию: номер чека, имя получателя и примечание. Транзакция может иметь Стандартный отраслевой код, который клиент может использовать для классификации транзакции. |
+| [Status](./status) | Класс отчётов об ошибках. |
+| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1) | Класс набора запросов сообщений Tax 1098 версии 1. |
+| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1) | Класс набора ответных сообщений Tax 1099 версии 1. |
+| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1) | Класс набора запросов сообщений Tax 1099 версии 1. |
+| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1) | Класс набора ответных сообщений Tax 1099 версии 1. |
+| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1) | Класс набора запросов сообщений Tax W2 версии 1. |
+| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1) | Класс набора ответных сообщений Tax W2 версии 1. |
+| [TransferInfo](./transferinfo) | Этот класс определяет счета, участвующие в переводе, сумму переводимых средств и дату перевода. |
+| [TransferProcessingStatus](./transferprocessingstatus) | Статус обработки перевода содержит текущий статус обработки перевода. Этот класс предназначен для описания изменений статуса связанного перевода после его создания. |
+| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1) | Класс набора запросов сообщений банковского перевода версии 1. |
+| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1) | Класс набора ответных сообщений банковского перевода версии 1. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [AccountClassificationEnum](./accountclassificationenum) | Тип классификации счетов enum. |
-| [AccountEnum](./accountenum) | Тип учетной записи enum. |
-| [BalanceEnum](./balanceenum) | Тип баланса enum |
-| [CheckSupportEnum](./checksupportenum) | Проверить перечисление поддержки. |
-| [CorrectiveActionEnum](./correctiveactionenum) | Корректирующее действие enum. |
-| [CurrencyEnum](./currencyenum) | Перечисление идентификаторов валют на основе ISO-4217. |
-| [FrequencyEnum](./frequencyenum) | Тип частоты enum. |
-| [HolderTypeEnum](./holdertypeenum) | Тип владельца учетной записи enum. |
-| [ImageRefTypeEnum](./imagereftypeenum) | Тип ссылки на изображение enum. |
-| [ImageTypeEnum](./imagetypeenum) | Тип изображения enum. |
-| [Investment401kSourceEnum](./investment401ksourceenum) | Для счетов 401(k) тип источника денег enum. |
-| [InvestmentAccountEnum](./investmentaccountenum) | Тип инвестиционного счета enum. |
-| [InvestmentFrequencyEnum](./investmentfrequencyenum) | Тип частоты инвестиций enum. |
+| [AccountClassificationEnum](./accountclassificationenum) | Перечисление типа классификации счета. |
+| [AccountEnum](./accountenum) | Перечисление типа счета. |
+| [BalanceEnum](./balanceenum) | Перечисление типа баланса |
+| [CheckSupportEnum](./checksupportenum) | Перечисление поддержки чеков. |
+| [CorrectiveActionEnum](./correctiveactionenum) | Перечисление корректирующего действия. |
+| [CurrencyEnum](./currencyenum) | Перечисление идентификаторов валют, основанное на ISO-4217. |
+| [FrequencyEnum](./frequencyenum) | Перечисление типа частоты. |
+| [HolderTypeEnum](./holdertypeenum) | Перечисление типа держателя счета. |
+| [ImageRefTypeEnum](./imagereftypeenum) | Перечисление типа ссылки на изображение. |
+| [ImageTypeEnum](./imagetypeenum) | Перечисление типа изображения. |
+| [Investment401kSourceEnum](./investment401ksourceenum) | Перечисление типа источника средств для счетов 401(k). |
+| [InvestmentAccountEnum](./investmentaccountenum) | Перечисление типа инвестиционного счета. |
+| [InvestmentFrequencyEnum](./investmentfrequencyenum) | Перечисление типа инвестиционной частоты. |
 | [LanguageEnum](./languageenum) | Перечисление языка. |
-| [LoanAccountEnum](./loanaccountenum) | Тип ссудного счета enum |
-| [LoanFrequencyEnum](./loanfrequencyenum) | Частота кредитования enum. |
-| [LoanPaymentEnum](./loanpaymentenum) | Тип платежа по кредиту enum. |
-| [LoanRateEnum](./loanrateenum) | Тип кредитной ставки enum. |
-| [LoanTypeEnum](./loantypeenum) | Тип кредита enum. |
-| [OfxExceptionType](./ofxexceptiontype) | Тип исключения Ofx enum. |
-| [OfxVersionEnum](./ofxversionenum) | Версия OFX enum. |
-| [ServiceStatus2Enum](./servicestatus2enum) | Состояние службы выставления счетов enum. |
-| [ServiceStatusEnum](./servicestatusenum) | Статус службы enum |
-| [SeverityEnum](./severityenum) | Серьезность enum. |
-| [TransactionEnum](./transactionenum) | Тип транзакции enum. |
-| [TransferStatusEnum](./transferstatusenum) | Значения состояния обработки передачи enum. |
-| [UsProductEnum](./usproductenum) | классифицировать учетные записи в соответствии с их типом учетной записи. |
+| [LoanAccountEnum](./loanaccountenum) | Перечисление типа кредитного счета |
+| [LoanFrequencyEnum](./loanfrequencyenum) | Перечисление частоты займа enum. |
+| [LoanPaymentEnum](./loanpaymentenum) | Перечисление типа платежа по займу enum. |
+| [LoanRateEnum](./loanrateenum) | Перечисление типа ставки займа enum. |
+| [LoanTypeEnum](./loantypeenum) | Перечисление типа займа enum. |
+| [OfxExceptionType](./ofxexceptiontype) | Перечисление типа исключения OFX enum. |
+| [OfxVersionEnum](./ofxversionenum) | Перечисление версии OFX enum. |
+| [ServiceStatus2Enum](./servicestatus2enum) | Перечисление статуса службы представления счетов enum. |
+| [ServiceStatusEnum](./servicestatusenum) | Перечисление статуса службы enum |
+| [SeverityEnum](./severityenum) | Перечисление серьезности enum. |
+| [TransactionEnum](./transactionenum) | Перечисление типа транзакции enum. |
+| [TransferStatusEnum](./transferstatusenum) | Перечисление значений статуса обработки перевода enum. |
+| [UsProductEnum](./usproductenum) | Классифицировать счета в соответствии с их типом. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

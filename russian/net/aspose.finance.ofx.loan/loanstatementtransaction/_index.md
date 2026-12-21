@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransaction
-second_title: Справочник по API Aspose.Finance для .NET
-description: Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату ее публикации. Класс также может предоставлять дополнительную информацию помогающую покупателю распознать транзакцию номер чека имя памятку и изображения.
+title: "LoanStatementTransaction"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату её публикации. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию, номер чека, имя, примечание и изображения."
 type: docs
-weight: 3960
+weight: 3980
 url: /ru/net/aspose.finance.ofx.loan/loanstatementtransaction/
 ---
 ## LoanStatementTransaction class
 
-Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату ее публикации. Класс также может предоставлять дополнительную информацию, помогающую покупателю распознать транзакцию: номер чека, имя, памятку и изображения.
+Этот класс описывает одну транзакцию. Он определяет тип транзакции и дату её публикации. Класс также может предоставлять дополнительную информацию, помогающую клиенту распознать транзакцию: номер чека, имя, примечание и изображения.
 
 ```csharp
 public class LoanStatementTransaction
@@ -18,34 +18,34 @@ public class LoanStatementTransaction
 
 | Имя | Описание |
 | --- | --- |
-| [LoanStatementTransaction](loanstatementtransaction)() | Инициализирует новый экземпляр[`LoanStatementTransaction`](../loanstatementtransaction) класс. |
+| [LoanStatementTransaction](loanstatementtransaction)() | Инициализирует новый экземпляр класса [`LoanStatementTransaction`](../loanstatementtransaction). |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AccountTo](../../aspose.finance.ofx.loan/loanstatementtransaction/accountto) { get; set; } | Получает или устанавливает учетную запись,[`BankAccount`](../../aspose.finance.ofx/bankaccount) или же[`LoanAccount`](../../aspose.finance.ofx/loanaccount) . |
-| [CheckNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/checknumber) { get; set; } | Получает или задает контрольный номер. |
-| [CorrectFITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid) { get; set; } | Получает или задает исправленный идентификатор транзакции. Если присутствует, FITransactionId ранее отправленной транзакции, исправленной этой записью. |
+| [AccountTo](../../aspose.finance.ofx.loan/loanstatementtransaction/accountto) { get; set; } | Получает или задает получающий счёт, [`BankAccount`](../../aspose.finance.ofx/bankaccount) или [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [CheckNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/checknumber) { get; set; } | Получает или задает номер чека. |
+| [CorrectFITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid) { get; set; } | Получает или задает идентификатор исправленной транзакции. Если присутствует, это FITransactionId ранее отправленной транзакции, исправляемой этой записью. |
 | [CorrectiveAction](../../aspose.finance.ofx.loan/loanstatementtransaction/correctiveaction) { get; set; } | Получает или задает корректирующее действие. |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementtransaction/currency) { get; set; } | Получает или задает[`Currency`](./currency) . |
-| [ExtendedName](../../aspose.finance.ofx.loan/loanstatementtransaction/extendedname) { get; set; } | Получает или задает расширенное имя получателя платежа или описание транзакции. |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementtransaction/currency) { get; set; } | Получает или задает [`Currency`](./currency). |
+| [ExtendedName](../../aspose.finance.ofx.loan/loanstatementtransaction/extendedname) { get; set; } | Получает или задает расширенное имя получателя или описание транзакции. |
 | [FITransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/fitransactionid) { get; set; } | Получает или задает идентификатор транзакции, выданный финансовым учреждением. |
-| [ImageDatas](../../aspose.finance.ofx.loan/loanstatementtransaction/imagedatas) { get; set; } | Получает или задает коллекцию[`ImageData`](../../aspose.finance.ofx/imagedata) . |
-| [LoanTransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount) { get; set; } | Получает или задает[`LoanTransactionAmount`](./loantransactionamount) . |
+| [ImageDatas](../../aspose.finance.ofx.loan/loanstatementtransaction/imagedatas) { get; set; } | Получает или задает коллекцию [`ImageData`](../../aspose.finance.ofx/imagedata). |
+| [LoanTransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount) { get; set; } | Получает или задает [`LoanTransactionAmount`](./loantransactionamount). |
 | [LoanTransactionType](../../aspose.finance.ofx.loan/loanstatementtransaction/loantransactiontype) { get; set; } | Получает или задает тип кредитной транзакции. |
-| [Memo](../../aspose.finance.ofx.loan/loanstatementtransaction/memo) { get; set; } | Получает или устанавливает дополнительную информацию. |
-| [Name](../../aspose.finance.ofx.loan/loanstatementtransaction/name) { get; set; } | Получает или задает имя получателя платежа или описание транзакции. |
-| [OriginCurrency](../../aspose.finance.ofx.loan/loanstatementtransaction/origincurrency) { get; set; } | Получает или задает источник[`Currency`](./currency) . |
-| [PostedDate](../../aspose.finance.ofx.loan/loanstatementtransaction/posteddate) { get; set; } | Получает или задает дату, когда транзакция была разнесена по счету. |
-| [ReferenceNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/referencenumber) { get; set; } | Получает или задает ссылочный номер, который однозначно идентифицирует транзакцию. |
+| [Memo](../../aspose.finance.ofx.loan/loanstatementtransaction/memo) { get; set; } | Получает или задает дополнительную информацию. |
+| [Name](../../aspose.finance.ofx.loan/loanstatementtransaction/name) { get; set; } | Получает или задает имя получателя или описание транзакции. |
+| [OriginCurrency](../../aspose.finance.ofx.loan/loanstatementtransaction/origincurrency) { get; set; } | Получает или задает исходную [`Currency`](./currency). |
+| [PostedDate](../../aspose.finance.ofx.loan/loanstatementtransaction/posteddate) { get; set; } | Получает или задает дату публикации транзакции в счёт. |
+| [ReferenceNumber](../../aspose.finance.ofx.loan/loanstatementtransaction/referencenumber) { get; set; } | Получает или задает номер ссылки, который уникально идентифицирует транзакцию. |
 | [ServerTransactionId](../../aspose.finance.ofx.loan/loanstatementtransaction/servertransactionid) { get; set; } | Получает или задает идентификатор транзакции, назначенный сервером. |
-| [TransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/transactionamount) { get; set; } | Получает или устанавливает сумму транзакции. |
-| [UserDate](../../aspose.finance.ofx.loan/loanstatementtransaction/userdate) { get; set; } | Получает или задает дату транзакции, инициированной пользователем, если она известна. |
+| [TransactionAmount](../../aspose.finance.ofx.loan/loanstatementtransaction/transactionamount) { get; set; } | Получает или задает сумму транзакции. |
+| [UserDate](../../aspose.finance.ofx.loan/loanstatementtransaction/userdate) { get; set; } | Получает или задает дату, когда пользователь инициировал транзакцию, если известна. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->
