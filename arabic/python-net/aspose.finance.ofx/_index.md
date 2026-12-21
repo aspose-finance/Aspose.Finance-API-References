@@ -99,13 +99,7 @@ is_root: false
 | [RecurringInstructions](/finance/python-net/aspose.finance.ofx/recurringinstructions) | Recurring instructions class. |
 | [RewardInfoType](/finance/python-net/aspose.finance.ofx/rewardinfotype) | Opening aggregate for reward/points program current information. |
 | [SaveOptions](/finance/python-net/aspose.finance.ofx/saveoptions) | Represents save options. |
-| [SecurityId](/finance/python-net/aspose.finance.ofx/securityid) | Securities must be consistently identified to allow client applications to prepare accurate investment
-<br/>reports across all user investment accounts, even at multiple FIs.At this time, neither a security name nor
-<br/>its symbol is standardized.Therefore, OFX uses CUSIP numbers (a unique 9-digit alphanumeric
-<br/>identifier) to identify securities. CUSIP numbers are available for the vast majority of securities traded
-<br/>today, including those without symbols such as bonds. For a security that does not have a CUSIP, a
-<br/>financial institution must follow the standard procedure of assigning a CUSIP by using itself as the issuer
-<br/>to avoid conflict with any other CUSIP. |
+| [SecurityId](/finance/python-net/aspose.finance.ofx/securityid) | Securities must be consistently identified to allow client applications to prepare accurate investment<br/>reports across all user investment accounts, even at multiple FIs.At this time, neither a security name nor<br/>its symbol is standardized.Therefore, OFX uses CUSIP numbers (a unique 9-digit alphanumeric<br/>identifier) to identify securities. CUSIP numbers are available for the vast majority of securities traded<br/>today, including those without symbols such as bonds. For a security that does not have a CUSIP, a<br/>financial institution must follow the standard procedure of assigning a CUSIP by using itself as the issuer<br/>to avoid conflict with any other CUSIP. |
 | [SecurityListRequestMessageSetV1](/finance/python-net/aspose.finance.ofx/securitylistrequestmessagesetv1) | Security list request messages set version 1 class. |
 | [SecurityListResponseMessageSetV1](/finance/python-net/aspose.finance.ofx/securitylistresponsemessagesetv1) | Security list response messages set version 1 class. |
 | [SignonRequestMessageSetV1](/finance/python-net/aspose.finance.ofx/signonrequestmessagesetv1) | Signon request messages set version 1 class. |
