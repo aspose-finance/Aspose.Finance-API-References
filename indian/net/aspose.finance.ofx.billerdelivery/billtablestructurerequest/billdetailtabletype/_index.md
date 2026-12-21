@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureRequest.BillDetailTableType
-second_title: Aspose.Finance for .NET API Reference
-description: BillTableStructureRequest संपत्त. उस तलक प्रकर क प्रप्त य सेट करत है जसके लए संरचन क अनुरध कय गय है
+title: "BillDetailTableType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "जिस तालिका प्रकार के लिए संरचना का अनुरोध किया गया है, उसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype/
 ---
 ## BillTableStructureRequest.BillDetailTableType property
 
-उस तालिका प्रकार को प्राप्त या सेट करता है जिसके लिए संरचना का अनुरोध किया गया है।
+जिस तालिका प्रकार के लिए संरचना का अनुरोध किया गया है, उसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BillDetailTableType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillTableStructureRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [BillTableStructureRequest](../../billtablestructurerequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

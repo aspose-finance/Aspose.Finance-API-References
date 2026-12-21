@@ -1,24 +1,24 @@
 ---
-title: PresentmentCounts.BillStatusCounts
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentCounts संपत्त. क संग्रह प्रप्त य सेट करत हैBillStatusCounts .
+title: "BillStatusCounts"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है BillStatusCountsaspose.finance.ofx.billerdelivery/billstatuscounts का संग्रह।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts/
 ---
 ## PresentmentCounts.BillStatusCounts property
 
-का संग्रह प्राप्त या सेट करता है[`BillStatusCounts`](../../billstatuscounts/) .
+प्राप्त करता है या सेट करता है [`BillStatusCounts`](../../billstatuscounts) का संग्रह।
 
 ```csharp
 public List<BillStatusCounts> BillStatusCounts { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillStatusCounts](../../billstatuscounts/)
-* class [PresentmentCounts](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* सभा [Aspose.Finance](../../../)
+* class [BillStatusCounts](../../billstatuscounts)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

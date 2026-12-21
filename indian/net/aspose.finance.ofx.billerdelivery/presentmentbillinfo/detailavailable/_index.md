@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.DetailAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo संपत्त. ह जत है य सेट करत है क संरचत ववरण उपलब्ध है य नहं
+title: "DetailAvailable"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्या संरचित विवरण उपलब्ध है, इसे प्राप्त करता है या सेट करता है."
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable/
 ---
 ## PresentmentBillInfo.DetailAvailable property
 
-हो जाता है या सेट करता है कि संरचित विवरण उपलब्ध है या नहीं।
+क्या संरचित विवरण उपलब्ध है, इसे प्राप्त करता है या सेट करता है.
 
 ```csharp
 public bool DetailAvailable { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentBillInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

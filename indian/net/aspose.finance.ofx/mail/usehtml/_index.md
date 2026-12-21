@@ -1,23 +1,23 @@
 ---
-title: Mail.UseHtml
-second_title: Aspose.Finance for .NET API Reference
-description: Mail संपत्त. HTMLप्ररूपत पठ के लए सत्य है सदे पठ के लए झूठ
+title: "UseHtml"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "HTML-फ़ॉर्मेटेड टेक्स्ट के लिए सत्य। साधारण टेक्स्ट के लिए असत्य।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx/mail/usehtml/
 ---
 ## Mail.UseHtml property
 
-HTML-प्रारूपित पाठ के लिए सत्य है। सादे पाठ के लिए झूठा।
+HTML-फ़ॉर्मेटेड टेक्स्ट के लिए सत्य। साधारण टेक्स्ट के लिए असत्य।
 
 ```csharp
 public bool UseHtml { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Mail](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../mail/)
-* सभा [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

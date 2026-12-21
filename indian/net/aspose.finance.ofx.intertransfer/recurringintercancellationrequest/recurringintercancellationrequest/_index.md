@@ -1,23 +1,23 @@
 ---
-title: RecurringInterCancellationRequest.RecurringInterCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterCancellationRequest नर्मत. क एक नय उदहरण शुरू करत हैRecurringInterCancellationRequest वर्ग.
+title: "RecurringInterCancellationRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintercancellationrequest/recurringintercancellationrequest/
 ---
 ## RecurringInterCancellationRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`RecurringInterCancellationRequest`](../) वर्ग.
+[`RecurringInterCancellationRequest`](../../recurringintercancellationrequest) क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.
 
 ```csharp
 public RecurringInterCancellationRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringInterCancellationRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringInterCancellationRequest](../../recurringintercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

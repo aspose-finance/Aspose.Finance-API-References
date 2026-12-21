@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.XbrlDocument
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. प्रप्त करेंXbrlDocument जसमें यह उदहरण है
+title: "XbrlDocument"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस इंस्टेंस को सम्मिलित करने वाले XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument को प्राप्त करें।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/xbrldocument/
 ---
 ## XbrlInstance.XbrlDocument property
 
-प्राप्त करें`XbrlDocument` जिसमें यह उदाहरण है।
+इस इंस्टेंस को सम्मिलित करने वाला `XbrlDocument` प्राप्त करें।
 
 ```csharp
 public XbrlDocument XbrlDocument { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlDocument](../../xbrldocument/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: PendingTransaction.OriginCurrency
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction संपत्त. मूल क प्रप्त य सेट करत हैCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Origin Currencyaspose.finance.ofx/pendingtransaction/currency को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx/pendingtransaction/origincurrency/
 ---
 ## PendingTransaction.OriginCurrency property
 
-मूल को प्राप्त या सेट करता है[`Currency`](../currency/) .
+Origin [`Currency`](../currency) को प्राप्त या सेट करता है।
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Currency](../../currency/)
-* class [PendingTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

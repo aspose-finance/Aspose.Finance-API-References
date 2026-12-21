@@ -1,23 +1,23 @@
 ---
-title: OfxElementType.OfxElementType
-second_title: Aspose.Finance for .NET API Reference
-description: OfxElementType नर्मत. क एक नय उदहरण शुरू करत हैOfxElementType वर्ग.
+title: "OfxElementType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "OfxElementTypeaspose.finance.ofx/ofxelementtype वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
 ---
 ## OfxElementType constructor
 
-का एक नया उदाहरण शुरू करता है[`OfxElementType`](../) वर्ग.
+[`OfxElementType`](../../ofxelementtype) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public OfxElementType()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OfxElementType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxelementtype/)
-* सभा [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

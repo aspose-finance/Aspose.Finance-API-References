@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.AccountTo
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementTransaction संपत्त. खत प्रप्त करत है य सेट करत हैBankAccount यLoanAccount .
+title: "खाता को"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "गंतव्य खाता BankAccountaspose.finance.ofx/bankaccount या LoanAccountaspose.finance.ofx/loanaccount को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
 ---
 ## LoanStatementTransaction.AccountTo property
 
-खाता प्राप्त करता है या सेट करता है,[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) या[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+गंतव्य खाता, [`BankAccount`](../../../aspose.finance.ofx/bankaccount) या [`LoanAccount`](../../../aspose.finance.ofx/loanaccount) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [LoanStatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

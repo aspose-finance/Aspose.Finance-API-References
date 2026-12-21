@@ -1,23 +1,23 @@
 ---
-title: BankAccount.BankAccount
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccount नर्मत. क एक नय उदहरण शुरू करत हैBankAccount वर्ग.
+title: "BankAccount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण इनिशियलाइज़ करता है BankAccountaspose.finance.ofx/bankaccount क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/bankaccount/bankaccount/
 ---
 ## BankAccount constructor
 
-का एक नया उदाहरण शुरू करता है[`BankAccount`](../) वर्ग.
+एक नया उदाहरण इनिशियलाइज़ करता है [`BankAccount`](../../bankaccount) क्लास का।
 
 ```csharp
 public BankAccount()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankAccount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../bankaccount/)
-* सभा [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

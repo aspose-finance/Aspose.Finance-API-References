@@ -1,23 +1,23 @@
 ---
-title: TaxW2TransactionRequest.TaxW2TransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2TransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैTaxW2TransactionRequest वर्ग.
+title: "TaxW2TransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TaxW2TransactionRequestaspose.finance.ofx.taxw2/taxw2transactionrequest क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.taxw2/taxw2transactionrequest/taxw2transactionrequest/
 ---
 ## TaxW2TransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`TaxW2TransactionRequest`](../) वर्ग.
+`[`TaxW2TransactionRequest`](../../taxw2transactionrequest)` क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public TaxW2TransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TaxW2TransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [TaxW2TransactionRequest](../../taxw2transactionrequest)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

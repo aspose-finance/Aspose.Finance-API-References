@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeAnswer.MFAChallengeAnswer
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeAnswer नर्मत. क एक नय उदहरण शुरू करत हैMFAChallengeAnswer वर्ग.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MFAChallengeAnsweraspose.finance.ofx.signon/mfachallengeanswer क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signon/mfachallengeanswer/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer constructor
 
-का एक नया उदाहरण शुरू करता है[`MFAChallengeAnswer`](../) वर्ग.
+[`MFAChallengeAnswer`](../../mfachallengeanswer) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public MFAChallengeAnswer()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MFAChallengeAnswer](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* सभा [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

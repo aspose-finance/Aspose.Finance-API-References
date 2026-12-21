@@ -1,23 +1,23 @@
 ---
-title: Tax1099DIV_V100.NoncashLiquidation
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099DIV_V100 संपत्त. गैरनकद परसमपन वतरण प्रप्त य सेट करत है
+title: "NoncashLiquidation"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "गैर-नकद लिक्विडेशन वितरण को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099div_v100/noncashliquidation/
 ---
 ## Tax1099DIV_V100.NoncashLiquidation property
 
-गैर-नकदी परिसमापन वितरण प्राप्त या सेट करता है।
+गैर-नकद लिक्विडेशन वितरण को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string NoncashLiquidation { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099DIV_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099DIV_V100](../../tax1099div_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

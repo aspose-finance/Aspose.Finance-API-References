@@ -1,23 +1,23 @@
 ---
-title: TransferProcessingStatus.TransferProcessingDate
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProcessingStatus संपत्त. ट्रंसफर प्रसेसंग तथ प्रप्त य सेट करत है
+title: "TransferProcessingDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ट्रांसफ़र प्रोसेसिंग तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/
 ---
 ## TransferProcessingStatus.TransferProcessingDate property
 
-ट्रांसफर प्रोसेसिंग तिथि प्राप्त या सेट करता है।
+ट्रांसफ़र प्रोसेसिंग तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string TransferProcessingDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProcessingStatus](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

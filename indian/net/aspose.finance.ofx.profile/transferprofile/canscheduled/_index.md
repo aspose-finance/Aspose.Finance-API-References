@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanScheduled
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile संपत्त. ह जत है य सेट करत है क अनुसूचत स्थनंतरण क समर्थन करत है य नहं
+title: "CanScheduled"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि क्या अनुसूचित ट्रांसफ़र का समर्थन करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.profile/transferprofile/canscheduled/
 ---
 ## TransferProfile.CanScheduled property
 
-हो जाता है या सेट करता है कि अनुसूचित स्थानांतरण का समर्थन करता है या नहीं।
+प्राप्त करता है या सेट करता है कि क्या अनुसूचित ट्रांसफ़र का समर्थन करता है।
 
 ```csharp
 public bool CanScheduled { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Discount.Discount
-second_title: Aspose.Finance for .NET API Reference
-description: Discount नर्मत. क एक नय उदहरण शुरू करत हैDiscount वर्ग.
+title: "Discount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Discountaspose.finance.ofx/discount क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/discount/discount/
 ---
 ## Discount constructor
 
-का एक नया उदाहरण शुरू करता है[`Discount`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Discount`](../../discount) क्लास का।
 
 ```csharp
 public Discount()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Discount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../discount/)
-* सभा [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

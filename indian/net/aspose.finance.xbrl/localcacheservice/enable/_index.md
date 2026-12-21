@@ -1,23 +1,23 @@
 ---
-title: LocalCacheService.Enable
-second_title: Aspose.Finance for .NET API Reference
-description: LocalCacheService संपत्त. प्रप्त करत है क सेव सक्षम है य नहं
+title: "सक्षम करें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेवा सक्षम है या नहीं, प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/localcacheservice/enable/
 ---
 ## LocalCacheService.Enable property
 
-प्राप्त करता है कि सेवा सक्षम है या नहीं।
+सेवा सक्षम है या नहीं, प्राप्त करता है।
 
 ```csharp
 public static bool Enable { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LocalCacheService](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../localcacheservice/)
-* सभा [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

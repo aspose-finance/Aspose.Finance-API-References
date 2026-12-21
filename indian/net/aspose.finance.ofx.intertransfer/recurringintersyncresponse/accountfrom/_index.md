@@ -1,24 +1,24 @@
 ---
-title: RecurringInterSyncResponse.AccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterSyncResponse संपत्त. से प्रप्त य सेट करत हैBankAccount यCreditCardAccount यLoanAccount .
+title: "खाता स्रोत"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BankAccountaspose.finance.ofx/bankaccount या CreditCardAccountaspose.finance.ofx/creditcardaccount या LoanAccountaspose.finance.ofx/loanaccount का स्रोत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/accountfrom/
 ---
 ## RecurringInterSyncResponse.AccountFrom property
 
-से प्राप्त या सेट करता है[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) या[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) या[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+प्राप्त करता है या सेट करता है [`BankAccount`](../../../aspose.finance.ofx/bankaccount) या [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) या [`LoanAccount`](../../../aspose.finance.ofx/loanaccount) का स्रोत।
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [RecurringInterSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [RecurringInterSyncResponse](../../recurringintersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

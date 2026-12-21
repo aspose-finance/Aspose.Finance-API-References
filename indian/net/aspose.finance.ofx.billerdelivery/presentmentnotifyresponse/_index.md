@@ -1,34 +1,34 @@
 ---
-title: Class PresentmentNotifyResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyResponse कक्ष. वतरण अधसूचन प्रतक्रय वर्ग
+title: "PresentmentNotifyResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डिलीवरी सूचना प्रतिक्रिया वर्ग।"
 type: docs
 weight: 1800
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/
 ---
 ## PresentmentNotifyResponse class
 
-वितरण अधिसूचना प्रतिक्रिया वर्ग।
+डिलीवरी सूचना प्रतिक्रिया वर्ग।
 
 ```csharp
 public class PresentmentNotifyResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PresentmentNotifyResponse](presentmentnotifyresponse/)() | का एक नया उदाहरण शुरू करता है`PresentmentNotifyResponse` वर्ग. |
+| [PresentmentNotifyResponse](presentmentnotifyresponse)() | एक नया उदाहरण प्रारंभ करता है [`PresentmentNotifyResponse`](../presentmentnotifyresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid/) { get; set; } | हो जाता है या सेट करता है[`PresentmentDeliveryId`](./presentmentdeliveryid/) . |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid) { get; set; } | [`PresentmentDeliveryId`](./presentmentdeliveryid) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.PlacedDate
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder संपत्त. आदेश दए जने क तथसमय प्रप्त य सेट करत है
+title: "PlacedDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऑर्डर के रखे जाने की तिथि-समय को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.investment/generalopenorder/placeddate/
 ---
 ## GeneralOpenOrder.PlacedDate property
 
-आदेश दिए जाने की तिथि-समय प्राप्त या सेट करता है।
+ऑर्डर के रखे जाने की तिथि-समय को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PlacedDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [GeneralOpenOrder](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* सभा [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

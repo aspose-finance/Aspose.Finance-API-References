@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.TaxId
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest संपत्त. कर उद्देश्यं जैसे एसएसएन के लए उपयग क जने वल आईड प्रप्त य सेट करत है उपयगकर्त आईड के समन ह सकत है
+title: "TaxId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कर उद्देश्यों के लिए उपयोग किए जाने वाले आईडी को प्राप्त करता है या सेट करता है, जैसे SSN, जो उपयोगकर्ता आईडी के समान हो सकता है।"
 type: docs
 weight: 180
 url: /hi/net/aspose.finance.ofx.signup/enrollrequest/taxid/
 ---
 ## EnrollRequest.TaxId property
 
-कर उद्देश्यों (जैसे एसएसएन) के लिए उपयोग की जाने वाली आईडी प्राप्त या सेट करता है, उपयोगकर्ता आईडी के समान हो सकता है।
+कर उद्देश्यों के लिए उपयोग किया जाने वाला आईडी (जैसे SSN) प्राप्त करता है या सेट करता है, यह उपयोगकर्ता आईडी के समान भी हो सकता है।
 
 ```csharp
 public string TaxId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

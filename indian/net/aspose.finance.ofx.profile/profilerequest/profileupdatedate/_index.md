@@ -1,23 +1,23 @@
 ---
-title: ProfileRequest.ProfileUpdateDate
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileRequest संपत्त. क्लइंट क अंतम बर प्रफ़इल अपडेट प्रप्त करने क तथ और समय प्रप्त करत है य सेट करत है
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्लाइंट ने अंतिम बार प्रोफ़ाइल अपडेट कब प्राप्त किया, उसकी तिथि और समय को प्राप्त या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/profilerequest/profileupdatedate/
 ---
 ## ProfileRequest.ProfileUpdateDate property
 
-क्लाइंट को अंतिम बार प्रोफ़ाइल अपडेट प्राप्त करने की तिथि और समय प्राप्त करता है या सेट करता है।
+क्लाइंट ने अंतिम बार प्रोफ़ाइल अपडेट कब प्राप्त किया, उसकी तिथि और समय को प्राप्त या सेट करता है।
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

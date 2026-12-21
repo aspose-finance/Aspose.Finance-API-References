@@ -1,23 +1,23 @@
 ---
-title: AbstractStringType.Value
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractStringType संपत्त. स्ट्रंग मन प्रप्त य सेट करत है
+title: "Value"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है स्ट्रिंग मान।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/abstractstringtype/value/
 ---
 ## AbstractStringType.Value property
 
-स्ट्रिंग मान प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है स्ट्रिंग मान।
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractStringType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../abstractstringtype/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractStringType](../../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../abstractstringtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

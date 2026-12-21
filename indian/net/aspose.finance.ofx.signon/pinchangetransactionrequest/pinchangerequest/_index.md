@@ -1,24 +1,24 @@
 ---
-title: PinChangeTransactionRequest.PinChangeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PinChangeTransactionRequest संपत्त. ह जत है य सेट करत हैPinChangeRequest .
+title: "PinChangeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PinChangeRequestaspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest/
 ---
 ## PinChangeTransactionRequest.PinChangeRequest property
 
-हो जाता है या सेट करता है`PinChangeRequest` .
+`PinChangeRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PinChangeRequest PinChangeRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PinChangeRequest](../../pinchangerequest/)
-* class [PinChangeTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PinChangeRequest](../../pinchangerequest)
+* class [PinChangeTransactionRequest](../../pinchangetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

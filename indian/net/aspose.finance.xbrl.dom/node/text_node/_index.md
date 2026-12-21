@@ -1,7 +1,7 @@
 ---
-title: Node.TEXT_NODE
-second_title: Aspose.Finance for .NET API Reference
-description: Node मैदन. टेक्स्ट नड प्रकर
+title: "TEXT_NODE"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "टेक्स्ट नोड प्रकार।"
 type: docs
 weight: 250
 url: /hi/net/aspose.finance.xbrl.dom/node/text_node/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.xbrl.dom/node/text_node/
 public const ushort TEXT_NODE;
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

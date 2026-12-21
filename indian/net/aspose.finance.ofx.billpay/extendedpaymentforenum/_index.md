@@ -1,29 +1,29 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum एनुम. प्रकर एनम के लए भुगतन
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान प्रकार enum।"
 type: docs
 weight: 920
 url: /hi/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-प्रकार एनम के लिए भुगतान।
+भुगतान प्रकार enum।
 
 ```csharp
 public enum ExtendedPaymentForEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | व्यक्ति |
-| BUSINESS | `1` | व्यवसाय |
+| INDIVIDUAL | `0` | Individual |
+| BUSINESS | `1` | Business |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

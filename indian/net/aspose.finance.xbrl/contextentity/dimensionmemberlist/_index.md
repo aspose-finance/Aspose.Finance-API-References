@@ -1,7 +1,7 @@
 ---
-title: ContextEntity.DimensionMemberList
-second_title: Aspose.Finance for .NET API Reference
-description: ContextEntity संपत्त. सेगमेंट में परभषत आयम सदस्य सूच प्रप्त करत है
+title: "DimensionMemberList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेगमेंट में परिभाषित आयाम सदस्य सूची प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/contextentity/dimensionmemberlist/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.finance.xbrl/contextentity/dimensionmemberlist/
 public List<DimensionMember> DimensionMemberList { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DimensionMember](../../dimensionmember/)
-* class [ContextEntity](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../contextentity/)
-* सभा [Aspose.Finance](../../../)
+* class [DimensionMember](../../dimensionmember)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

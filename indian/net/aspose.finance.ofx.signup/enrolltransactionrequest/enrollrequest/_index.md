@@ -1,24 +1,24 @@
 ---
-title: EnrollTransactionRequest.EnrollRequest
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollTransactionRequest संपत्त. ह जत है य सेट करत हैEnrollRequest .
+title: "EnrollRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EnrollRequestaspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest/
 ---
 ## EnrollTransactionRequest.EnrollRequest property
 
-हो जाता है या सेट करता है`EnrollRequest` .
+`EnrollRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public EnrollRequest EnrollRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollRequest](../../enrollrequest/)
-* class [EnrollTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* class [EnrollTransactionRequest](../../enrolltransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

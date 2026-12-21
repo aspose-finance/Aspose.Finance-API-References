@@ -1,23 +1,23 @@
 ---
-title: RoleType.Definition
-second_title: Aspose.Finance for .NET API Reference
-description: RoleType संपत्त. में परभष मलत हैRoleType .
+title: "Definition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "परिभाषा प्राप्त करता है RoleTypeaspose.finance.xbrl/roletype में।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/roletype/definition/
 ---
 ## RoleType.Definition property
 
-में परिभाषा मिलती है[`RoleType`](../) .
+परिभाषा प्राप्त करता है [`RoleType`](../../roletype) में।
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../roletype/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

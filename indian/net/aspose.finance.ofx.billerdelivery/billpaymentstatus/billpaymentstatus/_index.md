@@ -1,23 +1,23 @@
 ---
-title: BillPaymentStatus.BillPaymentStatus
-second_title: Aspose.Finance for .NET API Reference
-description: BillPaymentStatus नर्मत. क एक नय उदहरण शुरू करत हैBillPaymentStatus वर्ग.
+title: "BillPaymentStatus"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatus/
 ---
 ## BillPaymentStatus constructor
 
-का एक नया उदाहरण शुरू करता है[`BillPaymentStatus`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`BillPaymentStatus`](../../billpaymentstatus) क्लास।
 
 ```csharp
 public BillPaymentStatus()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillPaymentStatus](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus/)
-* सभा [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

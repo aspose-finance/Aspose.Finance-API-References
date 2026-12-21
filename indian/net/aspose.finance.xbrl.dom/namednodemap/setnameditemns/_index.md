@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.SetNamedItemNS
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap तरक. अपने नम स्थन और स्थनय नम क उपयग करके एक नड जड़त है यद उस नेमस्पेस URI और उस स्थनय नम के सथ एक नड पहले से ह इस मनचत्र में मजूद है त इसे नए नड से बदल दय जत है नड क अपने आप बदलने से कई प्रभव नहं पड़त है
+title: "SetNamedItemNS"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "namespaceURI और localName का उपयोग करके एक नोड जोड़ता है। यदि इस मानचित्र में वही namespace URI और वही local name वाला नोड पहले से मौजूद है, तो उसे नए नोड से प्रतिस्थापित किया जाता है। स्वयं नोड को बदलने से कोई प्रभाव नहीं पड़ता।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.xbrl.dom/namednodemap/setnameditemns/
 ---
 ## NamedNodeMap.SetNamedItemNS method
 
-अपने नाम स्थान और स्थानीय नाम का उपयोग करके एक नोड जोड़ता है। यदि उस नेमस्पेस URI और उस स्थानीय नाम के साथ एक नोड पहले से ही इस मानचित्र में मौजूद है, तो इसे नए नोड से बदल दिया जाता है। नोड को अपने आप बदलने से कोई प्रभाव नहीं पड़ता है।
+उसके namespaceURI और localName का उपयोग करके एक नोड जोड़ता है। यदि इस मानचित्र में उसी नेमस्पेस URI और स्थानीय नाम वाला नोड पहले से मौजूद है, तो उसे नए नोड से प्रतिस्थापित किया जाता है। स्वयं नोड को प्रतिस्थापित करने से कोई प्रभाव नहीं पड़ता।
 
 ```csharp
 public Attr SetNamedItemNS(Attr item)
@@ -16,17 +16,17 @@ public Attr SetNamedItemNS(Attr item)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| item | Attr | विशेषता। |
+| item | Attr | गुण। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-विशेषता।
+गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

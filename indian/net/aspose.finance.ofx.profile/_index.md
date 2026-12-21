@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Profile
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.Profile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
 description: 
 type: docs
 weight: 130
@@ -8,72 +8,72 @@ url: /hi/net/aspose.finance.ofx.profile/
 ---
 
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [AbstractMessageSet](./abstractmessageset/) | संदेश सेट संबंधित वर्गों का सार आधार वर्ग। |
-| [AbstractMessageSetVersion](./abstractmessagesetversion/) | संदेश सेट कार्यान्वयन संबंधित वर्गों का सार आधार वर्ग |
-| [BankMessageSet](./bankmessageset/) | बैंकिंग के लिए संदेश सेट. |
-| [BankMessageSetV1](./bankmessagesetv1/) | बैंक संदेश सेट का संस्करण 1. |
-| [BillPayMessageSet](./billpaymessageset/) | बिल भुगतान संदेश सेट. |
-| [BillPayMessageSetV1](./billpaymessagesetv1/) | बिल भुगतान संदेश सेट का संस्करण 1. |
-| [ClientEnroll](./clientenroll/) | क्लाइंट-आधारित नामांकन समर्थित. |
-| [CreditcardMessageSet](./creditcardmessageset/) | क्रेडिट कार्ड संदेश सेट क्लास. |
-| [CreditcardMessageSetV1](./creditcardmessagesetv1/) | क्रेडिट कार्ड संदेश सेट का संस्करण 1 |
-| [EmailMessageSet](./emailmessageset/) | ईमेल संदेश सेट। |
-| [EmailMessageSetV1](./emailmessagesetv1/) | ईमेल संदेश सेट का संस्करण 1. |
-| [EmailProfile](./emailprofile/) | ईमेल प्रोफ़ाइल वर्ग. |
-| [ImageMessageSet](./imagemessageset/) | छवि संदेश सेट। |
-| [ImageMessageSetV1](./imagemessagesetv1/) | छवि संदेश सेट का संस्करण 1. |
-| [ImageProfile](./imageprofile/) | छवि प्रोफ़ाइल वर्ग. |
-| [InterTransferMessageSet](./intertransfermessageset/) | इंटरबैंक ट्रांसफर संदेश सेट। |
-| [InterTransferMessageSetV1](./intertransfermessagesetv1/) | इंटरबैंक ट्रांसफर संदेश सेट का संस्करण 1. |
-| [InvestmentStatementMessageSet](./investmentstatementmessageset/) | निवेश विवरण संदेश सेट। |
-| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1/) | निवेश विवरण संदेश सेट का संस्करण 1. |
-| [LoanMessageSet](./loanmessageset/) | ऋण संदेश सेट। |
-| [LoanMessageSetV1](./loanmessagesetv1/) | ऋण संदेश सेट का संस्करण 1. |
-| [MessageSetCore](./messagesetcore/) | सामान्य संदेश सेट सूचना वर्ग। |
-| [MessageSetList](./messagesetlist/) | संदेश सेट सूची सूचना वर्ग। |
-| [OtherEnroll](./otherenroll/) | कुछ अन्य नामांकन प्रक्रिया |
-| [PresentmentDirMessageSet](./presentmentdirmessageset/) | बिलर निर्देशिका संदेश सेट. |
-| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1/) | बिलर निर्देशिका संदेश सेट का संस्करण 1. |
-| [PresentmentDirProfile](./presentmentdirprofile/) | बिलर निर्देशिका प्रोफ़ाइल वर्ग. |
-| [PresentmentDlvMessageSet](./presentmentdlvmessageset/) | बिलर वितरण संदेश सेट. |
-| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1/) | बिलर वितरण संदेश सेट का संस्करण 1. |
-| [PresentmentDlvProfile](./presentmentdlvprofile/) | बिलर डिलीवरी प्रोफ़ाइल क्लास. |
-| [ProfileMessageSet](./profilemessageset/) | प्रोफ़ाइल संदेश सेट. |
-| [ProfileMessageSetV1](./profilemessagesetv1/) |  |
-| [ProfileRequest](./profilerequest/) | एक प्रोफ़ाइल अनुरोध इंगित करता है कि ग्राहक कौन से प्रोफ़ाइल घटक चाहता है। यह यह भी बताता है कि क्लाइंट की रूटिंग क्षमता क्या है। FI द्वारा लौटाई गई प्रोफ़ाइल अनुरोधित रूटिंग शैली के साथ संगत होनी चाहिए, या सर्वर एक त्रुटि लौटाता है। |
-| [ProfileResponse](./profileresponse/) | प्रोफ़ाइल प्रतिक्रिया वर्ग. |
-| [ProfileTransactionRequest](./profiletransactionrequest/) | प्रोफ़ाइल लेन-देन अनुरोध वर्ग. |
-| [ProfileTransactionResponse](./profiletransactionresponse/) | प्रोफ़ाइल लेन-देन प्रतिक्रिया वर्ग. |
-| [SecurityListMessageSet](./securitylistmessageset/) | सुरक्षा जानकारी संदेश सेट. |
-| [SecurityListMessageSetV1](./securitylistmessagesetv1/) | सुरक्षा जानकारी संदेश सेट का संस्करण 1. |
-| [SignonInfo](./signoninfo/) | साइनऑन सूचना वर्ग। |
-| [SignonMessageSet](./signonmessageset/) | साइनऑन संदेश सेट। |
-| [SignonMessageSetV1](./signonmessagesetv1/) | साइनऑन संदेश सेट का संस्करण 1. |
-| [SignupMessageSet](./signupmessageset/) | साइनअप संदेश सेट. |
-| [SignupMessageSetV1](./signupmessagesetv1/) | साइनअप संदेश सेट का संस्करण 1. |
-| [StopCheckProfile](./stopcheckprofile/) | प्रोफाइल क्लास चेक करना बंद करें। |
-| [Tax1098MessageSet](./tax1098messageset/) | टैक्स 1098 संदेश सेट। |
-| [Tax1098MessageSetV1](./tax1098messagesetv1/) | टैक्स 1098 संदेश सेट का संस्करण 1.. |
-| [Tax1099MessageSet](./tax1099messageset/) | टैक्स 1099 संदेश सेट। |
-| [Tax1099MessageSetV1](./tax1099messagesetv1/) | टैक्स 1099 संदेश सेट का संस्करण 1. |
-| [TaxW2MessageSet](./taxw2messageset/) | कर W2 संदेश सेट। |
-| [TaxW2MessageSetV1](./taxw2messagesetv1/) | कर W2 संदेश सेट का संस्करण 1. |
-| [TransferProfile](./transferprofile/) | इंट्राबैंक ट्रांसफ़र प्रोफ़ाइल क्लास. |
-| [WebEnroll](./webenroll/) | वेब आधारित नामांकन समर्थित. |
-| [WireTransferMessageSet](./wiretransfermessageset/) | वायर ट्रांसफर संदेश सेट। |
-| [WireTransferMessageSetV1](./wiretransfermessagesetv1/) | वायर ट्रांसफर संदेश सेट का संस्करण 1. |
-## गणना
+| [AbstractMessageSet](./abstractmessageset) | संदेश सेट से संबंधित वर्गों का सारभूत आधार वर्ग। |
+| [AbstractMessageSetVersion](./abstractmessagesetversion) | संदेश सेट कार्यान्वयन से संबंधित वर्गों का सारभूत आधार वर्ग। |
+| [BankMessageSet](./bankmessageset) | बैंकिंग के लिए संदेश सेट। |
+| [BankMessageSetV1](./bankmessagesetv1) | बैंक संदेश सेट का संस्करण 1। |
+| [BillPayMessageSet](./billpaymessageset) | बिल भुगतान संदेश सेट। |
+| [BillPayMessageSetV1](./billpaymessagesetv1) | बिल भुगतान संदेश सेट का संस्करण 1। |
+| [ClientEnroll](./clientenroll) | क्लाइंट-आधारित नामांकन समर्थित है। |
+| [CreditcardMessageSet](./creditcardmessageset) | क्रेडिट कार्ड संदेश सेट वर्ग। |
+| [CreditcardMessageSetV1](./creditcardmessagesetv1) | क्रेडिट कार्ड संदेश सेट का संस्करण 1। |
+| [EmailMessageSet](./emailmessageset) | ईमेल संदेश सेट। |
+| [EmailMessageSetV1](./emailmessagesetv1) | ईमेल संदेश सेट का संस्करण 1। |
+| [EmailProfile](./emailprofile) | ईमेल प्रोफ़ाइल वर्ग। |
+| [ImageMessageSet](./imagemessageset) | छवि संदेश सेट। |
+| [ImageMessageSetV1](./imagemessagesetv1) | छवि संदेश सेट का संस्करण 1। |
+| [ImageProfile](./imageprofile) | छवि प्रोफ़ाइल वर्ग। |
+| [InterTransferMessageSet](./intertransfermessageset) | इंटरबैंक ट्रांसफ़र संदेश सेट। |
+| [InterTransferMessageSetV1](./intertransfermessagesetv1) | इंटरबैंक ट्रांसफ़र संदेश सेट का संस्करण 1। |
+| [InvestmentStatementMessageSet](./investmentstatementmessageset) | निवेश विवरण संदेश सेट। |
+| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1) | निवेश विवरण संदेश सेट का संस्करण 1। |
+| [LoanMessageSet](./loanmessageset) | ऋण संदेश सेट। |
+| [LoanMessageSetV1](./loanmessagesetv1) | ऋण संदेश सेट का संस्करण 1। |
+| [MessageSetCore](./messagesetcore) | सामान्य संदेश सेट सूचना वर्ग। |
+| [MessageSetList](./messagesetlist) | संदेश सेट सूची सूचना वर्ग। |
+| [OtherEnroll](./otherenroll) | कुछ अन्य नामांकन प्रक्रिया |
+| [PresentmentDirMessageSet](./presentmentdirmessageset) | बिलर निर्देशिका संदेश सेट। |
+| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1) | संस्करण 1 का biller directory message set। |
+| [PresentmentDirProfile](./presentmentdirprofile) | biller directory profile class। |
+| [PresentmentDlvMessageSet](./presentmentdlvmessageset) | biller delivery message set। |
+| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1) | संस्करण 1 का biller delivery message set। |
+| [PresentmentDlvProfile](./presentmentdlvprofile) | biller delivery profile class। |
+| [ProfileMessageSet](./profilemessageset) | Profile message set। |
+| [ProfileMessageSetV1](./profilemessagesetv1) |  |
+| [ProfileRequest](./profilerequest) | एक profile request यह दर्शाता है कि क्लाइंट कौन से profile components चाहता है। यह यह भी दर्शाता है कि क्लाइंट की routing क्षमता क्या है। FI द्वारा लौटाए गए Profiles को अनुरोधित routing शैली के साथ संगत होना चाहिए, या सर्वर एक त्रुटि लौटाता है। |
+| [ProfileResponse](./profileresponse) | Profile response class। |
+| [ProfileTransactionRequest](./profiletransactionrequest) | Profile transaction request class। |
+| [ProfileTransactionResponse](./profiletransactionresponse) | Profile transaction response class। |
+| [SecurityListMessageSet](./securitylistmessageset) | Security information message set। |
+| [SecurityListMessageSetV1](./securitylistmessagesetv1) | संस्करण 1 का Security information message set। |
+| [SignonInfo](./signoninfo) | Signon information class। |
+| [SignonMessageSet](./signonmessageset) | Signon message set। |
+| [SignonMessageSetV1](./signonmessagesetv1) | संस्करण 1 का signon message set। |
+| [SignupMessageSet](./signupmessageset) | Signup message set। |
+| [SignupMessageSetV1](./signupmessagesetv1) | संस्करण 1 का signup message set। |
+| [StopCheckProfile](./stopcheckprofile) | Stop check profile class। |
+| [Tax1098MessageSet](./tax1098messageset) | Tax 1098 message set। |
+| [Tax1098MessageSetV1](./tax1098messagesetv1) | संस्करण 1 का tax 1098 message set। |
+| [Tax1099MessageSet](./tax1099messageset) | Tax 1099 message set। |
+| [Tax1099MessageSetV1](./tax1099messagesetv1) | संस्करण 1 का tax 1099 message set। |
+| [TaxW2MessageSet](./taxw2messageset) | Tax W2 message set। |
+| [TaxW2MessageSetV1](./taxw2messagesetv1) | संस्करण 1 का tax W2 message set। |
+| [TransferProfile](./transferprofile) | Intrabank transfer profile class। |
+| [WebEnroll](./webenroll) | वेब-आधारित नामांकन समर्थित है। |
+| [WireTransferMessageSet](./wiretransfermessageset) | वायर ट्रांसफ़र संदेश सेट। |
+| [WireTransferMessageSetV1](./wiretransfermessagesetv1) | वायर ट्रांसफ़र संदेश सेट का संस्करण 1। |
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [CharTypeEnum](./chartypeenum/) | पासवर्ड में अनुमत वर्णों का प्रकार एनम। |
-| [ClientRoutingEnum](./clientroutingenum/) | क्लाइंट रूटिंग एनम. |
-| [DaysEnum](./daysenum/) | सप्ताह का दिन एनम। |
-| [SecurityEnum](./securityenum/) | सुरक्षा स्तर एनम. |
-| [SyncEnum](./syncenum/) | तुल्यकालन मोड एनम. |
+| [CharTypeEnum](./chartypeenum) | पासवर्ड में अनुमत अक्षरों का प्रकार एनीम। |
+| [ClientRoutingEnum](./clientroutingenum) | क्लाइंट रूटिंग एनीम। |
+| [DaysEnum](./daysenum) | सप्ताह के दिन का एनीम। |
+| [SecurityEnum](./securityenum) | सुरक्षा स्तर एनीम। |
+| [SyncEnum](./syncenum) | समकालिकरण मोड एनीम। |
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

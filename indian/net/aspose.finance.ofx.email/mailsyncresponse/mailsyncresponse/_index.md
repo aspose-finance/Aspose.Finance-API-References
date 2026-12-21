@@ -1,23 +1,23 @@
 ---
-title: MailSyncResponse.MailSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: MailSyncResponse नर्मत. क एक नय उदहरण शुरू करत हैMailSyncResponse वर्ग.
+title: "MailSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है MailSyncResponseaspose.finance.ofx.email/mailsyncresponse क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.email/mailsyncresponse/mailsyncresponse/
 ---
 ## MailSyncResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`MailSyncResponse`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`MailSyncResponse`](../../mailsyncresponse) क्लास का।
 
 ```csharp
 public MailSyncResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MailSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Email](../../mailsyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [MailSyncResponse](../../mailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../mailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

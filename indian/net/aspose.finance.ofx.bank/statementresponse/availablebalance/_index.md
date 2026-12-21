@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.AvailableBalance
-second_title: Aspose.Finance for .NET API Reference
-description: StatementResponse संपत्त. से प्रप्त य सेट करत हैAvailableBalance .
+title: "AvailableBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AvailableBalanceaspose.finance.ofx.bank/statementresponse/availablebalance का from सेट या प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/statementresponse/availablebalance/
 ---
 ## StatementResponse.AvailableBalance property
 
-से प्राप्त या सेट करता है`AvailableBalance` .
+प्राप्त करता है या सेट करता है `AvailableBalance` का from।
 
 ```csharp
 public AvailableBalance AvailableBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AvailableBalance](../../../aspose.finance.ofx/availablebalance/)
-* class [StatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AvailableBalance](../../../aspose.finance.ofx/availablebalance)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

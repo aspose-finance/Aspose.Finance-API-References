@@ -1,23 +1,23 @@
 ---
-title: Currency.CurrencyRate
-second_title: Aspose.Finance for .NET API Reference
-description: Currency संपत्त. दशमलव अंकन में अनुपत प्रप्त य सेट करत है
+title: "CurrencyRate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "दशमलव संकेतन में अनुपात को प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/currency/currencyrate/
 ---
 ## Currency.CurrencyRate property
 
-दशमलव अंकन में अनुपात प्राप्त या सेट करता है।
+अनुपात को प्राप्त करता है या सेट करता है, दशमलव नोटेशन में.
 
 ```csharp
 public string CurrencyRate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Currency](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../currency/)
-* सभा [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.Memo
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. अतरक्त जनकर प्रप्त य सेट करत है
+title: "Memo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है अतिरिक्त जानकारी।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx/statementtransaction/memo/
 ---
 ## StatementTransaction.Memo property
 
-अतिरिक्त जानकारी प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है अतिरिक्त जानकारी।
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

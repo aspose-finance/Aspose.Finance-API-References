@@ -1,28 +1,28 @@
 ---
-title: NodeList.GetEnumerator
-second_title: Aspose.Finance for .NET API Reference
-description: NodeList तरक. एक एन्यूमरेटर लटत है ज सूच के मध्यम से पुनरवृत करत है
+title: "GetEnumerator"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सूची के माध्यम से इटररेट करने वाला एनेमरेटर लौटाता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl.dom/nodelist/getenumerator/
 ---
 ## NodeList.GetEnumerator method
 
-एक एन्यूमरेटर लौटाता है जो सूची के माध्यम से पुनरावृति करता है।
+सूची के माध्यम से इटररेट करने वाला एनेमरेटर लौटाता है।
 
 ```csharp
 public IEnumerator<Node> GetEnumerator()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक प्रगणक जिसका उपयोग सूची के माध्यम से पुनरावृति करने के लिए किया जा सकता है।
+एक एनोमरेटर जो सूची के माध्यम से इटरेट करने के लिए उपयोग किया जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../../node/)
-* class [NodeList](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

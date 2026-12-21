@@ -1,23 +1,23 @@
 ---
-title: CreditcardMessageSetV1.CreditcardMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैCreditcardMessageSetV1 वर्ग.
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessagesetv1 क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/creditcardmessagesetv1/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`CreditcardMessageSetV1`](../) वर्ग.
+[`CreditcardMessageSetV1`](../../creditcardmessagesetv1) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CreditcardMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditcardMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: FindBillerResponse.UpdateDate
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerResponse संपत्त. नर्देशक में प्रवष्टयं में अंतम जड़ य संशधन क तथ और समय प्रप्त य सेट करत है चहे वह इस प्रतक्रय क हस्स ह य नहं
+title: "UpdateDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डायरेक्टरी में प्रविष्टियों के अंतिम जोड़ या संशोधन की तिथि और समय प्राप्त करता है या सेट करता है, चाहे वह इस प्रतिक्रिया का हिस्सा हो या न हो।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate/
 ---
 ## FindBillerResponse.UpdateDate property
 
-निर्देशिका में प्रविष्टियों में अंतिम जोड़ या संशोधन की तिथि और समय प्राप्त या सेट करता है, चाहे वह इस प्रतिक्रिया का हिस्सा हो या नहीं।
+डायरेक्टरी में प्रविष्टियों के अंतिम जोड़ या संशोधन की तिथि और समय प्राप्त करता है या सेट करता है, चाहे यह प्रतिक्रिया का हिस्सा हो या न हो।
 
 ```csharp
 public string UpdateDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FindBillerResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [FindBillerResponse](../../findbillerresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

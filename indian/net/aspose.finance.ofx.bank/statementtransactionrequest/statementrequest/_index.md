@@ -1,24 +1,24 @@
 ---
-title: StatementTransactionRequest.StatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransactionRequest संपत्त. ह जत है य सेट करत हैStatementRequest .
+title: "StatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "`StatementRequestaspose.finance.ofx.bank/statementtransactionrequest/statementrequest` को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/statementtransactionrequest/statementrequest/
 ---
 ## StatementTransactionRequest.StatementRequest property
 
-हो जाता है या सेट करता है`StatementRequest` .
+`StatementRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public StatementRequest StatementRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementRequest](../../statementrequest/)
-* class [StatementTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* class [StatementTransactionRequest](../../statementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

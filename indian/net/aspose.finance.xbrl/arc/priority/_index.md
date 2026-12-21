@@ -1,23 +1,23 @@
 ---
-title: Arc.Priority
-second_title: Aspose.Finance for .NET API Reference
-description: Arc संपत्त. चप क प्रथमकत प्रप्त य सेट करत है
+title: "Priority"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Arc की प्राथमिकता प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl/arc/priority/
 ---
 ## Arc.Priority property
 
-चाप की प्राथमिकता प्राप्त या सेट करता है।
+Arc की प्राथमिकता प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Priority { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Arc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arc/)
-* सभा [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

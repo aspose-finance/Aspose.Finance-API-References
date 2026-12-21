@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.ServiceProviderName
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. सेव प्रदत क नम प्रप्त य सेट करत है
+title: "ServiceProviderName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेवा प्रदाता का नाम प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/serviceprovidername/
 ---
 ## MessageSetCore.ServiceProviderName property
 
-सेवा प्रदाता का नाम प्राप्त या सेट करता है।
+सेवा प्रदाता का नाम प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ServiceProviderName { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

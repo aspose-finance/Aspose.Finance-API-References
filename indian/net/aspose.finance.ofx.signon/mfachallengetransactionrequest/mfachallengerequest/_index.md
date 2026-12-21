@@ -1,24 +1,24 @@
 ---
-title: MFAChallengeTransactionRequest.MFAChallengeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeTransactionRequest संपत्त. ह जत है य सेट करत हैMFAChallengeRequest .
+title: "एमएफए चुनौती अनुरोध"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/
 ---
 ## MFAChallengeTransactionRequest.MFAChallengeRequest property
 
-हो जाता है या सेट करता है`MFAChallengeRequest` .
+`MFAChallengeRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public MFAChallengeRequest MFAChallengeRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MFAChallengeRequest](../../mfachallengerequest/)
-* class [MFAChallengeTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* class [MFAChallengeTransactionRequest](../../mfachallengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

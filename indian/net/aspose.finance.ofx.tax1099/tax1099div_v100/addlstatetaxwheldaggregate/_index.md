@@ -1,24 +1,24 @@
 ---
-title: Tax1099DIV_V100.AddlStateTaxWheldAggregate
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099DIV_V100 संपत्त. ह जत है य सेट करत हैAddlStateTaxWheldAggregate .
+title: "AddlStateTaxWheldAggregate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099div_v100/addlstatetaxwheldaggregate को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099div_v100/addlstatetaxwheldaggregate/
 ---
 ## Tax1099DIV_V100.AddlStateTaxWheldAggregate property
 
-हो जाता है या सेट करता है`AddlStateTaxWheldAggregate` .
+`AddlStateTaxWheldAggregate` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate/)
-* class [Tax1099DIV_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate)
+* class [Tax1099DIV_V100](../../tax1099div_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

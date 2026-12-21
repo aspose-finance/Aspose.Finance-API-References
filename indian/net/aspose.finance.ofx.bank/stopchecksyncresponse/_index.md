@@ -1,39 +1,39 @@
 ---
-title: Class StopCheckSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StopCheckSyncResponse कक्ष. स्टप चेक संक्रनइज़ेशन रस्पंस क्लस
+title: "StopCheckSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टॉप चेक समन्वयन प्रतिक्रिया क्लास।"
 type: docs
 weight: 750
 url: /hi/net/aspose.finance.ofx.bank/stopchecksyncresponse/
 ---
 ## StopCheckSyncResponse class
 
-स्टॉप चेक सिंक्रोनाइज़ेशन रिस्पांस क्लास।
+स्टॉप चेक समन्वयन प्रतिक्रिया क्लास।
 
 ```csharp
 public class StopCheckSyncResponse : AbstractSyncResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [StopCheckSyncResponse](stopchecksyncresponse/)() | का एक नया उदाहरण शुरू करता है`StopCheckSyncResponse` वर्ग. |
+| [StopCheckSyncResponse](stopchecksyncresponse)() | एक नया उदाहरण प्रारंभ करता है [`StopCheckSyncResponse`](../stopchecksyncresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopchecksyncresponse/bankaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | हां, यदि तुल्यकालन अनुरोध में टोकन सर्वर की इतिहास तालिका में सबसे पुरानी प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएं खो गई हैं। नहीं यदि तुल्यकालन अनुरोध में टोकन सर्वर के टोकन से नया है या मेल खाता है इतिहास तालिका. |
-| [OfxExtension](../../aspose.finance.ofx.bank/stopchecksyncresponse/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [StopCheckTransactionResponses](../../aspose.finance.ofx.bank/stopchecksyncresponse/stopchecktransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`StopCheckTransactionResponse`](../stopchecktransactionresponse/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | नया तुल्यकालन टोकन प्राप्त या सेट करता है। |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopchecksyncresponse/bankaccountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का from प्राप्त करता है या सेट करता है। |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | हाँ यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में सबसे पहले प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएँ खो गई हैं। नहीं यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में टोकन से नया या मेल खाता है। |
+| [OfxExtension](../../aspose.finance.ofx.bank/stopchecksyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [StopCheckTransactionResponses](../../aspose.finance.ofx.bank/stopchecksyncresponse/stopchecktransactionresponses) { get; set; } | प्राप्त करता है या सेट करता है [`StopCheckTransactionResponse`](../stopchecktransactionresponse) का संग्रह। |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | नया सिंक्रनाइज़ेशन टोकन प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

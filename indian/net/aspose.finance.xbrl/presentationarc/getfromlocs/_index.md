@@ -1,28 +1,28 @@
 ---
-title: PresentationArc.GetFromLocs
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationArc तरक. से क संग्रह प्रप्त करत हैLoc मेंPresentationArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentationArcaspose.finance.xbrl/presentationarc में Locaspose.finance.xbrl/loc का संग्रह प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/presentationarc/getfromlocs/
 ---
 ## PresentationArc.GetFromLocs method
 
-से का संग्रह प्राप्त करता है[`Loc`](../../loc/) में[`PresentationArc`](../) .
+[`Loc`](../../loc) से [`PresentationArc`](../../presentationarc) में संग्रह प्राप्त करता है।
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-से का संग्रह[`Loc`](../../loc/).
+[`Loc`](../../loc) से संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Loc](../../loc/)
-* class [PresentationArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../presentationarc/)
-* सभा [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

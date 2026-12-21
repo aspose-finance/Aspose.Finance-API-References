@@ -1,28 +1,28 @@
 ---
-title: XbrlInstanceCollection.GetEnumerator
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection तरक. एक एन्यूमरेटर लटत है ज संग्रह के मध्यम से पुनरवृत करत है
+title: "GetEnumerator"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह के माध्यम से इटररेट करने वाला एक एन्यूमरेटर लौटाता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl/xbrlinstancecollection/getenumerator/
 ---
 ## XbrlInstanceCollection.GetEnumerator method
 
-एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है।
+संग्रह के माध्यम से इटररेट करने वाला एक एन्यूमरेटर लौटाता है।
 
 ```csharp
 public IEnumerator<XbrlInstance> GetEnumerator()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-एक प्रगणक जिसका उपयोग संग्रह के माध्यम से पुनरावृति करने के लिए किया जा सकता है।
+एक इटरेटर जो संग्रह के माध्यम से पुनरावृत्ति करने के लिए उपयोग किया जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

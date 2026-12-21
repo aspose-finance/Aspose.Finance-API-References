@@ -1,24 +1,24 @@
 ---
-title: SecurityList.SecurityInfos
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityList संपत्त. क संग्रह प्रप्त य सेट करत हैMutualFundInfo यStockInfo यOptionInfo यDebtInfo यOtherInfo .
+title: "SecurityInfos"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo या StockInfoaspose.finance.ofx.securitieslist/stockinfo या OptionInfoaspose.finance.ofx.securitieslist/optioninfo या DebtInfoaspose.finance.ofx.securitieslist/debtinfo या OtherInfoaspose.finance.ofx.securitieslist/otherinfo का संग्रह।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.securitieslist/securitylist/securityinfos/
 ---
 ## SecurityList.SecurityInfos property
 
-का संग्रह प्राप्त या सेट करता है[`MutualFundInfo`](../../mutualfundinfo/) या[`StockInfo`](../../stockinfo/) या[`OptionInfo`](../../optioninfo/) या[`DebtInfo`](../../debtinfo/) या[`OtherInfo`](../../otherinfo/) .
+प्राप्त करता है या सेट करता है [`MutualFundInfo`](../../mutualfundinfo) या [`StockInfo`](../../stockinfo) या [`OptionInfo`](../../optioninfo) या [`DebtInfo`](../../debtinfo) या [`OtherInfo`](../../otherinfo) का संग्रह।
 
 ```csharp
 public List<AbstractSecurityInfo> SecurityInfos { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSecurityInfo](../../abstractsecurityinfo/)
-* class [SecurityList](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../securitylist/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractSecurityInfo](../../abstractsecurityinfo)
+* class [SecurityList](../../securitylist)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

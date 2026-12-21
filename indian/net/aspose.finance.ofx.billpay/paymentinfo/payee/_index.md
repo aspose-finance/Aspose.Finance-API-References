@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.Payee
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInfo संपत्त. पूर्ण ह जत है य सेट करत हैPayee बलंग जनकर.
+title: "प्राप्तकर्ता"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है पूर्ण Payeeaspose.finance.ofx.billpay/paymentinfo/payee बिलिंग जानकारी."
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.billpay/paymentinfo/payee/
 ---
 ## PaymentInfo.Payee property
 
-पूर्ण हो जाता है या सेट करता है`Payee` बिलिंग जानकारी.
+प्राप्त करता है या सेट करता है पूर्ण `Payee` बिलिंग जानकारी.
 
 ```csharp
 public Payee Payee { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Payee](../../../aspose.finance.ofx/payee/)
-* class [PaymentInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [Payee](../../../aspose.finance.ofx/payee)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

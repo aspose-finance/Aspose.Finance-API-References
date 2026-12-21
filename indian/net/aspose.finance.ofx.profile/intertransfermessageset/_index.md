@@ -1,35 +1,35 @@
 ---
-title: Class InterTransferMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.InterTransferMessageSet कक्ष. इंटरबैंक ट्रंसफर संदेश सेट
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंटरबैंक ट्रांसफ़र संदेश सेट।"
 type: docs
 weight: 4550
 url: /hi/net/aspose.finance.ofx.profile/intertransfermessageset/
 ---
 ## InterTransferMessageSet class
 
-इंटरबैंक ट्रांसफर संदेश सेट।
+इंटरबैंक ट्रांसफ़र संदेश सेट।
 
 ```csharp
 public class InterTransferMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InterTransferMessageSet](intertransfermessageset/)() | का एक नया उदाहरण शुरू करता है`InterTransferMessageSet` वर्ग. |
+| [InterTransferMessageSet](intertransfermessageset)() | एक नया उदाहरण प्रारंभ करता है [`InterTransferMessageSet`](../intertransfermessageset) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1/) { get; set; } | हो जाता है या सेट करता है[`InterTransferMessageSetV1`](./intertransfermessagesetv1/) . |
+| [InterTransferMessageSetV1](../../aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1) { get; set; } | `[`InterTransferMessageSetV1`](./intertransfermessagesetv1)` को प्राप्त या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

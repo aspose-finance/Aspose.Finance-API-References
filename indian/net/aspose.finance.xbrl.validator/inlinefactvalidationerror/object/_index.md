@@ -1,24 +1,24 @@
 ---
-title: InlineFactValidationError.Object
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFactValidationError संपत्त. ह जत हैFactऑब्जेक्ट जसमें सत्यपन त्रुट है.
+title: "Object"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वैलिडेशन त्रुटि वाले Factaspose.finance.xbrl/fact ऑब्जेक्ट को प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.validator/inlinefactvalidationerror/object/
 ---
 ## InlineFactValidationError.Object property
 
-हो जाता है[`Fact`](../../../aspose.finance.xbrl/fact/)ऑब्जेक्ट जिसमें सत्यापन त्रुटि है.
+[`Fact`](../../../aspose.finance.xbrl/fact) ऑब्जेक्ट को प्राप्त करता है जिसमें वैलिडेशन त्रुटि है।
 
 ```csharp
 public InlineFact Object { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact/)
-* class [InlineFactValidationError](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact)
+* class [InlineFactValidationError](../../inlinefactvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

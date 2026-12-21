@@ -1,31 +1,31 @@
 ---
-title: Enum InvestmentAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InvestmentAccountEnum एनुम. नवेश खत प्रकर एनम.
+title: "InvestmentAccountEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Investment account type एनम।"
 type: docs
 weight: 3650
 url: /hi/net/aspose.finance.ofx/investmentaccountenum/
 ---
 ## InvestmentAccountEnum enumeration
 
-निवेश खाता प्रकार एनम.
+Investment account type एनम।
 
 ```csharp
 public enum InvestmentAccountEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | व्यक्तिगत खाता। |
 | JOINT | `1` | संयुक्त खाता। |
-| TRUST | `2` | ट्रस्ट खाता. |
-| CORPORATE | `3` | कॉर्पोरेट खाता. |
+| TRUST | `2` | ट्रस्ट खाता। |
+| CORPORATE | `3` | कॉरपोरेट खाता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

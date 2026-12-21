@@ -1,23 +1,23 @@
 ---
-title: PeriodToDate.PeriodToDate
-second_title: Aspose.Finance for .NET API Reference
-description: PeriodToDate नर्मत. क एक नय उदहरण शुरू करत हैPeriodToDate वर्ग.
+title: "PeriodToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नया उदाहरण प्रारंभ करता है PeriodToDateaspose.finance.ofx.investment/periodtodate क्लास."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/periodtodate/periodtodate/
 ---
 ## PeriodToDate constructor
 
-का एक नया उदाहरण शुरू करता है[`PeriodToDate`](../) वर्ग.
+नया उदाहरण प्रारंभ करता है [`PeriodToDate`](../../periodtodate) क्लास.
 
 ```csharp
 public PeriodToDate()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PeriodToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* सभा [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

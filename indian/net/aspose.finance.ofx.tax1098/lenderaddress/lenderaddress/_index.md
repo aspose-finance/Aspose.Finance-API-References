@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.LenderAddress
-second_title: Aspose.Finance for .NET API Reference
-description: LenderAddress नर्मत. क एक नय उदहरण शुरू करत हैLenderAddress वर्ग.
+title: "LenderAddress"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण बनाता है LenderAddressaspose.finance.ofx.tax1098/lenderaddress क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.tax1098/lenderaddress/lenderaddress/
 ---
 ## LenderAddress constructor
 
-का एक नया उदाहरण शुरू करता है[`LenderAddress`](../) वर्ग.
+एक नया उदाहरण बनाता है [`LenderAddress`](../../lenderaddress) क्लास का।
 
 ```csharp
 public LenderAddress()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LenderAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* सभा [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringInterModResponse.InterResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterModResponse संपत्त. ह जत है य सेट करत हैInterResponse .
+title: "InterResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है InterResponseaspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/interresponse/
 ---
 ## RecurringInterModResponse.InterResponse property
 
-हो जाता है या सेट करता है`InterResponse` .
+`InterResponse` का प्राप्त करता है या सेट करता है।
 
 ```csharp
 public InterResponse InterResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterResponse](../../interresponse/)
-* class [RecurringInterModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* class [RecurringInterModResponse](../../recurringintermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,38 +1,38 @@
 ---
-title: Class RecurringPaymentRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentRequest कक्ष. आवर्त भुगतन अनुरध वर्ग.
+title: "RecurringPaymentRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती भुगतान अनुरोध वर्ग।"
 type: docs
 weight: 1320
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentrequest/
 ---
 ## RecurringPaymentRequest class
 
-आवर्ती भुगतान अनुरोध वर्ग.
+आवर्ती भुगतान अनुरोध वर्ग।
 
 ```csharp
 public class RecurringPaymentRequest : AbstractRecurringPaymentRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringPaymentRequest](recurringpaymentrequest/)() | का एक नया उदाहरण शुरू करता है`RecurringPaymentRequest` वर्ग. |
+| [RecurringPaymentRequest](recurringpaymentrequest)() | एक नया उदाहरण प्रारंभ करता है [`RecurringPaymentRequest`](../recurringpaymentrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount/) { get; set; } | अंतिम भुगतान की राशि प्राप्त या सेट करता है। |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount/) { get; set; } | प्रारंभिक भुगतान की राशि प्राप्त या सेट करता है। |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo/) { get; set; } | हो जाता है या सेट करता है[`PaymentInfo`](./paymentinfo/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions/) { get; set; } | हो जाता है या सेट करता है[`RecurringInstructions`](./recurringinstructions/) . |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount) { get; set; } | अंतिम भुगतान की राशि को प्राप्त करता है या सेट करता है। |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount) { get; set; } | प्रारंभिक भुगतान की राशि को प्राप्त करता है या सेट करता है। |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo) को प्राप्त करता है या सेट करता है। |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: Concept.GetLabel
-second_title: Aspose.Finance for .NET API Reference
-description: Concept तरक. लेबल लंक से अवधरण क लेबल प्रप्त करत है
+title: "GetLabel"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Label लिंक से concept का लेबल प्राप्त करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.xbrl/concept/getlabel/
 ---
 ## Concept.GetLabel method
 
-लेबल लिंक से अवधारणा का लेबल प्राप्त करता है।
+Label लिंक से concept का लेबल प्राप्त करता है।
 
 ```csharp
 public string GetLabel(string preferredLabel)
@@ -18,14 +18,14 @@ public string GetLabel(string preferredLabel)
 | --- | --- | --- |
 | preferredLabel | String | पसंदीदा लेबल। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-अवधारणा लेबल।
+संकल्पना लेबल।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

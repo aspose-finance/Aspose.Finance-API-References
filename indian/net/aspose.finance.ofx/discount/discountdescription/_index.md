@@ -1,23 +1,23 @@
 ---
-title: Discount.DiscountDescription
-second_title: Aspose.Finance for .NET API Reference
-description: Discount संपत्त. छूट ववरण प्रप्त य सेट करत है
+title: "DiscountDescription"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है छूट विवरण।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/discount/discountdescription/
 ---
 ## Discount.DiscountDescription property
 
-छूट विवरण प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है छूट विवरण।
 
 ```csharp
 public string DiscountDescription { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Discount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../discount/)
-* सभा [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

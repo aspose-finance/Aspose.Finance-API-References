@@ -1,36 +1,36 @@
 ---
-title: Class AmortizationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.AmortizationRequest कक्ष. परशधन ववरण अनुरध वर्ग.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अमॉर्टाइज़ेशन स्टेटमेंट अनुरोध वर्ग."
 type: docs
 weight: 3760
 url: /hi/net/aspose.finance.ofx.loan/amortizationrequest/
 ---
 ## AmortizationRequest class
 
-परिशोधन विवरण अनुरोध वर्ग.
+अमॉर्टाइज़ेशन स्टेटमेंट अनुरोध वर्ग.
 
 ```csharp
 public class AmortizationRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest/)() | का एक नया उदाहरण शुरू करता है`AmortizationRequest` वर्ग. |
+| [AmortizationRequest](amortizationrequest)() | एक नया उदाहरण प्रारंभ करता है [`AmortizationRequest`](../amortizationrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate/) { get; set; } | लेनदेन डेटा के लिए अंतिम तिथि प्राप्त या सेट करता है। |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate/) { get; set; } | लेन-देन डेटा के लिए आरंभ तिथि प्राप्त या सेट करता है। |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि। |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | प्राप्त करता है या सेट करता है [`LoanAccount`](../../aspose.finance.ofx/loanaccount) का प्रेषक। |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | लेता है या सेट करता है लेनदेन डेटा की प्रारंभ तिथि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

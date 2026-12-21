@@ -1,31 +1,31 @@
 ---
-title: Class LabelLink
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.LabelLink कक्ष. इस वर्ग क उद्देश्य उन अवधरणओं के लए अवधरणओं और शब्दक दस्तवेज़करण और लेबल के बच संबंध शमल करन है
+title: "LabelLink"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह वर्ग अवधारणाओं और उनके लिए पाठ्य दस्तावेज़ तथा लेबल के बीच संबंधों को शामिल करने के लिए अभिप्रेत है।"
 type: docs
 weight: 7830
 url: /hi/net/aspose.finance.xbrl/labellink/
 ---
 ## LabelLink class
 
-इस वर्ग का उद्देश्य उन अवधारणाओं के लिए अवधारणाओं और शाब्दिक दस्तावेज़ीकरण और लेबल के बीच संबंध शामिल करना है।
+यह वर्ग अवधारणाओं और उनके लिए पाठ्य दस्तावेज़ तथा लेबल के बीच संबंधों को शामिल करने के लिए अभिप्रेत है।
 
 ```csharp
 public class LabelLink
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs/) { get; } | का संग्रह प्राप्त करता है[`LabelArc`](../labelarc/) . |
-| [Labels](../../aspose.finance.xbrl/labellink/labels/) { get; } | का संग्रह प्राप्त करता है[`Label`](../label/) . |
-| [Locators](../../aspose.finance.xbrl/labellink/locators/) { get; } | का संग्रह प्राप्त करता है[`Loc`](../loc/) . |
-| [Role](../../aspose.finance.xbrl/labellink/role/) { get; set; } | भूमिका प्राप्त करता है या सेट करता है। |
+| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs) { get; } | [`LabelArc`](../labelarc) का संग्रह प्राप्त करता है। |
+| [Labels](../../aspose.finance.xbrl/labellink/labels) { get; } | [`Label`](../label) का संग्रह प्राप्त करता है। |
+| [Locators](../../aspose.finance.xbrl/labellink/locators) { get; } | `[`Loc`](../loc)` का संग्रह प्राप्त करता है। |
+| [Role](../../aspose.finance.xbrl/labellink/role) { get; set; } | रोल को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

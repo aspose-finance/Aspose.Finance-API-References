@@ -1,24 +1,24 @@
 ---
-title: FootnoteLink.Locators
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink संपत्त. क संग्रह प्रप्त करत हैLoc .
+title: "Locators"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह प्राप्त करता है Locaspose.finance.xbrl/loc."
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl/footnotelink/locators/
 ---
 ## FootnoteLink.Locators property
 
-का संग्रह प्राप्त करता है[`Loc`](../../loc/) .
+संग्रह प्राप्त करता है [`Loc`](../../loc).
 
 ```csharp
 public List<Loc> Locators { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Loc](../../loc/)
-* class [FootnoteLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnotelink/)
-* सभा [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

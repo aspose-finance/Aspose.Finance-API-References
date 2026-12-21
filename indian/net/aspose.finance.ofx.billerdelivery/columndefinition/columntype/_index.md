@@ -1,23 +1,23 @@
 ---
-title: ColumnDefinition.ColumnType
-second_title: Aspose.Finance for .NET API Reference
-description: ColumnDefinition संपत्त. कलम प्रकर प्रप्त य सेट करत है
+title: "ColumnType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कॉलम प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdelivery/columndefinition/columntype/
 ---
 ## ColumnDefinition.ColumnType property
 
-कॉलम प्रकार प्राप्त या सेट करता है।
+कॉलम प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ColumnType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ColumnDefinition](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* सभा [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

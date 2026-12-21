@@ -1,7 +1,7 @@
 ---
-title: Class MarginInterest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.MarginInterest कक्ष. नवेश मर्जन ब्यज वर्ग
+title: "MarginInterest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश मार्जिन ब्याज वर्ग।"
 type: docs
 weight: 3210
 url: /hi/net/aspose.finance.ofx.investment/margininterest/
@@ -14,26 +14,26 @@ url: /hi/net/aspose.finance.ofx.investment/margininterest/
 public class MarginInterest : AbstractInvestmentTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [MarginInterest](margininterest/)() | का एक नया उदाहरण शुरू करता है`MarginInterest` वर्ग. |
+| [MarginInterest](margininterest)() | [`MarginInterest`](../margininterest) वर्ग का एक नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/margininterest/currency/) { get; set; } | हो जाता है या सेट करता है[`Currency`](./currency/) . |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | हो जाता है या सेट करता है[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency/) { get; set; } | मूल को प्राप्त या सेट करता है[`Currency`](./currency/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund/) { get; set; } | हो जाता है या सेट करता है कि लेन-देन के लिए पैसा कहां से आया या कहां गया। |
-| [Total](../../aspose.finance.ofx.investment/margininterest/total/) { get; set; } | कुल लेन-देन प्राप्त या सेट करता है। |
+| [Currency](../../aspose.finance.ofx.investment/margininterest/currency) { get; set; } | [`Currency`](./currency) को प्राप्त करता है या सेट करता है। |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | प्राप्त करता है या सेट करता है [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)। |
+| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency) { get; set; } | मूल [`Currency`](./currency) प्राप्त करता है या सेट करता है। |
+| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund) { get; set; } | लेता है या सेट करता है कि लेन‑देन के लिए पैसा कहाँ से आया या कहाँ गया। |
+| [Total](../../aspose.finance.ofx.investment/margininterest/total) { get; set; } | लेनदेन कुल प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

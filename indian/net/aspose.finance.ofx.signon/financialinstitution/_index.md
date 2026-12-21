@@ -1,35 +1,35 @@
 ---
-title: Class FinancialInstitution
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.FinancialInstitution कक्ष. वत्तय संस्थन वर्ग.
+title: "वित्तीय संस्थान"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वित्तीय संस्थान वर्ग।"
 type: docs
 weight: 5330
 url: /hi/net/aspose.finance.ofx.signon/financialinstitution/
 ---
 ## FinancialInstitution class
 
-वित्तीय संस्थान वर्ग.
+वित्तीय संस्थान वर्ग।
 
 ```csharp
 public class FinancialInstitution
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [FinancialInstitution](financialinstitution/)() | का एक नया उदाहरण शुरू करता है`FinancialInstitution` वर्ग. |
+| [FinancialInstitution](financialinstitution)() | एक नया उदाहरण प्रारंभ करता है [`FinancialInstitution`](../financialinstitution) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/) { get; set; } | वित्तीय संस्थान आईडी प्राप्त या सेट करता है (संगठन के भीतर अद्वितीय) |
-| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization/) { get; set; } | इस FI नाम स्थान को परिभाषित करने वाले संगठन को प्राप्त या सेट करता है। |
+| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid) { get; set; } | वित्तीय संस्थान ID (संगठन के भीतर अद्वितीय) को प्राप्त करता है या सेट करता है। |
+| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization) { get; set; } | इस FI नामस्थान को परिभाषित करने वाले संगठन को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: PresentmentListTransactionResponse.PresentmentListResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListTransactionResponse संपत्त. ह जत है य सेट करत हैPresentmentListResponse .
+title: "PresentmentListResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentListResponseaspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/presentmentlistresponse को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/presentmentlistresponse/
 ---
 ## PresentmentListTransactionResponse.PresentmentListResponse property
 
-हो जाता है या सेट करता है`PresentmentListResponse` .
+`PresentmentListResponse` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PresentmentListResponse PresentmentListResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListResponse](../../presentmentlistresponse/)
-* class [PresentmentListTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* class [PresentmentListTransactionResponse](../../presentmentlisttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

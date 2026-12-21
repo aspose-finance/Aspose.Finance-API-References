@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.UsedOns
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType संपत्त. में संदर्भ पर प्रयुक्त से क संग्रह प्रप्त करत हैArcroleType .
+title: "UsedOns"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ArcroleTypeaspose.finance.xbrl/arcroletype में संदर्भ पर उपयोग किए गए from का संग्रह प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/arcroletype/usedons/
 ---
 ## ArcroleType.UsedOns property
 
-में संदर्भ पर प्रयुक्त से का संग्रह प्राप्त करता है[`ArcroleType`](../) .
+`[`ArcroleType`](../../arcroletype)` में संदर्भ पर उपयोग किए गए from का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<string> UsedOns { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arcroletype/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

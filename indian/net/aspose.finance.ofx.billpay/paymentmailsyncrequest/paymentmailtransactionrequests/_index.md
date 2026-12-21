@@ -1,24 +1,24 @@
 ---
-title: PaymentMailSyncRequest.PaymentMailTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentMailSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैPaymentMailTransactionRequest .
+title: "PaymentMailTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है PaymentMailTransactionRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/paymentmailtransactionrequests/
 ---
 ## PaymentMailSyncRequest.PaymentMailTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`PaymentMailTransactionRequest`](../../paymentmailtransactionrequest/) .
+[`PaymentMailTransactionRequest`](../../paymentmailtransactionrequest) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<PaymentMailTransactionRequest> PaymentMailTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest/)
-* class [PaymentMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

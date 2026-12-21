@@ -1,23 +1,23 @@
 ---
-title: Element.Prefix
-second_title: Aspose.Finance for .NET API Reference
-description: Element संपत्त. तत्व क उपसर्ग प्रप्त करत है
+title: "उपसर्ग"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एलिमेंट का प्रीफ़िक्स प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl.dom/element/prefix/
 ---
 ## Element.Prefix property
 
-तत्व का उपसर्ग प्राप्त करता है।
+एलिमेंट का प्रीफ़िक्स प्राप्त करता है।
 
 ```csharp
 public override string Prefix { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,7 +1,7 @@
 ---
-title: Class AccountInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AccountInfo कक्ष. खत जनकर वर्ग.
+title: "AccountInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खाता जानकारी वर्ग."
 type: docs
 weight: 180
 url: /hi/net/aspose.finance.ofx/accountinfo/
@@ -14,25 +14,25 @@ url: /hi/net/aspose.finance.ofx/accountinfo/
 public class AccountInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountInfo](accountinfo/)() | का एक नया उदाहरण शुरू करता है`AccountInfo` वर्ग. |
+| [AccountInfo](accountinfo)() | एक नया उदाहरण प्रारंभ करता है [`AccountInfo`](../accountinfo) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinfo/accountinfos/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`BankAccountInfo`](../bankaccountinfo/) या[`LoanAccountInfo`](../loanaccountinfo/) या[`CreditCardAccountInfo`](../creditcardaccountinfo/) या[`BillPaymentAccountInfo`](../billpaymentaccountinfo/) या[`InvestmentAccountInfo`](../investmentaccountinfo/) या[`PresentmentAccountInfo`](../presentmentaccountinfo/) . |
-| [Description](../../aspose.finance.ofx/accountinfo/description/) { get; set; } | खाते का विवरण प्राप्त या सेट करता है |
-| [HolderInfo](../../aspose.finance.ofx/accountinfo/holderinfo/) { get; set; } | हो जाता है या सेट करता है[`HolderInfoType`](../holderinfotype/) . |
-| [Name](../../aspose.finance.ofx/accountinfo/name/) { get; set; } | खाते के लिए नाम/उपयोगकर्ता परिभाषित उपनाम प्राप्त या सेट करता है। |
-| [Phone](../../aspose.finance.ofx/accountinfo/phone/) { get; set; } | खाते के लिए टेलीफोन नंबर प्राप्त या सेट करता है। |
+| [AccountInfos](../../aspose.finance.ofx/accountinfo/accountinfos) { get; set; } | प्राप्त करता है या सेट करता है [`BankAccountInfo`](../bankaccountinfo) या [`LoanAccountInfo`](../loanaccountinfo) या [`CreditCardAccountInfo`](../creditcardaccountinfo) या [`BillPaymentAccountInfo`](../billpaymentaccountinfo) या [`InvestmentAccountInfo`](../investmentaccountinfo) या [`PresentmentAccountInfo`](../presentmentaccountinfo) का संग्रह। |
+| [Description](../../aspose.finance.ofx/accountinfo/description) { get; set; } | प्राप्त करता है या सेट करता है खाते का विवरण |
+| [HolderInfo](../../aspose.finance.ofx/accountinfo/holderinfo) { get; set; } | प्राप्त करता है या सेट करता है [`HolderInfoType`](../holderinfotype) को। |
+| [Name](../../aspose.finance.ofx/accountinfo/name) { get; set; } | प्राप्त करता है या सेट करता है खाते के लिए नाम/उपयोगकर्ता परिभाषित उपनाम। |
+| [Phone](../../aspose.finance.ofx/accountinfo/phone) { get; set; } | प्राप्त करता है या सेट करता है खाते का टेलीफ़ोन नंबर। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: WireBeneficiary.WireBeneficiary
-second_title: Aspose.Finance for .NET API Reference
-description: WireBeneficiary नर्मत. क एक नय उदहरण शुरू करत हैWireBeneficiary वर्ग.
+title: "WireBeneficiary"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireBeneficiaryaspose.finance.ofx.wiretransfer/wirebeneficiary क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/wirebeneficiary/
 ---
 ## WireBeneficiary constructor
 
-का एक नया उदाहरण शुरू करता है[`WireBeneficiary`](../) वर्ग.
+[`WireBeneficiary`](../../wirebeneficiary) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public WireBeneficiary()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireBeneficiary](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary/)
-* सभा [Aspose.Finance](../../../)
+* class [WireBeneficiary](../../wirebeneficiary)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

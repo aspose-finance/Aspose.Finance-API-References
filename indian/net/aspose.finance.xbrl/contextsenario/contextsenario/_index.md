@@ -1,7 +1,7 @@
 ---
-title: ContextSenario.ContextSenario
-second_title: Aspose.Finance for .NET API Reference
-description: ContextSenario नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "ContextSenario"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/contextsenario/contextsenario/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.xbrl/contextsenario/contextsenario/
 public ContextSenario()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ContextSenario](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../contextsenario/)
-* सभा [Aspose.Finance](../../../)
+* class [ContextSenario](../../contextsenario)
+* namespace [Aspose.Finance.Xbrl](../../contextsenario)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

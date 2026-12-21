@@ -1,23 +1,23 @@
 ---
-title: WebEnroll.WebEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: WebEnroll नर्मत. क एक नय उदहरण शुरू करत हैWebEnroll वर्ग.
+title: "WebEnroll"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WebEnrollaspose.finance.ofx.profile/webenroll वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/webenroll/webenroll/
 ---
 ## WebEnroll constructor
 
-का एक नया उदाहरण शुरू करता है[`WebEnroll`](../) वर्ग.
+[`WebEnroll`](../../webenroll) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public WebEnroll()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WebEnroll](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../webenroll/)
-* सभा [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

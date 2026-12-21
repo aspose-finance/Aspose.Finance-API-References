@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.SecurityId
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder संपत्त. ह जत है य सेट करत हैSecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SecurityIdaspose.finance.ofx.investment/generalopenorder/securityid को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.investment/generalopenorder/securityid/
 ---
 ## GeneralOpenOrder.SecurityId property
 
-हो जाता है या सेट करता है`SecurityId` .
+`SecurityId` प्राप्त करता है या सेट करता है।
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [GeneralOpenOrder](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: InvestmentPosition.HeldinAccount
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentPosition संपत्त. उपखत प्रकर प्रप्त य सेट करत है
+title: "HeldinAccount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है उप‑खाते का प्रकार को।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/investmentposition/heldinaccount/
 ---
 ## InvestmentPosition.HeldinAccount property
 
-उप-खाता प्रकार प्राप्त या सेट करता है।
+लेता है या सेट करता है उप‑खाते का प्रकार को।
 
 ```csharp
 public SubAccountEnum HeldinAccount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [InvestmentPosition](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* सभा [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

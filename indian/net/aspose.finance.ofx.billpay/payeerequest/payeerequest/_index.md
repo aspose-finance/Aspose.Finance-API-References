@@ -1,23 +1,23 @@
 ---
-title: PayeeRequest.PayeeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeRequest नर्मत. क एक नय उदहरण शुरू करत हैPayeeRequest वर्ग.
+title: "PayeeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PayeeRequestaspose.finance.ofx.billpay/payeerequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/payeerequest/payeerequest/
 ---
 ## PayeeRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`PayeeRequest`](../) वर्ग.
+[`PayeeRequest`](../../payeerequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PayeeRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PayeeRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

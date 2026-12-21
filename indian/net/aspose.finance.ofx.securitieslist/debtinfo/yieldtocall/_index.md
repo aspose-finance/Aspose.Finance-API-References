@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.YieldToCall
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo संपत्त. अगल कल के लए यल्ड प्रप्त करत है य सेट करत है
+title: "YieldToCall"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अगली कॉल तक की उपज को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtocall/
 ---
 ## DebtInfo.YieldToCall property
 
-अगली कॉल के लिए यील्ड प्राप्त करता है या सेट करता है।
+अगली कॉल तक की उपज को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string YieldToCall { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DebtInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

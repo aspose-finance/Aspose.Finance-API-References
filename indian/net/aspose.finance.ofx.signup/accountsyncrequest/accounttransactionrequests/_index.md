@@ -1,24 +1,24 @@
 ---
-title: AccountSyncRequest.AccountTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: AccountSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैAccountTransactionRequest .
+title: "AccountTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है संग्रह का AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signup/accountsyncrequest/accounttransactionrequests/
 ---
 ## AccountSyncRequest.AccountTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`AccountTransactionRequest`](../../accounttransactionrequest/) .
+प्राप्त करता है या सेट करता है संग्रह का [`AccountTransactionRequest`](../../accounttransactionrequest).
 
 ```csharp
 public List<AccountTransactionRequest> AccountTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountTransactionRequest](../../accounttransactionrequest/)
-* class [AccountSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../accountsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountTransactionRequest](../../accounttransactionrequest)
+* class [AccountSyncRequest](../../accountsyncrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

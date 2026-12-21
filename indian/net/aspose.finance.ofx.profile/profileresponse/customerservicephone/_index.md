@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.CustomerServicePhone
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. ग्रहक सेव टेलफन नंबर प्रप्त य सेट करत है
+title: "CustomerServicePhone"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पाता है या सेट करता है ग्राहक सेवा टेलीफ़ोन नंबर।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/customerservicephone/
 ---
 ## ProfileResponse.CustomerServicePhone property
 
-ग्राहक सेवा टेलीफोन नंबर प्राप्त या सेट करता है।
+पाता है या सेट करता है ग्राहक सेवा टेलीफ़ोन नंबर।
 
 ```csharp
 public string CustomerServicePhone { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

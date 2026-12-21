@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetailTransactionRequest.PresentmentDetailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDetailTransactionRequest संपत्त. ह जत है य सेट करत हैPresentmentDetailRequest .
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है PresentmentDetailRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest/
 ---
 ## PresentmentDetailTransactionRequest.PresentmentDetailRequest property
 
-हो जाता है या सेट करता है`PresentmentDetailRequest` .
+प्राप्त करता है या सेट करता है `PresentmentDetailRequest`.
 
 ```csharp
 public PresentmentDetailRequest PresentmentDetailRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDetailRequest](../../presentmentdetailrequest/)
-* class [PresentmentDetailTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* class [PresentmentDetailTransactionRequest](../../presentmentdetailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,44 +1,44 @@
 ---
-title: Class BankRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BankRequestMessageSetV1 कक्ष. बैंक अनुरध संदेश सेट संस्करण 1 वर्ग.
+title: "BankRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Bank request messages सेट संस्करण 1 क्लास।"
 type: docs
 weight: 800
 url: /hi/net/aspose.finance.ofx/bankrequestmessagesetv1/
 ---
 ## BankRequestMessageSetV1 class
 
-बैंक अनुरोध संदेश सेट संस्करण 1 वर्ग.
+Bank request messages सेट संस्करण 1 क्लास।
 
 ```csharp
 public class BankRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BankRequestMessageSetV1](bankrequestmessagesetv1/)() | का एक नया उदाहरण शुरू करता है`BankRequestMessageSetV1` वर्ग. |
+| [BankRequestMessageSetV1](bankrequestmessagesetv1)() | एक नया उदाहरण प्रारंभ करता है [`BankRequestMessageSetV1`](../bankrequestmessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankMailSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailsyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`BankMailSyncRequest`](../../aspose.finance.ofx.bank/bankmailsyncrequest/) . |
-| [BankMailTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailtransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`BankMailTransactionRequest`](../../aspose.finance.ofx.bank/bankmailtransactionrequest/) . |
-| [IntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intrasyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`IntraSyncRequest`](../../aspose.finance.ofx.bank/intrasyncrequest/) . |
-| [IntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`IntraTransactionRequest`](../../aspose.finance.ofx.bank/intratransactionrequest/) . |
-| [RecurringIntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintrasyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringIntraSyncRequest`](../../aspose.finance.ofx.bank/recurringintrasyncrequest/) . |
-| [RecurringIntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintratransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringIntraTransactionRequest`](../../aspose.finance.ofx.bank/recurringintratransactionrequest/) . |
-| [StatementEndTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementendtransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`StatementEndTransactionRequest`](../../aspose.finance.ofx.bank/statementendtransactionrequest/) . |
-| [StatementTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`StatementTransactionRequest`](../../aspose.finance.ofx.bank/statementtransactionrequest/) . |
-| [StopCheckSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`StopCheckSyncRequest`](../../aspose.finance.ofx.bank/stopchecksyncrequest/) . |
-| [StopCheckTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`StopCheckTransactionRequest`](../../aspose.finance.ofx.bank/stopchecktransactionrequest/) . |
+| [BankMailSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailsyncrequests) { get; set; } | [`BankMailSyncRequest`](../../aspose.finance.ofx.bank/bankmailsyncrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [BankMailTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailtransactionrequests) { get; set; } | [`BankMailTransactionRequest`](../../aspose.finance.ofx.bank/bankmailtransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [IntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intrasyncrequests) { get; set; } | [`IntraSyncRequest`](../../aspose.finance.ofx.bank/intrasyncrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [IntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests) { get; set; } | [`IntraTransactionRequest`](../../aspose.finance.ofx.bank/intratransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [RecurringIntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintrasyncrequests) { get; set; } | [`RecurringIntraSyncRequest`](../../aspose.finance.ofx.bank/recurringintrasyncrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [RecurringIntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintratransactionrequests) { get; set; } | [`RecurringIntraTransactionRequest`](../../aspose.finance.ofx.bank/recurringintratransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [StatementEndTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementendtransactionrequests) { get; set; } | [`StatementEndTransactionRequest`](../../aspose.finance.ofx.bank/statementendtransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [StatementTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests) { get; set; } | [`StatementTransactionRequest`](../../aspose.finance.ofx.bank/statementtransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [StopCheckSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests) { get; set; } | [`StopCheckSyncRequest`](../../aspose.finance.ofx.bank/stopchecksyncrequest) का संग्रह प्राप्त करता है या सेट करता है। |
+| [StopCheckTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests) { get; set; } | [`StopCheckTransactionRequest`](../../aspose.finance.ofx.bank/stopchecktransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

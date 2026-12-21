@@ -1,24 +1,24 @@
 ---
-title: OfxResponseDocument.WireTransferResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxResponseDocument संपत्त. ह जत है य सेट करत हैWireTransferResponseMessageSetV1 .
+title: "WireTransferResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है WireTransferResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/wiretransferresponsemessagesetv1."
 type: docs
 weight: 180
 url: /hi/net/aspose.finance.ofx/ofxresponsedocument/wiretransferresponsemessagesetv1/
 ---
 ## OfxResponseDocument.WireTransferResponseMessageSetV1 property
 
-हो जाता है या सेट करता है`WireTransferResponseMessageSetV1` .
+प्राप्त करता है या सेट करता है `WireTransferResponseMessageSetV1`.
 
 ```csharp
 public WireTransferResponseMessageSetV1 WireTransferResponseMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

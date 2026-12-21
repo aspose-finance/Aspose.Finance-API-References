@@ -1,23 +1,23 @@
 ---
-title: CreditLineInfoType.PastDueAmount
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType संपत्त. न्यूनतम भुगतन देय रश यद कई ह प्रप्त य सेट करत है ज पछल बकय रश क दर्शत है
+title: "PastDueAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि कोई हो तो MinPaymentDue की राशि प्राप्त करता है या सेट करता है, जो बकाया राशि को दर्शाता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx/creditlineinfotype/pastdueamount/
 ---
 ## CreditLineInfoType.PastDueAmount property
 
-न्यूनतम भुगतान देय राशि, यदि कोई हो, प्राप्त या सेट करता है, जो पिछली बकाया राशि को दर्शाता है।
+प्राप्त करता है या सेट करता है MinPaymentDue की राशि, यदि कोई हो, जो बकाया राशि को दर्शाती है।
 
 ```csharp
 public string PastDueAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditLineInfoType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

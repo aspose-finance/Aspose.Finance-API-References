@@ -1,23 +1,23 @@
 ---
-title: TransferProcessingStatus.TransferProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProcessingStatus नर्मत. क एक नय उदहरण शुरू करत हैTransferProcessingStatus वर्ग.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TransferProcessingStatusaspose.finance.ofx/transferprocessingstatus क्लास का नया उदाहरण प्रारंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingstatus/
 ---
 ## TransferProcessingStatus constructor
 
-का एक नया उदाहरण शुरू करता है[`TransferProcessingStatus`](../) वर्ग.
+[`TransferProcessingStatus`](../../transferprocessingstatus) क्लास का नया उदाहरण प्रारंभ करता है.
 
 ```csharp
 public TransferProcessingStatus()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProcessingStatus](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.Spaces
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo संपत्त. ह जत है य सेट करत है क उन वर्णं के ऊपर और ऊपर रक्त स्थन क अनुमत है य नहं
+title: "स्पेस"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इन अक्षरों के अतिरिक्त स्पेसेस की अनुमति है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/spaces/
 ---
 ## SignonInfo.Spaces property
 
-हो जाता है या सेट करता है कि उन वर्णों के ऊपर और ऊपर रिक्त स्थान की अनुमति है या नहीं।
+इन अक्षरों के अतिरिक्त स्पेसेस की अनुमति है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool Spaces { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

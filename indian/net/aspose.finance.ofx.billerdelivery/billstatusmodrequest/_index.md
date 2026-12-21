@@ -1,36 +1,36 @@
 ---
-title: Class BillStatusModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusModRequest कक्ष. बल स्थत संशधन अनुरध वर्ग.
+title: "BillStatusModRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Bill status modification request क्लास।"
 type: docs
 weight: 1490
 url: /hi/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/
 ---
 ## BillStatusModRequest class
 
-बिल स्थिति संशोधन अनुरोध वर्ग.
+Bill status modification request क्लास।
 
 ```csharp
 public class BillStatusModRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BillStatusModRequest](billstatusmodrequest/)() | का एक नया उदाहरण शुरू करता है`BillStatusModRequest` वर्ग. |
+| [BillStatusModRequest](billstatusmodrequest)() | एक नया उदाहरण प्रारंभ करता है [`BillStatusModRequest`](../billstatusmodrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billid/) { get; set; } | बिल आईडी प्राप्त या सेट करता है। |
-| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus/) { get; set; } | हो जाता है या सेट करता है[`BillPaymentstatus`](./billpaymentstatus/) . |
-| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatus/) { get; set; } | हो जाता है या सेट करता है[`BillStatus`](./billstatus/) . |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billid) { get; set; } | बिल आईडी को प्राप्त करता है या सेट करता है। |
+| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus) { get; set; } | [`BillPaymentstatus`](./billpaymentstatus) को प्राप्त करता है या सेट करता है। |
+| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatus) { get; set; } | [`BillStatus`](./billstatus) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,36 +1,36 @@
 ---
-title: Class CreditcardRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditcardRequestMessageSetV1 कक्ष. क्रेडटकर्ड अनुरध संदेश सेट संस्करण 1 वर्ग.
+title: "CreditcardRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Creditcard request messages सेट संस्करण 1 क्लास।"
 type: docs
 weight: 2070
 url: /hi/net/aspose.finance.ofx/creditcardrequestmessagesetv1/
 ---
 ## CreditcardRequestMessageSetV1 class
 
-क्रेडिटकार्ड अनुरोध संदेश सेट संस्करण 1 वर्ग.
+Creditcard request messages सेट संस्करण 1 क्लास।
 
 ```csharp
 public class CreditcardRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [CreditcardRequestMessageSetV1](creditcardrequestmessagesetv1/)() | का एक नया उदाहरण शुरू करता है`CreditcardRequestMessageSetV1` वर्ग. |
+| [CreditcardRequestMessageSetV1](creditcardrequestmessagesetv1)() | एक नया उदाहरण प्रारंभ करता है [`CreditcardRequestMessageSetV1`](../creditcardrequestmessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [CreditCardStatementEndTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementendtransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`CreditCardStatementEndTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/) . |
-| [CreditCardStatementTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementtransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`CreditCardStatementTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/) . |
+| [CreditCardStatementEndTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementendtransactionrequests) { get; set; } | [`CreditCardStatementEndTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest) संग्रह को प्राप्त करता है या सेट करता है। |
+| [CreditCardStatementTransactionRequests](../../aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardstatementtransactionrequests) { get; set; } | [`CreditCardStatementTransactionRequest`](../../aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest) संग्रह को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

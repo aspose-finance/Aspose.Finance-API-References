@@ -1,14 +1,14 @@
 ---
-title: Footnote.Footnote
-second_title: Aspose.Finance for .NET API Reference
-description: Footnote नर्मत. क एक नय उदहरण शुरू करत हैFootnote वर्ग.
+title: "Footnote"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Footnoteaspose.finance.xbrl/footnote क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/footnote/footnote/
 ---
 ## Footnote constructor
 
-का एक नया उदाहरण शुरू करता है[`Footnote`](../) वर्ग.
+[`Footnote`](../../footnote) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Footnote(string label)
@@ -18,10 +18,10 @@ public Footnote(string label)
 | --- | --- | --- |
 | label | String | फुटनोट लेबल। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Footnote](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnote/)
-* सभा [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

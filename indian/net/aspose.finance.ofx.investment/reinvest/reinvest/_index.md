@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Reinvest
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest नर्मत. क एक नय उदहरण शुरू करत हैReinvest वर्ग.
+title: "पुनर्निवेश"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Reinvestaspose.finance.ofx.investment/reinvest क्लास का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/reinvest/reinvest/
 ---
 ## Reinvest constructor
 
-का एक नया उदाहरण शुरू करता है[`Reinvest`](../) वर्ग.
+[`Reinvest`](../../reinvest) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Reinvest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Reinvest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* सभा [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Other.Other
-second_title: Aspose.Finance for .NET API Reference
-description: Other नर्मत. क एक नय उदहरण शुरू करत हैOther वर्ग.
+title: "अन्य"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Otheraspose.finance.ofx.taxw2/other क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.taxw2/other/other/
 ---
 ## Other constructor
 
-का एक नया उदाहरण शुरू करता है[`Other`](../) वर्ग.
+`[`Other`](../../other)` क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Other()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Other](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../other/)
-* सभा [Aspose.Finance](../../../)
+* class [Other](../../other)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../other)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

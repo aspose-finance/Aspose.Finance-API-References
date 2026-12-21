@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.Url
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. उस URL क प्रप्त य सेट करत है जहं इस सेट में संदेश भेजे जने हैं
+title: "यूआरएल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस सेट में संदेशों को भेजे जाने वाले URL को प्राप्त या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/url/
 ---
 ## MessageSetCore.Url property
 
-उस URL को प्राप्त या सेट करता है जहां इस सेट में संदेश भेजे जाने हैं।
+इस सेट में संदेशों को भेजे जाने वाले URL को प्राप्त या सेट करता है।
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

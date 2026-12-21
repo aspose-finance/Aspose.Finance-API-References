@@ -1,24 +1,24 @@
 ---
-title: SignonResponseMessageSetV1.ChallengeTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: SignonResponseMessageSetV1 संपत्त. ह जत है य सेट करत हैChallengeTransactionResponse .
+title: "ChallengeTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse/
 ---
 ## SignonResponseMessageSetV1.ChallengeTransactionResponse property
 
-हो जाता है या सेट करता है[`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse/) .
+संग्रह को प्राप्त करता है या सेट करता है [`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse).
 
 ```csharp
 public ChallengeTransactionResponse ChallengeTransactionResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChallengeTransactionResponse](../../../aspose.finance.ofx.signon/challengetransactionresponse/)
-* class [SignonResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../signonresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [ChallengeTransactionResponse](../../../aspose.finance.ofx.signon/challengetransactionresponse)
+* class [SignonResponseMessageSetV1](../../signonresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

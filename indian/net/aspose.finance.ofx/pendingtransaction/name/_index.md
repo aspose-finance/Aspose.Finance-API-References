@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.Name
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction संपत्त. प्रप्तकर्त क नम य लेनदेन क ववरण प्रप्त य सेट करत है
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या लेनदेन का विवरण।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx/pendingtransaction/name/
 ---
 ## PendingTransaction.Name property
 
-प्राप्तकर्ता का नाम या लेन-देन का विवरण प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या लेनदेन का विवरण।
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PendingTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,34 +1,34 @@
 ---
-title: Class InvestmentPositionList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentPositionList कक्ष. नवेश स्थत सूच वर्ग.
+title: "InvestmentPositionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश पद सूची क्लास।"
 type: docs
 weight: 3060
 url: /hi/net/aspose.finance.ofx.investment/investmentpositionlist/
 ---
 ## InvestmentPositionList class
 
-निवेश स्थिति सूची वर्ग.
+निवेश पद सूची क्लास।
 
 ```csharp
 public class InvestmentPositionList
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPositionList](investmentpositionlist/)() | का एक नया उदाहरण शुरू करता है`InvestmentPositionList` वर्ग. |
+| [InvestmentPositionList](investmentpositionlist)() | एक नया उदाहरण बनाता है [`InvestmentPositionList`](../investmentpositionlist) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PositionMutualFund`](../positionmutualfund/) या[`PositionStock`](../positionstock/) या[`PositionDebt`](../positiondebt/) या[`PositionOption`](../positionoption/) या[`PositionOther`](../positionother/) . |
+| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions) { get; set; } | संग्रह को प्राप्त करता है या सेट करता है जिसमें [`PositionMutualFund`](../positionmutualfund) या [`PositionStock`](../positionstock) या [`PositionDebt`](../positiondebt) या [`PositionOption`](../positionoption) या [`PositionOther`](../positionother) शामिल हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

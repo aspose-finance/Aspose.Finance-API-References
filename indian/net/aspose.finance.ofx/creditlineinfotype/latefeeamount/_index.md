@@ -1,23 +1,23 @@
 ---
-title: CreditLineInfoType.LateFeeAmount
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType संपत्त. न्यूनतम भुगतन देय रश यद कई ह प्रप्त य सेट करत है ज वलंब शुल्क क दर्शत है
+title: "LateFeeAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि कोई हो तो देर शुल्क को दर्शाने वाले MinPaymentDue की राशि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/creditlineinfotype/latefeeamount/
 ---
 ## CreditLineInfoType.LateFeeAmount property
 
-न्यूनतम भुगतान देय राशि, यदि कोई हो, प्राप्त या सेट करता है, जो विलंब शुल्क को दर्शाता है।
+यदि कोई हो, तो देर शुल्क को दर्शाने वाले MinPaymentDue की राशि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LateFeeAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditLineInfoType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

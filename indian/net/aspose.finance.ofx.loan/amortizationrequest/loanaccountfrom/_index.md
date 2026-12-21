@@ -1,24 +1,24 @@
 ---
-title: AmortizationRequest.LoanAccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationRequest संपत्त. से प्रप्त य सेट करत हैLoanAccount .
+title: "LoanAccountFrom"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanAccountaspose.finance.ofx/loanaccount का from प्राप्त या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom/
 ---
 ## AmortizationRequest.LoanAccountFrom property
 
-से प्राप्त या सेट करता है[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+नया उदाहरण आरंभ करता है [`LoanAccount`](../../../aspose.finance.ofx/loanaccount) का from।
 
 ```csharp
 public LoanAccount LoanAccountFrom { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanAccount](../../../aspose.finance.ofx/loanaccount/)
-* class [AmortizationRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanAccount](../../../aspose.finance.ofx/loanaccount)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

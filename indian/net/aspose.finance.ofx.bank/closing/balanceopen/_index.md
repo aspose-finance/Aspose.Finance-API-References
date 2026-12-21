@@ -1,23 +1,23 @@
 ---
-title: Closing.BalanceOpen
-second_title: Aspose.Finance for .NET API Reference
-description: Closing संपत्त. ओपनंग स्टेटमेंट बैलेंस प्रप्त य सेट करत है
+title: "BalanceOpen"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खोलने वाले स्टेटमेंट बैलेंस को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.bank/closing/balanceopen/
 ---
 ## Closing.BalanceOpen property
 
-ओपनिंग स्टेटमेंट बैलेंस प्राप्त या सेट करता है।
+खोलने वाले स्टेटमेंट बैलेंस को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BalanceOpen { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Closing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../closing/)
-* सभा [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

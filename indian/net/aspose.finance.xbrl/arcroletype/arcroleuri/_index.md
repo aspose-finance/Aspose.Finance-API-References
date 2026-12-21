@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.ArcroleUri
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType संपत्त. में चप भूमक URI प्रप्त करत हैArcroleType .
+title: "ArcroleUri"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ArcroleTypeaspose.finance.xbrl/arcroletype में आर्क रोल URI प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/arcroletype/arcroleuri/
 ---
 ## ArcroleType.ArcroleUri property
 
-में चाप भूमिका URI प्राप्त करता है[`ArcroleType`](../) .
+`[`ArcroleType`](../../arcroletype)` में आर्क रोल URI प्राप्त करता है।
 
 ```csharp
 public Uri ArcroleUri { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arcroletype/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

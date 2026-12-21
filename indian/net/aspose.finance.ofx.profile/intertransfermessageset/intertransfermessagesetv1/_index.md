@@ -1,24 +1,24 @@
 ---
-title: InterTransferMessageSet.InterTransferMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransferMessageSet संपत्त. ह जत है य सेट करत हैInterTransferMessageSetV1 .
+title: "InterTransferMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterTransferMessageSetV1aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1 को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessagesetv1/
 ---
 ## InterTransferMessageSet.InterTransferMessageSetV1 property
 
-हो जाता है या सेट करता है`InterTransferMessageSetV1` .
+`InterTransferMessageSetV1` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public InterTransferMessageSetV1 InterTransferMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterTransferMessageSetV1](../../intertransfermessagesetv1/)
-* class [InterTransferMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../intertransfermessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
+* class [InterTransferMessageSet](../../intertransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

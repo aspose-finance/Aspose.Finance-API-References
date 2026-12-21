@@ -1,37 +1,37 @@
 ---
-title: Class InvestmentStatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementEndRequest कक्ष. क्लजंग स्टेटमेंट रक्वेस्ट क्लस
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समापन स्टेटमेंट अनुरोध क्लास।"
 type: docs
 weight: 3080
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndRequest class
 
-क्लोजिंग स्टेटमेंट रिक्वेस्ट क्लास।
+समापन स्टेटमेंट अनुरोध क्लास।
 
 ```csharp
 public class InvestmentStatementEndRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentStatementEndRequest](investmentstatementendrequest/)() | का एक नया उदाहरण शुरू करता है`InvestmentStatementEndRequest` वर्ग. |
+| [InvestmentStatementEndRequest](investmentstatementendrequest)() | एक नया उदाहरण प्रारंभ करता है [`InvestmentStatementEndRequest`](../investmentstatementendrequest) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate/) { get; set; } | स्टेटमेंट क्लोजिंग जानकारी की समाप्ति तिथि प्राप्त या सेट करता है। |
-| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage/) { get; set; } | प्राप्त करता है या सेट करता है कि समापन विवरण छवियों के लिए डेटा शामिल है या नहीं। |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate/) { get; set; } | स्टेटमेंट क्लोजिंग जानकारी के लिए आरंभ तिथि प्राप्त या सेट करता है। |
+| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate) { get; set; } | स्टेटमेंट बंद करने की जानकारी की समाप्ति तिथि प्राप्त करता है या सेट करता है। |
+| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage) { get; set; } | बंद करने वाले स्टेटमेंट छवियों के डेटा को शामिल करने की स्थिति प्राप्त करता है या सेट करता है। |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom) { get; set; } | [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) का 'from' प्राप्त या सेट करता है। |
+| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate) { get; set; } | स्टेटमेंट बंद करने की जानकारी की प्रारंभ तिथि प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

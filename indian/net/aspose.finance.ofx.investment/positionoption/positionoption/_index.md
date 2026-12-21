@@ -1,23 +1,23 @@
 ---
-title: PositionOption.PositionOption
-second_title: Aspose.Finance for .NET API Reference
-description: PositionOption नर्मत. क एक नय उदहरण शुरू करत हैPositionOption वर्ग.
+title: "PositionOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है PositionOptionaspose.finance.ofx.investment/positionoption वर्ग का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/positionoption/positionoption/
 ---
 ## PositionOption constructor
 
-का एक नया उदाहरण शुरू करता है[`PositionOption`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`PositionOption`](../../positionoption) वर्ग का।
 
 ```csharp
 public PositionOption()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PositionOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../positionoption/)
-* सभा [Aspose.Finance](../../../)
+* class [PositionOption](../../positionoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

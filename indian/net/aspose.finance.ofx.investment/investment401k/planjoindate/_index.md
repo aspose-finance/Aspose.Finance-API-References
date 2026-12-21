@@ -1,23 +1,23 @@
 ---
-title: Investment401k.PlanJoinDate
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. कर्मचर के यजन में शमल हने क तथ प्रप्त य नर्धरत करत है
+title: "PlanJoinDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है वह तिथि जब कर्मचारी ने योजना में शामिल हुआ।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.investment/investment401k/planjoindate/
 ---
 ## Investment401k.PlanJoinDate property
 
-कर्मचारी के योजना में शामिल होने की तिथि प्राप्त या निर्धारित करता है।
+प्राप्त करता है या सेट करता है वह तिथि जब कर्मचारी ने योजना में शामिल हुआ।
 
 ```csharp
 public string PlanJoinDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

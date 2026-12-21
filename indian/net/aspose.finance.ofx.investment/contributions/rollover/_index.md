@@ -1,23 +1,23 @@
 ---
-title: Contributions.Rollover
-second_title: Aspose.Finance for .NET API Reference
-description: Contributions संपत्त. रलओवर यगदन प्रप्त य सेट करत है
+title: "रोलओवर"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रोलओवर योगदान को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.investment/contributions/rollover/
 ---
 ## Contributions.Rollover property
 
-रोलओवर योगदान प्राप्त या सेट करता है।
+रोलओवर योगदान को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Rollover { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Contributions](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../contributions/)
-* सभा [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

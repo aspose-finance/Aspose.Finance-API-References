@@ -1,23 +1,23 @@
 ---
-title: WireTransactionRequest.WireTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैWireTransactionRequest वर्ग.
+title: "WireTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireTransactionRequestaspose.finance.ofx.wiretransfer/wiretransactionrequest वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/wiretransactionrequest/
 ---
 ## WireTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`WireTransactionRequest`](../) वर्ग.
+[`WireTransactionRequest`](../../wiretransactionrequest) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public WireTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransactionRequest](../../wiretransactionrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

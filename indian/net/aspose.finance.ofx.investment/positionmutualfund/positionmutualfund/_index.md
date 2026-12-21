@@ -1,23 +1,23 @@
 ---
-title: PositionMutualFund.PositionMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: PositionMutualFund नर्मत. क एक नय उदहरण शुरू करत हैPositionMutualFund वर्ग.
+title: "PositionMutualFund"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PositionMutualFundaspose.finance.ofx.investment/positionmutualfund वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/positionmutualfund/positionmutualfund/
 ---
 ## PositionMutualFund constructor
 
-का एक नया उदाहरण शुरू करता है[`PositionMutualFund`](../) वर्ग.
+[`PositionMutualFund`](../../positionmutualfund) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PositionMutualFund()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PositionMutualFund](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../positionmutualfund/)
-* सभा [Aspose.Finance](../../../)
+* class [PositionMutualFund](../../positionmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

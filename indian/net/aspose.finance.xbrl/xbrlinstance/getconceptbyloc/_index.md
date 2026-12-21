@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetConceptByLoc
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. लकेटर द्वर अवधरण प्रप्त करत है
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीयकर्ता द्वारा अवधारणा प्राप्त करता है।"
 type: docs
 weight: 170
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/getconceptbyloc/
 ---
 ## XbrlInstance.GetConceptByLoc method
 
-लोकेटर द्वारा अवधारणा प्राप्त करता है।
+स्थानीयकर्ता द्वारा अवधारणा प्राप्त करता है।
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
@@ -18,16 +18,16 @@ public Concept GetConceptByLoc(Loc loc)
 | --- | --- | --- |
 | loc | Loc | लोकेटर |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 संकल्पना।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

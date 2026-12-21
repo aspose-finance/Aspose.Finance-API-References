@@ -1,24 +1,24 @@
 ---
-title: InterResponse.TransferInfo
-second_title: Aspose.Finance for .NET API Reference
-description: InterResponse संपत्त. ह जत है य सेट करत हैTransferInfo .
+title: "TransferInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TransferInfoaspose.finance.ofx.intertransfer/interresponse/transferinfo का प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.intertransfer/interresponse/transferinfo/
 ---
 ## InterResponse.TransferInfo property
 
-हो जाता है या सेट करता है`TransferInfo` .
+`TransferInfo` का प्राप्त करता है या सेट करता है।
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferInfo](../../../aspose.finance.ofx/transferinfo/)
-* class [InterResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

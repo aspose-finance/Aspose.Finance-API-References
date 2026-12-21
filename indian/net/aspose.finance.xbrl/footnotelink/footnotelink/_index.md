@@ -1,23 +1,23 @@
 ---
-title: FootnoteLink.FootnoteLink
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink नर्मत. क एक नय उदहरण शुरू करत हैFootnoteLink वर्ग.
+title: "FootnoteLink"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FootnoteLinkaspose.finance.xbrl/footnotelink क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/footnotelink/footnotelink/
 ---
 ## FootnoteLink constructor
 
-का एक नया उदाहरण शुरू करता है[`FootnoteLink`](../) वर्ग.
+[`FootnoteLink`](../../footnotelink) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public FootnoteLink()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FootnoteLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnotelink/)
-* सभा [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

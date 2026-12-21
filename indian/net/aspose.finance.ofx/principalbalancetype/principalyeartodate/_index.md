@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.PrincipalYearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: PrincipalBalanceType संपत्त. आज तक भुगतन कए गए कुल मूलधन क प्रप्त य सेट करत है
+title: "PrincipalYearToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वर्ष‑भर में भुगतान किए गए कुल प्रमुख को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/principalbalancetype/principalyeartodate/
 ---
 ## PrincipalBalanceType.PrincipalYearToDate property
 
-आज तक भुगतान किए गए कुल मूलधन को प्राप्त या सेट करता है।
+वर्ष‑भर में भुगतान किए गए कुल प्रमुख को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PrincipalYearToDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PrincipalBalanceType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../principalbalancetype/)
-* सभा [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

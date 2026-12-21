@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.LocalTaxWithheld
-second_title: Aspose.Finance for .NET API Reference
-description: LocalInfo संपत्त. रके गए स्थनय कर क प्रप्त य सेट करत है
+title: "LocalTaxWithheld"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीय कर रोकड़ को प्राप्त या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/
 ---
 ## LocalInfo.LocalTaxWithheld property
 
-रोके गए स्थानीय कर को प्राप्त या सेट करता है।
+स्थानीय कर रोकड़ को प्राप्त या सेट करता है।
 
 ```csharp
 public string LocalTaxWithheld { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LocalInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

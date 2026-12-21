@@ -1,30 +1,30 @@
 ---
-title: Class InlineFact
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Inline.InlineFact कक्ष. यह अमूर्त वर्ग यद इनलइन दस्तवेज़ में तथ्य क आधर वर्ग है सहतInlineFractionInlineNonfractionInlineNonnumericInlineTuple .
+title: "InlineFact"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह सारभूत वर्ग inline दस्तावेज़ में तथ्य का आधार वर्ग है जिसमें InlineFraction./inlinefractionInlineNonfraction./inlinenonfractionInlineNonnumeric./inlinenonnumericInlineTuple./inlinetuple शामिल हैं।"
 type: docs
 weight: 7710
 url: /hi/net/aspose.finance.xbrl.inline/inlinefact/
 ---
 ## InlineFact class
 
-यह अमूर्त वर्ग यदि इनलाइन दस्तावेज़ में तथ्य का आधार वर्ग है, सहित[`InlineFraction`](../inlinefraction/),[`InlineNonfraction`](../inlinenonfraction/),[`InlineNonnumeric`](../inlinenonnumeric/),[`InlineTuple`](../inlinetuple/) .
+यह सारभूत वर्ग inline दस्तावेज़ में तथ्य का आधार वर्ग है, जिसमें [`InlineFraction`](../inlinefraction),[`InlineNonfraction`](../inlinenonfraction),[`InlineNonnumeric`](../inlinenonnumeric),[`InlineTuple`](../inlinetuple) शामिल हैं।
 
 ```csharp
 public abstract class InlineFact
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | हो जाता है या सेट करता है कि यह तथ्य छिपा हुआ है या नहीं। |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | इनलाइन तथ्य की आईडी प्राप्त या सेट करता है। |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | इनलाइन तथ्य का योग्य नाम प्राप्त या सेट करता है। |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | प्राप्त करता या सेट करता है कि यह तथ्य छिपा है या नहीं। |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | inline तथ्य का ID प्राप्त करता या सेट करता है। |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | inline तथ्य का योग्य नाम प्राप्त करता या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

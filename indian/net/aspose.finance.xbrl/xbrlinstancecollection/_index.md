@@ -1,38 +1,38 @@
 ---
-title: Class XbrlInstanceCollection
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XbrlInstanceCollection कक्ष. एक्सबआरएल उदहरणं क संग्रह
+title: "XbrlInstanceCollection"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL इंस्टेंस का संग्रह।"
 type: docs
 weight: 8260
 url: /hi/net/aspose.finance.xbrl/xbrlinstancecollection/
 ---
 ## XbrlInstanceCollection class
 
-एक्सबीआरएल उदाहरणों का संग्रह।
+XBRL इंस्टेंस का संग्रह।
 
 ```csharp
 public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count/) { get; } | इस संग्रह में XBRL उदाहरण की संख्या। |
-| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item/) { get; set; } | हो जाता है और सेट हो जाता है[`XbrlInstance`](../xbrlinstance/) संग्रह में निर्दिष्ट सूचकांक पर आइटम। |
-| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument/) { get; } | हो जाता है[`XbrlDocument`](./xbrldocument/) जिसमें यह XBRL उदाहरण संग्रह शामिल है। |
+| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count) { get; } | इस संग्रह में XBRL उदाहरणों की संख्या। |
+| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | निर्दिष्ट अनुक्रमणिका पर संग्रह में [`XbrlInstance`](../xbrlinstance) आइटम को प्राप्त करता है और सेट करता है। |
+| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument) { get; } | प्राप्त करता है वह [`XbrlDocument`](./xbrldocument) जो इस XBRL उदाहरण संग्रह को शामिल करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/xbrlinstancecollection/add/)() | एक जोड़ें[`XbrlInstance`](../xbrlinstance/)संग्रह के लिए. |
-| [GetEnumerator](../../aspose.finance.xbrl/xbrlinstancecollection/getenumerator/)() | एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
+| [Add](../../aspose.finance.xbrl/xbrlinstancecollection/add)() | संग्रह में एक [`XbrlInstance`](../xbrlinstance) जोड़ें। |
+| [GetEnumerator](../../aspose.finance.xbrl/xbrlinstancecollection/getenumerator)() | संग्रह के माध्यम से इटररेट करने वाला एक एन्यूमरेटर लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstance](../xbrlinstance/)
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* class [XbrlInstance](../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,36 +1,36 @@
 ---
-title: Class AmortizationTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.AmortizationTransactionList कक्ष. परशधन ववरण सूच वर्ग.
+title: "AmortizationTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अमॉर्टाइज़ेशन स्टेटमेंट सूची वर्ग."
 type: docs
 weight: 3790
 url: /hi/net/aspose.finance.ofx.loan/amortizationtransactionlist/
 ---
 ## AmortizationTransactionList class
 
-परिशोधन विवरण सूची वर्ग.
+अमॉर्टाइज़ेशन स्टेटमेंट सूची वर्ग.
 
 ```csharp
 public class AmortizationTransactionList
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AmortizationTransactionList](amortizationtransactionlist/)() | का एक नया उदाहरण शुरू करता है`AmortizationTransactionList` वर्ग. |
+| [AmortizationTransactionList](amortizationtransactionlist)() | एक नया उदाहरण प्रारंभ करता है [`AmortizationTransactionList`](../amortizationtransactionlist) क्लास का. |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AmortizationTransactions](../../aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactions/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`AmortizationTransaction`](../amortizationtransaction/) . |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/enddate/) { get; set; } | लेनदेन डेटा के लिए अंतिम तिथि प्राप्त या सेट करता है। |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/startdate/) { get; set; } | लेन-देन डेटा के लिए आरंभ तिथि प्राप्त या सेट करता है। |
+| [AmortizationTransactions](../../aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactions) { get; set; } | प्राप्त करता है या सेट करता है [`AmortizationTransaction`](../amortizationtransaction) का संग्रह. |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/enddate) { get; set; } | लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि। |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationtransactionlist/startdate) { get; set; } | लेता है या सेट करता है लेनदेन डेटा की प्रारंभ तिथि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

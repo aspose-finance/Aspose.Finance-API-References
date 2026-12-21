@@ -1,7 +1,7 @@
 ---
-title: Class MessageSetList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.MessageSetList कक्ष. संदेश सेट सूच सूचन वर्ग
+title: "MessageSetList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदेश सेट सूची सूचना वर्ग।"
 type: docs
 weight: 4620
 url: /hi/net/aspose.finance.ofx.profile/messagesetlist/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.finance.ofx.profile/messagesetlist/
 public class MessageSetList
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [MessageSetList](messagesetlist/)() | का एक नया उदाहरण शुरू करता है`MessageSetList` वर्ग. |
+| [MessageSetList](messagesetlist)() | एक नया उदाहरण बनाता है [`MessageSetList`](../messagesetlist) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets/) { get; set; } | पर आधारित संदेश सेट का संग्रह प्राप्त या सेट करता है[`AbstractMessageSet`](../abstractmessageset/) . |
+| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | प्राप्त करता है या सेट करता है संदेश सेट का संग्रह जो [`AbstractMessageSet`](../abstractmessageset) पर आधारित है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

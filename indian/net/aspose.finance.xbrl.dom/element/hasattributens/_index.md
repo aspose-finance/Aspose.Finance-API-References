@@ -1,14 +1,14 @@
 ---
-title: Element.HasAttributeNS
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. सह हत है जब कस दए गए स्थनय नम और नमस्थन यूआरआई के सथ एक वशेषत इस तत्व पर नर्दष्ट हत है य इसक डफ़ल्ट मन हत है अन्यथ झूठ हत है
+title: "HasAttributeNS"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि इस तत्व पर दिया गया स्थानीय नाम और namespace URI वाला एट्रिब्यूट निर्दिष्ट किया गया हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.xbrl.dom/element/hasattributens/
 ---
 ## Element.HasAttributeNS method
 
-सही होता है जब किसी दिए गए स्थानीय नाम और नामस्थान यूआरआई के साथ एक विशेषता इस तत्व पर निर्दिष्ट होती है या इसका डिफ़ॉल्ट मान होता है, अन्यथा झूठा होता है।
+जब इस तत्व पर दिए गए स्थानीय नाम और नेमस्पेस URI की विशेषता निर्दिष्ट हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false।
 
 ```csharp
 public bool HasAttributeNS(string namespaceURI, string localName)
@@ -16,17 +16,17 @@ public bool HasAttributeNS(string namespaceURI, string localName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| namespaceURI | String | विशेषता नाम स्थान URI। |
-| localName | String | विशेषता स्थानीय नाम। |
+| namespaceURI | String | गुण नेमस्पेस URI। |
+| localName | String | गुण का स्थानीय नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सही है अगर नामस्थान यूआरआई और स्थानीय नाम के साथ विशेषता है; अन्यथा झूठा।
+यदि namespace URI और local name वाला एट्रिब्यूट मौजूद है तो true, अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

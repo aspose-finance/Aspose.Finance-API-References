@@ -1,23 +1,23 @@
 ---
-title: ImageData.ImageData
-second_title: Aspose.Finance for .NET API Reference
-description: ImageData नर्मत. क एक नय उदहरण शुरू करत हैImageData वर्ग.
+title: "ImageData"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण इनिशियलाइज़ करता है ImageDataaspose.finance.ofx/imagedata क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/imagedata/imagedata/
 ---
 ## ImageData constructor
 
-का एक नया उदाहरण शुरू करता है[`ImageData`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ImageData`](../../imagedata) क्लास का।
 
 ```csharp
 public ImageData()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageData](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../imagedata/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

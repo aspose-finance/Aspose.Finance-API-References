@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.Definition
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType संपत्त. में परभष मलत हैArcroleType .
+title: "Definition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ArcroleTypeaspose.finance.xbrl/arcroletype में परिभाषा प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/arcroletype/definition/
 ---
 ## ArcroleType.Definition property
 
-में परिभाषा मिलती है[`ArcroleType`](../) .
+`[`ArcroleType`](../../arcroletype)` में परिभाषा प्राप्त करता है।
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arcroletype/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

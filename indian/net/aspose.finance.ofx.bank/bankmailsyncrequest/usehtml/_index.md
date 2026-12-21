@@ -1,23 +1,23 @@
 ---
-title: BankMailSyncRequest.UseHtml
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailSyncRequest संपत्त. सह है अगर ग्रहक एक HTML प्रतक्रय चहत है गलत अगर ग्रहक सद पठ चहत है
+title: "UseHtml"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सही यदि क्लाइंट HTML प्रतिक्रिया चाहता है, गलत यदि क्लाइंट साधारण टेक्स्ट चाहता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.bank/bankmailsyncrequest/usehtml/
 ---
 ## BankMailSyncRequest.UseHtml property
 
-सही है अगर ग्राहक एक HTML प्रतिक्रिया चाहता है, गलत अगर ग्राहक सादा पाठ चाहता है।
+True यदि क्लाइंट HTML प्रतिक्रिया चाहता है, False यदि क्लाइंट साधारण टेक्स्ट चाहता है।
 
 ```csharp
 public bool UseHtml { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.StatementTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction नर्मत. क एक नय उदहरण शुरू करत हैStatementTransaction वर्ग.
+title: "StatementTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है StatementTransactionaspose.finance.ofx/statementtransaction वर्ग का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/statementtransaction/statementtransaction/
 ---
 ## StatementTransaction constructor
 
-का एक नया उदाहरण शुरू करता है[`StatementTransaction`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`StatementTransaction`](../../statementtransaction) वर्ग का।
 
 ```csharp
 public StatementTransaction()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

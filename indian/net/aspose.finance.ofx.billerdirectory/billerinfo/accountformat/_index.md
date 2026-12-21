@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.AccountFormat
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo संपत्त. खत संख्य प्ररूप क वर्णन करने वल नयमत अभव्यक्त प्रप्त य सेट करत है
+title: "AccountFormat"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खाता संख्या स्वरूप का वर्णन करने वाला नियमित अभिव्यक्ति प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdirectory/billerinfo/accountformat/
 ---
 ## BillerInfo.AccountFormat property
 
-खाता संख्या प्रारूप का वर्णन करने वाली नियमित अभिव्यक्ति प्राप्त या सेट करता है।
+खाता संख्या स्वरूप का वर्णन करने वाला नियमित अभिव्यक्ति प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string AccountFormat { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillerInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

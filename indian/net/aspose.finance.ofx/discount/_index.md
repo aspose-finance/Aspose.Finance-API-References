@@ -1,37 +1,37 @@
 ---
-title: Class Discount
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Discount कक्ष. डस्कउंट क्लस.
+title: "Discount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Discount क्लास।"
 type: docs
 weight: 2110
 url: /hi/net/aspose.finance.ofx/discount/
 ---
 ## Discount class
 
-डिस्काउंट क्लास.
+Discount क्लास।
 
 ```csharp
 public class Discount
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Discount](discount/)() | का एक नया उदाहरण शुरू करता है`Discount` वर्ग. |
+| [Discount](discount)() | एक नया उदाहरण इनिशियलाइज़ करता है [`Discount`](../discount) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DiscountAmount](../../aspose.finance.ofx/discount/discountamount/) { get; set; } | छूट राशि प्राप्त या सेट करता है। |
-| [DiscountDate](../../aspose.finance.ofx/discount/discountdate/) { get; set; } | छूट लागू करने के लिए तिथि प्राप्त या सेट करता है |
-| [DiscountDescription](../../aspose.finance.ofx/discount/discountdescription/) { get; set; } | छूट विवरण प्राप्त या सेट करता है। |
-| [DiscountRate](../../aspose.finance.ofx/discount/discountrate/) { get; set; } | छूट दर प्राप्त या सेट करता है। |
+| [DiscountAmount](../../aspose.finance.ofx/discount/discountamount) { get; set; } | प्राप्त करता है या सेट करता है छूट राशि। |
+| [DiscountDate](../../aspose.finance.ofx/discount/discountdate) { get; set; } | प्राप्त करता है या सेट करता है वह तिथि जिस पर छूट लागू की जाएगी |
+| [DiscountDescription](../../aspose.finance.ofx/discount/discountdescription) { get; set; } | प्राप्त करता है या सेट करता है छूट विवरण। |
+| [DiscountRate](../../aspose.finance.ofx/discount/discountrate) { get; set; } | प्राप्त करता है या सेट करता है छूट दर। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

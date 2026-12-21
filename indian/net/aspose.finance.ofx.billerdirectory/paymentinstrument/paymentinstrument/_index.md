@@ -1,23 +1,23 @@
 ---
-title: PaymentInstrument.PaymentInstrument
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInstrument नर्मत. क एक नय उदहरण शुरू करत हैPaymentInstrument वर्ग.
+title: "PaymentInstrument"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrument/
 ---
 ## PaymentInstrument constructor
 
-का एक नया उदाहरण शुरू करता है[`PaymentInstrument`](../) वर्ग.
+[`PaymentInstrument`](../../paymentinstrument) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PaymentInstrument()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentInstrument](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

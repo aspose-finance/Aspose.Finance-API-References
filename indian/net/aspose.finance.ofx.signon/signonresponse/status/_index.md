@@ -1,24 +1,24 @@
 ---
-title: SignonResponse.Status
-second_title: Aspose.Finance for .NET API Reference
-description: SignonResponse संपत्त. ह जत है य सेट करत हैStatus .
+title: "स्थिति"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Statusaspose.finance.ofx.signon/signonresponse/status को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.signon/signonresponse/status/
 ---
 ## SignonResponse.Status property
 
-हो जाता है या सेट करता है`Status` .
+`Status` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Status Status { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Status](../../../aspose.finance.ofx/status/)
-* class [SignonResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [Status](../../../aspose.finance.ofx/status)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

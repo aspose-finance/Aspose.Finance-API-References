@@ -1,23 +1,23 @@
 ---
-title: MailRequest.MailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: MailRequest नर्मत. क एक नय उदहरण शुरू करत हैMailRequest वर्ग.
+title: "MailRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है MailRequestaspose.finance.ofx.email/mailrequest क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.email/mailrequest/mailrequest/
 ---
 ## MailRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`MailRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`MailRequest`](../../mailrequest) क्लास का।
 
 ```csharp
 public MailRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MailRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Email](../../mailrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

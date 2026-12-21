@@ -1,23 +1,23 @@
 ---
-title: Item.NilSpecified
-second_title: Aspose.Finance for .NET API Reference
-description: Item संपत्त. ह जत है य सेट करत है क यह आइटम शून्य है य नहं
+title: "NilSpecified"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह आइटम निल है या नहीं, प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl/item/nilspecified/
 ---
 ## Item.NilSpecified property
 
-हो जाता है या सेट करता है कि यह आइटम शून्य है या नहीं।
+यह आइटम निल है या नहीं, प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool NilSpecified { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Item](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../item/)
-* सभा [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

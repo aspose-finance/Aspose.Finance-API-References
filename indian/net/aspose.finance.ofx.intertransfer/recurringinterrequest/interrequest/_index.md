@@ -1,24 +1,24 @@
 ---
-title: RecurringInterRequest.InterRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterRequest संपत्त. ह जत है य सेट करत हैInterRequest .
+title: "InterRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterRequestaspose.finance.ofx.intertransfer/recurringinterrequest/interrequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest/
 ---
 ## RecurringInterRequest.InterRequest property
 
-हो जाता है या सेट करता है`InterRequest` .
+`InterRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public InterRequest InterRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterRequest](../../interrequest/)
-* class [RecurringInterRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringinterrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InterRequest](../../interrequest)
+* class [RecurringInterRequest](../../recurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringinterrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

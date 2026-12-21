@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.RemoveNamedItem
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap तरक. नम से नर्दष्ट वशेषत क हटत है
+title: "RemoveNamedItem"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नाम द्वारा निर्दिष्ट गुण को हटाता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
 ---
 ## NamedNodeMap.RemoveNamedItem method
 
-नाम से निर्दिष्ट विशेषता को हटाता है।
+नाम द्वारा निर्दिष्ट गुण को हटाता है।
 
 ```csharp
 public Attr RemoveNamedItem(string name)
@@ -16,17 +16,17 @@ public Attr RemoveNamedItem(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| name | String | गुण का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-हटाई गई विशेषता।
+हटाया गया गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

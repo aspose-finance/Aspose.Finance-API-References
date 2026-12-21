@@ -1,23 +1,23 @@
 ---
-title: TransferInfo.TransferInfo
-second_title: Aspose.Finance for .NET API Reference
-description: TransferInfo नर्मत. क एक नय उदहरण शुरू करत हैTransferInfo वर्ग.
+title: "TransferInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TransferInfoaspose.finance.ofx/transferinfo वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/transferinfo/transferinfo/
 ---
 ## TransferInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`TransferInfo`](../) वर्ग.
+[`TransferInfo`](../../transferinfo) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public TransferInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../transferinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferInfo](../../transferinfo)
+* namespace [Aspose.Finance.Ofx](../../transferinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

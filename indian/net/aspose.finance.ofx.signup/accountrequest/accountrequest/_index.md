@@ -1,23 +1,23 @@
 ---
-title: AccountRequest.AccountRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountRequest नर्मत. क एक नय उदहरण शुरू करत हैAccountRequest वर्ग.
+title: "AccountRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AccountRequestaspose.finance.ofx.signup/accountrequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signup/accountrequest/accountrequest/
 ---
 ## AccountRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`AccountRequest`](../) वर्ग.
+[`AccountRequest`](../../accountrequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public AccountRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../accountrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

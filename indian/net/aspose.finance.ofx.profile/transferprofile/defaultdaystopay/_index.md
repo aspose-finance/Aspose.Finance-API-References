@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.DefaultDaysToPay
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile संपत्त. भुगतन के लए दनं क डफ़ल्ट संख्य प्रप्त य सेट करत है
+title: "DefaultDaysToPay"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है भुगतान करने के लिए डिफ़ॉल्ट दिनों की संख्या।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.profile/transferprofile/defaultdaystopay/
 ---
 ## TransferProfile.DefaultDaysToPay property
 
-भुगतान के लिए दिनों की डिफ़ॉल्ट संख्या प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है भुगतान करने के लिए डिफ़ॉल्ट दिनों की संख्या।
 
 ```csharp
 public string DefaultDaysToPay { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

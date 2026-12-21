@@ -1,24 +1,24 @@
 ---
-title: SignupMessageSet.SignupMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: SignupMessageSet संपत्त. ह जत है य सेट करत हैSignupMessageSetV1 .
+title: "SignupMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SignupMessageSetV1aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1 को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1/
 ---
 ## SignupMessageSet.SignupMessageSetV1 property
 
-हो जाता है या सेट करता है`SignupMessageSetV1` .
+`SignupMessageSetV1` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public SignupMessageSetV1 SignupMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignupMessageSetV1](../../signupmessagesetv1/)
-* class [SignupMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signupmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* class [SignupMessageSet](../../signupmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

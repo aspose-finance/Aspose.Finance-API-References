@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitutionPortion.FIAssetClass
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitutionPortion संपत्त. एक FI परभषत परसंपत्त वर्ग वले टेक्स्ट स्ट्रंग क प्रप्त य सेट करत है
+title: "FIAssetClass"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक FI द्वारा परिभाषित एसेट क्लास वाली टेक्स्ट स्ट्रिंग को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/fiassetclass/
 ---
 ## FinancialInstitutionPortion.FIAssetClass property
 
-एक FI परिभाषित परिसंपत्ति वर्ग वाले टेक्स्ट स्ट्रिंग को प्राप्त या सेट करता है।
+एक FI द्वारा परिभाषित एसेट क्लास वाली टेक्स्ट स्ट्रिंग को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string FIAssetClass { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FinancialInstitutionPortion](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* सभा [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

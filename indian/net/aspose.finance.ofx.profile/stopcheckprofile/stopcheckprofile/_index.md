@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.StopCheckProfile
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckProfile नर्मत. क एक नय उदहरण शुरू करत हैStopCheckProfile वर्ग.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-का एक नया उदाहरण शुरू करता है[`StopCheckProfile`](../) वर्ग.
+[`StopCheckProfile`](../../stopcheckprofile) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public StopCheckProfile()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StopCheckProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

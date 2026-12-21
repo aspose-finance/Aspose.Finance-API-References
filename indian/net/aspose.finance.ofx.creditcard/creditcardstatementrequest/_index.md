@@ -1,37 +1,37 @@
 ---
-title: Class CreditCardStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementRequest कक्ष. क्रेडट कर्ड डउनलड अनुरध शब्दर्थ रूप से बैंक स्टेटमेंट डउनलड अनुरध के समन है
+title: "CreditCardStatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्रेडिट कार्ड डाउनलोड अनुरोध का अर्थात्मक रूप से बैंक स्टेटमेंट डाउनलोड अनुरोध के समान है."
 type: docs
 weight: 2000
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/
 ---
 ## CreditCardStatementRequest class
 
-क्रेडिट कार्ड डाउनलोड अनुरोध शब्दार्थ रूप से बैंक स्टेटमेंट डाउनलोड अनुरोध के समान है।
+क्रेडिट कार्ड डाउनलोड अनुरोध का अर्थात्मक रूप से बैंक स्टेटमेंट डाउनलोड अनुरोध के समान है.
 
 ```csharp
 public class CreditCardStatementRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [CreditCardStatementRequest](creditcardstatementrequest/)() | का एक नया उदाहरण शुरू करता है`CreditCardStatementRequest` वर्ग. |
+| [CreditCardStatementRequest](creditcardstatementrequest)() | एक नया उदाहरण प्रारंभ करता है [`CreditCardStatementRequest`](../creditcardstatementrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) . |
-| [IncludePending](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending/) { get; set; } | हो जाता है या सेट करता है कि लंबित लेन-देन ध्वज शामिल है या नहीं; |
-| [IncludeTransactionImage](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage/) { get; set; } | प्राप्त करता है या सेट करता है कि लेन-देन छवि जानकारी शामिल है या नहीं। |
-| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction/) { get; set; } | हो जाता है या सेट करता है[`IncTransaction`](./inctransaction/) . |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom) { get; set; } | प्राप्त करता है या सेट करता है [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) का फ़ॉर्म। |
+| [IncludePending](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending) { get; set; } | पेंडिंग लेनदेन फ़्लैग को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है; |
+| [IncludeTransactionImage](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage) { get; set; } | लेनदेन छवि जानकारी को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

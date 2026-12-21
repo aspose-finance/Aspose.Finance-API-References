@@ -1,23 +1,23 @@
 ---
-title: InterCancellationRequest.InterCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InterCancellationRequest नर्मत. क एक नय उदहरण शुरू करत हैInterCancellationRequest वर्ग.
+title: "InterCancellationRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest वर्ग का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/intercancellationrequest/intercancellationrequest/
 ---
 ## InterCancellationRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`InterCancellationRequest`](../) वर्ग.
+[`InterCancellationRequest`](../../intercancellationrequest) वर्ग का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public InterCancellationRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterCancellationRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InterCancellationRequest](../../intercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Reinvest.TaxExempt
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest संपत्त. ह जत है य सेट करत है क यह करमुक्त लेनदेन है
+title: "TaxExempt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्या यह कर-मुक्त लेनदेन है, यह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx.investment/reinvest/taxexempt/
 ---
 ## Reinvest.TaxExempt property
 
-हो जाता है या सेट करता है कि यह कर-मुक्त लेनदेन है।
+क्या यह कर-मुक्त लेनदेन है, यह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool TaxExempt { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Reinvest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* सभा [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

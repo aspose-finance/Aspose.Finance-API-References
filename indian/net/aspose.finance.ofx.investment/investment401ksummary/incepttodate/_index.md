@@ -1,24 +1,24 @@
 ---
-title: Investment401kSummary.InceptToDate
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401kSummary संपत्त. आज तक कुल यगदन प्रप्त करत है य सेट करत है शुरुआत से
+title: "InceptToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कुल योगदान आज तक शुरूआत से"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investment401ksummary/incepttodate/
 ---
 ## Investment401kSummary.InceptToDate property
 
-आज तक कुल योगदान प्राप्त करता है या सेट करता है (शुरुआत से)
+अब तक के कुल योगदान को प्राप्त करता है या सेट करता है (आरंभ से)।
 
 ```csharp
 public InceptToDate InceptToDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InceptToDate](../../incepttodate/)
-* class [Investment401kSummary](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401ksummary/)
-* सभा [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* class [Investment401kSummary](../../investment401ksummary)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401ksummary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

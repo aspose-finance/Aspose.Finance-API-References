@@ -1,24 +1,24 @@
 ---
-title: YearToDate.Earnings
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate संपत्त. ह जत है य सेट करत हैEarnings .
+title: "Earnings"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है Earningsaspose.finance.ofx.investment/yeartodate/earnings."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/yeartodate/earnings/
 ---
 ## YearToDate.Earnings property
 
-हो जाता है या सेट करता है`Earnings` .
+प्राप्त करता है या सेट करता है `Earnings`.
 
 ```csharp
 public Earnings Earnings { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Earnings](../../earnings/)
-* class [YearToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* सभा [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

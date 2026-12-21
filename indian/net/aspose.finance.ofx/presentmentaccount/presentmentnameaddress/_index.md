@@ -1,24 +1,24 @@
 ---
-title: PresentmentAccount.PresentmentNameAddress
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentAccount संपत्त. ह जत है य सेट करत हैPresentmentNameAddress .
+title: "PresentmentNameAddress"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentNameAddressaspose.finance.ofx/presentmentaccount/presentmentnameaddress को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx/presentmentaccount/presentmentnameaddress/
 ---
 ## PresentmentAccount.PresentmentNameAddress property
 
-हो जाता है या सेट करता है`PresentmentNameAddress` .
+`PresentmentNameAddress` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PresentmentNameAddress PresentmentNameAddress { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentNameAddress](../../presentmentnameaddress/)
-* class [PresentmentAccount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../presentmentaccount/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

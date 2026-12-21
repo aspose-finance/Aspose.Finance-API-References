@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.CreateInlineXbrlElement
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. एक इनलइन xbrl elment बनत है
+title: "CreateInlineXbrlElement"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक इनलाइन xbrl तत्व बनाता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement/
 ---
 ## InlineXbrlDocument.CreateInlineXbrlElement method
 
-एक इनलाइन xbrl elment बनाता है।
+एक इनलाइन xbrl तत्व बनाता है।
 
 ```csharp
 public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = null)
@@ -16,18 +16,18 @@ public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = nu
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | इनलाइन xbrl तत्व स्थानीय नाम। |
-| prefix | String | इनलाइन xbrl तत्व उपसर्ग। |
+| name | String | इनलाइन xbrl तत्व का स्थानीय नाम। |
+| prefix | String | इनलाइन xbrl तत्व का उपसर्ग। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 निर्मित इनलाइन xbrl तत्व।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

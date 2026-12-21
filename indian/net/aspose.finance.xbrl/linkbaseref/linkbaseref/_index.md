@@ -1,23 +1,23 @@
 ---
-title: LinkbaseRef.LinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRef नर्मत. क एक नय उदहरण शुरू करत हैLinkbaseRef वर्ग.
+title: "LinkbaseRef"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LinkbaseRefaspose.finance.xbrl/linkbaseref क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/linkbaseref/linkbaseref/
 ---
 ## LinkbaseRef constructor
 
-का एक नया उदाहरण शुरू करता है[`LinkbaseRef`](../) वर्ग.
+[`LinkbaseRef`](../../linkbaseref) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public LinkbaseRef()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LinkbaseRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../linkbaseref/)
-* सभा [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

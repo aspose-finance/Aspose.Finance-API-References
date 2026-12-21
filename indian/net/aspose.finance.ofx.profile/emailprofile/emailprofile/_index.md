@@ -1,23 +1,23 @@
 ---
-title: EmailProfile.EmailProfile
-second_title: Aspose.Finance for .NET API Reference
-description: EmailProfile नर्मत. क एक नय उदहरण शुरू करत हैEmailProfile वर्ग.
+title: "EmailProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EmailProfileaspose.finance.ofx.profile/emailprofile वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/emailprofile/emailprofile/
 ---
 ## EmailProfile constructor
 
-का एक नया उदाहरण शुरू करता है[`EmailProfile`](../) वर्ग.
+[`EmailProfile`](../../emailprofile) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public EmailProfile()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EmailProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../emailprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [EmailProfile](../../emailprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

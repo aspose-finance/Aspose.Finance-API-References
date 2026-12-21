@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccountInfo.TransferSource
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccountInfo संपत्त. यद खत कस इंट्रबैंक य इंटरबैंक हस्तंतरण के स्रत के रूप में सक्षम है हं अन्यथ नहं.
+title: "TransferSource"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि खाता अंतःबैंक या अंतरबैंक हस्तांतरण के स्रोत के रूप में सक्षम है तो हाँ, अन्यथा नहीं।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx/creditcardaccountinfo/transfersource/
 ---
 ## CreditCardAccountInfo.TransferSource property
 
-यदि खाता किसी इंट्राबैंक या इंटरबैंक हस्तांतरण के स्रोत के रूप में सक्षम है, हां, अन्यथा, नहीं.
+यदि खाता अंतःबैंक या अंतरबैंक हस्तांतरण के लिए स्रोत के रूप में सक्षम है, तो हाँ, अन्यथा नहीं।
 
 ```csharp
 public bool TransferSource { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

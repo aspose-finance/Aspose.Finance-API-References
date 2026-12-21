@@ -1,23 +1,23 @@
 ---
-title: StatementTransactionResponse.StatementTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैStatementTransactionResponse वर्ग.
+title: "StatementTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StatementTransactionResponseaspose.finance.ofx.bank/statementtransactionresponse वर्ग का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/statementtransactionresponse/statementtransactionresponse/
 ---
 ## StatementTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`StatementTransactionResponse`](../) वर्ग.
+[`StatementTransactionResponse`](../../statementtransactionresponse) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public StatementTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementtransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransactionResponse](../../statementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

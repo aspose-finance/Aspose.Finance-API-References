@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BankAccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: StatementResponse संपत्त. से प्रप्त य सेट करत हैBankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है BankAccountaspose.finance.ofx/bankaccount का from."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.bank/statementresponse/bankaccountfrom/
 ---
 ## StatementResponse.BankAccountFrom property
 
-से प्राप्त या सेट करता है[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+प्राप्त करता है या सेट करता है [`BankAccount`](../../../aspose.finance.ofx/bankaccount) का from.
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [StatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

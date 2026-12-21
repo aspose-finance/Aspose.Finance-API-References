@@ -1,23 +1,23 @@
 ---
-title: MessageType.MessageType
-second_title: Aspose.Finance for .NET API Reference
-description: MessageType नर्मत. क एक नय उदहरण शुरू करत हैMessageType वर्ग.
+title: "MessageType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MessageTypeaspose.finance.ofx/messagetype क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/messagetype/messagetype/
 ---
 ## MessageType constructor
 
-का एक नया उदाहरण शुरू करता है[`MessageType`](../) वर्ग.
+[`MessageType`](../../messagetype) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public MessageType()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../messagetype/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageType](../../messagetype)
+* namespace [Aspose.Finance.Ofx](../../messagetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

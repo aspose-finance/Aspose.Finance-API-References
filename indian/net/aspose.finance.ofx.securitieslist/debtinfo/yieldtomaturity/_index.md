@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.YieldToMaturity
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo संपत्त. उपज क परपक्वत पर सेट य सेट करत है
+title: "YieldToMaturity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "परिपक्वता तक की उपज को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtomaturity/
 ---
 ## DebtInfo.YieldToMaturity property
 
-उपज को परिपक्वता पर सेट या सेट करता है।
+परिपक्वता तक की उपज को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string YieldToMaturity { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DebtInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: CheckMailResponse.CheckMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: CheckMailResponse नर्मत. क एक नय उदहरण शुरू करत हैCheckMailResponse वर्ग.
+title: "CheckMailResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CheckMailResponseaspose.finance.ofx.bank/checkmailresponse वर्ग का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/checkmailresponse/checkmailresponse/
 ---
 ## CheckMailResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`CheckMailResponse`](../) वर्ग.
+[`CheckMailResponse`](../../checkmailresponse) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public CheckMailResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CheckMailResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

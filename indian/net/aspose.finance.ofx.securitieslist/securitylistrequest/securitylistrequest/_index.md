@@ -1,23 +1,23 @@
 ---
-title: SecurityListRequest.SecurityListRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListRequest नर्मत. क एक नय उदहरण शुरू करत हैSecurityListRequest वर्ग.
+title: "SecurityListRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SecurityListRequestaspose.finance.ofx.securitieslist/securitylistrequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.securitieslist/securitylistrequest/securitylistrequest/
 ---
 ## SecurityListRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`SecurityListRequest`](../) वर्ग.
+[`SecurityListRequest`](../../securitylistrequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public SecurityListRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityListRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

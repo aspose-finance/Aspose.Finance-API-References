@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.MessageSetCore
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore नर्मत. क एक नय उदहरण शुरू करत हैMessageSetCore वर्ग.
+title: "MessageSetCore"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MessageSetCoreaspose.finance.ofx.profile/messagesetcore क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/messagesetcore/
 ---
 ## MessageSetCore constructor
 
-का एक नया उदाहरण शुरू करता है[`MessageSetCore`](../) वर्ग.
+[`MessageSetCore`](../../messagesetcore) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public MessageSetCore()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

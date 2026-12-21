@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.DaysWith
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile संपत्त. धन नकलने क प्रक्रय तथ से पहले दनं क संख्य प्रप्त य सेट करत है
+title: "DaysWith"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रोसेसिंग तिथि से पहले उन दिनों की संख्या को प्राप्त करता है या सेट करता है, जब निधि निकाली जाती है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.profile/transferprofile/dayswith/
 ---
 ## TransferProfile.DaysWith property
 
-धन निकालने की प्रक्रिया तिथि से पहले दिनों की संख्या प्राप्त या सेट करता है,
+प्राप्त करता है या सेट करता है फंड निकाले जाने की प्रोसेसिंग तिथि से पहले दिनों की संख्या,
 
 ```csharp
 public string DaysWith { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

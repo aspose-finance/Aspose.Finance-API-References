@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.DueDate
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInfo संपत्त. भुगतन देय तथ य भुगतन प्रप्तकर्त द्वर भुगतन प्रप्त करने क तथ नर्धरत करत है य सेट करत है
+title: "DueDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान की नियत तिथि या वह तिथि प्राप्त करता है या सेट करता है, जिस तक भुगतान प्राप्तकर्ता को प्राप्त होना चाहिए।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.billpay/paymentinfo/duedate/
 ---
 ## PaymentInfo.DueDate property
 
-भुगतान देय तिथि या भुगतान प्राप्तकर्ता द्वारा भुगतान प्राप्त करने की तिथि निर्धारित करता है या सेट करता है।
+भुगतान की नियत तिथि या वह तिथि प्राप्त करता है या सेट करता है, जिस तक भुगतान प्राप्तकर्ता को प्राप्त होना चाहिए।
 
 ```csharp
 public string DueDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

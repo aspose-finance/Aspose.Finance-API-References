@@ -1,14 +1,14 @@
 ---
-title: Item.Item
-second_title: Aspose.Finance for .NET API Reference
-description: Item नर्मत. क एक नय उदहरण शुरू करत हैItem वर्ग.
+title: "आइटम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Itemaspose.finance.xbrl/item वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/item/item/
 ---
 ## Item constructor
 
-का एक नया उदाहरण शुरू करता है[`Item`](../) वर्ग.
+[`Item`](../../item) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Item(Concept concept)
@@ -16,13 +16,13 @@ public Item(Concept concept)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| concept | Concept | अवधारणा में परिभाषित किया गया है[`SchemaRef`](../../schemaref/) |
+| concept | Concept | [`SchemaRef`](../../schemaref) में परिभाषित अवधारणा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [Item](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../item/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

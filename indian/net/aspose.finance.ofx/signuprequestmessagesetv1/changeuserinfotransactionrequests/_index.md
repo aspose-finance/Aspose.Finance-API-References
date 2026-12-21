@@ -1,24 +1,24 @@
 ---
-title: SignupRequestMessageSetV1.ChangeUserInfoTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: SignupRequestMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैChangeUserInfoTransactionRequest .
+title: "ChangeUserInfoTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ChangeUserInfoTransactionRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfotransactionrequests/
 ---
 ## SignupRequestMessageSetV1.ChangeUserInfoTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`ChangeUserInfoTransactionRequest`](../../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/) .
+संग्रह को प्राप्त करता है या सेट करता है [`ChangeUserInfoTransactionRequest`](../../../aspose.finance.ofx.signup/changeuserinfotransactionrequest).
 
 ```csharp
 public List<ChangeUserInfoTransactionRequest> ChangeUserInfoTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChangeUserInfoTransactionRequest](../../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/)
-* class [SignupRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../signuprequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [ChangeUserInfoTransactionRequest](../../../aspose.finance.ofx.signup/changeuserinfotransactionrequest)
+* class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,35 +1,35 @@
 ---
-title: Class PendingTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.PendingTransactionList कक्ष. लंबत ववरण लेनदेन डेट संग्रह वर्ग
+title: "PendingTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लंबित स्टेटमेंट लेनदेन डेटा संग्रह वर्ग"
 type: docs
 weight: 4280
 url: /hi/net/aspose.finance.ofx/pendingtransactionlist/
 ---
 ## PendingTransactionList class
 
-लंबित विवरण लेन-देन डेटा संग्रह वर्ग
+लंबित स्टेटमेंट लेनदेन डेटा संग्रह वर्ग
 
 ```csharp
 public class PendingTransactionList
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PendingTransactionList](pendingtransactionlist/)() | का एक नया उदाहरण शुरू करता है`PendingTransactionList` वर्ग. |
+| [PendingTransactionList](pendingtransactionlist)() | एक नया उदाहरण प्रारंभ करता है [`PendingTransactionList`](../pendingtransactionlist) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/pendingtransactionlist/dateasof/) { get; set; } | लंबित लेन-देन के इस सेट को उत्पन्न करने की तिथि और समय प्राप्त या सेट करता है। |
-| [PendingTransactions](../../aspose.finance.ofx/pendingtransactionlist/pendingtransactions/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PendingTransaction`](../pendingtransaction/) . |
+| [DateAsOf](../../aspose.finance.ofx/pendingtransactionlist/dateasof) { get; set; } | इस लंबित लेनदेन सेट के उत्पन्न होने की तिथि और समय प्राप्त करता है या सेट करता है। |
+| [PendingTransactions](../../aspose.finance.ofx/pendingtransactionlist/pendingtransactions) { get; set; } | [`PendingTransaction`](../pendingtransaction) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

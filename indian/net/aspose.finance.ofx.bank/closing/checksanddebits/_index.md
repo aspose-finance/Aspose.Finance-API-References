@@ -1,23 +1,23 @@
 ---
-title: Closing.ChecksAndDebits
-second_title: Aspose.Finance for .NET API Reference
-description: Closing संपत्त. शुल्क सहत कुल चेक और डेबट प्रप्त य सेट करत है
+title: "ChecksAndDebits"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है चेक और डेबिट की कुल राशि, जिसमें शुल्क शामिल हैं।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.bank/closing/checksanddebits/
 ---
 ## Closing.ChecksAndDebits property
 
-शुल्क सहित कुल चेक और डेबिट प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है चेक और डेबिट की कुल राशि, जिसमें शुल्क शामिल हैं।
 
 ```csharp
 public string ChecksAndDebits { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Closing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../closing/)
-* सभा [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

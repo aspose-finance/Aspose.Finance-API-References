@@ -1,23 +1,23 @@
 ---
-title: BorrowerAddress.State
-second_title: Aspose.Finance for .NET API Reference
-description: BorrowerAddress संपत्त. उधरकर्त पत स्थत प्रप्त य सेट करत है
+title: "State"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उधारकर्ता के पते का राज्य प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.tax1098/borroweraddress/state/
 ---
 ## BorrowerAddress.State property
 
-उधारकर्ता पता स्थिति प्राप्त या सेट करता है।
+उधारकर्ता के पते का राज्य प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string State { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BorrowerAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* सभा [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

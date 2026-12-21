@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSet.TaxW2MessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2MessageSet नर्मत. क एक नय उदहरण शुरू करत हैTaxW2MessageSet वर्ग.
+title: "TaxW2MessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है TaxW2MessageSetaspose.finance.ofx.profile/taxw2messageset क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/taxw2messageset/taxw2messageset/
 ---
 ## TaxW2MessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`TaxW2MessageSet`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`TaxW2MessageSet`](../../taxw2messageset) क्लास का।
 
 ```csharp
 public TaxW2MessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TaxW2MessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../taxw2messageset/)
-* सभा [Aspose.Finance](../../../)
+* class [TaxW2MessageSet](../../taxw2messageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstanceCollection.Item
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection संपत्त. ह जत है और सेट ह जत हैXbrlInstance संग्रह में नर्दष्ट सूचकंक पर आइटम
+title: "आइटम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट अनुक्रमणिका पर संग्रह में XbrlInstanceaspose.finance.xbrl/xbrlinstance आइटम को प्राप्त करता है और सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/xbrlinstancecollection/item/
 ---
 ## XbrlInstanceCollection indexer
 
-हो जाता है और सेट हो जाता है[`XbrlInstance`](../../xbrlinstance/) संग्रह में निर्दिष्ट सूचकांक पर आइटम।
+[`XbrlInstance`](../../xbrlinstance) आइटम को निर्दिष्ट अनुक्रमणिका पर संग्रह में प्राप्त करता है और सेट करता है।
 
 ```csharp
 public XbrlInstance this[int index] { get; set; }
@@ -16,17 +16,17 @@ public XbrlInstance this[int index] { get; set; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | तत्व का शून्य आधारित सूचकांक। |
+| index | तत्व का शून्य-आधारित सूचकांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 निर्दिष्ट सूचकांक पर तत्व।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

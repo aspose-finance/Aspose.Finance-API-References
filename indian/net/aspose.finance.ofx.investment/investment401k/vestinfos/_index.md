@@ -1,24 +1,24 @@
 ---
-title: Investment401k.VestInfos
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. क संग्रह प्रप्त य सेट करत हैVestInfo .
+title: "VestInfos"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है संग्रह VestInfoaspose.finance.ofx.investment/vestinfo."
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.investment/investment401k/vestinfos/
 ---
 ## Investment401k.VestInfos property
 
-का संग्रह प्राप्त या सेट करता है[`VestInfo`](../../vestinfo/) .
+प्राप्त करता है या सेट करता है संग्रह [`VestInfo`](../../vestinfo).
 
 ```csharp
 public List<VestInfo> VestInfos { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [VestInfo](../../vestinfo/)
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

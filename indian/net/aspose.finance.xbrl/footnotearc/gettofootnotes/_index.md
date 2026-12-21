@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.GetToFootnotes
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteArc तरक. क संग्रह प्रप्त करत हैFootnote मेंFootnoteArc .
+title: "GetToFootnotes"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Footnoteaspose.finance.xbrl/footnote का संग्रह प्राप्त करता है FootnoteArcaspose.finance.xbrl/footnotearc में।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/footnotearc/gettofootnotes/
 ---
 ## FootnoteArc.GetToFootnotes method
 
-का संग्रह प्राप्त करता है[`Footnote`](../../footnote/) में[`FootnoteArc`](../) .
+[`Footnote`](../../footnote) का संग्रह प्राप्त करता है [`FootnoteArc`](../../footnotearc) में।
 
 ```csharp
 public List<Footnote> GetToFootnotes()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-तक का संग्रह[`Footnote`](../../footnote/).
+to [`Footnote`](../../footnote) का संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Footnote](../../footnote/)
-* class [FootnoteArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnotearc/)
-* सभा [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

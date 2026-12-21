@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Taxes
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest संपत्त. व्यपर पर कर प्रप्त य सेट करत है
+title: "कर"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "व्यापार पर कर प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.investment/reinvest/taxes/
 ---
 ## Reinvest.Taxes property
 
-व्यापार पर कर प्राप्त या सेट करता है।
+व्यापार पर कर प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Taxes { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Reinvest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* सभा [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: RoleReference.RoleReference
-second_title: Aspose.Finance for .NET API Reference
-description: RoleReference नर्मत. क एक नय उदहरण शुरू करत हैRoleReference वर्ग.
+title: "RoleReference"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RoleReferenceaspose.finance.xbrl/rolereference क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/rolereference/rolereference/
 ---
 ## RoleReference constructor
 
-का एक नया उदाहरण शुरू करता है[`RoleReference`](../) वर्ग.
+[`RoleReference`](../../rolereference) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public RoleReference(RoleType roleType)
@@ -16,14 +16,14 @@ public RoleReference(RoleType roleType)
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| href | एचआरई यूआरआई। |
-| roleURI | भूमिका यूआरआई। |
+| href | href URI। |
+| roleURI | रोल URI। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../../roletype/)
-* class [RoleReference](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../rolereference/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

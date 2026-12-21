@@ -1,24 +1,24 @@
 ---
-title: Income.IncomeType
-second_title: Aspose.Finance for .NET API Reference
-description: Income संपत्त. नवेश आय के प्रकर क प्रप्त य सेट करत है
+title: "IncomeType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश आय का प्रकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/income/incometype/
 ---
 ## Income.IncomeType property
 
-निवेश आय के प्रकार को प्राप्त या सेट करता है।
+निवेश आय का प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public IncomeEnum IncomeType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [IncomeEnum](../../incomeenum/)
-* class [Income](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../income/)
-* सभा [Aspose.Finance](../../../)
+* enum [IncomeEnum](../../incomeenum)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

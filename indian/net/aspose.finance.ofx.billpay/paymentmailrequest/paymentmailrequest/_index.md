@@ -1,23 +1,23 @@
 ---
-title: PaymentMailRequest.PaymentMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentMailRequest नर्मत. क एक नय उदहरण शुरू करत हैPaymentMailRequest वर्ग.
+title: "PaymentMailRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PaymentMailRequestaspose.finance.ofx.billpay/paymentmailrequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/paymentmailrequest/paymentmailrequest/
 ---
 ## PaymentMailRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`PaymentMailRequest`](../) वर्ग.
+[`PaymentMailRequest`](../../paymentmailrequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PaymentMailRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentMailRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentMailRequest](../../paymentmailrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

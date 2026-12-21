@@ -1,23 +1,23 @@
 ---
-title: Node.DOCUMENT_TYPE_NODE
-second_title: Aspose.Finance for .NET API Reference
-description: Node मैदन. दस्तवेज़ प्रकर नड प्रकर.
+title: "DOCUMENT_TYPE_NODE"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डॉक्यूमेंट टाइप नोड प्रकार।"
 type: docs
 weight: 220
 url: /hi/net/aspose.finance.xbrl.dom/node/document_type_node/
 ---
 ## Node.DOCUMENT_TYPE_NODE field
 
-दस्तावेज़ प्रकार नोड प्रकार.
+डॉक्यूमेंट टाइप नोड प्रकार।
 
 ```csharp
 public const ushort DOCUMENT_TYPE_NODE;
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

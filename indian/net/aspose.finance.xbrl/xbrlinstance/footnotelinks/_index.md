@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.FootnoteLinks
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. क संग्रह प्रप्त य सेट करत हैFootnoteLink XBRL उदहरण में ऑब्जेक्ट.
+title: "FootnoteLinks"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL instance में FootnoteLinkaspose.finance.xbrl/footnotelink ऑब्जेक्ट्स का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/footnotelinks/
 ---
 ## XbrlInstance.FootnoteLinks property
 
-का संग्रह प्राप्त या सेट करता है[`FootnoteLink`](../../footnotelink/) XBRL उदाहरण में ऑब्जेक्ट.
+XBRL instance में [`FootnoteLink`](../../footnotelink) ऑब्जेक्ट्स का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<FootnoteLink> FootnoteLinks { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FootnoteLink](../../footnotelink/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

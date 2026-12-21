@@ -1,38 +1,38 @@
 ---
-title: Class SellMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellMutualFund कक्ष. नवेश म्युचुअल फंड वर्ग बेचते हैं
+title: "SellMutualFund"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश बेचें म्यूचुअल फंड वर्ग।"
 type: docs
 weight: 3500
 url: /hi/net/aspose.finance.ofx.investment/sellmutualfund/
 ---
 ## SellMutualFund class
 
-निवेश म्युचुअल फंड वर्ग बेचते हैं।
+निवेश बेचें म्यूचुअल फंड वर्ग।
 
 ```csharp
 public class SellMutualFund : AbstractInvestmentSellTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SellMutualFund](sellmutualfund/)() | का एक नया उदाहरण शुरू करता है`SellMutualFund` वर्ग. |
+| [SellMutualFund](sellmutualfund)() | [`SellMutualFund`](../sellmutualfund) क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis/) { get; set; } | औसत लागत के आधार को प्राप्त या सेट करता है। |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | हो जाता है या सेट करता है[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/) { get; set; } | संबंधित ट्रेड की आईडी प्राप्त या सेट करता है। |
-| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype/) { get; set; } | विक्रय प्रकार प्राप्त या सेट करता है। |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis) { get; set; } | औसत लागत आधार को प्राप्त करता है या सेट करता है। |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell) को प्राप्त करता है या सेट करता है। |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid) { get; set; } | संबंधित व्यापार की आईडी प्राप्त करता है या सेट करता है। |
+| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype) { get; set; } | बेचने के प्रकार को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

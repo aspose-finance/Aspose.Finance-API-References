@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.PriorYearContribution
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBuy संपत्त. ह जत है य सेट ह जत है क क्य यह खरदर 401के खतं के लए पछले सल के यगदन से क गई थ
+title: "PriorYearContribution"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्या यह खरीद 401k खातों के लिए पिछले वर्ष के योगदान के साथ की गई थी, इसे प्राप्त या सेट करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.investment/investmentbuy/prioryearcontribution/
 ---
 ## InvestmentBuy.PriorYearContribution property
 
-हो जाता है या सेट हो जाता है कि क्या यह खरीदारी 401(के) खातों के लिए पिछले साल के योगदान से की गई थी।
+क्या यह खरीद 401(k) खातों के लिए पिछले वर्ष के योगदान के साथ की गई थी, इसे प्राप्त या सेट करता है।
 
 ```csharp
 public bool PriorYearContribution { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBuy](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

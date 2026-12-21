@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.MinUnits
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder संपत्त. यूनट क न्यूनतम संख्य प्रप्त करत है य सेट करत है जसे ऑर्डर के लए भर जन चहए
+title: "MinUnits"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऑर्डर के लिए भरने योग्य न्यूनतम इकाइयों की संख्या को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.investment/generalopenorder/minunits/
 ---
 ## GeneralOpenOrder.MinUnits property
 
-यूनिट की न्यूनतम संख्या प्राप्त करता है या सेट करता है जिसे ऑर्डर के लिए भरा जाना चाहिए।
+ऑर्डर के लिए भरने योग्य न्यूनतम इकाइयों की संख्या को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string MinUnits { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [GeneralOpenOrder](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* सभा [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

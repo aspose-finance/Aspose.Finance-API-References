@@ -1,34 +1,34 @@
 ---
-title: Enum XlinkType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XlinkType एनुम. एक्सलंक प्रकर एनम.
+title: "XlinkType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Xlink टाइप एन्नुम।"
 type: docs
 weight: 8280
 url: /hi/net/aspose.finance.xbrl/xlinktype/
 ---
 ## XlinkType enumeration
 
-एक्सलिंक प्रकार एनम.
+Xlink टाइप एन्नुम।
 
 ```csharp
 public enum XlinkType
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | Unspecified | `0` | एक अज्ञात लिंक प्रकार। |
-| Simple | `1` | "सरल" लिंक प्रकार। |
-| Extended | `2` | "विस्तारित" लिंक प्रकार. |
-| Locator | `3` | "लोकेटर" लिंक प्रकार। |
-| Arc | `4` | "चाप" लिंक प्रकार। |
-| Resource | `5` | "संसाधन" लिंक प्रकार। |
-| Title | `6` | "शीर्षक" लिंक प्रकार. |
+| Simple | `1` | \"simple\" लिंक प्रकार। |
+| Extended | `2` | \"extended\" लिंक प्रकार। |
+| Locator | `3` | \"locator\" लिंक प्रकार। |
+| Arc | `4` | \"arc\" लिंक प्रकार। |
+| Resource | `5` | \"resource\" लिंक प्रकार। |
+| Title | `6` | \"title\" लिंक प्रकार। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

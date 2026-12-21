@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.Items
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. क संग्रह प्रप्त करत हैItem XBRL उदहरण में ऑब्जेक्ट.
+title: "आइटम्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL इंस्टेंस में Itemaspose.finance.xbrl/item ऑब्जेक्ट्स के संग्रह को प्राप्त करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/items/
 ---
 ## XbrlInstance.Items property
 
-का संग्रह प्राप्त करता है[`Item`](../../item/) XBRL उदाहरण में ऑब्जेक्ट.
+XBRL इंस्टेंस में [`Item`](../../item) ऑब्जेक्ट्स के संग्रह को प्राप्त करता है।
 
 ```csharp
 public List<Item> Items { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Item](../../item/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Item](../../item)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

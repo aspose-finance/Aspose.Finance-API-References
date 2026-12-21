@@ -1,24 +1,24 @@
 ---
-title: Reinvest.IncomeType
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest संपत्त. नवेश आय के प्रकर क प्रप्त य सेट करत है
+title: "IncomeType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश आय का प्रकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/reinvest/incometype/
 ---
 ## Reinvest.IncomeType property
 
-निवेश आय के प्रकार को प्राप्त या सेट करता है।
+निवेश आय का प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public IncomeEnum IncomeType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [IncomeEnum](../../incomeenum/)
-* class [Reinvest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* सभा [Aspose.Finance](../../../)
+* enum [IncomeEnum](../../incomeenum)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

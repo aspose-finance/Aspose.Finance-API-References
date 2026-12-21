@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.Item
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection संपत्त. ह जत हैLinkbaseRef संग्रह में नर्दष्ट सूचकंक पर आइटम
+title: "आइटम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह में निर्दिष्ट अनुक्रमणिका पर LinkbaseRefaspose.finance.xbrl/linkbaseref आइटम प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/linkbaserefcollection/item/
 ---
 ## LinkbaseRefCollection indexer
 
-हो जाता है[`LinkbaseRef`](../../linkbaseref/) संग्रह में निर्दिष्ट सूचकांक पर आइटम।
+संग्रह में निर्दिष्ट अनुक्रमणिका पर [`LinkbaseRef`](../../linkbaseref) आइटम प्राप्त करता है।
 
 ```csharp
 public LinkbaseRef this[int index] { get; }
@@ -16,17 +16,17 @@ public LinkbaseRef this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | तत्व का शून्य आधारित सूचकांक। |
+| index | तत्व का शून्य-आधारित सूचकांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 निर्दिष्ट सूचकांक पर तत्व।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LinkbaseRef](../../linkbaseref/)
-* class [LinkbaseRefCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* सभा [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

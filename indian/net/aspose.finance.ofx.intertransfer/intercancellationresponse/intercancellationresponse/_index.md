@@ -1,23 +1,23 @@
 ---
-title: InterCancellationResponse.InterCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InterCancellationResponse नर्मत. क एक नय उदहरण शुरू करत हैInterCancellationResponse वर्ग.
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercancellationresponse/
 ---
 ## InterCancellationResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`InterCancellationResponse`](../) वर्ग.
+[`InterCancellationResponse`](../../intercancellationresponse) क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.
 
 ```csharp
 public InterCancellationResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterCancellationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InterCancellationResponse](../../intercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

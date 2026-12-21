@@ -1,23 +1,23 @@
 ---
-title: PresentmentDeliveryId.PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryId नर्मत. क एक नय उदहरण शुरू करत हैPresentmentDeliveryId वर्ग.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentdeliveryid क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentDeliveryId`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`PresentmentDeliveryId`](../../presentmentdeliveryid) क्लास।
 
 ```csharp
 public PresentmentDeliveryId()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDeliveryId](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

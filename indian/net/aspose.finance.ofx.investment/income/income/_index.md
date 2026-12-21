@@ -1,23 +1,23 @@
 ---
-title: Income.Income
-second_title: Aspose.Finance for .NET API Reference
-description: Income नर्मत. क एक नय उदहरण शुरू करत हैIncome वर्ग.
+title: "आय"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Incomeaspose.finance.ofx.investment/income क्लास का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/income/income/
 ---
 ## Income constructor
 
-का एक नया उदाहरण शुरू करता है[`Income`](../) वर्ग.
+[`Income`](../../income) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Income()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Income](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../income/)
-* सभा [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

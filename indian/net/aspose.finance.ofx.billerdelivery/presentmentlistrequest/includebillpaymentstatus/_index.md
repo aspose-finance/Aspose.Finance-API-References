@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.IncludeBillPaymentStatus
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest संपत्त. फ़्लैग प्रप्त करत है य सेट करत है ज दर्शत है क बल भुगतन क स्थत क शमल कय जन चहए
+title: "IncludeBillPaymentStatus"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बिल भुगतान स्थिति को शामिल करने का संकेत देने वाला फ़्लैग प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillpaymentstatus/
 ---
 ## PresentmentListRequest.IncludeBillPaymentStatus property
 
-फ़्लैग प्राप्त करता है या सेट करता है जो दर्शाता है कि बिल भुगतान की स्थिति को शामिल किया जाना चाहिए।
+बिल भुगतान स्थिति को शामिल करने का संकेत देने वाला फ़्लैग प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool IncludeBillPaymentStatus { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

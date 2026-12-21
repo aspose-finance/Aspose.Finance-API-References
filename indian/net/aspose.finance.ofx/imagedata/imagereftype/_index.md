@@ -1,24 +1,24 @@
 ---
-title: ImageData.ImageRefType
-second_title: Aspose.Finance for .NET API Reference
-description: ImageData संपत्त. संदर्भ के प्रकर क प्रप्त य सेट करत है
+title: "ImageRefType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदर्भ प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/imagedata/imagereftype/
 ---
 ## ImageData.ImageRefType property
 
-संदर्भ के प्रकार को प्राप्त या सेट करता है।
+संदर्भ प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ImageRefTypeEnum ImageRefType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ImageRefTypeEnum](../../imagereftypeenum/)
-* class [ImageData](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../imagedata/)
-* सभा [Aspose.Finance](../../../)
+* enum [ImageRefTypeEnum](../../imagereftypeenum)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

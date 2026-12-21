@@ -1,23 +1,23 @@
 ---
-title: Tax1099MessageSet.Tax1099MessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MessageSet नर्मत. क एक नय उदहरण शुरू करत हैTax1099MessageSet वर्ग.
+title: "Tax1099MessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Tax1099MessageSetaspose.finance.ofx.profile/tax1099messageset क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messageset/
 ---
 ## Tax1099MessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`Tax1099MessageSet`](../) वर्ग.
+[`Tax1099MessageSet`](../../tax1099messageset) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public Tax1099MessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099MessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../tax1099messageset/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099MessageSet](../../tax1099messageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../tax1099messageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

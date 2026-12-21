@@ -1,23 +1,23 @@
 ---
-title: EnrollResponse.TemporaryPassword
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollResponse संपत्त. अस्थय पसवर्ड प्रप्त य सेट करत है
+title: "TemporaryPassword"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अस्थायी पासवर्ड को सेट करता है या प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.signup/enrollresponse/temporarypassword/
 ---
 ## EnrollResponse.TemporaryPassword property
 
-अस्थायी पासवर्ड प्राप्त या सेट करता है।
+अस्थायी पासवर्ड को सेट करता है या प्राप्त करता है।
 
 ```csharp
 public string TemporaryPassword { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.ClientCookie
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractTransactionRequest संपत्त. लेनदेन प्रतक्रय में प्रतध्वनत हने के लए डेट प्रप्त य सेट करत है
+title: "ClientCookie"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/abstracttransactionrequest/clientcookie/
 ---
 ## AbstractTransactionRequest.ClientCookie property
 
-लेन-देन प्रतिक्रिया में प्रतिध्वनित होने के लिए डेटा प्राप्त या सेट करता है
+लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है
 
 ```csharp
 public string ClientCookie { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

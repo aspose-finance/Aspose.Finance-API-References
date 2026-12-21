@@ -1,24 +1,24 @@
 ---
-title: LoanPaymentAmount.LoanPaymentType
-second_title: Aspose.Finance for .NET API Reference
-description: LoanPaymentAmount संपत्त. भुगतन प्रकर प्रप्त य सेट करत है
+title: "LoanPaymentType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान प्रकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/loanpaymentamount/loanpaymenttype/
 ---
 ## LoanPaymentAmount.LoanPaymentType property
 
-भुगतान प्रकार प्राप्त या सेट करता है।
+भुगतान प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public LoanPaymentEnum LoanPaymentType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [LoanPaymentEnum](../../loanpaymentenum/)
-* class [LoanPaymentAmount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* सभा [Aspose.Finance](../../../)
+* enum [LoanPaymentEnum](../../loanpaymentenum)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

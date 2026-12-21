@@ -1,36 +1,36 @@
 ---
-title: Enum LoanAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanAccountEnum एनुम. ऋण खत प्रकर एनम
+title: "LoanAccountEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Loan account type एनम"
 type: docs
 weight: 4040
 url: /hi/net/aspose.finance.ofx/loanaccountenum/
 ---
 ## LoanAccountEnum enumeration
 
-ऋण खाता प्रकार एनम
+Loan account type एनम
 
 ```csharp
 public enum LoanAccountEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | AUTO | `0` | ऑटोमोबाइल ऋण |
 | CONSUMER | `1` | उपभोक्ता ऋण |
 | MORTGAGE | `2` | बंधक ऋण |
-| COMMERCIAL | `3` | वाणिज्यिक ऋण |
-| STUDENT | `4` | विद्यार्थी ऋण |
+| COMMERCIAL | `3` | व्यावसायिक ऋण |
+| STUDENT | `4` | छात्र ऋण |
 | MILITARY | `5` | सैन्य ऋण |
-| SMB | `6` | लघु व्यवसाय ऋण |
+| SMB | `6` | छोटा व्यवसाय ऋण |
 | CONSTR | `7` | निर्माण ऋण |
-| HOMEEQUITY | `8` | गृह इक्विटी ऋण |
+| HOMEEQUITY | `8` | होम इक्विटी ऋण |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

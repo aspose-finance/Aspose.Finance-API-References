@@ -1,35 +1,35 @@
 ---
-title: Class SignupMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SignupMessageSet कक्ष. सइनअप संदेश सेट.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Signup message set।"
 type: docs
 weight: 4820
 url: /hi/net/aspose.finance.ofx.profile/signupmessageset/
 ---
 ## SignupMessageSet class
 
-साइनअप संदेश सेट.
+Signup message set।
 
 ```csharp
 public class SignupMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SignupMessageSet](signupmessageset/)() | का एक नया उदाहरण शुरू करता है`SignupMessageSet` वर्ग. |
+| [SignupMessageSet](signupmessageset)() | [`SignupMessageSet`](../signupmessageset) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1/) { get; set; } | हो जाता है या सेट करता है[`SignupMessageSetV1`](./signupmessagesetv1/) . |
+| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | [`SignupMessageSetV1`](./signupmessagesetv1) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

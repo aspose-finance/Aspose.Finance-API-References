@@ -1,23 +1,23 @@
 ---
-title: InvestmentMailSyncRequest.InvestmentMailSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncRequest नर्मत. क एक नय उदहरण शुरू करत हैInvestmentMailSyncRequest वर्ग.
+title: "InvestmentMailSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है InvestmentMailSyncRequestaspose.finance.ofx.investment/investmentmailsyncrequest वर्ग का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/investmentmailsyncrequest/investmentmailsyncrequest/
 ---
 ## InvestmentMailSyncRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`InvestmentMailSyncRequest`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`InvestmentMailSyncRequest`](../../investmentmailsyncrequest) क्लास।
 
 ```csharp
 public InvestmentMailSyncRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

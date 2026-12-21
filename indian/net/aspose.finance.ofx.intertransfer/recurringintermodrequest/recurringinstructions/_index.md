@@ -1,24 +1,24 @@
 ---
-title: RecurringInterModRequest.RecurringInstructions
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterModRequest संपत्त. ह जत है य सेट करत हैRecurringInstructions .
+title: "RecurringInstructions"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RecurringInstructionsaspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions/
 ---
 ## RecurringInterModRequest.RecurringInstructions property
 
-हो जाता है या सेट करता है`RecurringInstructions` .
+`RecurringInstructions` को प्राप्त या सेट करता है।
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions/)
-* class [RecurringInterModRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
+* class [RecurringInterModRequest](../../recurringintermodrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

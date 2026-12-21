@@ -1,23 +1,23 @@
 ---
-title: StateTaxWithheldAggregate.PayerState
-second_title: Aspose.Finance for .NET API Reference
-description: StateTaxWithheldAggregate संपत्त. भुगतनकर्त क रज्य कड प्रप्त य सेट करत है
+title: "PayerState"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "payers state code को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate/
 ---
 ## StateTaxWithheldAggregate.PayerState property
 
-भुगतानकर्ता का राज्य कोड प्राप्त या सेट करता है।
+भुगतानकर्ता का राज्य कोड प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PayerState { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StateTaxWithheldAggregate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* सभा [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

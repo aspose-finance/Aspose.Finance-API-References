@@ -1,23 +1,23 @@
 ---
-title: Status.Status
-second_title: Aspose.Finance for .NET API Reference
-description: Status नर्मत. क एक नय उदहरण शुरू करत हैStatus वर्ग.
+title: "स्थिति"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Statusaspose.finance.ofx/status क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/status/status/
 ---
 ## Status constructor
 
-का एक नया उदाहरण शुरू करता है[`Status`](../) वर्ग.
+[`Status`](../../status) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Status()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Status](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../status/)
-* सभा [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

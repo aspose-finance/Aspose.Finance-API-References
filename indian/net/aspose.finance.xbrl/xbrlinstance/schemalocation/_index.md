@@ -1,23 +1,23 @@
 ---
-title: XbrlInstance.SchemaLocation
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. स्कम स्थन प्रप्त य सेट करत है
+title: "SchemaLocation"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्कीमा स्थान प्राप्त करता है या सेट करता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/schemalocation/
 ---
 ## XbrlInstance.SchemaLocation property
 
-स्कीमा स्थान प्राप्त या सेट करता है
+स्कीमा स्थान प्राप्त करता है या सेट करता है
 
 ```csharp
 public string SchemaLocation { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

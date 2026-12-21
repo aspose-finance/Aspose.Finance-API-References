@@ -1,24 +1,24 @@
 ---
-title: ProfileResponse.SignonInfos
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. क संग्रह प्रप्त य सेट करत हैSignonInfo .
+title: "SignonInfos"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है SignonInfoaspose.finance.ofx.profile/signoninfo का संग्रह."
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/signoninfos/
 ---
 ## ProfileResponse.SignonInfos property
 
-का संग्रह प्राप्त या सेट करता है[`SignonInfo`](../../signoninfo/) .
+प्राप्त करता है या सेट करता है [`SignonInfo`](../../signoninfo) का संग्रह.
 
 ```csharp
 public List<SignonInfo> SignonInfos { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonInfo](../../signoninfo/)
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

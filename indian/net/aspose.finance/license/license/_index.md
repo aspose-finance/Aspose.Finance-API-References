@@ -1,14 +1,14 @@
 ---
-title: License.License
-second_title: Aspose.Finance for .NET API Reference
-description: License नर्मत. इस वर्ग क एक नय उदहरण आरंभ करत है
+title: "लाइसेंस"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance/license/license/
 ---
 ## License constructor
 
-इस वर्ग का एक नया उदाहरण आरंभ करता है।
+इस वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public License()
@@ -16,7 +16,7 @@ public License()
 
 ### उदाहरण
 
-इस उदाहरण में, MyLicense.lic नामक एक लाइसेंस फ़ाइल को फ़ोल्डर में खोजने का प्रयास किया जाएगा जिसमें है घटक, कॉलिंग असेंबली वाले फ़ोल्डर में, एंट्री असेंबली के फ़ोल्डर में और फिर कॉलिंग असेंबली के एम्बेडेड संसाधनों में।
+इस उदाहरण में, घटक वाले फ़ोल्डर में, कॉलिंग असेंबली वाले फ़ोल्डर में, एंट्री असेंबली वाले फ़ोल्डर में, और फिर कॉलिंग असेंबली के एम्बेडेड संसाधनों में MyLicense.lic नामक लाइसेंस फ़ाइल खोजने का प्रयास किया जाएगा।
 
 ```csharp
 [C#]
@@ -38,10 +38,10 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [License](../)
-* नाम स्थान [Aspose.Finance](../../license/)
-* सभा [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,7 +1,7 @@
 ---
-title: Document.NodeName
-second_title: Aspose.Finance for .NET API Reference
-description: Document संपत्त. दस्तवेज़ क नड नम प्रप्त करत है
+title: "NodeName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "दस्तावेज़ का नोड नाम प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl.dom/document/nodename/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.xbrl.dom/document/nodename/
 public override string NodeName { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Document](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../document/)
-* सभा [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: AbstractTaxForm1099.Void
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractTaxForm1099 संपत्त. ह जत है य सेट करत है क फर्म शून्य है य नहं
+title: "Void"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "फ़ॉर्म रद्द है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.tax1099/abstracttaxform1099/void/
 ---
 ## AbstractTaxForm1099.Void property
 
-हो जाता है या सेट करता है कि फॉर्म शून्य है या नहीं।
+फ़ॉर्म रद्द है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool Void { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTaxForm1099](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractTaxForm1099](../../abstracttaxform1099)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

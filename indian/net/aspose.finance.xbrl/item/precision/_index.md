@@ -1,23 +1,23 @@
 ---
-title: Item.Precision
-second_title: Aspose.Finance for .NET API Reference
-description: Item संपत्त. सटक ह जत है य सेट करत है
+title: "Precision"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सटीकता प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl/item/precision/
 ---
 ## Item.Precision property
 
-सटीक हो जाता है या सेट करता है।
+सटीकता प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int Precision { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Item](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../item/)
-* सभा [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

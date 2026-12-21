@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.LastName
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType संपत्त. उपयगकर्त क अंतम नम प्रप्त य सेट करत है
+title: "LastName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता का अंतिम नाम प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx/accountholdertype/lastname/
 ---
 ## AccountHolderType.LastName property
 
-उपयोगकर्ता का अंतिम नाम प्राप्त या सेट करता है।
+उपयोगकर्ता का अंतिम नाम प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LastName { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountHolderType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../accountholdertype/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

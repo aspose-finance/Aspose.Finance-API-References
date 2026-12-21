@@ -1,39 +1,39 @@
 ---
-title: Class MFAChallengeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.MFAChallengeTransactionRequest कक्ष. एमएफए चुनत लेनदेन अनुरध वर्ग
+title: "एमएफए चुनौती लेनदेन अनुरोध"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MFA challenge transaction request class"
 type: docs
 weight: 5380
 url: /hi/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/
 ---
 ## MFAChallengeTransactionRequest class
 
-एमएफए चुनौती लेनदेन अनुरोध वर्ग
+MFA challenge transaction request class
 
 ```csharp
 public class MFAChallengeTransactionRequest : AbstractTransactionRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [MFAChallengeTransactionRequest](mfachallengetransactionrequest/)() | का एक नया उदाहरण शुरू करता है`MFAChallengeTransactionRequest` वर्ग. |
+| [MFAChallengeTransactionRequest](mfachallengetransactionrequest)() | एक नया उदाहरण प्रारंभ करता है [`MFAChallengeTransactionRequest`](../mfachallengetransactionrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | लेन-देन प्रतिक्रिया में प्रतिध्वनित होने के लिए डेटा प्राप्त या सेट करता है |
-| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/) { get; set; } | हो जाता है या सेट करता है[`MFAChallengeRequest`](./mfachallengerequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | लेन-देन प्राधिकरण संख्या प्राप्त या सेट करता है। |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | इस लेन-देन के लिए वैश्विक रूप से अद्वितीय आईडी क्लाइंट द्वारा असाइन किया गया या सेट करता है |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है |
+| [MFAChallengeRequest](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest) { get; set; } | [`MFAChallengeRequest`](./mfachallengerequest) को प्राप्त करता है या सेट करता है। |
+| [OfxExtension](../../aspose.finance.ofx.signon/mfachallengetransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | लेन‑देन प्राधिकरण संख्या प्राप्त करता है या सेट करता है। |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

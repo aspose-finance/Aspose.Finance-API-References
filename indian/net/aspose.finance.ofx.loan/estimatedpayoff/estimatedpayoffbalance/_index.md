@@ -1,23 +1,23 @@
 ---
-title: EstimatedPayoff.EstimatedPayoffBalance
-second_title: Aspose.Finance for .NET API Reference
-description: EstimatedPayoff संपत्त. अनुमनत अदयग रश प्रप्त य सेट करत है
+title: "EstimatedPayoffBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अनुमानित भुगतान राशि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoffbalance/
 ---
 ## EstimatedPayoff.EstimatedPayoffBalance property
 
-अनुमानित अदायगी राशि प्राप्त या सेट करता है।
+अनुमानित भुगतान राशि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string EstimatedPayoffBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EstimatedPayoff](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../estimatedpayoff/)
-* सभा [Aspose.Finance](../../../)
+* class [EstimatedPayoff](../../estimatedpayoff)
+* namespace [Aspose.Finance.Ofx.Loan](../../estimatedpayoff)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

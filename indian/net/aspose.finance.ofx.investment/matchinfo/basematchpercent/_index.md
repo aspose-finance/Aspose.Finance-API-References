@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.BaseMatchPercent
-second_title: Aspose.Finance for .NET API Reference
-description: MatchInfo संपत्त. यद कर्मचर यजन में भग लेत है त कर्मचर वेतन क नश्चत प्रतशत मलत है य सेट करत है
+title: "BaseMatchPercent"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि कर्मचारी योजना में भाग लेता है तो कर्मचारी वेतन के मिलान किए गए निश्चित प्रतिशत को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/matchinfo/basematchpercent/
 ---
 ## MatchInfo.BaseMatchPercent property
 
-यदि कर्मचारी योजना में भाग लेता है तो कर्मचारी वेतन का निश्चित प्रतिशत मिलता है या सेट करता है।
+यदि कर्मचारी योजना में भाग लेता है तो कर्मचारी वेतन के मिलान किए गए निश्चित प्रतिशत को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BaseMatchPercent { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MatchInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

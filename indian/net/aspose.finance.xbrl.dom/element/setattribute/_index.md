@@ -1,14 +1,14 @@
 ---
-title: Element.SetAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. एक नई वशेषत जड़त है यद उस नम के सथ एक वशेषत पहले से ह तत्व में मजूद है त इसक मन मन पैरमटर के रूप में बदल दय जत है
+title: "SetAttribute"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया एट्रिब्यूट जोड़ता है। यदि उस नाम वाला एट्रिब्यूट पहले से तत्व में मौजूद है, तो उसका मान value पैरामीटर के मान के अनुसार बदल दिया जाता है।"
 type: docs
 weight: 150
 url: /hi/net/aspose.finance.xbrl.dom/element/setattribute/
 ---
 ## Element.SetAttribute method
 
-एक नई विशेषता जोड़ता है। यदि उस नाम के साथ एक विशेषता पहले से ही तत्व में मौजूद है, तो इसका मान मान पैरामीटर के रूप में बदल दिया जाता है।
+एक नई विशेषता जोड़ता है। यदि उस नाम की विशेषता पहले से ही तत्व में मौजूद है, तो उसका मान value पैरामीटर के मान में बदल दिया जाता है।
 
 ```csharp
 public void SetAttribute(string name, string value)
@@ -16,13 +16,13 @@ public void SetAttribute(string name, string value)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
-| value | String | गुण मान। |
+| name | String | गुण का नाम। |
+| value | String | एट्रिब्यूट का मान। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

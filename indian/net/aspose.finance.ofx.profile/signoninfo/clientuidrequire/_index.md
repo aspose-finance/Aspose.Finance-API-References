@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.ClientuidRequire
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo संपत्त. प्रप्त करत है य सेट करत है क CLIENTUID आवश्यक है य नहं
+title: "ClientuidRequire"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CLIENTUID आवश्यक है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/clientuidrequire/
 ---
 ## SignonInfo.ClientuidRequire property
 
-प्राप्त करता है या सेट करता है कि CLIENTUID आवश्यक है या नहीं।
+CLIENTUID आवश्यक है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool ClientuidRequire { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

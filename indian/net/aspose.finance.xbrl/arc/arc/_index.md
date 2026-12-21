@@ -1,23 +1,23 @@
 ---
-title: Arc.Arc
-second_title: Aspose.Finance for .NET API Reference
-description: Arc नर्मत. क एक नय उदहरण शुरू करत हैArc वर्ग.
+title: "Arc"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Arcaspose.finance.xbrl/arc क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/arc/arc/
 ---
 ## Arc constructor
 
-का एक नया उदाहरण शुरू करता है[`Arc`](../) वर्ग.
+[`Arc`](../../arc) क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।
 
 ```csharp
 public Arc()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Arc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arc/)
-* सभा [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

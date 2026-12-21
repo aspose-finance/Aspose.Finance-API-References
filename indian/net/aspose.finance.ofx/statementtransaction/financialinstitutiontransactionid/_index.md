@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.FinancialInstitutionTransactionId
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. वत्तय संस्थन द्वर जर लेनदेन आईड प्रप्त य सेट करत है
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है वित्तीय संस्थान द्वारा जारी किया गया लेनदेन ID।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx/statementtransaction/financialinstitutiontransactionid/
 ---
 ## StatementTransaction.FinancialInstitutionTransactionId property
 
-वित्तीय संस्थान द्वारा जारी लेन-देन आईडी प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है वित्तीय संस्थान द्वारा जारी किया गया लेनदेन ID।
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

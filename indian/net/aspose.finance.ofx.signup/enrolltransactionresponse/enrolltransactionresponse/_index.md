@@ -1,23 +1,23 @@
 ---
-title: EnrollTransactionResponse.EnrollTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैEnrollTransactionResponse वर्ग.
+title: "EnrollTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है EnrollTransactionResponseaspose.finance.ofx.signup/enrolltransactionresponse क्लास का"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signup/enrolltransactionresponse/enrolltransactionresponse/
 ---
 ## EnrollTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`EnrollTransactionResponse`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`EnrollTransactionResponse`](../../enrolltransactionresponse) क्लास का
 
 ```csharp
 public EnrollTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollTransactionResponse](../../enrolltransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

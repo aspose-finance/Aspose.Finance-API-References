@@ -1,30 +1,30 @@
 ---
-title: Enum CheckSupportEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CheckSupportEnum एनुम. समर्थन एनम क जँच करें
+title: "CheckSupportEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Check support एनम।"
 type: docs
 weight: 1930
 url: /hi/net/aspose.finance.ofx/checksupportenum/
 ---
 ## CheckSupportEnum enumeration
 
-समर्थन एनम की जाँच करें।
+Check support एनम।
 
 ```csharp
 public enum CheckSupportEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| FRONTONLY | `0` | छवि में चेक के सामने होता है। |
-| BACKONLY | `1` | छवि में चेक के पीछे शामिल है। |
-| FRONTANDBACK | `2` | छवि में चेक के आगे और पीछे दोनों शामिल हैं। |
+| FRONTONLY | `0` | छवि में चेक का सामने वाला भाग है। |
+| BACKONLY | `1` | छवि में चेक का पीछे वाला भाग है। |
+| FRONTANDBACK | `2` | छवि में चेक का सामने और पीछे दोनों भाग शामिल हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

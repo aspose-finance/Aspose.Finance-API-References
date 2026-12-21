@@ -1,24 +1,24 @@
 ---
-title: Income.Investment401kSource
-second_title: Aspose.Finance for .NET API Reference
-description: Income संपत्त. इस लेनदेन के लए धन क स्रत प्रप्त य सेट करत है
+title: "Investment401kSource"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस लेनदेन के लिए धन का स्रोत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/income/investment401ksource/
 ---
 ## Income.Investment401kSource property
 
-इस लेन-देन के लिए धन का स्रोत प्राप्त या सेट करता है।
+इस लेनदेन के लिए धन का स्रोत प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Investment401kSourceEnum Investment401kSource { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum/)
-* class [Income](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../income/)
-* सभा [Aspose.Finance](../../../)
+* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

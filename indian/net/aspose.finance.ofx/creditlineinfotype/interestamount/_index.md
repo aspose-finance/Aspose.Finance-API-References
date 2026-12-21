@@ -1,23 +1,23 @@
 ---
-title: CreditLineInfoType.InterestAmount
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType संपत्त. न्यूनतम भुगतन देय रश यद कई ह प्रप्त य सेट करत है ज ऋण पर ब्यज दर्शत है केवल तभ लटय जत है जब कर्यन्वयन के दरन ऋण खतं क CREDITLINE खत प्रकर से मैप कय गय ह
+title: "InterestAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि कोई हो तो MinPaymentDue की राशि प्राप्त करता है या सेट करता है, जो ऋण पर ब्याज को दर्शाता है। केवल तब लौटाया जाता है जब ऋण खातों को कार्यान्वयन के दौरान CREDITLINE खाता प्रकार में मैप किया गया हो।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/creditlineinfotype/interestamount/
 ---
 ## CreditLineInfoType.InterestAmount property
 
-न्यूनतम भुगतान देय राशि, यदि कोई हो, प्राप्त या सेट करता है, जो ऋण पर ब्याज दर्शाता है। केवल तभी लौटाया जाता है जब कार्यान्वयन के दौरान ऋण खातों को CREDITLINE खाता प्रकार से मैप किया गया हो।
+प्राप्त करता है या सेट करता है MinPaymentDue की राशि, यदि कोई हो, जो ऋण पर ब्याज को दर्शाती है। केवल तब लौटाया जाता है जब ऋण खातों को कार्यान्वयन के दौरान CREDITLINE खाता प्रकार में मैप किया गया हो.
 
 ```csharp
 public string InterestAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditLineInfoType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Contributions.PreTax
-second_title: Aspose.Finance for .NET API Reference
-description: Contributions संपत्त. प्रटैक्स यगदन प्रप्त य सेट करत है
+title: "PreTax"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रीटैक्स योगदान को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/contributions/pretax/
 ---
 ## Contributions.PreTax property
 
-प्रीटैक्स योगदान प्राप्त या सेट करता है।
+प्रीटैक्स योगदान को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PreTax { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Contributions](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../contributions/)
-* सभा [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

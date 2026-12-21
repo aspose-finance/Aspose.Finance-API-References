@@ -1,24 +1,24 @@
 ---
-title: SignonRequestMessageSetV1.PinChangeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequestMessageSetV1 संपत्त. ह जत है य सेट करत हैPinChangeTransactionRequest .
+title: "पिन परिवर्तन लेनदेन अनुरोध"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/signonrequestmessagesetv1/pinchangetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.PinChangeTransactionRequest property
 
-हो जाता है या सेट करता है[`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/) .
+[`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public PinChangeTransactionRequest PinChangeTransactionRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/)
-* class [SignonRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

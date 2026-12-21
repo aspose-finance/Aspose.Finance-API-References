@@ -1,28 +1,28 @@
 ---
-title: CalculationArc.GetToLocs
-second_title: Aspose.Finance for .NET API Reference
-description: CalculationArc तरक. क संग्रह प्रप्त करत हैLoc मेंCalculationArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CalculationArcaspose.finance.xbrl/calculationarc में Locaspose.finance.xbrl/loc तक संग्रह प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/calculationarc/gettolocs/
 ---
 ## CalculationArc.GetToLocs method
 
-का संग्रह प्राप्त करता है[`Loc`](../../loc/) में[`CalculationArc`](../) .
+[`Loc`](../../loc) तक [`CalculationArc`](../../calculationarc) में संग्रह प्राप्त करता है।
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-तक का संग्रह[`Loc`](../../loc/).
+[`Loc`](../../loc) का संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Loc](../../loc/)
-* class [CalculationArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../calculationarc/)
-* सभा [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [CalculationArc](../../calculationarc)
+* namespace [Aspose.Finance.Xbrl](../../calculationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

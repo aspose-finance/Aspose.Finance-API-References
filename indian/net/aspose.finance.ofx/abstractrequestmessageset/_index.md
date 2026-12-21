@@ -1,23 +1,23 @@
 ---
-title: Class AbstractRequestMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractRequestMessageSet कक्ष. सभ अनुरध संदेश सेट कक्षओं के लए सर आधर वर्ग
+title: "AbstractRequestMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी अनुरोध संदेश सेट वर्गों के लिए सारभूत आधार वर्ग."
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/abstractrequestmessageset/
 ---
 ## AbstractRequestMessageSet class
 
-सभी अनुरोध संदेश सेट कक्षाओं के लिए सार आधार वर्ग।
+सभी अनुरोध संदेश सेट वर्गों के लिए सारभूत आधार वर्ग.
 
 ```csharp
 public abstract class AbstractRequestMessageSet : AbstractTopLevelMessageSet
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

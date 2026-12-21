@@ -1,35 +1,35 @@
 ---
-title: Class IncPosition
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.IncPosition कक्ष. प्रतक्रय में नवेश क स्थत शमल करें
+title: "IncPosition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रतिक्रिया में निवेश स्थितियों को शामिल करें।"
 type: docs
 weight: 2860
 url: /hi/net/aspose.finance.ofx.investment/incposition/
 ---
 ## IncPosition class
 
-प्रतिक्रिया में निवेश की स्थिति शामिल करें।
+प्रतिक्रिया में निवेश स्थितियों को शामिल करें।
 
 ```csharp
 public class IncPosition
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [IncPosition](incposition/)() | का एक नया उदाहरण शुरू करता है`IncPosition` वर्ग. |
+| [IncPosition](incposition)() | एक नया उदाहरण प्रारंभ करता है [`IncPosition`](../incposition) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof/) { get; set; } | उस तिथि को प्राप्त या सेट करता है जिसके लिए स्थिति नीचे भेजी जानी चाहिए. |
-| [Include](../../aspose.finance.ofx.investment/incposition/include/) { get; set; } | हो जाता है या सेट करता है कि स्टेटमेंट डाउनलोड में पदों को शामिल करना है या नहीं। |
+| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof) { get; set; } | पोजीशनों को भेजे जाने की तिथि को प्राप्त करता है या सेट करता है। |
+| [Include](../../aspose.finance.ofx.investment/incposition/include) { get; set; } | स्टेटमेंट डाउनलोड में पोजीशनों को शामिल करने के बारे में प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

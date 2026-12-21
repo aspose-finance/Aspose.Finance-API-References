@@ -1,14 +1,14 @@
 ---
-title: Element.RemoveAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. एक वशेषत क नम से हटत है
+title: "RemoveAttribute"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नाम द्वारा एक विशेषता को हटाता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.xbrl.dom/element/removeattribute/
 ---
 ## Element.RemoveAttribute method
 
-एक विशेषता को नाम से हटाता है।
+नाम द्वारा एक विशेषता को हटाता है।
 
 ```csharp
 public bool RemoveAttribute(string name)
@@ -16,16 +16,16 @@ public bool RemoveAttribute(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| name | String | गुण का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सही है अगर विशेषता को ढूंढें और हटाएं, अन्यथा गलत।
+यदि एट्रिब्यूट को खोजकर हटाया जाता है तो true, अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

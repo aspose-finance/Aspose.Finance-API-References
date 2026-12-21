@@ -1,35 +1,35 @@
 ---
-title: Class LoanMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanMailRequest कक्ष. ऋण ईमेल अनुरध वर्ग.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लोन ईमेल अनुरोध वर्ग."
 type: docs
 weight: 3860
 url: /hi/net/aspose.finance.ofx.loan/loanmailrequest/
 ---
 ## LoanMailRequest class
 
-ऋण ईमेल अनुरोध वर्ग.
+लोन ईमेल अनुरोध वर्ग.
 
 ```csharp
 public class LoanMailRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LoanMailRequest](loanmailrequest/)() | का एक नया उदाहरण शुरू करता है`LoanMailRequest` वर्ग. |
+| [LoanMailRequest](loanmailrequest)() | [`LoanMailRequest`](../loanmailrequest) वर्ग का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail/) { get; set; } | हो जाता है या सेट करता है[`Mail`](./mail/) . |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom) { get; set; } | प्राप्त करता है या सेट करता है [`LoanAccount`](../../aspose.finance.ofx/loanaccount) का प्रेषक। |
+| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail) { get; set; } | [`Mail`](./mail) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

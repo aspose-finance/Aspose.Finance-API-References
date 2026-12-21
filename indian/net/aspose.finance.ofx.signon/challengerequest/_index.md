@@ -1,35 +1,35 @@
 ---
-title: Class ChallengeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.ChallengeRequest कक्ष. चुनत अनुरध वर्ग चुनत अनुरध टइप 1 एप्लकेशनस्तरय सुरक्ष क पहल चरण है अनवर्य रूप से यह सर्वर से कुछ यदृच्छक डेट मंगत है चुनत प्रतक्रय उस सर्वरजनत यदृच्छक डेट क प्रदन करत है और टइप 1 सुरक्ष में दूसर चरण है
+title: "ChallengeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "चैलेंज अनुरोध क्लास। एक चैलेंज अनुरोध टाइप 1 एप्लिकेशन-स्तर सुरक्षा में पहला कदम है। वास्तव में यह सर्वर से कुछ यादृच्छिक डेटा मांगता है। चैलेंज प्रतिक्रिया वह सर्वर-जनित यादृच्छिक डेटा प्रदान करती है और टाइप 1 सुरक्षा में दूसरा कदम है।"
 type: docs
 weight: 5290
 url: /hi/net/aspose.finance.ofx.signon/challengerequest/
 ---
 ## ChallengeRequest class
 
-चुनौती अनुरोध वर्ग। चुनौती अनुरोध टाइप 1 एप्लिकेशन-स्तरीय सुरक्षा का पहला चरण है। अनिवार्य रूप से, यह सर्वर से कुछ यादृच्छिक डेटा मांगता है। चुनौती प्रतिक्रिया उस सर्वर-जनित यादृच्छिक डेटा को प्रदान करती है और टाइप 1 सुरक्षा में दूसरा चरण है।
+चैलेंज अनुरोध वर्ग। एक चैलेंज अनुरोध टाइप 1 एप्लिकेशन-स्तर सुरक्षा में पहला कदम है। मूल रूप से, यह सर्वर से कुछ यादृच्छिक डेटा मांगता है। चैलेंज प्रतिक्रिया वह सर्वर-जनित यादृच्छिक डेटा प्रदान करती है और टाइप 1 सुरक्षा में दूसरा कदम है।
 
 ```csharp
 public class ChallengeRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ChallengeRequest](challengerequest/)() | का एक नया उदाहरण शुरू करता है`ChallengeRequest` वर्ग. |
+| [ChallengeRequest](challengerequest)() | एक नया उदाहरण प्रारंभ करता है [`ChallengeRequest`](../challengerequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid/) { get; set; } | वैकल्पिक सर्वर प्रमाणपत्र आईडी प्राप्त या सेट करता है. |
-| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid/) { get; set; } | उपयोगकर्ता पहचान स्ट्रिंग प्राप्त या सेट करता है। |
+| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid) { get; set; } | वैकल्पिक सर्वर प्रमाणपत्र ID को प्राप्त करता है या सेट करता है। |
+| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid) { get; set; } | उपयोगकर्ता पहचान स्ट्रिंग को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

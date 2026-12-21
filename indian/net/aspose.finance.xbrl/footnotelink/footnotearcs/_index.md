@@ -1,24 +1,24 @@
 ---
-title: FootnoteLink.FootnoteArcs
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink संपत्त. क संग्रह प्रप्त करत हैFootnoteArc .
+title: "FootnoteArcs"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FootnoteArcaspose.finance.xbrl/footnotearc का संग्रह प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/footnotelink/footnotearcs/
 ---
 ## FootnoteLink.FootnoteArcs property
 
-का संग्रह प्राप्त करता है[`FootnoteArc`](../../footnotearc/) .
+[`FootnoteArc`](../../footnotearc) का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<FootnoteArc> FootnoteArcs { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FootnoteArc](../../footnotearc/)
-* class [FootnoteLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnotelink/)
-* सभा [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: Element.GetAttributeNS
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. स्थनय नम और नम स्थन URI. द्वर वशेषत मन प्रप्त करत है
+title: "GetAttributeNS"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीय नाम और नेमस्पेस URI द्वारा एक विशेषता मान को प्राप्त करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.xbrl.dom/element/getattributens/
 ---
 ## Element.GetAttributeNS method
 
-स्थानीय नाम और नाम स्थान URI. द्वारा विशेषता मान प्राप्त करता है
+स्थानीय नाम और नेमस्पेस URI द्वारा एक विशेषता मान को प्राप्त करता है।
 
 ```csharp
 public string GetAttributeNS(string namespaceURI, string localName)
@@ -16,17 +16,17 @@ public string GetAttributeNS(string namespaceURI, string localName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| namespaceURI | String | विशेषता नाम स्थान URI। |
-| localName | String | विशेषता स्थानीय नाम। |
+| namespaceURI | String | गुण नेमस्पेस URI। |
+| localName | String | गुण का स्थानीय नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-गुण मान।
+एट्रिब्यूट का मान।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

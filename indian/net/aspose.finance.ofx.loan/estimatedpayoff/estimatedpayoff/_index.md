@@ -1,23 +1,23 @@
 ---
-title: EstimatedPayoff.EstimatedPayoff
-second_title: Aspose.Finance for .NET API Reference
-description: EstimatedPayoff नर्मत. क एक नय उदहरण शुरू करत हैEstimatedPayoff वर्ग.
+title: "EstimatedPayoff"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EstimatedPayoffaspose.finance.ofx.loan/estimatedpayoff क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoff/
 ---
 ## EstimatedPayoff constructor
 
-का एक नया उदाहरण शुरू करता है[`EstimatedPayoff`](../) वर्ग.
+[`EstimatedPayoff`](../../estimatedpayoff) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public EstimatedPayoff()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EstimatedPayoff](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../estimatedpayoff/)
-* सभा [Aspose.Finance](../../../)
+* class [EstimatedPayoff](../../estimatedpayoff)
+* namespace [Aspose.Finance.Ofx.Loan](../../estimatedpayoff)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

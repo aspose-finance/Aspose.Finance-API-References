@@ -1,23 +1,23 @@
 ---
-title: Status.Message
-second_title: Aspose.Finance for .NET API Reference
-description: Status संपत्त. FI से शब्दक ववरण प्रप्त य सेट करत है
+title: "Message"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FI से पाठ्य स्पष्टीकरण को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/status/message/
 ---
 ## Status.Message property
 
-FI से शाब्दिक विवरण प्राप्त या सेट करता है।
+FI से पाठ्य स्पष्टीकरण को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Message { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Status](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../status/)
-* सभा [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

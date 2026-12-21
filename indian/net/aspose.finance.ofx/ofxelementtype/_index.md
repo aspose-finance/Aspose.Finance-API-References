@@ -1,37 +1,37 @@
 ---
-title: Class OfxElementType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxElementType कक्ष. ऑफक्स कस्टम तत्व वर्ग
+title: "OfxElementType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Ofx कस्टम एलिमेंट क्लास।"
 type: docs
 weight: 4190
 url: /hi/net/aspose.finance.ofx/ofxelementtype/
 ---
 ## OfxElementType class
 
-ऑफक्स कस्टम तत्व वर्ग।
+Ofx कस्टम एलिमेंट क्लास।
 
 ```csharp
 public class OfxElementType
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [OfxElementType](ofxelementtype/)() | का एक नया उदाहरण शुरू करता है`OfxElementType` वर्ग. |
+| [OfxElementType](ofxelementtype)() | [`OfxElementType`](../ofxelementtype) वर्ग का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/ofxelementtype/name/) { get; set; } | कस्टम तत्व के लिए उपयोगकर्ता के अनुकूल प्रदर्शन नाम प्राप्त या सेट करता है |
-| [TagName](../../aspose.finance.ofx/ofxelementtype/tagname/) { get; set; } | कस्टम तत्व नाम प्राप्त या सेट करता है। |
-| [TagType](../../aspose.finance.ofx/ofxelementtype/tagtype/) { get; set; } | अल्फा या न्यूमेरिक फ़ील्ड को परिभाषित करने के लिए किसी भी परिभाषित OFX प्रकार (दिनांक, राशि, आदि) या मानक प्रारूप को प्राप्त या सेट करता है। |
-| [TagValue](../../aspose.finance.ofx/ofxelementtype/tagvalue/) { get; set; } | कस्टम तत्व डेटा मान प्राप्त या सेट करता है। |
+| [Name](../../aspose.finance.ofx/ofxelementtype/name) { get; set; } | कस्टम तत्व के लिए उपयोगकर्ता‑मित्र प्रदर्शन नाम प्राप्त करता है या सेट करता है। |
+| [TagName](../../aspose.finance.ofx/ofxelementtype/tagname) { get; set; } | कस्टम तत्व का नाम प्राप्त करता है या सेट करता है। |
+| [TagType](../../aspose.finance.ofx/ofxelementtype/tagtype) { get; set; } | परिभाषित किसी भी OFX प्रकार (तारीख, राशि, आदि) या अल्फा या संख्यात्मक फ़ील्ड को परिभाषित करने के लिए मानक स्वरूप प्राप्त करता है या सेट करता है। |
+| [TagValue](../../aspose.finance.ofx/ofxelementtype/tagvalue) { get; set; } | कस्टम तत्व डेटा मान प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

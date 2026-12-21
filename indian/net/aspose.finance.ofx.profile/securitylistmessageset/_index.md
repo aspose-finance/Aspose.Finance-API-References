@@ -1,35 +1,35 @@
 ---
-title: Class SecurityListMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSet कक्ष. सुरक्ष जनकर संदेश सेट.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Security information message set।"
 type: docs
 weight: 4770
 url: /hi/net/aspose.finance.ofx.profile/securitylistmessageset/
 ---
 ## SecurityListMessageSet class
 
-सुरक्षा जानकारी संदेश सेट.
+Security information message set।
 
 ```csharp
 public class SecurityListMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset/)() | का एक नया उदाहरण शुरू करता है`SecurityListMessageSet` वर्ग. |
+| [SecurityListMessageSet](securitylistmessageset)() | एक नया उदाहरण [`SecurityListMessageSet`](../securitylistmessageset) क्लास का आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1/) { get; set; } | हो जाता है या सेट करता है[`SecurityListMessageSetV1`](./securitylistmessagesetv1/) . |
+| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | `[SecurityListMessageSetV1`](./securitylistmessagesetv1) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

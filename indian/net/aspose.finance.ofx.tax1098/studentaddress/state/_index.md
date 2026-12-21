@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.State
-second_title: Aspose.Finance for .NET API Reference
-description: StudentAddress संपत्त. छत्र पत स्थत प्रप्त य सेट करत है
+title: "State"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "छात्र के पते का राज्य प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.tax1098/studentaddress/state/
 ---
 ## StudentAddress.State property
 
-छात्र पता स्थिति प्राप्त या सेट करता है।
+छात्र के पते का राज्य प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string State { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StudentAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* सभा [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

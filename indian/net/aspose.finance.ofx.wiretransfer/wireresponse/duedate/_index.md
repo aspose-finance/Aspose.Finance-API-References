@@ -1,23 +1,23 @@
 ---
-title: WireResponse.DueDate
-second_title: Aspose.Finance for .NET API Reference
-description: WireResponse संपत्त. ह जत है य तथ नर्धरत करत है
+title: "DueDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "घटना की तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.wiretransfer/wireresponse/duedate/
 ---
 ## WireResponse.DueDate property
 
-हो जाता है या तिथि निर्धारित करता है।
+घटना की तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string DueDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

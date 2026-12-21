@@ -1,23 +1,23 @@
 ---
-title: SignupRequestMessageSetV1.SignupRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: SignupRequestMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैSignupRequestMessageSetV1 वर्ग.
+title: "SignupRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नया उदाहरण प्रारंभ करता है SignupRequestMessageSetV1aspose.finance.ofx/signuprequestmessagesetv1 class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/signuprequestmessagesetv1/signuprequestmessagesetv1/
 ---
 ## SignupRequestMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`SignupRequestMessageSetV1`](../) वर्ग.
+नया उदाहरण प्रारंभ करता है [`SignupRequestMessageSetV1`](../../signuprequestmessagesetv1) class.
 
 ```csharp
 public SignupRequestMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignupRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../signuprequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

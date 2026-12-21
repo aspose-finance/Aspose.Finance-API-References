@@ -1,23 +1,23 @@
 ---
-title: StatementRequest.StatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StatementRequest नर्मत. क एक नय उदहरण शुरू करत हैStatementRequest वर्ग.
+title: "StatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StatementRequestaspose.finance.ofx.bank/statementrequest क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/statementrequest/statementrequest/
 ---
 ## StatementRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`StatementRequest`](../) वर्ग.
+[`StatementRequest`](../../statementrequest) क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.
 
 ```csharp
 public StatementRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

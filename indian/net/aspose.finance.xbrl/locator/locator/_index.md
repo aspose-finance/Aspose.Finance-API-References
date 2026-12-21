@@ -1,23 +1,23 @@
 ---
-title: Locator.Locator
-second_title: Aspose.Finance for .NET API Reference
-description: Locator नर्मत. क एक नय उदहरण शुरू करत हैLocator वर्ग.
+title: "Locator"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Locatoraspose.finance.xbrl/locator क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/locator/locator/
 ---
 ## Locator constructor
 
-का एक नया उदाहरण शुरू करता है[`Locator`](../) वर्ग.
+[`Locator`](../../locator) क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।
 
 ```csharp
 public Locator()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Locator](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../locator/)
-* सभा [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

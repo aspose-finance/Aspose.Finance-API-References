@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyRequest.PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNotifyRequest संपत्त. ह जत है य सेट करत हैPresentmentDeliveryId .
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/
 ---
 ## PresentmentNotifyRequest.PresentmentDeliveryId property
 
-हो जाता है या सेट करता है`PresentmentDeliveryId` .
+प्राप्त करता है या सेट करता है `PresentmentDeliveryId`।
 
 ```csharp
 public PresentmentDeliveryId PresentmentDeliveryId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDeliveryId](../../presentmentdeliveryid/)
-* class [PresentmentNotifyRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* class [PresentmentNotifyRequest](../../presentmentnotifyrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AppKey
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest संपत्त. एप्लकेशन कुंज/पहचनकर्त प्रप्त य सेट करत है सर्वर और क्लइंट के बच बैंड से व्यवस्थत
+title: "AppKey"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर और क्लाइंट के बीच बैंड के बाहर व्यवस्थित application key/identifier को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.signon/signonrequest/appkey/
 ---
 ## SignonRequest.AppKey property
 
-एप्लिकेशन कुंजी/पहचानकर्ता प्राप्त या सेट करता है; सर्वर और क्लाइंट के बीच बैंड से व्यवस्थित।
+एप्लिकेशन कुंजी/पहचानकर्ता को प्राप्त करता है या सेट करता है; सर्वर और क्लाइंट के बीच आउट‑ऑफ़‑बैंड व्यवस्थित।
 
 ```csharp
 public string AppKey { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

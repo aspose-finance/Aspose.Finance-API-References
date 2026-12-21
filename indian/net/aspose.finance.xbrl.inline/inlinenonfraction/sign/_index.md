@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.Sign
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonfraction संपत्त. क चह्न प्रप्त य सेट करत हैInlineNonfraction .
+title: "Sign"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "साइन को प्राप्त करता है या सेट करता है InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction का."
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.xbrl.inline/inlinenonfraction/sign/
 ---
 ## InlineNonfraction.Sign property
 
-का चिह्न प्राप्त या सेट करता है[`InlineNonfraction`](../) .
+साइन को प्राप्त करता है या सेट करता है [`InlineNonfraction`](../../inlinenonfraction) का.
 
 ```csharp
 public string Sign { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineNonfraction](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

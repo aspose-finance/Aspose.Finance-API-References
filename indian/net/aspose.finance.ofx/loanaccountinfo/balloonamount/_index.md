@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.BalloonAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo संपत्त. गुब्बर रश प्रप्त य सेट करत है नयमत ऋण के लए शमल नहं य शून्य अन्यथ गुब्बर रश
+title: "BalloonAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है बैलून राशि Not included or zero for regular loans otherwise Balloon amount."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/loanaccountinfo/balloonamount/
 ---
 ## LoanAccountInfo.BalloonAmount property
 
-गुब्बारा राशि प्राप्त या सेट करता है, नियमित ऋण के लिए शामिल नहीं या शून्य, अन्यथा गुब्बारा राशि।
+प्राप्त करता है या सेट करता है बैलून राशि, नियमित ऋणों के लिए शामिल नहीं या शून्य, अन्यथा बैलून राशि।
 
 ```csharp
 public string BalloonAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

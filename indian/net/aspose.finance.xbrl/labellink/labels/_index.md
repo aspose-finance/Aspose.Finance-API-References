@@ -1,24 +1,24 @@
 ---
-title: LabelLink.Labels
-second_title: Aspose.Finance for .NET API Reference
-description: LabelLink संपत्त. क संग्रह प्रप्त करत हैLabel .
+title: "लेबल्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Labelaspose.finance.xbrl/label का संग्रह प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/labellink/labels/
 ---
 ## LabelLink.Labels property
 
-का संग्रह प्राप्त करता है[`Label`](../../label/) .
+`[`Label`](../../label)` का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<Label> Labels { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Label](../../label/)
-* class [LabelLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../labellink/)
-* सभा [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

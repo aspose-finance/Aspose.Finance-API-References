@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.TradeDate
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransaction संपत्त. स्टक वभजन रकर्ड के दन के लए व्यपर तथ प्रप्त य सेट करत है
+title: "TradeDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टॉक स्प्लिट्स के रिकॉर्ड दिन के लिए ट्रेड तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.investment/investmenttransaction/tradedate/
 ---
 ## InvestmentTransaction.TradeDate property
 
-स्टॉक विभाजन, रिकॉर्ड के दिन के लिए व्यापार तिथि प्राप्त या सेट करता है।
+ट्रेड तिथि को प्राप्त करता है या सेट करता है, स्टॉक स्प्लिट्स के लिए, रिकॉर्ड की दिनांक।
 
 ```csharp
 public string TradeDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

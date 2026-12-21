@@ -1,23 +1,23 @@
 ---
-title: StocksBonds.StocksBonds
-second_title: Aspose.Finance for .NET API Reference
-description: StocksBonds नर्मत. क एक नय उदहरण शुरू करत हैStocksBonds वर्ग.
+title: "StocksBonds"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है StocksBondsaspose.finance.ofx.tax1099/stocksbonds क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.tax1099/stocksbonds/stocksbonds/
 ---
 ## StocksBonds constructor
 
-का एक नया उदाहरण शुरू करता है[`StocksBonds`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`StocksBonds`](../../stocksbonds) क्लास।
 
 ```csharp
 public StocksBonds()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StocksBonds](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../stocksbonds/)
-* सभा [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

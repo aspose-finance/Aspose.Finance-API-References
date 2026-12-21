@@ -1,23 +1,23 @@
 ---
-title: PinChangeTransactionResponse.PinChangeTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PinChangeTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैPinChangeTransactionResponse वर्ग.
+title: "PinChangeTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PinChangeTransactionResponseaspose.finance.ofx.signon/pinchangetransactionresponse क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signon/pinchangetransactionresponse/pinchangetransactionresponse/
 ---
 ## PinChangeTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`PinChangeTransactionResponse`](../) वर्ग.
+[`PinChangeTransactionResponse`](../../pinchangetransactionresponse) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public PinChangeTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PinChangeTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PinChangeTransactionResponse](../../pinchangetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

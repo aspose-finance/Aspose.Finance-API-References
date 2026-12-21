@@ -1,24 +1,24 @@
 ---
-title: AccountRequest.ServiceAction
-second_title: Aspose.Finance for .NET API Reference
-description: AccountRequest संपत्त. ह जत है य सेट करत हैServiceAdd यServiceChange यServiceDelete .
+title: "ServiceAction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ServiceAddaspose.finance.ofx.signup/serviceadd या ServiceChangeaspose.finance.ofx.signup/servicechange या ServiceDeleteaspose.finance.ofx.signup/servicedelete का"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.signup/accountrequest/serviceaction/
 ---
 ## AccountRequest.ServiceAction property
 
-हो जाता है या सेट करता है[`ServiceAdd`](../../serviceadd/) या[`ServiceChange`](../../servicechange/) या[`ServiceDelete`](../../servicedelete/) .
+प्राप्त करता है या सेट करता है [`ServiceAdd`](../../serviceadd) या [`ServiceChange`](../../servicechange) या [`ServiceDelete`](../../servicedelete) का
 
 ```csharp
 public AbstractServiceAction ServiceAction { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractServiceAction](../../abstractserviceaction/)
-* class [AccountRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../accountrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractServiceAction](../../abstractserviceaction)
+* class [AccountRequest](../../accountrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

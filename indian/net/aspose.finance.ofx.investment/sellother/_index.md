@@ -1,35 +1,35 @@
 ---
-title: Class SellOther
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellOther कक्ष. नवेश अन्य प्रकर क सुरक्ष श्रेण बेचते हैं
+title: "SellOther"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश बेच अन्य प्रकार की सुरक्षा class."
 type: docs
 weight: 3520
 url: /hi/net/aspose.finance.ofx.investment/sellother/
 ---
 ## SellOther class
 
-निवेश अन्य प्रकार की सुरक्षा श्रेणी बेचते हैं।
+निवेश बेच अन्य प्रकार की सुरक्षा class.
 
 ```csharp
 public class SellOther : AbstractInvestmentSellTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SellOther](sellother/)() | का एक नया उदाहरण शुरू करता है`SellOther` वर्ग. |
+| [SellOther](sellother)() | एक नई इंस्टेंस को प्रारंभ करता है [`SellOther`](../sellother) क्लास की। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | हो जाता है या सेट करता है[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

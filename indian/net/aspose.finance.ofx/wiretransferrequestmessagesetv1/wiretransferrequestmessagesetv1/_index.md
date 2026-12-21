@@ -1,23 +1,23 @@
 ---
-title: WireTransferRequestMessageSetV1.WireTransferRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferRequestMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैWireTransferRequestMessageSetV1 वर्ग.
+title: "WireTransferRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireTransferRequestMessageSetV1aspose.finance.ofx/wiretransferrequestmessagesetv1 वर्ग की नई इंस्टेंस को आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiretransferrequestmessagesetv1/
 ---
 ## WireTransferRequestMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`WireTransferRequestMessageSetV1`](../) वर्ग.
+[`WireTransferRequestMessageSetV1`](../../wiretransferrequestmessagesetv1) वर्ग की नई इंस्टेंस को आरंभ करता है।
 
 ```csharp
 public WireTransferRequestMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferRequestMessageSetV1](../../wiretransferrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

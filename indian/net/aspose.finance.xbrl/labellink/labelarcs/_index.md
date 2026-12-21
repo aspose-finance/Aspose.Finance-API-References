@@ -1,24 +1,24 @@
 ---
-title: LabelLink.LabelArcs
-second_title: Aspose.Finance for .NET API Reference
-description: LabelLink संपत्त. क संग्रह प्रप्त करत हैLabelArc .
+title: "LabelArcs"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LabelArcaspose.finance.xbrl/labelarc का संग्रह प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/labellink/labelarcs/
 ---
 ## LabelLink.LabelArcs property
 
-का संग्रह प्राप्त करता है[`LabelArc`](../../labelarc/) .
+`[`LabelArc`](../../labelarc)` का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<LabelArc> LabelArcs { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LabelArc](../../labelarc/)
-* class [LabelLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../labellink/)
-* सभा [Aspose.Finance](../../../)
+* class [LabelArc](../../labelarc)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

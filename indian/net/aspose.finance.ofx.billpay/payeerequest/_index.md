@@ -1,38 +1,38 @@
 ---
-title: Class PayeeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeRequest कक्ष. प्रप्तकर्त अतरक्त अनुरध वर्ग.
+title: "PayeeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Payee जोड़ने अनुरोध क्लास।"
 type: docs
 weight: 990
 url: /hi/net/aspose.finance.ofx.billpay/payeerequest/
 ---
 ## PayeeRequest class
 
-प्राप्तकर्ता अतिरिक्त अनुरोध वर्ग.
+Payee जोड़ने अनुरोध क्लास।
 
 ```csharp
 public class PayeeRequest : AbstractPayeeRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PayeeRequest](payeerequest/)() | का एक नया उदाहरण शुरू करता है`PayeeRequest` वर्ग. |
+| [PayeeRequest](payeerequest)() | एक नया उदाहरण प्रारंभ करता है [`PayeeRequest`](../payeerequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto/) { get; set; } | गंतव्य प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) , उन देशों में निर्दिष्ट है जो transfers का उपयोग करके भुगतान करते हैं |
-| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee/) { get; set; } | पूर्ण हो जाता है या सेट करता है[`Payee`](../../aspose.finance.ofx/payee/) जानकारी. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts/) { get; set; } | प्राप्तकर्ता के साथ संग्रह उपयोगकर्ता का खाता नंबर प्राप्त या सेट करता है। |
-| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid/) { get; set; } | सर्वर द्वारा असाइन किए गए प्राप्तकर्ता पहचानकर्ता को प्राप्त या सेट करता है। |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeerequest/bankaccountto) { get; set; } | देशों में जहाँ ट्रांसफ़र द्वारा भुगतान किया जाता है, निर्दिष्ट गंतव्य [`BankAccount`](../../aspose.finance.ofx/bankaccount) को प्राप्त करता है या सेट करता है। |
+| [Payee](../../aspose.finance.ofx.billpay/payeerequest/payee) { get; set; } | पूर्ण !:Common.Payee जानकारी प्राप्त करता है या सेट करता है। |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeerequest/payeeaccounts) { get; set; } | संग्रह उपयोगकर्ता का खाता नंबर प्राप्त करता है या सेट करता है पेयी के साथ। |
+| [PayeeId](../../aspose.finance.ofx.billpay/payeerequest/payeeid) { get; set; } | सर्वर द्वारा सौंपा गया पेयी पहचानकर्ता प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: CreditcardMessageSetV1.ImageProfile
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSetV1 संपत्त. ह जत है य सेट करत हैImageProfile .
+title: "ImageProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ImageProfileaspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile/
 ---
 ## CreditcardMessageSetV1.ImageProfile property
 
-हो जाता है या सेट करता है`ImageProfile` .
+`ImageProfile` को प्राप्त या सेट करता है।
 
 ```csharp
 public ImageProfile ImageProfile { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageProfile](../../imageprofile/)
-* class [CreditcardMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransactionList.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransactionList संपत्त. लेनदेन डेट के लए अंतम तथ प्रप्त य सेट करत है
+title: "EndDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investmenttransactionlist/enddate/
 ---
 ## InvestmentTransactionList.EndDate property
 
-लेनदेन डेटा के लिए अंतिम तिथि प्राप्त या सेट करता है।
+लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि।
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

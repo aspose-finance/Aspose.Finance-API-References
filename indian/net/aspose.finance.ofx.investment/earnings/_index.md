@@ -1,41 +1,41 @@
 ---
-title: Class Earnings
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.Earnings कक्ष. 401के आय वर्ग यह बजर मूल्य परवर्तन है इसमें लभंश/ब्यज और पूंजगत लभ शमल हैं  प्रप्त और अप्रप्त
+title: "Earnings"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "401k कमाई क्लास। यह बाजार मूल्य परिवर्तन है। इसमें लाभांश/ब्याज और पूंजी लाभ शामिल हैं - वास्तविक और अवास्तविक।"
 type: docs
 weight: 2830
 url: /hi/net/aspose.finance.ofx.investment/earnings/
 ---
 ## Earnings class
 
-401(के) आय वर्ग। यह बाजार मूल्य परिवर्तन है। इसमें लाभांश/ब्याज और पूंजीगत लाभ शामिल हैं - प्राप्त और अप्राप्त।
+401(k) आय वर्ग। यह बाजार मूल्य परिवर्तन है। इसमें लाभांश/ब्याज और पूंजी लाभ - वास्तविक और अवास्तविक शामिल हैं।
 
 ```csharp
 public class Earnings
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Earnings](earnings/)() | का एक नया उदाहरण शुरू करता है`Earnings` वर्ग. |
+| [Earnings](earnings)() | एक नया उदाहरण प्रारंभ करता है [`Earnings`](../earnings) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AfterTax](../../aspose.finance.ofx.investment/earnings/aftertax/) { get; set; } | कर पश्चात आय प्राप्त या सेट करता है |
-| [Match](../../aspose.finance.ofx.investment/earnings/match/) { get; set; } | नियोक्ता से मेल खाने वाली कमाई प्राप्त या सेट करता है। |
-| [OtherNonvest](../../aspose.finance.ofx.investment/earnings/othernonvest/) { get; set; } | अन्य गैर-निहित आय प्राप्त या सेट करता है। |
-| [OtherVest](../../aspose.finance.ofx.investment/earnings/othervest/) { get; set; } | अन्य निहित कमाई प्राप्त या सेट करता है। |
-| [PreTax](../../aspose.finance.ofx.investment/earnings/pretax/) { get; set; } | प्रीटैक्स आय प्राप्त या सेट करता है। |
-| [ProfitSharing](../../aspose.finance.ofx.investment/earnings/profitsharing/) { get; set; } | प्रॉफिट शेयरिंग अर्निंग प्राप्त या सेट करता है। |
-| [Rollover](../../aspose.finance.ofx.investment/earnings/rollover/) { get; set; } | रोलओवर आय प्राप्त या सेट करता है। |
-| [Total](../../aspose.finance.ofx.investment/earnings/total/) { get; set; } | सभी फंड स्रोतों से कमाई का योग प्राप्त या सेट करता है। |
+| [AfterTax](../../aspose.finance.ofx.investment/earnings/aftertax) { get; set; } | प्राप्त करता है या सेट करता है कर पश्चात कमाई को |
+| [Match](../../aspose.finance.ofx.investment/earnings/match) { get; set; } | प्राप्त करता है या सेट करता है नियोक्ता मिलान कमाई को। |
+| [OtherNonvest](../../aspose.finance.ofx.investment/earnings/othernonvest) { get; set; } | प्राप्त करता है या सेट करता है अन्य गैर-वेस्टिंग कमाई को। |
+| [OtherVest](../../aspose.finance.ofx.investment/earnings/othervest) { get; set; } | प्राप्त करता है या सेट करता है अन्य वेस्टिंग कमाई को। |
+| [PreTax](../../aspose.finance.ofx.investment/earnings/pretax) { get; set; } | प्राप्त करता है या सेट करता है पूर्व-कर कमाई को। |
+| [ProfitSharing](../../aspose.finance.ofx.investment/earnings/profitsharing) { get; set; } | प्राप्त करता है या सेट करता है लाभ साझाकरण कमाई को। |
+| [Rollover](../../aspose.finance.ofx.investment/earnings/rollover) { get; set; } | प्राप्त करता है या सेट करता है रोलओवर कमाई को। |
+| [Total](../../aspose.finance.ofx.investment/earnings/total) { get; set; } | प्राप्त करता है या सेट करता है सभी फंड स्रोतों से कमाई का योग। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Adjustment.Adjustment
-second_title: Aspose.Finance for .NET API Reference
-description: Adjustment नर्मत. क एक नय उदहरण शुरू करत हैAdjustment वर्ग.
+title: "समायोजन"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण आरंभ करता है Adjustmentaspose.finance.ofx/adjustment वर्ग."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/adjustment/adjustment/
 ---
 ## Adjustment constructor
 
-का एक नया उदाहरण शुरू करता है[`Adjustment`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Adjustment`](../../adjustment) वर्ग.
 
 ```csharp
 public Adjustment()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Adjustment](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../adjustment/)
-* सभा [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

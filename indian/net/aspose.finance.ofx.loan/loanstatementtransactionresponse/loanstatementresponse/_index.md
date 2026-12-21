@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransactionResponse.LoanStatementResponse
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementTransactionResponse संपत्त. ह जत है य सेट करत हैLoanStatementResponse .
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanStatementResponseaspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/loanstatementtransactionresponse/loanstatementresponse/
 ---
 ## LoanStatementTransactionResponse.LoanStatementResponse property
 
-हो जाता है या सेट करता है`LoanStatementResponse` .
+`LoanStatementResponse` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public LoanStatementResponse LoanStatementResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementResponse](../../loanstatementresponse/)
-* class [LoanStatementTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementtransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* class [LoanStatementTransactionResponse](../../loanstatementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

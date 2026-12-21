@@ -1,23 +1,23 @@
 ---
-title: AbstractSyncRequest.TokenOnly
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractSyncRequest संपत्त. इतहस के बन केवल वर्तमन टकन के लए अनुरध करत है य सेट करत है
+title: "TokenOnly"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इतिहास के बिना केवल वर्तमान टोकन के अनुरोध के बारे में प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/abstractsyncrequest/tokenonly/
 ---
 ## AbstractSyncRequest.TokenOnly property
 
-इतिहास के बिना केवल वर्तमान टोकन के लिए अनुरोध करता है या सेट करता है।
+इतिहास के बिना केवल वर्तमान टोकन के अनुरोध के बारे में प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool TokenOnly { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

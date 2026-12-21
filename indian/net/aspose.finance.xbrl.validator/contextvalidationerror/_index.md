@@ -1,31 +1,31 @@
 ---
-title: Class ContextValidationError
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Validator.ContextValidationError कक्ष. यह वर्ग संदर्भ सत्यपन संबंध त्रुट के लए है
+title: "ContextValidationError"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास Context सत्यापन से संबंधित त्रुटि के लिए है।"
 type: docs
 weight: 8140
 url: /hi/net/aspose.finance.xbrl.validator/contextvalidationerror/
 ---
 ## ContextValidationError class
 
-यह वर्ग संदर्भ सत्यापन संबंधी त्रुटि के लिए है।
+यह क्लास Context सत्यापन से संबंधित त्रुटि के लिए है।
 
 ```csharp
 public class ContextValidationError : ValidationError
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | सत्यापन त्रुटि कोड प्राप्त करता है। |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | त्रुटि संदेश प्राप्त करता है। |
-| [Object](../../aspose.finance.xbrl.validator/contextvalidationerror/object/) { get; } | हो जाता है[`Context`](../../aspose.finance.xbrl/context/)ऑब्जेक्ट जिसमें सत्यापन त्रुटि है. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | मान्यकरण त्रुटि कोड प्राप्त करता है। |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | त्रुटि संदेश प्राप्त करता है। |
+| [Object](../../aspose.finance.xbrl.validator/contextvalidationerror/object) { get; } | प्राप्त करता है [`Context`](../../aspose.finance.xbrl/context) ऑब्जेक्ट जिसमें सत्यापन त्रुटि है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ValidationError](../validationerror/)
-* नाम स्थान [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* सभा [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

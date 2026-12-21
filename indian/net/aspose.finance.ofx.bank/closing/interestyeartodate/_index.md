@@ -1,23 +1,23 @@
 ---
-title: Closing.InterestYearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: Closing संपत्त. खते पर भुगतन कए गए वर्षदरवर्ष के ब्यज क प्रप्त य सेट करत है
+title: "InterestYearToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है खाते पर अब तक का भुगतान किया गया ब्याज।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.bank/closing/interestyeartodate/
 ---
 ## Closing.InterestYearToDate property
 
-खाते पर भुगतान किए गए वर्ष-दर-वर्ष के ब्याज को प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है खाते पर अब तक का भुगतान किया गया ब्याज।
 
 ```csharp
 public string InterestYearToDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Closing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../closing/)
-* सभा [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

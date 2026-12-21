@@ -1,23 +1,23 @@
 ---
-title: XbrlInstanceCollection.Count
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection संपत्त. इस संग्रह में XBRL उदहरण क संख्य
+title: "गणना"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस संग्रह में XBRL उदाहरणों की संख्या।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/xbrlinstancecollection/count/
 ---
 ## XbrlInstanceCollection.Count property
 
-इस संग्रह में XBRL उदाहरण की संख्या।
+इस संग्रह में XBRL उदाहरणों की संख्या।
 
 ```csharp
 public int Count { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstanceCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

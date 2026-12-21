@@ -1,23 +1,23 @@
 ---
-title: Split.FractionalCash
-second_title: Aspose.Finance for .NET API Reference
-description: Split संपत्त. आंशक इकइयं के लए नकद प्रप्त करत है य सेट करत है
+title: "FractionalCash"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भिन्न इकाइयों के लिए नकद को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/split/fractionalcash/
 ---
 ## Split.FractionalCash property
 
-आंशिक इकाइयों के लिए नकद प्राप्त करता है या सेट करता है।
+भिन्न इकाइयों के लिए नकद को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string FractionalCash { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Split](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../split/)
-* सभा [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Address1
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription संपत्त. बैंक क पत पंक्त 1. प्रप्त य सेट करत है
+title: "Address1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बैंक का पता पंक्ति 1 प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.wiretransfer/extbankdescription/address1/
 ---
 ## ExtBankDescription.Address1 property
 
-बैंक की पता पंक्ति 1. प्राप्त या सेट करता है
+बैंक का पता पंक्ति 1 प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtBankDescription](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

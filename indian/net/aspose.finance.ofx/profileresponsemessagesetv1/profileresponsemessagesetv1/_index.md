@@ -1,23 +1,23 @@
 ---
-title: ProfileResponseMessageSetV1.ProfileResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponseMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैProfileResponseMessageSetV1 वर्ग.
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण इनिशियलाइज़ करता है ProfileResponseMessageSetV1aspose.finance.ofx/profileresponsemessagesetv1 क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/profileresponsemessagesetv1/profileresponsemessagesetv1/
 ---
 ## ProfileResponseMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`ProfileResponseMessageSetV1`](../) वर्ग.
+एक नया उदाहरण इनिशियलाइज़ करता है [`ProfileResponseMessageSetV1`](../../profileresponsemessagesetv1) क्लास।
 
 ```csharp
 public ProfileResponseMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../profileresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../profileresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

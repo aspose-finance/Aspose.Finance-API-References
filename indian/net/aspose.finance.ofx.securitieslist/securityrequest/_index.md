@@ -1,36 +1,36 @@
 ---
-title: Class SecurityRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityRequest कक्ष. सुरक्ष सूच अनुरध वर्ग.
+title: "SecurityRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सुरक्षा सूची अनुरोध वर्ग।"
 type: docs
 weight: 5200
 url: /hi/net/aspose.finance.ofx.securitieslist/securityrequest/
 ---
 ## SecurityRequest class
 
-सुरक्षा सूची अनुरोध वर्ग.
+सुरक्षा सूची अनुरोध वर्ग।
 
 ```csharp
 public class SecurityRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SecurityRequest](securityrequest/)() | का एक नया उदाहरण शुरू करता है`SecurityRequest` वर्ग. |
+| [SecurityRequest](securityrequest)() | एक नया उदाहरण प्रारंभ करता है [`SecurityRequest`](../securityrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid/) { get; set; } | सुरक्षा के लिए FI विशिष्ट आईडी प्राप्त या सेट करता है। |
-| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid/) { get; set; } | हो जाता है या सेट करता है[`SecurityId`](./securityid/) . |
-| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker/) { get; set; } | टिकर प्रतीक प्राप्त या सेट करता है। |
+| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | सिक्योरिटी के लिए FI विशिष्ट ID को प्राप्त करता है या सेट करता है। |
+| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid) { get; set; } | [`SecurityId`](./securityid) प्राप्त करता है या सेट करता है। |
+| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker) { get; set; } | टिकर प्रतीक को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,7 +1,7 @@
 ---
-title: Class ImageRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Image.ImageRequest कक्ष. छव अनुरध वर्ग
+title: "ImageRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "छवि अनुरोध वर्ग।"
 type: docs
 weight: 2290
 url: /hi/net/aspose.finance.ofx.image/imagerequest/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.finance.ofx.image/imagerequest/
 public class ImageRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ImageRequest](imagerequest/)() | का एक नया उदाहरण शुरू करता है`ImageRequest` वर्ग. |
+| [ImageRequest](imagerequest)() | [`ImageRequest`](../imagerequest) वर्ग का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref/) { get; set; } | छवि पहचानकर्ता प्राप्त या सेट करता है। |
+| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref) { get; set; } | छवि पहचानकर्ता को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

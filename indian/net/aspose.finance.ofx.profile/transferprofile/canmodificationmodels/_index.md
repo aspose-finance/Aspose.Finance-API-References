@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanModificationModels
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile संपत्त. ह जत है य सेट करत है क मडल में संशधन क अनुमत है य नहं
+title: "CanModificationModels"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि क्या मॉडलों में संशोधन की अनुमति देता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
 ---
 ## TransferProfile.CanModificationModels property
 
-हो जाता है या सेट करता है कि मॉडल में संशोधन की अनुमति है या नहीं।
+प्राप्त करता है या सेट करता है कि क्या मॉडलों में संशोधन की अनुमति देता है।
 
 ```csharp
 public bool CanModificationModels { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

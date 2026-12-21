@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.DueByDate
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest संपत्त. उस तथ क प्रप्त य सेट करत है जस पर ग्रहक बलं क अनुरध कर रह है य इससे पहले
+title: "नियत तिथि"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ग्राहक द्वारा बिलों की नियत तिथि प्राप्त करता है या सेट करता है, जो इस तिथि या इससे पहले देय हैं।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/duebydate/
 ---
 ## PresentmentListRequest.DueByDate property
 
-उस तिथि को प्राप्त या सेट करता है जिस पर ग्राहक बिलों का अनुरोध कर रहा है या इससे पहले।
+ग्राहक द्वारा बिलों की नियत तिथि प्राप्त करता है या सेट करता है, जो इस तिथि या इससे पहले देय हैं।
 
 ```csharp
 public string DueByDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: FIDirectDepositInfo.FIRoutingNumber
-second_title: Aspose.Finance for .NET API Reference
-description: FIDirectDepositInfo संपत्त. रूटंग नंबर प्रप्त य सेट करत है
+title: "FIRRoutingNumber"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रूटिंग नंबर को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/
 ---
 ## FIDirectDepositInfo.FIRoutingNumber property
 
-रूटिंग नंबर प्राप्त या सेट करता है।
+रूटिंग नंबर को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string FIRoutingNumber { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FIDirectDepositInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

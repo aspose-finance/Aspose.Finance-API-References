@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.Memo
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInfo संपत्त. प्रप्त करत है य मेम उपयगकर्त से आदत के लए सेट करत है
+title: "Memo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता से प्राप्तकर्ता तक का मेमो प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.billpay/paymentinfo/memo/
 ---
 ## PaymentInfo.Memo property
 
-प्राप्त करता है या मेमो उपयोगकर्ता से आदाता के लिए सेट करता है।
+उपयोगकर्ता से प्राप्तकर्ता तक का मेमो प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

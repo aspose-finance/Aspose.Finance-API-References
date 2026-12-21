@@ -1,23 +1,23 @@
 ---
-title: RoleType.Id
-second_title: Aspose.Finance for .NET API Reference
-description: RoleType संपत्त. में आईड प्रप्त करत हैRoleType .
+title: "Id"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "id प्राप्त करता है RoleTypeaspose.finance.xbrl/roletype में।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/roletype/id/
 ---
 ## RoleType.Id property
 
-में आईडी प्राप्त करता है[`RoleType`](../) .
+id प्राप्त करता है [`RoleType`](../../roletype) में।
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../roletype/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

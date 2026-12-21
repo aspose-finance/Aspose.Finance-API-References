@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.GetNamedItemNS
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap तरक. स्थनय नम और नमस्थन यूआरआई द्वर नर्दष्ट वशेषत प्रप्त करत है
+title: "GetNamedItemNS"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीय नाम और नेमस्पेस URI द्वारा निर्दिष्ट गुण को प्राप्त करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl.dom/namednodemap/getnameditemns/
 ---
 ## NamedNodeMap.GetNamedItemNS method
 
-स्थानीय नाम और नामस्थान यूआरआई द्वारा निर्दिष्ट विशेषता प्राप्त करता है।
+स्थानीय नाम और नेमस्पेस URI द्वारा निर्दिष्ट गुण को प्राप्त करता है।
 
 ```csharp
 public Attr GetNamedItemNS(string namespaceUri, string localName)
@@ -16,18 +16,18 @@ public Attr GetNamedItemNS(string namespaceUri, string localName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| namespaceUri | String | विशेषता नाम स्थान URI। |
-| localName | String | विशेषता स्थानीय नाम। |
+| namespaceUri | String | गुण नेमस्पेस URI। |
+| localName | String | गुण का स्थानीय नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नामस्थान यूआरआई और स्थानीय नाम के साथ विशेषता।
+नेमस्पेस URI और स्थानीय नाम वाले गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

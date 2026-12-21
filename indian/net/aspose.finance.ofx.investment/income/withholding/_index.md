@@ -1,23 +1,23 @@
 ---
-title: Income.Withholding
-second_title: Aspose.Finance for .NET API Reference
-description: Income संपत्त. फेडरल टैक्स वदहल्डंग्स क प्रप्त य सेट करत है
+title: "रोक."
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है संघीय कर रोकड़ को।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.investment/income/withholding/
 ---
 ## Income.Withholding property
 
-फेडरल टैक्स विदहोल्डिंग्स को प्राप्त या सेट करता है।
+लेता है या सेट करता है संघीय कर रोकड़ को।
 
 ```csharp
 public string Withholding { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Income](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../income/)
-* सभा [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

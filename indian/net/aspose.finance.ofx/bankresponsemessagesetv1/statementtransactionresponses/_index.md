@@ -1,24 +1,24 @@
 ---
-title: BankResponseMessageSetV1.StatementTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: BankResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैStatementTransactionResponse .
+title: "StatementTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StatementTransactionResponseaspose.finance.ofx.bank/statementtransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx/bankresponsemessagesetv1/statementtransactionresponses/
 ---
 ## BankResponseMessageSetV1.StatementTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`StatementTransactionResponse`](../../../aspose.finance.ofx.bank/statementtransactionresponse/) .
+[`StatementTransactionResponse`](../../../aspose.finance.ofx.bank/statementtransactionresponse) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<StatementTransactionResponse> StatementTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransactionResponse](../../../aspose.finance.ofx.bank/statementtransactionresponse/)
-* class [BankResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransactionResponse](../../../aspose.finance.ofx.bank/statementtransactionresponse)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,68 +1,68 @@
 ---
-title: Class HTMLCanvasElement
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Dom.Html.HTMLCanvasElement कक्ष. वर्ग कैनवस तत्वं के लेआउट और प्रस्तुत में हेरफेर करने के लए गुण और वधयं प्रदन करत है
+title: "HTMLCanvasElement"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह वर्ग कैनवास तत्वों के लेआउट और प्रस्तुति को बदलने के लिए गुण और विधियाँ प्रदान करता है।"
 type: docs
 weight: 6810
 url: /hi/net/aspose.finance.xbrl.dom.html/htmlcanvaselement/
 ---
 ## HTMLCanvasElement class
 
-वर्ग कैनवास तत्वों के लेआउट और प्रस्तुति में हेरफेर करने के लिए गुण और विधियां प्रदान करता है।
+यह वर्ग कैनवास तत्वों के लेआउट और प्रस्तुति को बदलने के लिए गुण और विधियाँ प्रदान करता है।
 
 ```csharp
 public class HTMLCanvasElement : HTMLElement
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Attributes](../../aspose.finance.xbrl.dom/element/attributes/) { get; } | तत्व के गुण प्राप्त करता है। |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri/) { get; } | इस नोड का पूर्ण आधार यूआरआई प्राप्त करता है या यदि कार्यान्वयन पूर्ण यूआरआई प्राप्त करने में सक्षम नहीं था तो शून्य हो जाता है। |
-| [ChildElements](../../aspose.finance.xbrl.dom/element/childelements/) { get; } | तत्व के बाल तत्व प्राप्त करता है। |
-| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes/) { get; } | चाइल्ड नोड प्राप्त करता है। |
-| [ClassName](../../aspose.finance.xbrl.dom.html/htmlelement/classname/) { get; set; } | तत्व के वर्ग गुण को प्राप्त या सेट करता है। कई भाषाओं द्वारा उजागर किए गए "वर्ग" कीवर्ड के विरोध के कारण इस विशेषता का नाम बदल दिया गया है। HTML 4.01 में वर्ग विशेषता परिभाषा देखें। |
-| [Dir](../../aspose.finance.xbrl.dom.html/htmlelement/dir/) { get; set; } | दिशात्मक रूप से तटस्थ पाठ और तालिकाओं की दिशात्मकता की आधार दिशा प्राप्त या सेट करता है। HTML 4.01. में डीआईआर विशेषता परिभाषा देखें |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild/) { get; } | इस नोड का पहला चाइल्ड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह शून्य हो जाता है। |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes/) { get; } | प्राप्त करता है कि क्या इस नोड के कोई बच्चे हैं। |
-| [Id](../../aspose.finance.xbrl.dom.html/htmlelement/id/) { get; set; } | तत्व के पहचानकर्ता को प्राप्त या सेट करता है। HTML 4.01 में आईडी विशेषता परिभाषा देखें। |
-| [Lang](../../aspose.finance.xbrl.dom.html/htmlelement/lang/) { get; set; } | RFC 1766 में परिभाषित भाषा कोड प्राप्त या सेट करता है। HTML 4.01 में लैंग विशेषता परिभाषा देखें। |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild/) { get; } | इस नोड का अंतिम चाइल्ड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह शून्य हो जाता है। |
-| override [LocalName](../../aspose.finance.xbrl.dom/element/localname/) { get; } | तत्व का स्थानीय नाम प्राप्त करता है। |
-| override [NamespaceURI](../../aspose.finance.xbrl.dom/element/namespaceuri/) { get; } | तत्व का नामस्थान यूआरआई प्राप्त करता है। |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling/) { get; } | इस नोड के तुरंत बाद नोड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह शून्य हो जाता है। |
-| override [NodeName](../../aspose.finance.xbrl.dom/element/nodename/) { get; } | तत्व का नोड नाम प्राप्त करता है। |
-| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype/) { get; } | नोड प्रकार प्राप्त करता है। |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue/) { get; set; } | इसके प्रकार के आधार पर, इस नोड का मान प्राप्त या सेट करता है। |
-| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument/) { get; } | इस नोड से संबद्ध दस्तावेज़ वस्तु प्राप्त करता है। |
-| [ParentElement](../../aspose.finance.xbrl.dom/element/parentelement/) { get; } | तत्व का मूल तत्व प्राप्त करता है। |
-| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode/) { get; } | मूल नोड प्राप्त करता है। |
-| override [Prefix](../../aspose.finance.xbrl.dom/element/prefix/) { get; } | तत्व का उपसर्ग प्राप्त करता है। |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling/) { get; } | इस नोड से ठीक पहले वाला नोड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह शून्य हो जाता है। |
-| override [TextContent](../../aspose.finance.xbrl.dom/element/textcontent/) { get; set; } | तत्व की टेक्स्ट सामग्री प्राप्त करता है। |
-| [Title](../../aspose.finance.xbrl.dom.html/htmlelement/title/) { get; set; } | तत्व के सलाहकार शीर्षक को प्राप्त या सेट करता है। HTML 4.01 में शीर्षक विशेषता परिभाषा देखें। |
+| [Attributes](../../aspose.finance.xbrl.dom/element/attributes) { get; } | एलिमेंट के एट्रिब्यूट्स प्राप्त करता है। |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | इस नोड का एब्सोल्यूट बेस URI प्राप्त करता है या यदि इम्प्लीमेंटेशन एब्सोल्यूट URI प्राप्त नहीं कर सका तो null लौटाता है। |
+| [ChildElements](../../aspose.finance.xbrl.dom/element/childelements) { get; } | एलिमेंट के चाइल्ड एलिमेंट्स प्राप्त करता है। |
+| [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | चाइल्ड नोड्स प्राप्त करता है। |
+| [ClassName](../../aspose.finance.xbrl.dom.html/htmlelement/classname) { get; set; } | तत्व के class एट्रिब्यूट को प्राप्त करता है या सेट करता है। इस एट्रिब्यूट का नाम कई भाषाओं द्वारा उपयोग किए जाने वाले "class" कीवर्ड के साथ टकराव के कारण बदल दिया गया है। HTML 4.01 में class एट्रिब्यूट की परिभाषा देखें। |
+| [Dir](../../aspose.finance.xbrl.dom.html/htmlelement/dir) { get; set; } | दिशात्मक रूप से तटस्थ पाठ की मूल दिशा और तालिकाओं की दिशा-निर्देशता को प्राप्त करता है या सेट करता है। HTML 4.01 में dir एट्रिब्यूट की परिभाषा देखें। |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | इस नोड का पहला चाइल्ड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह null लौटाता है। |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | इस नोड के कोई चाइल्ड हैं या नहीं, यह प्राप्त करता है। |
+| [Id](../../aspose.finance.xbrl.dom.html/htmlelement/id) { get; set; } | तत्व की पहचानकर्ता को प्राप्त करता है या सेट करता है। HTML 4.01 में id एट्रिब्यूट की परिभाषा देखें। |
+| [Lang](../../aspose.finance.xbrl.dom.html/htmlelement/lang) { get; set; } | RFC 1766 में परिभाषित भाषा कोड को प्राप्त करता है या सेट करता है। HTML 4.01 में lang एट्रिब्यूट की परिभाषा देखें। |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | इस नोड का अंतिम चाइल्ड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह null लौटाता है। |
+| override [LocalName](../../aspose.finance.xbrl.dom/element/localname) { get; } | एलिमेंट का लोकल नाम प्राप्त करता है। |
+| override [NamespaceURI](../../aspose.finance.xbrl.dom/element/namespaceuri) { get; } | एलिमेंट का नेमस्पेस URI प्राप्त करता है। |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | इस नोड के तुरंत बाद वाले नोड को प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह null लौटाता है। |
+| override [NodeName](../../aspose.finance.xbrl.dom/element/nodename) { get; } | एलिमेंट का नोड नाम प्राप्त करता है। |
+| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | नोड का टाइप प्राप्त करता है। |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | इस नोड का वैल्यू प्राप्त करता है या सेट करता है, उसके टाइप के आधार पर। |
+| [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | इस नोड से जुड़ा डॉक्यूमेंट ऑब्जेक्ट प्राप्त करता है। |
+| [ParentElement](../../aspose.finance.xbrl.dom/element/parentelement) { get; } | एलिमेंट का पैरेंट एलिमेंट प्राप्त करता है। |
+| [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | पैरेंट नोड प्राप्त करता है। |
+| override [Prefix](../../aspose.finance.xbrl.dom/element/prefix) { get; } | एलिमेंट का प्रीफ़िक्स प्राप्त करता है। |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | इस नोड से तुरंत पहले वाले नोड को प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह null लौटाता है। |
+| override [TextContent](../../aspose.finance.xbrl.dom/element/textcontent) { get; set; } | तत्व की पाठ सामग्री को प्राप्त करता है। |
+| [Title](../../aspose.finance.xbrl.dom.html/htmlelement/title) { get; set; } | तत्व के सलाहकार शीर्षक को प्राप्त करता है या सेट करता है। HTML 4.01 में title एट्रिब्यूट की परिभाषा देखें। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild/)(Node) | नोड न्यूचाइल्ड को इस नोड के चिल्ड्रन की सूची के अंत में जोड़ता है। |
-| [GetAttribute](../../aspose.finance.xbrl.dom/element/getattribute/)(string) | नाम से विशेषता मान प्राप्त करता है। |
-| [GetAttributeNS](../../aspose.finance.xbrl.dom/element/getattributens/)(string, string) | स्थानीय नाम और नाम स्थान URI. द्वारा विशेषता मान प्राप्त करता है |
-| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute/)(string) | सही रिटर्न देता है जब किसी दिए गए नाम के साथ एक विशेषता इस तत्व पर निर्दिष्ट होती है या एक डिफ़ॉल्ट मान होता है, अन्यथा झूठा होता है। |
-| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens/)(string, string) | सही होता है जब किसी दिए गए स्थानीय नाम और नामस्थान यूआरआई के साथ एक विशेषता इस तत्व पर निर्दिष्ट होती है या इसका डिफ़ॉल्ट मान होता है, अन्यथा झूठा होता है। |
-| [RemoveAttribute](../../aspose.finance.xbrl.dom/element/removeattribute/)(string) | एक विशेषता को नाम से हटाता है। |
-| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens/)(string, string) | स्थानीय नाम और नामस्थान यूआरआई द्वारा एक विशेषता को हटाता है। |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild/)(Node) | बच्चों की सूची से पुराने बच्चे द्वारा इंगित चाइल्ड नोड को हटाता है। |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild/)(Node, Node) | चिल्ड्रन की सूची में चाइल्ड नोड ओल्ड चाइल्ड को नए चाइल्ड से बदलता है, और पुराना चाइल्ड नोड लौटाता है। |
-| [SetAttribute](../../aspose.finance.xbrl.dom/element/setattribute/)(string, string) | एक नई विशेषता जोड़ता है। यदि उस नाम के साथ एक विशेषता पहले से ही तत्व में मौजूद है, तो इसका मान मान पैरामीटर के रूप में बदल दिया जाता है। |
-| [SetAttributeNS](../../aspose.finance.xbrl.dom/element/setattributens/)(string, string, string) | एक नई विशेषता जोड़ता है। यदि एक ही स्थानीय नाम और नामस्थान URI के साथ एक विशेषता पहले से ही तत्व पर मौजूद है, तो इसके उपसर्ग को योग्यनाम के उपसर्ग भाग के रूप में बदल दिया जाता है, और इसका मान मान पैरामीटर के रूप में बदल जाता है। |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | इस नोड के बच्चों की सूची के अंत में newChild नोड को जोड़ता है। |
+| [GetAttribute](../../aspose.finance.xbrl.dom/element/getattribute)(string) | नाम द्वारा एक विशेषता मान को प्राप्त करता है। |
+| [GetAttributeNS](../../aspose.finance.xbrl.dom/element/getattributens)(string, string) | स्थानीय नाम और नेमस्पेस URI द्वारा एक विशेषता मान को प्राप्त करता है। |
+| [HasAttribute](../../aspose.finance.xbrl.dom/element/hasattribute)(string) | जब इस तत्व पर दिए गए नाम की विशेषता निर्दिष्ट हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false। |
+| [HasAttributeNS](../../aspose.finance.xbrl.dom/element/hasattributens)(string, string) | जब इस तत्व पर दिए गए स्थानीय नाम और नेमस्पेस URI की विशेषता निर्दिष्ट हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false। |
+| [RemoveAttribute](../../aspose.finance.xbrl.dom/element/removeattribute)(string) | नाम द्वारा एक विशेषता को हटाता है। |
+| [RemoveAttributeNS](../../aspose.finance.xbrl.dom/element/removeattributens)(string, string) | स्थानीय नाम और नेमस्पेस URI द्वारा एक विशेषता को हटाता है। |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | old child द्वारा संकेतित चाइल्ड नोड को बच्चों की सूची से हटाता है। |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | बच्चों की सूची में चाइल्ड नोड old child को new child से बदलता है, और पुराने चाइल्ड नोड को लौटाता है। |
+| [SetAttribute](../../aspose.finance.xbrl.dom/element/setattribute)(string, string) | एक नई विशेषता जोड़ता है। यदि उस नाम की विशेषता पहले से ही तत्व में मौजूद है, तो उसका मान value पैरामीटर के मान में बदल दिया जाता है। |
+| [SetAttributeNS](../../aspose.finance.xbrl.dom/element/setattributens)(string, string, string) | एक नई विशेषता जोड़ता है। यदि समान स्थानीय नाम और नेमस्पेस URI वाली विशेषता पहले से ही तत्व पर मौजूद है, तो उसका उपसर्ग qualifiedName के उपसर्ग भाग में बदल दिया जाता है, और उसका मान value पैरामीटर के मान में बदल दिया जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [HTMLElement](../htmlelement/)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom.Html](../../aspose.finance.xbrl.dom.html/)
-* सभा [Aspose.Finance](../../)
+* class [HTMLElement](../htmlelement)
+* namespace [Aspose.Finance.Xbrl.Dom.Html](../../aspose.finance.xbrl.dom.html)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

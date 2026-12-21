@@ -1,23 +1,23 @@
 ---
-title: SellMutualFund.RelateFITransactionID
-second_title: Aspose.Finance for .NET API Reference
-description: SellMutualFund संपत्त. संबंधत ट्रेड क आईड प्रप्त य सेट करत है
+title: "RelateFITransactionID"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संबंधित व्यापार की आईडी प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/
 ---
 ## SellMutualFund.RelateFITransactionID property
 
-संबंधित ट्रेड की आईडी प्राप्त या सेट करता है।
+संबंधित व्यापार की आईडी प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string RelateFITransactionID { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SellMutualFund](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* सभा [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

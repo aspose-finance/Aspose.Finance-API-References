@@ -1,24 +1,24 @@
 ---
-title: ValidationError.Code
-second_title: Aspose.Finance for .NET API Reference
-description: ValidationError संपत्त. सत्यपन त्रुट कड प्रप्त करत है
+title: "Code"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "मान्यकरण त्रुटि कोड प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.validator/validationerror/code/
 ---
 ## ValidationError.Code property
 
-सत्यापन त्रुटि कोड प्राप्त करता है।
+मान्यकरण त्रुटि कोड प्राप्त करता है।
 
 ```csharp
 public ValidationErrorCode Code { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ValidationErrorCode](../../validationerrorcode/)
-* class [ValidationError](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Validator](../../validationerror/)
-* सभा [Aspose.Finance](../../../)
+* enum [ValidationErrorCode](../../validationerrorcode)
+* class [ValidationError](../../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.InvestmentTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransaction नर्मत. क एक नय उदहरण शुरू करत हैInvestmentTransaction वर्ग.
+title: "InvestmentTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InvestmentTransactionaspose.finance.ofx.investment/investmenttransaction क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/investmenttransaction/investmenttransaction/
 ---
 ## InvestmentTransaction constructor
 
-का एक नया उदाहरण शुरू करता है[`InvestmentTransaction`](../) वर्ग.
+[`InvestmentTransaction`](../../investmenttransaction) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public InvestmentTransaction()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

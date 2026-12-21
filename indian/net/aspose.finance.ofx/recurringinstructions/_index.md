@@ -1,7 +1,7 @@
 ---
-title: Class RecurringInstructions
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.RecurringInstructions कक्ष. आवर्त नर्देश वर्ग
+title: "RecurringInstructions"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती निर्देश वर्ग।"
 type: docs
 weight: 4980
 url: /hi/net/aspose.finance.ofx/recurringinstructions/
@@ -14,22 +14,22 @@ url: /hi/net/aspose.finance.ofx/recurringinstructions/
 public class RecurringInstructions
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringInstructions](recurringinstructions/)() | का एक नया उदाहरण शुरू करता है`RecurringInstructions` वर्ग. |
+| [RecurringInstructions](recurringinstructions)() | एक नया उदाहरण प्रारंभ करता है [`RecurringInstructions`](../recurringinstructions) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Frequency](../../aspose.finance.ofx/recurringinstructions/frequency/) { get; set; } | आवृत्ति प्राप्त या सेट करता है। |
-| [InstructionsNumber](../../aspose.finance.ofx/recurringinstructions/instructionsnumber/) { get; set; } | निर्देशों की संख्या प्राप्त या सेट करता है। |
+| [Frequency](../../aspose.finance.ofx/recurringinstructions/frequency) { get; set; } | प्राप्त करता है या सेट करता है आवृत्ति। |
+| [InstructionsNumber](../../aspose.finance.ofx/recurringinstructions/instructionsnumber) { get; set; } | प्राप्त करता है या सेट करता है निर्देशों की संख्या। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

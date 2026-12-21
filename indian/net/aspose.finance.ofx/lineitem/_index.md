@@ -1,35 +1,35 @@
 ---
-title: Class LineItem
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LineItem कक्ष. पंक्त वस्तु वर्ग
+title: "LineItem"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लाइन आइटम क्लास।"
 type: docs
 weight: 3740
 url: /hi/net/aspose.finance.ofx/lineitem/
 ---
 ## LineItem class
 
-पंक्ति वस्तु वर्ग।
+लाइन आइटम क्लास।
 
 ```csharp
 public class LineItem
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LineItem](lineitem/)() | का एक नया उदाहरण शुरू करता है`LineItem` वर्ग. |
+| [LineItem](lineitem)() | एक नया उदाहरण प्रारंभ करता है [`LineItem`](../lineitem) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount/) { get; set; } | लाइन आइटम की मात्रा प्राप्त या सेट करता है। |
-| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription/) { get; set; } | पंक्ति वस्तु विवरण प्राप्त या सेट करता है। |
+| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount) { get; set; } | प्राप्त करता है या सेट करता है लाइन आइटम की राशि। |
+| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription) { get; set; } | प्राप्त करता है या सेट करता है लाइन आइटम का विवरण। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

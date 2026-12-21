@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.FIName
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. संस्थन क नम प्रप्त य सेट करत है
+title: "FIName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पाता है या सेट करता है संस्थान का नाम।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/finame/
 ---
 ## ProfileResponse.FIName property
 
-संस्थान का नाम प्राप्त या सेट करता है।
+पाता है या सेट करता है संस्थान का नाम।
 
 ```csharp
 public string FIName { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

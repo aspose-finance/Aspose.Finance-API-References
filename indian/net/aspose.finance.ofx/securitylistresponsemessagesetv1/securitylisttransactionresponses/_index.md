@@ -1,24 +1,24 @@
 ---
-title: SecurityListResponseMessageSetV1.SecurityListTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैSecurityListTransactionResponse .
+title: "SecurityListTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SecurityListTransactionResponseaspose.finance.ofx.securitieslist/securitylisttransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses/
 ---
 ## SecurityListResponseMessageSetV1.SecurityListTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`SecurityListTransactionResponse`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/) .
+[`SecurityListTransactionResponse`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<SecurityListTransactionResponse> SecurityListTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityListTransactionResponse](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/)
-* class [SecurityListResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityListTransactionResponse](../../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse)
+* class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

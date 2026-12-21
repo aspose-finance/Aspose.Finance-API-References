@@ -1,23 +1,23 @@
 ---
-title: Earnings.Match
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings संपत्त. नयक्त से मेल खने वल कमई प्रप्त य सेट करत है
+title: "Match"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है नियोक्ता मिलान कमाई को।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/earnings/match/
 ---
 ## Earnings.Match property
 
-नियोक्ता से मेल खाने वाली कमाई प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है नियोक्ता मिलान कमाई को।
 
 ```csharp
 public string Match { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Earnings](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../earnings/)
-* सभा [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

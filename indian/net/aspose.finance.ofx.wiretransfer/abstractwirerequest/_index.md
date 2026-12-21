@@ -1,22 +1,22 @@
 ---
-title: Class AbstractWireRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.WireTransfer.AbstractWireRequest कक्ष. वयर अनुरध संबंधत कक्षओं के लए सर आधर वर्ग
+title: "AbstractWireRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वायर अनुरोध संबंधित क्लासों के लिए सारभूत बेस क्लास।"
 type: docs
 weight: 6340
 url: /hi/net/aspose.finance.ofx.wiretransfer/abstractwirerequest/
 ---
 ## AbstractWireRequest class
 
-वायर अनुरोध संबंधित कक्षाओं के लिए सार आधार वर्ग।
+वायर अनुरोध संबंधित क्लासों के लिए सारभूत बेस क्लास।
 
 ```csharp
 public abstract class AbstractWireRequest
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

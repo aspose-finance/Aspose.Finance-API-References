@@ -1,23 +1,23 @@
 ---
-title: InterModResponse.InterModResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InterModResponse नर्मत. क एक नय उदहरण शुरू करत हैInterModResponse वर्ग.
+title: "InterModResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterModResponseaspose.finance.ofx.intertransfer/intermodresponse क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/intermodresponse/intermodresponse/
 ---
 ## InterModResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`InterModResponse`](../) वर्ग.
+[`InterModResponse`](../../intermodresponse) क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है.
 
 ```csharp
 public InterModResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.StatementEndTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: BankRequestMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैStatementEndTransactionRequest .
+title: "StatementEndTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है StatementEndTransactionRequestaspose.finance.ofx.bank/statementendtransactionrequest."
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx/bankrequestmessagesetv1/statementendtransactionrequests/
 ---
 ## BankRequestMessageSetV1.StatementEndTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`StatementEndTransactionRequest`](../../../aspose.finance.ofx.bank/statementendtransactionrequest/) .
+संग्रह को प्राप्त करता है या सेट करता है [`StatementEndTransactionRequest`](../../../aspose.finance.ofx.bank/statementendtransactionrequest).
 
 ```csharp
 public List<StatementEndTransactionRequest> StatementEndTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementEndTransactionRequest](../../../aspose.finance.ofx.bank/statementendtransactionrequest/)
-* class [BankRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementEndTransactionRequest](../../../aspose.finance.ofx.bank/statementendtransactionrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl.Validator
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Xbrl.Validator"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
 description: 
 type: docs
 weight: 280
@@ -8,22 +8,22 @@ url: /hi/net/aspose.finance.xbrl.validator/
 ---
 
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [ArcValidationError](./arcvalidationerror/) | यह वर्ग आर्क सत्यापन संबंधी त्रुटि के लिए है। |
-| [ContextValidationError](./contextvalidationerror/) | यह वर्ग संदर्भ सत्यापन संबंधी त्रुटि के लिए है। |
-| [FactValidationError](./factvalidationerror/) | यह वर्ग तथ्य सत्यापन संबंधी त्रुटि के लिए है। |
-| [InlineFactValidationError](./inlinefactvalidationerror/) |  |
-| [InlineRelationshipError](./inlinerelationshiperror/) |  |
-| [InlineValidationError](./inlinevalidationerror/) |  |
-| [SchemaRefValidationError](./schemarefvalidationerror/) | यह वर्ग आर्क सत्यापन संबंधी त्रुटि के लिए है। |
-| [ValidationError](./validationerror/) | यह वर्ग सत्यापन संबंधी त्रुटि के आधार वर्ग के लिए है। |
-## गणना
+| [ArcValidationError](./arcvalidationerror) | यह क्लास Arc वैधता संबंधित त्रुटियों के लिए है। |
+| [ContextValidationError](./contextvalidationerror) | यह क्लास Context सत्यापन से संबंधित त्रुटि के लिए है। |
+| [FactValidationError](./factvalidationerror) | यह क्लास Fact सत्यापन से संबंधित त्रुटि के लिए है। |
+| [InlineFactValidationError](./inlinefactvalidationerror) |  |
+| [InlineRelationshipError](./inlinerelationshiperror) |  |
+| [InlineValidationError](./inlinevalidationerror) |  |
+| [SchemaRefValidationError](./schemarefvalidationerror) | यह क्लास Arc वैधता संबंधित त्रुटियों के लिए है। |
+| [ValidationError](./validationerror) | यह क्लास सत्यापन से संबंधित त्रुटि की बेस क्लास के लिए है। |
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [ValidationErrorCode](./validationerrorcode/) | सत्यापन त्रुटि कोड एनम. |
+| [ValidationErrorCode](./validationerrorcode) | सत्यापन त्रुटि कोड enum। |
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

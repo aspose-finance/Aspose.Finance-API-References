@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementResponse.DateAsOf
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementResponse संपत्त. 
+title: "DateAsOf"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: 
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementresponse/dateasof/
@@ -12,10 +12,10 @@ url: /hi/net/aspose.finance.ofx.investment/investmentstatementresponse/dateasof/
 public string DateAsOf { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

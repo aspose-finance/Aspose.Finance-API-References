@@ -1,23 +1,23 @@
 ---
-title: ReturnOfCapital.Total
-second_title: Aspose.Finance for .NET API Reference
-description: ReturnOfCapital संपत्त. कुल लेनदेन प्रप्त य सेट करत है
+title: "कुल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन कुल प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.investment/returnofcapital/total/
 ---
 ## ReturnOfCapital.Total property
 
-कुल लेन-देन प्राप्त या सेट करता है।
+लेनदेन कुल प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ReturnOfCapital](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* सभा [Aspose.Finance](../../../)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

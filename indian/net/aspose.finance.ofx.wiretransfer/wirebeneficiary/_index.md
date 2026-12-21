@@ -1,36 +1,36 @@
 ---
-title: Class WireBeneficiary
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.WireTransfer.WireBeneficiary कक्ष. यह वर्ग वयर ट्रंसफर के रसवर क वर्णन करत है
+title: "WireBeneficiary"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास वायर ट्रांसफर के प्राप्तकर्ता का वर्णन करती है।"
 type: docs
 weight: 6370
 url: /hi/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/
 ---
 ## WireBeneficiary class
 
-यह वर्ग वायर ट्रांसफर के रिसीवर का वर्णन करता है।
+यह क्लास वायर ट्रांसफर के प्राप्तकर्ता का वर्णन करती है।
 
 ```csharp
 public class WireBeneficiary
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [WireBeneficiary](wirebeneficiary/)() | का एक नया उदाहरण शुरू करता है`WireBeneficiary` वर्ग. |
+| [WireBeneficiary](wirebeneficiary)() | एक नया उदाहरण प्रारंभ करता है [`WireBeneficiary`](../wirebeneficiary) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto/) { get; set; } | को प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [Memo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/memo/) { get; set; } | लाभार्थी के लिए जानकारी प्राप्त या सेट करता है। |
-| [Name](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/name/) { get; set; } | लाभार्थी का नाम प्राप्त या सेट करता है। |
+| [BankAccountTo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/bankaccountto) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का 'to' प्राप्त करता है या सेट करता है। |
+| [Memo](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/memo) { get; set; } | लाभार्थी के लिए जानकारी प्राप्त करता है या सेट करता है। |
+| [Name](../../aspose.finance.ofx.wiretransfer/wirebeneficiary/name) { get; set; } | लाभार्थी का नाम प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

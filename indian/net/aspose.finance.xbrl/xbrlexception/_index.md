@@ -1,28 +1,28 @@
 ---
-title: Class XbrlException
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XbrlException कक्ष. Aspose.Finance.Xbrl नर्दष्ट त्रुट हने पर अपवद फेंक दय जत है
+title: "XbrlException"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Aspose.Finance.Xbrl निर्दिष्ट त्रुटि होने पर फेंकी जाने वाली एक्सेप्शन।"
 type: docs
 weight: 8230
 url: /hi/net/aspose.finance.xbrl/xbrlexception/
 ---
 ## XbrlException class
 
-Aspose.Finance.Xbrl निर्दिष्ट त्रुटि होने पर अपवाद फेंक दिया जाता है।
+Aspose.Finance.Xbrl निर्दिष्ट त्रुटि होने पर फेंकी जाने वाली एक्सेप्शन।
 
 ```csharp
 public class XbrlException : ApplicationException
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl/xbrlexception/code/) { get; } | कस्टम अपवाद कोड को फिर से सेट करता है. |
+| [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | कस्टम अपवाद कोड का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

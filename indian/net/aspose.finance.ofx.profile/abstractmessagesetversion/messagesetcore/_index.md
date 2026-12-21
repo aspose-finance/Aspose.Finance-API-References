@@ -1,24 +1,24 @@
 ---
-title: AbstractMessageSetVersion.MessageSetCore
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractMessageSetVersion संपत्त. ह जत है य सेट करत हैMessageSetCore .
+title: "MessageSetCore"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MessageSetCoreaspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/
 ---
 ## AbstractMessageSetVersion.MessageSetCore property
 
-हो जाता है या सेट करता है`MessageSetCore` .
+`MessageSetCore` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public MessageSetCore MessageSetCore { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../../messagesetcore/)
-* class [AbstractMessageSetVersion](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* class [AbstractMessageSetVersion](../../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

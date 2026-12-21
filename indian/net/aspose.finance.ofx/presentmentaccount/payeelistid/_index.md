@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.PayeeListId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentAccount संपत्त. प्रप्तकर्त सूच पहचनकर्त प्रप्त य सेट करत है इस बलर क उनके भुगतन प्रदत पर उपयगकर्त क प्रप्तकर्त सूच में पहचनत है.
+title: "PayeeListId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतानकर्ता सूची पहचानकर्ता को प्राप्त करता है या सेट करता है। यह इस बिलर को उपयोगकर्ताओं की भुगतानकर्ता सूची में उनके भुगतान प्रदाता पर पहचानता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx/presentmentaccount/payeelistid/
 ---
 ## PresentmentAccount.PayeeListId property
 
-प्राप्तकर्ता सूची पहचानकर्ता प्राप्त या सेट करता है। इस बिलर को उनके भुगतान प्रदाता पर उपयोगकर्ता की प्राप्तकर्ता सूची में पहचानता है.
+पेयी सूची पहचानकर्ता प्राप्त करता है या सेट करता है। यह बिलर को उपयोगकर्ता की पेयी सूची में उनके भुगतान प्रदाता पर पहचानता है।
 
 ```csharp
 public string PayeeListId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentAccount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../presentmentaccount/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

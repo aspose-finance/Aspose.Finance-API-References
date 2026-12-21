@@ -1,34 +1,34 @@
 ---
-title: Class LocalCacheService
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.LocalCacheService कक्ष. यह वर्ग स्कम और लंकबेस बहर फइलं के लए एक स्थनय कैश सेव है
+title: "LocalCacheService"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह वर्ग स्कीमा और लिंकबेस बाहरी फ़ाइलों के लिए एक स्थानीय कैश सेवा है।"
 type: docs
 weight: 7890
 url: /hi/net/aspose.finance.xbrl/localcacheservice/
 ---
 ## LocalCacheService class
 
-यह वर्ग स्कीमा और लिंकबेस बाहरी फाइलों के लिए एक स्थानीय कैश सेवा है।
+यह वर्ग स्कीमा और लिंकबेस बाहरी फ़ाइलों के लिए एक स्थानीय कैश सेवा है।
 
 ```csharp
 public static class LocalCacheService
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable/) { get; } | प्राप्त करता है कि सेवा सक्षम है या नहीं। |
+| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable) { get; } | सेवा सक्षम है या नहीं, प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice/)(string) | सेवा को सक्षम करता है। |
+| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice)(string) | सेवा को सक्षम करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

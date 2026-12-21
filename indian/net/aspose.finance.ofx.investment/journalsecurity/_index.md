@@ -1,39 +1,39 @@
 ---
-title: Class JournalSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.JournalSecurity कक्ष. एक ह नवेश खते के भतर उपखतं के बच सुरक्ष हल्डंग जर्नलंग
+title: "JournalSecurity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक ही निवेश खाते के भीतर उपखातों के बीच सुरक्षा होल्डिंग्स को जर्नल किया जा रहा है।"
 type: docs
 weight: 3190
 url: /hi/net/aspose.finance.ofx.investment/journalsecurity/
 ---
 ## JournalSecurity class
 
-एक ही निवेश खाते के भीतर उप-खातों के बीच सुरक्षा होल्डिंग जर्नलिंग।
+एक ही निवेश खाते के भीतर उपखातों के बीच सुरक्षा होल्डिंग्स को जर्नल किया जा रहा है।
 
 ```csharp
 public class JournalSecurity : AbstractInvestmentTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [JournalSecurity](journalsecurity/)() | का एक नया उदाहरण शुरू करता है`JournalSecurity` वर्ग. |
+| [JournalSecurity](journalsecurity)() | [`JournalSecurity`](../journalsecurity) क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | हो जाता है या सेट करता है[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [SecurityId](../../aspose.finance.ofx.investment/journalsecurity/securityid/) { get; set; } | हो जाता है या सेट करता है[`SecurityId`](./securityid/) . |
-| [SubAccountFrom](../../aspose.finance.ofx.investment/journalsecurity/subaccountfrom/) { get; set; } | उस उप-खाते को प्राप्त या सेट करता है जिससे सुरक्षा या नकदी स्थानांतरित की जा रही है। |
-| [SubAccountTo](../../aspose.finance.ofx.investment/journalsecurity/subaccountto/) { get; set; } | उस उप-खाते को प्राप्त या सेट करता है जिसमें सुरक्षा या नकदी स्थानांतरित की जा रही है। |
-| [Units](../../aspose.finance.ofx.investment/journalsecurity/units/) { get; set; } | इकाइयों को प्राप्त या सेट करता है। स्टॉक विभाजन के अलावा सुरक्षा-आधारित कार्रवाइयों के लिए। स्टॉक, म्युचुअल फंड और अन्य के लिए शेयर। बांड के लिए अंकित मूल्य। विकल्पों के लिए अनुबंध। |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | प्राप्त करता है या सेट करता है [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)। |
+| [SecurityId](../../aspose.finance.ofx.investment/journalsecurity/securityid) { get; set; } | [`SecurityId`](./securityid) प्राप्त करता है या सेट करता है। |
+| [SubAccountFrom](../../aspose.finance.ofx.investment/journalsecurity/subaccountfrom) { get; set; } | सुरक्षा या नकद को स्थानांतरित किए जाने वाले उप-खाते से प्राप्त करता है या सेट करता है। |
+| [SubAccountTo](../../aspose.finance.ofx.investment/journalsecurity/subaccountto) { get; set; } | सुरक्षा या नकद को स्थानांतरित किए जाने वाले उप-खाते को प्राप्त करता है या सेट करता है। |
+| [Units](../../aspose.finance.ofx.investment/journalsecurity/units) { get; set; } | इकाइयों को प्राप्त करता है या सेट करता है। स्टॉक स्प्लिट्स के अलावा सुरक्षा-आधारित कार्यों के लिए। शेयरों, म्यूचुअल फंडों और अन्य के लिए शेयर। बांडों के लिए मूल मूल्य। विकल्पों के लिए अनुबंध। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

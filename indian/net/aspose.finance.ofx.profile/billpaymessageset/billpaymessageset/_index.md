@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSet.BillPayMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSet नर्मत. क एक नय उदहरण शुरू करत हैBillPayMessageSet वर्ग.
+title: "BillPayMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BillPayMessageSetaspose.finance.ofx.profile/billpaymessageset क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/billpaymessageset/billpaymessageset/
 ---
 ## BillPayMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`BillPayMessageSet`](../) वर्ग.
+[`BillPayMessageSet`](../../billpaymessageset) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public BillPayMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillPayMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../billpaymessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [BillPayMessageSet](../../billpaymessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

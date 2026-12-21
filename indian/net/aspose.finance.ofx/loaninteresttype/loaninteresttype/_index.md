@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.LoanInterestType
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInterestType नर्मत. क एक नय उदहरण शुरू करत हैLoanInterestType वर्ग.
+title: "LoanInterestType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanInterestTypeaspose.finance.ofx/loaninteresttype क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/loaninteresttype/loaninteresttype/
 ---
 ## LoanInterestType constructor
 
-का एक नया उदाहरण शुरू करता है[`LoanInterestType`](../) वर्ग.
+[`LoanInterestType`](../../loaninteresttype) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public LoanInterestType()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanInterestType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loaninteresttype/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

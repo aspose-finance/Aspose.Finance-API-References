@@ -1,7 +1,7 @@
 ---
-title: LocalCacheService.EnableService
-second_title: Aspose.Finance for .NET API Reference
-description: LocalCacheService तरक. सेव क सक्षम करत है
+title: "EnableService"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेवा को सक्षम करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/localcacheservice/enableservice/
@@ -16,12 +16,12 @@ public static void EnableService(string cacheDir)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| cacheDir | String | कैश डीआईआर पथ। |
+| cacheDir | String | कैश डायरेक्टरी पथ। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LocalCacheService](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../localcacheservice/)
-* सभा [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

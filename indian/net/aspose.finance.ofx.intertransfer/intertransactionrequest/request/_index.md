@@ -1,24 +1,24 @@
 ---
-title: InterTransactionRequest.Request
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransactionRequest संपत्त. ह जत है य सेट करत हैInterRequest यInterModRequest यInterCancellationRequest .
+title: "अनुरोध"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterRequestaspose.finance.ofx.intertransfer/interrequest या InterModRequestaspose.finance.ofx.intertransfer/intermodrequest या InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest का प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.intertransfer/intertransactionrequest/request/
 ---
 ## InterTransactionRequest.Request property
 
-हो जाता है या सेट करता है[`InterRequest`](../../interrequest/) या[`InterModRequest`](../../intermodrequest/) या[`InterCancellationRequest`](../../intercancellationrequest/) .
+`[`InterRequest`](../../interrequest)`, `[`InterModRequest`](../../intermodrequest)` या `[`InterCancellationRequest`](../../intercancellationrequest)` का प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractInterRequest Request { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInterRequest](../../abstractinterrequest/)
-* class [InterTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intertransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractInterRequest](../../abstractinterrequest)
+* class [InterTransactionRequest](../../intertransactionrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

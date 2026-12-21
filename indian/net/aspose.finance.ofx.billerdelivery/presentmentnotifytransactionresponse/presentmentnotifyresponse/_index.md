@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyTransactionResponse.PresentmentNotifyResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNotifyTransactionResponse संपत्त. ह जत है य सेट करत हैPresentmentNotifyResponse .
+title: "PresentmentNotifyResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है PresentmentNotifyResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifyresponse/
 ---
 ## PresentmentNotifyTransactionResponse.PresentmentNotifyResponse property
 
-हो जाता है या सेट करता है`PresentmentNotifyResponse` .
+प्राप्त करता है या सेट करता है `PresentmentNotifyResponse`।
 
 ```csharp
 public PresentmentNotifyResponse PresentmentNotifyResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentNotifyResponse](../../presentmentnotifyresponse/)
-* class [PresentmentNotifyTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentNotifyResponse](../../presentmentnotifyresponse)
+* class [PresentmentNotifyTransactionResponse](../../presentmentnotifytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

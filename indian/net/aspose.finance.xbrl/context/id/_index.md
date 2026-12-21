@@ -1,23 +1,23 @@
 ---
-title: Context.Id
-second_title: Aspose.Finance for .NET API Reference
-description: Context संपत्त. संदर्भ क आईड प्रप्त य सेट करत है
+title: "Id"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदर्भ का id प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/context/id/
 ---
 ## Context.Id property
 
-संदर्भ की आईडी प्राप्त या सेट करता है।
+संदर्भ का id प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Context](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../context/)
-* सभा [Aspose.Finance](../../../)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

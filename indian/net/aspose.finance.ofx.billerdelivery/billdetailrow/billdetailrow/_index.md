@@ -1,23 +1,23 @@
 ---
-title: BillDetailRow.BillDetailRow
-second_title: Aspose.Finance for .NET API Reference
-description: BillDetailRow नर्मत. क एक नय उदहरण शुरू करत हैBillDetailRow वर्ग.
+title: "BillDetailRow"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है BillDetailRowaspose.finance.ofx.billerdelivery/billdetailrow class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/billdetailrow/billdetailrow/
 ---
 ## BillDetailRow constructor
 
-का एक नया उदाहरण शुरू करता है[`BillDetailRow`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`BillDetailRow`](../../billdetailrow) class.
 
 ```csharp
 public BillDetailRow()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillDetailRow](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billdetailrow/)
-* सभा [Aspose.Finance](../../../)
+* class [BillDetailRow](../../billdetailrow)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailrow)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BankTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: StatementResponse संपत्त. से प्रप्त य सेट करत हैBankTransactionList .
+title: "BankTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BankTransactionListaspose.finance.ofx.bank/statementresponse/banktransactionlist का from सेट या प्राप्त करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.bank/statementresponse/banktransactionlist/
 ---
 ## StatementResponse.BankTransactionList property
 
-से प्राप्त या सेट करता है`BankTransactionList` .
+प्राप्त करता है या सेट करता है `BankTransactionList` का from।
 
 ```csharp
 public BankTransactionList BankTransactionList { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist/)
-* class [StatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

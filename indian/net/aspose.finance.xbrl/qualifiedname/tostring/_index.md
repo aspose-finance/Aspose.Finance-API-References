@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.ToString
-second_title: Aspose.Finance for .NET API Reference
-description: QualifiedName तरक. वस्तु क स्ट्रंग के रूप में प्रप्त करें
+title: "ToString"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वस्तु को स्ट्रिंग के रूप में प्राप्त करें।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl/qualifiedname/tostring/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.finance.xbrl/qualifiedname/tostring/
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नामस्थान के रूप में स्ट्रिंग: स्थानीय नाम।
+स्ट्रिंग को namespace:localname के रूप में।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [QualifiedName](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../qualifiedname/)
-* सभा [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

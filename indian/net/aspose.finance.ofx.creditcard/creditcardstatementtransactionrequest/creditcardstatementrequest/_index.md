@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementTransactionRequest.CreditCardStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementTransactionRequest संपत्त. ह जत है य सेट करत हैCreditCardStatementRequest .
+title: "CreditCardStatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CreditCardStatementRequestaspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest को प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionrequest/creditcardstatementrequest/
 ---
 ## CreditCardStatementTransactionRequest.CreditCardStatementRequest property
 
-हो जाता है या सेट करता है`CreditCardStatementRequest` .
+`CreditCardStatementRequest` को प्राप्त या सेट करता है।
 
 ```csharp
 public CreditCardStatementRequest CreditCardStatementRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardStatementRequest](../../creditcardstatementrequest/)
-* class [CreditCardStatementTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* class [CreditCardStatementTransactionRequest](../../creditcardstatementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

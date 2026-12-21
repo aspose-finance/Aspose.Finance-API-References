@@ -1,34 +1,34 @@
 ---
-title: Class GetMimeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Email.GetMimeResponse कक्ष. MIME प्रतक्रय वर्ग मलत है
+title: "GetMimeResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MIME get प्रतिक्रिया क्लास।"
 type: docs
 weight: 2130
 url: /hi/net/aspose.finance.ofx.email/getmimeresponse/
 ---
 ## GetMimeResponse class
 
-MIME प्रतिक्रिया वर्ग मिलता है।
+MIME get प्रतिक्रिया क्लास।
 
 ```csharp
 public class GetMimeResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [GetMimeResponse](getmimeresponse/)() | का एक नया उदाहरण शुरू करता है`GetMimeResponse` वर्ग. |
+| [GetMimeResponse](getmimeresponse)() | एक नया उदाहरण प्रारंभ करता है [`GetMimeResponse`](../getmimeresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimeresponse/url/) { get; set; } | URL प्राप्त या सेट करता है. |
+| [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | URL को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,39 +1,39 @@
 ---
-title: Class RecurringInterSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterSyncResponse कक्ष. आवर्त इंटरबैंक लेनदेन तुल्यकलन प्रतक्रय वर्ग.
+title: "RecurringInterSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती इंटरबैंक लेनदेन समन्वयन प्रतिक्रिया क्लास."
 type: docs
 weight: 2570
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/
 ---
 ## RecurringInterSyncResponse class
 
-आवर्ती इंटरबैंक लेनदेन तुल्यकालन प्रतिक्रिया वर्ग.
+आवर्ती इंटरबैंक लेनदेन समन्वयन प्रतिक्रिया क्लास.
 
 ```csharp
 public class RecurringInterSyncResponse : AbstractSyncResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringInterSyncResponse](recurringintersyncresponse/)() | का एक नया उदाहरण शुरू करता है`RecurringInterSyncResponse` वर्ग. |
+| [RecurringInterSyncResponse](recurringintersyncresponse)() | एक नया उदाहरण प्रारंभ करता है [`RecurringInterSyncResponse`](../recurringintersyncresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/accountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) या[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) या[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | हां, यदि तुल्यकालन अनुरोध में टोकन सर्वर की इतिहास तालिका में सबसे पुरानी प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएं खो गई हैं। नहीं यदि तुल्यकालन अनुरोध में टोकन सर्वर के टोकन से नया है या मेल खाता है इतिहास तालिका. |
-| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [RecurringInterTransactionResponses](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurringintertransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringInterTransactionResponse`](../recurringintertransactionresponse/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | नया तुल्यकालन टोकन प्राप्त या सेट करता है। |
+| [AccountFrom](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/accountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) या [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) या [`LoanAccount`](../../aspose.finance.ofx/loanaccount) का स्रोत प्राप्त करता है या सेट करता है। |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | हाँ यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में सबसे पहले प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएँ खो गई हैं। नहीं यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में टोकन से नया या मेल खाता है। |
+| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [RecurringInterTransactionResponses](../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurringintertransactionresponses) { get; set; } | प्राप्त करता है या सेट करता है [`RecurringInterTransactionResponse`](../recurringintertransactionresponse) का संग्रह। |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | नया सिंक्रनाइज़ेशन टोकन प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,34 +1,34 @@
 ---
-title: Class MailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Email.MailResponse कक्ष. ईमेल संदेश प्रतक्रय वर्ग
+title: "MailResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ईमेल संदेश प्रतिक्रिया क्लास।"
 type: docs
 weight: 2170
 url: /hi/net/aspose.finance.ofx.email/mailresponse/
 ---
 ## MailResponse class
 
-ईमेल संदेश प्रतिक्रिया वर्ग।
+ईमेल संदेश प्रतिक्रिया क्लास।
 
 ```csharp
 public class MailResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [MailResponse](mailresponse/)() | का एक नया उदाहरण शुरू करता है`MailResponse` वर्ग. |
+| [MailResponse](mailresponse)() | एक नया उदाहरण प्रारंभ करता है [`MailResponse`](../mailresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailresponse/mail/) { get; set; } | हो जाता है या सेट करता है[`Mail`](./mail/) . |
+| [Mail](../../aspose.finance.ofx.email/mailresponse/mail) { get; set; } | [`Mail`](./mail) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

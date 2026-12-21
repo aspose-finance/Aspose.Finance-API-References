@@ -1,37 +1,37 @@
 ---
-title: Class Adjustment
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Adjustment कक्ष. समयजन वर्ग
+title: "समायोजन"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समायोजन वर्ग."
 type: docs
 weight: 210
 url: /hi/net/aspose.finance.ofx/adjustment/
 ---
 ## Adjustment class
 
-समायोजन वर्ग।
+समायोजन वर्ग.
 
 ```csharp
 public class Adjustment
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Adjustment](adjustment/)() | का एक नया उदाहरण शुरू करता है`Adjustment` वर्ग. |
+| [Adjustment](adjustment)() | नया उदाहरण प्रारंभ करता है [`Adjustment`](../adjustment) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AdjustmentAmount](../../aspose.finance.ofx/adjustment/adjustmentamount/) { get; set; } | समायोजन की राशि प्राप्त या सेट करता है। |
-| [AdjustmentDate](../../aspose.finance.ofx/adjustment/adjustmentdate/) { get; set; } | समायोजन की तिथि प्राप्त या सेट करता है। |
-| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription/) { get; set; } | समायोजन विवरण प्राप्त या सेट करता है। |
-| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber/) { get; set; } | भुगतान से संबद्ध समायोजन संख्या प्राप्त या सेट करता है |
+| [AdjustmentAmount](../../aspose.finance.ofx/adjustment/adjustmentamount) { get; set; } | प्राप्त करता है या सेट करता है समायोजन की राशि। |
+| [AdjustmentDate](../../aspose.finance.ofx/adjustment/adjustmentdate) { get; set; } | प्राप्त करता है या सेट करता है समायोजन की तिथि। |
+| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription) { get; set; } | प्राप्त करता है या सेट करता है समायोजन का विवरण। |
+| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber) { get; set; } | प्राप्त करता है या सेट करता है भुगतान से जुड़ी समायोजन संख्या। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

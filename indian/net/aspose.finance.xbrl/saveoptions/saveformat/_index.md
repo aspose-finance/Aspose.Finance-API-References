@@ -1,24 +1,24 @@
 ---
-title: SaveOptions.SaveFormat
-second_title: Aspose.Finance for .NET API Reference
-description: SaveOptions संपत्त. सेव फइल फर्मेट प्रप्त करत है और सेट करत है
+title: "SaveFormat"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेव फ़ाइल प्रारूप को प्राप्त और सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/saveoptions/saveformat/
 ---
 ## SaveOptions.SaveFormat property
 
-सेव फाइल फॉर्मेट प्राप्त करता है और सेट करता है।
+सेव फ़ाइल प्रारूप को प्राप्त और सेट करता है।
 
 ```csharp
 public SaveFormat SaveFormat { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SaveFormat](../../saveformat/)
-* class [SaveOptions](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../saveoptions/)
-* सभा [Aspose.Finance](../../../)
+* enum [SaveFormat](../../saveformat)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

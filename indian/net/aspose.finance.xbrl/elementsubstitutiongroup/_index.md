@@ -1,32 +1,32 @@
 ---
-title: Enum ElementSubstitutionGroup
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ElementSubstitutionGroup एनुम. Concept प्रतस्थपन प्रकर एनम.
+title: "ElementSubstitutionGroup"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Concept./concept प्रतिस्थापन प्रकार एनम।"
 type: docs
 weight: 7640
 url: /hi/net/aspose.finance.xbrl/elementsubstitutiongroup/
 ---
 ## ElementSubstitutionGroup enumeration
 
-[`Concept`](../concept/) प्रतिस्थापन प्रकार एनम.
+[`Concept`](../concept) substitution type enum.
 
 ```csharp
 public enum ElementSubstitutionGroup
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | Unknown | `0` | एक अज्ञात प्रतिस्थापन समूह। |
 | Item | `1` | एक आइटम प्रतिस्थापन समूह। |
-| Tuple | `2` | टपल प्रतिस्थापन समूह. |
+| Tuple | `2` | एक ट्यूपल प्रतिस्थापन समूह। |
 | DimensionItem | `3` | एक आयाम आइटम प्रतिस्थापन समूह। |
 | HypercubeItem | `4` | एक हाइपरक्यूब आइटम प्रतिस्थापन समूह। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

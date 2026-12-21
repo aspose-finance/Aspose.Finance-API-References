@@ -1,23 +1,23 @@
 ---
-title: LoanRequestMessageSetV1.LoanRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: LoanRequestMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैLoanRequestMessageSetV1 वर्ग.
+title: "LoanRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanRequestMessageSetV1aspose.finance.ofx/loanrequestmessagesetv1 क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/loanrequestmessagesetv1/loanrequestmessagesetv1/
 ---
 ## LoanRequestMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`LoanRequestMessageSetV1`](../) वर्ग.
+[`LoanRequestMessageSetV1`](../../loanrequestmessagesetv1) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public LoanRequestMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

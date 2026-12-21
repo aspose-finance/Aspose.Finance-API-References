@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetUnitById
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. नर्दष्ट आईड वल इकई प्रप्त करत है
+title: "GetUnitById"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट ID वाली इकाई प्राप्त करता है।"
 type: docs
 weight: 240
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/getunitbyid/
 ---
 ## InlineXbrlDocument.GetUnitById method
 
-निर्दिष्ट आईडी वाली इकाई प्राप्त करता है।
+निर्दिष्ट ID वाली इकाई प्राप्त करता है।
 
 ```csharp
 public Unit GetUnitById(string id)
@@ -18,15 +18,15 @@ public Unit GetUnitById(string id)
 | --- | --- | --- |
 | id | String | यूनिट आईडी |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 यूनिट।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Unit](../../../aspose.finance.xbrl/unit/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [Unit](../../../aspose.finance.xbrl/unit)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

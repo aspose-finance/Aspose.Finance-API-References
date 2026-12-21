@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSet.EmailMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: EmailMessageSet नर्मत. क एक नय उदहरण शुरू करत हैEmailMessageSet वर्ग.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EmailMessageSetaspose.finance.ofx.profile/emailmessageset क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/emailmessageset/emailmessageset/
 ---
 ## EmailMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`EmailMessageSet`](../) वर्ग.
+[`EmailMessageSet`](../../emailmessageset) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public EmailMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EmailMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../emailmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [EmailMessageSet](../../emailmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

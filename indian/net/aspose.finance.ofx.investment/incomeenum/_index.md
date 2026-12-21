@@ -1,32 +1,32 @@
 ---
-title: Enum IncomeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.IncomeEnum एनुम. नवेश आय प्रकर एनम.
+title: "IncomeEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश आय प्रकार enum."
 type: docs
 weight: 2890
 url: /hi/net/aspose.finance.ofx.investment/incomeenum/
 ---
 ## IncomeEnum enumeration
 
-निवेश आय प्रकार एनम.
+निवेश आय प्रकार enum.
 
 ```csharp
 public enum IncomeEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| CGLONG | `0` | पूंजीगत लाभ-दीर्घावधि |
-| CGSHORT | `1` | पूंजीगत लाभ-अल्पकालिक |
+| CGLONG | `0` | पूंजी लाभ-दीर्घकालिक |
+| CGSHORT | `1` | पूंजी लाभ-लघु अवधि |
 | DIV | `2` | लाभांश |
 | INTEREST | `3` | ब्याज |
 | MISC | `4` | विविध |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

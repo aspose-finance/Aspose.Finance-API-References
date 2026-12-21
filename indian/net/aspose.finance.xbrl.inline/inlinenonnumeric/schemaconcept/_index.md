@@ -1,24 +1,24 @@
 ---
-title: InlineNonnumeric.SchemaConcept
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonnumeric संपत्त. क अवधरण प्रप्त करत हैInlineNonnumeric .
+title: "SchemaConcept"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric की अवधारणा प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept/
 ---
 ## InlineNonnumeric.SchemaConcept property
 
-की अवधारणा प्राप्त करता है[`InlineNonnumeric`](../) .
+[`InlineNonnumeric`](../../inlinenonnumeric) की अवधारणा प्राप्त करता है।
 
 ```csharp
 public Concept SchemaConcept { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineNonnumeric](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

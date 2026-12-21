@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.DebtInfo
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo नर्मत. क एक नय उदहरण शुरू करत हैDebtInfo वर्ग.
+title: "DebtInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "DebtInfoaspose.finance.ofx.securitieslist/debtinfo क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.securitieslist/debtinfo/debtinfo/
 ---
 ## DebtInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`DebtInfo`](../) वर्ग.
+[`DebtInfo`](../../debtinfo) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public DebtInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DebtInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

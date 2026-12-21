@@ -1,23 +1,23 @@
 ---
-title: Discount.DiscountDate
-second_title: Aspose.Finance for .NET API Reference
-description: Discount संपत्त. छूट लगू करने के लए तथ प्रप्त य सेट करत है
+title: "DiscountDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है वह तिथि जिस पर छूट लागू की जाएगी"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/discount/discountdate/
 ---
 ## Discount.DiscountDate property
 
-छूट लागू करने के लिए तिथि प्राप्त या सेट करता है
+प्राप्त करता है या सेट करता है वह तिथि जिस पर छूट लागू की जाएगी
 
 ```csharp
 public string DiscountDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Discount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../discount/)
-* सभा [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

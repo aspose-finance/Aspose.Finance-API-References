@@ -1,24 +1,24 @@
 ---
-title: RecurringInterTransactionRequest.Request
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterTransactionRequest संपत्त. ह जत है य सेट करत हैRecurringInterRequest यRecurringInterModRequest यRecurringInterCancellationRequest .
+title: "अनुरोध"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RecurringInterRequestaspose.finance.ofx.intertransfer/recurringinterrequest या RecurringInterModRequestaspose.finance.ofx.intertransfer/recurringintermodrequest या RecurringInterCancellationRequestaspose.finance.ofx.intertransfer/recurringintercancellationrequest का प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/request/
 ---
 ## RecurringInterTransactionRequest.Request property
 
-हो जाता है या सेट करता है[`RecurringInterRequest`](../../recurringinterrequest/) या[`RecurringInterModRequest`](../../recurringintermodrequest/) या[`RecurringInterCancellationRequest`](../../recurringintercancellationrequest/) .
+`[`RecurringInterRequest`](../../recurringinterrequest)`, `[`RecurringInterModRequest`](../../recurringintermodrequest)` या `[`RecurringInterCancellationRequest`](../../recurringintercancellationrequest)` का प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractRecurringInterRequest Request { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRecurringInterRequest](../../abstractrecurringinterrequest/)
-* class [RecurringInterTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractRecurringInterRequest](../../abstractrecurringinterrequest)
+* class [RecurringInterTransactionRequest](../../recurringintertransactionrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

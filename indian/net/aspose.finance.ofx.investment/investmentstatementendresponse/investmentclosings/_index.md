@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndResponse.InvestmentClosings
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementEndResponse संपत्त. क संग्रह प्रप्त य सेट करत हैInvestmentClosing .
+title: "निवेशसमापन"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है InvestmentClosingaspose.finance.ofx.investment/investmentclosing."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementendresponse/investmentclosings/
 ---
 ## InvestmentStatementEndResponse.InvestmentClosings property
 
-का संग्रह प्राप्त या सेट करता है[`InvestmentClosing`](../../investmentclosing/) .
+संग्रह को प्राप्त करता है या सेट करता है [`InvestmentClosing`](../../investmentclosing).
 
 ```csharp
 public List<InvestmentClosing> InvestmentClosings { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentClosing](../../investmentclosing/)
-* class [InvestmentStatementEndResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentClosing](../../investmentclosing)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.LedgerBalance
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementResponse संपत्त. से प्रप्त य सेट करत हैLedgerBalance .
+title: "LedgerBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है LedgerBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance का from।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance/
 ---
 ## CreditCardStatementResponse.LedgerBalance property
 
-से प्राप्त या सेट करता है`LedgerBalance` .
+प्राप्त करता है या सेट करता है `LedgerBalance` का from।
 
 ```csharp
 public LedgerBalance LedgerBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LedgerBalance](../../../aspose.finance.ofx/ledgerbalance/)
-* class [CreditCardStatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [LedgerBalance](../../../aspose.finance.ofx/ledgerbalance)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

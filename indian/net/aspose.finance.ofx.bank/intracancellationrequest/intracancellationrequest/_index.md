@@ -1,23 +1,23 @@
 ---
-title: IntraCancellationRequest.IntraCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraCancellationRequest नर्मत. क एक नय उदहरण शुरू करत हैIntraCancellationRequest वर्ग.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationrequest/
 ---
 ## IntraCancellationRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`IntraCancellationRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`IntraCancellationRequest`](../../intracancellationrequest) class.
 
 ```csharp
 public IntraCancellationRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraCancellationRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intracancellationrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraCancellationRequest](../../intracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

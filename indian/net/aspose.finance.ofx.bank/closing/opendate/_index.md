@@ -1,23 +1,23 @@
 ---
-title: Closing.OpenDate
-second_title: Aspose.Finance for .NET API Reference
-description: Closing संपत्त. ओपनंग स्टेटमेंट दनंक प्रप्त य सेट करत है
+title: "OpenDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खोलने वाले स्टेटमेंट की तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx.bank/closing/opendate/
 ---
 ## Closing.OpenDate property
 
-ओपनिंग स्टेटमेंट दिनांक प्राप्त या सेट करता है।
+खोलने वाले स्टेटमेंट की तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string OpenDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Closing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../closing/)
-* सभा [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

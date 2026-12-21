@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.TransactionDate
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction संपत्त. तरख लेनदेन शुरू कय गय थ य सेट करत है
+title: "TransactionDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन की शुरुआत की तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx/pendingtransaction/transactiondate/
 ---
 ## PendingTransaction.TransactionDate property
 
-तारीख लेन-देन शुरू किया गया था या सेट करता है।
+लेनदेन की शुरुआत की तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string TransactionDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PendingTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

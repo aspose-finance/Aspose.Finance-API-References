@@ -1,7 +1,7 @@
 ---
-title: AbstractSyncRequest.Token
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractSyncRequest संपत्त. टकन प्रप्त करत है य सेट करत है
+title: "Token"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "टोकन प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/abstractsyncrequest/token/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.ofx/abstractsyncrequest/token/
 public string Token { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: BillStatusModTransactionRequest.BillStatusModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: BillStatusModTransactionRequest संपत्त. ह जत है य सेट करत हैBillStatusModRequest .
+title: "BillStatusModRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है BillStatusModRequestaspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodrequest."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodrequest/
 ---
 ## BillStatusModTransactionRequest.BillStatusModRequest property
 
-हो जाता है या सेट करता है`BillStatusModRequest` .
+`BillStatusModRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public BillStatusModRequest BillStatusModRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillStatusModRequest](../../billstatusmodrequest/)
-* class [BillStatusModTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [BillStatusModRequest](../../billstatusmodrequest)
+* class [BillStatusModTransactionRequest](../../billstatusmodtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

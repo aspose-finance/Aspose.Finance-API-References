@@ -1,23 +1,23 @@
 ---
-title: Tax1099OID_V100.EarlyWithdrawalPenalty
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099OID_V100 संपत्त. जल्द नकस दंड प्रप्त करत है य सेट करत है
+title: "EarlyWithdrawalPenalty"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रारम्भिक निकासी दंड को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099oid_v100/earlywithdrawalpenalty/
 ---
 ## Tax1099OID_V100.EarlyWithdrawalPenalty property
 
-जल्दी निकासी दंड प्राप्त करता है या सेट करता है।
+प्रारम्भिक निकासी दंड को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string EarlyWithdrawalPenalty { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099OID_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.LoanId
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentSell संपत्त. ह जत है य सेट करत है क लेनदेन ऋण य ऋण चुकत के करण थ और यह कन स ऋण थ केवल 401के खतं के लए
+title: "LoanId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन को ऋण या ऋण पुनर्भुगतान के कारण और कौन सा ऋण था, इसे प्राप्त या सेट करता है। केवल 401k खातों के लिए।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.investment/investmentsell/loanid/
 ---
 ## InvestmentSell.LoanId property
 
-हो जाता है या सेट करता है कि लेन-देन ऋण या ऋण चुकौती के कारण था, और यह कौन सा ऋण था। केवल 401(के) खातों के लिए।
+लेन‑देन को ऋण या ऋण पुनर्भुगतान के कारण प्राप्त करता है या सेट करता है, और कौन सा ऋण था। केवल 401(k) खातों के लिए।
 
 ```csharp
 public string LoanId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentSell](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

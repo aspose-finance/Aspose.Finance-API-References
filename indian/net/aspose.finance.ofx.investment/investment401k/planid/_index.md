@@ -1,23 +1,23 @@
 ---
-title: Investment401k.PlanId
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. यजन संख्य प्रप्त य सेट करत है
+title: "PlanId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है योजना संख्या को।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx.investment/investment401k/planid/
 ---
 ## Investment401k.PlanId property
 
-योजना संख्या प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है योजना संख्या को।
 
 ```csharp
 public string PlanId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: LoanDetailType.LoanStartDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanDetailType संपत्त. ऋण क प्ररंभ तथ प्रप्त य सेट करत है
+title: "LoanStartDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऋण की प्रारंभ तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx/loandetailtype/loanstartdate/
 ---
 ## LoanDetailType.LoanStartDate property
 
-ऋण की प्रारंभ तिथि प्राप्त या सेट करता है।
+ऋण की प्रारंभ तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LoanStartDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanDetailType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loandetailtype/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

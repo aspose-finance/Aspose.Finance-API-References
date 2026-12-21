@@ -1,23 +1,23 @@
 ---
-title: PositionStock.ReinvestDividend
-second_title: Aspose.Finance for .NET API Reference
-description: PositionStock संपत्त. प्रप्त करत है य सेट करत है क लभंश पुनर्नवेश करें य नहं
+title: "ReinvestDividend"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डिविडेंड को पुनर्निवेश किया जाए या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/positionstock/reinvestdividend/
 ---
 ## PositionStock.ReinvestDividend property
 
-प्राप्त करता है या सेट करता है कि लाभांश पुनर्निवेश करें या नहीं।
+डिविडेंड को पुनर्निवेश किया जाए या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool ReinvestDividend { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PositionStock](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* सभा [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Node.PreviousSibling
-second_title: Aspose.Finance for .NET API Reference
-description: Node संपत्त. इस नड से ठक पहले वल नड प्रप्त करत है यद ऐस कई नड नहं है त यह शून्य ह जत है
+title: "PreviousSibling"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस नोड से तुरंत पहले वाला नोड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है तो यह null लौटाता है।"
 type: docs
 weight: 150
 url: /hi/net/aspose.finance.xbrl.dom/node/previoussibling/
 ---
 ## Node.PreviousSibling property
 
-इस नोड से ठीक पहले वाला नोड प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह शून्य हो जाता है।
+इस नोड से तुरंत पहले वाले नोड को प्राप्त करता है। यदि ऐसा कोई नोड नहीं है, तो यह null लौटाता है।
 
 ```csharp
 public Node PreviousSibling { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

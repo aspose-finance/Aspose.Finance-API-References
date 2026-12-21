@@ -1,23 +1,23 @@
 ---
-title: SecurityId.UniqueIdType
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityId संपत्त. संयुक्त रज्य अमेरक में FI के लए सुरक्ष यन CUSIP क पहचन करने के लए उपयग कए जने वले मनक क नम प्रप्त य सेट करत है
+title: "UniqueIdType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सुरक्षा को पहचानने के लिए उपयोग किए जाने वाले मानक का नाम प्राप्त करता है या सेट करता है, अर्थात् संयुक्त राज्य में वित्तीय संस्थानों के लिए CUSIP।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/securityid/uniqueidtype/
 ---
 ## SecurityId.UniqueIdType property
 
-संयुक्त राज्य अमेरिका में FI के लिए सुरक्षा यानी "CUSIP" की पहचान करने के लिए उपयोग किए जाने वाले मानक का नाम प्राप्त या सेट करता है।
+सिक्योरिटी की पहचान के लिए उपयोग किए जाने वाले मानक का नाम प्राप्त करता है या सेट करता है, अर्थात् संयुक्त राज्य में वित्तीय संस्थानों के लिए “CUSIP”。
 
 ```csharp
 public string UniqueIdType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityId](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../securityid/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

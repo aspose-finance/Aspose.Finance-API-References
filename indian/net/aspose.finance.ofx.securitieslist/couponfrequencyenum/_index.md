@@ -1,32 +1,32 @@
 ---
-title: Enum CouponFrequencyEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.CouponFrequencyEnum एनुम. कूपन फ़्रक्वेंस एनम.
+title: "CouponFrequencyEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कूपन आवृत्ति enum।"
 type: docs
 weight: 5040
 url: /hi/net/aspose.finance.ofx.securitieslist/couponfrequencyenum/
 ---
 ## CouponFrequencyEnum enumeration
 
-कूपन फ़्रीक्वेंसी एनम.
+कूपन आवृत्ति enum।
 
 ```csharp
 public enum CouponFrequencyEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | MONTHLY | `0` | मासिक |
 | QUARTERLY | `1` | त्रैमासिक |
-| SEMIANNUAL | `2` | अर्द्धवार्षिक |
+| SEMIANNUAL | `2` | अर्धवार्षिक |
 | ANNUAL | `3` | वार्षिक |
 | OTHER | `4` | अन्य |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

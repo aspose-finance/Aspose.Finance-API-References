@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.Finance for .NET API Reference
-description: Metered तरक. उपभग फ़इल आकर प्रप्त करत है
+title: "GetConsumptionQuantity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपभोग फ़ाइल आकार प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance/metered/getconsumptionquantity/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.finance/metered/getconsumptionquantity/
 public static decimal GetConsumptionQuantity()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-खपत मात्रा
+उपभोग मात्रा
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Metered](../)
-* नाम स्थान [Aspose.Finance](../../metered/)
-* सभा [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

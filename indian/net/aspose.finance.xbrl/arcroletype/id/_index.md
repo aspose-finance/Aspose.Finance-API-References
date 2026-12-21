@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.Id
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType संपत्त. में आईड प्रप्त करत हैArcroleType .
+title: "Id"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ArcroleTypeaspose.finance.xbrl/arcroletype में आईडी प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/arcroletype/id/
 ---
 ## ArcroleType.Id property
 
-में आईडी प्राप्त करता है[`ArcroleType`](../) .
+`[`ArcroleType`](../../arcroletype)` में आईडी प्राप्त करता है।
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arcroletype/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

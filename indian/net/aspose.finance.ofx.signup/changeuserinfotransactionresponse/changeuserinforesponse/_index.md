@@ -1,24 +1,24 @@
 ---
-title: ChangeUserInfoTransactionResponse.ChangeUserInfoResponse
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoTransactionResponse संपत्त. ह जत है य सेट करत हैChangeUserInfoResponse .
+title: "ChangeUserInfoResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ChangeUserInfoResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse का"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse/
 ---
 ## ChangeUserInfoTransactionResponse.ChangeUserInfoResponse property
 
-हो जाता है या सेट करता है`ChangeUserInfoResponse` .
+प्राप्त करता है या सेट करता है `ChangeUserInfoResponse` का
 
 ```csharp
 public ChangeUserInfoResponse ChangeUserInfoResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChangeUserInfoResponse](../../changeuserinforesponse/)
-* class [ChangeUserInfoTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* class [ChangeUserInfoTransactionResponse](../../changeuserinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

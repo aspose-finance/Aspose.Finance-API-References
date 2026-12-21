@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.DateAsOf
-second_title: Aspose.Finance for .NET API Reference
-description: AvailableBalance संपत्त. शेष रश प्रप्त करत है य सेट करत है
+title: "DateAsOf"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बैलेंस तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/availablebalance/dateasof/
 ---
 ## AvailableBalance.DateAsOf property
 
-शेष राशि प्राप्त करता है या सेट करता है।
+बैलेंस तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AvailableBalance](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../availablebalance/)
-* सभा [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

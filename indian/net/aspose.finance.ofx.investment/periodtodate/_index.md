@@ -1,38 +1,38 @@
 ---
-title: Class PeriodToDate
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PeriodToDate कक्ष. अवध के लए तथ तक यगदन
+title: "PeriodToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अवधि के लिए अब तक के योगदान।"
 type: docs
 weight: 3370
 url: /hi/net/aspose.finance.ofx.investment/periodtodate/
 ---
 ## PeriodToDate class
 
-अवधि के लिए तिथि तक योगदान।
+अवधि के लिए अब तक के योगदान।
 
 ```csharp
 public class PeriodToDate
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PeriodToDate](periodtodate/)() | का एक नया उदाहरण शुरू करता है`PeriodToDate` वर्ग. |
+| [PeriodToDate](periodtodate)() | एक नया उदाहरण प्रारंभ करता है [`PeriodToDate`](../periodtodate) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Contributions](../../aspose.finance.ofx.investment/periodtodate/contributions/) { get; set; } | हो जाता है या सेट करता है[`Contributions`](./contributions/) . |
-| [Earnings](../../aspose.finance.ofx.investment/periodtodate/earnings/) { get; set; } | हो जाता है या सेट करता है[`Earnings`](./earnings/) . |
-| [EndDate](../../aspose.finance.ofx.investment/periodtodate/enddate/) { get; set; } | समय-समय पर जानकारी के लिए समाप्ति तिथि प्राप्त या सेट करता है। |
-| [StartDate](../../aspose.finance.ofx.investment/periodtodate/startdate/) { get; set; } | वर्तमान अवधि के लिए प्रारंभ तिथि प्राप्त या सेट करता है |
-| [Withdrawals](../../aspose.finance.ofx.investment/periodtodate/withdrawals/) { get; set; } |  |
+| [Contributions](../../aspose.finance.ofx.investment/periodtodate/contributions) { get; set; } | लेता है या सेट करता है [`Contributions`](./contributions) को। |
+| [Earnings](../../aspose.finance.ofx.investment/periodtodate/earnings) { get; set; } | लेता है या सेट करता है [`Earnings`](./earnings) को। |
+| [EndDate](../../aspose.finance.ofx.investment/periodtodate/enddate) { get; set; } | अवधि-से-आज की जानकारी के लिए समाप्ति तिथि प्राप्त करता है या सेट करता है। |
+| [StartDate](../../aspose.finance.ofx.investment/periodtodate/startdate) { get; set; } | वर्तमान अवधि के लिए प्रारंभ तिथि प्राप्त करता है या सेट करता है |
+| [Withdrawals](../../aspose.finance.ofx.investment/periodtodate/withdrawals) { get; set; } |  |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

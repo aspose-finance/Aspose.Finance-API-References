@@ -1,23 +1,23 @@
 ---
-title: Balance.Value
-second_title: Aspose.Finance for .NET API Reference
-description: Balance संपत्त. बैलेंस वैल्यू प्रप्त य सेट करत है
+title: "Value"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बैलेंस मान को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx/balance/value/
 ---
 ## Balance.Value property
 
-बैलेंस वैल्यू प्राप्त या सेट करता है।
+बैलेंस मान को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Balance](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../balance/)
-* सभा [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

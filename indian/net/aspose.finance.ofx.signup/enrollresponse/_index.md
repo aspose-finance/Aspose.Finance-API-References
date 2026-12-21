@@ -1,36 +1,36 @@
 ---
-title: Class EnrollResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.EnrollResponse कक्ष. नमंकन प्रतक्रय वर्ग.
+title: "EnrollResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नामांकन प्रतिक्रिया क्लास।"
 type: docs
 weight: 5640
 url: /hi/net/aspose.finance.ofx.signup/enrollresponse/
 ---
 ## EnrollResponse class
 
-नामांकन प्रतिक्रिया वर्ग.
+नामांकन प्रतिक्रिया क्लास।
 
 ```csharp
 public class EnrollResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [EnrollResponse](enrollresponse/)() | का एक नया उदाहरण शुरू करता है`EnrollResponse` वर्ग. |
+| [EnrollResponse](enrollresponse)() | एक नया उदाहरण प्रारंभ करता है [`EnrollResponse`](../enrollresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ExpireDate](../../aspose.finance.ofx.signup/enrollresponse/expiredate/) { get; set; } | अस्थायी पासवर्ड समाप्त होने का समय प्राप्त या सेट करता है |
-| [TemporaryPassword](../../aspose.finance.ofx.signup/enrollresponse/temporarypassword/) { get; set; } | अस्थायी पासवर्ड प्राप्त या सेट करता है। |
-| [UserId](../../aspose.finance.ofx.signup/enrollresponse/userid/) { get; set; } | उपयोगकर्ता आईडी प्राप्त या सेट करता है। |
+| [ExpireDate](../../aspose.finance.ofx.signup/enrollresponse/expiredate) { get; set; } | अस्थायी पासवर्ड की समाप्ति समय को सेट करता है या प्राप्त करता है। |
+| [TemporaryPassword](../../aspose.finance.ofx.signup/enrollresponse/temporarypassword) { get; set; } | अस्थायी पासवर्ड को सेट करता है या प्राप्त करता है। |
+| [UserId](../../aspose.finance.ofx.signup/enrollresponse/userid) { get; set; } | उपयोगकर्ता आईडी को सेट करता है या प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,38 +1,38 @@
 ---
-title: Class JournalFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.JournalFund कक्ष. एक ह नवेश खते के भतर उपखतं के बच नकद हल्डंग जर्नलंग
+title: "JournalFund"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक ही निवेश खाते के भीतर उप-खातों के बीच नकद होल्डिंग्स का जर्नलिंग।"
 type: docs
 weight: 3180
 url: /hi/net/aspose.finance.ofx.investment/journalfund/
 ---
 ## JournalFund class
 
-एक ही निवेश खाते के भीतर उप-खातों के बीच नकद होल्डिंग जर्नलिंग।
+एक ही निवेश खाते के भीतर उप-खातों के बीच नकद होल्डिंग्स का जर्नलिंग।
 
 ```csharp
 public class JournalFund : AbstractInvestmentTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [JournalFund](journalfund/)() | का एक नया उदाहरण शुरू करता है`JournalFund` वर्ग. |
+| [JournalFund](journalfund)() | [`JournalFund`](../journalfund) क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | हो जाता है या सेट करता है[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [SubAccountFrom](../../aspose.finance.ofx.investment/journalfund/subaccountfrom/) { get; set; } | उस उप-खाते को प्राप्त या सेट करता है जिससे सुरक्षा या नकदी स्थानांतरित की जा रही है। |
-| [SubAccountTo](../../aspose.finance.ofx.investment/journalfund/subaccountto/) { get; set; } | उस उप-खाते को प्राप्त या सेट करता है जिसमें सुरक्षा या नकदी स्थानांतरित की जा रही है। |
-| [Total](../../aspose.finance.ofx.investment/journalfund/total/) { get; set; } | कुल लेन-देन प्राप्त या सेट करता है। |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | प्राप्त करता है या सेट करता है [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)। |
+| [SubAccountFrom](../../aspose.finance.ofx.investment/journalfund/subaccountfrom) { get; set; } | सुरक्षा या नकद को स्थानांतरित किए जाने वाले उप-खाते से प्राप्त करता है या सेट करता है। |
+| [SubAccountTo](../../aspose.finance.ofx.investment/journalfund/subaccountto) { get; set; } | सुरक्षा या नकद को स्थानांतरित किए जाने वाले उप-खाते को प्राप्त करता है या सेट करता है। |
+| [Total](../../aspose.finance.ofx.investment/journalfund/total) { get; set; } | लेनदेन कुल प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

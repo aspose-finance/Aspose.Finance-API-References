@@ -1,23 +1,23 @@
 ---
-title: Employee.Employee
-second_title: Aspose.Finance for .NET API Reference
-description: Employee नर्मत. क एक नय उदहरण शुरू करत हैEmployee वर्ग.
+title: "Employee"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Employeeaspose.finance.ofx.taxw2/employee वर्ग का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.taxw2/employee/employee/
 ---
 ## Employee constructor
 
-का एक नया उदाहरण शुरू करता है[`Employee`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Employee`](../../employee) क्लास।
 
 ```csharp
 public Employee()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Employee](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* सभा [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

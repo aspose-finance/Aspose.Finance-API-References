@@ -1,29 +1,29 @@
 ---
-title: Enum UnitType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.UnitType एनुम. इकई प्रकर एनम.
+title: "UnitType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यूनिट टाइप एन्नुम।"
 type: docs
 weight: 8120
 url: /hi/net/aspose.finance.xbrl/unittype/
 ---
 ## UnitType enumeration
 
-इकाई प्रकार एनम.
+यूनिट टाइप एन्नुम।
 
 ```csharp
 public enum UnitType
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| Measure | `0` | उपाय प्रकार। |
-| Divide | `1` | विभाजित प्रकार। |
+| Measure | `0` | माप प्रकार। |
+| Divide | `1` | विभाजन प्रकार। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

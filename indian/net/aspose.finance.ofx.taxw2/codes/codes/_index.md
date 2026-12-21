@@ -1,23 +1,23 @@
 ---
-title: Codes.Codes
-second_title: Aspose.Finance for .NET API Reference
-description: Codes नर्मत. क एक नय उदहरण शुरू करत हैCodes वर्ग.
+title: "कोड्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Codesaspose.finance.ofx.taxw2/codes का एक नया उदाहरण आरंभ करता है क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.taxw2/codes/codes/
 ---
 ## Codes constructor
 
-का एक नया उदाहरण शुरू करता है[`Codes`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Codes`](../../codes) क्लास।
 
 ```csharp
 public Codes()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Codes](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* सभा [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

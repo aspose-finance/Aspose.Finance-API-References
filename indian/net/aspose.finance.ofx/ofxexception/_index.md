@@ -1,28 +1,28 @@
 ---
-title: Class OfxException
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxException कक्ष. ओएफएक्स अपवद वर्ग
+title: "OfxException"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Ofx अपवाद क्लास।"
 type: docs
 weight: 4200
 url: /hi/net/aspose.finance.ofx/ofxexception/
 ---
 ## OfxException class
 
-ओएफएक्स अपवाद वर्ग।
+Ofx अपवाद क्लास।
 
 ```csharp
 public class OfxException : ApplicationException
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/ofxexception/code/) { get; } | कस्टम अपवाद कोड को फिर से सेट करता है. |
+| [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | कस्टम अपवाद कोड का प्रतिनिधित्व करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

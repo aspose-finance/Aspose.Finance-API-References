@@ -1,39 +1,39 @@
 ---
-title: Class BankMailTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.BankMailTransactionResponse कक्ष. बैंक मेल लेनदेन प्रतक्रय वर्ग.
+title: "BankMailTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बैंक मेल लेनदेन प्रतिक्रिया वर्ग।"
 type: docs
 weight: 360
 url: /hi/net/aspose.finance.ofx.bank/bankmailtransactionresponse/
 ---
 ## BankMailTransactionResponse class
 
-बैंक मेल लेनदेन प्रतिक्रिया वर्ग.
+बैंक मेल लेनदेन प्रतिक्रिया वर्ग।
 
 ```csharp
 public class BankMailTransactionResponse : AbstractTransactionResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BankMailTransactionResponse](bankmailtransactionresponse/)() | का एक नया उदाहरण शुरू करता है`BankMailTransactionResponse` वर्ग. |
+| [BankMailTransactionResponse](bankmailtransactionresponse)() | एक नया उदाहरण इनिशियलाइज़ करता है [`BankMailTransactionResponse`](../bankmailtransactionresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | लेन-देन प्रतिक्रिया में प्रतिध्वनित होने के लिए डेटा प्राप्त या सेट करता है |
-| [MailResponse](../../aspose.finance.ofx.bank/bankmailtransactionresponse/mailresponse/) { get; set; } | हो जाता है या सेट करता है[`BankMailResponse`](../bankmailresponse/) या[`CheckMailResponse`](../checkmailresponse/) या[`DepositMailResponse`](../depositmailresponse/) . |
-| [OfxExtension](../../aspose.finance.ofx.bank/bankmailtransactionresponse/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | हो जाता है या सेट करता है[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | इस लेन-देन के लिए वैश्विक रूप से विशिष्ट आईडी क्लाइंट द्वारा निर्दिष्ट या सेट करता है। |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है |
+| [MailResponse](../../aspose.finance.ofx.bank/bankmailtransactionresponse/mailresponse) { get; set; } | प्राप्त करता है या सेट करता है [`BankMailResponse`](../bankmailresponse) या [`CheckMailResponse`](../checkmailresponse) या [`DepositMailResponse`](../depositmailresponse) को। |
+| [OfxExtension](../../aspose.finance.ofx.bank/bankmailtransactionresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status) प्राप्त करता है या सेट करता है। |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

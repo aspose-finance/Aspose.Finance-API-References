@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayee.Name
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayee संपत्त. मनक प्रप्तकर्त नम प्रप्त य सेट करत है.
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "मानक पेयी नाम प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/extendedpayee/name/
 ---
 ## ExtendedPayee.Name property
 
-मानक प्राप्तकर्ता नाम प्राप्त या सेट करता है.
+मानक पेयी नाम प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtendedPayee](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

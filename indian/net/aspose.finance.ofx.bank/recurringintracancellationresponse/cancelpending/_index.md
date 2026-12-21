@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraCancellationResponse.CancelPending
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraCancellationResponse संपत्त. कैंसल पेंडंग फ्लैग प्रप्त य सेट करत है हँ यद क्लइंट अनुरध करत है क सर्वर सभ लंबत और अप्रकशत स्थनंतरण रद्द कर दे नहं यद क्लइंट ने अनुरध कय है क सर्वर केवल अप्रकशत स्थनन्तरण क रद्द करत है
+title: "CancelPending"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रद्द करने के लिए लंबित फ़्लैग को प्राप्त करता है या सेट करता है। हाँ यदि क्लाइंट ने अनुरोध किया कि सर्वर सभी लंबित और अनस्पॉन ट्रांसफ़र को रद्द करे। नहीं यदि क्लाइंट ने अनुरोध किया कि सर्वर केवल अनस्पॉन ट्रांसफ़र को रद्द करे।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending/
 ---
 ## RecurringIntraCancellationResponse.CancelPending property
 
-कैंसल पेंडिंग फ्लैग प्राप्त या सेट करता है। हाँ, यदि क्लाइंट अनुरोध करता है कि सर्वर सभी लंबित और अप्रकाशित स्थानांतरण रद्द कर दे। नहीं, यदि क्लाइंट ने अनुरोध किया है कि सर्वर केवल अप्रकाशित स्थानान्तरण को रद्द करता है।
+रद्द करने के लिए लंबित फ़्लैग को प्राप्त करता है या सेट करता है। हाँ यदि क्लाइंट ने अनुरोध किया कि सर्वर सभी लंबित और अनस्पॉन ट्रांसफ़र को रद्द करे। नहीं यदि क्लाइंट ने अनुरोध किया कि सर्वर केवल अनस्पॉन ट्रांसफ़र को रद्द करे।
 
 ```csharp
 public bool CancelPending { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringIntraCancellationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

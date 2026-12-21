@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.GetConceptById
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef तरक. उस अवधरण क प्रप्त करत है जसमें नर्दष्ट आईड है
+title: "GetConceptById"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट आईडी वाला अवधारणा प्राप्त करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.xbrl/schemaref/getconceptbyid/
 ---
 ## SchemaRef.GetConceptById method
 
-उस अवधारणा को प्राप्त करता है जिसमें निर्दिष्ट आईडी है।
+निर्दिष्ट आईडी वाला अवधारणा प्राप्त करता है।
 
 ```csharp
 public Concept GetConceptById(string conceptId)
@@ -16,17 +16,17 @@ public Concept GetConceptById(string conceptId)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| conceptId | String | अवधारणा आईडी। |
+| conceptId | String | कॉन्सेप्ट आईडी। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 संकल्पना।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../schemaref/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

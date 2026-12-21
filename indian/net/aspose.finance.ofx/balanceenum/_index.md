@@ -1,30 +1,30 @@
 ---
-title: Enum BalanceEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BalanceEnum एनुम. बैलेंस प्रकर एनम
+title: "BalanceEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Balance type एनम"
 type: docs
 weight: 240
 url: /hi/net/aspose.finance.ofx/balanceenum/
 ---
 ## BalanceEnum enumeration
 
-बैलेंस प्रकार एनम
+Balance type एनम
 
 ```csharp
 public enum BalanceEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| DOLLAR | `0` | डॉलर (मान स्वरूपित DDDD.cc) |
+| DOLLAR | `0` | डॉलर (मूल्य स्वरूपित DDDD.cc) |
 | PERCENT | `1` | प्रतिशत (मूल्य स्वरूपित XXXX.YYYY) |
-| NUMBER | `2` | संख्या (मान स्वरूपित है) |
+| NUMBER | `2` | संख्या (मूल्य जैसा है वैसा स्वरूपित) |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

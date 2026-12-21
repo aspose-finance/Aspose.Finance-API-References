@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureTransactionRequest.BillTableStructureTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: BillTableStructureTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैBillTableStructureTransactionRequest वर्ग.
+title: "BillTableStructureTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructuretransactionrequest/
 ---
 ## BillTableStructureTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`BillTableStructureTransactionRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`BillTableStructureTransactionRequest`](../../billtablestructuretransactionrequest) class.
 
 ```csharp
 public BillTableStructureTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillTableStructureTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionRequest](../../billtablestructuretransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransaction संपत्त. सर्वर द्वर नर्दष्ट लेनदेन आईड प्रप्त य सेट करत है
+title: "ServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर द्वारा निर्धारित लेन‑देन आईडी को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/investmenttransaction/serverid/
 ---
 ## InvestmentTransaction.ServerId property
 
-सर्वर द्वारा निर्दिष्ट लेन-देन आईडी प्राप्त या सेट करता है।
+सर्वर द्वारा निर्धारित लेन‑देन आईडी को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

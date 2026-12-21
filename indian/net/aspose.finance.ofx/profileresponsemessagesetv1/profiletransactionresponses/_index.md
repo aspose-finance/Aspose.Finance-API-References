@@ -1,24 +1,24 @@
 ---
-title: ProfileResponseMessageSetV1.ProfileTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैProfileTransactionResponse .
+title: "ProfileTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ProfileTransactionResponseaspose.finance.ofx.profile/profiletransactionresponse का संग्रह।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/profileresponsemessagesetv1/profiletransactionresponses/
 ---
 ## ProfileResponseMessageSetV1.ProfileTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`ProfileTransactionResponse`](../../../aspose.finance.ofx.profile/profiletransactionresponse/) .
+प्राप्त करता है या सेट करता है [`ProfileTransactionResponse`](../../../aspose.finance.ofx.profile/profiletransactionresponse) का संग्रह।
 
 ```csharp
 public List<ProfileTransactionResponse> ProfileTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileTransactionResponse](../../../aspose.finance.ofx.profile/profiletransactionresponse/)
-* class [ProfileResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../profileresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileTransactionResponse](../../../aspose.finance.ofx.profile/profiletransactionresponse)
+* class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../profileresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: EmailResponseMessageSetV1.EmailResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: EmailResponseMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैEmailResponseMessageSetV1 वर्ग.
+title: "EmailResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EmailResponseMessageSetV1aspose.finance.ofx/emailresponsemessagesetv1 क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/emailresponsemessagesetv1/emailresponsemessagesetv1/
 ---
 ## EmailResponseMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`EmailResponseMessageSetV1`](../) वर्ग.
+[`EmailResponseMessageSetV1`](../../emailresponsemessagesetv1) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public EmailResponseMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EmailResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../emailresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [EmailResponseMessageSetV1](../../emailresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

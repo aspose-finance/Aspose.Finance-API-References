@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.ModelWindow
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSetV1 संपत्त. मडल वंड प्रप्त य सेट करत है आवर्त लेनदेन क संसधत करने के लए नर्धरत दनं क संख्य से पहले इसे सस्टम पर तत्कल कय जत है
+title: "ModelWindow"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "मॉडल विंडो को प्राप्त करता है या सेट करता है, अर्थात् वह दिन संख्या जिसके पहले एक आवर्ती लेनदेन को प्रोसेस करने के लिए निर्धारित किया जाता है, जब इसे सिस्टम पर इंस्टैंशिएट किया जाता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.profile/billpaymessagesetv1/modelwindow/
 ---
 ## BillPayMessageSetV1.ModelWindow property
 
-मॉडल विंडो प्राप्त या सेट करता है; आवर्ती लेनदेन को संसाधित करने के लिए निर्धारित दिनों की संख्या से पहले इसे सिस्टम पर तत्काल किया जाता है।
+मॉडल विंडो को प्राप्त करता है या सेट करता है; वह दिनों की संख्या जिसके पहले आवर्ती लेनदेन को प्रोसेस करने के लिए शेड्यूल किया जाता है और सिस्टम पर इंस्टैंसिएट किया जाता है।
 
 ```csharp
 public string ModelWindow { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillPayMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

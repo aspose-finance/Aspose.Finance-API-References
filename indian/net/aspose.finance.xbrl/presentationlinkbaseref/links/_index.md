@@ -1,24 +1,24 @@
 ---
-title: PresentationLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationLinkbaseRef संपत्त. क संग्रह प्रप्त करत हैPresentationLink .
+title: "लिंक्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है PresentationLinkaspose.finance.xbrl/presentationlink का संग्रह।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 ---
 ## PresentationLinkbaseRef.Links property
 
-का संग्रह प्राप्त करता है[`PresentationLink`](../../presentationlink/) .
+प्राप्त करता है [`PresentationLink`](../../presentationlink) का संग्रह।
 
 ```csharp
 public List<PresentationLink> Links { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentationLink](../../presentationlink/)
-* class [PresentationLinkbaseRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../presentationlinkbaseref/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [PresentationLinkbaseRef](../../presentationlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../presentationlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

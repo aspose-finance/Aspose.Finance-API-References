@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.LateFeeAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanPaymentAmount संपत्त. लेट फस लेत य सेट करत है
+title: "LateFeeAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "देर से जुर्माना प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 ---
 ## LoanPaymentAmount.LateFeeAmount property
 
-लेट फीस लेता या सेट करता है।
+देर से जुर्माना प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LateFeeAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanPaymentAmount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

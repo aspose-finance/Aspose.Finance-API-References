@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransactionList.StartDate
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransactionList संपत्त. लेनदेन डेट के लए आरंभ तथ प्रप्त य सेट करत है
+title: "StartDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है लेनदेन डेटा की प्रारंभ तिथि।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/investmenttransactionlist/startdate/
 ---
 ## InvestmentTransactionList.StartDate property
 
-लेन-देन डेटा के लिए आरंभ तिथि प्राप्त या सेट करता है।
+लेता है या सेट करता है लेनदेन डेटा की प्रारंभ तिथि।
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

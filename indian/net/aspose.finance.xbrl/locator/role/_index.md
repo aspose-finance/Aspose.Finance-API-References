@@ -1,23 +1,23 @@
 ---
-title: Locator.Role
-second_title: Aspose.Finance for .NET API Reference
-description: Locator संपत्त. लकेटर क भूमक प्रप्त य सेट करत है
+title: "भूमिका"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Locator की भूमिका प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/locator/role/
 ---
 ## Locator.Role property
 
-लोकेटर की भूमिका प्राप्त या सेट करता है।
+Locator की भूमिका प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Locator](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../locator/)
-* सभा [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

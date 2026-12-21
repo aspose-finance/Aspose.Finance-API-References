@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSetV1.TaxYearSupporteds
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2MessageSetV1 संपत्त. इस सर्वर के लए W2 डउनलड के लए समर्थत वर्ष प्रप्त य सेट करत है
+title: "TaxYearSupporteds"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है इस सर्वर के लिए W2 डाउनलोड के समर्थित वर्ष।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds/
 ---
 ## TaxW2MessageSetV1.TaxYearSupporteds property
 
-इस सर्वर के लिए W2 डाउनलोड के लिए समर्थित वर्ष प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है इस सर्वर के लिए W2 डाउनलोड के समर्थित वर्ष।
 
 ```csharp
 public List<string> TaxYearSupporteds { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TaxW2MessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [TaxW2MessageSetV1](../../taxw2messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

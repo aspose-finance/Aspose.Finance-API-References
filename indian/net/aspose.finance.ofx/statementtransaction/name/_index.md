@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.Name
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. प्रप्तकर्त क नम य लेनदेन क ववरण प्रप्त य सेट करत है
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या लेनदेन का विवरण।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx/statementtransaction/name/
 ---
 ## StatementTransaction.Name property
 
-प्राप्तकर्ता का नाम या लेन-देन का विवरण प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या लेनदेन का विवरण।
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

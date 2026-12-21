@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeAnswer.MFAPhraseAnswer
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeAnswer संपत्त. चुनत वले प्रश्न के लए उपयगकर्त के उत्तर क प्रप्त य सेट करत है
+title: "MFAPhraseAnswer"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता का उत्तर चैलेंज प्रश्न के लिए प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/
 ---
 ## MFAChallengeAnswer.MFAPhraseAnswer property
 
-चुनौती वाले प्रश्न के लिए उपयोगकर्ता के उत्तर को प्राप्त या सेट करता है।
+उपयोगकर्ता के चुनौती प्रश्न के उत्तर को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string MFAPhraseAnswer { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MFAChallengeAnswer](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* सभा [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

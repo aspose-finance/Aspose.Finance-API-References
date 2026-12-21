@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.City
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType संपत्त. शहर प्रप्त य सेट करत है
+title: "शहर"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "शहर को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/accountholdertype/city/
 ---
 ## AccountHolderType.City property
 
-शहर प्राप्त या सेट करता है।
+शहर को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string City { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountHolderType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../accountholdertype/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

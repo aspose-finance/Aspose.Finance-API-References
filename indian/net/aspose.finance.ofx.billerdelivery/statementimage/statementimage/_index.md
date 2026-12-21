@@ -1,23 +1,23 @@
 ---
-title: StatementImage.StatementImage
-second_title: Aspose.Finance for .NET API Reference
-description: StatementImage नर्मत. क एक नय उदहरण शुरू करत हैStatementImage वर्ग.
+title: "StatementImage"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StatementImageaspose.finance.ofx.billerdelivery/statementimage क्लास का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/statementimage/statementimage/
 ---
 ## StatementImage constructor
 
-का एक नया उदाहरण शुरू करता है[`StatementImage`](../) वर्ग.
+[`StatementImage`](../../statementimage) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public StatementImage()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementImage](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: PayeeTransactionResponse.Response
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeTransactionResponse संपत्त. ह जत है य सेट करत हैPayeeResponse यPayeeModResponse यPayeeDeleteResponse .
+title: "प्रतिक्रिया"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PayeeResponseaspose.finance.ofx.billpay/payeeresponse या PayeeModResponseaspose.finance.ofx.billpay/payeemodresponse या PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billpay/payeetransactionresponse/response/
 ---
 ## PayeeTransactionResponse.Response property
 
-हो जाता है या सेट करता है[`PayeeResponse`](../../payeeresponse/) या[`PayeeModResponse`](../../payeemodresponse/) या[`PayeeDeleteResponse`](../../payeedeleteresponse/) .
+[`PayeeResponse`](../../payeeresponse) या [`PayeeModResponse`](../../payeemodresponse) या [`PayeeDeleteResponse`](../../payeedeleteresponse) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractPayeeResponse Response { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractPayeeResponse](../../abstractpayeeresponse/)
-* class [PayeeTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeetransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractPayeeResponse](../../abstractpayeeresponse)
+* class [PayeeTransactionResponse](../../payeetransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

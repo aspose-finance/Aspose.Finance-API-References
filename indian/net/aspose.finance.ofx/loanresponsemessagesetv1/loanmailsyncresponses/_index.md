@@ -1,24 +1,24 @@
 ---
-title: LoanResponseMessageSetV1.LoanMailSyncResponses
-second_title: Aspose.Finance for .NET API Reference
-description: LoanResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैLoanMailSyncResponse .
+title: "LoanMailSyncResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanMailSyncResponseaspose.finance.ofx.loan/loanmailsyncresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses/
 ---
 ## LoanResponseMessageSetV1.LoanMailSyncResponses property
 
-का संग्रह प्राप्त या सेट करता है[`LoanMailSyncResponse`](../../../aspose.finance.ofx.loan/loanmailsyncresponse/) .
+[`LoanMailSyncResponse`](../../../aspose.finance.ofx.loan/loanmailsyncresponse) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<LoanMailSyncResponse> LoanMailSyncResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanMailSyncResponse](../../../aspose.finance.ofx.loan/loanmailsyncresponse/)
-* class [LoanResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanMailSyncResponse](../../../aspose.finance.ofx.loan/loanmailsyncresponse)
+* class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

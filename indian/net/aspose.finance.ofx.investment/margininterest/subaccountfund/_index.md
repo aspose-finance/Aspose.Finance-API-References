@@ -1,24 +1,24 @@
 ---
-title: MarginInterest.SubAccountFund
-second_title: Aspose.Finance for .NET API Reference
-description: MarginInterest संपत्त. ह जत है य सेट करत है क लेनदेन के लए पैस कहं से आय य कहं गय
+title: "उपखाता निधि."
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है कि लेन‑देन के लिए पैसा कहाँ से आया या कहाँ गया।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/margininterest/subaccountfund/
 ---
 ## MarginInterest.SubAccountFund property
 
-हो जाता है या सेट करता है कि लेन-देन के लिए पैसा कहां से आया या कहां गया।
+लेता है या सेट करता है कि लेन‑देन के लिए पैसा कहाँ से आया या कहाँ गया।
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [MarginInterest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../margininterest/)
-* सभा [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [MarginInterest](../../margininterest)
+* namespace [Aspose.Finance.Ofx.Investment](../../margininterest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

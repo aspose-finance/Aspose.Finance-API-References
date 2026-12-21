@@ -1,35 +1,35 @@
 ---
-title: Class AccountRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.AccountRequest कक्ष. खत सेव अनुरध वर्ग.
+title: "AccountRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अकाउंट सेवा अनुरोध क्लास।"
 type: docs
 weight: 5510
 url: /hi/net/aspose.finance.ofx.signup/accountrequest/
 ---
 ## AccountRequest class
 
-खाता सेवा अनुरोध वर्ग.
+अकाउंट सेवा अनुरोध क्लास।
 
 ```csharp
 public class AccountRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountRequest](accountrequest/)() | का एक नया उदाहरण शुरू करता है`AccountRequest` वर्ग. |
+| [AccountRequest](accountrequest)() | एक नया उदाहरण प्रारंभ करता है [`AccountRequest`](../accountrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Service](../../aspose.finance.ofx.signup/accountrequest/service/) { get; set; } | सेवा को जोड़ा/बदला/हटाया जाता है या सेट करता है। |
-| [ServiceAction](../../aspose.finance.ofx.signup/accountrequest/serviceaction/) { get; set; } | हो जाता है या सेट करता है[`ServiceAdd`](../serviceadd/) या[`ServiceChange`](../servicechange/) या[`ServiceDelete`](../servicedelete/) . |
+| [Service](../../aspose.finance.ofx.signup/accountrequest/service) { get; set; } | जोड़ने/बदलने/हटाने के लिए सेवा को प्राप्त करता है या सेट करता है। |
+| [ServiceAction](../../aspose.finance.ofx.signup/accountrequest/serviceaction) { get; set; } | प्राप्त करता है या सेट करता है [`ServiceAdd`](../serviceadd) या [`ServiceChange`](../servicechange) या [`ServiceDelete`](../servicedelete)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

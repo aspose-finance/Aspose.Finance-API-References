@@ -1,24 +1,24 @@
 ---
-title: LoanClosing.ImageData
-second_title: Aspose.Finance for .NET API Reference
-description: LoanClosing संपत्त. ह जत है य सेट करत हैImageData .
+title: "ImageData"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ImageDataaspose.finance.ofx.loan/loanclosing/imagedata."
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.loan/loanclosing/imagedata/
 ---
 ## LoanClosing.ImageData property
 
-हो जाता है या सेट करता है`ImageData` .
+प्राप्त करता है या सेट करता है `ImageData`.
 
 ```csharp
 public ImageData ImageData { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [LoanClosing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

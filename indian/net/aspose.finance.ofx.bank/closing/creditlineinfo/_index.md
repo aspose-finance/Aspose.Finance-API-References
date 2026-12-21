@@ -1,24 +1,24 @@
 ---
-title: Closing.CreditLineInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Closing संपत्त. ह जत है य सेट करत हैCreditLineInfoType .
+title: "CreditLineInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है CreditLineInfoTypeaspose.finance.ofx/creditlineinfotype."
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.bank/closing/creditlineinfo/
 ---
 ## Closing.CreditLineInfo property
 
-हो जाता है या सेट करता है[`CreditLineInfoType`](../../../aspose.finance.ofx/creditlineinfotype/) .
+प्राप्त करता है या सेट करता है [`CreditLineInfoType`](../../../aspose.finance.ofx/creditlineinfotype).
 
 ```csharp
 public CreditLineInfoType CreditLineInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditLineInfoType](../../../aspose.finance.ofx/creditlineinfotype/)
-* class [Closing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../closing/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../../aspose.finance.ofx/creditlineinfotype)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

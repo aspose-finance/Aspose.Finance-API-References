@@ -1,23 +1,23 @@
 ---
-title: ColumnDefinition.ColumnDefinition
-second_title: Aspose.Finance for .NET API Reference
-description: ColumnDefinition नर्मत. क एक नय उदहरण शुरू करत हैColumnDefinition वर्ग.
+title: "ColumnDefinition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/columndefinition/columndefinition/
 ---
 ## ColumnDefinition constructor
 
-का एक नया उदाहरण शुरू करता है[`ColumnDefinition`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ColumnDefinition`](../../columndefinition) क्लास।
 
 ```csharp
 public ColumnDefinition()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ColumnDefinition](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* सभा [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

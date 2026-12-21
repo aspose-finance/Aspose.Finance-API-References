@@ -1,24 +1,24 @@
 ---
-title: Invoice.Adjustment
-second_title: Aspose.Finance for .NET API Reference
-description: Invoice संपत्त. ह जत है य सेट करत हैAdjustment .
+title: "समायोजन"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है Adjustmentaspose.finance.ofx/invoice/adjustment।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/invoice/adjustment/
 ---
 ## Invoice.Adjustment property
 
-हो जाता है या सेट करता है`Adjustment` .
+प्राप्त करता है या सेट करता है `Adjustment`।
 
 ```csharp
 public Adjustment Adjustment { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Adjustment](../../adjustment/)
-* class [Invoice](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../invoice/)
-* सभा [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

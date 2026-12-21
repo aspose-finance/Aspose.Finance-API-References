@@ -1,24 +1,24 @@
 ---
-title: ProfileTransactionRequest.ProfileRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileTransactionRequest संपत्त. ह जत है य सेट करत हैProfileRequest .
+title: "ProfileRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ProfileRequestaspose.finance.ofx.profile/profiletransactionrequest/profilerequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/profiletransactionrequest/profilerequest/
 ---
 ## ProfileTransactionRequest.ProfileRequest property
 
-हो जाता है या सेट करता है`ProfileRequest` .
+`ProfileRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ProfileRequest ProfileRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileRequest](../../profilerequest/)
-* class [ProfileTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileRequest](../../profilerequest)
+* class [ProfileTransactionRequest](../../profiletransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

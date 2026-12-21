@@ -1,23 +1,23 @@
 ---
-title: InlineFact.Id
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFact संपत्त. इनलइन तथ्य क आईड प्रप्त य सेट करत है
+title: "Id"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "inline तथ्य का ID प्राप्त करता या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl.inline/inlinefact/id/
 ---
 ## InlineFact.Id property
 
-इनलाइन तथ्य की आईडी प्राप्त या सेट करता है।
+inline तथ्य का ID प्राप्त करता या सेट करता है।
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineFact](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinefact/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

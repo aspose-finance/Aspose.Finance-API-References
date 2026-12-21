@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Load
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentSell संपत्त. लेनदेन पर लड प्रप्त य सेट करत है
+title: "लोड"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन पर लोड प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.investment/investmentsell/load/
 ---
 ## InvestmentSell.Load property
 
-लेनदेन पर लोड प्राप्त या सेट करता है।
+लेनदेन पर लोड प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Load { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentSell](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

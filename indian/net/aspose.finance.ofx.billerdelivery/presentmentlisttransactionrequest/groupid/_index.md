@@ -1,23 +1,23 @@
 ---
-title: PresentmentListTransactionRequest.GroupId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListTransactionRequest संपत्त. समूह आईड प्रप्त य सेट करत है
+title: "GroupId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समूह आईडी प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/groupid/
 ---
 ## PresentmentListTransactionRequest.GroupId property
 
-समूह आईडी प्राप्त या सेट करता है।
+समूह आईडी प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string GroupId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

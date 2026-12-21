@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementRequest.IncludePending
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementRequest संपत्त. ह जत है य सेट करत है क लंबत लेनदेन ध्वज शमल है य नहं
+title: "IncludePending"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पेंडिंग लेनदेन फ़्लैग को शामिल करने के बारे में प्राप्त या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending/
 ---
 ## CreditCardStatementRequest.IncludePending property
 
-हो जाता है या सेट करता है कि लंबित लेन-देन ध्वज शामिल है या नहीं;
+पेंडिंग लेनदेन फ़्लैग को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है;
 
 ```csharp
 public bool IncludePending { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

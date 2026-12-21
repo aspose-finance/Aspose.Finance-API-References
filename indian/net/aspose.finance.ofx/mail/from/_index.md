@@ -1,23 +1,23 @@
 ---
-title: Mail.From
-second_title: Aspose.Finance for .NET API Reference
-description: Mail संपत्त. प्रप्त करत है य सेट करत है क संदेश कसक है
+title: "From"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदेश किससे आया है, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/mail/from/
 ---
 ## Mail.From property
 
-प्राप्त करता है या सेट करता है कि संदेश किसका है।
+संदेश किससे आया है, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string From { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Mail](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../mail/)
-* सभा [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

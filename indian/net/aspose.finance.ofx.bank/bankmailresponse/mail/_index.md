@@ -1,24 +1,24 @@
 ---
-title: BankMailResponse.Mail
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailResponse संपत्त. ह जत है य सेट करत हैMail .
+title: "मेल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Mailaspose.finance.ofx.bank/bankmailresponse/mail को सेट या प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/bankmailresponse/mail/
 ---
 ## BankMailResponse.Mail property
 
-हो जाता है या सेट करता है`Mail` .
+`Mail` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Mail Mail { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Mail](../../../aspose.finance.ofx/mail/)
-* class [BankMailResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../bankmailresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [Mail](../../../aspose.finance.ofx/mail)
+* class [BankMailResponse](../../bankmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

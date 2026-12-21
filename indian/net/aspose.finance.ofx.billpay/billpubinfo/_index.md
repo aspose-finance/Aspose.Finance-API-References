@@ -1,35 +1,35 @@
 ---
-title: Class BillPubInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.BillPubInfo कक्ष. भुगतन के लए बल प्रकशक क जनकर.
+title: "BillPubInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान के लिए बिल प्रकाशक जानकारी।"
 type: docs
 weight: 890
 url: /hi/net/aspose.finance.ofx.billpay/billpubinfo/
 ---
 ## BillPubInfo class
 
-भुगतान के लिए बिल प्रकाशक की जानकारी.
+भुगतान के लिए बिल प्रकाशक जानकारी।
 
 ```csharp
 public class BillPubInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BillPubInfo](billpubinfo/)() | का एक नया उदाहरण शुरू करता है`BillPubInfo` वर्ग. |
+| [BillPubInfo](billpubinfo)() | [`BillPubInfo`](../billpubinfo) क्लास का नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid/) { get; set; } | बिल प्रस्तुति सेवा प्रदाता द्वारा निर्दिष्ट बिल की आईडी प्राप्त या सेट करता है जिस पर यह भुगतान लागू किया जा रहा है। |
-| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher/) { get; set; } | सेवा प्रदाता पर इस भुगतान के लिए इस प्राप्तकर्ता से संबद्ध बिल प्रकाशक का नाम प्राप्त या सेट करता है। |
+| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | प्राप्त करता है या सेट करता है बिल प्रस्तुत करने वाली सेवा प्रदाता द्वारा बिल को दिया गया आईडी, जिस पर यह भुगतान लागू किया जा रहा है। |
+| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | प्राप्त करता है या सेट करता है इस पेयी से जुड़े बिल प्रकाशक का नाम, इस भुगतान के लिए सेवा प्रदाता पर। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

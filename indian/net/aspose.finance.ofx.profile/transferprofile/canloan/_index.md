@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanLoan
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile संपत्त. ह जत है य सेट करत है क ऋण हस्तंतरण क समर्थन करत है य नहं
+title: "CanLoan"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि क्या ऋण ट्रांसफ़र का समर्थन करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/transferprofile/canloan/
 ---
 ## TransferProfile.CanLoan property
 
-हो जाता है या सेट करता है कि ऋण हस्तांतरण का समर्थन करता है या नहीं।
+प्राप्त करता है या सेट करता है कि क्या ऋण ट्रांसफ़र का समर्थन करता है।
 
 ```csharp
 public bool CanLoan { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

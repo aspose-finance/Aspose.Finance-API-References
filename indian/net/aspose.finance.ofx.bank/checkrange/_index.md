@@ -1,36 +1,36 @@
 ---
-title: Class CheckRange
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.CheckRange कक्ष. श्रेण वर्ग क जँच करें
+title: "CheckRange"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "चेक रेंज वर्ग।"
 type: docs
 weight: 390
 url: /hi/net/aspose.finance.ofx.bank/checkrange/
 ---
 ## CheckRange class
 
-श्रेणी वर्ग की जाँच करें।
+चेक रेंज वर्ग।
 
 ```csharp
 public class CheckRange : AbstractCheckInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [CheckRange](checkrange/)() | का एक नया उदाहरण शुरू करता है`CheckRange` वर्ग. |
+| [CheckRange](checkrange)() | एक नया उदाहरण प्रारंभ करता है [`CheckRange`](../checkrange) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber/) { get; set; } | रद्द करने के लिए अंतिम चेक संख्या प्राप्त करता है या सेट करता है; छोड़ दें यदि केवल एक चेक को रोकना है, |
-| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber/) { get; set; } | रद्द करने के लिए स्टार्ट चेक नंबर प्राप्त करता है या सेट करता है। |
+| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | रद्द करने के लिए समाप्ति चेक नंबर प्राप्त करता है या सेट करता है; यदि केवल एक चेक को रोकना है तो छोड़ दें, |
+| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | रद्द करने के लिए प्रारंभिक चेक नंबर प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractCheckInfo](../abstractcheckinfo/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractCheckInfo](../abstractcheckinfo)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

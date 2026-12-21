@@ -1,23 +1,23 @@
 ---
-title: PresentationLink.Role
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationLink संपत्त. भूमक प्रप्त करत है य सेट करत है
+title: "भूमिका"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रोल को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/presentationlink/role/
 ---
 ## PresentationLink.Role property
 
-भूमिका प्राप्त करता है या सेट करता है।
+रोल को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentationLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../presentationlink/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* namespace [Aspose.Finance.Xbrl](../../presentationlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

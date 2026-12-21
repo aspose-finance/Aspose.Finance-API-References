@@ -1,23 +1,23 @@
 ---
-title: InvestmentMailSyncRequest.UseHtml
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncRequest संपत्त. सह है अगर ग्रहक एक HTML प्रतक्रय चहत है झूठ अगर ग्रहक सद पठ चहत है
+title: "UseHtml"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि क्लाइंट HTML प्रतिक्रिया चाहता है तो true, यदि क्लाइंट साधारण टेक्स्ट चाहता है तो false।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/investmentmailsyncrequest/usehtml/
 ---
 ## InvestmentMailSyncRequest.UseHtml property
 
-सही है अगर ग्राहक एक HTML प्रतिक्रिया चाहता है, झूठा अगर ग्राहक सादा पाठ चाहता है।
+सही यदि क्लाइंट HTML प्रतिक्रिया चाहता है, गलत यदि क्लाइंट साधारण टेक्स्ट चाहता है।
 
 ```csharp
 public bool UseHtml { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

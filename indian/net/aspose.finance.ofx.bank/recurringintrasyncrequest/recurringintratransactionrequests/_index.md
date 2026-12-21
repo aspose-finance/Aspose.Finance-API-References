@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraSyncRequest.RecurringIntraTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैRecurringIntraTransactionRequest .
+title: "RecurringIntraTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/
 ---
 ## RecurringIntraSyncRequest.RecurringIntraTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest/) .
+[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest/)
-* class [RecurringIntraSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

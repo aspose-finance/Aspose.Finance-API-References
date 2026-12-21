@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraRequest.IntraRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraRequest संपत्त. ह जत है य सेट करत हैIntraRequest .
+title: "IntraRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "IntraRequestaspose.finance.ofx.bank/recurringintrarequest/intrarequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/recurringintrarequest/intrarequest/
 ---
 ## RecurringIntraRequest.IntraRequest property
 
-हो जाता है या सेट करता है`IntraRequest` .
+प्राप्त करता है या सेट करता है `IntraRequest`.
 
 ```csharp
 public IntraRequest IntraRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraRequest](../../intrarequest/)
-* class [RecurringIntraRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../recurringintrarequest/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraRequest](../../intrarequest)
+* class [RecurringIntraRequest](../../recurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrarequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Mail.Mail
-second_title: Aspose.Finance for .NET API Reference
-description: Mail नर्मत. क एक नय उदहरण शुरू करत हैMail वर्ग.
+title: "मेल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Mailaspose.finance.ofx/mail वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/mail/mail/
 ---
 ## Mail constructor
 
-का एक नया उदाहरण शुरू करता है[`Mail`](../) वर्ग.
+[`Mail`](../../mail) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public Mail()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Mail](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../mail/)
-* सभा [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

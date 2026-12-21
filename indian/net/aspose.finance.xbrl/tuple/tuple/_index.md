@@ -1,14 +1,14 @@
 ---
-title: Tuple.Tuple
-second_title: Aspose.Finance for .NET API Reference
-description: Tuple नर्मत. क एक नय उदहरण शुरू करत हैTuple वर्ग.
+title: "Tuple"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Tupleaspose.finance.xbrl/tuple क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/tuple/tuple/
 ---
 ## Tuple constructor
 
-का एक नया उदाहरण शुरू करता है[`Tuple`](../) वर्ग.
+[`Tuple`](../../tuple) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public Tuple(Concept concept)
@@ -16,13 +16,13 @@ public Tuple(Concept concept)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| concept | Concept | अवधारणा में परिभाषित किया गया है[`SchemaRef`](../../schemaref/) |
+| concept | Concept | [`SchemaRef`](../../schemaref) में परिभाषित अवधारणा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [Tuple](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../tuple/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Tuple](../../tuple)
+* namespace [Aspose.Finance.Xbrl](../../tuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

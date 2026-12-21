@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.IncludeDetail
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest संपत्त. फ़्लैग करत है य सेट करत है यह दर्शत है क बल ववरण भ शमल हन चहए
+title: "IncludeDetail"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बिल विवरण को भी शामिल करने का संकेत देने वाला फ़्लैग प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includedetail/
 ---
 ## PresentmentListRequest.IncludeDetail property
 
-फ़्लैग करता है या सेट करता है, यह दर्शाता है कि बिल विवरण भी शामिल होना चाहिए।
+बिल विवरण को भी शामिल करने का संकेत देने वाला फ़्लैग प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool IncludeDetail { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

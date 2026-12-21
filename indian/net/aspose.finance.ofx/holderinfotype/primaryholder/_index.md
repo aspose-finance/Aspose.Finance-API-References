@@ -1,24 +1,24 @@
 ---
-title: HolderInfoType.PrimaryHolder
-second_title: Aspose.Finance for .NET API Reference
-description: HolderInfoType संपत्त. क प्रथमक ह जत है य सेट करत हैAccountHolderType .
+title: "प्राथमिकधारक"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AccountHolderTypeaspose.finance.ofx/accountholdertype का प्राथमिक प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/holderinfotype/primaryholder/
 ---
 ## HolderInfoType.PrimaryHolder property
 
-का प्राथमिक हो जाता है या सेट करता है[`AccountHolderType`](../../accountholdertype/) .
+[`AccountHolderType`](../../accountholdertype) का प्राथमिक प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AccountHolderType PrimaryHolder { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountHolderType](../../accountholdertype/)
-* class [HolderInfoType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../holderinfotype/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

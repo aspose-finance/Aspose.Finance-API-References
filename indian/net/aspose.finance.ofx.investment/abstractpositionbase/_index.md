@@ -1,28 +1,28 @@
 ---
-title: Class AbstractPositionBase
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.AbstractPositionBase कक्ष. नवेश क स्थत से संबंधत वर्गं क सर आधर वर्ग
+title: "AbstractPositionBase"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश स्थिति से संबंधित वर्गों की सारभूत आधार वर्ग।"
 type: docs
 weight: 2670
 url: /hi/net/aspose.finance.ofx.investment/abstractpositionbase/
 ---
 ## AbstractPositionBase class
 
-निवेश की स्थिति से संबंधित वर्गों का सार आधार वर्ग।
+निवेश स्थिति से संबंधित वर्गों की सारभूत आधार वर्ग।
 
 ```csharp
 public abstract class AbstractPositionBase
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | हो जाता है या सेट करता है[`InvestmentPosition`](./investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](./investmentposition) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

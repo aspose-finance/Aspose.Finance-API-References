@@ -1,23 +1,23 @@
 ---
-title: InterTransferMessageSet.InterTransferMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransferMessageSet नर्मत. क एक नय उदहरण शुरू करत हैInterTransferMessageSet वर्ग.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessageset/
 ---
 ## InterTransferMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`InterTransferMessageSet`](../) वर्ग.
+[`InterTransferMessageSet`](../../intertransfermessageset) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public InterTransferMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterTransferMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../intertransfermessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [InterTransferMessageSet](../../intertransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

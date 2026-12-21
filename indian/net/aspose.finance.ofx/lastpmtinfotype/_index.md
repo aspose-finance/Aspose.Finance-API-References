@@ -1,35 +1,35 @@
 ---
-title: Class LastPmtInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LastPmtInfoType कक्ष. अंतम भुगतन जनकर प्रकर वर्ग.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अंतिम भुगतान जानकारी प्रकार क्लास।"
 type: docs
 weight: 3720
 url: /hi/net/aspose.finance.ofx/lastpmtinfotype/
 ---
 ## LastPmtInfoType class
 
-अंतिम भुगतान जानकारी प्रकार वर्ग.
+अंतिम भुगतान जानकारी प्रकार क्लास।
 
 ```csharp
 public class LastPmtInfoType
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LastPmtInfoType](lastpmtinfotype/)() | का एक नया उदाहरण शुरू करता है`LastPmtInfoType` वर्ग. |
+| [LastPmtInfoType](lastpmtinfotype)() | नया उदाहरण प्रारंभ करता है [`LastPmtInfoType`](../lastpmtinfotype) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/) { get; set; } | खाते के लिए प्राप्त भुगतान की राशि प्राप्त या सेट करता है। |
-| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/) { get; set; } | खाते के लिए प्राप्त अंतिम भुगतान की तिथि प्राप्त या सेट करता है। |
+| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount) { get; set; } | प्राप्त करता है या सेट करता है खाते के लिए प्राप्त भुगतान की राशि। |
+| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate) { get; set; } | प्राप्त करता है या सेट करता है खाते के लिए प्राप्त अंतिम भुगतान की तिथि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

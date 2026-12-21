@@ -1,23 +1,23 @@
 ---
-title: InvestmentBalance.AvailableCash
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance संपत्त. सभ उपखतं में नकद शेष रश प्रप्त य सेट करत है स्वप फंड शमल हन चहए
+title: "AvailableCash"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी सब-एकाउंट्स में नकद शेष को प्राप्त करता है या सेट करता है। इसमें स्वीप फंड्स शामिल होने चाहिए।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investmentbalance/availablecash/
 ---
 ## InvestmentBalance.AvailableCash property
 
-सभी उप-खातों में नकद शेष राशि प्राप्त या सेट करता है। स्वीप फंड शामिल होना चाहिए।
+सभी सब-एकाउंट्स में नकद शेष को प्राप्त करता है या सेट करता है। इसमें स्वीप फंड्स शामिल होने चाहिए।
 
 ```csharp
 public string AvailableCash { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBalance](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

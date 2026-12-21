@@ -1,24 +1,24 @@
 ---
-title: CreditcardMessageSet.CreditcardMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSet संपत्त. ह जत है य सेट करत हैCreditcardMessageSetV1 .
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1 को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSet.CreditcardMessageSetV1 property
 
-हो जाता है या सेट करता है`CreditcardMessageSetV1` .
+`CreditcardMessageSetV1` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public CreditcardMessageSetV1 CreditcardMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditcardMessageSetV1](../../creditcardmessagesetv1/)
-* class [CreditcardMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../creditcardmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* class [CreditcardMessageSet](../../creditcardmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InterResponse.ReferenceServerId
-second_title: Aspose.Finance for .NET API Reference
-description: InterResponse संपत्त. संदर्भ सर्वर आईड प्रप्त य सेट करत है यद सर्वर आवर्त स्थनंतरण मडल द्वर प्रतक्रय उत्पन्न करत है त यह आईड इसक संदर्भ देत है
+title: "ReferenceServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदर्भ सर्वर ID प्राप्त करता है या सेट करता है। यदि सर्वर आवर्ती ट्रांसफर मॉडल द्वारा प्रतिक्रिया उत्पन्न करता है तो यह ID उसका संदर्भ देती है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.intertransfer/interresponse/referenceserverid/
 ---
 ## InterResponse.ReferenceServerId property
 
-संदर्भ सर्वर आईडी प्राप्त या सेट करता है। यदि सर्वर आवर्ती स्थानांतरण मॉडल द्वारा प्रतिक्रिया उत्पन्न करता है, तो यह आईडी इसका संदर्भ देती है।
+संदर्भ सर्वर आईडी प्राप्त करता है या सेट करता है। यदि सर्वर आवर्ती ट्रांसफ़र मॉडल द्वारा प्रतिक्रिया उत्पन्न करता है, तो यह आईडी उसे संदर्भित करती है।
 
 ```csharp
 public string ReferenceServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

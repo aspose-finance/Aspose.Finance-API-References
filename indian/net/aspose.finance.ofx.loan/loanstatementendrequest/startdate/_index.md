@@ -1,23 +1,23 @@
 ---
-title: LoanStatementEndRequest.StartDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndRequest संपत्त. स्टेटमेंट क्लजंग जनकर के लए आरंभ तथ प्रप्त य सेट करत है
+title: "StartDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टेटमेंट बंद करने की जानकारी की प्रारंभ तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.loan/loanstatementendrequest/startdate/
 ---
 ## LoanStatementEndRequest.StartDate property
 
-स्टेटमेंट क्लोजिंग जानकारी के लिए आरंभ तिथि प्राप्त या सेट करता है।
+स्टेटमेंट बंद करने की जानकारी की प्रारंभ तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementEndRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementEndRequest](../../loanstatementendrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

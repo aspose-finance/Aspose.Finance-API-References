@@ -1,23 +1,23 @@
 ---
-title: AccountInfo.Name
-second_title: Aspose.Finance for .NET API Reference
-description: AccountInfo संपत्त. खते के लए नम/उपयगकर्त परभषत उपनम प्रप्त य सेट करत है
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है खाते के लिए नाम/उपयोगकर्ता परिभाषित उपनाम।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/accountinfo/name/
 ---
 ## AccountInfo.Name property
 
-खाते के लिए नाम/उपयोगकर्ता परिभाषित उपनाम प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है खाते के लिए नाम/उपयोगकर्ता परिभाषित उपनाम।
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../accountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountInfo](../../accountinfo)
+* namespace [Aspose.Finance.Ofx](../../accountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

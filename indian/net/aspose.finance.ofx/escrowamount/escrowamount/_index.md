@@ -1,23 +1,23 @@
 ---
-title: EscrowAmount.EscrowAmount
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowAmount नर्मत. क एक नय उदहरण शुरू करत हैEscrowAmount वर्ग.
+title: "EscrowAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "EscrowAmountaspose.finance.ofx/escrowamount वर्ग का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/escrowamount/escrowamount/
 ---
 ## EscrowAmount constructor
 
-का एक नया उदाहरण शुरू करता है[`EscrowAmount`](../) वर्ग.
+[`EscrowAmount`](../../escrowamount) वर्ग का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public EscrowAmount()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EscrowAmount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../escrowamount/)
-* सभा [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

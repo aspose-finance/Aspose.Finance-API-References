@@ -1,38 +1,38 @@
 ---
-title: Class InterTransferRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransferRequestMessageSetV1 कक्ष. इंटरबैंक ट्रंसफर अनुरध संदेश सेट संस्करण 1 वर्ग.
+title: "InterTransferRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Interbank Transfer request messages सेट संस्करण 1 क्लास।"
 type: docs
 weight: 2600
 url: /hi/net/aspose.finance.ofx/intertransferrequestmessagesetv1/
 ---
 ## InterTransferRequestMessageSetV1 class
 
-इंटरबैंक ट्रांसफर अनुरोध संदेश सेट संस्करण 1 वर्ग.
+Interbank Transfer request messages सेट संस्करण 1 क्लास।
 
 ```csharp
 public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1/)() | का एक नया उदाहरण शुरू करता है`InterTransferRequestMessageSetV1` वर्ग. |
+| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1)() | एक नया उदाहरण इनिशियलाइज़ करता है [`InterTransferRequestMessageSetV1`](../intertransferrequestmessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`InterSyncRequest`](../../aspose.finance.ofx.intertransfer/intersyncrequest/) . |
-| [InterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intertransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`InterTransactionRequest`](../../aspose.finance.ofx.intertransfer/intertransactionrequest/) . |
-| [RecurringInterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringInterSyncRequest`](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/) . |
-| [RecurringInterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringInterTransactionRequest`](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/) . |
+| [InterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests) { get; set; } | प्राप्त करता है या सेट करता है संग्रह [`InterSyncRequest`](../../aspose.finance.ofx.intertransfer/intersyncrequest) का। |
+| [InterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intertransactionrequests) { get; set; } | प्राप्त करता है या सेट करता है संग्रह [`InterTransactionRequest`](../../aspose.finance.ofx.intertransfer/intertransactionrequest) का। |
+| [RecurringInterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests) { get; set; } | प्राप्त करता है या सेट करता है संग्रह [`RecurringInterSyncRequest`](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest) का। |
+| [RecurringInterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests) { get; set; } | प्राप्त करता है या सेट करता है संग्रह [`RecurringInterTransactionRequest`](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest) का। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

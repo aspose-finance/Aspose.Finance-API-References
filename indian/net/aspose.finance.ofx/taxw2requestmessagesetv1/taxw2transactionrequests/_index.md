@@ -1,24 +1,24 @@
 ---
-title: TaxW2RequestMessageSetV1.TaxW2TransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2RequestMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैTaxW2TransactionRequest .
+title: "TaxW2TransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TaxW2TransactionRequestaspose.finance.ofx.taxw2/taxw2transactionrequest का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/taxw2requestmessagesetv1/taxw2transactionrequests/
 ---
 ## TaxW2RequestMessageSetV1.TaxW2TransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`TaxW2TransactionRequest`](../../../aspose.finance.ofx.taxw2/taxw2transactionrequest/) .
+[`TaxW2TransactionRequest`](../../../aspose.finance.ofx.taxw2/taxw2transactionrequest) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<TaxW2TransactionRequest> TaxW2TransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TaxW2TransactionRequest](../../../aspose.finance.ofx.taxw2/taxw2transactionrequest/)
-* class [TaxW2RequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../taxw2requestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [TaxW2TransactionRequest](../../../aspose.finance.ofx.taxw2/taxw2transactionrequest)
+* class [TaxW2RequestMessageSetV1](../../taxw2requestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../taxw2requestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

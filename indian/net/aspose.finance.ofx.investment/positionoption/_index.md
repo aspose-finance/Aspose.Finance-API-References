@@ -1,36 +1,36 @@
 ---
-title: Class PositionOption
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionOption कक्ष. नवेश स्थत वकल्प वर्ग.
+title: "PositionOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश स्थिति विकल्प वर्ग।"
 type: docs
 weight: 3400
 url: /hi/net/aspose.finance.ofx.investment/positionoption/
 ---
 ## PositionOption class
 
-निवेश स्थिति विकल्प वर्ग.
+निवेश स्थिति विकल्प वर्ग।
 
 ```csharp
 public class PositionOption : AbstractPositionBase
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PositionOption](positionoption/)() | का एक नया उदाहरण शुरू करता है`PositionOption` वर्ग. |
+| [PositionOption](positionoption)() | [`PositionOption`](../positionoption) वर्ग का एक नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | हो जाता है या सेट करता है[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [Secured](../../aspose.finance.ofx.investment/positionoption/secured/) { get; set; } | हो जाता है या सेट करता है कि विकल्प कैसे सुरक्षित है। |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](../abstractpositionbase/investmentposition) प्राप्त करता है या सेट करता है। |
+| [Secured](../../aspose.finance.ofx.investment/positionoption/secured) { get; set; } | विकल्प कैसे सुरक्षित है, इसे प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

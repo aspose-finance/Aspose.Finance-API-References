@@ -1,24 +1,24 @@
 ---
-title: JournalSecurity.SecurityId
-second_title: Aspose.Finance for .NET API Reference
-description: JournalSecurity संपत्त. ह जत है य सेट करत हैSecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है SecurityIdaspose.finance.ofx.investment/journalsecurity/securityid."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/journalsecurity/securityid/
 ---
 ## JournalSecurity.SecurityId property
 
-हो जाता है या सेट करता है`SecurityId` .
+`SecurityId` प्राप्त करता है या सेट करता है।
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [JournalSecurity](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

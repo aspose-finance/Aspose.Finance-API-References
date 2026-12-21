@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.OptionLevel
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccountInfo संपत्त. ऑप्शन ट्रेडंग वशेषधकरं क टेक्स्ट ववरण प्रप्त य सेट करत है
+title: "OptionLevel"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "विकल्प ट्रेडिंग विशेषाधिकारों का पाठ विवरण प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/investmentaccountinfo/optionlevel/
 ---
 ## InvestmentAccountInfo.OptionLevel property
 
-ऑप्शन ट्रेडिंग विशेषाधिकारों का टेक्स्ट विवरण प्राप्त या सेट करता है।
+विकल्प ट्रेडिंग विशेषाधिकारों का पाठ विवरण प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string OptionLevel { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: CheckDescription.Name
-second_title: Aspose.Finance for .NET API Reference
-description: CheckDescription संपत्त. प्रप्तकर्त क नम य ववरण प्रप्त य सेट करत है.
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या विवरण।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/checkdescription/name/
 ---
 ## CheckDescription.Name property
 
-प्राप्तकर्ता का नाम या विवरण प्राप्त या सेट करता है.
+प्राप्त करता है या सेट करता है प्राप्तकर्ता का नाम या विवरण।
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CheckDescription](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* सभा [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

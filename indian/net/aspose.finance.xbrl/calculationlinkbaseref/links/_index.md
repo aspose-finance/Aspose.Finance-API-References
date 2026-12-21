@@ -1,24 +1,24 @@
 ---
-title: CalculationLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API Reference
-description: CalculationLinkbaseRef संपत्त. क संग्रह प्रप्त करत हैCalculationLink .
+title: "लिंक्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है CalculationLinkaspose.finance.xbrl/calculationlink का संग्रह।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/calculationlinkbaseref/links/
 ---
 ## CalculationLinkbaseRef.Links property
 
-का संग्रह प्राप्त करता है[`CalculationLink`](../../calculationlink/) .
+प्राप्त करता है [`CalculationLink`](../../calculationlink) का संग्रह।
 
 ```csharp
 public List<CalculationLink> Links { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CalculationLink](../../calculationlink/)
-* class [CalculationLinkbaseRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../calculationlinkbaseref/)
-* सभा [Aspose.Finance](../../../)
+* class [CalculationLink](../../calculationlink)
+* class [CalculationLinkbaseRef](../../calculationlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../calculationlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

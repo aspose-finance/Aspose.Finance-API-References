@@ -1,23 +1,23 @@
 ---
-title: ProfileMessageSet.ProfileMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileMessageSet नर्मत. क एक नय उदहरण शुरू करत हैProfileMessageSet वर्ग.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ProfileMessageSetaspose.finance.ofx.profile/profilemessageset क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/profilemessageset/profilemessageset/
 ---
 ## ProfileMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`ProfileMessageSet`](../) वर्ग.
+[`ProfileMessageSet`](../../profilemessageset) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public ProfileMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profilemessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileMessageSet](../../profilemessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

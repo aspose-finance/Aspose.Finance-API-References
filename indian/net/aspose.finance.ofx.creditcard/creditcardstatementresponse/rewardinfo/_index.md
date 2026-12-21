@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.RewardInfo
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementResponse संपत्त. ह जत है य सेट करत हैRewardInfoType .
+title: "RewardInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है RewardInfoTypeaspose.finance.ofx/rewardinfotype."
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo/
 ---
 ## CreditCardStatementResponse.RewardInfo property
 
-हो जाता है या सेट करता है[`RewardInfoType`](../../../aspose.finance.ofx/rewardinfotype/) .
+प्राप्त करता है या सेट करता है [`RewardInfoType`](../../../aspose.finance.ofx/rewardinfotype).
 
 ```csharp
 public RewardInfoType RewardInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RewardInfoType](../../../aspose.finance.ofx/rewardinfotype/)
-* class [CreditCardStatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RewardInfoType](../../../aspose.finance.ofx/rewardinfotype)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

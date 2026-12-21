@@ -1,23 +1,23 @@
 ---
-title: AccountTransactionRequest.AccountTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैAccountTransactionRequest वर्ग.
+title: "AccountTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signup/accounttransactionrequest/accounttransactionrequest/
 ---
 ## AccountTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`AccountTransactionRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`AccountTransactionRequest`](../../accounttransactionrequest) क्लास।
 
 ```csharp
 public AccountTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountTransactionRequest](../../accounttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

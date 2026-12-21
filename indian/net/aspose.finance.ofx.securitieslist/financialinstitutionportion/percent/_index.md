@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitutionPortion.Percent
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitutionPortion संपत्त. इस संपत्त वर्ग के अंतर्गत आने वले फंड क प्रतशत प्रप्त य सेट करत है
+title: "प्रतिशत"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "फ़ंड का वह प्रतिशत प्राप्त करता है या सेट करता है जो इस एसेट क्लास के अंतर्गत आता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/percent/
 ---
 ## FinancialInstitutionPortion.Percent property
 
-इस संपत्ति वर्ग के अंतर्गत आने वाले फंड का प्रतिशत प्राप्त या सेट करता है।
+फ़ंड का वह प्रतिशत प्राप्त करता है या सेट करता है जो इस एसेट क्लास के अंतर्गत आता है।
 
 ```csharp
 public string Percent { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FinancialInstitutionPortion](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* सभा [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

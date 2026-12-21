@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.ExtBankDescription
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription नर्मत. क एक नय उदहरण शुरू करत हैExtBankDescription वर्ग.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-का एक नया उदाहरण शुरू करता है[`ExtBankDescription`](../) वर्ग.
+[`ExtBankDescription`](../../extbankdescription) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public ExtBankDescription()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtBankDescription](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

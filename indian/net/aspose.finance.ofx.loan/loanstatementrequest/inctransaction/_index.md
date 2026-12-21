@@ -1,24 +1,24 @@
 ---
-title: LoanStatementRequest.IncTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementRequest संपत्त. ह जत है य सेट करत हैIncTransaction .
+title: "IncTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.loan/loanstatementrequest/inctransaction/
 ---
 ## LoanStatementRequest.IncTransaction property
 
-हो जाता है या सेट करता है`IncTransaction` .
+`IncTransaction` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IncTransaction](../../../aspose.finance.ofx/inctransaction/)
-* class [LoanStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

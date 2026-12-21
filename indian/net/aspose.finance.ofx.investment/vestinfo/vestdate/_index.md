@@ -1,23 +1,23 @@
 ---
-title: VestInfo.VestDate
-second_title: Aspose.Finance for .NET API Reference
-description: VestInfo संपत्त. उस तथ क प्रप्त य सेट करत है जस पर नहत प्रतशत में परवर्तन हत है डफ़ल्ट यह है क नहत प्रतशत वर्तमन तथ पर लगू हत है
+title: "VestDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वेस्टिंग प्रतिशत बदलने की तिथि प्राप्त करता है या सेट करता है। डिफ़ॉल्ट रूप में वेस्टेड प्रतिशत वर्तमान तिथि पर लागू होता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/vestinfo/vestdate/
 ---
 ## VestInfo.VestDate property
 
-उस तिथि को प्राप्त या सेट करता है जिस पर निहित प्रतिशत में परिवर्तन होता है। डिफ़ॉल्ट यह है कि निहित प्रतिशत वर्तमान तिथि पर लागू होता है।
+वेस्टिंग प्रतिशत बदलने की तिथि प्राप्त करता है या सेट करता है। डिफ़ॉल्ट रूप में वेस्टेड प्रतिशत वर्तमान तिथि पर लागू होता है।
 
 ```csharp
 public string VestDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [VestInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

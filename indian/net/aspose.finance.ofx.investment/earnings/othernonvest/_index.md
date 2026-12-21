@@ -1,23 +1,23 @@
 ---
-title: Earnings.OtherNonvest
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings संपत्त. अन्य गैरनहत आय प्रप्त य सेट करत है
+title: "OtherNonvest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है अन्य गैर-वेस्टिंग कमाई को।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/earnings/othernonvest/
 ---
 ## Earnings.OtherNonvest property
 
-अन्य गैर-निहित आय प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है अन्य गैर-वेस्टिंग कमाई को।
 
 ```csharp
 public string OtherNonvest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Earnings](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../earnings/)
-* सभा [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

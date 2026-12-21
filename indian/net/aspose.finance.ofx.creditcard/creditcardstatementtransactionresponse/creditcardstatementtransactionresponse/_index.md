@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementTransactionResponse.CreditCardStatementTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैCreditCardStatementTransactionResponse वर्ग.
+title: "CreditCardStatementTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CreditCardStatementTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementtransactionresponse क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/creditcardstatementtransactionresponse/
 ---
 ## CreditCardStatementTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`CreditCardStatementTransactionResponse`](../) वर्ग.
+नया उदाहरण आरंभ करता है [`CreditCardStatementTransactionResponse`](../../creditcardstatementtransactionresponse) क्लास का।
 
 ```csharp
 public CreditCardStatementTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardStatementTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardStatementTransactionResponse](../../creditcardstatementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

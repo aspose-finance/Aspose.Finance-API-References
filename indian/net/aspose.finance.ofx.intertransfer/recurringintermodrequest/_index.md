@@ -1,38 +1,38 @@
 ---
-title: Class RecurringInterModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterModRequest कक्ष. आवर्त इंटरबैंक संशधन अनुरध वर्ग
+title: "RecurringInterModRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती इंटरबैंक संशोधन अनुरोध क्लास."
 type: docs
 weight: 2520
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/
 ---
 ## RecurringInterModRequest class
 
-आवर्ती इंटरबैंक संशोधन अनुरोध वर्ग।
+आवर्ती इंटरबैंक संशोधन अनुरोध क्लास.
 
 ```csharp
 public class RecurringInterModRequest : AbstractRecurringInterRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringInterModRequest](recurringintermodrequest/)() | का एक नया उदाहरण शुरू करता है`RecurringInterModRequest` वर्ग. |
+| [RecurringInterModRequest](recurringintermodrequest)() | एक नया उदाहरण आरंभ करता है [`RecurringInterModRequest`](../recurringintermodrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest/) { get; set; } | हो जाता है या सेट करता है[`InterRequest`](./interrequest/) . |
-| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending/) { get; set; } | संशोधित लंबित फ़्लैग प्राप्त या सेट करता है। यदि क्लाइंट इस ध्वज को सेट करता है, तो सर्वर को लंबित और भविष्य के स्थानांतरण को संशोधित करना होगा। |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions/) { get; set; } | हो जाता है या सेट करता है[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid/) { get; set; } | संशोधित किए जा रहे मॉडल को सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है। |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest) { get; set; } | प्राप्त करता है या सेट करता है [`InterRequest`](./interrequest)। |
+| [ModifyPending](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending) { get; set; } | परिवर्तन लंबित फ़्लैग को प्राप्त करता है या सेट करता है। यदि क्लाइंट इस फ़्लैग को सेट करता है, तो सर्वर को लंबित और भविष्य के ट्रांसफ़र को संशोधित करना चाहिए। |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) को प्राप्त करता है या सेट करता है। |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid) { get; set; } | सर्वर द्वारा संशोधित मॉडल को सौंपा गया ID प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

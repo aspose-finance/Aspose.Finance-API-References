@@ -1,23 +1,23 @@
 ---
-title: ImageTransactionRequest.ImageTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ImageTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैImageTransactionRequest वर्ग.
+title: "ImageTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.image/imagetransactionrequest/imagetransactionrequest/
 ---
 ## ImageTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`ImageTransactionRequest`](../) वर्ग.
+[`ImageTransactionRequest`](../../imagetransactionrequest) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public ImageTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Image](../../imagetransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageTransactionRequest](../../imagetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetContextById
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. उस संदर्भ क प्रप्त करत है जसमें नर्दष्ट आईड है
+title: "GetContextById"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट id वाला संदर्भ (context) प्राप्त करता है।"
 type: docs
 weight: 200
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/getcontextbyid/
 ---
 ## XbrlInstance.GetContextById method
 
-उस संदर्भ को प्राप्त करता है जिसमें निर्दिष्ट आईडी है।
+निर्दिष्ट id वाला संदर्भ (context) प्राप्त करता है।
 
 ```csharp
 public Context GetContextById(string id)
@@ -16,17 +16,17 @@ public Context GetContextById(string id)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| id | String | प्रसंग आईडी |
+| id | String | Context id |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रसंग।
+संदर्भ।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Context](../../context/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Context](../../context)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

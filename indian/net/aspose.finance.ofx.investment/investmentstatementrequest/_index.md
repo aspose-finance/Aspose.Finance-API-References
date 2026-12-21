@@ -1,41 +1,41 @@
 ---
-title: Class InvestmentStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementRequest कक्ष. नवेश ववरण अनुरध वर्ग.
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश विवरण अनुरोध क्लास।"
 type: docs
 weight: 3120
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementrequest/
 ---
 ## InvestmentStatementRequest class
 
-निवेश विवरण अनुरोध वर्ग.
+निवेश विवरण अनुरोध क्लास।
 
 ```csharp
 public class InvestmentStatementRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentStatementRequest](investmentstatementrequest/)() | का एक नया उदाहरण शुरू करता है`InvestmentStatementRequest` वर्ग. |
+| [InvestmentStatementRequest](investmentstatementrequest)() | एक नया उदाहरण बनाता है [`InvestmentStatementRequest`](../investmentstatementrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Include401K](../../aspose.finance.ofx.investment/investmentstatementrequest/include401k/) { get; set; } | हो जाता है या सेट करता है कि प्रतिक्रिया में 401 (के) जानकारी शामिल है या नहीं। |
-| [Include401KBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/include401kbalance/) { get; set; } | प्राप्त करता है या सेट करता है कि प्रतिक्रिया में 401(के) शेष जानकारी शामिल है या नहीं। |
-| [IncludeBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/includebalance/) { get; set; } | प्राप्त करता है या सेट करता है कि प्रतिक्रिया में निवेश शेष शामिल है या नहीं। |
-| [IncludeOpenOrder](../../aspose.finance.ofx.investment/investmentstatementrequest/includeopenorder/) { get; set; } | प्राप्त करता है या सेट करता है कि प्रतिक्रिया में निवेश खुले आदेश शामिल हैं या नहीं। |
-| [IncludeTransactionImage](../../aspose.finance.ofx.investment/investmentstatementrequest/includetransactionimage/) { get; set; } | हो जाता है या सेट हो जाता है कि बैंकिंग लेनदेन के लिए छवि जानकारी शामिल है या नहीं। |
-| [IncPosition](../../aspose.finance.ofx.investment/investmentstatementrequest/incposition/) { get; set; } | हो जाता है या सेट करता है[`IncPosition`](./incposition/) . |
-| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction/) { get; set; } | हो जाता है या सेट करता है[`IncTransaction`](./inctransaction/) . |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementrequest/investmentaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
+| [Include401K](../../aspose.finance.ofx.investment/investmentstatementrequest/include401k) { get; set; } | प्रतिक्रिया में 401(k) जानकारी शामिल करने के लिए प्राप्त या सेट करता है। |
+| [Include401KBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/include401kbalance) { get; set; } | प्रतिक्रिया में 401(k) बैलेंस जानकारी शामिल करने के लिए प्राप्त या सेट करता है। |
+| [IncludeBalance](../../aspose.finance.ofx.investment/investmentstatementrequest/includebalance) { get; set; } | प्रतिक्रिया में निवेश बैलेंस शामिल करने के लिए प्राप्त या सेट करता है। |
+| [IncludeOpenOrder](../../aspose.finance.ofx.investment/investmentstatementrequest/includeopenorder) { get; set; } | प्रतिक्रिया में निवेश खुले आदेश शामिल करने के लिए प्राप्त या सेट करता है। |
+| [IncludeTransactionImage](../../aspose.finance.ofx.investment/investmentstatementrequest/includetransactionimage) { get; set; } | बैंकिंग लेनदेन के लिए छवि जानकारी शामिल करने के लिए प्राप्त या सेट करता है। |
+| [IncPosition](../../aspose.finance.ofx.investment/investmentstatementrequest/incposition) { get; set; } | `IncPosition` को प्राप्त या सेट करता है। |
+| [IncTransaction](../../aspose.finance.ofx.investment/investmentstatementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) को प्राप्त करता है या सेट करता है। |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementrequest/investmentaccountfrom) { get; set; } | [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) का 'from' प्राप्त या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

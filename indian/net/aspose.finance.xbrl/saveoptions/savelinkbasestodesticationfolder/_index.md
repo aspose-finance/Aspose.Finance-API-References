@@ -1,23 +1,23 @@
 ---
-title: SaveOptions.SaveLinkbasesToDesticationFolder
-second_title: Aspose.Finance for .NET API Reference
-description: SaveOptions संपत्त. फ़ल्डर क सहेजने के लए स्थनय लंकबेस फ़इलं क प्रतलप बनत है य सेट करत है
+title: "SaveLinkbasesToDesticationFolder"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीय लिंकबेस फ़ाइलों को सहेजने वाले फ़ोल्डर में कॉपी करना है या नहीं, प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/
 ---
 ## SaveOptions.SaveLinkbasesToDesticationFolder property
 
-फ़ोल्डर को सहेजने के लिए स्थानीय लिंकबेस फ़ाइलों की प्रतिलिपि बनाता है या सेट करता है।
+स्थानीय लिंकबेस फ़ाइलों को सहेजने वाले फ़ोल्डर में कॉपी करना है या नहीं, प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool SaveLinkbasesToDesticationFolder { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../saveoptions/)
-* सभा [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

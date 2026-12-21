@@ -1,24 +1,24 @@
 ---
-title: ChallengeTransactionRequest.ChallengeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeTransactionRequest संपत्त. ह जत है य सेट करत हैChallengeRequest .
+title: "ChallengeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/challengetransactionrequest/challengerequest/
 ---
 ## ChallengeTransactionRequest.ChallengeRequest property
 
-हो जाता है या सेट करता है`ChallengeRequest` .
+`ChallengeRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ChallengeRequest ChallengeRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChallengeRequest](../../challengerequest/)
-* class [ChallengeTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

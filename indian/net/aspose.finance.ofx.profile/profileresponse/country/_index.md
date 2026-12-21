@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.Country
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. FI पत देश प्रप्त य सेट करत है ISO/DIS3166. से 3अक्षर क देश कड
+title: "देश"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पाता है या सेट करता है FI पता देश। ISO/DIS-3166 से 3-अक्षर वाला देश कोड।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/country/
 ---
 ## ProfileResponse.Country property
 
-FI पता देश प्राप्त या सेट करता है। ISO/DIS-3166. से 3-अक्षर का देश कोड
+पाता है या सेट करता है FI पता देश। ISO/DIS-3166 से 3-अक्षर वाला देश कोड।
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

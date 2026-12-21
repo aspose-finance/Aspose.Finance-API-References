@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.CanSupportImages
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDlvProfile संपत्त. मल्टपर्ट MIME के रूप में छवयं के वतरण क समर्थन करत है य नहं इसे सेट करत है य सेट करत है
+title: "CanSupportImages"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बहु-भाग MIME के रूप में छवियों की डिलीवरी का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/
 ---
 ## PresentmentDlvProfile.CanSupportImages property
 
-मल्टीपार्ट MIME के रूप में छवियों के वितरण का समर्थन करता है या नहीं, इसे सेट करता है या सेट करता है।
+बहु-भाग MIME के रूप में छवियों की डिलीवरी का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool CanSupportImages { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDlvProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

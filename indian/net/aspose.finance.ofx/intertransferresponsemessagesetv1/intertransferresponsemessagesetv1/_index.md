@@ -1,23 +1,23 @@
 ---
-title: InterTransferResponseMessageSetV1.InterTransferResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransferResponseMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैInterTransferResponseMessageSetV1 वर्ग.
+title: "InterTransferResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterTransferResponseMessageSetV1aspose.finance.ofx/intertransferresponsemessagesetv1 वर्ग की नई इंस्टेंस को आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/intertransferresponsemessagesetv1/intertransferresponsemessagesetv1/
 ---
 ## InterTransferResponseMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`InterTransferResponseMessageSetV1`](../) वर्ग.
+[`InterTransferResponseMessageSetV1`](../../intertransferresponsemessagesetv1) वर्ग की नई इंस्टेंस को आरंभ करता है।
 
 ```csharp
 public InterTransferResponseMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterTransferResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

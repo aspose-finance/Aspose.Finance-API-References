@@ -1,37 +1,37 @@
 ---
-title: Class LoanInterestType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanInterestType कक्ष. ऋण ब्यज क भुगतन
+title: "LoanInterestType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान किया गया ऋण ब्याज।"
 type: docs
 weight: 4080
 url: /hi/net/aspose.finance.ofx/loaninteresttype/
 ---
 ## LoanInterestType class
 
-ऋण ब्याज का भुगतान।
+भुगतान किया गया ऋण ब्याज।
 
 ```csharp
 public class LoanInterestType
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LoanInterestType](loaninteresttype/)() | का एक नया उदाहरण शुरू करता है`LoanInterestType` वर्ग. |
+| [LoanInterestType](loaninteresttype)() | एक नया उदाहरण प्रारंभ करता है [`LoanInterestType`](../loaninteresttype) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof/) { get; set; } | रुचि जानकारी की तिथि और समय प्राप्त या सेट करता है। |
-| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate/) { get; set; } | भुगतान किए गए ऋण पर कुल ब्याज दिनांक प्राप्त करता है या सेट करता है |
-| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject/) { get; set; } | इस ऋण पर भुगतान किए जाने वाले कुल अनुमानित ब्याज को प्राप्त या सेट करता है |
-| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/) { get; set; } | वर्ष से अब तक भुगतान किए गए कुल ब्याज को प्राप्त या सेट करता है। |
+| [DateAsOf](../../aspose.finance.ofx/loaninteresttype/dateasof) { get; set; } | ब्याज जानकारी की तिथि और समय प्राप्त करता है या सेट करता है। |
+| [LoanInterestLoanToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestloantodate) { get; set; } | अब तक भुगतान किए गए कुल ब्याज ऋण प्राप्त करता है या सेट करता है। |
+| [LoanInterestProject](../../aspose.finance.ofx/loaninteresttype/loaninterestproject) { get; set; } | इस ऋण पर भुगतान किए जाने वाले कुल अनुमानित ब्याज को प्राप्त करता है या सेट करता है। |
+| [LoanInterestYearToDate](../../aspose.finance.ofx/loaninteresttype/loaninterestyeartodate) { get; set; } | वर्ष-टू-डेट भुगतान किए गए कुल ब्याज को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

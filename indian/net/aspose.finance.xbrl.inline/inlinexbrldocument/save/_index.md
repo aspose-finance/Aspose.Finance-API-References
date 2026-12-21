@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.Save
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. इनलइन xbrl फ़इल बनत है और डस्क में सहेजत है
+title: "सहेजें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "inline xbrl फ़ाइल को डिस्क में बनाता और सहेजता है।"
 type: docs
 weight: 270
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/save/
 ---
 ## Save(string) {#save_2}
 
-इनलाइन xbrl फ़ाइल बनाता है और डिस्क में सहेजता है।
+inline xbrl फ़ाइल को डिस्क में बनाता और सहेजता है।
 
 ```csharp
 public void Save(string fileName)
@@ -18,17 +18,17 @@ public void Save(string fileName)
 | --- | --- | --- |
 | fileName | String | बनाई गई फ़ाइल का नाम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Save(Stream) {#save}
 
-इनलाइन xbrl फ़ाइल बनाता है और स्ट्रीम में सहेजता है।
+inline xbrl फ़ाइल को स्ट्रीम में बनाता और सहेजता है।
 
 ```csharp
 public void Save(Stream stream)
@@ -36,19 +36,19 @@ public void Save(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | धारा। |
+| स्ट्रीम | स्ट्रीम | यह स्ट्रीम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Save(string, SaveOptions) {#save_3}
 
-इनलाइन xbrl फ़ाइल बनाता है और डिस्क में सहेजता है।
+inline xbrl फ़ाइल को डिस्क में बनाता और सहेजता है।
 
 ```csharp
 public void Save(string fileName, SaveOptions saveOptions)
@@ -57,20 +57,20 @@ public void Save(string fileName, SaveOptions saveOptions)
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
 | fileName | String | बनाई गई फ़ाइल का नाम। |
-| saveOptions | SaveOptions | सेव विकल्प। |
+| saveOptions | SaveOptions | सहेजने के विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../../../aspose.finance.xbrl/saveoptions/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [SaveOptions](../../../aspose.finance.xbrl/saveoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Save(Stream, SaveOptions) {#save_1}
 
-इनलाइन xbrl फ़ाइल बनाता है और स्ट्रीम में सहेजता है।
+inline xbrl फ़ाइल को स्ट्रीम में बनाता और सहेजता है।
 
 ```csharp
 public void Save(Stream stream, SaveOptions saveOptions)
@@ -78,14 +78,14 @@ public void Save(Stream stream, SaveOptions saveOptions)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | धारा। |
-| saveOptions | SaveOptions | सेव विकल्प। |
+| स्ट्रीम | स्ट्रीम | यह स्ट्रीम। |
+| saveOptions | SaveOptions | सहेजने के विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../../../aspose.finance.xbrl/saveoptions/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [SaveOptions](../../../aspose.finance.xbrl/saveoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

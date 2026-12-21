@@ -1,28 +1,28 @@
 ---
-title: Class AbstractPaymentResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.AbstractPaymentResponse कक्ष. सभ आदत प्रतक्रय संबंधत वर्गं के लए सर आधर वर्ग
+title: "AbstractPaymentResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी payee प्रतिक्रिया संबंधित क्लासों के लिए Abstract बेस क्लास।"
 type: docs
 weight: 860
 url: /hi/net/aspose.finance.ofx.billpay/abstractpaymentresponse/
 ---
 ## AbstractPaymentResponse class
 
-सभी आदाता प्रतिक्रिया संबंधित वर्गों के लिए सार आधार वर्ग।
+सभी payee प्रतिक्रिया संबंधित क्लासों के लिए Abstract बेस क्लास।
 
 ```csharp
 public abstract class AbstractPaymentResponse
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | सर्वर द्वारा भुगतान के लिए निर्दिष्ट आईडी प्राप्त या सेट करता है। |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | सर्वर द्वारा भुगतान को सौंपा गया आईडी को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

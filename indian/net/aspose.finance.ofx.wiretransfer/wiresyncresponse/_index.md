@@ -1,39 +1,39 @@
 ---
-title: Class WireSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.WireTransfer.WireSyncResponse कक्ष. वयर लेनदेन तुल्यकलन प्रतक्रय वर्ग.
+title: "WireSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वायर लेनदेन समक्रमण प्रतिक्रिया क्लास।"
 type: docs
 weight: 6440
 url: /hi/net/aspose.finance.ofx.wiretransfer/wiresyncresponse/
 ---
 ## WireSyncResponse class
 
-वायर लेनदेन तुल्यकालन प्रतिक्रिया वर्ग.
+वायर लेनदेन समक्रमण प्रतिक्रिया क्लास।
 
 ```csharp
 public class WireSyncResponse : AbstractSyncResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [WireSyncResponse](wiresyncresponse/)() | का एक नया उदाहरण शुरू करता है`WireSyncResponse` वर्ग. |
+| [WireSyncResponse](wiresyncresponse)() | एक नया उदाहरण प्रारंभ करता है [`WireSyncResponse`](../wiresyncresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/bankaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | हां, यदि तुल्यकालन अनुरोध में टोकन सर्वर की इतिहास तालिका में सबसे पुरानी प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएं खो गई हैं। नहीं यदि तुल्यकालन अनुरोध में टोकन सर्वर के टोकन से नया है या मेल खाता है इतिहास तालिका. |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | नया तुल्यकालन टोकन प्राप्त या सेट करता है। |
-| [WireTransactionResponses](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/wiretransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`WireTransactionResponse`](../wiretransactionresponse/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/bankaccountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का from प्राप्त करता है या सेट करता है। |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | हाँ यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में सबसे पहले प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएँ खो गई हैं। नहीं यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में टोकन से नया या मेल खाता है। |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | नया सिंक्रनाइज़ेशन टोकन प्राप्त करता है या सेट करता है। |
+| [WireTransactionResponses](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/wiretransactionresponses) { get; set; } | [`WireTransactionResponse`](../wiretransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

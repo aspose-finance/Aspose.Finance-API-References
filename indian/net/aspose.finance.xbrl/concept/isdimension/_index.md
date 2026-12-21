@@ -1,23 +1,23 @@
 ---
-title: Concept.IsDimension
-second_title: Aspose.Finance for .NET API Reference
-description: Concept संपत्त. प्रप्त करत है क यह आयम अवधरण है य नहं
+title: "IsDimension"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह dimension concept है या नहीं, प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/concept/isdimension/
 ---
 ## Concept.IsDimension property
 
-प्राप्त करता है कि यह आयाम अवधारणा है या नहीं।
+यह dimension concept है या नहीं, प्राप्त करता है।
 
 ```csharp
 public bool IsDimension { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,35 +1,35 @@
 ---
-title: Class InterRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.InterRequest कक्ष. इंटरबैंक ट्रंसफर अनुरध वर्ग
+title: "InterRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंटरबैंक ट्रांसफ़र अनुरोध क्लास."
 type: docs
 weight: 2440
 url: /hi/net/aspose.finance.ofx.intertransfer/interrequest/
 ---
 ## InterRequest class
 
-इंटरबैंक ट्रांसफर अनुरोध वर्ग।
+इंटरबैंक ट्रांसफ़र अनुरोध क्लास.
 
 ```csharp
 public class InterRequest : AbstractInterRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InterRequest](interrequest/)() | का एक नया उदाहरण शुरू करता है`InterRequest` वर्ग. |
+| [InterRequest](interrequest)() | एक नया उदाहरण प्रारंभ करता है [`InterRequest`](../interrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo/) { get; set; } | हो जाता है या सेट करता है[`TransferInfo`](./transferinfo/) . |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo) { get; set; } | प्राप्त करता है या सेट करता है [`TransferInfo`](./transferinfo)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest संपत्त. वस्तवक उपयगकर्त आईड प्रप्त य सेट करत है यद पहले से ज्ञत है य पसंदद उपयगकर्त आईड यद उपयगकर्त चुन सकत है
+title: "UserId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि पहले से ज्ञात हो तो वास्तविक उपयोगकर्ता आईडी प्राप्त करता है या सेट करता है, या यदि उपयोगकर्ता चुन सकता है तो वांछित उपयोगकर्ता आईडी।"
 type: docs
 weight: 190
 url: /hi/net/aspose.finance.ofx.signup/enrollrequest/userid/
 ---
 ## EnrollRequest.UserId property
 
-वास्तविक उपयोगकर्ता आईडी प्राप्त या सेट करता है यदि पहले से ज्ञात है, या पसंदीदा उपयोगकर्ता आईडी यदि उपयोगकर्ता चुन सकता है।
+यदि पहले से ज्ञात हो तो वास्तविक उपयोगकर्ता आईडी प्राप्त करता है या सेट करता है, या यदि उपयोगकर्ता चुन सकता है तो पसंदीदा उपयोगकर्ता आईडी।
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Attr.Specified
-second_title: Aspose.Finance for .NET API Reference
-description: Attr संपत्त. सह है अगर इस वशेषत क उदहरण दस्तवेज़ में स्पष्ट रूप से एक मन दय गय थ अन्यथ गलत
+title: "निर्दिष्ट"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि इस विशेषता को उदाहरण दस्तावेज़ में स्पष्ट रूप से मान दिया गया हो तो सत्य, अन्यथा असत्य।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl.dom/attr/specified/
 ---
 ## Attr.Specified property
 
-सही है अगर इस विशेषता को उदाहरण दस्तावेज़ में स्पष्ट रूप से एक मान दिया गया था, अन्यथा गलत।
+यदि इस विशेषता को इंस्टेंस दस्तावेज़ में स्पष्ट रूप से मान दिया गया हो तो सत्य, अन्यथा असत्य।
 
 ```csharp
 public bool Specified { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../attr/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

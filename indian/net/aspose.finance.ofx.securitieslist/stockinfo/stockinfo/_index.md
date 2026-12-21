@@ -1,23 +1,23 @@
 ---
-title: StockInfo.StockInfo
-second_title: Aspose.Finance for .NET API Reference
-description: StockInfo नर्मत. क एक नय उदहरण शुरू करत हैStockInfo वर्ग.
+title: "StockInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StockInfoaspose.finance.ofx.securitieslist/stockinfo वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.securitieslist/stockinfo/stockinfo/
 ---
 ## StockInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`StockInfo`](../) वर्ग.
+[`StockInfo`](../../stockinfo) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public StockInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StockInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

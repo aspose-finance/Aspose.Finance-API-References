@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.SubAccount
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder संपत्त. उपखत प्रकर प्रप्त य सेट करत है
+title: "SubAccount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है उप‑खाते का प्रकार को।"
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.investment/generalopenorder/subaccount/
 ---
 ## GeneralOpenOrder.SubAccount property
 
-उप-खाता प्रकार प्राप्त या सेट करता है।
+लेता है या सेट करता है उप‑खाते का प्रकार को।
 
 ```csharp
 public SubAccountEnum SubAccount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [GeneralOpenOrder](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* सभा [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: InvestmentMailSyncResponse.InvestmentMailTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncResponse संपत्त. क संग्रह प्रप्त य सेट करत हैInvestmentMailTransactionResponse .
+title: "निवेशमेललेनदेनप्रतिक्रियाएँ"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/investmentmailsyncresponse/investmentmailtransactionresponses/
 ---
 ## InvestmentMailSyncResponse.InvestmentMailTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse/) .
+संग्रह को प्राप्त करता है या सेट करता है [`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse).
 
 ```csharp
 public List<InvestmentMailTransactionResponse> InvestmentMailTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse/)
-* class [InvestmentMailSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse)
+* class [InvestmentMailSyncResponse](../../investmentmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

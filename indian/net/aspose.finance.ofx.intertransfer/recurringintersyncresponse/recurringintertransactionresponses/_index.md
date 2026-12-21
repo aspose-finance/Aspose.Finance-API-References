@@ -1,24 +1,24 @@
 ---
-title: RecurringInterSyncResponse.RecurringInterTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterSyncResponse संपत्त. क संग्रह प्रप्त य सेट करत हैRecurringInterTransactionResponse .
+title: "RecurringInterTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurringintertransactionresponses/
 ---
 ## RecurringInterSyncResponse.RecurringInterTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`RecurringInterTransactionResponse`](../../recurringintertransactionresponse/) .
+संग्रह को प्राप्त करता है या सेट करता है [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse) का।
 
 ```csharp
 public List<RecurringInterTransactionResponse> RecurringInterTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse/)
-* class [RecurringInterSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse)
+* class [RecurringInterSyncResponse](../../recurringintersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->
