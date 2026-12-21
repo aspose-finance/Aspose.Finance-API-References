@@ -1,14 +1,14 @@
 ---
-title: BankRequestMessageSetV1.StopCheckSyncRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankRequestMessageSetV1 eigendom. Haalt of stelt de collectie vanStopCheckSyncRequest .
+title: "StopCheckSyncRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de collectie van StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests/
 ---
 ## BankRequestMessageSetV1.StopCheckSyncRequests property
 
-Haalt of stelt de collectie van[`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest/) .
+Krijgt of stelt de collectie van [`StopCheckSyncRequest`](../../../aspose.finance.ofx.bank/stopchecksyncrequest).
 
 ```csharp
 public List<StopCheckSyncRequest> StopCheckSyncRequests { get; set; }
@@ -16,9 +16,9 @@ public List<StopCheckSyncRequest> StopCheckSyncRequests { get; set; }
 
 ### Zie ook
 
-* class [StopCheckSyncRequest](../../../aspose.finance.ofx.bank/stopchecksyncrequest/)
-* class [BankRequestMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckSyncRequest](../../../aspose.finance.ofx.bank/stopchecksyncrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

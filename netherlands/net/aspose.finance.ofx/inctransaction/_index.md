@@ -1,36 +1,36 @@
 ---
-title: Class IncTransaction
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.IncTransaction klas. Inclusief transacties klasse
+title: "IncTransaction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Include transactions klasse"
 type: docs
 weight: 2350
 url: /nl/net/aspose.finance.ofx/inctransaction/
 ---
 ## IncTransaction class
 
-Inclusief transacties klasse
+Include transactions klasse
 
 ```csharp
 public class IncTransaction
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IncTransaction](inctransaction/)() | Initialiseert een nieuw exemplaar van`IncTransaction` klasse. |
+| [IncTransaction](inctransaction)() | Initialiseert een nieuw exemplaar van de [`IncTransaction`](../inctransaction) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/inctransaction/enddate/) { get; set; } | Haalt of stelt de einddatum van afschrift aangevraagd in |
-| [Include](../../aspose.finance.ofx/inctransaction/include/) { get; set; } | Ontvangt of stelt in of inclusief transacties flag |
-| [StartDate](../../aspose.finance.ofx/inctransaction/startdate/) { get; set; } | Haalt of stelt de startdatum van afschrift aangevraagd in |
+| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | Haalt of stelt de einddatum van het aangevraagde afschrift in |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | Haalt of stelt de vlag in of transacties moeten worden opgenomen |
+| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | Haalt of stelt de startdatum van het aangevraagde afschrift in |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

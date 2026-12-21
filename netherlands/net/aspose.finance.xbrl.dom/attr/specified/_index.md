@@ -1,14 +1,14 @@
 ---
-title: Attr.Specified
-second_title: Aspose.Finance voor .NET API-referentie
-description: Attr eigendom. Waar als dit attribuut expliciet een waarde heeft gekregen in het instantiedocument anders onwaar.
+title: "Specified"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Waar als dit attribuut expliciet een waarde kreeg in het instantiedocument, onwaar anders."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl.dom/attr/specified/
 ---
 ## Attr.Specified property
 
-Waar als dit attribuut expliciet een waarde heeft gekregen in het instantiedocument, anders onwaar.
+True als dit attribuut expliciet een waarde kreeg in het instantie‑document, false anders.
 
 ```csharp
 public bool Specified { get; }
@@ -16,8 +16,8 @@ public bool Specified { get; }
 
 ### Zie ook
 
-* class [Attr](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../attr/)
-* montage [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

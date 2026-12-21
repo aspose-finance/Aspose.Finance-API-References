@@ -1,7 +1,7 @@
 ---
-title: SellOption.SharePerContract
-second_title: Aspose.Finance voor .NET API-referentie
-description: SellOption eigendom. Haalt of stelt het aantal aandelen per contract in.
+title: "SharePerContract"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het aantal aandelen per contract in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.investment/selloption/sharepercontract/
@@ -16,8 +16,8 @@ public string SharePerContract { get; set; }
 
 ### Zie ook
 
-* class [SellOption](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../selloption/)
-* montage [Aspose.Finance](../../../)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

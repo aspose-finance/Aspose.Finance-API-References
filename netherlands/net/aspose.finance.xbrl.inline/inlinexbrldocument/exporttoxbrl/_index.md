@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.ExportToXbrl
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument methode. Exporteren naar xbrlbestand.
+title: "ExportToXbrl"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Exporteer naar xbrl-bestand."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
 ---
 ## ExportToXbrl(string) {#exporttoxbrl_2}
 
-Exporteren naar xbrl-bestand.
+Exporteer naar xbrl-bestand.
 
 ```csharp
 public void ExportToXbrl(string fileName)
@@ -20,15 +20,15 @@ public void ExportToXbrl(string fileName)
 
 ### Zie ook
 
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ExportToXbrl(Stream) {#exporttoxbrl_1}
 
-Exporteren naar xbrl-stream.
+Exporteer naar xbrl-stream.
 
 ```csharp
 public void ExportToXbrl(Stream stream)
@@ -36,33 +36,33 @@ public void ExportToXbrl(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| fileName | Stream | De xbrl-documentbestandsstroom. |
+| fileName | Stream | De bestandsstroom van het xbrl-document. |
 
 ### Zie ook
 
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ExportToXbrl() {#exporttoxbrl}
 
-Exporteren naar XbrlDocument-object.
+Exporteer naar XbrlDocument-object.
 
 ```csharp
 public XbrlDocument ExportToXbrl()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Het XbrlDocument-object.
 
 ### Zie ook
 
-* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

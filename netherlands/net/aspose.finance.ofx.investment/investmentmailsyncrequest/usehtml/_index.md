@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailSyncRequest.UseHtml
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentMailSyncRequest eigendom. Waar als de klant een HTMLantwoord wil onwaar als de klant platte tekst wil.
+title: "UseHtml"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "True als de client een HTML‑respons wil, false als de client platte tekst wil."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.investment/investmentmailsyncrequest/usehtml/
 ---
 ## InvestmentMailSyncRequest.UseHtml property
 
-Waar als de klant een HTML-antwoord wil, onwaar als de klant platte tekst wil.
+True als de client een HTML‑antwoord wil, false als de client platte tekst wil.
 
 ```csharp
 public bool UseHtml { get; set; }
@@ -16,8 +16,8 @@ public bool UseHtml { get; set; }
 
 ### Zie ook
 
-* class [InvestmentMailSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

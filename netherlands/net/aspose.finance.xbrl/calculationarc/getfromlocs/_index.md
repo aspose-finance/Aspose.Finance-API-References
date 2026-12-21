@@ -1,28 +1,28 @@
 ---
-title: CalculationArc.GetFromLocs
-second_title: Aspose.Finance voor .NET API-referentie
-description: CalculationArc methode. Haalt de verzameling op van vanLoc in deCalculationArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van Locaspose.finance.xbrl/loc in de CalculationArcaspose.finance.xbrl/calculationarc op."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/calculationarc/getfromlocs/
 ---
 ## CalculationArc.GetFromLocs method
 
-Haalt de verzameling op van van[`Loc`](../../loc/) in de[`CalculationArc`](../) .
+Haalt de collectie van [`Loc`](../../loc) in de [`CalculationArc`](../../calculationarc) op.
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De collectie van[`Loc`](../../loc/).
+De collectie van [`Loc`](../../loc).
 
 ### Zie ook
 
-* class [Loc](../../loc/)
-* class [CalculationArc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../calculationarc/)
-* montage [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [CalculationArc](../../calculationarc)
+* namespace [Aspose.Finance.Xbrl](../../calculationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

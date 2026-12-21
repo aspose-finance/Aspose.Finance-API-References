@@ -1,7 +1,7 @@
 ---
-title: Class PositionOption
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.PositionOption klas. Investeringspositie optieklasse.
+title: "PositionOption"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Investeringspositie optieklasse."
 type: docs
 weight: 3400
 url: /nl/net/aspose.finance.ofx.investment/positionoption/
@@ -14,23 +14,23 @@ Investeringspositie optieklasse.
 public class PositionOption : AbstractPositionBase
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PositionOption](positionoption/)() | Initialiseert een nieuw exemplaar van`PositionOption` klasse. |
+| [PositionOption](positionoption)() | Initialiseert een nieuw exemplaar van de [`PositionOption`](../positionoption) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Haalt of stelt de[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [Secured](../../aspose.finance.ofx.investment/positionoption/secured/) { get; set; } | Krijgt of stelt in hoe de optie is beveiligd. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Haalt op of stelt de [`InvestmentPosition`](../abstractpositionbase/investmentposition) in. |
+| [Secured](../../aspose.finance.ofx.investment/positionoption/secured) { get; set; } | Geeft aan hoe de optie is beveiligd of stelt dit in. |
 
 ### Zie ook
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

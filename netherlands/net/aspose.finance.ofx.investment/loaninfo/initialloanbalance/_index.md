@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.InitialLoanBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInfo eigendom. Krijgt of stelt het initiële leningsaldo in.
+title: "InitialLoanBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het initiële leningsaldo terug of stelt dit in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/loaninfo/initialloanbalance/
 ---
 ## LoanInfo.InitialLoanBalance property
 
-Krijgt of stelt het initiële leningsaldo in.
+Geeft het initiële leningsaldo terug of stelt dit in.
 
 ```csharp
 public string InitialLoanBalance { get; set; }
@@ -16,8 +16,8 @@ public string InitialLoanBalance { get; set; }
 
 ### Zie ook
 
-* class [LoanInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InvestmentExpense.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentExpense eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de oorspronkelijke Currencyaspose.finance.ofx.investment/investmentexpense/currency."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/investmentexpense/origincurrency/
 ---
 ## InvestmentExpense.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt de oorspronkelijke [`Currency`](../currency) op of stelt deze in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [InvestmentExpense](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentexpense/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [InvestmentExpense](../../investmentexpense)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

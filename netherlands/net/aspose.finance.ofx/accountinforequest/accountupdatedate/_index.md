@@ -1,14 +1,14 @@
 ---
-title: AccountInfoRequest.AccountUpdateDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountInfoRequest eigendom. Haalt of stelt de datum en tijd in van de laatste update van accountinformatie op de server.
+title: "AccountUpdateDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd van de laatste update van de rekeninginformatie op de server op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/accountinforequest/accountupdatedate/
 ---
 ## AccountInfoRequest.AccountUpdateDate property
 
-Haalt of stelt de datum en tijd in van de laatste update van accountinformatie op de server.
+Haalt de datum en tijd van de laatste update van de rekeninginformatie op de server op of stelt deze in.
 
 ```csharp
 public string AccountUpdateDate { get; set; }
@@ -16,8 +16,8 @@ public string AccountUpdateDate { get; set; }
 
 ### Zie ook
 
-* class [AccountInfoRequest](../)
-* naamruimte [Aspose.Finance.Ofx](../../accountinforequest/)
-* montage [Aspose.Finance](../../../)
+* class [AccountInfoRequest](../../accountinforequest)
+* namespace [Aspose.Finance.Ofx](../../accountinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

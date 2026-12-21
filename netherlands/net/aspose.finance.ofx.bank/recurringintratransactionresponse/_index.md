@@ -1,39 +1,39 @@
 ---
-title: Class RecurringIntraTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.RecurringIntraTransactionResponse klas. Terugkerende responsklasse intrabanktransactie.
+title: "RecurringIntraTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Terugkerende intrabanktransactie responsklasse."
 type: docs
 weight: 620
 url: /nl/net/aspose.finance.ofx.bank/recurringintratransactionresponse/
 ---
 ## RecurringIntraTransactionResponse class
 
-Terugkerende responsklasse intrabanktransactie.
+Terugkerende intrabanktransactie responsklasse.
 
 ```csharp
 public class RecurringIntraTransactionResponse : AbstractTransactionResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringIntraTransactionResponse](recurringintratransactionresponse/)() | Initialiseert een nieuw exemplaar van`RecurringIntraTransactionResponse` klasse. |
+| [RecurringIntraTransactionResponse](recurringintratransactionresponse)() | Initialiseert een nieuw exemplaar van de klasse [`RecurringIntraTransactionResponse`](../recurringintratransactionresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons |
-| [OfxExtension](../../aspose.finance.ofx.bank/recurringintratransactionresponse/ofxextension/) { get; set; } | Haalt of stelt de[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Response](../../aspose.finance.ofx.bank/recurringintratransactionresponse/response/) { get; set; } | Haalt of stelt de[`RecurringIntraResponse`](../recurringintraresponse/) of[`RecurringIntraModResponse`](../recurringintramodresponse/) of[`RecurringIntraCancellationResponse`](../recurringintracancellationresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Haalt of stelt de[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Haalt de door de klant toegewezen, wereldwijd unieke ID voor deze transactie op of stelt deze in. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons |
+| [OfxExtension](../../aspose.finance.ofx.bank/recurringintratransactionresponse/ofxextension) { get; set; } | Haalt op of stelt de [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) in. |
+| [Response](../../aspose.finance.ofx.bank/recurringintratransactionresponse/response) { get; set; } | Haalt op of stelt de [`RecurringIntraResponse`](../recurringintraresponse), [`RecurringIntraModResponse`](../recurringintramodresponse) of [`RecurringIntraCancellationResponse`](../recurringintracancellationresponse) in. |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Haalt op of stelt de [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status) in. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Haalt op of stelt de door de client toegewezen wereldwijd unieke ID voor deze transactie in. |
 
 ### Zie ook
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstanceCollection.XbrlDocument
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstanceCollection eigendom. Krijgt deXbrlDocument die deze verzameling XBRLexemplaren bevat.
+title: "XbrlDocument"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het XbrlDocumentaspose.finance.xbrl/xbrlinstancecollection/xbrldocument op dat deze XBRL-instantiescollectie bevat."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/xbrlinstancecollection/xbrldocument/
 ---
 ## XbrlInstanceCollection.XbrlDocument property
 
-Krijgt de`XbrlDocument` die deze verzameling XBRL-exemplaren bevat.
+Haalt het `XbrlDocument` op dat deze XBRL-instantiescollectie bevat.
 
 ```csharp
 public XbrlDocument XbrlDocument { get; }
@@ -16,9 +16,9 @@ public XbrlDocument XbrlDocument { get; }
 
 ### Zie ook
 
-* class [XbrlDocument](../../xbrldocument/)
-* class [XbrlInstanceCollection](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

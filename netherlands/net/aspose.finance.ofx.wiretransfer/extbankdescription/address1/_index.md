@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.Address1
-second_title: Aspose.Finance voor .NET API-referentie
-description: ExtBankDescription eigendom. Haalt adresregel 1 van de bank op of stelt deze in.
+title: "Address1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de adresregel 1 van de bank in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.wiretransfer/extbankdescription/address1/
 ---
 ## ExtBankDescription.Address1 property
 
-Haalt adresregel 1 van de bank op of stelt deze in.
+Haalt op of stelt de adresregel 1 van de bank in.
 
 ```csharp
 public string Address1 { get; set; }
@@ -16,8 +16,8 @@ public string Address1 { get; set; }
 
 ### Zie ook
 
-* class [ExtBankDescription](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* montage [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

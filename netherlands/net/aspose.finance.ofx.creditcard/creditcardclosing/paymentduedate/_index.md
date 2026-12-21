@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.PaymentDueDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardClosing eigendom. Haalt de vervaldatum van de betaling op of stelt deze in.
+title: "PaymentDueDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de vervaldatum van de betaling in."
 type: docs
 weight: 250
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardclosing/paymentduedate/
 ---
 ## CreditCardClosing.PaymentDueDate property
 
-Haalt de vervaldatum van de betaling op of stelt deze in.
+Haalt of stelt de vervaldatum van de betaling in.
 
 ```csharp
 public string PaymentDueDate { get; set; }
@@ -16,8 +16,8 @@ public string PaymentDueDate { get; set; }
 
 ### Zie ook
 
-* class [CreditCardClosing](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction.Format
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonfraction eigendom. Hiermee wordt het formaat van hetInlineNonfraction .
+title: "Formaat"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het formaat van de InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonfraction/format/
 ---
 ## InlineNonfraction.Format property
 
-Hiermee wordt het formaat van het[`InlineNonfraction`](../) .
+Haalt of stelt het formaat van de [`InlineNonfraction`](../../inlinenonfraction) in.
 
 ```csharp
 public XmlQualifiedName Format { get; set; }
@@ -16,8 +16,8 @@ public XmlQualifiedName Format { get; set; }
 
 ### Zie ook
 
-* class [InlineNonfraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* montage [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

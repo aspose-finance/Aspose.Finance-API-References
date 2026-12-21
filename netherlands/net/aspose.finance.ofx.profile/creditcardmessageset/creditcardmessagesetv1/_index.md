@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSet.CreditcardMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditcardMessageSet eigendom. Haalt of stelt deCreditcardMessageSetV1 .
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1 in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSet.CreditcardMessageSetV1 property
 
-Haalt of stelt de`CreditcardMessageSetV1` .
+Geeft of stelt de `CreditcardMessageSetV1` in.
 
 ```csharp
 public CreditcardMessageSetV1 CreditcardMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public CreditcardMessageSetV1 CreditcardMessageSetV1 { get; set; }
 
 ### Zie ook
 
-* class [CreditcardMessageSetV1](../../creditcardmessagesetv1/)
-* class [CreditcardMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../creditcardmessageset/)
-* montage [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* class [CreditcardMessageSet](../../creditcardmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

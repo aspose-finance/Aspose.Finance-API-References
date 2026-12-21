@@ -1,14 +1,14 @@
 ---
-title: Class DefinitionLink
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.DefinitionLink klas. Deze klasse is bedoeld om een verscheidenheid aan uiteenlopende relaties tussen concepten in taxonomieën te bevatten.
+title: "DefinitionLink"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is bedoeld om een verscheidenheid aan diverse relaties tussen Concepten in taxonomieën te bevatten."
 type: docs
 weight: 6630
 url: /nl/net/aspose.finance.xbrl/definitionlink/
 ---
 ## DefinitionLink class
 
-Deze klasse is bedoeld om een verscheidenheid aan uiteenlopende relaties tussen concepten in taxonomieën te bevatten.
+Deze klasse is bedoeld om een verscheidenheid aan diverse relaties tussen Concepten in taxonomieën te bevatten.
 
 ```csharp
 public class DefinitionLink
@@ -18,13 +18,13 @@ public class DefinitionLink
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DefinitionArcs](../../aspose.finance.xbrl/definitionlink/definitionarcs/) { get; } | Haalt de verzameling op van[`DefinitionArc`](../definitionarc/) . |
-| [Locators](../../aspose.finance.xbrl/definitionlink/locators/) { get; } | Haalt de verzameling op van[`Loc`](../loc/) . |
-| [Role](../../aspose.finance.xbrl/definitionlink/role/) { get; set; } | Krijgt of stelt de rol in. |
+| [DefinitionArcs](../../aspose.finance.xbrl/definitionlink/definitionarcs) { get; } | Haalt de verzameling van [`DefinitionArc`](../definitionarc) op. |
+| [Locators](../../aspose.finance.xbrl/definitionlink/locators) { get; } | Haalt de collectie van [`Loc`](../loc) op. |
+| [Role](../../aspose.finance.xbrl/definitionlink/role) { get; set; } | Haalt op of stelt de rol in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

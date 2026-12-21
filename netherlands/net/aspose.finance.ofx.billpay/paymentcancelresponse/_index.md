@@ -1,35 +1,35 @@
 ---
-title: Class PaymentCancelResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.PaymentCancelResponse klas. Antwoordklasse betalingsannulering.
+title: "PaymentCancelResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Betalingsannuleringsresponsklasse."
 type: docs
 weight: 1060
 url: /nl/net/aspose.finance.ofx.billpay/paymentcancelresponse/
 ---
 ## PaymentCancelResponse class
 
-Antwoordklasse betalingsannulering.
+Betalingsannuleringsresponsklasse.
 
 ```csharp
 public class PaymentCancelResponse : AbstractPaymentResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PaymentCancelResponse](paymentcancelresponse/)() | Initialiseert een nieuw exemplaar van`PaymentCancelResponse` klasse. |
+| [PaymentCancelResponse](paymentcancelresponse)() | Initialiseert een nieuw exemplaar van de klasse [`PaymentCancelResponse`](../paymentcancelresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Haalt of stelt de ID in die door de server aan de betaling is toegewezen. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Haalt de ID op of stelt de door de server aan de betaling toegewezen ID in. |
 
 ### Zie ook
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: MailTransactionRequest.MailRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: MailTransactionRequest eigendom. Haalt of stelt deMailRequest .
+title: "MailRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de MailRequestaspose.finance.ofx.email/mailtransactionrequest/mailrequest terug of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.email/mailtransactionrequest/mailrequest/
 ---
 ## MailTransactionRequest.MailRequest property
 
-Haalt of stelt de`MailRequest` .
+Geeft de `MailRequest` terug of stelt deze in.
 
 ```csharp
 public MailRequest MailRequest { get; set; }
@@ -16,9 +16,9 @@ public MailRequest MailRequest { get; set; }
 
 ### Zie ook
 
-* class [MailRequest](../../mailrequest/)
-* class [MailTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Email](../../mailtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* class [MailTransactionRequest](../../mailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

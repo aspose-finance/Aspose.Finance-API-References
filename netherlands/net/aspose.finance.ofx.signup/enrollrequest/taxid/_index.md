@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.TaxId
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollRequest eigendom. Haalt of stelt de ID in die wordt gebruikt voor belastingdoeleinden zoals SSN kan dezelfde zijn als de gebruikersID.
+title: "TaxId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ID in die wordt gebruikt voor belastingdoeleinden, zoals SSN, die dezelfde kan zijn als user ID."
 type: docs
 weight: 180
 url: /nl/net/aspose.finance.ofx.signup/enrollrequest/taxid/
 ---
 ## EnrollRequest.TaxId property
 
-Haalt of stelt de ID in die wordt gebruikt voor belastingdoeleinden (zoals SSN), kan dezelfde zijn als de gebruikers-ID.
+Haalt de voor belastingdoeleinden gebruikte ID op of stelt deze in (bijvoorbeeld SSN), kan gelijk zijn aan de gebruikers-ID.
 
 ```csharp
 public string TaxId { get; set; }
@@ -16,8 +16,8 @@ public string TaxId { get; set; }
 
 ### Zie ook
 
-* class [EnrollRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

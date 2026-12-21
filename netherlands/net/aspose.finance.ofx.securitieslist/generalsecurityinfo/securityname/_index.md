@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.SecurityName
-second_title: Aspose.Finance voor .NET API-referentie
-description: GeneralSecurityInfo eigendom. Haalt de volledige naam van de beveiliging op of stelt deze in.
+title: "SecurityName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de volledige naam van het effect in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/securityname/
 ---
 ## GeneralSecurityInfo.SecurityName property
 
-Haalt de volledige naam van de beveiliging op of stelt deze in.
+Haalt op of stelt de volledige naam van het effect in.
 
 ```csharp
 public string SecurityName { get; set; }
@@ -16,8 +16,8 @@ public string SecurityName { get; set; }
 
 ### Zie ook
 
-* class [GeneralSecurityInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* montage [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

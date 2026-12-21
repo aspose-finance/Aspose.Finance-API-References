@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.StateIdNumber2
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedDescription_V100 eigendom. Haalt of stelt het staatIDnummer van de betaler in regel 2.
+title: "StateIdNumber2"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het staats-ID-nummer van de betaler op of stelt dit in, regel 2."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.ofx.tax1099/proceeddescription_v100/stateidnumber2/
 ---
 ## ProceedDescription_V100.StateIdNumber2 property
 
-Haalt of stelt het staat-ID-nummer van de betaler in, regel 2.
+Haalt op of stelt het staats‑ID‑nummer van de betaler, regel 2, in.
 
 ```csharp
 public string StateIdNumber2 { get; set; }
@@ -16,8 +16,8 @@ public string StateIdNumber2 { get; set; }
 
 ### Zie ook
 
-* class [ProceedDescription_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModRequest.ReferenceServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentModRequest eigendom. Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt gewijzigd.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID op of stelt de door de server toegewezen ID in voor de te wijzigen betaling."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/referenceserverid/
 ---
 ## RecurringPaymentModRequest.ReferenceServerId property
 
-Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt gewijzigd.
+Haalt de ID op of stelt de door de server toegewezen ID in voor de te wijzigen betaling.
 
 ```csharp
 public string ReferenceServerId { get; set; }
@@ -16,8 +16,8 @@ public string ReferenceServerId { get; set; }
 
 ### Zie ook
 
-* class [RecurringPaymentModRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

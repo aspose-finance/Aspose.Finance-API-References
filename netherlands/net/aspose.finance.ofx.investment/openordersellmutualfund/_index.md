@@ -1,38 +1,38 @@
 ---
-title: Class OpenOrderSellMutualFund
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellMutualFund klas. Open order verkoop beleggingsfondsklasse.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order verkoop beleggingsfonds-klasse."
 type: docs
 weight: 3290
 url: /nl/net/aspose.finance.ofx.investment/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund class
 
-Open order verkoop beleggingsfondsklasse.
+Open order verkoop beleggingsfonds-klasse.
 
 ```csharp
 public class OpenOrderSellMutualFund : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderSellMutualFund](openordersellmutualfund/)() | Initialiseert een nieuw exemplaar van`OpenOrderSellMutualFund` klasse. |
+| [OpenOrderSellMutualFund](openordersellmutualfund)() | Initialiseert een nieuw exemplaar van de [`OpenOrderSellMutualFund`](../openordersellmutualfund) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
-| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall/) { get; set; } | Krijgt of stelt in of het gehele bezit moet worden verkocht. |
-| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype/) { get; set; } | Ontvangt of stelt het type verkoop in. |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype/) { get; set; } | Krijgt of stelt in wat de eenheden vertegenwoordigen. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
+| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall) { get; set; } | Geeft aan of de volledige positie wordt verkocht of stelt dit in. |
+| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype) { get; set; } | Geeft het type verkoop terug of stelt dit in. |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype) { get; set; } | Haalt op of stelt wat de eenheden vertegenwoordigen. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

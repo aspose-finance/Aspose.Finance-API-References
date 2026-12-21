@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.ProfileUpdateDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt of stelt de tijd in waarop dit op de server is bijgewerkt.
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de tijd in waarop dit op de server is bijgewerkt."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/profileupdatedate/
 ---
 ## ProfileResponse.ProfileUpdateDate property
 
-Haalt of stelt de tijd in waarop dit op de server is bijgewerkt.
+Geeft of stelt de tijd in waarop dit op de server is bijgewerkt.
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
@@ -16,8 +16,8 @@ public string ProfileUpdateDate { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

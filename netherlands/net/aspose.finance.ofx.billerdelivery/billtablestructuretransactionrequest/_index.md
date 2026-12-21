@@ -1,39 +1,39 @@
 ---
-title: Class BillTableStructureTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureTransactionRequest klas. Factuurtabelstructuur transactieaanvraag klasse.
+title: "BillTableStructureTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurtabelstructuurtransactieverzoekklasse."
 type: docs
 weight: 1550
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/
 ---
 ## BillTableStructureTransactionRequest class
 
-Factuurtabelstructuur transactieaanvraag klasse.
+Factuurtabelstructuurtransactieverzoekklasse.
 
 ```csharp
 public class BillTableStructureTransactionRequest : AbstractTransactionRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillTableStructureTransactionRequest](billtablestructuretransactionrequest/)() | Initialiseert een nieuw exemplaar van`BillTableStructureTransactionRequest` klasse. |
+| [BillTableStructureTransactionRequest](billtablestructuretransactionrequest)() | Initialiseert een nieuw exemplaar van de klasse [`BillTableStructureTransactionRequest`](../billtablestructuretransactionrequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillTableStructureRequest](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest/) { get; set; } | Haalt of stelt de[`BillTableStructureRequest`](./billtablestructurerequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/ofxextension/) { get; set; } | Haalt of stelt de[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Haalt of stelt het transactieautorisatienummer in. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Haalt de door de klant toegewezen, wereldwijd unieke ID voor deze transactie op of stelt deze in |
+| [BillTableStructureRequest](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest) { get; set; } | Haalt op of stelt de [`BillTableStructureRequest`](./billtablestructurerequest) in. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/ofxextension) { get; set; } | Haalt op of stelt de [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) in. |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Haalt op of stelt het transactie‑autorisatienummer in. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Haalt op of stelt de door de client toegewezen wereldwijd unieke ID voor deze transactie in. |
 
 ### Zie ook
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,36 +1,36 @@
 ---
-title: Class RecurringPaymentCancelRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentCancelRequest klas. Terugkerende annuleringsverzoek class.
+title: "RecurringPaymentCancelRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Terugkerende-betalingsannuleringsverzoekklasse."
 type: docs
 weight: 1280
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/
 ---
 ## RecurringPaymentCancelRequest class
 
-Terugkerende annuleringsverzoek class.
+Terugkerende-betalingsannuleringsverzoekklasse.
 
 ```csharp
 public class RecurringPaymentCancelRequest : AbstractRecurringPaymentRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest/)() | Initialiseert een nieuw exemplaar van`RecurringPaymentCancelRequest` klasse. |
+| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest)() | Initialiseert een nieuw exemplaar van de [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending/) { get; set; } | Haalt de vlag Annuleren in afwachting op of stelt deze in. Als dit waar is, moet de server alle lopende en niet-gespawnde betalingen annuleren. Indien onwaar, zou de server alleen het model moeten annuleren (en niet-gespawnde betalingen). |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/) { get; set; } | Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt geannuleerd. |
+| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending) { get; set; } | Haalt op of stelt de Cancel pending flag in. Als true, moet de server alle wachtende en niet‑gegenereerde betalingen annuleren. Als false, moet de server alleen het model (en niet‑gegenereerde betalingen) annuleren. |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid) { get; set; } | Haalt op of stelt de ID in die door de server aan de te annuleren betaling is toegewezen. |
 
 ### Zie ook
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanPaymentsRemaining
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInfo eigendom. Ontvangt of stelt het resterende aantal leningbetalingen in.
+title: "LoanPaymentsRemaining"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het resterende aantal leningbetalingen op of stelt dit in."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining/
 ---
 ## LoanInfo.LoanPaymentsRemaining property
 
-Ontvangt of stelt het resterende aantal leningbetalingen in.
+Haalt het resterende aantal leningbetalingen op of stelt dit in.
 
 ```csharp
 public string LoanPaymentsRemaining { get; set; }
@@ -16,8 +16,8 @@ public string LoanPaymentsRemaining { get; set; }
 
 ### Zie ook
 
-* class [LoanInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

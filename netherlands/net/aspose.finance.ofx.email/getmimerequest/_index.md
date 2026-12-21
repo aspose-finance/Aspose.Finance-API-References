@@ -1,34 +1,34 @@
 ---
-title: Class GetMimeRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Email.GetMimeRequest klas. MIME haalt aanvraagklasse op.
+title: "GetMimeRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "MIME get request-klasse."
 type: docs
 weight: 2120
 url: /nl/net/aspose.finance.ofx.email/getmimerequest/
 ---
 ## GetMimeRequest class
 
-MIME haalt aanvraagklasse op.
+MIME get request-klasse.
 
 ```csharp
 public class GetMimeRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [GetMimeRequest](getmimerequest/)() | Initialiseert een nieuw exemplaar van`GetMimeRequest` klasse. |
+| [GetMimeRequest](getmimerequest)() | Initialiseert een nieuw exemplaar van de klasse [`GetMimeRequest`](../getmimerequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimerequest/url/) { get; set; } | Haalt de URL op of stelt deze in. |
+| [Url](../../aspose.finance.ofx.email/getmimerequest/url) { get; set; } | Haalt of stelt de URL in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

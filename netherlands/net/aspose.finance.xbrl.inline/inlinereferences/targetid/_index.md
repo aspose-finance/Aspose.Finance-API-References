@@ -1,14 +1,14 @@
 ---
-title: InlineReferences.TargetId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineReferences eigendom. Haalt of stelt de doelID van deInlineReferences .
+title: "TargetId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de target-id op of stelt deze in van de InlineReferencesaspose.finance.xbrl.inline/inlinereferences."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.xbrl.inline/inlinereferences/targetid/
 ---
 ## InlineReferences.TargetId property
 
-Haalt of stelt de doel-ID van de[`InlineReferences`](../) .
+Haalt de target-id op of stelt deze in van de [`InlineReferences`](../../inlinereferences).
 
 ```csharp
 public string TargetId { get; set; }
@@ -16,8 +16,8 @@ public string TargetId { get; set; }
 
 ### Zie ook
 
-* class [InlineReferences](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinereferences/)
-* montage [Aspose.Finance](../../../)
+* class [InlineReferences](../../inlinereferences)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

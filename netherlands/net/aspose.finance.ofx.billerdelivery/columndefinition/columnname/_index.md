@@ -1,14 +1,14 @@
 ---
-title: ColumnDefinition.ColumnName
-second_title: Aspose.Finance voor .NET API-referentie
-description: ColumnDefinition eigendom. Haalt de kolomnaam op of stelt deze in.
+title: "ColumnName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de kolomnaam in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/columndefinition/columnname/
 ---
 ## ColumnDefinition.ColumnName property
 
-Haalt de kolomnaam op of stelt deze in.
+Haalt of stelt de kolomnaam in.
 
 ```csharp
 public string ColumnName { get; set; }
@@ -16,8 +16,8 @@ public string ColumnName { get; set; }
 
 ### Zie ook
 
-* class [ColumnDefinition](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* montage [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

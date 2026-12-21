@@ -1,35 +1,35 @@
 ---
-title: Class ProfileMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSet klas. Profielbericht ingesteld.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Profiel‑berichtenset."
 type: docs
 weight: 4700
 url: /nl/net/aspose.finance.ofx.profile/profilemessageset/
 ---
 ## ProfileMessageSet class
 
-Profielbericht ingesteld.
+Profiel‑berichtenset.
 
 ```csharp
 public class ProfileMessageSet : AbstractMessageSet
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ProfileMessageSet](profilemessageset/)() | Initialiseert een nieuw exemplaar van`ProfileMessageSet` klasse. |
+| [ProfileMessageSet](profilemessageset)() | Initialiseert een nieuw exemplaar van [`ProfileMessageSet`](../profilemessageset) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1/) { get; set; } | Haalt of stelt de collectie van[`ProfileMessageSetV1`](./profilemessagesetv1/) . |
+| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | Haalt op of stelt de collectie van [`ProfileMessageSetV1`](./profilemessagesetv1) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

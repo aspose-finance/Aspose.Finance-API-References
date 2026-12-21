@@ -1,14 +1,14 @@
 ---
-title: EscrowBalance.BalanceAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowBalance eigendom. Krijgt of bepaalt het totale bedrag dat in bewaring wordt gehouden.
+title: "BalanceAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het totale bedrag dat in escrow wordt gehouden in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/escrowbalance/balanceamount/
 ---
 ## EscrowBalance.BalanceAmount property
 
-Krijgt of bepaalt het totale bedrag dat in bewaring wordt gehouden.
+Haalt op of stelt het totale bedrag dat in escrow wordt gehouden in.
 
 ```csharp
 public string BalanceAmount { get; set; }
@@ -16,8 +16,8 @@ public string BalanceAmount { get; set; }
 
 ### Zie ook
 
-* class [EscrowBalance](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanPaymentsInitial
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInfo eigendom. Haalt of stelt het initiële aantal leningbetalingen in.
+title: "LoanPaymentsInitial"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het initiële aantal leningbetalingen terug of stelt dit in."
 type: docs
 weight: 120
 url: /nl/net/aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial/
 ---
 ## LoanInfo.LoanPaymentsInitial property
 
-Haalt of stelt het initiële aantal leningbetalingen in.
+Geeft het initiële aantal leningbetalingen terug of stelt dit in.
 
 ```csharp
 public string LoanPaymentsInitial { get; set; }
@@ -16,8 +16,8 @@ public string LoanPaymentsInitial { get; set; }
 
 ### Zie ook
 
-* class [LoanInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

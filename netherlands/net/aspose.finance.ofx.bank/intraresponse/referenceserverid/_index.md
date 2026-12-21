@@ -1,14 +1,14 @@
 ---
-title: IntraResponse.ReferenceServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraResponse eigendom. Haalt de ID van de referentieserver op of stelt deze in. Als het antwoord wordt gegenereerd door een terugkerend overdrachtsmodel verwijst deze ID ernaar.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de referentie server-ID in. Als de respons wordt gegenereerd door een terugkerend overdrachtsmodel, verwijst deze ID ernaar."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.bank/intraresponse/referenceserverid/
 ---
 ## IntraResponse.ReferenceServerId property
 
-Haalt de ID van de referentieserver op of stelt deze in. Als het antwoord wordt gegenereerd door een terugkerend overdrachtsmodel, verwijst deze ID ernaar.
+Krijgt of stelt de referentie‑server‑ID in. Als de respons wordt gegenereerd door een terugkerend‑overdrachtsmodel, verwijst deze ID ernaar.
 
 ```csharp
 public string ReferenceServerId { get; set; }
@@ -16,8 +16,8 @@ public string ReferenceServerId { get; set; }
 
 ### Zie ook
 
-* class [IntraResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* montage [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

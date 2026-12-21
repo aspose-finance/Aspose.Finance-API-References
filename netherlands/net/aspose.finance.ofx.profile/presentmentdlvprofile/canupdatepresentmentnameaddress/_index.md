@@ -1,14 +1,14 @@
 ---
-title: PresentmentDlvProfile.CanUpdatePresentmentNameAddress
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentDlvProfile eigendom. Krijgt of stelt in of update van hetPresentmentNameAddress gekoppeld aan een bepaalde factuur
+title: "CanUpdatePresentmentNameAddress"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of ondersteunt de update van de PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress die aan een bepaalde factuur is gekoppeld"
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/
 ---
 ## PresentmentDlvProfile.CanUpdatePresentmentNameAddress property
 
-Krijgt of stelt in of update van het[`PresentmentNameAddress`](../../../aspose.finance.ofx/presentmentnameaddress/) gekoppeld aan een bepaalde factuur,
+Haalt op of stelt in of ondersteunt de update van de [`PresentmentNameAddress`](../../../aspose.finance.ofx/presentmentnameaddress) die aan een bepaalde factuur is gekoppeld,
 
 ```csharp
 public bool CanUpdatePresentmentNameAddress { get; set; }
@@ -16,8 +16,8 @@ public bool CanUpdatePresentmentNameAddress { get; set; }
 
 ### Zie ook
 
-* class [PresentmentDlvProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

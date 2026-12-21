@@ -1,14 +1,14 @@
 ---
-title: Closing.OpenDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Haalt of stelt de openingsafschriftdatum in.
+title: "OpenDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de openingsdatum van het overzicht in."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx.bank/closing/opendate/
 ---
 ## Closing.OpenDate property
 
-Haalt of stelt de openingsafschriftdatum in.
+Haalt of stelt de openingsdatum van het overzicht in.
 
 ```csharp
 public string OpenDate { get; set; }
@@ -16,8 +16,8 @@ public string OpenDate { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

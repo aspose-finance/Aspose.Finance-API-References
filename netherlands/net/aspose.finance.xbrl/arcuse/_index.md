@@ -1,22 +1,22 @@
 ---
-title: Enum ArcUse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ArcUse opsomming. De boog gebruikt enum.
+title: "ArcUse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De enum voor arc‑gebruik."
 type: docs
 weight: 6500
 url: /nl/net/aspose.finance.xbrl/arcuse/
 ---
 ## ArcUse enumeration
 
-De boog gebruikt enum.
+De enum voor arc‑gebruik.
 
 ```csharp
 public enum ArcUse
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | Unspecified | `0` | Het gebruik van deze boog is niet gespecificeerd. |
 | Optional | `1` | Het gebruik van deze boog is optioneel. |
@@ -24,7 +24,7 @@ public enum ArcUse
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

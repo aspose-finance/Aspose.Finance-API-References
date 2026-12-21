@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInterRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InterTransfer.AbstractInterRequest klas. Abstracte basisklasse voor alle aan interbancaire verzoeken gerelateerde klassen.
+title: "AbstractInterRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle interbankaanvraaggerelateerde klassen."
 type: docs
 weight: 2360
 url: /nl/net/aspose.finance.ofx.intertransfer/abstractinterrequest/
 ---
 ## AbstractInterRequest class
 
-Abstracte basisklasse voor alle aan interbancaire verzoeken gerelateerde klassen.
+Abstracte basisklasse voor alle interbankaanvraaggerelateerde klassen.
 
 ```csharp
 public abstract class AbstractInterRequest
@@ -16,7 +16,7 @@ public abstract class AbstractInterRequest
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

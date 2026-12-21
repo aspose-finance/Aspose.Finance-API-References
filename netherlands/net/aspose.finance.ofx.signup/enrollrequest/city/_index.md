@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.City
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollRequest eigendom. Haalt of stelt de stad in.
+title: "Stad"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de stad op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.signup/enrollrequest/city/
 ---
 ## EnrollRequest.City property
 
-Haalt of stelt de stad in.
+Haalt de stad op of stelt deze in.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Zie ook
 
-* class [EnrollRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

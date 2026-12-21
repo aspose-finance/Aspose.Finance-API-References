@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.RoleTypes
-second_title: Aspose.Finance voor .NET API-referentie
-description: SchemaRef eigendom. Haalt de verzameling op vanRoleType objecten in het schema.
+title: "RoleTypes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van RoleTypeaspose.finance.xbrl/roletype-objecten op in het schema."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl/schemaref/roletypes/
 ---
 ## SchemaRef.RoleTypes property
 
-Haalt de verzameling op van[`RoleType`](../../roletype/) objecten in het schema.
+Haalt de collectie van [`RoleType`](../../roletype)-objecten op in het schema.
 
 ```csharp
 public List<RoleType> RoleTypes { get; set; }
@@ -16,9 +16,9 @@ public List<RoleType> RoleTypes { get; set; }
 
 ### Zie ook
 
-* class [RoleType](../../roletype/)
-* class [SchemaRef](../)
-* naamruimte [Aspose.Finance.Xbrl](../../schemaref/)
-* montage [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

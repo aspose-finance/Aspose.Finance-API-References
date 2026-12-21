@@ -1,7 +1,7 @@
 ---
-title: Document.ChildElements
-second_title: Aspose.Finance voor .NET API-referentie
-description: Document eigendom. Haalt de onderliggende elementen op.
+title: "ChildElements"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de onderliggende elementen op."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.dom/document/childelements/
@@ -16,9 +16,9 @@ public ElementList ChildElements { get; }
 
 ### Zie ook
 
-* class [ElementList](../../elementlist/)
-* class [Document](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../document/)
-* montage [Aspose.Finance](../../../)
+* class [ElementList](../../elementlist)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

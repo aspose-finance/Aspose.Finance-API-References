@@ -1,14 +1,14 @@
 ---
-title: LenderAddress.LenderName
-second_title: Aspose.Finance voor .NET API-referentie
-description: LenderAddress eigendom. Krijgt of stelt de naam van de geldschieter in.
+title: "LenderName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de naam van de geldverstrekker in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.tax1098/lenderaddress/lendername/
 ---
 ## LenderAddress.LenderName property
 
-Krijgt of stelt de naam van de geldschieter in.
+Haalt op of stelt de naam van de geldverstrekker in.
 
 ```csharp
 public string LenderName { get; set; }
@@ -16,8 +16,8 @@ public string LenderName { get; set; }
 
 ### Zie ook
 
-* class [LenderAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* montage [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

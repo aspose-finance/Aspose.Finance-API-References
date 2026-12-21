@@ -1,14 +1,14 @@
 ---
-title: AbstractPaymentResponse.ServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractPaymentResponse eigendom. Haalt of stelt de ID in die door de server aan de betaling is toegewezen.
+title: "ServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID op of stelt de door de server aan de betaling toegewezen ID in."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/
 ---
 ## AbstractPaymentResponse.ServerId property
 
-Haalt of stelt de ID in die door de server aan de betaling is toegewezen.
+Haalt de ID op of stelt de door de server aan de betaling toegewezen ID in.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Zie ook
 
-* class [AbstractPaymentResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../abstractpaymentresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractPaymentResponse](../../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

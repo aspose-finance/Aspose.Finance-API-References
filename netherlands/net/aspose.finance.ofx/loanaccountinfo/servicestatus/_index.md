@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.ServiceStatus
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccountInfo eigendom. Krijgt of stelt de status van het account in.
+title: "ServiceStatus"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de status van de rekening in."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx/loanaccountinfo/servicestatus/
 ---
 ## LoanAccountInfo.ServiceStatus property
 
-Krijgt of stelt de status van het account in.
+Haalt op of stelt de status van de rekening in.
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
@@ -16,9 +16,9 @@ public ServiceStatusEnum ServiceStatus { get; set; }
 
 ### Zie ook
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [LoanAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

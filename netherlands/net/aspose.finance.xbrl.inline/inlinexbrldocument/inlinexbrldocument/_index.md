@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.InlineXbrlDocument
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument constructeur. Initialiseert een nieuw exemplaar vanInlineXbrlDocument klasse en open een bestand.
+title: "InlineXbrlDocument"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument klasse en opent een bestand."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/inlinexbrldocument/
 ---
-## InlineXbrlDocument(string) {#constructor_2}
+## InlineXbrlDocument(string) {#constructor}
 
-Initialiseert een nieuw exemplaar van[`InlineXbrlDocument`](../) klasse en open een bestand.
+Initialiseert een nieuw exemplaar van de [`InlineXbrlDocument`](../../inlinexbrldocument) klasse en opent een bestand.
 
 ```csharp
 public InlineXbrlDocument(string fileName)
@@ -20,35 +20,15 @@ public InlineXbrlDocument(string fileName)
 
 ### Zie ook
 
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## InlineXbrlDocument(Stream) {#constructor}
+## InlineXbrlDocument(string, LoadOptions) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van[`InlineXbrlDocument`](../) class en opent het met een stream..
-
-```csharp
-public InlineXbrlDocument(Stream stream)
-```
-
-| Parameter | Type | Beschrijving |
-| --- | --- | --- |
-| stream | Stream | De bestandsstroom. |
-
-### Zie ook
-
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
-
----
-
-## InlineXbrlDocument(string, LoadOptions) {#constructor_3}
-
-Initialiseert een nieuw exemplaar van[`InlineXbrlDocument`](../) klasse en open een bestand.
+Initialiseert een nieuw exemplaar van de [`InlineXbrlDocument`](../../inlinexbrldocument) klasse en opent een bestand.
 
 ```csharp
 public InlineXbrlDocument(string fileName, LoadOptions options)
@@ -61,31 +41,9 @@ public InlineXbrlDocument(string fileName, LoadOptions options)
 
 ### Zie ook
 
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## InlineXbrlDocument(Stream, LoadOptions) {#constructor_1}
-
-Initialiseert een nieuw exemplaar van[`InlineXbrlDocument`](../) class en opent het met een stream.
-
-```csharp
-public InlineXbrlDocument(Stream stream, LoadOptions options)
-```
-
-| Parameter | Type | Beschrijving |
-| --- | --- | --- |
-| stream | Stream | De bestandsnaam. |
-| options | LoadOptions | De laadopties. |
-
-### Zie ook
-
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
-
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

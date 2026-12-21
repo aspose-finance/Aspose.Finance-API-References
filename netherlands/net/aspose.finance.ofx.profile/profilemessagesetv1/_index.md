@@ -1,7 +1,7 @@
 ---
-title: Class ProfileMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSetV1 klas. 
+title: "ProfileMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: 
 type: docs
 weight: 4710
 url: /nl/net/aspose.finance.ofx.profile/profilemessagesetv1/
@@ -12,22 +12,22 @@ url: /nl/net/aspose.finance.ofx.profile/profilemessagesetv1/
 public class ProfileMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ProfileMessageSetV1](profilemessagesetv1/)() | Initialiseert een nieuw exemplaar van`ProfileMessageSetV1` klasse. |
+| [ProfileMessageSetV1](profilemessagesetv1)() | Initialiseert een nieuw exemplaar van de [`ProfileMessageSetV1`](../profilemessagesetv1) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Haalt of stelt de[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Geeft of stelt de [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

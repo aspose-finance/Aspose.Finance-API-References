@@ -1,29 +1,29 @@
 ---
-title: Enum SellTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.SellTypeEnum opsomming. Verkooptype opsomming.
+title: "SellTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Verkooptype enum."
 type: docs
 weight: 3550
 url: /nl/net/aspose.finance.ofx.investment/selltypeenum/
 ---
 ## SellTypeEnum enumeration
 
-Verkooptype opsomming.
+Verkooptype enum.
 
 ```csharp
 public enum SellTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| SELL | `0` | Verkoop |
+| SELL | `0` | Verkopen |
 | SELLSHORT | `1` | Short verkopen |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

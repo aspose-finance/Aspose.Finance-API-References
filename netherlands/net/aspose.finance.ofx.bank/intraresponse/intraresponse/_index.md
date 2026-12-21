@@ -1,14 +1,14 @@
 ---
-title: IntraResponse.IntraResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraResponse constructeur. Initialiseert een nieuw exemplaar vanIntraResponse klasse.
+title: "IntraResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van IntraResponseaspose.finance.ofx.bank/intraresponse class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/intraresponse/intraresponse/
 ---
 ## IntraResponse constructor
 
-Initialiseert een nieuw exemplaar van[`IntraResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`IntraResponse`](../../intraresponse) class.
 
 ```csharp
 public IntraResponse()
@@ -16,8 +16,8 @@ public IntraResponse()
 
 ### Zie ook
 
-* class [IntraResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* montage [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

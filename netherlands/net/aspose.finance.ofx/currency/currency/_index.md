@@ -1,14 +1,14 @@
 ---
-title: Currency.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: Currency constructeur. Initialiseert een nieuw exemplaar vanCurrency klasse.
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Currencyaspose.finance.ofx/currency class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/currency/currency/
 ---
 ## Currency constructor
 
-Initialiseert een nieuw exemplaar van[`Currency`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Currency`](../../currency) class.
 
 ```csharp
 public Currency()
@@ -16,8 +16,8 @@ public Currency()
 
 ### Zie ook
 
-* class [Currency](../)
-* naamruimte [Aspose.Finance.Ofx](../../currency/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

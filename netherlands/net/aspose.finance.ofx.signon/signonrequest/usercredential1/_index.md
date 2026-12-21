@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.UserCredential1
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonRequest eigendom. Haalt of stelt de aanvullende gebruikersreferenties in die vereist zijn door de server.
+title: "UserCredential1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de extra gebruikersreferentie in die door de server vereist is."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx.signon/signonrequest/usercredential1/
 ---
 ## SignonRequest.UserCredential1 property
 
-Haalt of stelt de aanvullende gebruikersreferenties in die vereist zijn door de server.
+Geeft of stelt de extra gebruikersreferentie in die door de server vereist is.
 
 ```csharp
 public string UserCredential1 { get; set; }
@@ -16,8 +16,8 @@ public string UserCredential1 { get; set; }
 
 ### Zie ook
 
-* class [SignonRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* montage [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

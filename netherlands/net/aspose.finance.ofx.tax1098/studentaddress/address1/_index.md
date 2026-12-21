@@ -1,14 +1,14 @@
 ---
-title: StudentAddress.Address1
-second_title: Aspose.Finance voor .NET API-referentie
-description: StudentAddress eigendom. Haalt of stelt het studentenadres in regel 1.
+title: "Address1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt regel 1 van het studentadres op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.tax1098/studentaddress/address1/
 ---
 ## StudentAddress.Address1 property
 
-Haalt of stelt het studentenadres in, regel 1.
+Haalt het studentadres op, regel 1, of stelt deze in.
 
 ```csharp
 public string Address1 { get; set; }
@@ -16,8 +16,8 @@ public string Address1 { get; set; }
 
 ### Zie ook
 
-* class [StudentAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* montage [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

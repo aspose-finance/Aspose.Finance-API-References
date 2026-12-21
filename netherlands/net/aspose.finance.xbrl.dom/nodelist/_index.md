@@ -1,14 +1,14 @@
 ---
-title: Class NodeList
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Dom.NodeList klas. De lijst met knooppunten.
+title: "NodeList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De lijst van nodes."
 type: docs
 weight: 7470
 url: /nl/net/aspose.finance.xbrl.dom/nodelist/
 ---
 ## NodeList class
 
-De lijst met knooppunten.
+De lijst van nodes.
 
 ```csharp
 public class NodeList : IEnumerable<Node>
@@ -18,20 +18,20 @@ public class NodeList : IEnumerable<Node>
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Item](../../aspose.finance.xbrl.dom/nodelist/item/) { get; } | Haalt het knooppunt op bij de opgegeven index in de lijst. |
-| [Length](../../aspose.finance.xbrl.dom/nodelist/length/) { get; } | Haalt het aantal knooppunten in de lijst op. |
+| [Item](../../aspose.finance.xbrl.dom/nodelist/item) { get; } | Haalt het knooppunt op op de opgegeven index in de lijst. |
+| [Length](../../aspose.finance.xbrl.dom/nodelist/length) { get; } | Haalt het aantal knooppunten in de lijst op. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/nodelist/add/)(Node) | Voegt het knooppunt toe aan het einde van de lijst. |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator/)() | Retourneert een teller die de lijst herhaalt. |
+| [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | Voegt het knooppunt toe aan het einde van de lijst. |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | Retourneert een enumerator die door de lijst iterereert. |
 
 ### Zie ook
 
-* class [Node](../node/)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom/)
-* montage [Aspose.Finance](../../)
+* class [Node](../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

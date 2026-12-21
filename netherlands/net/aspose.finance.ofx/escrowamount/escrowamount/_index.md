@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowAmount constructeur. Initialiseert een nieuw exemplaar vanEscrowAmount klasse.
+title: "EscrowAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van EscrowAmountaspose.finance.ofx/escrowamount klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/escrowamount/escrowamount/
 ---
 ## EscrowAmount constructor
 
-Initialiseert een nieuw exemplaar van[`EscrowAmount`](../) klasse.
+Initialiseert een nieuw exemplaar van [`EscrowAmount`](../../escrowamount) klasse.
 
 ```csharp
 public EscrowAmount()
@@ -16,8 +16,8 @@ public EscrowAmount()
 
 ### Zie ook
 
-* class [EscrowAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../escrowamount/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

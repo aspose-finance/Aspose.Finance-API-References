@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.AccountFormat
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillerInfo eigendom. Haalt of stelt de reguliere expressie in die het formaat van het rekeningnummer beschrijft.
+title: "AccountFormat"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de reguliere expressie die het rekeningnummerformaat beschrijft op of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billerdirectory/billerinfo/accountformat/
 ---
 ## BillerInfo.AccountFormat property
 
-Haalt of stelt de reguliere expressie in die het formaat van het rekeningnummer beschrijft.
+Haalt de reguliere expressie die het rekeningnummerformaat beschrijft op of stelt deze in.
 
 ```csharp
 public string AccountFormat { get; set; }
@@ -16,8 +16,8 @@ public string AccountFormat { get; set; }
 
 ### Zie ook
 
-* class [BillerInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

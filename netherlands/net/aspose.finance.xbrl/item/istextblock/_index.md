@@ -1,7 +1,7 @@
 ---
-title: Item.IsTextBlock
-second_title: Aspose.Finance voor .NET API-referentie
-description: Item methode. Controleer of dit item een tekstblok is.
+title: "IsTextBlock"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Controleer of dit item een tekstblok is."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.xbrl/item/istextblock/
@@ -14,14 +14,14 @@ Controleer of dit item een tekstblok is.
 public bool IsTextBlock()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Als het een tekstblok is, retourneert u ture; anders vals.
+Als het een tekstblok is, retourneer true; anders false.
 
 ### Zie ook
 
-* class [Item](../)
-* naamruimte [Aspose.Finance.Xbrl](../../item/)
-* montage [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

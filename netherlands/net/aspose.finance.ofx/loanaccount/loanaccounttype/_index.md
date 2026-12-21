@@ -1,14 +1,14 @@
 ---
-title: LoanAccount.LoanAccountType
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccount eigendom. Haalt het accounttype op of stelt het in.
+title: "LoanAccountType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het accounttype in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/loanaccount/loanaccounttype/
 ---
 ## LoanAccount.LoanAccountType property
 
-Haalt het accounttype op of stelt het in.
+Haalt of stelt het accounttype in.
 
 ```csharp
 public LoanAccountEnum LoanAccountType { get; set; }
@@ -16,9 +16,9 @@ public LoanAccountEnum LoanAccountType { get; set; }
 
 ### Zie ook
 
-* enum [LoanAccountEnum](../../loanaccountenum/)
-* class [LoanAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccount/)
-* montage [Aspose.Finance](../../../)
+* enum [LoanAccountEnum](../../loanaccountenum)
+* class [LoanAccount](../../loanaccount)
+* namespace [Aspose.Finance.Ofx](../../loanaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

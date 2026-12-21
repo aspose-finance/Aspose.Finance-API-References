@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRef.LinkbaseRef
-second_title: Aspose.Finance voor .NET API-referentie
-description: LinkbaseRef constructeur. Initialiseert een nieuw exemplaar vanLinkbaseRef klasse.
+title: "LinkbaseRef"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de LinkbaseRefaspose.finance.xbrl/linkbaseref klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/linkbaseref/linkbaseref/
 ---
 ## LinkbaseRef constructor
 
-Initialiseert een nieuw exemplaar van[`LinkbaseRef`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LinkbaseRef`](../../linkbaseref) klasse.
 
 ```csharp
 public LinkbaseRef()
@@ -16,8 +16,8 @@ public LinkbaseRef()
 
 ### Zie ook
 
-* class [LinkbaseRef](../)
-* naamruimte [Aspose.Finance.Xbrl](../../linkbaseref/)
-* montage [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

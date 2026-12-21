@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.BillerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerRequest eigendom. Haalt of stelt de ID van deze factuurafzender in bij deze factuuruitgever.
+title: "BillerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID van deze facturist bij deze factuuruitgever op of stelt deze in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/billerid/
 ---
 ## FindBillerRequest.BillerId property
 
-Haalt of stelt de ID van deze factuurafzender in bij deze factuuruitgever.
+Haalt de ID van deze facturist bij deze factuuruitgever op of stelt deze in.
 
 ```csharp
 public string BillerId { get; set; }
@@ -16,8 +16,8 @@ public string BillerId { get; set; }
 
 ### Zie ook
 
-* class [FindBillerRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* montage [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

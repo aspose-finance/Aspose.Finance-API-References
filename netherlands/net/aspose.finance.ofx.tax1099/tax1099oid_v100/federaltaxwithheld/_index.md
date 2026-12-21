@@ -1,14 +1,14 @@
 ---
-title: Tax1099OID_V100.FederalTaxWithheld
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099OID_V100 eigendom. Krijgt of stelt de ingehouden federale inkomstenbelasting in.
+title: "FederalTaxWithheld"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ingehouden federale inkomstenbelasting in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099oid_v100/federaltaxwithheld/
 ---
 ## Tax1099OID_V100.FederalTaxWithheld property
 
-Krijgt of stelt de ingehouden federale inkomstenbelasting in.
+Haalt op of stelt de ingehouden federale inkomstenbelasting in.
 
 ```csharp
 public string FederalTaxWithheld { get; set; }
@@ -16,8 +16,8 @@ public string FederalTaxWithheld { get; set; }
 
 ### Zie ook
 
-* class [Tax1099OID_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

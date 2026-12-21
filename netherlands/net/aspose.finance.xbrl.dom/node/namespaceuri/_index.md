@@ -1,14 +1,14 @@
 ---
-title: Node.NamespaceURI
-second_title: Aspose.Finance voor .NET API-referentie
-description: Node eigendom. Haalt de naamruimteURI van dit knooppunt op.
+title: "NamespaceURI"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de namespace-URI van dit knooppunt op."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl.dom/node/namespaceuri/
 ---
 ## Node.NamespaceURI property
 
-Haalt de naamruimte-URI van dit knooppunt op.
+Haalt de namespace-URI van dit knooppunt op.
 
 ```csharp
 public virtual string NamespaceURI { get; }
@@ -16,8 +16,8 @@ public virtual string NamespaceURI { get; }
 
 ### Zie ook
 
-* class [Node](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../node/)
-* montage [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

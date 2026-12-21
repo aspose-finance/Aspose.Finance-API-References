@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.TransferDestination
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardAccountInfo eigendom. als account is ingeschakeld als bestemming voor een intra of interbancaire overschrijving ja anders nee.
+title: "TransferDestination"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "indien de rekening is ingeschakeld als bestemming voor een intra-bank- of interbank-overdracht ja, anders nee."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/creditcardaccountinfo/transferdestination/
 ---
 ## CreditCardAccountInfo.TransferDestination property
 
-als account is ingeschakeld als bestemming voor een intra- of interbancaire overschrijving, ja, anders nee.
+Als de rekening is ingeschakeld als bestemming voor een intrabank‑ of interbank‑overdracht, ja, anders, nee.
 
 ```csharp
 public bool TransferDestination { get; set; }
@@ -16,8 +16,8 @@ public bool TransferDestination { get; set; }
 
 ### Zie ook
 
-* class [CreditCardAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

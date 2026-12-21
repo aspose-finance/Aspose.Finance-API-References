@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransaction eigendom. Haalt of stelt deCurrency .
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de Currencyaspose.finance.ofx/pendingtransaction/currency op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/pendingtransaction/currency/
 ---
 ## PendingTransaction.Currency property
 
-Haalt of stelt de`Currency` .
+Geeft of stelt de `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../currency/)
-* class [PendingTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

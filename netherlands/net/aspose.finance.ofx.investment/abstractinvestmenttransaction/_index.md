@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentTransaction
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentTransaction klas. Abstracte basisklasse van investeringstransacties niet kopen/verkopen gerelateerde klassen.
+title: "AbstractInvestmentTransaction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse van investeringstransacties die niet gerelateerd zijn aan koop/verkoop."
 type: docs
 weight: 2640
 url: /nl/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/
 ---
 ## AbstractInvestmentTransaction class
 
-Abstracte basisklasse van investeringstransacties (niet kopen/verkopen) gerelateerde klassen.
+Abstracte basisklasse van gerelateerde klassen voor beleggingstransacties (geen aankoop/verkopen).
 
 ```csharp
 public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
@@ -18,12 +18,12 @@ public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | Haalt of stelt de[`InvestmentTransaction`](./investmenttransaction/) . |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Haalt op of stelt de [`InvestmentTransaction`](./investmenttransaction) in. |
 
 ### Zie ook
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

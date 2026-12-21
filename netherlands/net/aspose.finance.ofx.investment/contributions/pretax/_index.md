@@ -1,14 +1,14 @@
 ---
-title: Contributions.PreTax
-second_title: Aspose.Finance voor .NET API-referentie
-description: Contributions eigendom. Krijgt of stelt de bijdrage vóór belasting in.
+title: "PreTax"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de pre-belastingbijdrage in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.investment/contributions/pretax/
 ---
 ## Contributions.PreTax property
 
-Krijgt of stelt de bijdrage vóór belasting in.
+Haalt op of stelt de pre-belastingbijdrage in.
 
 ```csharp
 public string PreTax { get; set; }
@@ -16,8 +16,8 @@ public string PreTax { get; set; }
 
 ### Zie ook
 
-* class [Contributions](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../contributions/)
-* montage [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

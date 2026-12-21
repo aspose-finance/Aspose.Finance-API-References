@@ -1,35 +1,35 @@
 ---
-title: Class IntraCancellationResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.IntraCancellationResponse klas. Reactieklasse annulering intrabankoverschrijving.
+title: "IntraCancellationResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Intrabankoverdracht annuleringsresponsklasse."
 type: docs
 weight: 440
 url: /nl/net/aspose.finance.ofx.bank/intracancellationresponse/
 ---
 ## IntraCancellationResponse class
 
-Reactieklasse annulering intrabankoverschrijving.
+Intrabankoverdracht annuleringsresponsklasse.
 
 ```csharp
 public class IntraCancellationResponse : AbstractIntraResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IntraCancellationResponse](intracancellationresponse/)() | Initialiseert een nieuw exemplaar van`IntraCancellationResponse` klasse. |
+| [IntraCancellationResponse](intracancellationresponse)() | Initialiseert een nieuw exemplaar van [`IntraCancellationResponse`](../intracancellationresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid/) { get; set; } | Haalt of stelt de ID in van de overdracht die de gebruiker wil annuleren. |
+| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid) { get; set; } | Haalt op of stelt de ID van de overdracht in die de gebruiker wil annuleren. |
 
 ### Zie ook
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

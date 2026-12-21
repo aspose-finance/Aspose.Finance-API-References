@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowInsurance
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowAmount eigendom. Krijgt of bepaalt het bedrag van de verzekering dat opzij is gezet in Escrow.
+title: "EscrowInsurance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het bedrag aan verzekering in dat in escrow wordt gereserveerd."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/escrowamount/escrowinsurance/
 ---
 ## EscrowAmount.EscrowInsurance property
 
-Krijgt of bepaalt het bedrag van de verzekering dat opzij is gezet in Escrow.
+Haalt op of stelt het bedrag aan verzekering in dat in escrow wordt gereserveerd.
 
 ```csharp
 public string EscrowInsurance { get; set; }
@@ -16,8 +16,8 @@ public string EscrowInsurance { get; set; }
 
 ### Zie ook
 
-* class [EscrowAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../escrowamount/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.CreateInlineXbrlElement
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument methode. Creëert een inline xbrl element.
+title: "CreateInlineXbrlElement"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Maakt een inline xbrl-element aan."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement/
 ---
 ## InlineXbrlDocument.CreateInlineXbrlElement method
 
-Creëert een inline xbrl element.
+Maakt een inline xbrl-element aan.
 
 ```csharp
 public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = null)
@@ -16,18 +16,18 @@ public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = nu
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | De lokale naam van het inline xbrl-element. |
-| prefix | String | Het inline xbrl-elementvoorvoegsel. |
+| naam | String | De lokale naam van het inline XBRL-element. |
+| prefix | String | Het prefix van het inline XBRL-element. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het gemaakte inline xbrl-element.
+Het gemaakte inline XBRL-element.
 
 ### Zie ook
 
-* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.Address3
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountHolderType eigendom. Haalt adresregel 3 op of stelt deze in.
+title: "Adres3"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de adresregel 3 op of stelt deze in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/accountholdertype/address3/
 ---
 ## AccountHolderType.Address3 property
 
-Haalt adresregel 3 op of stelt deze in.
+Haalt de adresregel 3 op of stelt deze in.
 
 ```csharp
 public string Address3 { get; set; }
@@ -16,8 +16,8 @@ public string Address3 { get; set; }
 
 ### Zie ook
 
-* class [AccountHolderType](../)
-* naamruimte [Aspose.Finance.Ofx](../../accountholdertype/)
-* montage [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

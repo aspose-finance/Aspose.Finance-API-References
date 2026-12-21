@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.FindBillerRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerRequest constructeur. Initialiseert een nieuw exemplaar vanFindBillerRequest klasse.
+title: "FindBillerRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van FindBillerRequestaspose.finance.ofx.billerdirectory/findbillerrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/findbillerrequest/
 ---
 ## FindBillerRequest constructor
 
-Initialiseert een nieuw exemplaar van[`FindBillerRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`FindBillerRequest`](../../findbillerrequest) klasse.
 
 ```csharp
 public FindBillerRequest()
@@ -16,8 +16,8 @@ public FindBillerRequest()
 
 ### Zie ook
 
-* class [FindBillerRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* montage [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

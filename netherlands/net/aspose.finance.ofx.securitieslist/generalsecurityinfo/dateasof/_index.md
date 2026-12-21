@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.DateAsOf
-second_title: Aspose.Finance voor .NET API-referentie
-description: GeneralSecurityInfo eigendom. Ontvangt of stelt de datum in vanaf voor de eenheidsprijs.
+title: "DateAsOf"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de datum in voor de eenheidsprijs."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/dateasof/
 ---
 ## GeneralSecurityInfo.DateAsOf property
 
-Ontvangt of stelt de datum in vanaf voor de eenheidsprijs.
+Haalt op of stelt de datum in voor de eenheidsprijs.
 
 ```csharp
 public string DateAsOf { get; set; }
@@ -16,8 +16,8 @@ public string DateAsOf { get; set; }
 
 ### Zie ook
 
-* class [GeneralSecurityInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* montage [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

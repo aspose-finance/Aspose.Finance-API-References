@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraCancellationResponse.RecurringIntraCancellationResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraCancellationResponse constructeur. Initialiseert een nieuw exemplaar vanRecurringIntraCancellationResponse klasse.
+title: "RecurringIntraCancellationResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringintracancellationresponse/
 ---
 ## RecurringIntraCancellationResponse constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringIntraCancellationResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse) klasse.
 
 ```csharp
 public RecurringIntraCancellationResponse()
@@ -16,8 +16,8 @@ public RecurringIntraCancellationResponse()
 
 ### Zie ook
 
-* class [RecurringIntraCancellationResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

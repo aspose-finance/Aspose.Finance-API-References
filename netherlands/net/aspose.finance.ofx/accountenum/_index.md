@@ -1,7 +1,7 @@
 ---
-title: Enum AccountEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AccountEnum opsomming. Het rekeningtype enum.
+title: "AccountEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Het rekeningtype enum."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx/accountenum/
@@ -14,19 +14,19 @@ Het rekeningtype enum.
 public enum AccountEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| CHECKING | `0` | Controletype |
-| SAVINGS | `1` | Besparingstype |
-| MONEYMRKT | `2` | Type geldmarkt |
-| CREDITLINE | `3` | Kredietlijn Type |
-| CD | `4` | Type depositocertificaat |
+| CHECKING | `0` | Betaalrekeningtype |
+| SAVINGS | `1` | Spaarrekeningtype |
+| MONEYMRKT | `2` | Money Market-type |
+| CREDITLINE | `3` | Kredietlijntype |
+| CD | `4` | Deposito certificaattype |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

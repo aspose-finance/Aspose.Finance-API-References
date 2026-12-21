@@ -1,14 +1,14 @@
 ---
-title: InterTransferResponseMessageSetV1.RecurringInterTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterTransferResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanRecurringInterTransactionResponse .
+title: "RecurringInterTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/intertransferresponsemessagesetv1/recurringintertransactionresponses/
 ---
 ## InterTransferResponseMessageSetV1.RecurringInterTransactionResponses property
 
-Haalt of stelt de collectie van[`RecurringInterTransactionResponse`](../../../aspose.finance.ofx.intertransfer/recurringintertransactionresponse/) .
+Haalt op of stelt de collectie van [`RecurringInterTransactionResponse`](../../../aspose.finance.ofx.intertransfer/recurringintertransactionresponse).
 
 ```csharp
 public List<RecurringInterTransactionResponse> RecurringInterTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<RecurringInterTransactionResponse> RecurringInterTransactionResponse
 
 ### Zie ook
 
-* class [RecurringInterTransactionResponse](../../../aspose.finance.ofx.intertransfer/recurringintertransactionresponse/)
-* class [InterTransferResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../../aspose.finance.ofx.intertransfer/recurringintertransactionresponse)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

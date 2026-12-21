@@ -1,14 +1,14 @@
 ---
-title: LoanTransactionList.LoanTransactionList
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanTransactionList constructeur. Initialiseert een nieuw exemplaar vanLoanTransactionList klasse.
+title: "LoanTransactionList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse LoanTransactionListaspose.finance.ofx.loan/loantransactionlist."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/loantransactionlist/loantransactionlist/
 ---
 ## LoanTransactionList constructor
 
-Initialiseert een nieuw exemplaar van[`LoanTransactionList`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`LoanTransactionList`](../../loantransactionlist).
 
 ```csharp
 public LoanTransactionList()
@@ -16,8 +16,8 @@ public LoanTransactionList()
 
 ### Zie ook
 
-* class [LoanTransactionList](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* montage [Aspose.Finance](../../../)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionList.AmortizationTransactionList
-second_title: Aspose.Finance voor .NET API-referentie
-description: AmortizationTransactionList constructeur. Initialiseert een nieuw exemplaar vanAmortizationTransactionList klasse.
+title: "AmortizationTransactionList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van AmortizationTransactionListaspose.finance.ofx.loan/amortizationtransactionlist klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactionlist/
 ---
 ## AmortizationTransactionList constructor
 
-Initialiseert een nieuw exemplaar van[`AmortizationTransactionList`](../) klasse.
+Initialiseert een nieuw exemplaar van [`AmortizationTransactionList`](../../amortizationtransactionlist) klasse.
 
 ```csharp
 public AmortizationTransactionList()
@@ -16,8 +16,8 @@ public AmortizationTransactionList()
 
 ### Zie ook
 
-* class [AmortizationTransactionList](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../amortizationtransactionlist/)
-* montage [Aspose.Finance](../../../)
+* class [AmortizationTransactionList](../../amortizationtransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

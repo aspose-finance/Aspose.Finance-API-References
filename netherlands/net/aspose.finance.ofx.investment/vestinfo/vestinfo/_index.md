@@ -1,14 +1,14 @@
 ---
-title: VestInfo.VestInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: VestInfo constructeur. Initialiseert een nieuw exemplaar vanVestInfo klasse.
+title: "VestInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van VestInfoaspose.finance.ofx.investment/vestinfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/vestinfo/vestinfo/
 ---
 ## VestInfo constructor
 
-Initialiseert een nieuw exemplaar van[`VestInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`VestInfo`](../../vestinfo) klasse.
 
 ```csharp
 public VestInfo()
@@ -16,8 +16,8 @@ public VestInfo()
 
 ### Zie ook
 
-* class [VestInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* montage [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Balance.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: Balance eigendom. Krijgt of stelt de balanswaarde in.
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de balanswaarde in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx/balance/value/
 ---
 ## Balance.Value property
 
-Krijgt of stelt de balanswaarde in.
+Haalt of stelt de balanswaarde in.
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [Balance](../)
-* naamruimte [Aspose.Finance.Ofx](../../balance/)
-* montage [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

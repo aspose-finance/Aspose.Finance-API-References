@@ -1,14 +1,14 @@
 ---
-title: RecurringInterTransactionResponse.RecurringInterTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringInterTransactionResponse constructeur. Initialiseert een nieuw exemplaar vanRecurringInterTransactionResponse klasse.
+title: "RecurringInterTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.intertransfer/recurringintertransactionresponse/recurringintertransactionresponse/
 ---
 ## RecurringInterTransactionResponse constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringInterTransactionResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse) class.
 
 ```csharp
 public RecurringInterTransactionResponse()
@@ -16,8 +16,8 @@ public RecurringInterTransactionResponse()
 
 ### Zie ook
 
-* class [RecurringInterTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

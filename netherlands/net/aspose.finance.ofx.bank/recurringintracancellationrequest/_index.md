@@ -1,36 +1,36 @@
 ---
-title: Class RecurringIntraCancellationRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.RecurringIntraCancellationRequest klas. Terugkerende annuleringsverzoek voor intrabankoverschrijving klasse.
+title: "RecurringIntraCancellationRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Terugkerende intrabankoverdracht annuleringsaanvraagklasse."
 type: docs
 weight: 530
 url: /nl/net/aspose.finance.ofx.bank/recurringintracancellationrequest/
 ---
 ## RecurringIntraCancellationRequest class
 
-Terugkerende annuleringsverzoek voor intrabankoverschrijving klasse.
+Terugkerende intrabankoverdracht annuleringsaanvraagklasse.
 
 ```csharp
 public class RecurringIntraCancellationRequest : AbstractRecurringIntraRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringIntraCancellationRequest](recurringintracancellationrequest/)() | Initialiseert een nieuw exemplaar van`RecurringIntraCancellationRequest` klasse. |
+| [RecurringIntraCancellationRequest](recurringintracancellationrequest)() | Initialiseert een nieuw exemplaar van de klasse [`RecurringIntraCancellationRequest`](../recurringintracancellationrequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending/) { get; set; } | Haalt de vlag voor annuleren in afwachting op of stelt deze in. Zo ja, dan moet de server alle lopende en niet-gespawnde overdrachten annuleren. Zo nee, dan moet de server alleen het model annuleren (en niet-gespawnde overdrachten). |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationrequest/recurringserverid/) { get; set; } | Haalt of stelt de ID in die door de server is toegewezen aan het model dat wordt geannuleerd. |
+| [CancelPending](../../aspose.finance.ofx.bank/recurringintracancellationrequest/cancelpending) { get; set; } | Geeft of stelt de annuleer‑in‑wachtrij‑vlag in. Indien ja, moet de server alle wachtende en niet‑gegenereerde overboekingen annuleren. Indien nee, moet de server alleen het model(and unspawned transfers) annuleren. |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintracancellationrequest/recurringserverid) { get; set; } | Haalt op of stelt de ID in die door de server aan het te annuleren model is toegewezen. |
 
 ### Zie ook
 
-* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest/)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraCancellationResponse.CancelPending
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraCancellationResponse eigendom. Haalt de vlag voor annuleren in afwachting op of stelt deze in. Ja als de client de server heeft gevraagd om alle lopende en nietgespawnde overdrachten te annuleren. Nee als de client heeft gevraagd dat de server alleen nietgespawnde overdrachten annuleert.
+title: "CancelPending"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de annuleer-in-wachtrij-vlag in. Ja als de client heeft gevraagd dat de server alle wachtende en niet-gegenereerde overdrachten annuleert. Nee als de client heeft gevraagd dat de server alleen niet-gegenereerde overdrachten annuleert."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.bank/recurringintracancellationresponse/cancelpending/
 ---
 ## RecurringIntraCancellationResponse.CancelPending property
 
-Haalt de vlag voor annuleren in afwachting op of stelt deze in. Ja, als de client de server heeft gevraagd om alle lopende en niet-gespawnde overdrachten te annuleren. Nee als de client heeft gevraagd dat de server alleen niet-gespawnde overdrachten annuleert.
+Haalt op of stelt de annuleer-in-wachtrij-vlag in. Ja als de client heeft gevraagd dat de server alle wachtende en niet-gegenereerde overdrachten annuleert. Nee als de client heeft gevraagd dat de server alleen niet-gegenereerde overdrachten annuleert.
 
 ```csharp
 public bool CancelPending { get; set; }
@@ -16,8 +16,8 @@ public bool CancelPending { get; set; }
 
 ### Zie ook
 
-* class [RecurringIntraCancellationResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

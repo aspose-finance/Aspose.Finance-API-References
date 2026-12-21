@@ -1,14 +1,14 @@
 ---
-title: InvestmentClosing.FITransactionId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentClosing eigendom. Haalt de unieke identifier voor deze instructie op of stelt deze in.
+title: "FITransactionId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de unieke identificatie voor dit afschrift in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/investmentclosing/fitransactionid/
 ---
 ## InvestmentClosing.FITransactionId property
 
-Haalt de unieke identifier voor deze instructie op of stelt deze in.
+Haalt op of stelt de unieke identificatie voor dit afschrift in.
 
 ```csharp
 public string FITransactionId { get; set; }
@@ -16,8 +16,8 @@ public string FITransactionId { get; set; }
 
 ### Zie ook
 
-* class [InvestmentClosing](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentclosing/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentClosing](../../investmentclosing)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Metered.Metered
-second_title: Aspose.Finance voor .NET API-referentie
-description: Metered constructeur. Initialiseert een nieuwe instantie van deze klasse.
+title: "Gemeten"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van deze klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance/metered/metered/
 ---
 ## Metered constructor
 
-Initialiseert een nieuwe instantie van deze klasse.
+Initialiseert een nieuw exemplaar van deze klasse.
 
 ```csharp
 public Metered()
@@ -16,8 +16,8 @@ public Metered()
 
 ### Zie ook
 
-* class [Metered](../)
-* naamruimte [Aspose.Finance](../../metered/)
-* montage [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

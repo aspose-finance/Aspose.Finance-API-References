@@ -1,14 +1,14 @@
 ---
-title: ClientEnroll.ClientEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: ClientEnroll constructeur. Initialiseert een nieuw exemplaar vanClientEnroll klasse.
+title: "ClientEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ClientEnrollaspose.finance.ofx.profile/clientenroll klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/clientenroll/clientenroll/
 ---
 ## ClientEnroll constructor
 
-Initialiseert een nieuw exemplaar van[`ClientEnroll`](../) klasse.
+Initialiseert een nieuw exemplaar van [`ClientEnroll`](../../clientenroll) klasse.
 
 ```csharp
 public ClientEnroll()
@@ -16,8 +16,8 @@ public ClientEnroll()
 
 ### Zie ook
 
-* class [ClientEnroll](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../clientenroll/)
-* montage [Aspose.Finance](../../../)
+* class [ClientEnroll](../../clientenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../clientenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

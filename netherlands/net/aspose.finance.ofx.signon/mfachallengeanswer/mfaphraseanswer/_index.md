@@ -1,14 +1,14 @@
 ---
-title: MFAChallengeAnswer.MFAPhraseAnswer
-second_title: Aspose.Finance voor .NET API-referentie
-description: MFAChallengeAnswer eigendom. Krijgt of stelt het antwoord van de gebruiker op de uitdagingsvraag in.
+title: "MFAPhraseAnswer"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het antwoord van de gebruiker op de challenge‑vraag in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/
 ---
 ## MFAChallengeAnswer.MFAPhraseAnswer property
 
-Krijgt of stelt het antwoord van de gebruiker op de uitdagingsvraag in.
+Haalt het antwoord van de gebruiker op de uitdagingvraag op of stelt dit in.
 
 ```csharp
 public string MFAPhraseAnswer { get; set; }
@@ -16,8 +16,8 @@ public string MFAPhraseAnswer { get; set; }
 
 ### Zie ook
 
-* class [MFAChallengeAnswer](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* montage [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

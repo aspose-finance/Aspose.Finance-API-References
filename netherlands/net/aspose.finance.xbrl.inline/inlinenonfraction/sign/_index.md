@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction.Sign
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonfraction eigendom. Haalt of zet het teken van deInlineNonfraction .
+title: "Sign"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het teken van de InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonfraction/sign/
 ---
 ## InlineNonfraction.Sign property
 
-Haalt of zet het teken van de[`InlineNonfraction`](../) .
+Haalt of stelt het teken van de [`InlineNonfraction`](../../inlinenonfraction) in.
 
 ```csharp
 public string Sign { get; set; }
@@ -16,8 +16,8 @@ public string Sign { get; set; }
 
 ### Zie ook
 
-* class [InlineNonfraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* montage [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

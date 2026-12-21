@@ -1,14 +1,14 @@
 ---
-title: PaymentInfo.PayeeAccount
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentInfo eigendom. Krijgt of stelt het gebruikersaccountnummer in bij de begunstigde.
+title: "PayeeAccount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het gebruikersaccountnummer bij de begunstigde in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx.billpay/paymentinfo/payeeaccount/
 ---
 ## PaymentInfo.PayeeAccount property
 
-Krijgt of stelt het gebruikersaccountnummer in bij de begunstigde.
+Haalt op of stelt het gebruikersaccountnummer bij de begunstigde in.
 
 ```csharp
 public string PayeeAccount { get; set; }
@@ -16,8 +16,8 @@ public string PayeeAccount { get; set; }
 
 ### Zie ook
 
-* class [PaymentInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringInterModResponse.ModifyPending
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringInterModResponse eigendom. Haalt de wijzigingswachtvlag op of stelt deze in. Ja als de client de server heeft gevraagd om lopende en toekomstige overdrachten te wijzigen. Nee als de client de server niet heeft gevraagd om lopende en toekomstige overdrachten te wijzigen.
+title: "ModifyPending"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de wijzigings-in-wachtrij-vlag in. Ja als de client heeft gevraagd dat de server wachtende en toekomstige overdrachten wijzigt. Nee als de client niet heeft gevraagd dat de server wachtende en toekomstige overdrachten wijzigt."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending/
 ---
 ## RecurringInterModResponse.ModifyPending property
 
-Haalt de wijzigingswachtvlag op of stelt deze in. Ja als de client de server heeft gevraagd om lopende en toekomstige overdrachten te wijzigen. Nee als de client de server niet heeft gevraagd om lopende en toekomstige overdrachten te wijzigen.
+Haalt op of stelt de wijzigings-in-wachtrij-vlag in. Ja als de client heeft gevraagd dat de server wachtende en toekomstige overdrachten wijzigt. Nee als de client niet heeft gevraagd dat de server wachtende en toekomstige overdrachten wijzigt.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Zie ook
 
-* class [RecurringInterModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringInterModResponse](../../recurringintermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

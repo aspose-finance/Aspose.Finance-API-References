@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.DayPhone
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentNameAddress eigendom. Krijgt of stelt het telefoonnummer van de klant overdag in.
+title: "Dagtelefoon"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het dagtijdtelefoonnummer van de klant in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx/presentmentnameaddress/dayphone/
 ---
 ## PresentmentNameAddress.DayPhone property
 
-Krijgt of stelt het telefoonnummer van de klant overdag in.
+Haalt of stelt het dagtelefoonnummer van de klant in.
 
 ```csharp
 public string DayPhone { get; set; }
@@ -16,8 +16,8 @@ public string DayPhone { get; set; }
 
 ### Zie ook
 
-* class [PresentmentNameAddress](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

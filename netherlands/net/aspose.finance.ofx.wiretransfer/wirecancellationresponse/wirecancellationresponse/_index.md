@@ -1,14 +1,14 @@
 ---
-title: WireCancellationResponse.WireCancellationResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireCancellationResponse constructeur. Initialiseert een nieuw exemplaar vanWireCancellationResponse klasse.
+title: "WireCancellationResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/wirecancellationresponse/
 ---
 ## WireCancellationResponse constructor
 
-Initialiseert een nieuw exemplaar van[`WireCancellationResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`WireCancellationResponse`](../../wirecancellationresponse) klasse.
 
 ```csharp
 public WireCancellationResponse()
@@ -16,8 +16,8 @@ public WireCancellationResponse()
 
 ### Zie ook
 
-* class [WireCancellationResponse](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse/)
-* montage [Aspose.Finance](../../../)
+* class [WireCancellationResponse](../../wirecancellationresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

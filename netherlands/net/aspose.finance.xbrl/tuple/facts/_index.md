@@ -1,14 +1,14 @@
 ---
-title: Tuple.Facts
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tuple eigendom. Haalt de verzameling op vanFact objecten in de tuple.
+title: "Feiten"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van Factaspose.finance.xbrl/fact-objecten op in de tuple."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/tuple/facts/
 ---
 ## Tuple.Facts property
 
-Haalt de verzameling op van[`Fact`](../../fact/) objecten in de tuple.
+Haalt de collectie van [`Fact`](../../fact)-objecten op in de tuple.
 
 ```csharp
 public List<Fact> Facts { get; }
@@ -16,9 +16,9 @@ public List<Fact> Facts { get; }
 
 ### Zie ook
 
-* class [Fact](../../fact/)
-* class [Tuple](../)
-* naamruimte [Aspose.Finance.Xbrl](../../tuple/)
-* montage [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* class [Tuple](../../tuple)
+* namespace [Aspose.Finance.Xbrl](../../tuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

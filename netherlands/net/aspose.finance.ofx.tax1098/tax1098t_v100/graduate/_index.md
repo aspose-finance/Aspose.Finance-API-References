@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100.Graduate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1098T_V100 eigendom. Krijgt of stelt in of afgestudeerde student.
+title: "Afgestudeerde"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt of het een graduate student is."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098t_v100/graduate/
 ---
 ## Tax1098T_V100.Graduate property
 
-Krijgt of stelt in of afgestudeerde student.
+Haalt of stelt of het een graduate student is.
 
 ```csharp
 public bool Graduate { get; set; }
@@ -16,8 +16,8 @@ public bool Graduate { get; set; }
 
 ### Zie ook
 
-* class [Tax1098T_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

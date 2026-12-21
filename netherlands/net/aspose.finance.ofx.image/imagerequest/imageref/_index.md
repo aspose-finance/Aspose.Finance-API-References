@@ -1,14 +1,14 @@
 ---
-title: ImageRequest.ImageRef
-second_title: Aspose.Finance voor .NET API-referentie
-description: ImageRequest eigendom. Haalt de afbeeldingsidentificatie op of stelt deze in.
+title: "ImageRef"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de afbeelding‑identificatie in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.image/imagerequest/imageref/
 ---
 ## ImageRequest.ImageRef property
 
-Haalt de afbeeldingsidentificatie op of stelt deze in.
+Haalt op of stelt de afbeelding‑identificatie in.
 
 ```csharp
 public string ImageRef { get; set; }
@@ -16,8 +16,8 @@ public string ImageRef { get; set; }
 
 ### Zie ook
 
-* class [ImageRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* montage [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

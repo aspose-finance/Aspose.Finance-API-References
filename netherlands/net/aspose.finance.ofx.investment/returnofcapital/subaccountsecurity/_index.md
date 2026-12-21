@@ -1,14 +1,14 @@
 ---
-title: ReturnOfCapital.SubAccountSecurity
-second_title: Aspose.Finance voor .NET API-referentie
-description: ReturnOfCapital eigendom. Haalt of stelt het subaccounttype in voor de beveiliging.
+title: "SubAccountSecurity"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het subaccounttype voor de security in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.investment/returnofcapital/subaccountsecurity/
 ---
 ## ReturnOfCapital.SubAccountSecurity property
 
-Haalt of stelt het subaccounttype in voor de beveiliging.
+Haalt op of stelt het subaccounttype voor de security in.
 
 ```csharp
 public SubAccountEnum SubAccountSecurity { get; set; }
@@ -16,9 +16,9 @@ public SubAccountEnum SubAccountSecurity { get; set; }
 
 ### Zie ook
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [ReturnOfCapital](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* montage [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

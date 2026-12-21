@@ -1,14 +1,14 @@
 ---
-title: CheckMailResponse.UserDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: CheckMailResponse eigendom. Ontvangt of stelt de klantdatum in bij het inchecken.
+title: "UserDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de klantdatum op de cheque in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.bank/checkmailresponse/userdate/
 ---
 ## CheckMailResponse.UserDate property
 
-Ontvangt of stelt de klantdatum in bij het inchecken.
+Haalt op of stelt de klantdatum op de cheque in.
 
 ```csharp
 public string UserDate { get; set; }
@@ -16,8 +16,8 @@ public string UserDate { get; set; }
 
 ### Zie ook
 
-* class [CheckMailResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* montage [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

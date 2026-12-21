@@ -1,31 +1,31 @@
 ---
-title: Enum RelatedEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.RelatedEnum opsomming. Gerelateerde optie transactietype enum.
+title: "RelatedEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Gerelateerd optie‑transactietype enum."
 type: docs
 weight: 3450
 url: /nl/net/aspose.finance.ofx.investment/relatedenum/
 ---
 ## RelatedEnum enumeration
 
-Gerelateerde optie transactietype enum.
+Gerelateerd optie‑transactietype enum.
 
 ```csharp
 public enum RelatedEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| SPREAD | `0` | Spreiding |
+| SPREAD | `0` | Spread |
 | STRADDLE | `1` | Straddle |
-| NONE | `2` | Geen |
-| OTHER | `3` | Andere |
+| NONE | `2` | None |
+| OTHER | `3` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

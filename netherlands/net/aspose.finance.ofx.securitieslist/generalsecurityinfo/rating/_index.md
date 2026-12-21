@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.Rating
-second_title: Aspose.Finance voor .NET API-referentie
-description: GeneralSecurityInfo eigendom. Krijgt of stelt de beoordeling in.
+title: "Beoordeling"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de rating in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/rating/
 ---
 ## GeneralSecurityInfo.Rating property
 
-Krijgt of stelt de beoordeling in.
+Haalt op of stelt de rating in.
 
 ```csharp
 public string Rating { get; set; }
@@ -16,8 +16,8 @@ public string Rating { get; set; }
 
 ### Zie ook
 
-* class [GeneralSecurityInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* montage [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,35 +1,35 @@
 ---
-title: Class Codes
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.TaxW2.Codes klas. Code klasse code en bedrag voor Box 12.
+title: "Codes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Codeklassecode en bedrag voor Box 12."
 type: docs
 weight: 6150
 url: /nl/net/aspose.finance.ofx.taxw2/codes/
 ---
 ## Codes class
 
-Code klasse, code en bedrag voor Box 12.
+Codeklasse, code en bedrag voor vak 12.
 
 ```csharp
 public class Codes
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Codes](codes/)() | Initialiseert een nieuw exemplaar van`Codes` klasse. |
+| [Codes](codes)() | Initialiseert een nieuw exemplaar van de [`Codes`](../codes) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Code](../../aspose.finance.ofx.taxw2/codes/code/) { get; set; } | Krijgt of stelt de box 12-code in. |
-| [CodeAmount](../../aspose.finance.ofx.taxw2/codes/codeamount/) { get; set; } | Haalt of stelt het box 12 entry-dollarbedrag in. |
+| [Code](../../aspose.finance.ofx.taxw2/codes/code) { get; set; } | Haalt op of stelt de code van box 12 in. |
+| [CodeAmount](../../aspose.finance.ofx.taxw2/codes/codeamount) { get; set; } | Haalt op of stelt het dollarbedrag van de invoer in box 12 in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

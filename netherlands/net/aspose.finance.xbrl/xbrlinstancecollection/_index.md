@@ -1,14 +1,14 @@
 ---
-title: Class XbrlInstanceCollection
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.XbrlInstanceCollection klas. Verzameling van XBRLinstanties.
+title: "XbrlInstanceCollection"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Collectie van XBRL‑instanties."
 type: docs
 weight: 8260
 url: /nl/net/aspose.finance.xbrl/xbrlinstancecollection/
 ---
 ## XbrlInstanceCollection class
 
-Verzameling van XBRL-instanties.
+Collectie van XBRL‑instanties.
 
 ```csharp
 public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
@@ -18,21 +18,21 @@ public class XbrlInstanceCollection : IEnumerable<XbrlInstance>
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count/) { get; } | Het aantal XBRL-instanties in deze collectie. |
-| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item/) { get; set; } | Krijgt en zet[`XbrlInstance`](../xbrlinstance/) item op de opgegeven index in de collectie. |
-| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument/) { get; } | Krijgt de[`XbrlDocument`](./xbrldocument/) die deze verzameling XBRL-exemplaren bevat. |
+| [Count](../../aspose.finance.xbrl/xbrlinstancecollection/count) { get; } | Het aantal XBRL-instanties in deze collectie. |
+| [Item](../../aspose.finance.xbrl/xbrlinstancecollection/item) { get; set; } | Haalt op en stelt het [`XbrlInstance`](../xbrlinstance)-item in op de opgegeven index in de collectie. |
+| [XbrlDocument](../../aspose.finance.xbrl/xbrlinstancecollection/xbrldocument) { get; } | Haalt het [`XbrlDocument`](./xbrldocument) op dat deze XBRL-instantiescollectie bevat. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/xbrlinstancecollection/add/)() | Voeg een[`XbrlInstance`](../xbrlinstance/)naar de collectie. |
-| [GetEnumerator](../../aspose.finance.xbrl/xbrlinstancecollection/getenumerator/)() | Retourneert een enumerator die de verzameling herhaalt. |
+| [Add](../../aspose.finance.xbrl/xbrlinstancecollection/add)() | Voeg een [`XbrlInstance`](../xbrlinstance) toe aan de collectie. |
+| [GetEnumerator](../../aspose.finance.xbrl/xbrlinstancecollection/getenumerator)() | Retourneert een enumerator die door de collectie iterereert. |
 
 ### Zie ook
 
-* class [XbrlInstance](../xbrlinstance/)
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* class [XbrlInstance](../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

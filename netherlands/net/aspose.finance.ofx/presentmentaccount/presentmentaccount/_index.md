@@ -1,14 +1,14 @@
 ---
-title: PresentmentAccount.PresentmentAccount
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentAccount constructeur. Initialiseert een nieuw exemplaar vanPresentmentAccount klasse.
+title: "PresentmentAccount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/presentmentaccount/presentmentaccount/
 ---
 ## PresentmentAccount constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentAccount`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`PresentmentAccount`](../../presentmentaccount).
 
 ```csharp
 public PresentmentAccount()
@@ -16,8 +16,8 @@ public PresentmentAccount()
 
 ### Zie ook
 
-* class [PresentmentAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentaccount/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

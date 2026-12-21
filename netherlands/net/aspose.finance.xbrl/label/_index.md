@@ -1,14 +1,14 @@
 ---
-title: Class Label
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Label klas. Deze klasse is eenXlink met brontype. Hoewel elke taxonomie een enkele set elementen definieert die een set bedrijfsrapportageconcepten vertegenwoordigt de door mensen leesbare XBRLdocumentatie voor die concepten inclusief labels tekenreeksen die worden gebruikt als door mensen leesbare namen voor elk concept en andere verklarende documentatie is opgenomen in een resourceelement in het label Linkbase.
+title: "Label"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is een Xlink./xlink met Resource‑type. Hoewel elke taxonomie een enkele set elementen definieert die een set van business‑rapportage‑concepten vertegenwoordigt, wordt de mens‑leesbare XBRL‑documentatie voor die concepten, inclusief labels (strings die worden gebruikt als mens‑leesbare namen voor elk concept) en andere verklarende documentatie, opgeslagen in een resource‑element in de label‑Linkbase."
 type: docs
 weight: 7810
 url: /nl/net/aspose.finance.xbrl/label/
 ---
 ## Label class
 
-Deze klasse is een[`Xlink`](../xlink/) met brontype. Hoewel elke taxonomie een enkele set elementen definieert die een set bedrijfsrapportageconcepten vertegenwoordigt, de door mensen leesbare XBRL-documentatie voor die concepten, inclusief labels (tekenreeksen die worden gebruikt als door mensen leesbare namen voor elk concept) en andere verklarende documentatie, is opgenomen in een resource-element in het label Linkbase.
+Deze klasse is een [`Xlink`](../xlink) met Resource‑type. Hoewel elke taxonomie een enkele set elementen definieert die een set van business‑rapportage‑concepten vertegenwoordigt, wordt de mens‑leesbare XBRL‑documentatie voor die concepten, inclusief labels (strings die worden gebruikt als mens‑leesbare namen voor elk concept) en andere verklarende documentatie, opgeslagen in een resource‑element in de label‑Linkbase.
 
 ```csharp
 public class Label : Resource
@@ -18,17 +18,17 @@ public class Label : Resource
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/resource/id/) { get; set; } | Haalt of stelt de id van de bron in. |
-| [Label](../../aspose.finance.xbrl/resource/label/) { get; set; } | Haalt of stelt het label van de bron in. |
-| [Role](../../aspose.finance.xbrl/resource/role/) { get; set; } | Krijgt of stelt de rol van de resource in. |
-| [Text](../../aspose.finance.xbrl/label/text/) { get; set; } | Haalt de tekst van het label op of stelt deze in. |
-| [Title](../../aspose.finance.xbrl/resource/title/) { get; set; } | Haalt of stelt de titel van de bron in. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Haalt het linktype op. |
+| [Id](../../aspose.finance.xbrl/resource/id) { get; set; } | Haalt de id van de resource op of stelt deze in. |
+| [Label](../../aspose.finance.xbrl/resource/label) { get; set; } | Haalt het label van de resource op of stelt dit in. |
+| [Role](../../aspose.finance.xbrl/resource/role) { get; set; } | Haalt de rol van de resource op of stelt deze in. |
+| [Text](../../aspose.finance.xbrl/label/text) { get; set; } | Haalt op of stelt de tekst van het label in. |
+| [Title](../../aspose.finance.xbrl/resource/title) { get; set; } | Haalt de titel van de resource op of stelt deze in. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Haalt het linktype op. |
 
 ### Zie ook
 
-* class [Resource](../resource/)
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* class [Resource](../resource)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

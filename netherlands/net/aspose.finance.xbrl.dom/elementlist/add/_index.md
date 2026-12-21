@@ -1,7 +1,7 @@
 ---
-title: ElementList.Add
-second_title: Aspose.Finance voor .NET API-referentie
-description: ElementList methode. Voegt het element toe aan het einde van de lijst.
+title: "Toevoegen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Voegt het element toe aan het einde van de lijst."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.dom/elementlist/add/
@@ -16,13 +16,13 @@ public void Add(Element node)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| node | Element |  |
+| knooppunt | Element |  |
 
 ### Zie ook
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

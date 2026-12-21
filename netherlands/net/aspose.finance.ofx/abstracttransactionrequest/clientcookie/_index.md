@@ -1,14 +1,14 @@
 ---
-title: AbstractTransactionRequest.ClientCookie
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractTransactionRequest eigendom. Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons
+title: "ClientCookie"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons"
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/abstracttransactionrequest/clientcookie/
 ---
 ## AbstractTransactionRequest.ClientCookie property
 
-Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons
+Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons
 
 ```csharp
 public string ClientCookie { get; set; }
@@ -16,8 +16,8 @@ public string ClientCookie { get; set; }
 
 ### Zie ook
 
-* class [AbstractTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

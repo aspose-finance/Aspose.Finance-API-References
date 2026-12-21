@@ -1,35 +1,35 @@
 ---
-title: Class RecurringInstructions
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.RecurringInstructions klas. Terugkerende instructies class.
+title: "RecurringInstructions"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Terugkerende instructies‑klasse."
 type: docs
 weight: 4980
 url: /nl/net/aspose.finance.ofx/recurringinstructions/
 ---
 ## RecurringInstructions class
 
-Terugkerende instructies class.
+Terugkerende instructies‑klasse.
 
 ```csharp
 public class RecurringInstructions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringInstructions](recurringinstructions/)() | Initialiseert een nieuw exemplaar van`RecurringInstructions` klasse. |
+| [RecurringInstructions](recurringinstructions)() | Initialiseert een nieuw exemplaar van de klasse [`RecurringInstructions`](../recurringinstructions). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Frequency](../../aspose.finance.ofx/recurringinstructions/frequency/) { get; set; } | Haalt of stelt de frequentie in. |
-| [InstructionsNumber](../../aspose.finance.ofx/recurringinstructions/instructionsnumber/) { get; set; } | Haalt of stelt het aantal instructies in. |
+| [Frequency](../../aspose.finance.ofx/recurringinstructions/frequency) { get; set; } | Haalt op of stelt de frequentie in. |
+| [InstructionsNumber](../../aspose.finance.ofx/recurringinstructions/instructionsnumber) { get; set; } | Haalt op of stelt het aantal instructies in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

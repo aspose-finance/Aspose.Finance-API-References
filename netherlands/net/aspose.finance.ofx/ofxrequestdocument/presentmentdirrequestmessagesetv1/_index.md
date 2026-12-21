@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.PresentmentDirRequestMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: OfxRequestDocument eigendom. Haalt of stelt dePresentmentDirRequestMessageSetV1 .
+title: "PresentmentDirRequestMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de PresentmentDirRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1/
 ---
 ## OfxRequestDocument.PresentmentDirRequestMessageSetV1 property
 
-Haalt of stelt de`PresentmentDirRequestMessageSetV1` .
+Haalt op of stelt in de `PresentmentDirRequestMessageSetV1`.
 
 ```csharp
 public PresentmentDirRequestMessageSetV1 PresentmentDirRequestMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public PresentmentDirRequestMessageSetV1 PresentmentDirRequestMessageSetV1 { get
 
 ### Zie ook
 
-* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

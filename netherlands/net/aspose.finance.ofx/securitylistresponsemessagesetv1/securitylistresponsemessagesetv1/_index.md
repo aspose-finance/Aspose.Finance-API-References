@@ -1,14 +1,14 @@
 ---
-title: SecurityListResponseMessageSetV1.SecurityListResponseMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityListResponseMessageSetV1 constructeur. Initialiseert een nieuw exemplaar vanSecurityListResponseMessageSetV1 klasse.
+title: "SecurityListResponseMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van SecurityListResponseMessageSetV1aspose.finance.ofx/securitylistresponsemessagesetv1 klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylistresponsemessagesetv1/
 ---
 ## SecurityListResponseMessageSetV1 constructor
 
-Initialiseert een nieuw exemplaar van[`SecurityListResponseMessageSetV1`](../) klasse.
+Initialiseert een nieuw exemplaar van [`SecurityListResponseMessageSetV1`](../../securitylistresponsemessagesetv1) klasse.
 
 ```csharp
 public SecurityListResponseMessageSetV1()
@@ -16,8 +16,8 @@ public SecurityListResponseMessageSetV1()
 
 ### Zie ook
 
-* class [SecurityListResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

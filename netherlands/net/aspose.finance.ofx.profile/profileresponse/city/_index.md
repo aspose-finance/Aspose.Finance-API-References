@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.City
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt de FIadresstad op of stelt deze in.
+title: "Stad"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de stad van het FI-adres in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/city/
 ---
 ## ProfileResponse.City property
 
-Haalt de FI-adresstad op of stelt deze in.
+Geeft of stelt de stad van het FI-adres in.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

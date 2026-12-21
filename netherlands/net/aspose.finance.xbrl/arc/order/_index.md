@@ -1,14 +1,14 @@
 ---
-title: Arc.Order
-second_title: Aspose.Finance voor .NET API-referentie
-description: Arc eigendom. Haalt of stelt de volgorde van de boog in.
+title: "Order"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de volgorde van de arc in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.xbrl/arc/order/
 ---
 ## Arc.Order property
 
-Haalt of stelt de volgorde van de boog in.
+Haalt op of stelt de volgorde van de arc in.
 
 ```csharp
 public decimal Order { get; set; }
@@ -16,8 +16,8 @@ public decimal Order { get; set; }
 
 ### Zie ook
 
-* class [Arc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arc/)
-* montage [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

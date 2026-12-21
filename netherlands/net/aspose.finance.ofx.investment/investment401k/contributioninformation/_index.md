@@ -1,14 +1,14 @@
 ---
-title: Investment401k.ContributionInformation
-second_title: Aspose.Finance voor .NET API-referentie
-description: Investment401k eigendom. Haalt of stelt de collectie vanContributionSecurity .
+title: "ContributionInformation"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van ContributionSecurityaspose.finance.ofx.investment/contributionsecurity op of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/investment401k/contributioninformation/
 ---
 ## Investment401k.ContributionInformation property
 
-Haalt of stelt de collectie van[`ContributionSecurity`](../../contributionsecurity/) .
+Haalt de collectie van [`ContributionSecurity`](../../contributionsecurity) op of stelt deze in.
 
 ```csharp
 public List<ContributionSecurity> ContributionInformation { get; set; }
@@ -16,9 +16,9 @@ public List<ContributionSecurity> ContributionInformation { get; set; }
 
 ### Zie ook
 
-* class [ContributionSecurity](../../contributionsecurity/)
-* class [Investment401k](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* montage [Aspose.Finance](../../../)
+* class [ContributionSecurity](../../contributionsecurity)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

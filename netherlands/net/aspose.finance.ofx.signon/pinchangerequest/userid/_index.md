@@ -1,14 +1,14 @@
 ---
-title: PinChangeRequest.UserId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PinChangeRequest eigendom. Haalt de gebruikersidentificatiereeks op of stelt deze in.
+title: "UserId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de gebruikersidentificatiestring in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.signon/pinchangerequest/userid/
 ---
 ## PinChangeRequest.UserId property
 
-Haalt de gebruikersidentificatiereeks op of stelt deze in.
+Haalt op of stelt de gebruikersidentificatiestring in.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Zie ook
 
-* class [PinChangeRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../pinchangerequest/)
-* montage [Aspose.Finance](../../../)
+* class [PinChangeRequest](../../pinchangerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

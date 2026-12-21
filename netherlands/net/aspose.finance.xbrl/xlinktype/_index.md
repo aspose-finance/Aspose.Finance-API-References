@@ -1,34 +1,34 @@
 ---
-title: Enum XlinkType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.XlinkType opsomming. Xlink type enum.
+title: "XlinkType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Xlink‑type‑enum."
 type: docs
 weight: 8280
 url: /nl/net/aspose.finance.xbrl/xlinktype/
 ---
 ## XlinkType enumeration
 
-Xlink type enum.
+Xlink‑type‑enum.
 
 ```csharp
 public enum XlinkType
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| Unspecified | `0` | Een onbekend linktype. |
-| Simple | `1` | Het "eenvoudige" linktype. |
-| Extended | `2` | Het "uitgebreide" linktype. |
-| Locator | `3` | Het koppelingstype "locator". |
-| Arc | `4` | Het koppelingstype "boog". |
-| Resource | `5` | Het koppelingstype "bron". |
-| Title | `6` | Het koppelingstype "titel". |
+| Unspecified | `0` | Een onbekend koppelingstype. |
+| Simple | `1` | Het "eenvoudige" koppelingstype. |
+| Extended | `2` | Het "uitgebreide" koppelingstype. |
+| Locator | `3` | Het "locator" koppelingstype. |
+| Arc | `4` | Het "arc" koppelingstype. |
+| Resource | `5` | Het "resource" koppelingstype. |
+| Title | `6` | Het "title" koppelingstype. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

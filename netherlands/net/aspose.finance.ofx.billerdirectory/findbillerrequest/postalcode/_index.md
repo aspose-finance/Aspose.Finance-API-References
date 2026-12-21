@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.PostalCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerRequest eigendom. Ontvangt of stelt de postcode van de afzender in.
+title: "Postcode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de postcode van de factuurverstrekker in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode/
 ---
 ## FindBillerRequest.PostalCode property
 
-Ontvangt of stelt de postcode van de afzender in.
+Haalt de postcode van de facturist op of stelt deze in.
 
 ```csharp
 public string PostalCode { get; set; }
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Zie ook
 
-* class [FindBillerRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* montage [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

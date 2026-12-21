@@ -1,46 +1,46 @@
 ---
-title: Class FindBillerRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDirectory.FindBillerRequest klas. Vind klasse factuuraanvraag.
+title: "FindBillerRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor factuurverstrekker-zoekaanvraag."
 type: docs
 weight: 1860
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/
 ---
 ## FindBillerRequest class
 
-Vind klasse factuuraanvraag.
+Klasse voor factuurverstrekker-zoekaanvraag.
 
 ```csharp
 public class FindBillerRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [FindBillerRequest](findbillerrequest/)() | Initialiseert een nieuw exemplaar van`FindBillerRequest` klasse. |
+| [FindBillerRequest](findbillerrequest)() | Initialiseert een nieuw exemplaar van de klasse [`FindBillerRequest`](../findbillerrequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1/) { get; set; } | Ontvangt of stelt adresregel 1 van de afzender in. |
-| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2/) { get; set; } | Ontvangt of stelt adresregel 2 van de afzender in. |
-| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3/) { get; set; } | Ontvangt of stelt de adresregel 3. van de afzender in |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid/) { get; set; } | Haalt of stelt de ID van deze factuurafzender in bij deze factuuruitgever. |
-| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city/) { get; set; } | Haalt of stelt de stad van de afzender in. |
-| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode/) { get; set; } | Haalt de postcode van de klant op of stelt deze in, zodat de server facturen kan filteren die geen zaken doen in het gebied van de klant |
-| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country/) { get; set; } | Ontvangt of stelt de landcode van de afzender in. ISO/DIS-3166 3-letterige landcodestandaard. |
-| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages/) { get; set; } | Waar als de klant afbeeldingen (logo's) teruggestuurd wil hebben. |
-| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name/) { get; set; } | Krijgt of stelt de naam van de afzender in. |
-| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode/) { get; set; } | Ontvangt of stelt de postcode van de afzender in. |
-| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode/) { get; set; } | Haalt of stelt de standaard branchecode van de afzender in. |
-| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state/) { get; set; } | Krijgt of stelt de status van de afzender in. |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate/) { get; set; } | Haalt of stelt de datum en tijd in van de laatste wijziging van een factuurvermelding zoals gerapporteerd door de server bij vorige query. |
+| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | Haalt de adresregel 1 van de facturist op of stelt deze in. |
+| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | Haalt de adresregel 2 van de facturist op of stelt deze in. |
+| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | Haalt de adresregel 3 van de facturist op of stelt deze in. |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | Haalt de ID van deze facturist bij deze factuuruitgever op of stelt deze in. |
+| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | Haalt de stad van de facturist op of stelt deze in. |
+| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | Haalt de postcode van de klant op of stelt deze in, zodat de server facturisten kan filteren die geen zaken doen in het gebied van de klant. |
+| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | Haalt de landcode van de facturist op of stelt deze in. ISO/DIS-3166 3‑letter landcode‑standaard. |
+| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | Waar als de client afbeeldingen (logo's) wil ontvangen. |
+| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | Haalt de naam van de facturist op of stelt deze in. |
+| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | Haalt de postcode van de facturist op of stelt deze in. |
+| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | Haalt de standaard industriële code van de facturist op of stelt deze in. |
+| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | Haalt de staat van de facturist op of stelt deze in. |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | Haalt de datum en tijd van de laatste wijziging van een facturist‑item op of stelt deze in, zoals gerapporteerd door de server bij de vorige query. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

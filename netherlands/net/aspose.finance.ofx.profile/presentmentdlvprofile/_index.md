@@ -1,38 +1,38 @@
 ---
-title: Class PresentmentDlvProfile
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.PresentmentDlvProfile klas. Factureringsprofiel klasse.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Facturatie‑leverings‑profielklasse."
 type: docs
 weight: 4690
 url: /nl/net/aspose.finance.ofx.profile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile class
 
-Factureringsprofiel klasse.
+Facturatie‑leverings‑profielklasse.
 
 ```csharp
 public class PresentmentDlvProfile
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentDlvProfile](presentmentdlvprofile/)() | Initialiseert een nieuw exemplaar van`PresentmentDlvProfile` klasse. |
+| [PresentmentDlvProfile](presentmentdlvprofile)() | Initialiseert een nieuw exemplaar van de [`PresentmentDlvProfile`](../presentmentdlvprofile) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid/) { get; set; } | Krijgt of stelt in of verzoeken om accountinformatie voor een groep gebruikers worden ondersteund. |
-| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/) { get; set; } | Ontvangt of stelt in of levering van afbeeldingen als meerdelige MIME wordt ondersteund. |
-| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/) { get; set; } | Krijgt of stelt in of update van het[`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress/) gekoppeld aan een bepaalde factuur, |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs/) { get; set; } | Haalt of stelt de dagen van de week in waarop geen verwerking plaatsvindt. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime/) { get; set; } | Haalt of stelt de tijd van de dag in waarop de verwerking van de dag eindigt. |
+| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid) { get; set; } | Haalt op of stelt in of verzoeken om accountinformatie voor een groep gebruikers worden ondersteund. |
+| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages) { get; set; } | Haalt op of stelt in of levering van afbeeldingen als multipart MIME wordt ondersteund. |
+| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress) { get; set; } | Haalt op of stelt in of bijwerken van de [`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress) die aan een specifieke factuur is gekoppeld, wordt ondersteund, |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs) { get; set; } | Haalt de dagen van de week op of stelt deze in waarop geen verwerking plaatsvindt. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime) { get; set; } | Haalt de tijd van de dag op of stelt deze in waarop de verwerking van die dag eindigt. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

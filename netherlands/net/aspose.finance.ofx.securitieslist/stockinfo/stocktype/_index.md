@@ -1,14 +1,14 @@
 ---
-title: StockInfo.StockType
-second_title: Aspose.Finance voor .NET API-referentie
-description: StockInfo eigendom. Haalt of stelt het voorraadtype in
+title: "StockType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het aandelentype in"
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.securitieslist/stockinfo/stocktype/
 ---
 ## StockInfo.StockType property
 
-Haalt of stelt het voorraadtype in
+Haalt of stelt het aandelentype in
 
 ```csharp
 public StockEnum StockType { get; set; }
@@ -16,9 +16,9 @@ public StockEnum StockType { get; set; }
 
 ### Zie ook
 
-* enum [StockEnum](../../stockenum/)
-* class [StockInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* montage [Aspose.Finance](../../../)
+* enum [StockEnum](../../stockenum)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

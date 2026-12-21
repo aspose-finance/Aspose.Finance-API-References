@@ -1,7 +1,7 @@
 ---
-title: PresentmentAccountInfo.Reason
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentAccountInfo eigendom. Haalt de afwijzingsreden op of stelt deze in.
+title: "Reden"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de afwijzingsreden op of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/presentmentaccountinfo/reason/
@@ -16,8 +16,8 @@ public string Reason { get; set; }
 
 ### Zie ook
 
-* class [PresentmentAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

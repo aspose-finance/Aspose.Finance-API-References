@@ -1,14 +1,14 @@
 ---
-title: StatementEndRequest.IncludeStatementImage
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementEndRequest eigendom. Haalt op of stelt in of gegevens voor afsluitende verklaringsafbeeldingen moeten worden opgenomen.
+title: "IncludeStatementImage"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of gegevens voor afsluitende afschriftafbeeldingen moeten worden opgenomen."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.bank/statementendrequest/includestatementimage/
 ---
 ## StatementEndRequest.IncludeStatementImage property
 
-Haalt op of stelt in of gegevens voor afsluitende verklaringsafbeeldingen moeten worden opgenomen.
+Haalt op of stelt in of gegevens voor afsluitende afschriftafbeeldingen moeten worden opgenomen.
 
 ```csharp
 public bool IncludeStatementImage { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeStatementImage { get; set; }
 
 ### Zie ook
 
-* class [StatementEndRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* montage [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: IntraCancellationResponse.IntraCancellationResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraCancellationResponse constructeur. Initialiseert een nieuw exemplaar vanIntraCancellationResponse klasse.
+title: "IntraCancellationResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van IntraCancellationResponseaspose.finance.ofx.bank/intracancellationresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/intracancellationresponse/intracancellationresponse/
 ---
 ## IntraCancellationResponse constructor
 
-Initialiseert een nieuw exemplaar van[`IntraCancellationResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`IntraCancellationResponse`](../../intracancellationresponse) klasse.
 
 ```csharp
 public IntraCancellationResponse()
@@ -16,8 +16,8 @@ public IntraCancellationResponse()
 
 ### Zie ook
 
-* class [IntraCancellationResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intracancellationresponse/)
-* montage [Aspose.Finance](../../../)
+* class [IntraCancellationResponse](../../intracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

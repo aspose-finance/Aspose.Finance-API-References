@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequest.IncludeBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementRequest eigendom. Ontvangt of stelt in of investeringssaldo als reactie moet worden opgenomen.
+title: "IncludeBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of beleggingsbalans in het antwoord moet worden opgenomen."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/investmentstatementrequest/includebalance/
 ---
 ## InvestmentStatementRequest.IncludeBalance property
 
-Ontvangt of stelt in of investeringssaldo als reactie moet worden opgenomen.
+Haalt op of stelt in of beleggingsbalans in het antwoord moet worden opgenomen.
 
 ```csharp
 public bool IncludeBalance { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeBalance { get; set; }
 
 ### Zie ook
 
-* class [InvestmentStatementRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

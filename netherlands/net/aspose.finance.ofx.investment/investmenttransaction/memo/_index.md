@@ -1,14 +1,14 @@
 ---
-title: InvestmentTransaction.Memo
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentTransaction eigendom. Haalt de andere informatie over de transactie op of stelt deze in.
+title: "Memo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de overige informatie over de transactie in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/investmenttransaction/memo/
 ---
 ## InvestmentTransaction.Memo property
 
-Haalt de andere informatie over de transactie op of stelt deze in.
+Haalt op of stelt de overige informatie over de transactie in.
 
 ```csharp
 public string Memo { get; set; }
@@ -16,8 +16,8 @@ public string Memo { get; set; }
 
 ### Zie ook
 
-* class [InvestmentTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,39 +1,39 @@
 ---
-title: Class RecurringPaymentTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentTransactionRequest klas. Terugkerende betalingstransactie verzoek klasse.
+title: "RecurringPaymentTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor terugkerende betalingstransactieverzoek."
 type: docs
 weight: 1360
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/
 ---
 ## RecurringPaymentTransactionRequest class
 
-Terugkerende betalingstransactie verzoek klasse.
+Klasse voor terugkerende betalingstransactieverzoek.
 
 ```csharp
 public class RecurringPaymentTransactionRequest : AbstractTransactionRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest/)() | Initialiseert een nieuw exemplaar van`RecurringPaymentTransactionRequest` klasse. |
+| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest)() | Initialiseert een nieuw exemplaar van de [`RecurringPaymentTransactionRequest`](../recurringpaymenttransactionrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons |
-| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension/) { get; set; } | Haalt of stelt de[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request/) { get; set; } | Haalt of stelt de[`RecurringPaymentRequest`](../recurringpaymentrequest/) of[`RecurringPaymentModRequest`](../recurringpaymentmodrequest/) of[`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Haalt of stelt het transactieautorisatienummer in. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Haalt de door de klant toegewezen, wereldwijd unieke ID voor deze transactie op of stelt deze in |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons |
+| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension) { get; set; } | Haalt op of stelt de [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) in. |
+| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request) { get; set; } | Haalt op of stelt de [`RecurringPaymentRequest`](../recurringpaymentrequest) of de [`RecurringPaymentModRequest`](../recurringpaymentmodrequest) of de [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest) in. |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Haalt op of stelt het transactie‑autorisatienummer in. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Haalt op of stelt de door de client toegewezen wereldwijd unieke ID voor deze transactie in. |
 
 ### Zie ook
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

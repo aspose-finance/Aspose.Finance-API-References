@@ -1,39 +1,39 @@
 ---
-title: Class LoanStatementEndTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndTransactionRequest klas. Transactieaanvraag klasse leningafsluiting.
+title: "LoanStatementEndTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leenafsluitingsverklaring transactieaanvraagklasse."
 type: docs
 weight: 3940
 url: /nl/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/
 ---
 ## LoanStatementEndTransactionRequest class
 
-Transactieaanvraag klasse leningafsluiting.
+Leenafsluitingsverklaring transactieaanvraagklasse.
 
 ```csharp
 public class LoanStatementEndTransactionRequest : AbstractTransactionRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanStatementEndTransactionRequest](loanstatementendtransactionrequest/)() | Initialiseert een nieuw exemplaar van`LoanStatementEndTransactionRequest` klasse. |
+| [LoanStatementEndTransactionRequest](loanstatementendtransactionrequest)() | Initialiseert een nieuw exemplaar van de klasse [`LoanStatementEndTransactionRequest`](../loanstatementendtransactionrequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons |
-| [LoanStatementEndRequest](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest/) { get; set; } | Haalt of stelt de[`LoanStatementEndRequest`](./loanstatementendrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest/ofxextension/) { get; set; } | Haalt of stelt de[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Haalt of stelt het transactieautorisatienummer in. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Haalt de door de klant toegewezen, wereldwijd unieke ID voor deze transactie op of stelt deze in |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons |
+| [LoanStatementEndRequest](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest) { get; set; } | Haalt de [`LoanStatementEndRequest`](./loanstatementendrequest) op of stelt deze in. |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest/ofxextension) { get; set; } | Haalt op of stelt de [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) in. |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Haalt op of stelt het transactie‑autorisatienummer in. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Haalt op of stelt de door de client toegewezen wereldwijd unieke ID voor deze transactie in. |
 
 ### Zie ook
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillStatusModResponse.BillId
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillStatusModResponse eigendom. Ontvangt of stelt de factuurID in.
+title: "BillId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de factuur-id in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid/
 ---
 ## BillStatusModResponse.BillId property
 
-Ontvangt of stelt de factuur-ID in.
+Haalt op of stelt de factuur-id in.
 
 ```csharp
 public string BillId { get; set; }
@@ -16,8 +16,8 @@ public string BillId { get; set; }
 
 ### Zie ook
 
-* class [BillStatusModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

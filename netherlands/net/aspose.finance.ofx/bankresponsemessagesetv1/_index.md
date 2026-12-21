@@ -1,44 +1,44 @@
 ---
-title: Class BankResponseMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BankResponseMessageSetV1 klas. Bankantwoordberichten ingesteld versie 1 class.
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Bank response messages set versie 1 klasse."
 type: docs
 weight: 810
 url: /nl/net/aspose.finance.ofx/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 class
 
-Bankantwoordberichten ingesteld versie 1 class.
+Bank response messages set versie 1 klasse.
 
 ```csharp
 public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BankResponseMessageSetV1](bankresponsemessagesetv1/)() | Initialiseert een nieuw exemplaar van`BankResponseMessageSetV1` klasse. |
+| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | Initialiseert een nieuw exemplaar van de klasse [`BankResponseMessageSetV1`](../bankresponsemessagesetv1). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BankMailSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailsyncresponses/) { get; set; } | Haalt of stelt de collectie van[`BankMailSyncResponse`](../../aspose.finance.ofx.bank/bankmailsyncresponse/) . |
-| [BankMailTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailtransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`BankMailTransactionResponse`](../../aspose.finance.ofx.bank/bankmailtransactionresponse/) . |
-| [IntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intrasyncresponses/) { get; set; } | Haalt of stelt de collectie van[`IntraSyncResponse`](../../aspose.finance.ofx.bank/intrasyncresponse/) . |
-| [IntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intratransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`IntraTransactionResponse`](../../aspose.finance.ofx.bank/intratransactionresponse/) . |
-| [RecurringIntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses/) { get; set; } | Haalt of stelt de collectie van[`RecurringIntraSyncResponse`](../../aspose.finance.ofx.bank/recurringintrasyncresponse/) . |
-| [RecurringIntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintratransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`RecurringIntraTransactionResponse`](../../aspose.finance.ofx.bank/recurringintratransactionresponse/) . |
-| [StatementEndTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementendtransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`StatementEndTransactionResponse`](../../aspose.finance.ofx.bank/statementendtransactionresponse/) . |
-| [StatementTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementtransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`StatementTransactionResponse`](../../aspose.finance.ofx.bank/statementtransactionresponse/) . |
-| [StopCheckSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses/) { get; set; } | Haalt of stelt de collectie van[`StopCheckSyncResponse`](../../aspose.finance.ofx.bank/stopchecksyncresponse/) . |
-| [StopCheckTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses/) { get; set; } | Haalt of stelt de collectie van[`StopCheckTransactionResponse`](../../aspose.finance.ofx.bank/stopchecktransactionresponse/) . |
+| [BankMailSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailsyncresponses) { get; set; } | Haalt op of stelt de verzameling van [`BankMailSyncResponse`](../../aspose.finance.ofx.bank/bankmailsyncresponse) in. |
+| [BankMailTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailtransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`BankMailTransactionResponse`](../../aspose.finance.ofx.bank/bankmailtransactionresponse) in. |
+| [IntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intrasyncresponses) { get; set; } | Haalt op of stelt de verzameling van [`IntraSyncResponse`](../../aspose.finance.ofx.bank/intrasyncresponse) in. |
+| [IntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intratransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`IntraTransactionResponse`](../../aspose.finance.ofx.bank/intratransactionresponse) in. |
+| [RecurringIntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses) { get; set; } | Haalt op of stelt de verzameling van [`RecurringIntraSyncResponse`](../../aspose.finance.ofx.bank/recurringintrasyncresponse) in. |
+| [RecurringIntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintratransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`RecurringIntraTransactionResponse`](../../aspose.finance.ofx.bank/recurringintratransactionresponse) in. |
+| [StatementEndTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementendtransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`StatementEndTransactionResponse`](../../aspose.finance.ofx.bank/statementendtransactionresponse) in. |
+| [StatementTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementtransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`StatementTransactionResponse`](../../aspose.finance.ofx.bank/statementtransactionresponse) in. |
+| [StopCheckSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses) { get; set; } | Haalt op of stelt de verzameling van [`StopCheckSyncResponse`](../../aspose.finance.ofx.bank/stopchecksyncresponse) in. |
+| [StopCheckTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses) { get; set; } | Haalt op of stelt de verzameling van [`StopCheckTransactionResponse`](../../aspose.finance.ofx.bank/stopchecktransactionresponse) in. |
 
 ### Zie ook
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

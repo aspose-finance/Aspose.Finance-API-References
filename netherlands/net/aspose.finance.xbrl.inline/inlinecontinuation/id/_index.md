@@ -1,14 +1,14 @@
 ---
-title: InlineContinuation.Id
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineContinuation eigendom. Haalt of stelt de id van deInlineContinuation .
+title: "Id"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de id op of stelt deze in van de InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl.inline/inlinecontinuation/id/
 ---
 ## InlineContinuation.Id property
 
-Haalt of stelt de id van de[`InlineContinuation`](../) .
+Haalt de id op of stelt deze in van de [`InlineContinuation`](../../inlinecontinuation).
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Zie ook
 
-* class [InlineContinuation](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation/)
-* montage [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InterTransferMessageSetV1.CancelWindow
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterTransferMessageSetV1 eigendom. Hiermee wordt het aantal dagen na een interbancaire overboeking opgehaald of ingesteld dat deze kan worden geannuleerd.
+title: "CancelWindow"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt het aantal dagen in na een interbancaire overschrijving waarop deze kan worden geannuleerd."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/
 ---
 ## InterTransferMessageSetV1.CancelWindow property
 
-Hiermee wordt het aantal dagen na een interbancaire overboeking opgehaald of ingesteld dat deze kan worden geannuleerd.
+Geeft of stelt het aantal dagen in na een interbancaire overschrijving waarop deze kan worden geannuleerd.
 
 ```csharp
 public string CancelWindow { get; set; }
@@ -16,8 +16,8 @@ public string CancelWindow { get; set; }
 
 ### Zie ook
 
-* class [InterTransferMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

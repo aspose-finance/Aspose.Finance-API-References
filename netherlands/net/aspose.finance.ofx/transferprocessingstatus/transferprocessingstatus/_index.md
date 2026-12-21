@@ -1,14 +1,14 @@
 ---
-title: TransferProcessingStatus.TransferProcessingStatus
-second_title: Aspose.Finance voor .NET API-referentie
-description: TransferProcessingStatus constructeur. Initialiseert een nieuw exemplaar vanTransferProcessingStatus klasse.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de TransferProcessingStatusaspose.finance.ofx/transferprocessingstatus klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingstatus/
 ---
 ## TransferProcessingStatus constructor
 
-Initialiseert een nieuw exemplaar van[`TransferProcessingStatus`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`TransferProcessingStatus`](../../transferprocessingstatus) klasse.
 
 ```csharp
 public TransferProcessingStatus()
@@ -16,8 +16,8 @@ public TransferProcessingStatus()
 
 ### Zie ook
 
-* class [TransferProcessingStatus](../)
-* naamruimte [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* montage [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,31 +1,31 @@
 ---
-title: Enum InvestmentAccountEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InvestmentAccountEnum opsomming. Type beleggingsrekening enum.
+title: "InvestmentAccountEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beleggingsrekeningtype enum."
 type: docs
 weight: 3650
 url: /nl/net/aspose.finance.ofx/investmentaccountenum/
 ---
 ## InvestmentAccountEnum enumeration
 
-Type beleggingsrekening enum.
+Beleggingsrekeningtype enum.
 
 ```csharp
 public enum InvestmentAccountEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | Individuele rekening. |
 | JOINT | `1` | Gezamenlijke rekening. |
-| TRUST | `2` | Account vertrouwen. |
-| CORPORATE | `3` | Bedrijfsaccount. |
+| TRUST | `2` | Trustrekening. |
+| CORPORATE | `3` | Zakelijke rekening. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

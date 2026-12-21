@@ -1,14 +1,14 @@
 ---
-title: MessageSetCore.OfxSecurity
-second_title: Aspose.Finance voor .NET API-referentie
-description: MessageSetCore eigendom. Haalt of stelt het beveiligingsniveau in dat vereist is voor deze berichtenset.
+title: "OfxSecurity"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het beveiligingsniveau dat voor deze berichtenset vereist is in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/messagesetcore/ofxsecurity/
 ---
 ## MessageSetCore.OfxSecurity property
 
-Haalt of stelt het beveiligingsniveau in dat vereist is voor deze berichtenset.
+Haalt op of stelt het beveiligingsniveau dat voor deze berichtenset vereist is in.
 
 ```csharp
 public SecurityEnum OfxSecurity { get; set; }
@@ -16,9 +16,9 @@ public SecurityEnum OfxSecurity { get; set; }
 
 ### Zie ook
 
-* enum [SecurityEnum](../../securityenum/)
-* class [MessageSetCore](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* montage [Aspose.Finance](../../../)
+* enum [SecurityEnum](../../securityenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

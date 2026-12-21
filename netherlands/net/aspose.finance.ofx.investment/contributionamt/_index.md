@@ -1,35 +1,35 @@
 ---
-title: Class ContributionAmt
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.ContributionAmt klas. Contributiebedrag toekenningsklasse.
+title: "ContributionAmt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Bijdragebedragtoewijzingsklasse."
 type: docs
 weight: 2750
 url: /nl/net/aspose.finance.ofx.investment/contributionamt/
 ---
 ## ContributionAmt class
 
-Contributiebedrag toekenningsklasse.
+Bijdragebedragtoewijzingsklasse.
 
 ```csharp
 public class ContributionAmt
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ContributionAmt](contributionamt/)() | Initialiseert een nieuw exemplaar van`ContributionAmt` klasse. |
+| [ContributionAmt](contributionamt)() | Initialiseert een nieuw exemplaar van de [`ContributionAmt`](../contributionamt) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionamt/type/) { get; set; } | Krijgt of stelt het type bijdragebedrag in. |
-| [Value](../../aspose.finance.ofx.investment/contributionamt/value/) { get; set; } | Haalt de waarde op of stelt deze in. |
+| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | Haalt op of stelt het type bijdragebedrag in. |
+| [Value](../../aspose.finance.ofx.investment/contributionamt/value) { get; set; } | Haalt op of stelt de waarde in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CharacterData.Substring
-second_title: Aspose.Finance voor .NET API-referentie
-description: CharacterData methode. Haalt een reeks gegevens uit het knooppunt.
+title: "Substring"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt een bereik van gegevens uit het knooppunt."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl.dom/characterdata/substring/
 ---
 ## CharacterData.Substring method
 
-Haalt een reeks gegevens uit het knooppunt.
+Haalt een bereik van gegevens uit het knooppunt.
 
 ```csharp
 public virtual string Substring(int offset, int count)
@@ -17,12 +17,12 @@ public virtual string Substring(int offset, int count)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | offset | Int32 | De offset. |
-| count | Int32 | De graaf. |
+| count | Int32 | Het aantal. |
 
 ### Zie ook
 
-* class [CharacterData](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* montage [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

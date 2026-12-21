@@ -1,14 +1,14 @@
 ---
-title: PaymentSyncRequest.PaymentSyncRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentSyncRequest constructeur. Initialiseert een nieuw exemplaar vanPaymentSyncRequest klasse.
+title: "PaymentSyncRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymentsyncrequest/
 ---
 ## PaymentSyncRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PaymentSyncRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`PaymentSyncRequest`](../../paymentsyncrequest).
 
 ```csharp
 public PaymentSyncRequest()
@@ -16,8 +16,8 @@ public PaymentSyncRequest()
 
 ### Zie ook
 
-* class [PaymentSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentSyncRequest](../../paymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

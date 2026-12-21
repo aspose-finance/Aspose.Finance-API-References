@@ -1,14 +1,14 @@
 ---
-title: PayeeModResponse.BankAccountTo
-second_title: Aspose.Finance voor .NET API-referentie
-description: PayeeModResponse eigendom. Haalt de bestemming op of stelt deze inBankAccount voor landen die rekeningen betalen met overboekingen.
+title: "BankAccountTo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de bestemmings-BankAccountaspose.finance.ofx/bankaccount in voor landen die rekeningen betalen via overschrijvingen."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billpay/payeemodresponse/bankaccountto/
 ---
 ## PayeeModResponse.BankAccountTo property
 
-Haalt de bestemming op of stelt deze in[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) voor landen die rekeningen betalen met overboekingen.
+Geeft of stelt de bestemming [`BankAccount`](../../../aspose.finance.ofx/bankaccount) in voor landen die rekeningen betalen via overschrijvingen.
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
@@ -16,9 +16,9 @@ public BankAccount BankAccountTo { get; set; }
 
 ### Zie ook
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PayeeModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

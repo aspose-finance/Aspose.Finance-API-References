@@ -1,14 +1,14 @@
 ---
-title: AbstractResponseMessageSet.AbstractResponseMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractResponseMessageSet constructeur. De standaard constructeur.
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De standaardconstructor."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/abstractresponsemessageset/abstractresponsemessageset/
 ---
 ## AbstractResponseMessageSet constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public AbstractResponseMessageSet()
@@ -16,8 +16,8 @@ public AbstractResponseMessageSet()
 
 ### Zie ook
 
-* class [AbstractResponseMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx](../../abstractresponsemessageset/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractResponseMessageSet](../../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../abstractresponsemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

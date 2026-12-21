@@ -1,14 +1,14 @@
 ---
-title: PresentmentGroupAccountInfoTransactionRequest.PresentmentGroupAccountInfoTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentGroupAccountInfoTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanPresentmentGroupAccountInfoTransactionRequest klasse.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/presentmentgroupaccountinfotransactionrequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentGroupAccountInfoTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentGroupAccountInfoTransactionRequest`](../../presentmentgroupaccountinfotransactionrequest) class.
 
 ```csharp
 public PresentmentGroupAccountInfoTransactionRequest()
@@ -16,8 +16,8 @@ public PresentmentGroupAccountInfoTransactionRequest()
 
 ### Zie ook
 
-* class [PresentmentGroupAccountInfoTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionRequest](../../presentmentgroupaccountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

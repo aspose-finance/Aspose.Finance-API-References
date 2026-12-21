@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance
-second_title: Aspose.Finance voor .NET API-referentie
+title: "Aspose.Finance"
+second_title: "Aspose.Finance voor .NET API-referentie"
 description: 
 type: docs
 weight: 10
@@ -10,9 +10,9 @@ url: /nl/net/aspose.finance/
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [License](./license/) | Biedt methoden om de component te licentiëren. |
-| [Metered](./metered/) | Biedt methoden om gemeten sleutel in te stellen. |
+| [License](./license) | Biedt methoden om het component te licentiëren. |
+| [Metered](./metered) | Biedt methoden om de metered sleutel in te stellen. |
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Mail.UseHtml
-second_title: Aspose.Finance voor .NET API-referentie
-description: Mail eigendom. Waar voor tekst in HTMLindeling. Onwaar voor platte tekst.
+title: "UseHtml"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Waar voor HTML-geformatteerde tekst. Onwaar voor platte tekst."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx/mail/usehtml/
 ---
 ## Mail.UseHtml property
 
-Waar voor tekst in HTML-indeling. Onwaar voor platte tekst.
+Waar voor HTML-geformatteerde tekst. Onwaar voor platte tekst.
 
 ```csharp
 public bool UseHtml { get; set; }
@@ -16,8 +16,8 @@ public bool UseHtml { get; set; }
 
 ### Zie ook
 
-* class [Mail](../)
-* naamruimte [Aspose.Finance.Ofx](../../mail/)
-* montage [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

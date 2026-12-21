@@ -1,14 +1,14 @@
 ---
-title: QualifiedName.Namespace
-second_title: Aspose.Finance voor .NET API-referentie
-description: QualifiedName eigendom. Haalt de naamruimte van de gekwalificeerde naam op of stelt deze in.
+title: "Naamruimte"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de namespace van de gekwalificeerde naam in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/qualifiedname/namespace/
 ---
 ## QualifiedName.Namespace property
 
-Haalt de naamruimte van de gekwalificeerde naam op of stelt deze in.
+Haalt of stelt de namespace van de gekwalificeerde naam in.
 
 ```csharp
 public string Namespace { get; set; }
@@ -16,8 +16,8 @@ public string Namespace { get; set; }
 
 ### Zie ook
 
-* class [QualifiedName](../)
-* naamruimte [Aspose.Finance.Xbrl](../../qualifiedname/)
-* montage [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

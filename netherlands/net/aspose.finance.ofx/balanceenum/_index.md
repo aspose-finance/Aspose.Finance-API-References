@@ -1,30 +1,30 @@
 ---
-title: Enum BalanceEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BalanceEnum opsomming. Saldotype enum
+title: "BalanceEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Balans type enum"
 type: docs
 weight: 240
 url: /nl/net/aspose.finance.ofx/balanceenum/
 ---
 ## BalanceEnum enumeration
 
-Saldotype enum
+Balans type enum
 
 ```csharp
 public enum BalanceEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | DOLLAR | `0` | dollar (waarde geformatteerd DDDD.cc) |
-| PERCENT | `1` | percentage (waarde opgemaakt als XXXX.JJJJ) |
-| NUMBER | `2` | getal (waarde opgemaakt zoals het is) |
+| PERCENT | `1` | percentage (waarde geformatteerd XXXX.YYYY) |
+| NUMBER | `2` | nummer (waarde geformatteerd zoals het is) |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

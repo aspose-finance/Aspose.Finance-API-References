@@ -1,14 +1,14 @@
 ---
-title: ChallengeRequest.ChallengeRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChallengeRequest constructeur. Initialiseert een nieuw exemplaar vanChallengeRequest klasse.
+title: "ChallengeRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse ChallengeRequestaspose.finance.ofx.signon/challengerequest."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signon/challengerequest/challengerequest/
 ---
 ## ChallengeRequest constructor
 
-Initialiseert een nieuw exemplaar van[`ChallengeRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ChallengeRequest`](../../challengerequest) klasse.
 
 ```csharp
 public ChallengeRequest()
@@ -16,8 +16,8 @@ public ChallengeRequest()
 
 ### Zie ook
 
-* class [ChallengeRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* montage [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

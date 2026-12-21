@@ -1,14 +1,14 @@
 ---
-title: Concept.Id
-second_title: Aspose.Finance voor .NET API-referentie
-description: Concept eigendom. Haal de id van het concept op of stel deze in.
+title: "Id"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de ID van het concept in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/concept/id/
 ---
 ## Concept.Id property
 
-Haal de id van het concept op of stel deze in.
+Haalt of stelt de ID van het concept in.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Zie ook
 
-* class [Concept](../)
-* naamruimte [Aspose.Finance.Xbrl](../../concept/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

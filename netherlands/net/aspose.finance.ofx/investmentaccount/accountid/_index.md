@@ -1,14 +1,14 @@
 ---
-title: InvestmentAccount.AccountId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentAccount eigendom. Krijgt of stelt het rekeningnummer in op FI.
+title: "AccountId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het rekeningnummer bij FI terug of stelt dit in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/investmentaccount/accountid/
 ---
 ## InvestmentAccount.AccountId property
 
-Krijgt of stelt het rekeningnummer in op FI.
+Geeft het rekeningnummer bij FI terug of stelt dit in.
 
 ```csharp
 public string AccountId { get; set; }
@@ -16,8 +16,8 @@ public string AccountId { get; set; }
 
 ### Zie ook
 
-* class [InvestmentAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../investmentaccount/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../investmentaccount)
+* namespace [Aspose.Finance.Ofx](../../investmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

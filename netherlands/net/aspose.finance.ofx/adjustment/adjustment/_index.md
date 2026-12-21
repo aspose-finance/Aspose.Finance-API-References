@@ -1,14 +1,14 @@
 ---
-title: Adjustment.Adjustment
-second_title: Aspose.Finance voor .NET API-referentie
-description: Adjustment constructeur. Initialiseert een nieuw exemplaar vanAdjustment klasse.
+title: "Aanpassing"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Adjustmentaspose.finance.ofx/adjustment klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/adjustment/adjustment/
 ---
 ## Adjustment constructor
 
-Initialiseert een nieuw exemplaar van[`Adjustment`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Adjustment`](../../adjustment) klasse.
 
 ```csharp
 public Adjustment()
@@ -16,8 +16,8 @@ public Adjustment()
 
 ### Zie ook
 
-* class [Adjustment](../)
-* naamruimte [Aspose.Finance.Ofx](../../adjustment/)
-* montage [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.State
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollRequest eigendom. Haalt of stelt de staat of provincie in.
+title: "State"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de staat of provincie op of stelt deze in."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.ofx.signup/enrollrequest/state/
 ---
 ## EnrollRequest.State property
 
-Haalt of stelt de staat of provincie in.
+Haalt de staat of provincie op of stelt deze in.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Zie ook
 
-* class [EnrollRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,39 +1,39 @@
 ---
-title: Class PresentmentListResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentListResponse klas. Factuurlijst antwoordklasse.
+title: "PresentmentListResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurlijst responsklasse."
 type: docs
 weight: 1700
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/
 ---
 ## PresentmentListResponse class
 
-Factuurlijst antwoordklasse.
+Factuurlijst responsklasse.
 
 ```csharp
 public class PresentmentListResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentListResponse](presentmentlistresponse/)() | Initialiseert een nieuw exemplaar van`PresentmentListResponse` klasse. |
+| [PresentmentListResponse](presentmentlistresponse)() | Initialiseert een nieuw exemplaar van [`PresentmentListResponse`](../presentmentlistresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher/) { get; set; } | Haalt of stelt de officiële standaardnaam van de factuuruitgever in. |
-| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate/) { get; set; } | Haalt de datum op of stelt deze in om te presenteren als startdatum voor de volgende aanvraag. |
-| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos/) { get; set; } | Haalt of stelt de collectie van[`PresentmentBillInfo`](../presentmentbillinfo/) . |
-| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/) { get; set; } | Haalt of stelt de[`PresentmentCounts`](./presentmentcounts/) . |
-| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate/) { get; set; } | Haalt of stelt de startdatum van geretourneerde rekeningen in. |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/) { get; set; } | Haalt of stelt de gebruiker in wiens factuurgegevens worden geretourneerd. |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | Haalt de officiële standaardnaam van de factuuruitgever op of stelt deze in. |
+| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | Haalt op of stelt de datum in die wordt gepresenteerd als startdatum voor het volgende verzoek. |
+| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos) { get; set; } | Haalt op of stelt de collectie van [`PresentmentBillInfo`](../presentmentbillinfo) in. |
+| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts) { get; set; } | Haalt op of stelt de [`PresentmentCounts`](./presentmentcounts) in. |
+| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate) { get; set; } | Haalt op of stelt de startdatum van de geretourneerde facturen in. |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid) { get; set; } | Haalt op of stelt de gebruiker in wiens factuurgegevens worden geretourneerd. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

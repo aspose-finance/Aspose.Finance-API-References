@@ -1,36 +1,36 @@
 ---
-title: Class BillStatusModResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusModResponse klas. Antwoordklasse wijziging factuurstatus.
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurstatuswijzigingsresponsklasse."
 type: docs
 weight: 1500
 url: /nl/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/
 ---
 ## BillStatusModResponse class
 
-Antwoordklasse wijziging factuurstatus.
+Factuurstatuswijzigingsresponsklasse.
 
 ```csharp
 public class BillStatusModResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillStatusModResponse](billstatusmodresponse/)() | Initialiseert een nieuw exemplaar van`BillStatusModResponse` klasse. |
+| [BillStatusModResponse](billstatusmodresponse)() | Initialiseert een nieuw exemplaar van de klasse [`BillStatusModResponse`](../billstatusmodresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid/) { get; set; } | Ontvangt of stelt de factuur-ID in. |
-| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billpaymentstatus/) { get; set; } | Haalt of stelt de[`BillPaymentstatus`](./billpaymentstatus/) . |
-| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus/) { get; set; } | Haalt of stelt de[`BillStatus`](./billstatus/) . |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid) { get; set; } | Haalt op of stelt de factuur-id in. |
+| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billpaymentstatus) { get; set; } | Haalt op of stelt de [`BillPaymentstatus`](./billpaymentstatus) in. |
+| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus) { get; set; } | Haalt op of stelt de [`BillStatus`](./billstatus) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

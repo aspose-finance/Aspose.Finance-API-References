@@ -1,14 +1,14 @@
 ---
-title: ContextEntity.ContextEntity
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContextEntity constructeur. Initialiseert een nieuw exemplaar vanContextEntity klasse.
+title: "ContextEntity"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ContextEntityaspose.finance.xbrl/contextentity klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/contextentity/contextentity/
 ---
 ## ContextEntity constructor
 
-Initialiseert een nieuw exemplaar van[`ContextEntity`](../) klasse.
+Initialiseert een nieuw exemplaar van [`ContextEntity`](../../contextentity) klasse.
 
 ```csharp
 public ContextEntity(string identifierScheme, string identifier)
@@ -21,8 +21,8 @@ public ContextEntity(string identifierScheme, string identifier)
 
 ### Zie ook
 
-* class [ContextEntity](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextentity/)
-* montage [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

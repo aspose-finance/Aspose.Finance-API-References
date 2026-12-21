@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementTransactionResponse.InvestmentStatementTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementTransactionResponse constructeur. Initialiseert een nieuw exemplaar vanInvestmentStatementTransactionResponse klasse.
+title: "InvestmentStatementTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentstatementtransactionresponse/investmentstatementtransactionresponse/
 ---
 ## InvestmentStatementTransactionResponse constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentStatementTransactionResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InvestmentStatementTransactionResponse`](../../investmentstatementtransactionresponse) klasse.
 
 ```csharp
 public InvestmentStatementTransactionResponse()
@@ -16,8 +16,8 @@ public InvestmentStatementTransactionResponse()
 
 ### Zie ook
 
-* class [InvestmentStatementTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementTransactionResponse](../../investmentstatementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

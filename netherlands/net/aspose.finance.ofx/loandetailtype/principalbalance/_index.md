@@ -1,14 +1,14 @@
 ---
-title: LoanDetailType.PrincipalBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanDetailType eigendom. Haalt het huidige saldo van de hoofdsom van de lening op of stelt het in.
+title: "PrincipalBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het huidige hoofdsaldo van de lening terug of stelt dit in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/loandetailtype/principalbalance/
 ---
 ## LoanDetailType.PrincipalBalance property
 
-Haalt het huidige saldo van de hoofdsom van de lening op of stelt het in.
+Geeft het huidige hoofdsaldo van de lening terug of stelt dit in.
 
 ```csharp
 public string PrincipalBalance { get; set; }
@@ -16,8 +16,8 @@ public string PrincipalBalance { get; set; }
 
 ### Zie ook
 
-* class [LoanDetailType](../)
-* naamruimte [Aspose.Finance.Ofx](../../loandetailtype/)
-* montage [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

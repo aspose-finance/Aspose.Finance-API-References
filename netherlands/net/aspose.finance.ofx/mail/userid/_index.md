@@ -1,14 +1,14 @@
 ---
-title: Mail.UserId
-second_title: Aspose.Finance voor .NET API-referentie
-description: Mail eigendom. Krijgt of stelt de gebruikersidentificatie in.
+title: "UserId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de gebruikersidentificatie."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/mail/userid/
 ---
 ## Mail.UserId property
 
-Krijgt of stelt de gebruikersidentificatie in.
+Haalt op of stelt in de gebruikersidentificatie.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Zie ook
 
-* class [Mail](../)
-* naamruimte [Aspose.Finance.Ofx](../../mail/)
-* montage [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

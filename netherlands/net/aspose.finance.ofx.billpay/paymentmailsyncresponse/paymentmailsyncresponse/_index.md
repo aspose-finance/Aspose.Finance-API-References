@@ -1,14 +1,14 @@
 ---
-title: PaymentMailSyncResponse.PaymentMailSyncResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentMailSyncResponse constructeur. Initialiseert een nieuw exemplaar vanPaymentMailSyncResponse klasse.
+title: "PaymentMailSyncResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PaymentMailSyncResponseaspose.finance.ofx.billpay/paymentmailsyncresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/paymentmailsyncresponse/paymentmailsyncresponse/
 ---
 ## PaymentMailSyncResponse constructor
 
-Initialiseert een nieuw exemplaar van[`PaymentMailSyncResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PaymentMailSyncResponse`](../../paymentmailsyncresponse) klasse.
 
 ```csharp
 public PaymentMailSyncResponse()
@@ -16,8 +16,8 @@ public PaymentMailSyncResponse()
 
 ### Zie ook
 
-* class [PaymentMailSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentMailSyncResponse](../../paymentmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

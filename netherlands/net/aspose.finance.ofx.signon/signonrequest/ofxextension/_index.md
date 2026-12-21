@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.OfxExtension
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonRequest eigendom. Haalt of stelt deOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de OfxExtensionTypeaspose.finance.ofx/ofxextensiontype in."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.signon/signonrequest/ofxextension/
 ---
 ## SignonRequest.OfxExtension property
 
-Haalt of stelt de[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Haalt op of stelt de [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype) in.
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -16,9 +16,9 @@ public OfxExtensionType OfxExtension { get; set; }
 
 ### Zie ook
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [SignonRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* montage [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

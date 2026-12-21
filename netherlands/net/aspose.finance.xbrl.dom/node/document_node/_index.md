@@ -1,14 +1,14 @@
 ---
-title: Node.DOCUMENT_NODE
-second_title: Aspose.Finance voor .NET API-referentie
-description: Node veld. Type documentknooppunt.
+title: "DOCUMENT_NODE"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Document knooppunttype."
 type: docs
 weight: 210
 url: /nl/net/aspose.finance.xbrl.dom/node/document_node/
 ---
 ## Node.DOCUMENT_NODE field
 
-Type documentknooppunt.
+Document knooppunttype.
 
 ```csharp
 public const ushort DOCUMENT_NODE;
@@ -16,8 +16,8 @@ public const ushort DOCUMENT_NODE;
 
 ### Zie ook
 
-* class [Node](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../node/)
-* montage [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

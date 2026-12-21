@@ -1,30 +1,30 @@
 ---
-title: Enum LoanPaymentEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanPaymentEnum opsomming. Betalingstype lening enum.
+title: "LoanPaymentEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leningbetalingssoort enum."
 type: docs
 weight: 4100
 url: /nl/net/aspose.finance.ofx/loanpaymentenum/
 ---
 ## LoanPaymentEnum enumeration
 
-Betalingstype lening enum.
+Leningbetalingssoort enum.
 
 ```csharp
 public enum LoanPaymentEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| INTONLY | `0` | Betalingen met alleen rente vereist. |
-| PRNANDINT | `1` | Hoofdsom en rente inbegrepen in vaste betaling. |
-| PRNPLUSINT | `2` | Hoofdsom plus lopende verschuldigde rente. |
+| INTONLY | `0` | Alleen rentebetalingen vereist. |
+| PRNANDINT | `1` | Hoofdsom en rente inbegrepen in de ingestelde betaling. |
+| PRNPLUSINT | `2` | Hoofdsom plus opgebouwde rente verschuldigd. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

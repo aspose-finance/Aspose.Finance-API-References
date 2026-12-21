@@ -1,14 +1,14 @@
 ---
-title: LoanClosing.PrincipalBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanClosing eigendom. Haalt of stelt dePrincipalBalanceType .
+title: "PrincipalBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype."
 type: docs
 weight: 230
 url: /nl/net/aspose.finance.ofx.loan/loanclosing/principalbalance/
 ---
 ## LoanClosing.PrincipalBalance property
 
-Haalt of stelt de[`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype/) .
+Geeft of stelt de [`PrincipalBalanceType`](../../../aspose.finance.ofx/principalbalancetype).
 
 ```csharp
 public PrincipalBalanceType PrincipalBalance { get; set; }
@@ -16,9 +16,9 @@ public PrincipalBalanceType PrincipalBalance { get; set; }
 
 ### Zie ook
 
-* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype/)
-* class [LoanClosing](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* montage [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../../aspose.finance.ofx/principalbalancetype)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

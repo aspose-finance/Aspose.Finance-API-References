@@ -1,14 +1,14 @@
 ---
-title: Class ReferencePart
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ReferencePart klas. Het onderliggende lid vanReference .
+title: "ReferencePart"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Het kindlid van Reference./reference."
 type: docs
 weight: 7990
 url: /nl/net/aspose.finance.xbrl/referencepart/
 ---
 ## ReferencePart class
 
-Het onderliggende lid van[`Reference`](../reference/) .
+Het kindlid van [`Reference`](../reference).
 
 ```csharp
 public class ReferencePart
@@ -18,12 +18,12 @@ public class ReferencePart
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Name](../../aspose.finance.xbrl/referencepart/name/) { get; set; } | Krijgt of stelt de naam in. |
-| [Value](../../aspose.finance.xbrl/referencepart/value/) { get; set; } | Haalt de waarde op of stelt deze in. |
+| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | Haalt de naam op of stelt deze in. |
+| [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | Haalt op of stelt de waarde in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

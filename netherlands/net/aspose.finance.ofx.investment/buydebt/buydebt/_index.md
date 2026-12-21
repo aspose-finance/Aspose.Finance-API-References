@@ -1,14 +1,14 @@
 ---
-title: BuyDebt.BuyDebt
-second_title: Aspose.Finance voor .NET API-referentie
-description: BuyDebt constructeur. Initialiseert een nieuw exemplaar vanBuyDebt klasse.
+title: "BuyDebt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de BuyDebtaspose.finance.ofx.investment/buydebt klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/buydebt/buydebt/
 ---
 ## BuyDebt constructor
 
-Initialiseert een nieuw exemplaar van[`BuyDebt`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`BuyDebt`](../../buydebt) klasse.
 
 ```csharp
 public BuyDebt()
@@ -16,8 +16,8 @@ public BuyDebt()
 
 ### Zie ook
 
-* class [BuyDebt](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../buydebt/)
-* montage [Aspose.Finance](../../../)
+* class [BuyDebt](../../buydebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../buydebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PeriodToDate.Withdrawals
-second_title: Aspose.Finance voor .NET API-referentie
-description: PeriodToDate eigendom. 
+title: "Withdrawals"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: 
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
@@ -14,9 +14,9 @@ public Withdrawals Withdrawals { get; set; }
 
 ### Zie ook
 
-* class [Withdrawals](../../withdrawals/)
-* class [PeriodToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* montage [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

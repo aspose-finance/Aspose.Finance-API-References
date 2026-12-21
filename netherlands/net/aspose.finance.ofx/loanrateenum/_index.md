@@ -1,30 +1,30 @@
 ---
-title: Enum LoanRateEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanRateEnum opsomming. Soort lening enum.
+title: "LoanRateEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leningrentetype enum."
 type: docs
 weight: 4110
 url: /nl/net/aspose.finance.ofx/loanrateenum/
 ---
 ## LoanRateEnum enumeration
 
-Soort lening enum.
+Leningrentetype enum.
 
 ```csharp
 public enum LoanRateEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| FIXED | `0` | Vast tarief voor de looptijd van de lening |
-| FLOATING | `1` | Variabele rentevoet |
-| ARM | `2` | Instelbare rente hypotheek |
+| FIXED | `0` | Vaste rente voor de gehele looptijd van de lening |
+| FLOATING | `1` | Variabele rente |
+| ARM | `2` | Aanpasbare rentehypotheek |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

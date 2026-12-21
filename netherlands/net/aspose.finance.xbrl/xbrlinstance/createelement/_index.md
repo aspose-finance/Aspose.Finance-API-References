@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.CreateElement
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Maak een nieuw element aan.
+title: "CreateElement"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Maak een nieuw element aan."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/createelement/
@@ -16,19 +16,19 @@ public Element CreateElement(string namespaceUri, string name, string prefix = n
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| namespaceUri | String | De naamruimte-URI. |
-| name | String | De lokale naam. |
-| prefix | String | Het naamruimtevoorvoegsel. |
+| namespaceUri | String | De namespace-URI. |
+| naam | String | De lokale naam. |
+| prefix | String | Het namespace-voorvoegsel. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het element.
 
 ### Zie ook
 
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: WireTransactionRequest.Request
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireTransactionRequest eigendom. Haalt of stelt deWireRequest ofWireCancellationRequest .
+title: "Verzoek"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de WireRequestaspose.finance.ofx.wiretransfer/wirerequest of WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/request/
 ---
 ## WireTransactionRequest.Request property
 
-Haalt of stelt de[`WireRequest`](../../wirerequest/) of[`WireCancellationRequest`](../../wirecancellationrequest/) .
+Geeft of stelt de [`WireRequest`](../../wirerequest) of [`WireCancellationRequest`](../../wirecancellationrequest).
 
 ```csharp
 public AbstractWireRequest Request { get; set; }
@@ -16,9 +16,9 @@ public AbstractWireRequest Request { get; set; }
 
 ### Zie ook
 
-* class [AbstractWireRequest](../../abstractwirerequest/)
-* class [WireTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractWireRequest](../../abstractwirerequest)
+* class [WireTransactionRequest](../../wiretransactionrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

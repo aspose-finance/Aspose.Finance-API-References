@@ -1,14 +1,14 @@
 ---
-title: Closing.ChecksAndDebits
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Ontvangt of stelt het totaal van cheques en afschrijvingen in inclusief kosten.
+title: "ChecksAndDebits"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in het totaal van cheques en debiteringen inclusief kosten."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.bank/closing/checksanddebits/
 ---
 ## Closing.ChecksAndDebits property
 
-Ontvangt of stelt het totaal van cheques en afschrijvingen in, inclusief kosten.
+Haalt op of stelt het totaal van cheques en debiteringen, inclusief kosten, in.
 
 ```csharp
 public string ChecksAndDebits { get; set; }
@@ -16,8 +16,8 @@ public string ChecksAndDebits { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

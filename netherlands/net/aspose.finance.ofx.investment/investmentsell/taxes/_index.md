@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell.Taxes
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentSell eigendom. Ontvangt of bepaalt de belastingen op de handel.
+title: "Belastingen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de belastingen op de handel in."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx.investment/investmentsell/taxes/
 ---
 ## InvestmentSell.Taxes property
 
-Ontvangt of bepaalt de belastingen op de handel.
+Haalt op of stelt de belastingen op de handel in.
 
 ```csharp
 public string Taxes { get; set; }
@@ -16,8 +16,8 @@ public string Taxes { get; set; }
 
 ### Zie ook
 
-* class [InvestmentSell](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

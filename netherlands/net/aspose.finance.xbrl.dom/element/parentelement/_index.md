@@ -1,7 +1,7 @@
 ---
-title: Element.ParentElement
-second_title: Aspose.Finance voor .NET API-referentie
-description: Element eigendom. Haalt het bovenliggende element van het element op.
+title: "ParentElement"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het bovenliggende element van het element op."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl.dom/element/parentelement/
@@ -16,8 +16,8 @@ public Element ParentElement { get; }
 
 ### Zie ook
 
-* class [Element](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../element/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

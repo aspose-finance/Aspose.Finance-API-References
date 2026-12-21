@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction.TargetId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonfraction eigendom. Haalt of stelt de doelID van deInlineNonfraction .
+title: "TargetId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de doel-id van de InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonfraction/targetid/
 ---
 ## InlineNonfraction.TargetId property
 
-Haalt of stelt de doel-ID van de[`InlineNonfraction`](../) .
+Krijgt of stelt de doel-id van de [`InlineNonfraction`](../../inlinenonfraction) in.
 
 ```csharp
 public string TargetId { get; set; }
@@ -16,8 +16,8 @@ public string TargetId { get; set; }
 
 ### Zie ook
 
-* class [InlineNonfraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* montage [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

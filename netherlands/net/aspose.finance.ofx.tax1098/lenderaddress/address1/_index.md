@@ -1,14 +1,14 @@
 ---
-title: LenderAddress.Address1
-second_title: Aspose.Finance voor .NET API-referentie
-description: LenderAddress eigendom. Haalt of stelt het lenersadres in regel 1.
+title: "Address1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt regel 1 van het kredietverstrekkeradres op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.tax1098/lenderaddress/address1/
 ---
 ## LenderAddress.Address1 property
 
-Haalt of stelt het lenersadres in, regel 1.
+Haalt op of stelt het adres van de geldverstrekker in, regel 1.
 
 ```csharp
 public string Address1 { get; set; }
@@ -16,8 +16,8 @@ public string Address1 { get; set; }
 
 ### Zie ook
 
-* class [LenderAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* montage [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

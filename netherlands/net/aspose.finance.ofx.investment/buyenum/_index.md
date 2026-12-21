@@ -1,29 +1,29 @@
 ---
-title: Enum BuyEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.BuyEnum opsomming. Type kopen opsomming.
+title: "BuyEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Aankooptype enum."
 type: docs
 weight: 2690
 url: /nl/net/aspose.finance.ofx.investment/buyenum/
 ---
 ## BuyEnum enumeration
 
-Type kopen opsomming.
+Aankooptype enum.
 
 ```csharp
 public enum BuyEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| BUY | `0` | Kopen |
-| BUYTOCOVER | `1` | Kopen om te dekken |
+| BUY | `0` | Buy |
+| BUYTOCOVER | `1` | Buy To Cover |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

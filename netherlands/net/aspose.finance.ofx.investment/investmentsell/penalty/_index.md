@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell.Penalty
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentSell eigendom. Krijgt of bepaalt het ingehouden bedrag vanwege een boete
+title: "Boete"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het ingehouden bedrag vanwege een boete in"
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx.investment/investmentsell/penalty/
 ---
 ## InvestmentSell.Penalty property
 
-Krijgt of bepaalt het ingehouden bedrag vanwege een boete
+Haalt op of stelt het ingehouden bedrag vanwege een boete in
 
 ```csharp
 public string Penalty { get; set; }
@@ -16,8 +16,8 @@ public string Penalty { get; set; }
 
 ### Zie ook
 
-* class [InvestmentSell](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

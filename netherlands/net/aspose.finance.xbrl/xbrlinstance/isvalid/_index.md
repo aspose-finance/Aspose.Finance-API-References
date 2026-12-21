@@ -1,27 +1,27 @@
 ---
-title: XbrlInstance.IsValid
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Controleert of deze XBRLinstantie geldig is.
+title: "IsValid"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Controleert of deze XBRL‑instantie geldig is."
 type: docs
 weight: 240
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/isvalid/
 ---
 ## XbrlInstance.IsValid method
 
-Controleert of deze XBRL-instantie geldig is.
+Controleert of deze XBRL‑instantie geldig is.
 
 ```csharp
 public bool IsValid()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Indien geldig, retourneer waar, anders onwaar.
+Indien geldig, retourneer true, anders false.
 
 ### Zie ook
 
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

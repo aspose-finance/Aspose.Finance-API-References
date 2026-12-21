@@ -1,14 +1,14 @@
 ---
-title: PresentmentDlvProfile.PresentmentDlvProfile
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentDlvProfile constructeur. Initialiseert een nieuw exemplaar vanPresentmentDlvProfile klasse.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvprofile klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/presentmentdlvprofile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentDlvProfile`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PresentmentDlvProfile`](../../presentmentdlvprofile) klasse.
 
 ```csharp
 public PresentmentDlvProfile()
@@ -16,8 +16,8 @@ public PresentmentDlvProfile()
 
 ### Zie ook
 
-* class [PresentmentDlvProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.Validate
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Valideert deze XBRLinstantie.
+title: "Valideren"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Valideert deze XBRL‑instantie."
 type: docs
 weight: 250
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/validate/
 ---
 ## XbrlInstance.Validate method
 
-Valideert deze XBRL-instantie.
+Valideert deze XBRL‑instantie.
 
 ```csharp
 public void Validate()
@@ -16,8 +16,8 @@ public void Validate()
 
 ### Zie ook
 
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

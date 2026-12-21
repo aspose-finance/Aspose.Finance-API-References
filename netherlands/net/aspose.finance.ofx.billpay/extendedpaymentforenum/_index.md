@@ -1,29 +1,29 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum opsomming. Betaling voor type enum.
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Betaaltype enum."
 type: docs
 weight: 920
 url: /nl/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-Betaling voor type enum.
+Betaaltype enum.
 
 ```csharp
 public enum ExtendedPaymentForEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | Individueel |
-| BUSINESS | `1` | Zakelijk |
+| INDIVIDUAL | `0` | Individual |
+| BUSINESS | `1` | Business |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

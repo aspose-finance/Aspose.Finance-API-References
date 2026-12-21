@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.SetNamedItem
-second_title: Aspose.Finance voor .NET API-referentie
-description: NamedNodeMap methode. Voegt een knooppunt toe met behulp van het kenmerk nodeName. Als er al een knooppunt met die naam op deze kaart aanwezig is wordt het vervangen door het nieuwe. Het vervangen van een node op zichzelf heeft geen effect.
+title: "SetNamedItem"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Voegt een knooppunt toe met behulp van zijn nodeName-attribuut. Als er al een knooppunt met die naam aanwezig is in deze map, wordt het vervangen door het nieuwe. Een knooppunt door zichzelf vervangen heeft geen effect."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.xbrl.dom/namednodemap/setnameditem/
 ---
 ## NamedNodeMap.SetNamedItem method
 
-Voegt een knooppunt toe met behulp van het kenmerk nodeName. Als er al een knooppunt met die naam op deze kaart aanwezig is, wordt het vervangen door het nieuwe. Het vervangen van een node op zichzelf heeft geen effect.
+Voegt een knooppunt toe met behulp van zijn nodeName-attribuut. Als er al een knooppunt met die naam aanwezig is in deze map, wordt het vervangen door het nieuwe. Een knooppunt door zichzelf vervangen heeft geen effect.
 
 ```csharp
 public Attr SetNamedItem(Attr item)
@@ -18,15 +18,15 @@ public Attr SetNamedItem(Attr item)
 | --- | --- | --- |
 | item | Attr | Het attribuut. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het attribuut
 
 ### Zie ook
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* montage [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

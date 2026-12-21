@@ -1,28 +1,28 @@
 ---
-title: PresentationArc.GetToLocs
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentationArc methode. Haalt de collectie op van toLoc in dePresentationArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie op van naar Locaspose.finance.xbrl/loc in de PresentationArcaspose.finance.xbrl/presentationarc."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/presentationarc/gettolocs/
 ---
 ## PresentationArc.GetToLocs method
 
-Haalt de collectie op van to[`Loc`](../../loc/) in de[`PresentationArc`](../) .
+Haalt de collectie op van naar [`Loc`](../../loc) in de [`PresentationArc`](../../presentationarc).
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De collectie van aan[`Loc`](../../loc/).
+De collectie van naar [`Loc`](../../loc).
 
 ### Zie ook
 
-* class [Loc](../../loc/)
-* class [PresentationArc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../presentationarc/)
-* montage [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

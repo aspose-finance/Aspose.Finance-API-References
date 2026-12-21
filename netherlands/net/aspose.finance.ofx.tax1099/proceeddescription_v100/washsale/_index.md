@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.WashSale
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedDescription_V100 eigendom. Haalt of stelt de wasuitverkoop in. Geeft aan dat de verkoop onderhevig is aan de regels voor wasverkoop.
+title: "WashSale"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de wash sale in. Geeft aan dat de verkoop onder de wash sale-regels valt."
 type: docs
 weight: 230
 url: /nl/net/aspose.finance.ofx.tax1099/proceeddescription_v100/washsale/
 ---
 ## ProceedDescription_V100.WashSale property
 
-Haalt of stelt de wasuitverkoop in. Geeft aan dat de verkoop onderhevig is aan de regels voor wasverkoop.
+Haalt of stelt de wash sale in. Geeft aan dat de verkoop onder de wash sale-regels valt.
 
 ```csharp
 public bool WashSale { get; set; }
@@ -16,8 +16,8 @@ public bool WashSale { get; set; }
 
 ### Zie ook
 
-* class [ProceedDescription_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

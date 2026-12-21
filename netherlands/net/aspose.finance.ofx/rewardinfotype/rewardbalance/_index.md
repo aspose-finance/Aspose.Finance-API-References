@@ -1,14 +1,14 @@
 ---
-title: RewardInfoType.RewardBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: RewardInfoType eigendom. Krijgt of stelt het huidige beloningssaldo in vanaf het moment van downloaden.
+title: "RewardBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het huidige beloningssaldo op of stelt dit in op het moment van de download."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/rewardinfotype/rewardbalance/
 ---
 ## RewardInfoType.RewardBalance property
 
-Krijgt of stelt het huidige beloningssaldo in vanaf het moment van downloaden.
+Haalt het huidige beloningssaldo op of stelt dit in op het moment van de download.
 
 ```csharp
 public string RewardBalance { get; set; }
@@ -16,8 +16,8 @@ public string RewardBalance { get; set; }
 
 ### Zie ook
 
-* class [RewardInfoType](../)
-* naamruimte [Aspose.Finance.Ofx](../../rewardinfotype/)
-* montage [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

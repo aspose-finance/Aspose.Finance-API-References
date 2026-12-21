@@ -1,14 +1,14 @@
 ---
-title: Reinvest.IncomeType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Reinvest eigendom. Krijgt of stelt het type investeringsinkomen in.
+title: "IncomeType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het type beleggingsinkomen in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/reinvest/incometype/
 ---
 ## Reinvest.IncomeType property
 
-Krijgt of stelt het type investeringsinkomen in.
+Haalt op of stelt het type beleggingsinkomen in.
 
 ```csharp
 public IncomeEnum IncomeType { get; set; }
@@ -16,9 +16,9 @@ public IncomeEnum IncomeType { get; set; }
 
 ### Zie ook
 
-* enum [IncomeEnum](../../incomeenum/)
-* class [Reinvest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* montage [Aspose.Finance](../../../)
+* enum [IncomeEnum](../../incomeenum)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

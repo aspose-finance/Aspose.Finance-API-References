@@ -1,7 +1,7 @@
 ---
-title: Document.ContentType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Document eigendom. Haalt het inhoudstype van het document op.
+title: "ContentType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het inhoudstype van het document op."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl.dom/document/contenttype/
@@ -16,8 +16,8 @@ public string ContentType { get; }
 
 ### Zie ook
 
-* class [Document](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../document/)
-* montage [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

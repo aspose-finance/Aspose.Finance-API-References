@@ -1,14 +1,14 @@
 ---
-title: Closing.BalanceOpen
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Hiermee wordt het saldo van het openingsoverzicht opgehaald of ingesteld.
+title: "BalanceOpen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het beginsaldo van het afschrift in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.bank/closing/balanceopen/
 ---
 ## Closing.BalanceOpen property
 
-Hiermee wordt het saldo van het openingsoverzicht opgehaald of ingesteld.
+Haalt op of stelt het beginsaldo van het afschrift in.
 
 ```csharp
 public string BalanceOpen { get; set; }
@@ -16,8 +16,8 @@ public string BalanceOpen { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

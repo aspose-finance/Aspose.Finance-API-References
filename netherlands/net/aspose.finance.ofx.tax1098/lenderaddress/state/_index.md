@@ -1,14 +1,14 @@
 ---
-title: LenderAddress.State
-second_title: Aspose.Finance voor .NET API-referentie
-description: LenderAddress eigendom. Haalt de adresstatus van de uitlener op of stelt deze in.
+title: "State"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de staat van het adres van de geldverstrekker in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.tax1098/lenderaddress/state/
 ---
 ## LenderAddress.State property
 
-Haalt de adresstatus van de uitlener op of stelt deze in.
+Haalt op of stelt de staat van het adres van de geldverstrekker in.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Zie ook
 
-* class [LenderAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* montage [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

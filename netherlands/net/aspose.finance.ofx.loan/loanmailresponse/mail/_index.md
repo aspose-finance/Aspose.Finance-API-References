@@ -1,14 +1,14 @@
 ---
-title: LoanMailResponse.Mail
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanMailResponse eigendom. Haalt of stelt deMail .
+title: "Mail"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de Mailaspose.finance.ofx.loan/loanmailresponse/mail in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.loan/loanmailresponse/mail/
 ---
 ## LoanMailResponse.Mail property
 
-Haalt of stelt de`Mail` .
+Geeft de `Mail` terug of stelt deze in.
 
 ```csharp
 public Mail Mail { get; set; }
@@ -16,9 +16,9 @@ public Mail Mail { get; set; }
 
 ### Zie ook
 
-* class [Mail](../../../aspose.finance.ofx/mail/)
-* class [LoanMailResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanmailresponse/)
-* montage [Aspose.Finance](../../../)
+* class [Mail](../../../aspose.finance.ofx/mail)
+* class [LoanMailResponse](../../loanmailresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

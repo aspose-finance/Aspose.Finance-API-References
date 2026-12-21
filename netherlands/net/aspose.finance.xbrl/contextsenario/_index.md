@@ -1,34 +1,34 @@
 ---
-title: Class ContextSenario
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ContextSenario klas. De senario van deContext .
+title: "ContextSenario"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Het scenario van de Context./context."
 type: docs
 weight: 6610
 url: /nl/net/aspose.finance.xbrl/contextsenario/
 ---
 ## ContextSenario class
 
-De senario van de[`Context`](../context/) .
+Het scenario van de [`Context`](../context).
 
 ```csharp
 public class ContextSenario
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ContextSenario](contextsenario/)() | De standaard constructeur. |
+| [ContextSenario](contextsenario)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist/) { get; } | Haalt de lijst met dimensieleden op die is gedefinieerd in de senario. |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | Haalt de dimensielidlijst op die gedefinieerd is in het scenario. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

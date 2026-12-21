@@ -1,34 +1,34 @@
 ---
-title: Class ClientEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ClientEnroll klas. Op client gebaseerde inschrijving ondersteund.
+title: "ClientEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Clientgebaseerde inschrijving ondersteund."
 type: docs
 weight: 4440
 url: /nl/net/aspose.finance.ofx.profile/clientenroll/
 ---
 ## ClientEnroll class
 
-Op client gebaseerde inschrijving ondersteund.
+Clientgebaseerde inschrijving ondersteund.
 
 ```csharp
 public class ClientEnroll
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ClientEnroll](clientenroll/)() | Initialiseert een nieuw exemplaar van`ClientEnroll` klasse. |
+| [ClientEnroll](clientenroll)() | Initialiseert een nieuw exemplaar van de [`ClientEnroll`](../clientenroll) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired/) { get; set; } | Krijgt of stelt in of accountnummer vereist is als onderdeel van inschrijving. |
+| [AccountRequired](../../aspose.finance.ofx.profile/clientenroll/accountrequired) { get; set; } | Geeft of stelt in of het rekeningnummer vereist is als onderdeel van de inschrijving. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

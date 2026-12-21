@@ -1,14 +1,14 @@
 ---
-title: Arc.Arcrole
-second_title: Aspose.Finance voor .NET API-referentie
-description: Arc eigendom. Haalt of stelt de boogrol van de boog in.
+title: "Arcrole"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de arcrole van de arc in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/arc/arcrole/
 ---
 ## Arc.Arcrole property
 
-Haalt of stelt de boogrol van de boog in.
+Haalt op of stelt de arcrole van de arc in.
 
 ```csharp
 public string Arcrole { get; set; }
@@ -16,8 +16,8 @@ public string Arcrole { get; set; }
 
 ### Zie ook
 
-* class [Arc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arc/)
-* montage [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

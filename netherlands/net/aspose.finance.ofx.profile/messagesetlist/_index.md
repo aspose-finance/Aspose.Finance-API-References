@@ -1,34 +1,34 @@
 ---
-title: Class MessageSetList
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.MessageSetList klas. berichtenset lijst informatie class.
+title: "MessageSetList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "berichtensetlijstinformatieklasse."
 type: docs
 weight: 4620
 url: /nl/net/aspose.finance.ofx.profile/messagesetlist/
 ---
 ## MessageSetList class
 
-berichtenset lijst informatie class.
+berichtensetlijstinformatieklasse.
 
 ```csharp
 public class MessageSetList
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MessageSetList](messagesetlist/)() | Initialiseert een nieuw exemplaar van`MessageSetList` klasse. |
+| [MessageSetList](messagesetlist)() | Initialiseert een nieuw exemplaar van de [`MessageSetList`](../messagesetlist) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets/) { get; set; } | Haalt of stelt de verzameling berichtenset in waarop is gebaseerd[`AbstractMessageSet`](../abstractmessageset/) . |
+| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | Krijgt of stelt de collectie van berichtensets die gebaseerd is op [`AbstractMessageSet`](../abstractmessageset) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

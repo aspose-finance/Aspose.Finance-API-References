@@ -1,14 +1,14 @@
 ---
-title: PayerAddress.PostalCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: PayerAddress eigendom. Krijgt of stelt de postcode van de betaler in.
+title: "Postcode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de postcode van de betaler in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.tax1099/payeraddress/postalcode/
 ---
 ## PayerAddress.PostalCode property
 
-Krijgt of stelt de postcode van de betaler in.
+Haalt op of stelt de postcode van de betaler in.
 
 ```csharp
 public string PostalCode { get; set; }
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Zie ook
 
-* class [PayerAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* montage [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

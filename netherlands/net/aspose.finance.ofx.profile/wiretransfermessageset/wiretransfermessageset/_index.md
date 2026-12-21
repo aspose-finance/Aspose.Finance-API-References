@@ -1,14 +1,14 @@
 ---
-title: WireTransferMessageSet.WireTransferMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireTransferMessageSet constructeur. Initialiseert een nieuw exemplaar vanWireTransferMessageSet klasse.
+title: "WireTransferMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van WireTransferMessageSetaspose.finance.ofx.profile/wiretransfermessageset klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessageset/
 ---
 ## WireTransferMessageSet constructor
 
-Initialiseert een nieuw exemplaar van[`WireTransferMessageSet`](../) klasse.
+Initialiseert een nieuw exemplaar van [`WireTransferMessageSet`](../../wiretransfermessageset) klasse.
 
 ```csharp
 public WireTransferMessageSet()
@@ -16,8 +16,8 @@ public WireTransferMessageSet()
 
 ### Zie ook
 
-* class [WireTransferMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset/)
-* montage [Aspose.Finance](../../../)
+* class [WireTransferMessageSet](../../wiretransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

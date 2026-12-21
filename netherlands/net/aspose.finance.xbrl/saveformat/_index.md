@@ -1,7 +1,7 @@
 ---
-title: Enum SaveFormat
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.SaveFormat opsomming. 
+title: "SaveFormat"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: 
 type: docs
 weight: 8040
 url: /nl/net/aspose.finance.xbrl/saveformat/
@@ -12,19 +12,19 @@ url: /nl/net/aspose.finance.xbrl/saveformat/
 public enum SaveFormat
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| XBRL | `1` | Vertegenwoordigt een Xbrl-bestand. |
-| IXBRL | `2` | Vertegenwoordigt een iXbrl-bestand. |
-| XLSX | `3` | Vertegenwoordigt een xlsx-bestand. |
-| SEC_XLSX_REPORT | `4` | Vertegenwoordigt een sec-rapport met xlsx-indeling |
-| SEC_HTML_REPORT | `5` | Vertegenwoordigt een sec-rapport met html-indeling |
+| XBRL | `1` | Stelt een Xbrl‑bestand voor. |
+| IXBRL | `2` | Stelt een iXbrl‑bestand voor. |
+| XLSX | `3` | Stelt een xlsx‑bestand voor. |
+| SEC_XLSX_REPORT | `4` | Stelt een SEC‑rapport voor in xlsx‑formaat |
+| SEC_HTML_REPORT | `5` | Stelt een SEC-rapport voor met HTML-indeling |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

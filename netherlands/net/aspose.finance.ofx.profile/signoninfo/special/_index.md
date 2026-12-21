@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.Special
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo eigendom. Haalt op of stelt in of speciale tekens boven die tekens zijn toegestaan.
+title: "Special"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt in of speciale tekens zijn toegestaan naast die tekens."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/special/
 ---
 ## SignonInfo.Special property
 
-Haalt op of stelt in of speciale tekens boven die tekens zijn toegestaan.
+Geeft of stelt in of speciale tekens zijn toegestaan naast die tekens.
 
 ```csharp
 public bool Special { get; set; }
@@ -16,8 +16,8 @@ public bool Special { get; set; }
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

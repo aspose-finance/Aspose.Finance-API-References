@@ -1,36 +1,36 @@
 ---
-title: Class IntraModRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.IntraModRequest klas. Wijzigingsverzoek klasse intrabankoverschrijving
+title: "IntraModRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Intrabankoverdracht wijzigingsaanvraagklasse."
 type: docs
 weight: 450
 url: /nl/net/aspose.finance.ofx.bank/intramodrequest/
 ---
 ## IntraModRequest class
 
-Wijzigingsverzoek klasse intrabankoverschrijving
+Intrabankoverdracht wijzigingsaanvraagklasse.
 
 ```csharp
 public class IntraModRequest : AbstractIntraRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IntraModRequest](intramodrequest/)() | Initialiseert een nieuw exemplaar van`IntraModRequest` klasse. |
+| [IntraModRequest](intramodrequest)() | Initialiseert een nieuw exemplaar van de klasse [`IntraModRequest`](../intramodrequest) class. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid/) { get; set; } | Haalt of stelt de ID in die door de server is toegewezen aan de overdracht die wordt gewijzigd. |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo/) { get; set; } | Haalt of stelt de[`TransferInfo`](./transferinfo/) . |
+| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid) { get; set; } | Haalt op of stelt de ID in die door de server aan de te wijzigen overdracht is toegewezen. |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo) { get; set; } | Haalt op of stelt de [`TransferInfo`](./transferinfo) in. |
 
 ### Zie ook
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

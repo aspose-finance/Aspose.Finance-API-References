@@ -1,14 +1,14 @@
 ---
-title: Element.NamespaceURI
-second_title: Aspose.Finance voor .NET API-referentie
-description: Element eigendom. Haalt de naamruimteURI van het element op.
+title: "NamespaceURI"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de namespace-URI van het element op."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl.dom/element/namespaceuri/
 ---
 ## Element.NamespaceURI property
 
-Haalt de naamruimte-URI van het element op.
+Haalt de namespace-URI van het element op.
 
 ```csharp
 public override string NamespaceURI { get; }
@@ -16,8 +16,8 @@ public override string NamespaceURI { get; }
 
 ### Zie ook
 
-* class [Element](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../element/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanMailSyncResponse.LoanAccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanMailSyncResponse eigendom. Haalt of stelt de from van inLoanAccount .
+title: "LoanAccountFrom"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de from van LoanAccountaspose.finance.ofx/loanaccount in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/loanmailsyncresponse/loanaccountfrom/
 ---
 ## LoanMailSyncResponse.LoanAccountFrom property
 
-Haalt of stelt de from van in[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Haalt op of stelt de from van [`LoanAccount`](../../../aspose.finance.ofx/loanaccount) in.
 
 ```csharp
 public LoanAccount LoanAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public LoanAccount LoanAccountFrom { get; set; }
 
 ### Zie ook
 
-* class [LoanAccount](../../../aspose.finance.ofx/loanaccount/)
-* class [LoanMailSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanmailsyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [LoanAccount](../../../aspose.finance.ofx/loanaccount)
+* class [LoanMailSyncResponse](../../loanmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Withdrawals.Withdrawals
-second_title: Aspose.Finance voor .NET API-referentie
-description: Withdrawals constructeur. Initialiseert een nieuw exemplaar vanWithdrawals klasse.
+title: "Withdrawals"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de Withdrawalsaspose.finance.ofx.investment/withdrawals klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/withdrawals/withdrawals/
 ---
 ## Withdrawals constructor
 
-Initialiseert een nieuw exemplaar van[`Withdrawals`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Withdrawals`](../../withdrawals) klasse.
 
 ```csharp
 public Withdrawals()
@@ -16,8 +16,8 @@ public Withdrawals()
 
 ### Zie ook
 
-* class [Withdrawals](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* montage [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

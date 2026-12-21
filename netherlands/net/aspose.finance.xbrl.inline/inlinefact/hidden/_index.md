@@ -1,14 +1,14 @@
 ---
-title: InlineFact.Hidden
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineFact eigendom. Krijgt of stelt in of dit feit verborgen is.
+title: "Hidden"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of dit fact verborgen is."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.inline/inlinefact/hidden/
 ---
 ## InlineFact.Hidden property
 
-Krijgt of stelt in of dit feit verborgen is.
+Haalt op of stelt in of dit fact verborgen is.
 
 ```csharp
 public bool Hidden { get; set; }
@@ -16,8 +16,8 @@ public bool Hidden { get; set; }
 
 ### Zie ook
 
-* class [InlineFact](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinefact/)
-* montage [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

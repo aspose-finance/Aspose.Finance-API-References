@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction.SchemaConcept
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonfraction eigendom. Krijgt het concept van deInlineNonfraction .
+title: "SchemaConcept"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het concept op van de InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept/
 ---
 ## InlineNonfraction.SchemaConcept property
 
-Krijgt het concept van de[`InlineNonfraction`](../) .
+Haalt het concept op van de [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public Concept SchemaConcept { get; }
@@ -16,9 +16,9 @@ public Concept SchemaConcept { get; }
 
 ### Zie ook
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineNonfraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InlineNonnumeric.Order
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonnumeric eigendom. Haalt of stelt de volgorde van deInlineNonnumeric .
+title: "Order"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de volgorde op of stelt de volgorde in van de InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonnumeric/order/
 ---
 ## InlineNonnumeric.Order property
 
-Haalt of stelt de volgorde van de[`InlineNonnumeric`](../) .
+Haalt de volgorde op of stelt de volgorde in van de [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public decimal Order { get; set; }
@@ -16,8 +16,8 @@ public decimal Order { get; set; }
 
 ### Zie ook
 
-* class [InlineNonnumeric](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* montage [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

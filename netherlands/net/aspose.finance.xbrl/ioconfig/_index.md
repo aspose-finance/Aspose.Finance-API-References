@@ -1,7 +1,7 @@
 ---
-title: Class IOConfig
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.IOConfig klas. 
+title: "IOConfig"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: 
 type: docs
 weight: 7690
 url: /nl/net/aspose.finance.xbrl/ioconfig/
@@ -12,15 +12,15 @@ url: /nl/net/aspose.finance.xbrl/ioconfig/
 public class IOConfig
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IOConfig](ioconfig/)() | De standaard constructeur. |
+| [IOConfig](ioconfig)() | De standaardconstructor. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

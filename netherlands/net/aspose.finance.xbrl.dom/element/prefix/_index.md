@@ -1,7 +1,7 @@
 ---
-title: Element.Prefix
-second_title: Aspose.Finance voor .NET API-referentie
-description: Element eigendom. Haalt het voorvoegsel van het element op.
+title: "Prefix"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het voorvoegsel van het element op."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl.dom/element/prefix/
@@ -16,8 +16,8 @@ public override string Prefix { get; }
 
 ### Zie ook
 
-* class [Element](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../element/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

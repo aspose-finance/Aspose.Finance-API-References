@@ -1,14 +1,14 @@
 ---
-title: PendingTransactionList.DateAsOf
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransactionList eigendom. Haalt of stelt de datum en tijd in waarop deze set lopende transacties is gegenereerd.
+title: "DateAsOf"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd op waarop deze set van openstaande transacties is gegenereerd of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/pendingtransactionlist/dateasof/
 ---
 ## PendingTransactionList.DateAsOf property
 
-Haalt of stelt de datum en tijd in waarop deze set lopende transacties is gegenereerd.
+Haalt de datum en tijd op waarop deze set van openstaande transacties is gegenereerd of stelt deze in.
 
 ```csharp
 public string DateAsOf { get; set; }
@@ -16,8 +16,8 @@ public string DateAsOf { get; set; }
 
 ### Zie ook
 
-* class [PendingTransactionList](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* montage [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,35 +1,35 @@
 ---
-title: Class ImageMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ImageMessageSet klas. Beeldbericht ingesteld.
+title: "ImageMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afbeeldingsberichtenset."
 type: docs
 weight: 4520
 url: /nl/net/aspose.finance.ofx.profile/imagemessageset/
 ---
 ## ImageMessageSet class
 
-Beeldbericht ingesteld.
+Afbeeldingsberichtenset.
 
 ```csharp
 public class ImageMessageSet : AbstractMessageSet
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageMessageSet](imagemessageset/)() | Initialiseert een nieuw exemplaar van`ImageMessageSet` klasse. |
+| [ImageMessageSet](imagemessageset)() | Initialiseert een nieuw exemplaar van de klasse [`ImageMessageSet`](../imagemessageset). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageMessageSetV1](../../aspose.finance.ofx.profile/imagemessageset/imagemessagesetv1/) { get; set; } | Haalt of stelt de[`ImageMessageSetV1`](./imagemessagesetv1/) . |
+| [ImageMessageSetV1](../../aspose.finance.ofx.profile/imagemessageset/imagemessagesetv1) { get; set; } | Haalt op of stelt de [`ImageMessageSetV1`](./imagemessagesetv1) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

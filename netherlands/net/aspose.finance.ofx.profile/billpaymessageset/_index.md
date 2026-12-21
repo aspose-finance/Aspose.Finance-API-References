@@ -1,35 +1,35 @@
 ---
-title: Class BillPayMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.BillPayMessageSet klas. Factuurbetalingsbericht ingesteld.
+title: "BillPayMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurbetalingsberichtenset."
 type: docs
 weight: 4410
 url: /nl/net/aspose.finance.ofx.profile/billpaymessageset/
 ---
 ## BillPayMessageSet class
 
-Factuurbetalingsbericht ingesteld.
+Factuurbetalingsberichtenset.
 
 ```csharp
 public class BillPayMessageSet : AbstractMessageSet
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillPayMessageSet](billpaymessageset/)() | Initialiseert een nieuw exemplaar van`BillPayMessageSet` klasse. |
+| [BillPayMessageSet](billpaymessageset)() | Initialiseert een nieuw exemplaar van de [`BillPayMessageSet`](../billpaymessageset) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1/) { get; set; } | Haalt of stelt de[`BillPayMessageSetV1`](./billpaymessagesetv1/) . |
+| [BillPayMessageSetV1](../../aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1) { get; set; } | Haalt op of stelt de [`BillPayMessageSetV1`](./billpaymessagesetv1) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

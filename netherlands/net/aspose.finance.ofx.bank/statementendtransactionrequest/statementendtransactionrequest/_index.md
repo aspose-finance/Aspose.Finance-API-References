@@ -1,14 +1,14 @@
 ---
-title: StatementEndTransactionRequest.StatementEndTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementEndTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanStatementEndTransactionRequest klasse.
+title: "StatementEndTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van StatementEndTransactionRequestaspose.finance.ofx.bank/statementendtransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendtransactionrequest/
 ---
 ## StatementEndTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`StatementEndTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`StatementEndTransactionRequest`](../../statementendtransactionrequest) klasse.
 
 ```csharp
 public StatementEndTransactionRequest()
@@ -16,8 +16,8 @@ public StatementEndTransactionRequest()
 
 ### Zie ook
 
-* class [StatementEndTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

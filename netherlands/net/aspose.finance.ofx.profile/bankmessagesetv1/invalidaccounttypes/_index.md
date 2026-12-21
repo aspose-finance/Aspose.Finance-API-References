@@ -1,14 +1,14 @@
 ---
-title: BankMessageSetV1.InvalidAccountTypes
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankMessageSetV1 eigendom. Haalt of stelt de collectie van accounttype in dat niet wordt ondersteund.
+title: "InvalidAccountTypes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van niet-ondersteunde accounttypen in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/
 ---
 ## BankMessageSetV1.InvalidAccountTypes property
 
-Haalt of stelt de collectie van accounttype in dat niet wordt ondersteund.
+Haalt op of stelt de collectie van niet-ondersteunde accounttypen in.
 
 ```csharp
 public List<AccountEnum> InvalidAccountTypes { get; set; }
@@ -16,9 +16,9 @@ public List<AccountEnum> InvalidAccountTypes { get; set; }
 
 ### Zie ook
 
-* enum [AccountEnum](../../../aspose.finance.ofx/accountenum/)
-* class [BankMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* enum [AccountEnum](../../../aspose.finance.ofx/accountenum)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

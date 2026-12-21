@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementResponse.Investment401kBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementResponse eigendom. Haalt of stelt deInvestment401kBalance .
+title: "Investment401kBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de Investment401kBalanceaspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance/
 ---
 ## InvestmentStatementResponse.Investment401kBalance property
 
-Haalt of stelt de`Investment401kBalance` .
+Haalt of stelt de `Investment401kBalance`.
 
 ```csharp
 public Investment401kBalance Investment401kBalance { get; set; }
@@ -16,9 +16,9 @@ public Investment401kBalance Investment401kBalance { get; set; }
 
 ### Zie ook
 
-* class [Investment401kBalance](../../investment401kbalance/)
-* class [InvestmentStatementResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* montage [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

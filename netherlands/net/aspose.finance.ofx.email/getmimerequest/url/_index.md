@@ -1,14 +1,14 @@
 ---
-title: GetMimeRequest.Url
-second_title: Aspose.Finance voor .NET API-referentie
-description: GetMimeRequest eigendom. Haalt de URL op of stelt deze in.
+title: "Url"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de URL in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.email/getmimerequest/url/
 ---
 ## GetMimeRequest.Url property
 
-Haalt de URL op of stelt deze in.
+Haalt of stelt de URL in.
 
 ```csharp
 public string Url { get; set; }
@@ -16,8 +16,8 @@ public string Url { get; set; }
 
 ### Zie ook
 
-* class [GetMimeRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Email](../../getmimerequest/)
-* montage [Aspose.Finance](../../../)
+* class [GetMimeRequest](../../getmimerequest)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

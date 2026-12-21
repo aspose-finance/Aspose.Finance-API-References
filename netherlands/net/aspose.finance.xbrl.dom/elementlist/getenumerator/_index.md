@@ -1,28 +1,28 @@
 ---
-title: ElementList.GetEnumerator
-second_title: Aspose.Finance voor .NET API-referentie
-description: ElementList methode. Retourneert een teller die de lijst herhaalt.
+title: "GetEnumerator"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Retourneert een enumerator die door de lijst iterereert."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl.dom/elementlist/getenumerator/
 ---
 ## ElementList.GetEnumerator method
 
-Retourneert een teller die de lijst herhaalt.
+Retourneert een enumerator die door de lijst iterereert.
 
 ```csharp
 public IEnumerator<Element> GetEnumerator()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een teller die kan worden gebruikt om door de lijst te bladeren.
+Een enumerator die kan worden gebruikt om door de lijst te itereren.
 
 ### Zie ook
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

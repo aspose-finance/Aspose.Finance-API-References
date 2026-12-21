@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.LoanMaturityDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccountInfo eigendom. Haalt de verwachte einddatum van de lening op of stelt deze in.
+title: "LoanMaturityDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de verwachte einddatum van de lening terug of stelt deze in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx/loanaccountinfo/loanmaturitydate/
 ---
 ## LoanAccountInfo.LoanMaturityDate property
 
-Haalt de verwachte einddatum van de lening op of stelt deze in.
+Geeft de verwachte einddatum van de lening terug of stelt deze in.
 
 ```csharp
 public string LoanMaturityDate { get; set; }
@@ -16,8 +16,8 @@ public string LoanMaturityDate { get; set; }
 
 ### Zie ook
 
-* class [LoanAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

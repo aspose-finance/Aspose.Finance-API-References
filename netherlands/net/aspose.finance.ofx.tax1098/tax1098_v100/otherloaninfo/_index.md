@@ -1,14 +1,14 @@
 ---
-title: Tax1098_V100.OtherLoanInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1098_V100 eigendom. Haalt of stelt de aanvullende gegevens in die door de geldschieter zijn verstrekt.
+title: "OtherLoanInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de aanvullende details verstrekt door de kredietverstrekker in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098_v100/otherloaninfo/
 ---
 ## Tax1098_V100.OtherLoanInfo property
 
-Haalt of stelt de aanvullende gegevens in die door de geldschieter zijn verstrekt.
+Haalt op of stelt de aanvullende details verstrekt door de kredietverstrekker in.
 
 ```csharp
 public string OtherLoanInfo { get; set; }
@@ -16,8 +16,8 @@ public string OtherLoanInfo { get; set; }
 
 ### Zie ook
 
-* class [Tax1098_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

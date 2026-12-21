@@ -1,14 +1,14 @@
 ---
-title: Node.HasChildNodes
-second_title: Aspose.Finance voor .NET API-referentie
-description: Node eigendom. Krijgt of dit knooppunt kinderen heeft.
+title: "HasChildNodes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of dit knooppunt onderliggende knooppunten heeft."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl.dom/node/haschildnodes/
 ---
 ## Node.HasChildNodes property
 
-Krijgt of dit knooppunt kinderen heeft.
+Haalt op of dit knooppunt onderliggende knooppunten heeft.
 
 ```csharp
 public bool HasChildNodes { get; }
@@ -16,8 +16,8 @@ public bool HasChildNodes { get; }
 
 ### Zie ook
 
-* class [Node](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../node/)
-* montage [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

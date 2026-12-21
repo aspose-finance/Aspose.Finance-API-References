@@ -1,14 +1,14 @@
 ---
-title: Balance.Balance
-second_title: Aspose.Finance voor .NET API-referentie
-description: Balance constructeur. Initialiseert een nieuw exemplaar vanBalance klasse.
+title: "Balans"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de Balanceaspose.finance.ofx/balance klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/balance/balance/
 ---
 ## Balance constructor
 
-Initialiseert een nieuw exemplaar van[`Balance`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Balance`](../../balance) klasse.
 
 ```csharp
 public Balance()
@@ -16,8 +16,8 @@ public Balance()
 
 ### Zie ook
 
-* class [Balance](../)
-* naamruimte [Aspose.Finance.Ofx](../../balance/)
-* montage [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

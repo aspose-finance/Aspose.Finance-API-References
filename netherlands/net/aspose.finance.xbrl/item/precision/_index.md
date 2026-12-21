@@ -1,14 +1,14 @@
 ---
-title: Item.Precision
-second_title: Aspose.Finance voor .NET API-referentie
-description: Item eigendom. Haalt of stelt de precisie in.
+title: "Precision"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de precisie op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl/item/precision/
 ---
 ## Item.Precision property
 
-Haalt of stelt de precisie in.
+Haalt de precisie op of stelt deze in.
 
 ```csharp
 public int Precision { get; set; }
@@ -16,8 +16,8 @@ public int Precision { get; set; }
 
 ### Zie ook
 
-* class [Item](../)
-* naamruimte [Aspose.Finance.Xbrl](../../item/)
-* montage [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

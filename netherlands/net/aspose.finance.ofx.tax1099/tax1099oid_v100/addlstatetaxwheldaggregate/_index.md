@@ -1,14 +1,14 @@
 ---
-title: Tax1099OID_V100.AddlStateTaxWheldAggregate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099OID_V100 eigendom. Haalt of stelt deAddlStateTaxWheldAggregate .
+title: "AddlStateTaxWheldAggregate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de AddlStateTaxWheldAggregateaspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099oid_v100/addlstatetaxwheldaggregate/
 ---
 ## Tax1099OID_V100.AddlStateTaxWheldAggregate property
 
-Haalt of stelt de`AddlStateTaxWheldAggregate` .
+Haalt de `AddlStateTaxWheldAggregate` op of stelt deze in.
 
 ```csharp
 public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
@@ -16,9 +16,9 @@ public AddlStateTaxWheldAggregate AddlStateTaxWheldAggregate { get; set; }
 
 ### Zie ook
 
-* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate/)
-* class [Tax1099OID_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* montage [Aspose.Finance](../../../)
+* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

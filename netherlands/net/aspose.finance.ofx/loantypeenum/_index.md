@@ -1,31 +1,31 @@
 ---
-title: Enum LoanTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanTypeEnum opsomming. Type lening opsomming.
+title: "LoanTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leningtype enum."
 type: docs
 weight: 4160
 url: /nl/net/aspose.finance.ofx/loantypeenum/
 ---
 ## LoanTypeEnum enumeration
 
-Type lening opsomming.
+Leningtype enum.
 
 ```csharp
 public enum LoanTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| FIXED | `0` | Betalingen met vaste tussenpozen, ook wel "termijn" genoemd |
-| REVOLVE | `1` | Draaiende term |
-| OPEN | `2` | Lening van onbepaalde duur, zoals een kredietlijn, kredietlijn voor eigen vermogen, enz. |
+| FIXED | `0` | Betalingen die op vaste intervallen worden gedaan, ook bekend als "afbetaling" |
+| REVOLVE | `1` | Doorlopende termijn |
+| OPEN | `2` | Lening met open eind, zoals een kredietlijn, een home equity kredietlijn, enz. |
 | COMBO | `3` | Combinatie van bovenstaande |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

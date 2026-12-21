@@ -1,14 +1,14 @@
 ---
-title: MessageSetList.MessageSetList
-second_title: Aspose.Finance voor .NET API-referentie
-description: MessageSetList constructeur. Initialiseert een nieuw exemplaar vanMessageSetList klasse.
+title: "MessageSetList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van MessageSetListaspose.finance.ofx.profile/messagesetlist class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/messagesetlist/messagesetlist/
 ---
 ## MessageSetList constructor
 
-Initialiseert een nieuw exemplaar van[`MessageSetList`](../) klasse.
+Initialiseert een nieuw exemplaar van [`MessageSetList`](../../messagesetlist) class.
 
 ```csharp
 public MessageSetList()
@@ -16,8 +16,8 @@ public MessageSetList()
 
 ### Zie ook
 
-* class [MessageSetList](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../messagesetlist/)
-* montage [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

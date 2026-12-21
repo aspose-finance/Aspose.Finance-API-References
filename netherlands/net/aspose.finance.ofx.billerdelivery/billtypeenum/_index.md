@@ -1,30 +1,30 @@
 ---
-title: Enum BillTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillTypeEnum opsomming. Bill type opsomming.
+title: "BillTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurtype enum."
 type: docs
 weight: 1570
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtypeenum/
 ---
 ## BillTypeEnum enumeration
 
-Bill type opsomming.
+Factuurtype enum.
 
 ```csharp
 public enum BillTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| BILL | `0` | Factuur van een te betalen bedrag aan de factuurgever. |
-| STATEMENT | `1` | Geschiedenis van activiteit op een rekening bij de factuurafzender die niet betaalbaar is. |
-| NOTICE | `2` | Generieke brief van de afzender of de uitgever van de rekening die niet betaald kan worden. |
+| BILL | `0` | Factuur van een bedrag verschuldigd aan de facturist dat betaalbaar is. |
+| STATEMENT | `1` | Geschiedenis van activiteiten op een rekening bij de facturist die niet betaalbaar is. |
+| NOTICE | `2` | Algemene brief van zowel de facturist als de factuuruitgever die niet betaalbaar is. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

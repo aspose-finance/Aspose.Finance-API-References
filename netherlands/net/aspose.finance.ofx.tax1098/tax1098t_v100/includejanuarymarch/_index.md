@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100.IncludeJanuaryMarch
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1098T_V100 eigendom. Ontvangt of stelt in of inclusief bedragen januari en maart.
+title: "IncludeJanuaryMarch"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt of bedragen voor januari en maart zijn inbegrepen."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch/
 ---
 ## Tax1098T_V100.IncludeJanuaryMarch property
 
-Ontvangt of stelt in of inclusief bedragen januari en maart.
+Haalt of stelt of bedragen voor januari en maart zijn inbegrepen.
 
 ```csharp
 public bool IncludeJanuaryMarch { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeJanuaryMarch { get; set; }
 
 ### Zie ook
 
-* class [Tax1098T_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

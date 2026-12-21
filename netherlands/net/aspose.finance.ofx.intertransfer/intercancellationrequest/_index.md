@@ -1,35 +1,35 @@
 ---
-title: Class InterCancellationRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InterTransfer.InterCancellationRequest klas. Interbancaire overschrijving annuleringsverzoek class.
+title: "InterCancellationRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Interbankoverboeking annulering aanvraagklasse."
 type: docs
 weight: 2400
 url: /nl/net/aspose.finance.ofx.intertransfer/intercancellationrequest/
 ---
 ## InterCancellationRequest class
 
-Interbancaire overschrijving annuleringsverzoek class.
+Interbankoverboeking annulering aanvraagklasse.
 
 ```csharp
 public class InterCancellationRequest : AbstractInterRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InterCancellationRequest](intercancellationrequest/)() | Initialiseert een nieuw exemplaar van`InterCancellationRequest` klasse. |
+| [InterCancellationRequest](intercancellationrequest)() | Initialiseert een nieuw exemplaar van de [`InterCancellationRequest`](../intercancellationrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationrequest/serverid/) { get; set; } | Haalt de ID van de te annuleren overdracht op of stelt deze in. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationrequest/serverid) { get; set; } | Haalt op of stelt de ID van de te annuleren overboeking in. |
 
 ### Zie ook
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* montage [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

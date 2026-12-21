@@ -1,14 +1,14 @@
 ---
-title: Closing.InterestYearToDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Krijgt of stelt de yeartodate rente betaald op de rekening in.
+title: "InterestYearToDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de tot nu toe betaalde rente op de rekening in."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.bank/closing/interestyeartodate/
 ---
 ## Closing.InterestYearToDate property
 
-Krijgt of stelt de year-to-date rente betaald op de rekening in.
+Haalt op of stelt de tot nu toe betaalde rente op de rekening in.
 
 ```csharp
 public string InterestYearToDate { get; set; }
@@ -16,8 +16,8 @@ public string InterestYearToDate { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

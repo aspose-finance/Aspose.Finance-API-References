@@ -1,35 +1,35 @@
 ---
-title: Class MFAChallengeAnswer
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Signon.MFAChallengeAnswer klas. Aanmelden antwoorden op uitdagingsvragen.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Signon-antwoorden op challenge-vragen."
 type: docs
 weight: 5350
 url: /nl/net/aspose.finance.ofx.signon/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer class
 
-Aanmelden antwoorden op uitdagingsvragen.
+Signon-antwoorden op challenge-vragen.
 
 ```csharp
 public class MFAChallengeAnswer
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MFAChallengeAnswer](mfachallengeanswer/)() | Initialiseert een nieuw exemplaar van`MFAChallengeAnswer` klasse. |
+| [MFAChallengeAnswer](mfachallengeanswer)() | Initialiseert een nieuw exemplaar van de [`MFAChallengeAnswer`](../mfachallengeanswer) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/) { get; set; } | Krijgt of stelt het antwoord van de gebruiker op de uitdagingsvraag in. |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid/) { get; set; } | Haalt of stelt de identifier voor de uitdagingsvraag in. Het moet uniek zijn voor deze uitdagingsvraag, maar niet uniek voor de gebruiker, session. |
+| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer) { get; set; } | Haalt het antwoord van de gebruiker op de uitdagingvraag op of stelt dit in. |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | Haalt de identifier voor de uitdagingvraag op of stelt deze in. Deze moet uniek zijn voor deze uitdagingvraag, maar niet uniek voor de gebruiker of sessie. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

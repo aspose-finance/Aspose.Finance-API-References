@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.DaysWithdrawal
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillPayMessageSetV1 eigendom. Haalt of stelt de compensatie in op opnamedatum.
+title: "DaysWithdrawal"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de offset tot de opnamedatum op of stelt deze in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal/
 ---
 ## BillPayMessageSetV1.DaysWithdrawal property
 
-Haalt of stelt de compensatie in op opnamedatum.
+Haalt de offset tot de opnamedatum op of stelt deze in.
 
 ```csharp
 public string DaysWithdrawal { get; set; }
@@ -16,8 +16,8 @@ public string DaysWithdrawal { get; set; }
 
 ### Zie ook
 
-* class [BillPayMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

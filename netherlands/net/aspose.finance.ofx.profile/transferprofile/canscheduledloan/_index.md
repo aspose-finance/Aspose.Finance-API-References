@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.CanScheduledLoan
-second_title: Aspose.Finance voor .NET API-referentie
-description: TransferProfile eigendom. Ontvangt of stelt in of geplande overdrachten van leningen worden ondersteund.
+title: "CanScheduledLoan"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of geplande leningsoverdrachten worden ondersteund."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.profile/transferprofile/canscheduledloan/
 ---
 ## TransferProfile.CanScheduledLoan property
 
-Ontvangt of stelt in of geplande overdrachten van leningen worden ondersteund.
+Haalt op of stelt in of geplande leningsoverdrachten worden ondersteund.
 
 ```csharp
 public bool CanScheduledLoan { get; set; }
@@ -16,8 +16,8 @@ public bool CanScheduledLoan { get; set; }
 
 ### Zie ook
 
-* class [TransferProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* montage [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

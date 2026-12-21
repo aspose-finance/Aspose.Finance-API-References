@@ -1,14 +1,14 @@
 ---
-title: ProfileTransactionResponse.ProfileResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileTransactionResponse eigendom. Haalt of stelt deProfileResponse .
+title: "ProfileResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ProfileResponseaspose.finance.ofx.profile/profiletransactionresponse/profileresponse in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.profile/profiletransactionresponse/profileresponse/
 ---
 ## ProfileTransactionResponse.ProfileResponse property
 
-Haalt of stelt de`ProfileResponse` .
+Haalt op of stelt de `ProfileResponse` in.
 
 ```csharp
 public ProfileResponse ProfileResponse { get; set; }
@@ -16,9 +16,9 @@ public ProfileResponse ProfileResponse { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../../profileresponse/)
-* class [ProfileTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profiletransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* class [ProfileTransactionResponse](../../profiletransactionresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Employer.Address3
-second_title: Aspose.Finance voor .NET API-referentie
-description: Employer eigendom. Ontvangt of stelt het adres van de werkgever in regel 3.
+title: "Adres3"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de adresregel 3 van de werkgever in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.taxw2/employer/address3/
 ---
 ## Employer.Address3 property
 
-Ontvangt of stelt het adres van de werkgever in, regel 3.
+Haalt op of stelt het werkgeveradres, regel 3, in.
 
 ```csharp
 public string Address3 { get; set; }
@@ -16,8 +16,8 @@ public string Address3 { get; set; }
 
 ### Zie ook
 
-* class [Employer](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../employer/)
-* montage [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

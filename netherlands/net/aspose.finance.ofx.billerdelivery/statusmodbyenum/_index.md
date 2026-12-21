@@ -1,7 +1,7 @@
 ---
-title: Enum StatusModByEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.StatusModByEnum opsomming. Status gewijzigd door enum.
+title: "StatusModByEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Status gewijzigd door enum."
 type: docs
 weight: 1840
 url: /nl/net/aspose.finance.ofx.billerdelivery/statusmodbyenum/
@@ -14,22 +14,22 @@ Status gewijzigd door enum.
 public enum StatusModByEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | BILLPUBLISHERSR | `0` | Servicevertegenwoordiger die optreedt namens de betalingsprovider. |
 | PMTPROVIDER | `1` | Betalingsprovider. |
 | PMTPROVIDERSR | `2` | Servicevertegenwoordiger die optreedt namens de betalingsprovider. |
-| BILLER | `3` | Biller. |
-| BILLERSR | `4` | Servicevertegenwoordiger die optreedt namens de afzender. |
+| BILLER | `3` | Facturist. |
+| BILLERSR | `4` | Servicevertegenwoordiger die optreedt namens de facturist. |
 | CUSTOMER | `5` | klant. |
-| CUSTAGENT | `6` | Een geautomatiseerde softwareagent die optreedt namens de klant. |
-| BILLPUBLISHER | `7` | Bill uitgever. |
+| CUSTAGENT | `6` | Een geautomatiseerde software-agent die optreedt namens de klant. |
+| BILLPUBLISHER | `7` | Factuuruitgever. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

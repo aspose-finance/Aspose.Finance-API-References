@@ -1,35 +1,35 @@
 ---
-title: Class BillTableStructureRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureRequest klas. Aanvraag klasse tabelstructuur.
+title: "BillTableStructureRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Tabelstructuurverzoekklasse."
 type: docs
 weight: 1530
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/
 ---
 ## BillTableStructureRequest class
 
-Aanvraag klasse tabelstructuur.
+Tabelstructuurverzoekklasse.
 
 ```csharp
 public class BillTableStructureRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillTableStructureRequest](billtablestructurerequest/)() | Initialiseert een nieuw exemplaar van`BillTableStructureRequest` klasse. |
+| [BillTableStructureRequest](billtablestructurerequest)() | Initialiseert een nieuw exemplaar van de klasse [`BillTableStructureRequest`](../billtablestructurerequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype/) { get; set; } | Haalt of stelt het tabeltype in waarvoor de structuur wordt aangevraagd. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid/) { get; set; } | Haalt de instructie-ID op of stelt deze in. |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype) { get; set; } | Haalt op of stelt het tabeltype in waarvoor de structuur wordt aangevraagd. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid) { get; set; } | Haalt op of stelt de identificatie van het afschrift in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.TransferSource
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardAccountInfo eigendom. Als account is ingeschakeld als bron voor een intra of interbancaire overschrijving ja anders nee.
+title: "TransferSource"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Als de rekening is ingeschakeld als bron voor een intrabank- of interbankoverdracht ja, anders nee."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx/creditcardaccountinfo/transfersource/
 ---
 ## CreditCardAccountInfo.TransferSource property
 
-Als account is ingeschakeld als bron voor een intra- of interbancaire overschrijving, ja, anders nee.
+Als de rekening is ingeschakeld als bron voor een intrabank‑ of interbank‑overdracht, ja, anders, nee.
 
 ```csharp
 public bool TransferSource { get; set; }
@@ -16,8 +16,8 @@ public bool TransferSource { get; set; }
 
 ### Zie ook
 
-* class [CreditCardAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

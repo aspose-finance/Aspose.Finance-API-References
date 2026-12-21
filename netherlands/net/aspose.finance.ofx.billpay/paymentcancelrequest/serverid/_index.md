@@ -1,14 +1,14 @@
 ---
-title: PaymentCancelRequest.ServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentCancelRequest eigendom. Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt geannuleerd.
+title: "ServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID op of stelt deze in die door de server is toegewezen aan de te annuleren betaling."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billpay/paymentcancelrequest/serverid/
 ---
 ## PaymentCancelRequest.ServerId property
 
-Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt geannuleerd.
+Haalt de ID op of stelt deze in die door de server is toegewezen aan de te annuleren betaling.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Zie ook
 
-* class [PaymentCancelRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentCancelRequest](../../paymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

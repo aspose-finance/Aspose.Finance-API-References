@@ -1,14 +1,14 @@
 ---
-title: ImageData.ImageRefType
-second_title: Aspose.Finance voor .NET API-referentie
-description: ImageData eigendom. Haalt of stelt het type referentie in.
+title: "ImageRefType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het type referentie op of stelt dit in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/imagedata/imagereftype/
 ---
 ## ImageData.ImageRefType property
 
-Haalt of stelt het type referentie in.
+Haalt het type referentie op of stelt dit in.
 
 ```csharp
 public ImageRefTypeEnum ImageRefType { get; set; }
@@ -16,9 +16,9 @@ public ImageRefTypeEnum ImageRefType { get; set; }
 
 ### Zie ook
 
-* enum [ImageRefTypeEnum](../../imagereftypeenum/)
-* class [ImageData](../)
-* naamruimte [Aspose.Finance.Ofx](../../imagedata/)
-* montage [Aspose.Finance](../../../)
+* enum [ImageRefTypeEnum](../../imagereftypeenum)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

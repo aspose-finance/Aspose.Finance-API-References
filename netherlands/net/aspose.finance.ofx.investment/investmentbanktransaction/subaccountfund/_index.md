@@ -1,14 +1,14 @@
 ---
-title: InvestmentBankTransaction.SubAccountFund
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentBankTransaction eigendom. Haalt of stelt de subrekening in die is gekoppeld aan het geld voor de transactie.
+title: "SubAccountFund"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de subrekening geassocieerd met de fondsen voor de transactie in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund/
 ---
 ## InvestmentBankTransaction.SubAccountFund property
 
-Haalt of stelt de subrekening in die is gekoppeld aan het geld voor de transactie.
+Geeft of stelt de subrekening geassocieerd met de fondsen voor de transactie in.
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
@@ -16,9 +16,9 @@ public SubAccountEnum SubAccountFund { get; set; }
 
 ### Zie ook
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [InvestmentBankTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* montage [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

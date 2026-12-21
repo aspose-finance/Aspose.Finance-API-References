@@ -1,35 +1,35 @@
 ---
-title: Class ChallengeRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Signon.ChallengeRequest klas. Uitdagingsverzoek klasse. Een uitdagingsverzoek is de eerste stap in type 1beveiliging op applicatieniveau. In wezen vraagt het om enkele willekeurige gegevens van de server. De uitdagingsreactie biedt die door de server gegenereerde willekeurige gegevens en is de tweede stap in Type 1beveiliging.
+title: "ChallengeRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Challenge request klasse. Een challenge request is de eerste stap in Type 1 applicatieniveau-beveiliging. In wezen vraagt het om willekeurige gegevens van de server. De challenge response levert die servergegenereerde willekeurige gegevens en is de tweede stap in Type 1 beveiliging."
 type: docs
 weight: 5290
 url: /nl/net/aspose.finance.ofx.signon/challengerequest/
 ---
 ## ChallengeRequest class
 
-Uitdagingsverzoek klasse. Een uitdagingsverzoek is de eerste stap in type 1-beveiliging op applicatieniveau. In wezen vraagt het om enkele willekeurige gegevens van de server. De uitdagingsreactie biedt die door de server gegenereerde willekeurige gegevens en is de tweede stap in Type 1-beveiliging.
+Klasse voor challenge-aanvraag. Een challenge-aanvraag is de eerste stap in Type 1 applicatieniveau-beveiliging. In wezen vraagt het om willekeurige gegevens van de server. De challenge-respons levert die door de server gegenereerde willekeurige gegevens en is de tweede stap in Type 1 beveiliging.
 
 ```csharp
 public class ChallengeRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ChallengeRequest](challengerequest/)() | Initialiseert een nieuw exemplaar van`ChallengeRequest` klasse. |
+| [ChallengeRequest](challengerequest)() | Initialiseert een nieuw exemplaar van de [`ChallengeRequest`](../challengerequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid/) { get; set; } | Haalt de optionele servercertificaat-ID op of stelt deze in. |
-| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid/) { get; set; } | Haalt de gebruikersidentificatiereeks op of stelt deze in. |
+| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid) { get; set; } | Haalt op of stelt de optionele servercertificaat-ID in. |
+| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid) { get; set; } | Haalt op of stelt de gebruikersidentificatiestring in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

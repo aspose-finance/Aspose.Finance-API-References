@@ -1,29 +1,29 @@
 ---
-title: Enum PositionTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.PositionTypeEnum opsomming. Positietype opsomming.
+title: "PositionTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Positietype enum."
 type: docs
 weight: 3430
 url: /nl/net/aspose.finance.ofx.investment/positiontypeenum/
 ---
 ## PositionTypeEnum enumeration
 
-Positietype opsomming.
+Positietype enum.
 
 ```csharp
 public enum PositionTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| LONG | `0` | Houder voor opties, lang voor alle andere. |
-| SHORT | `1` | Schrijver voor opties, afkorting voor alle andere. |
+| LONG | `0` | Houder voor opties, Long voor alle anderen. |
+| SHORT | `1` | Schrijver voor opties, Short voor alle anderen. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

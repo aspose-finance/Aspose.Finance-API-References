@@ -1,14 +1,14 @@
 ---
-title: Class ElementList
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Dom.ElementList klas. De lijst met elementen.
+title: "ElementList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De lijst van elementen."
 type: docs
 weight: 6710
 url: /nl/net/aspose.finance.xbrl.dom/elementlist/
 ---
 ## ElementList class
 
-De lijst met elementen.
+De lijst van elementen.
 
 ```csharp
 public class ElementList : IEnumerable<Element>
@@ -18,20 +18,20 @@ public class ElementList : IEnumerable<Element>
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Item](../../aspose.finance.xbrl.dom/elementlist/item/) { get; } | Haalt het element op bij de gespecificeerde index in de lijst. |
-| [Length](../../aspose.finance.xbrl.dom/elementlist/length/) { get; } | Krijgt het aantal elementen in de lijst. |
+| [Item](../../aspose.finance.xbrl.dom/elementlist/item) { get; } | Haalt het element op op de opgegeven index in de lijst. |
+| [Length](../../aspose.finance.xbrl.dom/elementlist/length) { get; } | Haalt het aantal elementen op in de lijst. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/elementlist/add/)(Element) | Voegt het element toe aan het einde van de lijst. |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator/)() | Retourneert een teller die de lijst herhaalt. |
+| [Add](../../aspose.finance.xbrl.dom/elementlist/add)(Element) | Voegt het element toe aan het einde van de lijst. |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator)() | Retourneert een enumerator die door de lijst iterereert. |
 
 ### Zie ook
 
-* class [Element](../element/)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom/)
-* montage [Aspose.Finance](../../)
+* class [Element](../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

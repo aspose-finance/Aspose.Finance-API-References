@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.State
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentNameAddress eigendom. Krijgt of stelt de status van de klant in.
+title: "State"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de staat van de klant in."
 type: docs
 weight: 120
 url: /nl/net/aspose.finance.ofx/presentmentnameaddress/state/
 ---
 ## PresentmentNameAddress.State property
 
-Krijgt of stelt de status van de klant in.
+Geeft of stelt de status van de klant in.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Zie ook
 
-* class [PresentmentNameAddress](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

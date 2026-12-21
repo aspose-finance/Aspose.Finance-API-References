@@ -1,14 +1,14 @@
 ---
-title: SaveOptions.SaveOptions
-second_title: Aspose.Finance voor .NET API-referentie
-description: SaveOptions constructeur. De standaard constructeur.
+title: "SaveOptions"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De standaardconstructor."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/saveoptions/saveoptions/
 ---
 ## SaveOptions constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public SaveOptions()
@@ -16,8 +16,8 @@ public SaveOptions()
 
 ### Zie ook
 
-* class [SaveOptions](../)
-* naamruimte [Aspose.Finance.Ofx](../../saveoptions/)
-* montage [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Ofx](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

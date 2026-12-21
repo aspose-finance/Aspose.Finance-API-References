@@ -1,54 +1,54 @@
 ---
-title: Class BillPayMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.BillPayMessageSetV1 klas. Versie 1 van berichtenset voor het betalen van rekeningen.
+title: "BillPayMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Versie 1 van factuurbetalingsberichtenset."
 type: docs
 weight: 4420
 url: /nl/net/aspose.finance.ofx.profile/billpaymessagesetv1/
 ---
 ## BillPayMessageSetV1 class
 
-Versie 1 van berichtenset voor het betalen van rekeningen.
+Versie 1 van factuurbetalingsberichtenset.
 
 ```csharp
 public class BillPayMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillPayMessageSetV1](billpaymessagesetv1/)() | Initialiseert een nieuw exemplaar van`BillPayMessageSetV1` klasse. |
+| [BillPayMessageSetV1](billpaymessagesetv1)() | Initialiseert een nieuw exemplaar van de klasse [`BillPayMessageSetV1`](../billpaymessagesetv1). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillPresentmentContext](../../aspose.finance.ofx.profile/billpaymessagesetv1/billpresentmentcontext/) { get; set; } | Krijgt of stelt in of de betalingsprovider contextinformatie over factuurpresentatie ondersteunt bij betalingsoperaties. |
-| [CanAddPayee](../../aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee/) { get; set; } | Krijgt of stelt in of de gebruiker begunstigden kan toevoegen. Als dit onwaar is, is de gebruiker beperkt tot begunstigden die door het betalingssysteem aan de lijst met begunstigden van de gebruiker zijn toegevoegd. |
-| [CanModificationModels](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels/) { get; set; } | Krijgt of stelt in of wijzigingen aan modellen zijn toegestaan. |
-| [CanModificationPayments](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationpayments/) { get; set; } | Krijgt of stelt in of wijzigingen aan betalingen zijn toegestaan. |
-| [DaysWithdrawal](../../aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal/) { get; set; } | Haalt of stelt de compensatie in op opnamedatum. |
-| [DefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay/) { get; set; } | Ontvangt of stelt het standaard aantal dagen in om per cheque te betalen (behalve bij overschrijving). |
-| [DifferentFirstPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentfirstpayment/) { get; set; } | Krijgt of stelt in of ondersteuning voor het specificeren van een ander bedrag voor de eerste betaling gegenereerd door een model |
-| [DifferentLastPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentlastpayment/) { get; set; } | Krijgt of stelt in of ondersteuning voor het specificeren van een ander bedrag voor de laatste betaling gegenereerd door een model |
-| [HasExtendedPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment/) { get; set; } | Krijgt of stelt in of de ExtendedPayment zakelijke betaling wordt ondersteund. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Haalt of stelt de[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [ModelWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/modelwindow/) { get; set; } | Haalt of stelt het modelvenster in; het aantal dagen voordat een terugkerende transactie moet worden verwerkt, dat deze op het systeem wordt geïnstantieerd. |
-| [PaymentByAddress](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbyaddress/) { get; set; } | Ontvangt of stelt in of betalingen worden ondersteund aan begunstigden geïdentificeerd door factuuradres, dat wil zeggen de[`Payee`](../../aspose.finance.ofx/payee/) . |
-| [PaymentByPayeeId](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid/) { get; set; } | Ontvangt of stelt in of betalingen aan begunstigden worden ondersteund die worden geïdentificeerd door een door de server geleverde ID van de begunstigde. |
-| [PaymentByTransfer](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer/) { get; set; } | Ontvangt of stelt in of betalingen aan begunstigden geïdentificeerd door bestemmingsrekening |
-| [PostProcessWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/postprocesswindow/) { get; set; } | Haalt of stelt het aantal dagen in nadat een transactie is verwerkt dat deze toegankelijk is voor statusvragen. |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingdaysoffs/) { get; set; } | Haalt of stelt de dagen van de week in waarop geen verwerking plaatsvindt. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingendtime/) { get; set; } | Haalt of stelt de tijd van de dag in waarop de verwerking van de dag eindigt. |
-| [StatusViaMods](../../aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods/) { get; set; } | Indien waar, ondersteunt de server de communicatie van door de server geïnitieerde betalingsstatuswijzigingen door middel van het PaymentModResponse-bericht. |
-| [TransferDaysWithdraw](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw/) { get; set; } | Hiermee wordt het aantal dagen vóór de verwerkingsdatum opgehaald of ingesteld dat geld wordt opgenomen voor betaling via overschrijving. |
-| [TransferDefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay/) { get; set; } | Ontvangt of stelt het standaard aantal dagen in om te betalen via overschrijving. |
+| [BillPresentmentContext](../../aspose.finance.ofx.profile/billpaymessagesetv1/billpresentmentcontext) { get; set; } | Haalt op of stelt in of de betalingsprovider factuurpresentatie‑contextinformatie ondersteunt in betalingsbewerkingen. |
+| [CanAddPayee](../../aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee) { get; set; } | Haalt op of stelt in of de gebruiker begunstigden kan toevoegen. Indien onwaar, is de gebruiker beperkt tot begunstigden die door het betalingssysteem aan de begunstigdenlijst van de gebruiker zijn toegevoegd. |
+| [CanModificationModels](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationmodels) { get; set; } | Haalt op of stelt in of wijzigingen aan modellen zijn toegestaan. |
+| [CanModificationPayments](../../aspose.finance.ofx.profile/billpaymessagesetv1/canmodificationpayments) { get; set; } | Haalt op of stelt in of wijzigingen aan betalingen zijn toegestaan. |
+| [DaysWithdrawal](../../aspose.finance.ofx.profile/billpaymessagesetv1/dayswithdrawal) { get; set; } | Haalt de offset tot de opnamedatum op of stelt deze in. |
+| [DefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/defaultdaystopay) { get; set; } | Haalt het standaard aantal dagen om per cheque te betalen op of stelt dit in (behalve via overschrijving). |
+| [DifferentFirstPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentfirstpayment) { get; set; } | Haalt op of stelt in of ondersteuning voor het specificeren van een ander bedrag voor de eerste betaling die door een model wordt gegenereerd. |
+| [DifferentLastPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/differentlastpayment) { get; set; } | Haalt op of stelt in of ondersteuning voor het specificeren van een ander bedrag voor de laatste betaling die door een model wordt gegenereerd. |
+| [HasExtendedPayment](../../aspose.finance.ofx.profile/billpaymessagesetv1/hasextendedpayment) { get; set; } | Haalt op of stelt in of de !:ExtendedPayment zakelijke betaling wordt ondersteund. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Geeft of stelt de [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) in. |
+| [ModelWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/modelwindow) { get; set; } | Haalt het modelvenster op of stelt dit in; het aantal dagen vóórdat een terugkerende transactie gepland staat om verwerkt te worden, waarna deze in het systeem wordt aangemaakt. |
+| [PaymentByAddress](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbyaddress) { get; set; } | Haalt op of stelt in of betalingen aan begunstigden die via factuuradres zijn geïdentificeerd, namelijk de [`Payee`](../../aspose.finance.ofx/payee), worden ondersteund. |
+| [PaymentByPayeeId](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid) { get; set; } | Haalt op of stelt in of betalingen aan begunstigden die via een door de server geleverde begunstigde‑ID zijn geïdentificeerd, worden ondersteund. |
+| [PaymentByTransfer](../../aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer) { get; set; } | Haalt op of stelt in of betalingen aan begunstigden die via een bestemmingsrekening zijn geïdentificeerd. |
+| [PostProcessWindow](../../aspose.finance.ofx.profile/billpaymessagesetv1/postprocesswindow) { get; set; } | Haalt het aantal dagen na verwerking van een transactie op of stelt dit in waarin deze toegankelijk is voor statusvragen. |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingdaysoffs) { get; set; } | Haalt de dagen van de week op of stelt deze in waarop geen verwerking plaatsvindt. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/billpaymessagesetv1/processingendtime) { get; set; } | Haalt de tijd van de dag op of stelt deze in waarop de verwerking van die dag eindigt. |
+| [StatusViaMods](../../aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods) { get; set; } | Indien true, ondersteunt de server communicatie van door de server geïnitieerde betalingsstatuswijzigingen via het !:PaymentModResponse‑bericht. |
+| [TransferDaysWithdraw](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw) { get; set; } | Haalt het aantal dagen vóór de verwerkingsdatum op of stelt dit in waarin gelden worden afgeschreven voor betaling via overschrijving. |
+| [TransferDefaultDaysToPay](../../aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay) { get; set; } | Haalt het standaard aantal dagen om via overschrijving te betalen op of stelt dit in. |
 
 ### Zie ook
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

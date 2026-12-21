@@ -1,14 +1,14 @@
 ---
-title: Class AbstractMailResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.AbstractMailResponse klas. Abstracte basisklasse voor alle klassen die verband houden met bankmailrespons.
+title: "AbstractMailResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle klassen die verband houden met bankmailantwoorden."
 type: docs
 weight: 280
 url: /nl/net/aspose.finance.ofx.bank/abstractmailresponse/
 ---
 ## AbstractMailResponse class
 
-Abstracte basisklasse voor alle klassen die verband houden met bankmailrespons.
+Abstracte basisklasse voor alle klassen die verband houden met bankmailantwoorden.
 
 ```csharp
 public abstract class AbstractMailResponse
@@ -16,7 +16,7 @@ public abstract class AbstractMailResponse
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

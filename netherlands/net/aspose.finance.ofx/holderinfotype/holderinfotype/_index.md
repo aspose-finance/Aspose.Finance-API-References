@@ -1,14 +1,14 @@
 ---
-title: HolderInfoType.HolderInfoType
-second_title: Aspose.Finance voor .NET API-referentie
-description: HolderInfoType constructeur. Initialiseert een nieuw exemplaar vanHolderInfoType klasse.
+title: "HolderInfoType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van HolderInfoTypeaspose.finance.ofx/holderinfotype klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/holderinfotype/holderinfotype/
 ---
 ## HolderInfoType constructor
 
-Initialiseert een nieuw exemplaar van[`HolderInfoType`](../) klasse.
+Initialiseert een nieuw exemplaar van [`HolderInfoType`](../../holderinfotype) klasse.
 
 ```csharp
 public HolderInfoType()
@@ -16,8 +16,8 @@ public HolderInfoType()
 
 ### Zie ook
 
-* class [HolderInfoType](../)
-* naamruimte [Aspose.Finance.Ofx](../../holderinfotype/)
-* montage [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

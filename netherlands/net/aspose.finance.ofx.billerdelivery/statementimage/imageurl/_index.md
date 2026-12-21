@@ -1,14 +1,14 @@
 ---
-title: StatementImage.ImageUrl
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementImage eigendom. Haalt het URLadres op of stelt het in voor het ophalen van een afbeelding van de volledige factuur gecodeerd als HTML.
+title: "ImageUrl"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het URL-adres in voor het ophalen van een afbeelding van de volledige factuur gecodeerd als HTML."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billerdelivery/statementimage/imageurl/
 ---
 ## StatementImage.ImageUrl property
 
-Haalt het URL-adres op of stelt het in voor het ophalen van een afbeelding van de volledige factuur gecodeerd als HTML.
+Haalt op of stelt het URL-adres in voor het ophalen van een afbeelding van de volledige factuur gecodeerd als HTML.
 
 ```csharp
 public string ImageUrl { get; set; }
@@ -16,8 +16,8 @@ public string ImageUrl { get; set; }
 
 ### Zie ook
 
-* class [StatementImage](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* montage [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

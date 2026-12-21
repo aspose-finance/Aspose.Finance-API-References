@@ -1,35 +1,35 @@
 ---
-title: Class TransferProcessingStatus
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.TransferProcessingStatus klas. De Transfer Processing Status bevat de huidige verwerkingsstatus voor een transfer. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende overdracht na creatie te beschrijven.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De Transferverwerkingsstatus bevat de huidige verwerkingsstatus voor een overdracht. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende overdracht na creatie te beschrijven."
 type: docs
 weight: 6310
 url: /nl/net/aspose.finance.ofx/transferprocessingstatus/
 ---
 ## TransferProcessingStatus class
 
-De Transfer Processing Status bevat de huidige verwerkingsstatus voor een transfer. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende overdracht na creatie te beschrijven.
+De Transferverwerkingsstatus bevat de huidige verwerkingsstatus voor een overdracht. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende overdracht na creatie te beschrijven.
 
 ```csharp
 public class TransferProcessingStatus
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [TransferProcessingStatus](transferprocessingstatus/)() | Initialiseert een nieuw exemplaar van`TransferProcessingStatus` klasse. |
+| [TransferProcessingStatus](transferprocessingstatus)() | Initialiseert een nieuw exemplaar van de [`TransferProcessingStatus`](../transferprocessingstatus) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/) { get; set; } | Haalt de overdrachtsverwerkingscode op of stelt deze in. |
-| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/) { get; set; } | Haalt de verwerkingsdatum van de overdracht op of stelt deze in. |
+| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode) { get; set; } | Haalt de code voor overdrachtsverwerking op of stelt deze in. |
+| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate) { get; set; } | Haalt de datum van overdrachtsverwerking op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

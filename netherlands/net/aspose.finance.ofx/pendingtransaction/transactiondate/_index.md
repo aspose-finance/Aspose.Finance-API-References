@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.TransactionDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransaction eigendom. Haalt of stelt de datum in waarop de transactie is gestart.
+title: "TransactionDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de datum terug waarop de transactie is gestart of stelt deze in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx/pendingtransaction/transactiondate/
 ---
 ## PendingTransaction.TransactionDate property
 
-Haalt of stelt de datum in waarop de transactie is gestart.
+Geeft de datum terug waarop de transactie is gestart of stelt deze in.
 
 ```csharp
 public string TransactionDate { get; set; }
@@ -16,8 +16,8 @@ public string TransactionDate { get; set; }
 
 ### Zie ook
 
-* class [PendingTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class WebEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.WebEnroll klas. Webgebaseerde inschrijving ondersteund.
+title: "WebEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Webgebaseerde inschrijving ondersteund."
 type: docs
 weight: 4930
 url: /nl/net/aspose.finance.ofx.profile/webenroll/
@@ -14,21 +14,21 @@ Webgebaseerde inschrijving ondersteund.
 public class WebEnroll
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [WebEnroll](webenroll/)() | Initialiseert een nieuw exemplaar van`WebEnroll` klasse. |
+| [WebEnroll](webenroll)() | Initialiseert een nieuw exemplaar van de [`WebEnroll`](../webenroll) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.profile/webenroll/url/) { get; set; } | Haalt de URL op of stelt deze in om het inschrijvingsproces te starten. |
+| [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | Geeft of stelt de URL in om het inschrijvingsproces te starten. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

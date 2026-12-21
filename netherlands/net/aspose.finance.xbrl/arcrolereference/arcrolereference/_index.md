@@ -1,14 +1,14 @@
 ---
-title: ArcroleReference.ArcroleReference
-second_title: Aspose.Finance voor .NET API-referentie
-description: ArcroleReference constructeur. Initialiseert een nieuw exemplaar vanArcroleReference klasse.
+title: "ArcroleReference"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ArcroleReferenceaspose.finance.xbrl/arcrolereference klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/arcrolereference/arcrolereference/
 ---
 ## ArcroleReference constructor
 
-Initialiseert een nieuw exemplaar van[`ArcroleReference`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ArcroleReference`](../../arcrolereference) klasse.
 
 ```csharp
 public ArcroleReference(ArcroleType arcroleType)
@@ -16,13 +16,13 @@ public ArcroleReference(ArcroleType arcroleType)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| arcroleType | ArcroleType | Het ArcroleType. |
+| arcroleType | ArcroleType | De ArcroleType. |
 
 ### Zie ook
 
-* class [ArcroleType](../../arcroletype/)
-* class [ArcroleReference](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arcrolereference/)
-* montage [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

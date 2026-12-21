@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AbstractRequest klas. Abstracte basisklasse voor alle aanvraaggerelateerde klassen.
+title: "AbstractRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle verzoekgerelateerde klassen."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/abstractrequest/
 ---
 ## AbstractRequest class
 
-Abstracte basisklasse voor alle aanvraaggerelateerde klassen.
+Abstracte basisklasse voor alle verzoekgerelateerde klassen.
 
 ```csharp
 public abstract class AbstractRequest
@@ -16,7 +16,7 @@ public abstract class AbstractRequest
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

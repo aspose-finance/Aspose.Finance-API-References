@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.StopCheckNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckNumber constructeur. Initialiseert een nieuw exemplaar vanStopCheckNumber klasse.
+title: "StopCheckNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de StopCheckNumberaspose.finance.ofx.bank/stopchecknumber klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/stopchecknumber/stopchecknumber/
 ---
 ## StopCheckNumber constructor
 
-Initialiseert een nieuw exemplaar van[`StopCheckNumber`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`StopCheckNumber`](../../stopchecknumber) klasse.
 
 ```csharp
 public StopCheckNumber()
@@ -16,8 +16,8 @@ public StopCheckNumber()
 
 ### Zie ook
 
-* class [StopCheckNumber](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Withdrawals.OtherNonvest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Withdrawals eigendom. Krijgt of stelt de andere nietverworven opnames in.
+title: "OtherNonvest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de overige niet-toekennende opnames in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/withdrawals/othernonvest/
 ---
 ## Withdrawals.OtherNonvest property
 
-Krijgt of stelt de andere niet-verworven opnames in.
+Haalt op of stelt de overige niet-toekennende opnames in.
 
 ```csharp
 public string OtherNonvest { get; set; }
@@ -16,8 +16,8 @@ public string OtherNonvest { get; set; }
 
 ### Zie ook
 
-* class [Withdrawals](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* montage [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

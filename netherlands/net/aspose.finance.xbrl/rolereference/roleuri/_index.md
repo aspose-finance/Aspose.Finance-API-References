@@ -1,14 +1,14 @@
 ---
-title: RoleReference.RoleUri
-second_title: Aspose.Finance voor .NET API-referentie
-description: RoleReference eigendom. Haalt de rolURI op of stelt deze in.
+title: "RoleUri"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de rol-URI in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/rolereference/roleuri/
 ---
 ## RoleReference.RoleUri property
 
-Haalt de rol-URI op of stelt deze in.
+Krijgt of stelt de rol-URI in.
 
 ```csharp
 public Uri RoleUri { get; }
@@ -16,8 +16,8 @@ public Uri RoleUri { get; }
 
 ### Zie ook
 
-* class [RoleReference](../)
-* naamruimte [Aspose.Finance.Xbrl](../../rolereference/)
-* montage [Aspose.Finance](../../../)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

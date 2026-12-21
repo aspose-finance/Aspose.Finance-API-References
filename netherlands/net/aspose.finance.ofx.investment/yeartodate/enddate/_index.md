@@ -1,14 +1,14 @@
 ---
-title: YearToDate.EndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: YearToDate eigendom. Haalt of stelt de einddatum in voor deze yeartodate informatie.
+title: "EndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de einddatum voor deze jaar‑tot‑datum‑informatie in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/yeartodate/enddate/
 ---
 ## YearToDate.EndDate property
 
-Haalt of stelt de einddatum in voor deze year-to-date informatie.
+Haalt op of stelt de einddatum voor deze jaar‑tot‑datum‑informatie in.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Zie ook
 
-* class [YearToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* montage [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

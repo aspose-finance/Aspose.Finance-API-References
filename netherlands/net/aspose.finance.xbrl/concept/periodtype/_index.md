@@ -1,14 +1,14 @@
 ---
-title: Concept.PeriodType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Concept eigendom. Haal het periodetype van het concept op of stel het in.
+title: "PeriodType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het periodetype van het concept in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.xbrl/concept/periodtype/
 ---
 ## Concept.PeriodType property
 
-Haal het periodetype van het concept op of stel het in.
+Haalt of stelt het periodetype van het concept in.
 
 ```csharp
 public ElementPeriodType PeriodType { get; set; }
@@ -16,9 +16,9 @@ public ElementPeriodType PeriodType { get; set; }
 
 ### Zie ook
 
-* enum [ElementPeriodType](../../elementperiodtype/)
-* class [Concept](../)
-* naamruimte [Aspose.Finance.Xbrl](../../concept/)
-* montage [Aspose.Finance](../../../)
+* enum [ElementPeriodType](../../elementperiodtype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

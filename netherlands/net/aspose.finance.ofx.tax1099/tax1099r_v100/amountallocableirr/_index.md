@@ -1,14 +1,14 @@
 ---
-title: Tax1099R_V100.AmountAllocableIRR
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099R_V100 eigendom. Haalt of stelt het bedrag in dat kan worden toegewezen aan IRR.
+title: "AmountAllocableIRR"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het bedrag dat toewijsbaar is aan IRR op of stelt dit in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099r_v100/amountallocableirr/
 ---
 ## Tax1099R_V100.AmountAllocableIRR property
 
-Haalt of stelt het bedrag in dat kan worden toegewezen aan IRR.
+Haalt het bedrag dat toewijsbaar is aan IRR op of stelt dit in.
 
 ```csharp
 public string AmountAllocableIRR { get; set; }
@@ -16,8 +16,8 @@ public string AmountAllocableIRR { get; set; }
 
 ### Zie ook
 
-* class [Tax1099R_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

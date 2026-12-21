@@ -1,14 +1,14 @@
 ---
-title: SimpleLink.SimpleLink
-second_title: Aspose.Finance voor .NET API-referentie
-description: SimpleLink constructeur. Initialiseert een nieuw exemplaar van hetSimpleLink klasse.
+title: "SimpleLink"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de SimpleLinkaspose.finance.xbrl/simplelink klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/simplelink/simplelink/
 ---
 ## SimpleLink constructor
 
-Initialiseert een nieuw exemplaar van het[`SimpleLink`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`SimpleLink`](../../simplelink) klasse.
 
 ```csharp
 public SimpleLink()
@@ -16,8 +16,8 @@ public SimpleLink()
 
 ### Zie ook
 
-* class [SimpleLink](../)
-* naamruimte [Aspose.Finance.Xbrl](../../simplelink/)
-* montage [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ContributionSecurity.ContributionSecurity
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContributionSecurity constructeur. Initialiseert een nieuw exemplaar vanContributionSecurity klasse.
+title: "ContributionSecurity"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ContributionSecurityaspose.finance.ofx.investment/contributionsecurity klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/contributionsecurity/contributionsecurity/
 ---
 ## ContributionSecurity constructor
 
-Initialiseert een nieuw exemplaar van[`ContributionSecurity`](../) klasse.
+Initialiseert een nieuw exemplaar van [`ContributionSecurity`](../../contributionsecurity) klasse.
 
 ```csharp
 public ContributionSecurity()
@@ -16,8 +16,8 @@ public ContributionSecurity()
 
 ### Zie ook
 
-* class [ContributionSecurity](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* montage [Aspose.Finance](../../../)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

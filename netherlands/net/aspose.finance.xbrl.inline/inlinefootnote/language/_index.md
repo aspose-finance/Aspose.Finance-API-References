@@ -1,14 +1,14 @@
 ---
-title: InlineFootnote.Language
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineFootnote eigendom. Haalt of stelt de taal van hetInlineFootnote .
+title: "Taal"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de taal van de InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.xbrl.inline/inlinefootnote/language/
 ---
 ## InlineFootnote.Language property
 
-Haalt of stelt de taal van het[`InlineFootnote`](../) .
+Geeft of stelt de taal van de [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string Language { get; set; }
@@ -16,8 +16,8 @@ public string Language { get; set; }
 
 ### Zie ook
 
-* class [InlineFootnote](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* montage [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

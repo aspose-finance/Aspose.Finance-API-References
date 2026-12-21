@@ -1,7 +1,7 @@
 ---
-title: Enum AmortizationType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.AmortizationType opsomming. Afschrijvingstype enum.
+title: "AmortizationType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afschrijvingstype enum."
 type: docs
 weight: 3820
 url: /nl/net/aspose.finance.ofx.loan/amortizationtype/
@@ -14,17 +14,17 @@ Afschrijvingstype enum.
 public enum AmortizationType
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| ORIGINAL | `0` | Oorspronkelijke afschrijving |
-| ADJUSTED | `1` | Aangepaste afschrijving |
-| PROJECTED | `2` | Verwachte afschrijving |
+| ORIGINAL | `0` | Originele amortisatie |
+| ADJUSTED | `1` | Aangepaste amortisatie |
+| PROJECTED | `2` | Geprojecteerde amortisatie |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

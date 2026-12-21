@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccount.AccountKey
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardAccount eigendom. Haalt of stelt de checksum in voor internationale banken.
+title: "AccountKey"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de controlesom voor internationale banken in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/creditcardaccount/accountkey/
 ---
 ## CreditCardAccount.AccountKey property
 
-Haalt of stelt de checksum in voor internationale banken.
+Haalt op of stelt de controlesom voor internationale banken in.
 
 ```csharp
 public string AccountKey { get; set; }
@@ -16,8 +16,8 @@ public string AccountKey { get; set; }
 
 ### Zie ook
 
-* class [CreditCardAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardaccount/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

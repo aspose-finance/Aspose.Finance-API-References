@@ -1,14 +1,14 @@
 ---
-title: InvestmentExpense.SecurityId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentExpense eigendom. Haalt of stelt deSecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de SecurityIdaspose.finance.ofx.investment/investmentexpense/securityid."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/investmentexpense/securityid/
 ---
 ## InvestmentExpense.SecurityId property
 
-Haalt of stelt de`SecurityId` .
+Haalt de `SecurityId` op of stelt deze in.
 
 ```csharp
 public SecurityId SecurityId { get; set; }
@@ -16,9 +16,9 @@ public SecurityId SecurityId { get; set; }
 
 ### Zie ook
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [InvestmentExpense](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentexpense/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [InvestmentExpense](../../investmentexpense)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

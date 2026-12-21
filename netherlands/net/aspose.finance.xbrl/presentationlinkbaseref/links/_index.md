@@ -1,14 +1,14 @@
 ---
-title: PresentationLinkbaseRef.Links
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentationLinkbaseRef eigendom. Haalt de verzameling op vanPresentationLink .
+title: "Koppelingen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van PresentationLinkaspose.finance.xbrl/presentationlink op."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 ---
 ## PresentationLinkbaseRef.Links property
 
-Haalt de verzameling op van[`PresentationLink`](../../presentationlink/) .
+Haalt de collectie van [`PresentationLink`](../../presentationlink) op.
 
 ```csharp
 public List<PresentationLink> Links { get; }
@@ -16,9 +16,9 @@ public List<PresentationLink> Links { get; }
 
 ### Zie ook
 
-* class [PresentationLink](../../presentationlink/)
-* class [PresentationLinkbaseRef](../)
-* naamruimte [Aspose.Finance.Xbrl](../../presentationlinkbaseref/)
-* montage [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [PresentationLinkbaseRef](../../presentationlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../presentationlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

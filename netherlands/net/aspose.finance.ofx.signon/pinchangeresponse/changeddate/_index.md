@@ -1,14 +1,14 @@
 ---
-title: PinChangeResponse.ChangedDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: PinChangeResponse eigendom. Haalt of stelt de datum en tijd in waarop het wachtwoord is gewijzigd.
+title: "ChangedDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de datum en tijd in waarop het wachtwoord is gewijzigd."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signon/pinchangeresponse/changeddate/
 ---
 ## PinChangeResponse.ChangedDate property
 
-Haalt of stelt de datum en tijd in waarop het wachtwoord is gewijzigd.
+Geeft of stelt de datum en tijd in waarop het wachtwoord is gewijzigd.
 
 ```csharp
 public string ChangedDate { get; set; }
@@ -16,8 +16,8 @@ public string ChangedDate { get; set; }
 
 ### Zie ook
 
-* class [PinChangeResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../pinchangeresponse/)
-* montage [Aspose.Finance](../../../)
+* class [PinChangeResponse](../../pinchangeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

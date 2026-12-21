@@ -1,14 +1,14 @@
 ---
-title: StopCheckResponse.FeeMessage
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckResponse eigendom. Krijgt of stelt de beschrijving van vergoeding in.
+title: "FeeMessage"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de beschrijving van de vergoeding in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
 ---
 ## StopCheckResponse.FeeMessage property
 
-Krijgt of stelt de beschrijving van vergoeding in.
+Haalt op of stelt de beschrijving van de vergoeding in.
 
 ```csharp
 public string FeeMessage { get; set; }
@@ -16,8 +16,8 @@ public string FeeMessage { get; set; }
 
 ### Zie ook
 
-* class [StopCheckResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopcheckresponse/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckResponse](../../stopcheckresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

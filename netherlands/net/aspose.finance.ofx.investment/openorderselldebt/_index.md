@@ -1,7 +1,7 @@
 ---
-title: Class OpenOrderSellDebt
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellDebt klas. Open order verkoop schuldklasse.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order verkoop schuldklasse."
 type: docs
 weight: 3280
 url: /nl/net/aspose.finance.ofx.investment/openorderselldebt/
@@ -14,22 +14,22 @@ Open order verkoop schuldklasse.
 public class OpenOrderSellDebt : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderSellDebt](openorderselldebt/)() | Initialiseert een nieuw exemplaar van`OpenOrderSellDebt` klasse. |
+| [OpenOrderSellDebt](openorderselldebt)() | Initialiseert een nieuw exemplaar van de [`OpenOrderSellDebt`](../openorderselldebt) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

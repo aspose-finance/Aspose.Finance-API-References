@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptByLoc
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument methode. Krijgt het concept van de locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het concept op via de locator."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyloc/
 ---
 ## InlineXbrlDocument.GetConceptByLoc method
 
-Krijgt het concept van de locator.
+Haalt het concept op via de locator.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
@@ -16,18 +16,18 @@ public Concept GetConceptByLoc(Loc loc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| loc | Loc | De zoeker |
+| loc | Loc | De locator |
 
-### Winstwaarde
+### Retourwaarde
 
 Het concept.
 
 ### Zie ook
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [Loc](../../../aspose.finance.xbrl/loc/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [Loc](../../../aspose.finance.xbrl/loc)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

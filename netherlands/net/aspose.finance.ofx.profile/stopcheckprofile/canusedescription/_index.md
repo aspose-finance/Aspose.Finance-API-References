@@ -1,14 +1,14 @@
 ---
-title: StopCheckProfile.CanUseDescription
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckProfile eigendom. Krijgt of stelt in of kan stoppen door beschrijving.
+title: "CanUseDescription"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of er gestopt kan worden op basis van beschrijving."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/stopcheckprofile/canusedescription/
 ---
 ## StopCheckProfile.CanUseDescription property
 
-Krijgt of stelt in of kan stoppen door beschrijving.
+Haalt op of stelt in of er gestopt kan worden op basis van beschrijving.
 
 ```csharp
 public bool CanUseDescription { get; set; }
@@ -16,8 +16,8 @@ public bool CanUseDescription { get; set; }
 
 ### Zie ook
 
-* class [StopCheckProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

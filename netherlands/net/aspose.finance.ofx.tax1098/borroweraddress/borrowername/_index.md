@@ -1,14 +1,14 @@
 ---
-title: BorrowerAddress.BorrowerName
-second_title: Aspose.Finance voor .NET API-referentie
-description: BorrowerAddress eigendom. Krijgt of stelt de naam van lener in.
+title: "BorrowerName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de naam van de kredietnemer in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.tax1098/borroweraddress/borrowername/
 ---
 ## BorrowerAddress.BorrowerName property
 
-Krijgt of stelt de naam van lener in.
+Haalt op of stelt de naam van de kredietnemer in.
 
 ```csharp
 public string BorrowerName { get; set; }
@@ -16,8 +16,8 @@ public string BorrowerName { get; set; }
 
 ### Zie ook
 
-* class [BorrowerAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* montage [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

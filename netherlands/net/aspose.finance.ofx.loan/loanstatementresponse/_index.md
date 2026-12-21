@@ -1,39 +1,39 @@
 ---
-title: Class LoanStatementResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanStatementResponse klas. Download aanvraagklasse lening.
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leen download aanvraagklasse."
 type: docs
 weight: 3970
 url: /nl/net/aspose.finance.ofx.loan/loanstatementresponse/
 ---
 ## LoanStatementResponse class
 
-Download aanvraagklasse lening.
+Leen download aanvraagklasse.
 
 ```csharp
 public class LoanStatementResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanStatementResponse](loanstatementresponse/)() | Initialiseert een nieuw exemplaar van`LoanStatementResponse` klasse. |
+| [LoanStatementResponse](loanstatementresponse)() | Initialiseert een nieuw exemplaar van de [`LoanStatementResponse`](../loanstatementresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.loan/loanstatementresponse/availablebalance/) { get; set; } | Haalt of stelt de[`AvailableBalance`](./availablebalance/) . |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementresponse/currency/) { get; set; } | Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom/) { get; set; } | Haalt of stelt de from van in[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanTransactionList](../../aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist/) { get; set; } | Haalt of stelt de[`LoanTransactionList`](./loantransactionlist/) . |
-| [MarketingInformation](../../aspose.finance.ofx.loan/loanstatementresponse/marketinginformation/) { get; set; } | Ontvangt of stelt de marketinginformatie in. |
-| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance/) { get; set; } | Haalt of stelt de[`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype/) . |
+| [AvailableBalance](../../aspose.finance.ofx.loan/loanstatementresponse/availablebalance) { get; set; } | Opvragen of instellen van de [`AvailableBalance`](./availablebalance). |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementresponse/currency) { get; set; } | Haalt op of stelt de standaardvaluta voor het overzicht in. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom) { get; set; } | Krijgt of stelt de from van [`LoanAccount`](../../aspose.finance.ofx/loanaccount) in. |
+| [LoanTransactionList](../../aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist) { get; set; } | Haalt op of stelt in de [`LoanTransactionList`](./loantransactionlist). |
+| [MarketingInformation](../../aspose.finance.ofx.loan/loanstatementresponse/marketinginformation) { get; set; } | Haalt op of stelt de marketinginformatie in. |
+| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance) { get; set; } | Haalt het [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype) op of stelt dit in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

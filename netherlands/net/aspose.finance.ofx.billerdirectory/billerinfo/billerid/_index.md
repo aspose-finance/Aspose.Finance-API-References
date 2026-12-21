@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.BillerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillerInfo eigendom. Haalt of stelt de ID van deze factuurafzender in bij deze factuuruitgever.
+title: "BillerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID van deze facturist bij deze factuuruitgever op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.billerdirectory/billerinfo/billerid/
 ---
 ## BillerInfo.BillerId property
 
-Haalt of stelt de ID van deze factuurafzender in bij deze factuuruitgever.
+Haalt de ID van deze facturist bij deze factuuruitgever op of stelt deze in.
 
 ```csharp
 public string BillerId { get; set; }
@@ -16,8 +16,8 @@ public string BillerId { get; set; }
 
 ### Zie ook
 
-* class [BillerInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

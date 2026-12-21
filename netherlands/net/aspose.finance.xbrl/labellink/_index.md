@@ -1,14 +1,14 @@
 ---
-title: Class LabelLink
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.LabelLink klas. Deze klasse is bedoeld om relaties tussen concepten en tekstuele documentatie en labels voor die concepten te bevatten.
+title: "LabelLink"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is bedoeld om relaties tussen Concepten en tekstuele documentatie en labels voor die concepten te bevatten."
 type: docs
 weight: 7830
 url: /nl/net/aspose.finance.xbrl/labellink/
 ---
 ## LabelLink class
 
-Deze klasse is bedoeld om relaties tussen concepten en tekstuele documentatie en labels voor die concepten te bevatten.
+Deze klasse is bedoeld om relaties tussen Concepten en tekstuele documentatie en labels voor die concepten te bevatten.
 
 ```csharp
 public class LabelLink
@@ -18,14 +18,14 @@ public class LabelLink
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs/) { get; } | Haalt de verzameling op van[`LabelArc`](../labelarc/) . |
-| [Labels](../../aspose.finance.xbrl/labellink/labels/) { get; } | Haalt de verzameling op van[`Label`](../label/) . |
-| [Locators](../../aspose.finance.xbrl/labellink/locators/) { get; } | Haalt de verzameling op van[`Loc`](../loc/) . |
-| [Role](../../aspose.finance.xbrl/labellink/role/) { get; set; } | Krijgt of stelt de rol in. |
+| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs) { get; } | Haalt de collectie van [`LabelArc`](../labelarc) op. |
+| [Labels](../../aspose.finance.xbrl/labellink/labels) { get; } | Haalt de collectie van [`Label`](../label) op. |
+| [Locators](../../aspose.finance.xbrl/labellink/locators) { get; } | Haalt de collectie van [`Loc`](../loc) op. |
+| [Role](../../aspose.finance.xbrl/labellink/role) { get; set; } | Haalt op of stelt de rol in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

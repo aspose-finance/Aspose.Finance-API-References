@@ -1,14 +1,14 @@
 ---
-title: IntraResponse.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraResponse eigendom. Haalt de standaardvaluta voor de intrabankoverboekingsreactie op of stelt deze in.
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de standaardvaluta in voor de intrabank‑overdrachtsrespons."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.bank/intraresponse/currency/
 ---
 ## IntraResponse.Currency property
 
-Haalt de standaardvaluta voor de intrabankoverboekingsreactie op of stelt deze in.
+Krijgt of stelt de standaardvaluta in voor de intrabank‑overdrachtsrespons.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -16,9 +16,9 @@ public CurrencyEnum Currency { get; set; }
 
 ### Zie ook
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [IntraResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* montage [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

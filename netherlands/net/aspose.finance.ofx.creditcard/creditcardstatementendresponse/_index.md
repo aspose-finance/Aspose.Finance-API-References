@@ -1,36 +1,36 @@
 ---
-title: Class CreditCardStatementEndResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndResponse klas. Antwoordklasse creditcardafschrift.
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Creditcard-afsluitingsverklaring responsklasse."
 type: docs
 weight: 1970
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndResponse class
 
-Antwoordklasse creditcardafschrift.
+Creditcard-afsluitingsverklaring responsklasse.
 
 ```csharp
 public class CreditCardStatementEndResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CreditCardStatementEndResponse](creditcardstatementendresponse/)() | Initialiseert een nieuw exemplaar van`CreditCardStatementEndResponse` klasse. |
+| [CreditCardStatementEndResponse](creditcardstatementendresponse)() | Initialiseert een nieuw exemplaar van de klasse [`CreditCardStatementEndResponse`](../creditcardstatementendresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount/) { get; set; } | Haalt of stelt de from van in[`CreditCardAccount`](./creditcardaccount/) . |
-| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings/) { get; set; } | Haalt of stelt de collectie van[`CreditCardClosing`](../creditcardclosing/) . |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency/) { get; set; } | Haalt of stelt de standaardvaluta in die wordt gebruikt voor afsluitingsinformatie. |
+| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | Haalt of stelt de bron van [`CreditCardAccount`](./creditcardaccount) in. |
+| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | Haalt of stelt de collectie van [`CreditCardClosing`](../creditcardclosing) in. |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency) { get; set; } | Haalt of stelt de standaardvaluta die wordt gebruikt voor afsluitinformatie in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

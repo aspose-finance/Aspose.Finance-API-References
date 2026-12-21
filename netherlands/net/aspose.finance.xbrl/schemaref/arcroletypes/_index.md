@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.ArcroleTypes
-second_title: Aspose.Finance voor .NET API-referentie
-description: SchemaRef eigendom. Haalt de verzameling op vanArcroleType objecten in het schema.
+title: "ArcroleTypes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van ArcroleTypeaspose.finance.xbrl/arcroletype-objecten op in het schema."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/schemaref/arcroletypes/
 ---
 ## SchemaRef.ArcroleTypes property
 
-Haalt de verzameling op van[`ArcroleType`](../../arcroletype/) objecten in het schema.
+Haalt de collectie van [`ArcroleType`](../../arcroletype)-objecten op in het schema.
 
 ```csharp
 public List<ArcroleType> ArcroleTypes { get; set; }
@@ -16,9 +16,9 @@ public List<ArcroleType> ArcroleTypes { get; set; }
 
 ### Zie ook
 
-* class [ArcroleType](../../arcroletype/)
-* class [SchemaRef](../)
-* naamruimte [Aspose.Finance.Xbrl](../../schemaref/)
-* montage [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

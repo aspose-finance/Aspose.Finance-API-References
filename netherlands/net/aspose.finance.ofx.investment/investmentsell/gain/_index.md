@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell.Gain
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentSell eigendom. Krijgt of stelt de totale versterking in.
+title: "Gain"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de totale winst in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/investmentsell/gain/
 ---
 ## InvestmentSell.Gain property
 
-Krijgt of stelt de totale versterking in.
+Haalt op of stelt de totale winst in.
 
 ```csharp
 public string Gain { get; set; }
@@ -16,8 +16,8 @@ public string Gain { get; set; }
 
 ### Zie ook
 
-* class [InvestmentSell](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

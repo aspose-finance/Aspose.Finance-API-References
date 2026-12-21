@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.DebtInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: DebtInfo constructeur. Initialiseert een nieuw exemplaar vanDebtInfo klasse.
+title: "DebtInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van DebtInfoaspose.finance.ofx.securitieslist/debtinfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/debtinfo/debtinfo/
 ---
 ## DebtInfo constructor
 
-Initialiseert een nieuw exemplaar van[`DebtInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`DebtInfo`](../../debtinfo) klasse.
 
 ```csharp
 public DebtInfo()
@@ -16,8 +16,8 @@ public DebtInfo()
 
 ### Zie ook
 
-* class [DebtInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* montage [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

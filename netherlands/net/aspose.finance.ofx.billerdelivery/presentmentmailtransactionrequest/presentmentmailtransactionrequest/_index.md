@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailTransactionRequest.PresentmentMailTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentMailTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanPresentmentMailTransactionRequest klasse.
+title: "PresentmentMailTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PresentmentMailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailtransactionrequest/
 ---
 ## PresentmentMailTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentMailTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentMailTransactionRequest`](../../presentmentmailtransactionrequest) klasse.
 
 ```csharp
 public PresentmentMailTransactionRequest()
@@ -16,8 +16,8 @@ public PresentmentMailTransactionRequest()
 
 ### Zie ook
 
-* class [PresentmentMailTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

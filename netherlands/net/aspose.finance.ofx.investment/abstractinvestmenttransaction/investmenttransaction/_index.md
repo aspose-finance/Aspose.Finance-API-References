@@ -1,14 +1,14 @@
 ---
-title: AbstractInvestmentTransaction.InvestmentTransaction
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractInvestmentTransaction eigendom. Haalt of stelt deInvestmentTransaction .
+title: "InvestmentTransaction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de InvestmentTransactionaspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/
 ---
 ## AbstractInvestmentTransaction.InvestmentTransaction property
 
-Haalt of stelt de`InvestmentTransaction` .
+Haalt op of stelt in de `InvestmentTransaction`.
 
 ```csharp
 public InvestmentTransaction InvestmentTransaction { get; set; }
@@ -16,9 +16,9 @@ public InvestmentTransaction InvestmentTransaction { get; set; }
 
 ### Zie ook
 
-* class [InvestmentTransaction](../../investmenttransaction/)
-* class [AbstractInvestmentTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../abstractinvestmenttransaction/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* class [AbstractInvestmentTransaction](../../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

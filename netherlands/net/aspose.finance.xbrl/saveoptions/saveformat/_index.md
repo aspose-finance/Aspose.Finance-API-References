@@ -1,14 +1,14 @@
 ---
-title: SaveOptions.SaveFormat
-second_title: Aspose.Finance voor .NET API-referentie
-description: SaveOptions eigendom. Haalt het opslagbestandsformaat op en stelt het in.
+title: "SaveFormat"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op en stelt het bestandsformaat voor opslaan in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/saveoptions/saveformat/
 ---
 ## SaveOptions.SaveFormat property
 
-Haalt het opslagbestandsformaat op en stelt het in.
+Haalt op en stelt het bestandsformaat voor opslaan in.
 
 ```csharp
 public SaveFormat SaveFormat { get; set; }
@@ -16,9 +16,9 @@ public SaveFormat SaveFormat { get; set; }
 
 ### Zie ook
 
-* enum [SaveFormat](../../saveformat/)
-* class [SaveOptions](../)
-* naamruimte [Aspose.Finance.Xbrl](../../saveoptions/)
-* montage [Aspose.Finance](../../../)
+* enum [SaveFormat](../../saveformat)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AbstractAccountInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AbstractAccountInfo klas. Abstracte basisklasse voor alle rekeninginformatiegerelateerde klassen.
+title: "AbstractAccountInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle accountinformatiegerelateerde klassen."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/abstractaccountinfo/
 ---
 ## AbstractAccountInfo class
 
-Abstracte basisklasse voor alle rekeninginformatiegerelateerde klassen.
+Abstracte basisklasse voor alle accountinformatiegerelateerde klassen.
 
 ```csharp
 public abstract class AbstractAccountInfo
@@ -16,7 +16,7 @@ public abstract class AbstractAccountInfo
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

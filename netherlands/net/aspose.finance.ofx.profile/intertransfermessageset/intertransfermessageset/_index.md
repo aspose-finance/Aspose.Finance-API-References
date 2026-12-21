@@ -1,14 +1,14 @@
 ---
-title: InterTransferMessageSet.InterTransferMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterTransferMessageSet constructeur. Initialiseert een nieuw exemplaar vanInterTransferMessageSet klasse.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessageset/
 ---
 ## InterTransferMessageSet constructor
 
-Initialiseert een nieuw exemplaar van[`InterTransferMessageSet`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InterTransferMessageSet`](../../intertransfermessageset) klasse.
 
 ```csharp
 public InterTransferMessageSet()
@@ -16,8 +16,8 @@ public InterTransferMessageSet()
 
 ### Zie ook
 
-* class [InterTransferMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../intertransfermessageset/)
-* montage [Aspose.Finance](../../../)
+* class [InterTransferMessageSet](../../intertransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

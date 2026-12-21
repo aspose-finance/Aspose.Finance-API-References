@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.Email
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt het emailadres voor FI. op of stelt het in
+title: "E‑mail"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt het e-mailadres voor FI in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/email/
 ---
 ## ProfileResponse.Email property
 
-Haalt het e-mailadres voor FI. op of stelt het in
+Geeft of stelt het e-mailadres voor FI in.
 
 ```csharp
 public string Email { get; set; }
@@ -16,8 +16,8 @@ public string Email { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

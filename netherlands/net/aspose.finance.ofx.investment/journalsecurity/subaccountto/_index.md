@@ -1,14 +1,14 @@
 ---
-title: JournalSecurity.SubAccountTo
-second_title: Aspose.Finance voor .NET API-referentie
-description: JournalSecurity eigendom. Krijgt of stelt de subrekening in waarnaar effecten of contanten worden overgemaakt.
+title: "SubAccountTo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het subaccount op of stelt dit in waarnaar effecten of contanten worden overgedragen."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/journalsecurity/subaccountto/
 ---
 ## JournalSecurity.SubAccountTo property
 
-Krijgt of stelt de subrekening in waarnaar effecten of contanten worden overgemaakt.
+Haalt het subaccount op of stelt dit in waarnaar effecten of contanten worden overgedragen.
 
 ```csharp
 public SubAccountEnum SubAccountTo { get; set; }
@@ -16,9 +16,9 @@ public SubAccountEnum SubAccountTo { get; set; }
 
 ### Zie ook
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [JournalSecurity](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* montage [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

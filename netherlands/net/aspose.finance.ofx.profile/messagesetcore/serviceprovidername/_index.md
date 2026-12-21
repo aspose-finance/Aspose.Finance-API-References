@@ -1,7 +1,7 @@
 ---
-title: MessageSetCore.ServiceProviderName
-second_title: Aspose.Finance voor .NET API-referentie
-description: MessageSetCore eigendom. Haalt de naam van de serviceprovider op of stelt deze in.
+title: "ServiceProviderName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de naam van de serviceprovider op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.profile/messagesetcore/serviceprovidername/
@@ -16,8 +16,8 @@ public string ServiceProviderName { get; set; }
 
 ### Zie ook
 
-* class [MessageSetCore](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* montage [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

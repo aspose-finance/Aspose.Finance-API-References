@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.GeneralSecurityInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: GeneralSecurityInfo constructeur. Initialiseert een nieuw exemplaar vanGeneralSecurityInfo klasse.
+title: "GeneralSecurityInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/generalsecurityinfo/
 ---
 ## GeneralSecurityInfo constructor
 
-Initialiseert een nieuw exemplaar van[`GeneralSecurityInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`GeneralSecurityInfo`](../../generalsecurityinfo) class.
 
 ```csharp
 public GeneralSecurityInfo()
@@ -16,8 +16,8 @@ public GeneralSecurityInfo()
 
 ### Zie ook
 
-* class [GeneralSecurityInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* montage [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class LocalInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.TaxW2.LocalInfo klas. Lokale informatieklasse.
+title: "LocalInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Lokale informatieklasse."
 type: docs
 weight: 6180
 url: /nl/net/aspose.finance.ofx.taxw2/localinfo/
@@ -14,24 +14,24 @@ Lokale informatieklasse.
 public class LocalInfo
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LocalInfo](localinfo/)() | Initialiseert een nieuw exemplaar van`LocalInfo` klasse. |
+| [LocalInfo](localinfo)() | Initialiseert een nieuw exemplaar van de [`LocalInfo`](../localinfo) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Locality](../../aspose.finance.ofx.taxw2/localinfo/locality/) { get; set; } | Haalt de plaatsnaam op of stelt deze in. |
-| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate/) { get; set; } | Haalt of stelt de status van twee tekens in die aan deze plaats is gekoppeld. |
-| [LocalTaxWithheld](../../aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/) { get; set; } | Ontvangt of stelt de ingehouden lokale belasting in. |
-| [LocalWages](../../aspose.finance.ofx.taxw2/localinfo/localwages/) { get; set; } | Krijgt of bepaalt de lokale lonen, fooien, etc. |
+| [Locality](../../aspose.finance.ofx.taxw2/localinfo/locality) { get; set; } | Haalt op of stelt de naam van de plaats in. |
+| [LocalityState](../../aspose.finance.ofx.taxw2/localinfo/localitystate) { get; set; } | Haalt op of stelt de tweeletterige staat die bij deze plaats hoort in. |
+| [LocalTaxWithheld](../../aspose.finance.ofx.taxw2/localinfo/localtaxwithheld) { get; set; } | Haalt op of stelt de ingehouden lokale belasting in. |
+| [LocalWages](../../aspose.finance.ofx.taxw2/localinfo/localwages) { get; set; } | Haalt op of stelt de lokale lonen, fooien, enz. in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

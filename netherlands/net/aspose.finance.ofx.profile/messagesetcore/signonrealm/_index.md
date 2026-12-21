@@ -1,14 +1,14 @@
 ---
-title: MessageSetCore.SignonRealm
-second_title: Aspose.Finance voor .NET API-referentie
-description: MessageSetCore eigendom. Haalt of stelt het aanmeldingsgebied in dat moet worden gebruikt met deze berichtenset.
+title: "SignonRealm"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het aanmeldrealm in dat met deze berichtenset moet worden gebruikt."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.profile/messagesetcore/signonrealm/
 ---
 ## MessageSetCore.SignonRealm property
 
-Haalt of stelt het aanmeldingsgebied in dat moet worden gebruikt met deze berichtenset.
+Haalt op of stelt het aanmeldrealm in dat met deze berichtenset moet worden gebruikt.
 
 ```csharp
 public string SignonRealm { get; set; }
@@ -16,8 +16,8 @@ public string SignonRealm { get; set; }
 
 ### Zie ook
 
-* class [MessageSetCore](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* montage [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

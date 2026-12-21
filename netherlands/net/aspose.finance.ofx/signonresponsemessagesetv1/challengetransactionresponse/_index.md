@@ -1,14 +1,14 @@
 ---
-title: SignonResponseMessageSetV1.ChallengeTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonResponseMessageSetV1 eigendom. Haalt of stelt deChallengeTransactionResponse .
+title: "ChallengeTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse/
 ---
 ## SignonResponseMessageSetV1.ChallengeTransactionResponse property
 
-Haalt of stelt de[`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse/) .
+Haalt op of stelt de [`ChallengeTransactionResponse`](../../../aspose.finance.ofx.signon/challengetransactionresponse) in.
 
 ```csharp
 public ChallengeTransactionResponse ChallengeTransactionResponse { get; set; }
@@ -16,9 +16,9 @@ public ChallengeTransactionResponse ChallengeTransactionResponse { get; set; }
 
 ### Zie ook
 
-* class [ChallengeTransactionResponse](../../../aspose.finance.ofx.signon/challengetransactionresponse/)
-* class [SignonResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../signonresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [ChallengeTransactionResponse](../../../aspose.finance.ofx.signon/challengetransactionresponse)
+* class [SignonResponseMessageSetV1](../../signonresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

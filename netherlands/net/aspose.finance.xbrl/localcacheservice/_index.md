@@ -1,14 +1,14 @@
 ---
-title: Class LocalCacheService
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.LocalCacheService klas. Deze klasse is een lokale cacheservice voor externe schema en linkbasebestanden.
+title: "LocalCacheService"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is een lokale cache‑service voor schema‑ en linkbase‑externe bestanden."
 type: docs
 weight: 7890
 url: /nl/net/aspose.finance.xbrl/localcacheservice/
 ---
 ## LocalCacheService class
 
-Deze klasse is een lokale cacheservice voor externe schema- en linkbase-bestanden.
+Deze klasse is een lokale cache‑service voor schema‑ en linkbase‑externe bestanden.
 
 ```csharp
 public static class LocalCacheService
@@ -18,17 +18,17 @@ public static class LocalCacheService
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable/) { get; } | Krijgt of de service is ingeschakeld. |
+| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable) { get; } | Haalt op of de service is ingeschakeld. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice/)(string) | Schakelt de service in. |
+| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice)(string) | Schakelt de service in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

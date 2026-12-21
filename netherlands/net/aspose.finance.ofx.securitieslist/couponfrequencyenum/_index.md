@@ -1,32 +1,32 @@
 ---
-title: Enum CouponFrequencyEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.CouponFrequencyEnum opsomming. Couponfrequentie enum.
+title: "CouponFrequencyEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Couponfrequentie-enum."
 type: docs
 weight: 5040
 url: /nl/net/aspose.finance.ofx.securitieslist/couponfrequencyenum/
 ---
 ## CouponFrequencyEnum enumeration
 
-Couponfrequentie enum.
+Couponfrequentie-enum.
 
 ```csharp
 public enum CouponFrequencyEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | MONTHLY | `0` | Maandelijks |
-| QUARTERLY | `1` | Driemaandelijks |
+| QUARTERLY | `1` | Per kwartaal |
 | SEMIANNUAL | `2` | Halfjaarlijks |
 | ANNUAL | `3` | Jaarlijks |
-| OTHER | `4` | Andere |
+| OTHER | `4` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

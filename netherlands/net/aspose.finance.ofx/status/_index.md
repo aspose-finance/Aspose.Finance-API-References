@@ -1,36 +1,36 @@
 ---
-title: Class Status
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Status klas. Foutmelding class.
+title: "Status"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Foutrapportage‑klasse."
 type: docs
 weight: 5740
 url: /nl/net/aspose.finance.ofx/status/
 ---
 ## Status class
 
-Foutmelding class.
+Foutrapportage‑klasse.
 
 ```csharp
 public class Status
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Status](status/)() | Initialiseert een nieuw exemplaar van`Status` klasse. |
+| [Status](status)() | Initialiseert een nieuw exemplaar van de [`Status`](../status) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code/) { get; set; } | Krijgt of stelt de foutcode in. |
-| [Message](../../aspose.finance.ofx/status/message/) { get; set; } | Krijgt of stelt de tekstuele uitleg van de FI in. |
-| [Severity](../../aspose.finance.ofx/status/severity/) { get; set; } | Haalt de ernst van de fout op of stelt deze in. |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | Haalt of stelt de foutcode in. |
+| [Message](../../aspose.finance.ofx/status/message) { get; set; } | Haalt of stelt de tekstuele uitleg van de FI in. |
+| [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | Haalt of stelt de ernst van de fout in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanStatementResponse.MarketingInformation
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementResponse eigendom. Ontvangt of stelt de marketinginformatie in.
+title: "MarketingInformation"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de marketinginformatie in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.loan/loanstatementresponse/marketinginformation/
 ---
 ## LoanStatementResponse.MarketingInformation property
 
-Ontvangt of stelt de marketinginformatie in.
+Haalt op of stelt de marketinginformatie in.
 
 ```csharp
 public string MarketingInformation { get; set; }
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Zie ook
 
-* class [LoanStatementResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

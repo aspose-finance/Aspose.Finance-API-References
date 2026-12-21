@@ -1,7 +1,7 @@
 ---
-title: InvestmentTransaction.ServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentTransaction eigendom. Haalt de door de server toegewezen transactieID op of stelt deze in.
+title: "ServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de door de server toegewezen transactie-ID op of stelt deze in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/investmenttransaction/serverid/
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Zie ook
 
-* class [InvestmentTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

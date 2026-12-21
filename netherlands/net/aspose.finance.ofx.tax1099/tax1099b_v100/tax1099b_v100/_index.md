@@ -1,14 +1,14 @@
 ---
-title: Tax1099B_V100.Tax1099B_V100
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099B_V100 constructeur. Initialiseert een nieuw exemplaar vanTax1099B_V100 klasse.
+title: "Tax1099B_V100"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse Tax1099B_V100aspose.finance.ofx.tax1099/tax1099b_v100."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099b_v100/tax1099b_v100/
 ---
 ## Tax1099B_V100 constructor
 
-Initialiseert een nieuw exemplaar van[`Tax1099B_V100`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`Tax1099B_V100`](../../tax1099b_v100).
 
 ```csharp
 public Tax1099B_V100()
@@ -16,8 +16,8 @@ public Tax1099B_V100()
 
 ### Zie ook
 
-* class [Tax1099B_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

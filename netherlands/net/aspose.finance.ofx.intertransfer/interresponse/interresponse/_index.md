@@ -1,14 +1,14 @@
 ---
-title: InterResponse.InterResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterResponse constructeur. Initialiseert een nieuw exemplaar vanInterResponse klasse.
+title: "InterResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuwe instantie van InterResponseaspose.finance.ofx.intertransfer/interresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.intertransfer/interresponse/interresponse/
 ---
 ## InterResponse constructor
 
-Initialiseert een nieuw exemplaar van[`InterResponse`](../) klasse.
+Initialiseert een nieuwe instantie van [`InterResponse`](../../interresponse) klasse.
 
 ```csharp
 public InterResponse()
@@ -16,8 +16,8 @@ public InterResponse()
 
 ### Zie ook
 
-* class [InterResponse](../)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* montage [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

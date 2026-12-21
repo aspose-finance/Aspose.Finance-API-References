@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransaction.PaymentNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: AmortizationTransaction eigendom. Krijgt of stelt het betalingsnummer van de lening in.
+title: "PaymentNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het leningbetalingsnummer in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.loan/amortizationtransaction/paymentnumber/
 ---
 ## AmortizationTransaction.PaymentNumber property
 
-Krijgt of stelt het betalingsnummer van de lening in.
+Haalt op of stelt het leningbetalingsnummer in.
 
 ```csharp
 public string PaymentNumber { get; set; }
@@ -16,8 +16,8 @@ public string PaymentNumber { get; set; }
 
 ### Zie ook
 
-* class [AmortizationTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

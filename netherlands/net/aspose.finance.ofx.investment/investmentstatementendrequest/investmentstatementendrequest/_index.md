@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementEndRequest.InvestmentStatementEndRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementEndRequest constructeur. Initialiseert een nieuw exemplaar vanInvestmentStatementEndRequest klasse.
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentstatementendrequest/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndRequest constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentStatementEndRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`InvestmentStatementEndRequest`](../../investmentstatementendrequest) klasse.
 
 ```csharp
 public InvestmentStatementEndRequest()
@@ -16,8 +16,8 @@ public InvestmentStatementEndRequest()
 
 ### Zie ook
 
-* class [InvestmentStatementEndRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentstatementendrequest/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementEndRequest](../../investmentstatementendrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

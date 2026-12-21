@@ -1,14 +1,14 @@
 ---
-title: PaymentSyncResponse.BankAccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentSyncResponse eigendom. Haalt of stelt de from van inBankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de van van BankAccountaspose.finance.ofx/bankaccount in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billpay/paymentsyncresponse/bankaccountfrom/
 ---
 ## PaymentSyncResponse.BankAccountFrom property
 
-Haalt of stelt de from van in[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+Haalt op of stelt de van van [`BankAccount`](../../../aspose.finance.ofx/bankaccount) in.
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public BankAccount BankAccountFrom { get; set; }
 
 ### Zie ook
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PaymentSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentsyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PaymentSyncResponse](../../paymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

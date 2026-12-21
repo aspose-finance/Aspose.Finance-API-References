@@ -1,14 +1,14 @@
 ---
-title: StateInfo.StateWages
-second_title: Aspose.Finance voor .NET API-referentie
-description: StateInfo eigendom. Krijgt of bepaalt de staatslonen fooien etc.
+title: "StateWages"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de staatssalarissen, fooien enz. in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.taxw2/stateinfo/statewages/
 ---
 ## StateInfo.StateWages property
 
-Krijgt of bepaalt de staatslonen, fooien, etc.
+Haalt op of stelt de staatslonen, fooien, enz. in.
 
 ```csharp
 public string StateWages { get; set; }
@@ -16,8 +16,8 @@ public string StateWages { get; set; }
 
 ### Zie ook
 
-* class [StateInfo](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* montage [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

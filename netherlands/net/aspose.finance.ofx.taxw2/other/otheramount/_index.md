@@ -1,14 +1,14 @@
 ---
-title: Other.OtherAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: Other eigendom. Haalt of stelt het box 14 entry dollar bedrag in.
+title: "OtherAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het dollarbedrag van de invoer in box 14 in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.taxw2/other/otheramount/
 ---
 ## Other.OtherAmount property
 
-Haalt of stelt het box 14 entry dollar bedrag in.
+Haalt op of stelt het dollarbedrag van de invoer in box 14 in.
 
 ```csharp
 public string OtherAmount { get; set; }
@@ -16,8 +16,8 @@ public string OtherAmount { get; set; }
 
 ### Zie ook
 
-* class [Other](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../other/)
-* montage [Aspose.Finance](../../../)
+* class [Other](../../other)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../other)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PeriodToDate.EndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: PeriodToDate eigendom. Hiermee wordt de einddatum voor de periodetotdatuminformatie opgehaald of ingesteld.
+title: "EndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de einddatum op of stelt deze in voor de periodeto-date informatie."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/periodtodate/enddate/
 ---
 ## PeriodToDate.EndDate property
 
-Hiermee wordt de einddatum voor de periode-tot-datum-informatie opgehaald of ingesteld.
+Haalt de einddatum op of stelt deze in voor de periodeto-date informatie.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Zie ook
 
-* class [PeriodToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* montage [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

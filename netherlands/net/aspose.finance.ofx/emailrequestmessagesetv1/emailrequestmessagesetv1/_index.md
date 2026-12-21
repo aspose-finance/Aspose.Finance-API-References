@@ -1,14 +1,14 @@
 ---
-title: EmailRequestMessageSetV1.EmailRequestMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: EmailRequestMessageSetV1 constructeur. Initialiseert een nieuw exemplaar vanEmailRequestMessageSetV1 klasse.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/emailrequestmessagesetv1/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 constructor
 
-Initialiseert een nieuw exemplaar van[`EmailRequestMessageSetV1`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1).
 
 ```csharp
 public EmailRequestMessageSetV1()
@@ -16,8 +16,8 @@ public EmailRequestMessageSetV1()
 
 ### Zie ook
 
-* class [EmailRequestMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../emailrequestmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

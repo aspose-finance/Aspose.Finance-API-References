@@ -1,38 +1,38 @@
 ---
-title: Enum UsProductEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.UsProductEnum opsomming. accounts classificeren op basis van hun accounttype.
+title: "UsProductEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "classificeer rekeningen volgens hun rekeningtype."
 type: docs
 weight: 6330
 url: /nl/net/aspose.finance.ofx/usproductenum/
 ---
 ## UsProductEnum enumeration
 
-accounts classificeren op basis van hun accounttype.
+classificeer rekeningen volgens hun rekeningtype.
 
 ```csharp
 public enum UsProductEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| Item401K | `0` | Een 401(K)-account |
-| Item403B | `1` | Een 403(B)-account |
-| IRA | `2` | Een IRA-account |
+| Item401K | `0` | Een 401(K)-rekening |
+| Item403B | `1` | Een 403(B)-rekening |
+| IRA | `2` | Een IRA-rekening |
 | KEOGH | `3` | Keogh (geldaankoop/winstdeling) |
-| OTHER | `4` | Ander accounttype |
-| SARSEP | `5` | Salarisverlaging vereenvoudigde werkgeverspensioenregeling |
-| SIMPLE | `6` | Spaar Incentive Match Plan voor werknemers |
-| NORMAL | `7` | Normaal account |
-| TDA | `8` | Belasting uitgestelde lijfrente |
-| TRUST | `9` | Vertrouwen (inclusief UTMA) |
-| UGMA | `10` | Bewaarrekening |
+| OTHER | `4` | Ander rekeningtype |
+| SARSEP | `5` | Salarisreductie Vereenvoudigd Werkgeverspensioenplan |
+| SIMPLE | `6` | Spaarprikkel Matchplan voor werknemers |
+| NORMAL | `7` | Regulier account |
+| TDA | `8` | Belastinguitgestelde lijfrente |
+| TRUST | `9` | Trust (inclusief UTMA) |
+| UGMA | `10` | Bewindrekening |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

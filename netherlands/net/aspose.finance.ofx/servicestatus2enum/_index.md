@@ -1,7 +1,7 @@
 ---
-title: Enum ServiceStatus2Enum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.ServiceStatus2Enum opsomming. Status van de Bill Presentmentservice enum.
+title: "ServiceStatus2Enum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Status van de Bill Presentment-service enum."
 type: docs
 weight: 5260
 url: /nl/net/aspose.finance.ofx/servicestatus2enum/
@@ -14,18 +14,18 @@ Status van de Bill Presentment-service enum.
 public enum ServiceStatus2Enum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| AVAIL | `0` | Beschikbaar |
-| PEND | `1` | In behandeling |
-| ACTIVE | `2` | Actief |
-| REJECTED | `3` | afgewezen |
+| AVAIL | `0` | Available |
+| PEND | `1` | Pending |
+| ACTIVE | `2` | Active |
+| REJECTED | `3` | Rejected |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InvestmentBuy.Fees
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentBuy eigendom. Krijgt of stelt de vergoedingen in die worden toegepast op de handel.
+title: "Kosten"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de kosten die op de handel van toepassing zijn in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/investmentbuy/fees/
 ---
 ## InvestmentBuy.Fees property
 
-Krijgt of stelt de vergoedingen in die worden toegepast op de handel.
+Haalt op of stelt de kosten die op de handel van toepassing zijn in.
 
 ```csharp
 public string Fees { get; set; }
@@ -16,8 +16,8 @@ public string Fees { get; set; }
 
 ### Zie ook
 
-* class [InvestmentBuy](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

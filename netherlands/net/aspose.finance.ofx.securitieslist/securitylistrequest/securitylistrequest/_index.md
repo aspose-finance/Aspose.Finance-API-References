@@ -1,14 +1,14 @@
 ---
-title: SecurityListRequest.SecurityListRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityListRequest constructeur. Initialiseert een nieuw exemplaar vanSecurityListRequest klasse.
+title: "SecurityListRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van SecurityListRequestaspose.finance.ofx.securitieslist/securitylistrequest class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/securitylistrequest/securitylistrequest/
 ---
 ## SecurityListRequest constructor
 
-Initialiseert een nieuw exemplaar van[`SecurityListRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`SecurityListRequest`](../../securitylistrequest) class.
 
 ```csharp
 public SecurityListRequest()
@@ -16,8 +16,8 @@ public SecurityListRequest()
 
 ### Zie ook
 
-* class [SecurityListRequest](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

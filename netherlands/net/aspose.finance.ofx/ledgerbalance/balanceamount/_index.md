@@ -1,14 +1,14 @@
 ---
-title: LedgerBalance.BalanceAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LedgerBalance eigendom. Hiermee wordt het grootboeksaldobedrag opgehaald of ingesteld.
+title: "BalanceAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het bedrag van het grootboeksaldo in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/ledgerbalance/balanceamount/
 ---
 ## LedgerBalance.BalanceAmount property
 
-Hiermee wordt het grootboeksaldobedrag opgehaald of ingesteld.
+Haalt op of stelt het bedrag van het grootboeksaldo in.
 
 ```csharp
 public string BalanceAmount { get; set; }
@@ -16,8 +16,8 @@ public string BalanceAmount { get; set; }
 
 ### Zie ook
 
-* class [LedgerBalance](../)
-* naamruimte [Aspose.Finance.Ofx](../../ledgerbalance/)
-* montage [Aspose.Finance](../../../)
+* class [LedgerBalance](../../ledgerbalance)
+* namespace [Aspose.Finance.Ofx](../../ledgerbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

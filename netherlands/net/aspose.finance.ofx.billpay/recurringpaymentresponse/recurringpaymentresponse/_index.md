@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentResponse.RecurringPaymentResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentResponse constructeur. Initialiseert een nieuw exemplaar vanRecurringPaymentResponse klasse.
+title: "RecurringPaymentResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentresponse/recurringpaymentresponse/
 ---
 ## RecurringPaymentResponse constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringPaymentResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`RecurringPaymentResponse`](../../recurringpaymentresponse) klasse.
 
 ```csharp
 public RecurringPaymentResponse()
@@ -16,8 +16,8 @@ public RecurringPaymentResponse()
 
 ### Zie ook
 
-* class [RecurringPaymentResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

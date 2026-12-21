@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoResponse.InfoChangeDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoResponse eigendom. Haalt of stelt de datum en tijd van update in.
+title: "InfoWijzigingsDatum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd van de update op of stelt deze in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx.signup/changeuserinforesponse/infochangedate/
 ---
 ## ChangeUserInfoResponse.InfoChangeDate property
 
-Haalt of stelt de datum en tijd van update in.
+Haalt de datum en tijd van de update op of stelt deze in.
 
 ```csharp
 public string InfoChangeDate { get; set; }
@@ -16,8 +16,8 @@ public string InfoChangeDate { get; set; }
 
 ### Zie ook
 
-* class [ChangeUserInfoResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.ParValue
-second_title: Aspose.Finance voor .NET API-referentie
-description: DebtInfo eigendom. Haalt de nominale waarde op of stelt deze in.
+title: "ParValue"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de nominale waarde in."
 type: docs
 weight: 120
 url: /nl/net/aspose.finance.ofx.securitieslist/debtinfo/parvalue/
 ---
 ## DebtInfo.ParValue property
 
-Haalt de nominale waarde op of stelt deze in.
+Haalt of stelt de nominale waarde in.
 
 ```csharp
 public string ParValue { get; set; }
@@ -16,8 +16,8 @@ public string ParValue { get; set; }
 
 ### Zie ook
 
-* class [DebtInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* montage [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

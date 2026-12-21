@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.PeriodEndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContextPeriod eigendom. Haalt de einddatum van de periode op of stelt deze in.
+title: "PeriodEndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de einddatum van de periode in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/contextperiod/periodenddate/
 ---
 ## ContextPeriod.PeriodEndDate property
 
-Haalt de einddatum van de periode op of stelt deze in.
+Haalt op of stelt de einddatum van de periode in.
 
 ```csharp
 public DateTime PeriodEndDate { get; set; }
@@ -16,8 +16,8 @@ public DateTime PeriodEndDate { get; set; }
 
 ### Zie ook
 
-* class [ContextPeriod](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextperiod/)
-* montage [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

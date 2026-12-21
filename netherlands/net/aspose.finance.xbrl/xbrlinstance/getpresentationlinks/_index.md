@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetPresentationLinks
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Haalt de presentatielinks op in de xbrlinstantie.
+title: "GetPresentationLinks"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de presentatielinks in de XBRL‑instantie op."
 type: docs
 weight: 210
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/getpresentationlinks/
 ---
 ## XbrlInstance.GetPresentationLinks method
 
-Haalt de presentatielinks op in de xbrl-instantie.
+Haalt de presentatielinks in de XBRL‑instantie op.
 
 ```csharp
 public List<PresentationLink> GetPresentationLinks(string roleURI, string arcroleURI)
@@ -16,18 +16,18 @@ public List<PresentationLink> GetPresentationLinks(string roleURI, string arcrol
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| roleURI | String | De URI van de presentatiekoppelingsrol. |
-| arcroleURI | String | De arcrole-URI van de presentatiekoppeling |
+| roleURI | String | De presentatie‑link‑rol‑URI. |
+| arcroleURI | String | De presentatie‑link‑arcrol‑URI |
 
-### Winstwaarde
+### Retourwaarde
 
-De presentatie linkt met de rol-URI en arcrole-URI
+De presentatie‑links met de rol‑URI en arcrol‑URI
 
 ### Zie ook
 
-* class [PresentationLink](../../presentationlink/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

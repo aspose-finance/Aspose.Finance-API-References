@@ -1,14 +1,14 @@
 ---
-title: PaymentCancelRequest.PaymentCancelRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentCancelRequest constructeur. Initialiseert een nieuw exemplaar vanPaymentCancelRequest klasse.
+title: "PaymentCancelRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PaymentCancelRequestaspose.finance.ofx.billpay/paymentcancelrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/paymentcancelrequest/paymentcancelrequest/
 ---
 ## PaymentCancelRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PaymentCancelRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PaymentCancelRequest`](../../paymentcancelrequest) klasse.
 
 ```csharp
 public PaymentCancelRequest()
@@ -16,8 +16,8 @@ public PaymentCancelRequest()
 
 ### Zie ook
 
-* class [PaymentCancelRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentCancelRequest](../../paymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

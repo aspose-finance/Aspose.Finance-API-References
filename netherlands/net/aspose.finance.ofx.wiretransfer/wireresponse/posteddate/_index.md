@@ -1,14 +1,14 @@
 ---
-title: WireResponse.PostedDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireResponse eigendom. Haalt de werkelijke datum van de overdracht op of stelt deze in.
+title: "PostedDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de werkelijke datum van de overdracht in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.wiretransfer/wireresponse/posteddate/
 ---
 ## WireResponse.PostedDate property
 
-Haalt de werkelijke datum van de overdracht op of stelt deze in.
+Haalt op of stelt de werkelijke datum van de overdracht in.
 
 ```csharp
 public string PostedDate { get; set; }
@@ -16,8 +16,8 @@ public string PostedDate { get; set; }
 
 ### Zie ook
 
-* class [WireResponse](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* montage [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

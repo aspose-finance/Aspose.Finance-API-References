@@ -1,42 +1,42 @@
 ---
-title: Class InterResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InterTransfer.InterResponse klas. Reactieklasse interbancaire overboeking.
+title: "InterResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Interbank transferantwoordklasse."
 type: docs
 weight: 2450
 url: /nl/net/aspose.finance.ofx.intertransfer/interresponse/
 ---
 ## InterResponse class
 
-Reactieklasse interbancaire overboeking.
+Interbank transferantwoordklasse.
 
 ```csharp
 public class InterResponse : AbstractInterResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InterResponse](interresponse/)() | Initialiseert een nieuw exemplaar van`InterResponse` klasse. |
+| [InterResponse](interresponse)() | Initialiseert een nieuw exemplaar van de klasse [`InterResponse`](../interresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.intertransfer/interresponse/currency/) { get; set; } | Haalt of stelt de valuta in die bij de overdracht wordt gebruikt. |
-| [PostedDate](../../aspose.finance.ofx.intertransfer/interresponse/posteddate/) { get; set; } | Haalt de werkelijke datum van de overdracht op of stelt deze in. |
-| [ReferenceNumber](../../aspose.finance.ofx.intertransfer/interresponse/referencenumber/) { get; set; } | Haalt of stelt het referentienummer in. Server kan een referentie genereren of controleren op de transfer |
-| [ReferenceServerId](../../aspose.finance.ofx.intertransfer/interresponse/referenceserverid/) { get; set; } | Haalt de ID van de referentieserver op of stelt deze in. Als de server het antwoord genereert via een terugkerend overdrachtsmodel, verwijst dit ID ernaar. |
-| [ServerId](../../aspose.finance.ofx.intertransfer/interresponse/serverid/) { get; set; } | Haalt de server-ID voor deze overdracht op of stelt deze in. |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/interresponse/transferinfo/) { get; set; } | Haalt of stelt de[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus/) { get; set; } | Haalt of stelt de[`TransferProcessingStatus`](./transferprocessingstatus/) . |
-| [TransferProjectDate](../../aspose.finance.ofx.intertransfer/interresponse/transferprojectdate/) { get; set; } | Haalt de geplande datum van de overdracht op of stelt deze in. |
+| [Currency](../../aspose.finance.ofx.intertransfer/interresponse/currency) { get; set; } | Haalt op of stelt de valuta die wordt gebruikt bij de overdracht in. |
+| [PostedDate](../../aspose.finance.ofx.intertransfer/interresponse/posteddate) { get; set; } | Haalt op of stelt de werkelijke datum van de overdracht in. |
+| [ReferenceNumber](../../aspose.finance.ofx.intertransfer/interresponse/referencenumber) { get; set; } | Haalt het referentienummer op of stelt het in. De server kan een referentie genereren of controleren voor de overdracht. |
+| [ReferenceServerId](../../aspose.finance.ofx.intertransfer/interresponse/referenceserverid) { get; set; } | Haalt de referentie server-ID op of stelt deze in. Als de server de respons genereert via een terugkerend overdrachtsmodel, verwijst deze ID ernaar. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/interresponse/serverid) { get; set; } | Haalt op of stelt de server-ID in voor deze overdracht. |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/interresponse/transferinfo) { get; set; } | Haalt op of stelt de [`TransferInfo`](./transferinfo) in. |
+| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/interresponse/transferprocessingstatus) { get; set; } | Haalt op of stelt de [`TransferProcessingStatus`](./transferprocessingstatus) in. |
+| [TransferProjectDate](../../aspose.finance.ofx.intertransfer/interresponse/transferprojectdate) { get; set; } | Haalt op of stelt de verwachte datum van de overdracht in. |
 
 ### Zie ook
 
-* class [AbstractInterResponse](../abstractinterresponse/)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* montage [Aspose.Finance](../../)
+* class [AbstractInterResponse](../abstractinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: FIDirectDepositInfo.FIAccountNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: FIDirectDepositInfo eigendom. Krijgt of stelt het rekeningnummer in.
+title: "FIAccountNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het rekeningnummer op of stelt het in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber/
 ---
 ## FIDirectDepositInfo.FIAccountNumber property
 
-Krijgt of stelt het rekeningnummer in.
+Haalt het rekeningnummer op of stelt het in.
 
 ```csharp
 public string FIAccountNumber { get; set; }
@@ -16,8 +16,8 @@ public string FIAccountNumber { get; set; }
 
 ### Zie ook
 
-* class [FIDirectDepositInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* montage [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

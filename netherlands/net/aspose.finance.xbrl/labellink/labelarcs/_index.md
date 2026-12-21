@@ -1,14 +1,14 @@
 ---
-title: LabelLink.LabelArcs
-second_title: Aspose.Finance voor .NET API-referentie
-description: LabelLink eigendom. Haalt de verzameling op vanLabelArc .
+title: "LabelArcs"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van LabelArcaspose.finance.xbrl/labelarc op."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/labellink/labelarcs/
 ---
 ## LabelLink.LabelArcs property
 
-Haalt de verzameling op van[`LabelArc`](../../labelarc/) .
+Haalt de collectie van [`LabelArc`](../../labelarc) op.
 
 ```csharp
 public List<LabelArc> LabelArcs { get; }
@@ -16,9 +16,9 @@ public List<LabelArc> LabelArcs { get; }
 
 ### Zie ook
 
-* class [LabelArc](../../labelarc/)
-* class [LabelLink](../)
-* naamruimte [Aspose.Finance.Xbrl](../../labellink/)
-* montage [Aspose.Finance](../../../)
+* class [LabelArc](../../labelarc)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

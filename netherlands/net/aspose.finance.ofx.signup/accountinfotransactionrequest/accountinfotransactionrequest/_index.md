@@ -1,14 +1,14 @@
 ---
-title: AccountInfoTransactionRequest.AccountInfoTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountInfoTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanAccountInfoTransactionRequest klasse.
+title: "AccountInfoTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`AccountInfoTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`AccountInfoTransactionRequest`](../../accountinfotransactionrequest) klasse.
 
 ```csharp
 public AccountInfoTransactionRequest()
@@ -16,8 +16,8 @@ public AccountInfoTransactionRequest()
 
 ### Zie ook
 
-* class [AccountInfoTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AccountInfoTransactionRequest](../../accountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

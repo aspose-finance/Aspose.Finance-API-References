@@ -1,14 +1,14 @@
 ---
-title: StopCheckProfile.StopCheckProfile
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckProfile constructeur. Initialiseert een nieuw exemplaar vanStopCheckProfile klasse.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-Initialiseert een nieuw exemplaar van[`StopCheckProfile`](../) klasse.
+Initialiseert een nieuw exemplaar van [`StopCheckProfile`](../../stopcheckprofile) klasse.
 
 ```csharp
 public StopCheckProfile()
@@ -16,8 +16,8 @@ public StopCheckProfile()
 
 ### Zie ook
 
-* class [StopCheckProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

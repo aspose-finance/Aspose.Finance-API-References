@@ -1,14 +1,14 @@
 ---
-title: CreditLineInfoType.PaymentDueDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditLineInfoType eigendom. Haalt de vervaldatum van de betaling op of stelt deze in.
+title: "PaymentDueDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de vervaldatum van de betaling in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx/creditlineinfotype/paymentduedate/
 ---
 ## CreditLineInfoType.PaymentDueDate property
 
-Haalt de vervaldatum van de betaling op of stelt deze in.
+Haalt of stelt de vervaldatum van de betaling in.
 
 ```csharp
 public string PaymentDueDate { get; set; }
@@ -16,8 +16,8 @@ public string PaymentDueDate { get; set; }
 
 ### Zie ook
 
-* class [CreditLineInfoType](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* montage [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

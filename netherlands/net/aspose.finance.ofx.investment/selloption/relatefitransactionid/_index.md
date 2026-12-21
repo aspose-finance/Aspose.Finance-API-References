@@ -1,14 +1,14 @@
 ---
-title: SellOption.RelateFITransactionID
-second_title: Aspose.Finance voor .NET API-referentie
-description: SellOption eigendom. Haalt of stelt de gerelateerde transacties in die verband houden met uitwisselingen van onderlinge fondsen.
+title: "RelateFITransactionID"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de gerelateerde transacties in die verband houden met beleggingsfondsuitwisselingen."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/selloption/relatefitransactionid/
 ---
 ## SellOption.RelateFITransactionID property
 
-Haalt of stelt de gerelateerde transacties in die verband houden met uitwisselingen van onderlinge fondsen.
+Haalt op of stelt de gerelateerde transacties in die verband houden met beleggingsfondsuitwisselingen.
 
 ```csharp
 public string RelateFITransactionID { get; set; }
@@ -16,8 +16,8 @@ public string RelateFITransactionID { get; set; }
 
 ### Zie ook
 
-* class [SellOption](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../selloption/)
-* montage [Aspose.Finance](../../../)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

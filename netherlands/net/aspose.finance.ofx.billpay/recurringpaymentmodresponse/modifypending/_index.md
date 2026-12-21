@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModResponse.ModifyPending
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentModResponse eigendom. Waar als de client de server heeft verzocht lopende en toekomstige betalingen te wijzigen. Onwaar als de client de server niet heeft gevraagd om lopende en toekomstige betalingen te wijzigen.
+title: "ModifyPending"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "True als de client heeft gevraagd dat de server openstaande en toekomstige betalingen wijzigt. False als de client niet heeft gevraagd dat de server openstaande en toekomstige betalingen wijzigt."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/
 ---
 ## RecurringPaymentModResponse.ModifyPending property
 
-Waar als de client de server heeft verzocht lopende en toekomstige betalingen te wijzigen. Onwaar als de client de server niet heeft gevraagd om lopende en toekomstige betalingen te wijzigen.
+True als de client heeft gevraagd dat de server openstaande en toekomstige betalingen wijzigt. False als de client niet heeft gevraagd dat de server openstaande en toekomstige betalingen wijzigt.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Zie ook
 
-* class [RecurringPaymentModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

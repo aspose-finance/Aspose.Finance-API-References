@@ -1,14 +1,14 @@
 ---
-title: InvestmentBalance.InvestmentBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentBalance constructeur. Initialiseert een nieuw exemplaar vanInvestmentBalance klasse.
+title: "InvestmentBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InvestmentBalanceaspose.finance.ofx.investment/investmentbalance klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentbalance/investmentbalance/
 ---
 ## InvestmentBalance constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentBalance`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InvestmentBalance`](../../investmentbalance) klasse.
 
 ```csharp
 public InvestmentBalance()
@@ -16,8 +16,8 @@ public InvestmentBalance()
 
 ### Zie ook
 
-* class [InvestmentBalance](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

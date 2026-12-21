@@ -1,7 +1,7 @@
 ---
-title: Class AbstractStringType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AbstractStringType klas. Abstracte basisklasse van stringgerelateerde klassen.
+title: "AbstractStringType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse van stringgerelateerde klassen."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/abstractstringtype/
@@ -18,11 +18,11 @@ public abstract class AbstractStringType
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Haalt de tekenreekswaarde op of stelt deze in. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Haalt op of stelt de tekenreekswaarde in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,36 +1,36 @@
 ---
-title: Class PresentmentDeliveryId
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDeliveryId klas. Deze klasse identificeert een rekeningafleveringsinstantie en geeft aan wanneer de rekening is gezien.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse identificeert een factuurleveringsinstantie en suggereert wanneer de factuur werd gezien."
 type: docs
 weight: 1610
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId class
 
-Deze klasse identificeert een rekeningafleveringsinstantie en geeft aan wanneer de rekening is gezien.
+Deze klasse identificeert een factuurleveringsinstantie en suggereert wanneer de factuur werd gezien.
 
 ```csharp
 public class PresentmentDeliveryId
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentDeliveryId](presentmentdeliveryid/)() | Initialiseert een nieuw exemplaar van`PresentmentDeliveryId` klasse. |
+| [PresentmentDeliveryId](presentmentdeliveryid)() | Initialiseert een nieuw exemplaar van de [`PresentmentDeliveryId`](../presentmentdeliveryid) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/) { get; set; } | Ontvangt of stelt de rekening in van de gegeven biller |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom/) { get; set; } | Haalt of stelt de from van in[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
-| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/) { get; set; } | Haalt of stelt de datum en tijd in waarop de rekening beschikbaar is gesteld aan de klant van de aanvrager. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid) { get; set; } | Haalt op of stelt de factuur van de opgegeven factuursteller in. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom) { get; set; } | Haalt op of stelt de bron van [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) in. |
+| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate) { get; set; } | Haalt op of stelt de datum en tijd in waarop de factuur beschikbaar werd gesteld aan de client van de aanvrager. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

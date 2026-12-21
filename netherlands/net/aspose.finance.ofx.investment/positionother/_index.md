@@ -1,7 +1,7 @@
 ---
-title: Class PositionOther
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.PositionOther klas. Investeringspositie andere klasse.
+title: "PositionOther"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Investeringspositie andere klasse."
 type: docs
 weight: 3410
 url: /nl/net/aspose.finance.ofx.investment/positionother/
@@ -14,22 +14,22 @@ Investeringspositie andere klasse.
 public class PositionOther : AbstractPositionBase
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PositionOther](positionother/)() | Initialiseert een nieuw exemplaar van`PositionOther` klasse. |
+| [PositionOther](positionother)() | Initialiseert een nieuw exemplaar van de klasse [`PositionOther`](../positionother). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Haalt of stelt de[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Haalt op of stelt de [`InvestmentPosition`](../abstractpositionbase/investmentposition) in. |
 
 ### Zie ook
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

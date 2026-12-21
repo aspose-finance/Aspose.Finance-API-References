@@ -1,14 +1,14 @@
 ---
-title: MutualFundInfo.MutualFundInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: MutualFundInfo constructeur. Initialiseert een nieuw exemplaar vanMutualFundInfo klasse.
+title: "MutualFundInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundinfo/
 ---
 ## MutualFundInfo constructor
 
-Initialiseert een nieuw exemplaar van[`MutualFundInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`MutualFundInfo`](../../mutualfundinfo) klasse.
 
 ```csharp
 public MutualFundInfo()
@@ -16,8 +16,8 @@ public MutualFundInfo()
 
 ### Zie ook
 
-* class [MutualFundInfo](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* montage [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

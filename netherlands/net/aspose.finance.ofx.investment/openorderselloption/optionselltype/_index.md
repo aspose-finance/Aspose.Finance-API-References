@@ -1,14 +1,14 @@
 ---
-title: OpenOrderSellOption.OptionSellType
-second_title: Aspose.Finance voor .NET API-referentie
-description: OpenOrderSellOption eigendom. Ontvangt of stelt het type verkoop in.
+title: "OptionSellType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het type verkoop terug of stelt dit in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/openorderselloption/optionselltype/
 ---
 ## OpenOrderSellOption.OptionSellType property
 
-Ontvangt of stelt het type verkoop in.
+Geeft het type verkoop terug of stelt dit in.
 
 ```csharp
 public OptionSellEnum OptionSellType { get; set; }
@@ -16,9 +16,9 @@ public OptionSellEnum OptionSellType { get; set; }
 
 ### Zie ook
 
-* enum [OptionSellEnum](../../optionsellenum/)
-* class [OpenOrderSellOption](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../openorderselloption/)
-* montage [Aspose.Finance](../../../)
+* enum [OptionSellEnum](../../optionsellenum)
+* class [OpenOrderSellOption](../../openorderselloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

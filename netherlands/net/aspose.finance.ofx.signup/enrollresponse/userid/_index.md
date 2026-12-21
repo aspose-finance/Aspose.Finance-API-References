@@ -1,14 +1,14 @@
 ---
-title: EnrollResponse.UserId
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollResponse eigendom. Krijgt of stelt de gebruikersID in.
+title: "UserId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de gebruikers-ID op of stelt deze in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.signup/enrollresponse/userid/
 ---
 ## EnrollResponse.UserId property
 
-Krijgt of stelt de gebruikers-ID in.
+Haalt de gebruikers-ID op of stelt deze in.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Zie ook
 
-* class [EnrollResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

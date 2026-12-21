@@ -1,7 +1,7 @@
 ---
-title: Class SellStock
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.SellStock klas. Investering verkoop aandelenklasse.
+title: "SellStock"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Investering verkoop aandelenklasse."
 type: docs
 weight: 3540
 url: /nl/net/aspose.finance.ofx.investment/sellstock/
@@ -14,23 +14,23 @@ Investering verkoop aandelenklasse.
 public class SellStock : AbstractInvestmentSellTransaction
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SellStock](sellstock/)() | Initialiseert een nieuw exemplaar van`SellStock` klasse. |
+| [SellStock](sellstock)() | Initialiseert een nieuw exemplaar van de [`SellStock`](../sellstock) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Haalt of stelt de[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype/) { get; set; } | Haalt of stelt het verkooptype in. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Haalt of stelt de [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell) in. |
+| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype) { get; set; } | Haalt op of stelt het verkooptype in. |
 
 ### Zie ook
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

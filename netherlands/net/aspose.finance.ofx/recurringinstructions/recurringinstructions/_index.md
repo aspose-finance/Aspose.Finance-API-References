@@ -1,14 +1,14 @@
 ---
-title: RecurringInstructions.RecurringInstructions
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringInstructions constructeur. Initialiseert een nieuw exemplaar vanRecurringInstructions klasse.
+title: "RecurringInstructions"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de RecurringInstructionsaspose.finance.ofx/recurringinstructions klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/recurringinstructions/recurringinstructions/
 ---
 ## RecurringInstructions constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringInstructions`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`RecurringInstructions`](../../recurringinstructions) klasse.
 
 ```csharp
 public RecurringInstructions()
@@ -16,8 +16,8 @@ public RecurringInstructions()
 
 ### Zie ook
 
-* class [RecurringInstructions](../)
-* naamruimte [Aspose.Finance.Ofx](../../recurringinstructions/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../recurringinstructions)
+* namespace [Aspose.Finance.Ofx](../../recurringinstructions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

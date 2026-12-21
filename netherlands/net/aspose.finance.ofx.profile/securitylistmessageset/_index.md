@@ -1,35 +1,35 @@
 ---
-title: Class SecurityListMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSet klas. Beveiligingsinformatiebericht ingesteld.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beveiligings‑informatie‑berichtenset."
 type: docs
 weight: 4770
 url: /nl/net/aspose.finance.ofx.profile/securitylistmessageset/
 ---
 ## SecurityListMessageSet class
 
-Beveiligingsinformatiebericht ingesteld.
+Beveiligings‑informatie‑berichtenset.
 
 ```csharp
 public class SecurityListMessageSet : AbstractMessageSet
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset/)() | Initialiseert een nieuw exemplaar van`SecurityListMessageSet` klasse. |
+| [SecurityListMessageSet](securitylistmessageset)() | Initialiseert een nieuw exemplaar van de [`SecurityListMessageSet`](../securitylistmessageset)‑klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1/) { get; set; } | Haalt of stelt de[`SecurityListMessageSetV1`](./securitylistmessagesetv1/) . |
+| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | Haalt de [`SecurityListMessageSetV1`](./securitylistmessagesetv1) op of stelt deze in. |
 
 ### Zie ook
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

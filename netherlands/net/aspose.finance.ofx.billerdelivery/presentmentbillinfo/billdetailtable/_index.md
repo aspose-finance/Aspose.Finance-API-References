@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillDetailTable
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentBillInfo eigendom. Haalt of stelt deBillDetailTable .
+title: "BillDetailTable"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de BillDetailTableaspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable/
 ---
 ## PresentmentBillInfo.BillDetailTable property
 
-Haalt of stelt de`BillDetailTable` .
+Geeft of stelt de `BillDetailTable`.
 
 ```csharp
 public BillDetailTable BillDetailTable { get; set; }
@@ -16,9 +16,9 @@ public BillDetailTable BillDetailTable { get; set; }
 
 ### Zie ook
 
-* class [BillDetailTable](../../billdetailtable/)
-* class [PresentmentBillInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

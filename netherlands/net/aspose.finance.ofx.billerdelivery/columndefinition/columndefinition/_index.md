@@ -1,14 +1,14 @@
 ---
-title: ColumnDefinition.ColumnDefinition
-second_title: Aspose.Finance voor .NET API-referentie
-description: ColumnDefinition constructeur. Initialiseert een nieuw exemplaar vanColumnDefinition klasse.
+title: "ColumnDefinition"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/columndefinition/columndefinition/
 ---
 ## ColumnDefinition constructor
 
-Initialiseert een nieuw exemplaar van[`ColumnDefinition`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ColumnDefinition`](../../columndefinition) klasse.
 
 ```csharp
 public ColumnDefinition()
@@ -16,8 +16,8 @@ public ColumnDefinition()
 
 ### Zie ook
 
-* class [ColumnDefinition](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* montage [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

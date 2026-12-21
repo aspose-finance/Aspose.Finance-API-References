@@ -1,14 +1,14 @@
 ---
-title: ReferencePart.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: ReferencePart eigendom. Haalt de waarde op of stelt deze in.
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de waarde in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/referencepart/value/
 ---
 ## ReferencePart.Value property
 
-Haalt de waarde op of stelt deze in.
+Haalt op of stelt de waarde in.
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [ReferencePart](../)
-* naamruimte [Aspose.Finance.Xbrl](../../referencepart/)
-* montage [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* namespace [Aspose.Finance.Xbrl](../../referencepart)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

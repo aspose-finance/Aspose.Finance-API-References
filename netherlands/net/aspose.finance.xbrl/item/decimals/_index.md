@@ -1,14 +1,14 @@
 ---
-title: Item.Decimals
-second_title: Aspose.Finance voor .NET API-referentie
-description: Item eigendom. Haalt of stelt het decimaalteken in.
+title: "Decimals"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de decimale in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/item/decimals/
 ---
 ## Item.Decimals property
 
-Haalt of stelt het decimaalteken in.
+Haalt op of stelt de decimale in.
 
 ```csharp
 public int Decimals { get; set; }
@@ -16,8 +16,8 @@ public int Decimals { get; set; }
 
 ### Zie ook
 
-* class [Item](../)
-* naamruimte [Aspose.Finance.Xbrl](../../item/)
-* montage [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

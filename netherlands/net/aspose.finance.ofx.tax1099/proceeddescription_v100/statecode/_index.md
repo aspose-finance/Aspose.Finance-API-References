@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.StateCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedDescription_V100 eigendom. Ontvangt of stelt de postafkorting van bronbelasting inkomstenbelasting in.
+title: "StateCode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de postale afkorting van de staat voor ingehouden inkomstenbelasting in."
 type: docs
 weight: 160
 url: /nl/net/aspose.finance.ofx.tax1099/proceeddescription_v100/statecode/
 ---
 ## ProceedDescription_V100.StateCode property
 
-Ontvangt of stelt de postafkorting van bronbelasting inkomstenbelasting in.
+Haalt op of stelt de postale afkorting van de staat voor ingehouden inkomstenbelasting in.
 
 ```csharp
 public string StateCode { get; set; }
@@ -16,8 +16,8 @@ public string StateCode { get; set; }
 
 ### Zie ook
 
-* class [ProceedDescription_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

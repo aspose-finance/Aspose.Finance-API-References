@@ -1,7 +1,7 @@
 ---
-title: NodeList.Length
-second_title: Aspose.Finance voor .NET API-referentie
-description: NodeList eigendom. Haalt het aantal knooppunten in de lijst op.
+title: "Lengte"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het aantal knooppunten in de lijst op."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl.dom/nodelist/length/
@@ -16,8 +16,8 @@ public int Length { get; }
 
 ### Zie ook
 
-* class [NodeList](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* montage [Aspose.Finance](../../../)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

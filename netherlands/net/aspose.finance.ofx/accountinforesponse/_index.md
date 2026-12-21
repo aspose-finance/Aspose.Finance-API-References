@@ -1,35 +1,35 @@
 ---
-title: Class AccountInfoResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AccountInfoResponse klas. Antwoordklasse accountgegevens.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Rekeninginformatie‑responsklasse."
 type: docs
 weight: 200
 url: /nl/net/aspose.finance.ofx/accountinforesponse/
 ---
 ## AccountInfoResponse class
 
-Antwoordklasse accountgegevens.
+Rekeninginformatie‑responsklasse.
 
 ```csharp
 public class AccountInfoResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountInfoResponse](accountinforesponse/)() | Initialiseert een nieuw exemplaar van`AccountInfoResponse` klasse. |
+| [AccountInfoResponse](accountinforesponse)() | Initialiseert een nieuw exemplaar van de [`AccountInfoResponse`](../accountinforesponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos/) { get; set; } | Haalt of stelt de collectie van[`AccountInfo`](../accountinfo/) . |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate/) { get; set; } | Haalt of stelt de datum en tijd in van de laatste update van accountinformatie op de server. |
+| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | Haalt of stelt de collectie van [`AccountInfo`](../accountinfo) in. |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | Haalt de datum en tijd van de laatste update van de rekeninginformatie op de server op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

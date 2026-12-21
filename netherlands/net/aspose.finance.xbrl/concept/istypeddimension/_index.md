@@ -1,14 +1,14 @@
 ---
-title: Concept.IsTypedDimension
-second_title: Aspose.Finance voor .NET API-referentie
-description: Concept eigendom. Krijgt of het een getypt dimensieconcept is.
+title: "IsTypedDimension"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of het een getypeerd dimensieconcept is."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl/concept/istypeddimension/
 ---
 ## Concept.IsTypedDimension property
 
-Krijgt of het een getypt dimensieconcept is.
+Haalt op of het een getypeerd dimensieconcept is.
 
 ```csharp
 public bool IsTypedDimension { get; }
@@ -16,8 +16,8 @@ public bool IsTypedDimension { get; }
 
 ### Zie ook
 
-* class [Concept](../)
-* naamruimte [Aspose.Finance.Xbrl](../../concept/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

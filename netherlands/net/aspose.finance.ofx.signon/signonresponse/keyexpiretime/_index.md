@@ -1,14 +1,14 @@
 ---
-title: SignonResponse.KeyExpireTime
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonResponse eigendom. Haalt of stelt de datum en tijd in waarop USERKEY verloopt.
+title: "KeyExpireTime"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd waarop USERKEY verloopt op of stelt deze in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.signon/signonresponse/keyexpiretime/
 ---
 ## SignonResponse.KeyExpireTime property
 
-Haalt of stelt de datum en tijd in waarop USERKEY verloopt.
+Haalt de datum en tijd waarop USERKEY verloopt op of stelt deze in.
 
 ```csharp
 public string KeyExpireTime { get; set; }
@@ -16,8 +16,8 @@ public string KeyExpireTime { get; set; }
 
 ### Zie ook
 
-* class [SignonResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* montage [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

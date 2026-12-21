@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.UpdateDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerRequest eigendom. Haalt of stelt de datum en tijd in van de laatste wijziging van een factuurvermelding zoals gerapporteerd door de server bij vorige query.
+title: "UpdateDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd van de laatste wijziging van een facturist‑item op of stelt deze in, zoals gerapporteerd door de server bij de vorige query."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate/
 ---
 ## FindBillerRequest.UpdateDate property
 
-Haalt of stelt de datum en tijd in van de laatste wijziging van een factuurvermelding zoals gerapporteerd door de server bij vorige query.
+Haalt de datum en tijd van de laatste wijziging van een facturist‑item op of stelt deze in, zoals gerapporteerd door de server bij de vorige query.
 
 ```csharp
 public string UpdateDate { get; set; }
@@ -16,8 +16,8 @@ public string UpdateDate { get; set; }
 
 ### Zie ook
 
-* class [FindBillerRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* montage [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

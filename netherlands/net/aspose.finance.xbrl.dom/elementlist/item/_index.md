@@ -1,14 +1,14 @@
 ---
-title: ElementList.Item
-second_title: Aspose.Finance voor .NET API-referentie
-description: ElementList eigendom. Haalt het element op bij de gespecificeerde index in de lijst.
+title: "Item"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het element op op de opgegeven index in de lijst."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.dom/elementlist/item/
 ---
 ## ElementList indexer
 
-Haalt het element op bij de gespecificeerde index in de lijst.
+Haalt het element op op de opgegeven index in de lijst.
 
 ```csharp
 public Element this[int index] { get; }
@@ -16,17 +16,17 @@ public Element this[int index] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| index | De op nul gebaseerde index van het element. |
+| index | De nulgebaseerde index van het element. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het element op de opgegeven index.
 
 ### Zie ook
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

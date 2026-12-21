@@ -1,7 +1,7 @@
 ---
-title: Enum ServiceStatusEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.ServiceStatusEnum opsomming. Servicestatus enum
+title: "ServiceStatusEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Servicestatus enum"
 type: docs
 weight: 5270
 url: /nl/net/aspose.finance.ofx/servicestatusenum/
@@ -14,17 +14,17 @@ Servicestatus enum
 public enum ServiceStatusEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | AVAIL | `0` | Beschikbaar, maar nog niet aangevraagd |
-| PEND | `1` | Gevraagd, maar nog niet beschikbaar |
+| PEND | `1` | Aangevraagd, maar nog niet beschikbaar |
 | ACTIVE | `2` | In gebruik |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

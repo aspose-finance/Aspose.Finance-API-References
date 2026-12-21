@@ -1,14 +1,14 @@
 ---
-title: BankResponseMessageSetV1.StopCheckTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanStopCheckTransactionResponse .
+title: "StopCheckTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses/
 ---
 ## BankResponseMessageSetV1.StopCheckTransactionResponses property
 
-Haalt of stelt de collectie van[`StopCheckTransactionResponse`](../../../aspose.finance.ofx.bank/stopchecktransactionresponse/) .
+Haalt op of stelt de collectie van [`StopCheckTransactionResponse`](../../../aspose.finance.ofx.bank/stopchecktransactionresponse) in.
 
 ```csharp
 public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; s
 
 ### Zie ook
 
-* class [StopCheckTransactionResponse](../../../aspose.finance.ofx.bank/stopchecktransactionresponse/)
-* class [BankResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../../aspose.finance.ofx.bank/stopchecktransactionresponse)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

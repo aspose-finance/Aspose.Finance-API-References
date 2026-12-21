@@ -1,7 +1,7 @@
 ---
-title: SecurityRequest.Ticker
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityRequest eigendom. Haalt of stelt het tickersymbool in.
+title: "Ticker"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het tickersymbool in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.securitieslist/securityrequest/ticker/
@@ -16,8 +16,8 @@ public string Ticker { get; set; }
 
 ### Zie ook
 
-* class [SecurityRequest](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityRequest](../../securityrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securityrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

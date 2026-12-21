@@ -1,14 +1,14 @@
 ---
-title: OfxResponseDocument.PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: OfxResponseDocument eigendom. Haalt of stelt dePresentmentDeliveryResponseMessageSetV1 .
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt in de PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1/
 ---
 ## OfxResponseDocument.PresentmentDeliveryResponseMessageSetV1 property
 
-Haalt of stelt de`PresentmentDeliveryResponseMessageSetV1` .
+Krijgt of stelt in de `PresentmentDeliveryResponseMessageSetV1`.
 
 ```csharp
 public PresentmentDeliveryResponseMessageSetV1 PresentmentDeliveryResponseMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public PresentmentDeliveryResponseMessageSetV1 PresentmentDeliveryResponseMessag
 
 ### Zie ook
 
-* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

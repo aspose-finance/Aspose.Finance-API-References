@@ -1,43 +1,43 @@
 ---
-title: Class StatementResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.StatementResponse klas. Verklaring antwoordklasse.
+title: "StatementResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afschrifresponsklasse."
 type: docs
 weight: 680
 url: /nl/net/aspose.finance.ofx.bank/statementresponse/
 ---
 ## StatementResponse class
 
-Verklaring antwoordklasse.
+Afschrifresponsklasse.
 
 ```csharp
 public class StatementResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StatementResponse](statementresponse/)() | Initialiseert een nieuw exemplaar van`StatementResponse` klasse. |
+| [StatementResponse](statementresponse)() | Initialiseert een nieuw exemplaar van [`StatementResponse`](../statementresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.bank/statementresponse/availablebalance/) { get; set; } | Haalt of stelt de from van in[`AvailableBalance`](./availablebalance/) . |
-| [BalanceList](../../aspose.finance.ofx.bank/statementresponse/balancelist/) { get; set; } | Haalt of stelt de collectie van[`Balance`](../../aspose.finance.ofx/balance/) . |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementresponse/bankaccountfrom/) { get; set; } | Haalt of stelt de from van in[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [BankTransactionList](../../aspose.finance.ofx.bank/statementresponse/banktransactionlist/) { get; set; } | Haalt of stelt de from van in[`BankTransactionList`](./banktransactionlist/) . |
-| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount/) { get; set; } | Haalt of stelt het huidige saldo voor contante voorschotten op het moment van downloaden in. Alleen van toepassing op CREDITLINE-accounts. |
-| [Currency](../../aspose.finance.ofx.bank/statementresponse/currency/) { get; set; } | Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld. |
-| [InterestRate](../../aspose.finance.ofx.bank/statementresponse/interestrate/) { get; set; } | Haalt of stelt de huidige rentevoet in die van kracht is op het moment van downloaden. |
-| [LedgerBalance](../../aspose.finance.ofx.bank/statementresponse/ledgerbalance/) { get; set; } | Haalt of stelt de from van in[`LedgerBalance`](./ledgerbalance/) . |
-| [MarketingInformation](../../aspose.finance.ofx.bank/statementresponse/marketinginformation/) { get; set; } | Ontvangt of stelt de marketinginformatie in. |
-| [PendingTransactionList](../../aspose.finance.ofx.bank/statementresponse/pendingtransactionlist/) { get; set; } | Haalt of stelt de from van in[`PendingTransactionList`](./pendingtransactionlist/) . |
+| [AvailableBalance](../../aspose.finance.ofx.bank/statementresponse/availablebalance) { get; set; } | Haalt op of stelt de from van [`AvailableBalance`](./availablebalance) in. |
+| [BalanceList](../../aspose.finance.ofx.bank/statementresponse/balancelist) { get; set; } | Haalt op of stelt de collectie van [`Balance`](../../aspose.finance.ofx/balance) in. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementresponse/bankaccountfrom) { get; set; } | Haalt op of stelt de afzender van [`BankAccount`](../../aspose.finance.ofx/bankaccount) in. |
+| [BankTransactionList](../../aspose.finance.ofx.bank/statementresponse/banktransactionlist) { get; set; } | Haalt op of stelt de from van [`BankTransactionList`](./banktransactionlist) in. |
+| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount) { get; set; } | Haalt op of stelt het huidige saldo bedrag voor contante voorschotten op het moment van de download in. Geldt alleen voor CREDITLINE-rekeningen. |
+| [Currency](../../aspose.finance.ofx.bank/statementresponse/currency) { get; set; } | Haalt op of stelt de standaardvaluta voor het overzicht in. |
+| [InterestRate](../../aspose.finance.ofx.bank/statementresponse/interestrate) { get; set; } | Haalt op of stelt het huidige rentetarief in dat van kracht is op het moment van de download. |
+| [LedgerBalance](../../aspose.finance.ofx.bank/statementresponse/ledgerbalance) { get; set; } | Haalt op of stelt de from van [`LedgerBalance`](./ledgerbalance) in. |
+| [MarketingInformation](../../aspose.finance.ofx.bank/statementresponse/marketinginformation) { get; set; } | Haalt op of stelt de marketinginformatie in. |
+| [PendingTransactionList](../../aspose.finance.ofx.bank/statementresponse/pendingtransactionlist) { get; set; } | Haalt op of stelt de from van [`PendingTransactionList`](./pendingtransactionlist) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

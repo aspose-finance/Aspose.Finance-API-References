@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransaction.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementTransaction eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de Origin Currencyaspose.finance.ofx.loan/loanstatementtransaction/currency in."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.loan/loanstatementtransaction/origincurrency/
 ---
 ## LoanStatementTransaction.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt op of stelt de Origin [`Currency`](../currency) in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [LoanStatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

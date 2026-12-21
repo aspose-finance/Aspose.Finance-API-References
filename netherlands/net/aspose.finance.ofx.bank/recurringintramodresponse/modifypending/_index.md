@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraModResponse.ModifyPending
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraModResponse eigendom. Haalt of stelt de wijzigingswachtvlag in.
+title: "ModifyPending"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de vlag voor wachtende wijziging in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/recurringintramodresponse/modifypending/
 ---
 ## RecurringIntraModResponse.ModifyPending property
 
-Haalt of stelt de wijzigingswachtvlag in.
+Haalt op of stelt de vlag voor wachtende wijziging in.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Zie ook
 
-* class [RecurringIntraModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraModResponse](../../recurringintramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

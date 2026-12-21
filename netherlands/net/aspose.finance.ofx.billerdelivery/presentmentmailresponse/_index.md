@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentMailResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentMailResponse klas. Bill presentatie mail antwoordklasse.
+title: "PresentmentMailResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurpresentatie e-mail responsklasse."
 type: docs
 weight: 1740
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentmailresponse/
 ---
 ## PresentmentMailResponse class
 
-Bill presentatie mail antwoordklasse.
+Factuurpresentatie e-mail responsklasse.
 
 ```csharp
 public class PresentmentMailResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentMailResponse](presentmentmailresponse/)() | Initialiseert een nieuw exemplaar van`PresentmentMailResponse` klasse. |
+| [PresentmentMailResponse](presentmentmailresponse)() | Initialiseert een nieuw exemplaar van de [`PresentmentMailResponse`](../presentmentmailresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/mail/) { get; set; } | Haalt of stelt de[`Mail`](./mail/) . |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom/) { get; set; } | Haalt of stelt de from van in[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/mail) { get; set; } | Haalt of stelt de [`Mail`](./mail) in. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom) { get; set; } | Haalt op of stelt de bron van [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

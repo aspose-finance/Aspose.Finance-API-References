@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPayeeResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.AbstractPayeeResponse klas. Abstracte basisklasse voor alle responsgerelateerde klassen van de begunstigde.
+title: "AbstractPayeeResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle payee‑responsgerelateerde klassen."
 type: docs
 weight: 840
 url: /nl/net/aspose.finance.ofx.billpay/abstractpayeeresponse/
 ---
 ## AbstractPayeeResponse class
 
-Abstracte basisklasse voor alle responsgerelateerde klassen van de begunstigde.
+Abstracte basisklasse voor alle payee‑responsgerelateerde klassen.
 
 ```csharp
 public abstract class AbstractPayeeResponse
@@ -18,11 +18,11 @@ public abstract class AbstractPayeeResponse
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid/) { get; set; } | Haalt de door de server toegewezen record-ID op of stelt deze in voor deze begunstigderecord. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid) { get; set; } | Haalt op of stelt de door de server toegewezen record-ID voor dit begunstigde-record in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

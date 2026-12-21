@@ -1,14 +1,14 @@
 ---
-title: WireDestinationBank.WireDestinationBank
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireDestinationBank constructeur. Initialiseert een nieuw exemplaar vanWireDestinationBank klasse.
+title: "WireDestinationBank"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van WireDestinationBankaspose.finance.ofx.wiretransfer/wiredestinationbank klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.wiretransfer/wiredestinationbank/wiredestinationbank/
 ---
 ## WireDestinationBank constructor
 
-Initialiseert een nieuw exemplaar van[`WireDestinationBank`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`WireDestinationBank`](../../wiredestinationbank).
 
 ```csharp
 public WireDestinationBank()
@@ -16,8 +16,8 @@ public WireDestinationBank()
 
 ### Zie ook
 
-* class [WireDestinationBank](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank/)
-* montage [Aspose.Finance](../../../)
+* class [WireDestinationBank](../../wiredestinationbank)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

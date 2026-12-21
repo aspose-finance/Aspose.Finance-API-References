@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.Name
-second_title: Aspose.Finance voor .NET API-referentie
-description: ExtBankDescription eigendom. Haalt de verkorte naam van de bank op of stelt deze in.
+title: "Naam"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de afgekorte naam van de bank in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.wiretransfer/extbankdescription/name/
 ---
 ## ExtBankDescription.Name property
 
-Haalt de verkorte naam van de bank op of stelt deze in.
+Haalt op of stelt de afgekorte naam van de bank in.
 
 ```csharp
 public string Name { get; set; }
@@ -16,8 +16,8 @@ public string Name { get; set; }
 
 ### Zie ook
 
-* class [ExtBankDescription](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* montage [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

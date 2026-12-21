@@ -1,35 +1,35 @@
 ---
-title: Class CharType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.CharType klas. Type tekenreeks class.
+title: "CharType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Char string type klasse."
 type: docs
 weight: 1920
 url: /nl/net/aspose.finance.ofx/chartype/
 ---
 ## CharType class
 
-Type tekenreeks class.
+Char string type klasse.
 
 ```csharp
 public class CharType : AbstractStringType
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CharType](chartype/)() | Initialiseert een nieuw exemplaar van`CharType` klasse. |
+| [CharType](chartype)() | Initialiseert een nieuw exemplaar van de [`CharType`](../chartype) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Haalt de tekenreekswaarde op of stelt deze in. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Haalt op of stelt de tekenreekswaarde in. |
 
 ### Zie ook
 
-* class [AbstractStringType](../abstractstringtype/)
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

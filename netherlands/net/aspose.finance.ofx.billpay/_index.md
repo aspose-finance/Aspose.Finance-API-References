@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillPay
-second_title: Aspose.Finance voor .NET API-referentie
+title: "Aspose.Finance.Ofx.BillPay"
+second_title: "Aspose.Finance voor .NET API-referentie"
 description: 
 type: docs
 weight: 60
@@ -10,66 +10,66 @@ url: /nl/net/aspose.finance.ofx.billpay/
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [AbstractPayeeRequest](./abstractpayeerequest/) | Abstracte basisklasse voor alle aan verzoeken van debiteur gerelateerde klassen. |
-| [AbstractPayeeResponse](./abstractpayeeresponse/) | Abstracte basisklasse voor alle responsgerelateerde klassen van de begunstigde. |
-| [AbstractPaymentRequest](./abstractpaymentrequest/) | Abstracte basisklasse voor alle betalingsverzoekgerelateerde klassen. |
-| [AbstractPaymentResponse](./abstractpaymentresponse/) | Abstracte basisklasse voor alle responsgerelateerde klassen van de begunstigde. |
-| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest/) | Abstracte basisklasse voor alle aan terugkerende betalingsverzoeken gerelateerde klassen. |
-| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse/) | Abstracte basisklasse voor alle terugkerende betalingsresponsgerelateerde klassen. |
-| [BillPubInfo](./billpubinfo/) | Bill uitgever informatie voor de betaling. |
-| [ExtendedPayee](./extendedpayee/) | De klasse communiceert een begunstigde-ID aan de klant. Het bevat ook de verwerkingsdagparameters voor een begunstigde. Het kan naar de klant worden verzonden voor elke begunstigde wiens verwerkingsdagparameters verschillen van de standaardwaarden van de processor, zelfs voor begunstigden zonder begunstigdeid. |
-| [ExtendedPayment](./extendedpayment/) | De klasse biedt de begunstigde informatie voor het toepassen van een betaling op meerdere facturen. Het is gestructureerd om elektronische verwerking van de factuurgegevens mogelijk te maken, en staat toe dat meerdere facturen, evenals meerdere regelitems per factuur, worden gespecificeerd. |
-| [ExtendedPaymentInvoice](./extendedpaymentinvoice/) | Verlengde betaling factuurklasse. |
-| [PayeeDeleteRequest](./payeedeleterequest/) | Verzoek om verwijdering begunstigde klasse. |
-| [PayeeDeleteResponse](./payeedeleteresponse/) | Reactieklasse verwijdering begunstigde. |
-| [PayeeModRequest](./payeemodrequest/) | Wijzigingsverzoek klasse begunstigde. |
-| [PayeeModResponse](./payeemodresponse/) | Antwoordklasse begunstigde wijziging. |
-| [PayeeRequest](./payeerequest/) | Toevoegingsverzoek klasse begunstigde. |
-| [PayeeResponse](./payeeresponse/) | Responsklasse optellen begunstigde. |
-| [PayeeSyncRequest](./payeesyncrequest/) | Synchronisatieverzoek klasse begunstigdenlijst. |
-| [PayeeSyncResponse](./payeesyncresponse/) | Synchronisatie antwoordklasse begunstigdenlijst. |
-| [PayeeTransactionRequest](./payeetransactionrequest/) | Transactieverzoek klasse begunstigde. |
-| [PayeeTransactionResponse](./payeetransactionresponse/) | Reactieklasse begunstigde transactie. |
-| [PaymentCancelRequest](./paymentcancelrequest/) | Annuleringsverzoek class. |
-| [PaymentCancelResponse](./paymentcancelresponse/) | Antwoordklasse betalingsannulering. |
-| [PaymentInfo](./paymentinfo/) | De klasse Payment Information wordt gebruikt om gedetailleerde betalingsinformatie op te geven. Het wordt gebruikt voor zowel eenmalige betalingen als terugkerende betalingen. |
-| [PaymentInquiryRequest](./paymentinquiryrequest/) | Opvraagverzoek betalingsstatus klasse. |
-| [PaymentInquiryResponse](./paymentinquiryresponse/) | Reactieklasse betalingsstatusverzoek. |
-| [PaymentInquiryTransactionRequest](./paymentinquirytransactionrequest/) | Betalingsstatus aanvraag transactieverzoek class. |
-| [PaymentInquiryTransactionResponse](./paymentinquirytransactionresponse/) | Betalingsstatus aanvraag transactie antwoordklasse. |
-| [PaymentMailRequest](./paymentmailrequest/) | E-mailverzoek voor betaling class. |
-| [PaymentMailResponse](./paymentmailresponse/) | E-mail antwoordklasse betaling. |
-| [PaymentMailSyncRequest](./paymentmailsyncrequest/) | Synchronisatieverzoek betalingsmail klasse. |
-| [PaymentMailSyncResponse](./paymentmailsyncresponse/) | Antwoordklasse betalingsmailsynchronisatie. |
-| [PaymentMailTransactionRequest](./paymentmailtransactionrequest/) | Transactieverzoek per e-mail betaling class. |
-| [PaymentMailTransactionResponse](./paymentmailtransactionresponse/) | Reactieklasse betaling e-mailtransactie. |
-| [PaymentModRequest](./paymentmodrequest/) | Betalingswijzigingsverzoek class. |
-| [PaymentModResponse](./paymentmodresponse/) | Antwoordklasse betalingswijziging. |
-| [PaymentProcessingStatus](./paymentprocessingstatus/) | De klasse bevat de huidige verwerkingsstatus voor een betaling. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende betaling na creatie te beschrijven. |
-| [PaymentRequest](./paymentrequest/) | Betalingsverzoek klasse. |
-| [PaymentResponse](./paymentresponse/) | Betalingsreactieklasse. |
-| [PaymentSyncRequest](./paymentsyncrequest/) | Betalingssynchronisatie verzoek klasse. |
-| [PaymentSyncResponse](./paymentsyncresponse/) | Antwoordklasse betalingssynchronisatie. |
-| [PaymentTransactionRequest](./paymenttransactionrequest/) | Betalingstransactie verzoek klasse. |
-| [PaymentTransactionResponse](./paymenttransactionresponse/) | Reactieklasse betalingstransactie. |
-| [RecurringPaymentCancelRequest](./recurringpaymentcancelrequest/) | Terugkerende annuleringsverzoek class. |
-| [RecurringPaymentCancelResponse](./recurringpaymentcancelresponse/) | Reactieklasse terugkerende annulering van betalingen. |
-| [RecurringPaymentModRequest](./recurringpaymentmodrequest/) | Terugkerende wijzigingsverzoek class. |
-| [RecurringPaymentModResponse](./recurringpaymentmodresponse/) | Reactieklasse terugkerende betalingswijziging. |
-| [RecurringPaymentRequest](./recurringpaymentrequest/) | Terugkerende betalingsverzoekklasse. |
-| [RecurringPaymentResponse](./recurringpaymentresponse/) | Terugkerende betalingsresponsklasse. |
-| [RecurringPaymentSyncRequest](./recurringpaymentsyncrequest/) | Terugkerende synchronisatieverzoek class. |
-| [RecurringPaymentSyncResponse](./recurringpaymentsyncresponse/) | Reactieklasse terugkerende betalingssynchronisatie. |
-| [RecurringPaymentTransactionRequest](./recurringpaymenttransactionrequest/) | Terugkerende betalingstransactie verzoek klasse. |
-| [RecurringPaymentTransactionResponse](./recurringpaymenttransactionresponse/) | Reactieklasse terugkerende betalingstransactie. |
-## Opsomming
+| [AbstractPayeeRequest](./abstractpayeerequest) | Abstracte basisklasse voor alle payee‑aanvraaggerelateerde klassen. |
+| [AbstractPayeeResponse](./abstractpayeeresponse) | Abstracte basisklasse voor alle payee‑responsgerelateerde klassen. |
+| [AbstractPaymentRequest](./abstractpaymentrequest) | Abstracte basisklasse voor alle betalingsaanvraaggerelateerde klassen. |
+| [AbstractPaymentResponse](./abstractpaymentresponse) | Abstracte basisklasse voor alle payee‑responsgerelateerde klassen. |
+| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | Abstracte basisklasse voor alle terugkerende betalingsaanvraaggerelateerde klassen. |
+| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | Abstracte basisklasse voor alle terugkerende betalingsresponsgerelateerde klassen. |
+| [BillPubInfo](./billpubinfo) | Factuuruitgeverinformatie voor de betaling. |
+| [ExtendedPayee](./extendedpayee) | De klasse communiceert een payee‑identificatie naar de client. Het bevat ook de verwerkingsdag‑parameters voor een payee. Het kan naar de client worden gestuurd voor elke payee waarvan de verwerkingsdag‑parameters afwijken van de standaardwaarden van de processor, zelfs voor payees zonder payeeid. |
+| [ExtendedPayment](./extendedpayment) | De klasse biedt de payee informatie voor het toepassen van een betaling over meerdere facturen. Hij is gestructureerd om elektronische verwerking van de factuurgegevens mogelijk te maken, en staat toe dat meerdere facturen, evenals meerdere regelitems per factuur, worden gespecificeerd. |
+| [ExtendedPaymentInvoice](./extendedpaymentinvoice) | Uitgebreide betalingsfactuurklasse. |
+| [PayeeDeleteRequest](./payeedeleterequest) | Payee‑verwijderingsverzoekklasse. |
+| [PayeeDeleteResponse](./payeedeleteresponse) | Payee‑verwijderingsresponsklasse. |
+| [PayeeModRequest](./payeemodrequest) | Payee‑wijzigingsverzoekklasse. |
+| [PayeeModResponse](./payeemodresponse) | Payee‑wijzigingsresponsklasse. |
+| [PayeeRequest](./payeerequest) | Payee‑toevoegingsverzoekklasse. |
+| [PayeeResponse](./payeeresponse) | Payee‑toevoegingsresponsklasse. |
+| [PayeeSyncRequest](./payeesyncrequest) | Payee‑lijst‑synchronisatieverzoekklasse. |
+| [PayeeSyncResponse](./payeesyncresponse) | Payee‑lijst‑synchronisatie‑responsklasse. |
+| [PayeeTransactionRequest](./payeetransactionrequest) | Payee‑transactieverzoekklasse. |
+| [PayeeTransactionResponse](./payeetransactionresponse) | Payee‑transactieresponsklasse. |
+| [PaymentCancelRequest](./paymentcancelrequest) | Betalingsannuleringsverzoekklasse. |
+| [PaymentCancelResponse](./paymentcancelresponse) | Betalingsannuleringsresponsklasse. |
+| [PaymentInfo](./paymentinfo) | De Payment Information-klasse wordt gebruikt om gedetailleerde betalingsinformatie op te geven. Deze wordt gebruikt voor zowel eenmalige betalingen als terugkerende betalingen. |
+| [PaymentInquiryRequest](./paymentinquiryrequest) | Betalingsstatusaanvraagklasse. |
+| [PaymentInquiryResponse](./paymentinquiryresponse) | Betalingsstatusresponsklasse. |
+| [PaymentInquiryTransactionRequest](./paymentinquirytransactionrequest) | Betalingsstatusaanvraagtransactie-verzoekklasse. |
+| [PaymentInquiryTransactionResponse](./paymentinquirytransactionresponse) | Betalingsstatusaanvraagtransactie-responsklasse. |
+| [PaymentMailRequest](./paymentmailrequest) | Betalingsmailverzoekklasse. |
+| [PaymentMailResponse](./paymentmailresponse) | Betalingsmailresponsklasse. |
+| [PaymentMailSyncRequest](./paymentmailsyncrequest) | Betalingsmail-synchronisatie-verzoekklasse. |
+| [PaymentMailSyncResponse](./paymentmailsyncresponse) | Betalingsmail-synchronisatie-responsklasse. |
+| [PaymentMailTransactionRequest](./paymentmailtransactionrequest) | Betalingsmailtransactie-verzoekklasse. |
+| [PaymentMailTransactionResponse](./paymentmailtransactionresponse) | Betalingsmailtransactie-responsklasse. |
+| [PaymentModRequest](./paymentmodrequest) | Betalingswijzigingsverzoekklasse. |
+| [PaymentModResponse](./paymentmodresponse) | Betalingswijzigingsresponsklasse. |
+| [PaymentProcessingStatus](./paymentprocessingstatus) | De klasse bevat de huidige verwerkingsstatus voor een betaling. Deze klasse is bedoeld om statuswijzigingen van de bijbehorende betaling na creatie te beschrijven. |
+| [PaymentRequest](./paymentrequest) | Betalingsverzoekklasse. |
+| [PaymentResponse](./paymentresponse) | Betalingsresponsklasse. |
+| [PaymentSyncRequest](./paymentsyncrequest) | Betalingssynchronisatie-verzoekklasse. |
+| [PaymentSyncResponse](./paymentsyncresponse) | Betalingssynchronisatie-responsklasse. |
+| [PaymentTransactionRequest](./paymenttransactionrequest) | Betalingstransactie-verzoekklasse. |
+| [PaymentTransactionResponse](./paymenttransactionresponse) | Betalingstransactie-responsklasse. |
+| [RecurringPaymentCancelRequest](./recurringpaymentcancelrequest) | Terugkerende-betalingsannuleringsverzoekklasse. |
+| [RecurringPaymentCancelResponse](./recurringpaymentcancelresponse) | Terugkerende-betalingsannuleringsresponsklasse. |
+| [RecurringPaymentModRequest](./recurringpaymentmodrequest) | Terugkerende-betalingswijzigingsverzoekklasse. |
+| [RecurringPaymentModResponse](./recurringpaymentmodresponse) | Terugkerende-betalingswijzigingsresponsklasse. |
+| [RecurringPaymentRequest](./recurringpaymentrequest) | Klasse voor terugkerende betalingsaanvraag. |
+| [RecurringPaymentResponse](./recurringpaymentresponse) | Klasse voor terugkerende betalingsrespons. |
+| [RecurringPaymentSyncRequest](./recurringpaymentsyncrequest) | Klasse voor terugkerende betalingssynchronisatieaanvraag. |
+| [RecurringPaymentSyncResponse](./recurringpaymentsyncresponse) | Klasse voor terugkerende betalingssynchronisatie-respons. |
+| [RecurringPaymentTransactionRequest](./recurringpaymenttransactionrequest) | Klasse voor terugkerende betalingstransactieverzoek. |
+| [RecurringPaymentTransactionResponse](./recurringpaymenttransactionresponse) | Klasse voor terugkerende betalingstransactierespons. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [ExtendedPaymentForEnum](./extendedpaymentforenum/) | Betaling voor type enum. |
-| [IdScopeEnum](./idscopeenum/) | bereik type begunstigde ID enum. |
-| [PaymentProcessStatusEnum](./paymentprocessstatusenum/) | Opsomming betalingsverwerkingsstatus. |
+| [ExtendedPaymentForEnum](./extendedpaymentforenum) | Betaaltype enum. |
+| [IdScopeEnum](./idscopeenum) | Begunstigde-ID-scope type enum. |
+| [PaymentProcessStatusEnum](./paymentprocessstatusenum) | Betaalverwerkingsstatus enum. |
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

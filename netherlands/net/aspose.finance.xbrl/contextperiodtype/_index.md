@@ -1,30 +1,30 @@
 ---
-title: Enum ContextPeriodType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ContextPeriodType opsomming. ContextPeriod typ enum.
+title: "ContextPeriodType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "ContextPeriod./contextperiod type-enumeratie."
 type: docs
 weight: 6600
 url: /nl/net/aspose.finance.xbrl/contextperiodtype/
 ---
 ## ContextPeriodType enumeration
 
-[`ContextPeriod`](../contextperiod/) typ enum.
+[`ContextPeriod`](../contextperiod) type enum.
 
 ```csharp
 public enum ContextPeriodType
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| Duration | `0` | Een type duurperiode. |
-| Instant | `1` | Een instant-periodetype. |
-| Forever | `2` | Een eeuwigdurend periodetype. |
+| Duration | `0` | Een duurperiode-type. |
+| Instant | `1` | Een momentperiode-type. |
+| Forever | `2` | Een eeuwigdurende periode-type. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

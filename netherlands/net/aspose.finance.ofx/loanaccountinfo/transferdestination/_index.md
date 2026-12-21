@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.TransferDestination
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccountInfo eigendom. als account is ingeschakeld als bestemming voor een intra of interbancaire overschrijving ja anders nee.
+title: "TransferDestination"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "indien de rekening is ingeschakeld als bestemming voor een intra-bank- of interbank-overdracht ja, anders nee."
 type: docs
 weight: 180
 url: /nl/net/aspose.finance.ofx/loanaccountinfo/transferdestination/
 ---
 ## LoanAccountInfo.TransferDestination property
 
-als account is ingeschakeld als bestemming voor een intra- of interbancaire overschrijving, ja, anders nee.
+Als de rekening is ingeschakeld als bestemming voor een intrabank‑ of interbank‑overdracht, ja, anders, nee.
 
 ```csharp
 public bool TransferDestination { get; set; }
@@ -16,8 +16,8 @@ public bool TransferDestination { get; set; }
 
 ### Zie ook
 
-* class [LoanAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

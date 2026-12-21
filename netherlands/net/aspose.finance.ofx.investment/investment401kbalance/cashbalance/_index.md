@@ -1,14 +1,14 @@
 ---
-title: Investment401kBalance.CashBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: Investment401kBalance eigendom. Haalt of stelt het kassaldo in dat beschikbaar is voor de 401krekening.
+title: "CashBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het beschikbare cash‑saldo voor de 401k‑rekening op of stelt dit in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/investment401kbalance/cashbalance/
 ---
 ## Investment401kBalance.CashBalance property
 
-Haalt of stelt het kassaldo in dat beschikbaar is voor de 401(k)-rekening.
+Haalt op of stelt het beschikbare contante saldo in voor de 401(k)-rekening.
 
 ```csharp
 public string CashBalance { get; set; }
@@ -16,8 +16,8 @@ public string CashBalance { get; set; }
 
 ### Zie ook
 
-* class [Investment401kBalance](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investment401kbalance/)
-* montage [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

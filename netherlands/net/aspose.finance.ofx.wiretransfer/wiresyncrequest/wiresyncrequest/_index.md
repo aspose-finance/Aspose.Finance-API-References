@@ -1,14 +1,14 @@
 ---
-title: WireSyncRequest.WireSyncRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireSyncRequest constructeur. Initialiseert een nieuw exemplaar vanWireSyncRequest klasse.
+title: "WireSyncRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de WireSyncRequestaspose.finance.ofx.wiretransfer/wiresyncrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/wiresyncrequest/
 ---
 ## WireSyncRequest constructor
 
-Initialiseert een nieuw exemplaar van[`WireSyncRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`WireSyncRequest`](../../wiresyncrequest) klasse.
 
 ```csharp
 public WireSyncRequest()
@@ -16,8 +16,8 @@ public WireSyncRequest()
 
 ### Zie ook
 
-* class [WireSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [WireSyncRequest](../../wiresyncrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

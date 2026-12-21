@@ -1,35 +1,35 @@
 ---
-title: Enum LoanTransactionEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanTransactionEnum opsomming. Transactietype lening enum.
+title: "LoanTransactionEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leentransactietype enum."
 type: docs
 weight: 4010
 url: /nl/net/aspose.finance.ofx.loan/loantransactionenum/
 ---
 ## LoanTransactionEnum enumeration
 
-Transactietype lening enum.
+Leentransactietype enum.
 
 ```csharp
 public enum LoanTransactionEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| PAYMENT | `0` | Leningbetaling - totaal van hoofdsom, rente, escrow |
-| FEE | `1` | Leningvergoeding |
-| LATE | `2` | Late vergoeding |
-| INT | `3` | In rekening gebrachte rente, wordt toegevoegd aan het saldo van de lening |
-| ADVANCE | `4` | Voorschot in contanten dat wordt toegevoegd aan hoofdsaldo |
-| XFER | `5` | Kapitaaloverdracht naar/van een andere rekening, lening of DDA |
+| PAYMENT | `0` | Leningsbetaling - totaal van hoofdsom, rente, escrow |
+| FEE | `1` | Leningskosten |
+| LATE | `2` | Boete voor te late betaling |
+| INT | `3` | Rente in rekening gebracht, wordt toegevoegd aan de leningbalans |
+| ADVANCE | `4` | Contante voorschot die wordt toegevoegd aan de hoofdsombalans |
+| XFER | `5` | Hoofdsomoverdracht naar/van een andere rekening, lening of DDA |
 | BALLOON | `6` | Betaling van ballonbedrag |
-| OTHER | `7` | Andere |
+| OTHER | `7` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

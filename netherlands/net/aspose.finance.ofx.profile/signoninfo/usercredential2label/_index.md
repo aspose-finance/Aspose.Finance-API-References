@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.UserCredential2Label
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo eigendom. Haalt de tekstprompt voor gebruikersreferenties op of stelt deze in. Indien aanwezig is naast USERID USERPASS en USERCRED1 een vierde credential USERCRED2 vereist. Indien aanwezig moet UserCredential1Label ook aanwezig zijn.
+title: "UserCredential2Label"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de tekstprompt voor gebruikersreferentie in. Als deze aanwezig is, is een vierde referentie USERCRED2 vereist, naast USERID, USERPASS en USERCRED1. Indien aanwezig moet UserCredential1Label ook aanwezig zijn."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/usercredential2label/
 ---
 ## SignonInfo.UserCredential2Label property
 
-Haalt de tekstprompt voor gebruikersreferenties op of stelt deze in. Indien aanwezig, is naast USERID, USERPASS en USERCRED1 een vierde credential (USERCRED2) vereist. Indien aanwezig, moet UserCredential1Label ook aanwezig zijn.
+Geeft of stelt de tekstprompt voor gebruikersreferentie in. Indien aanwezig, is een vierde referentie (USERCRED2) vereist naast USERID, USERPASS en USERCRED1. Indien aanwezig, moet UserCredential1Label ook aanwezig zijn.
 
 ```csharp
 public string UserCredential2Label { get; set; }
@@ -16,8 +16,8 @@ public string UserCredential2Label { get; set; }
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

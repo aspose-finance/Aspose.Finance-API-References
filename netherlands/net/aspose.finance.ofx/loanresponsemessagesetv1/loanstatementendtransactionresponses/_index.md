@@ -1,14 +1,14 @@
 ---
-title: LoanResponseMessageSetV1.LoanStatementEndTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanLoanStatementEndTransactionResponse .
+title: "LoanStatementEndTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses/
 ---
 ## LoanResponseMessageSetV1.LoanStatementEndTransactionResponses property
 
-Haalt of stelt de collectie van[`LoanStatementEndTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/) .
+Haalt op of stelt de collectie van [`LoanStatementEndTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse) in.
 
 ```csharp
 public List<LoanStatementEndTransactionResponse> LoanStatementEndTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<LoanStatementEndTransactionResponse> LoanStatementEndTransactionResp
 
 ### Zie ook
 
-* class [LoanStatementEndTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/)
-* class [LoanResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementEndTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse)
+* class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

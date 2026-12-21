@@ -1,14 +1,14 @@
 ---
-title: Class OfxException
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.OfxException klas. Ofxuitzonderingsklasse.
+title: "OfxException"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Ofx uitzondering klasse."
 type: docs
 weight: 4200
 url: /nl/net/aspose.finance.ofx/ofxexception/
 ---
 ## OfxException class
 
-Ofx-uitzonderingsklasse.
+Ofx uitzondering klasse.
 
 ```csharp
 public class OfxException : ApplicationException
@@ -18,11 +18,11 @@ public class OfxException : ApplicationException
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/ofxexception/code/) { get; } | Vertegenwoordigt aangepaste uitzonderingscode. |
+| [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | Vertegenwoordigt aangepaste exceptiecode. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

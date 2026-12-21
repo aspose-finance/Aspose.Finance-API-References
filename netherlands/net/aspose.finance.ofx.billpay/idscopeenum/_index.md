@@ -1,29 +1,29 @@
 ---
-title: Enum IdScopeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.IdScopeEnum opsomming. bereik type begunstigde ID enum.
+title: "IdScopeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Begunstigde-ID-scope type enum."
 type: docs
 weight: 940
 url: /nl/net/aspose.finance.ofx.billpay/idscopeenum/
 ---
 ## IdScopeEnum enumeration
 
-bereik type begunstigde ID enum.
+Begunstigde-ID-scope type enum.
 
 ```csharp
 public enum IdScopeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| GLOBAL | `0` | ID van de begunstigde geldig in het hele betalingssysteem. |
-| USER | `1` | ID van de begunstigde geldig voor alle FI-accounts die zijn ingesteld voor de betalingsaccount van de gebruiker. |
+| GLOBAL | `0` | Begunstigde-ID geldig in het gehele betalingssysteem. |
+| USER | `1` | Begunstigde-ID geldig voor alle FI-rekeningen die zijn ingesteld voor het betalingsaccount van de gebruiker. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

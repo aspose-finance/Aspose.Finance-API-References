@@ -1,14 +1,14 @@
 ---
-title: AbstractTaxForm1099.Void
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractTaxForm1099 eigendom. Krijgt of stelt in of het formulier ongeldig is.
+title: "Void"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt of het formulier ongeldig is in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.tax1099/abstracttaxform1099/void/
 ---
 ## AbstractTaxForm1099.Void property
 
-Krijgt of stelt in of het formulier ongeldig is.
+Haalt of stelt of het formulier ongeldig is in.
 
 ```csharp
 public bool Void { get; set; }
@@ -16,8 +16,8 @@ public bool Void { get; set; }
 
 ### Zie ook
 
-* class [AbstractTaxForm1099](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractTaxForm1099](../../abstracttaxform1099)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

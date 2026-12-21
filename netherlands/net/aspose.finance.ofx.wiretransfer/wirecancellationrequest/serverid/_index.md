@@ -1,14 +1,14 @@
 ---
-title: WireCancellationRequest.ServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireCancellationRequest eigendom. Haalt de ID van de te annuleren overdracht op of stelt deze in.
+title: "ServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ID van de te annuleren overboeking in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid/
 ---
 ## WireCancellationRequest.ServerId property
 
-Haalt de ID van de te annuleren overdracht op of stelt deze in.
+Haalt op of stelt de ID van de te annuleren overboeking in.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Zie ook
 
-* class [WireCancellationRequest](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest/)
-* montage [Aspose.Finance](../../../)
+* class [WireCancellationRequest](../../wirecancellationrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

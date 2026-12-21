@@ -1,37 +1,37 @@
 ---
-title: Class ImageMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ImageMessageSetV1 klas. Versie 1 van beeldberichtenset.
+title: "ImageMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Versie 1 van afbeeldingsberichtenset."
 type: docs
 weight: 4530
 url: /nl/net/aspose.finance.ofx.profile/imagemessagesetv1/
 ---
 ## ImageMessageSetV1 class
 
-Versie 1 van beeldberichtenset.
+Versie 1 van afbeeldingsberichtenset.
 
 ```csharp
 public class ImageMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageMessageSetV1](imagemessagesetv1/)() | Initialiseert een nieuw exemplaar van`ImageMessageSetV1` klasse. |
+| [ImageMessageSetV1](imagemessagesetv1)() | Initialiseert een nieuw exemplaar van de klasse [`ImageMessageSetV1`](../imagemessagesetv1). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/) { get; set; } | Haalt of stelt het standaard aantal kalenderdagen in vanaf ServerDate (voor overzichtsafbeeldingen) of PostedDate (voor transactieafbeeldingen) wanneer afbeelding beschikbaar komt. |
-| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl/) { get; set; } | Haalt of stelt het standaard aantal kalenderdagen in dat de afbeelding beschikbaar blijft op de host zodra de afbeelding beschikbaar komt. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Haalt of stelt de[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay) { get; set; } | Haalt op of stelt het standaard aantal kalenderdagen vanaf ServerDate (voor afschriftafbeeldingen) of PostedDate (voor transactie‑afbeeldingen) in wanneer de afbeelding beschikbaar wordt. |
+| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl) { get; set; } | Haalt op of stelt het standaard aantal kalenderdagen in dat de afbeelding beschikbaar blijft op de host zodra de afbeelding beschikbaar is. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Geeft of stelt de [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->
