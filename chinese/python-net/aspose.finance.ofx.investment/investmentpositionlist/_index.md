@@ -25,8 +25,7 @@ The InvestmentPositionList type exposes the following members:
 ### Properties
 | Property | Description |
 | :- | :- |
-| [investment_positions](/finance/python-net/aspose.finance.ofx.investment/investmentpositionlist/investment_positions) | Gets or sets the collection of [PositionMutualFund](/finance/python-net/aspose.finance.ofx.investment/positionmutualfund) or [PositionStock](/finance/python-net/aspose.finance.ofx.investment/positionstock)
-<br/>or [PositionDebt](/finance/python-net/aspose.finance.ofx.investment/positiondebt) or [PositionOption](/finance/python-net/aspose.finance.ofx.investment/positionoption) or [PositionOther](/finance/python-net/aspose.finance.ofx.investment/positionother). |
+| [investment_positions](/finance/python-net/aspose.finance.ofx.investment/investmentpositionlist/investment_positions) | Gets or sets the collection of [PositionMutualFund](/finance/python-net/aspose.finance.ofx.investment/positionmutualfund) or [PositionStock](/finance/python-net/aspose.finance.ofx.investment/positionstock)<br/>or [PositionDebt](/finance/python-net/aspose.finance.ofx.investment/positiondebt) or [PositionOption](/finance/python-net/aspose.finance.ofx.investment/positionoption) or [PositionOther](/finance/python-net/aspose.finance.ofx.investment/positionother). |
 
 
 ### See Also
