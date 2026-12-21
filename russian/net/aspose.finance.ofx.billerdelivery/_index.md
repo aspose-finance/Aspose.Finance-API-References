@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDelivery
-second_title: Справочник по API Aspose.Finance для .NET
+title: "Aspose.Finance.Ofx.BillerDelivery"
+second_title: "Aspose.Finance для .NET справочник API"
 description: 
 type: docs
 weight: 40
@@ -10,55 +10,55 @@ url: /ru/net/aspose.finance.ofx.billerdelivery/
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [BillDetailRow](./billdetailrow) | Класс строки сведений о счете. |
-| [BillDetailTable](./billdetailtable) | Таблица сведений о счете позволяет биллерам гибко отправлять табличные данные клиенту. Таблица может содержать телефонные звонки из телефонного счета или показания электросчетчика для счета за коммунальные услуги. |
+| [BillDetailRow](./billdetailrow) | Класс строки детализации счета. |
+| [BillDetailTable](./billdetailtable) | Таблица детализации счета позволяет выставляющим счета отправлять табличные данные клиенту гибким способом. Таблица может содержать телефонные звонки из телефонного счета или показания электросчетчика для коммунального счета. |
 | [BillPaymentStatus](./billpaymentstatus) | Класс статуса оплаты счета. |
-| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Класс счетчиков статуса платежа по счету. |
+| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Класс подсчётов статусов оплаты счета. |
 | [BillStatus](./billstatus) | Класс статуса счета. |
-| [BillStatusCounts](./billstatuscounts) | Класс подсчета статуса счета. |
-| [BillStatusModRequest](./billstatusmodrequest) | Класс запроса на изменение статуса счета. |
+| [BillStatusCounts](./billstatuscounts) | Класс подсчётов статусов счета. |
+| [BillStatusModRequest](./billstatusmodrequest) | Класс запроса изменения статуса счета. |
 | [BillStatusModResponse](./billstatusmodresponse) | Класс ответа на изменение статуса счета. |
-| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Класс запроса транзакции модификации статуса счета. |
-| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Класс ответа транзакции модификации статуса счета. |
+| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Класс запроса транзакции изменения статуса счета. |
+| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Класс ответа транзакции изменения статуса счета. |
 | [BillTableStructureRequest](./billtablestructurerequest) | Класс запроса структуры таблицы. |
 | [BillTableStructureResponse](./billtablestructureresponse) | Класс ответа структуры таблицы. |
-| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Класс запроса транзакции структуры таблицы счетов. |
-| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Класс ответа транзакции структуры таблицы счетов. |
+| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Класс запроса транзакции структуры таблицы счета. |
+| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Класс ответа транзакции структуры таблицы счета. |
 | [ColumnDefinition](./columndefinition) | Класс определения столбца. |
 | [PresentmentBillInfo](./presentmentbillinfo) | Класс информации о счете. |
-| [PresentmentCounts](./presentmentcounts) | Класс счета счетов. |
-| [PresentmentDeliveryId](./presentmentdeliveryid) | Этот класс идентифицирует экземпляр доставки счета и предлагает, когда счет был просмотрен. |
-| [PresentmentDetail](./presentmentdetail) | Класс сведений о презентации. |
-| [PresentmentDetailRequest](./presentmentdetailrequest) | Класс запроса сведений о счете. |
-| [PresentmentDetailResponse](./presentmentdetailresponse) | Класс ответа на детали счета. |
-| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Класс запроса транзакции детали счета. |
-| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Класс ответа на детализированную транзакцию счета. |
-| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Класс запроса транзакции информации об учетной записи группы. Этот класс указывает, запрашивает ли клиент информацию об учетной записи для одного пользователя или группы пользователей. |
-| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Класс ответа на транзакцию с информацией об учетной записи группы. |
-| [PresentmentListRequest](./presentmentlistrequest) | Класс запроса списка счетов. Клиент запрашивает счета у издателя счетов по диапазону дат. |
-| [PresentmentListResponse](./presentmentlistresponse) | Класс ответа на список счетов. |
+| [PresentmentCounts](./presentmentcounts) | Класс подсчётов счета. |
+| [PresentmentDeliveryId](./presentmentdeliveryid) | Этот класс идентифицирует экземпляр доставки счета и указывает, когда счет был просмотрен. |
+| [PresentmentDetail](./presentmentdetail) | Класс детализации представления. |
+| [PresentmentDetailRequest](./presentmentdetailrequest) | Класс запроса детализации счета. |
+| [PresentmentDetailResponse](./presentmentdetailresponse) | Класс ответа детализации счета. |
+| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Класс запроса транзакции детализации счета. |
+| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Класс ответа транзакции детализации счета. |
+| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Класс запроса транзакции информации о групповых аккаунтах. Этот класс указывает, запрашивает ли клиент информацию об аккаунте для одного пользователя или группы пользователей. |
+| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Класс ответа транзакции информации о групповых аккаунтах. |
+| [PresentmentListRequest](./presentmentlistrequest) | Класс запроса списка счетов. Клиент запрашивает счета у издателя счетов за указанный диапазон дат. |
+| [PresentmentListResponse](./presentmentlistresponse) | Класс ответа списка счетов. |
 | [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | Класс запроса транзакции списка счетов. |
 | [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Класс ответа транзакции списка счетов. |
-| [PresentmentMailRequest](./presentmentmailrequest) | Класс почтового запроса на выставление счетов. |
-| [PresentmentMailResponse](./presentmentmailresponse) | Класс ответа по почте для представления счета. |
-| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Класс запроса синхронизации почты для представления счетов. |
-| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Класс ответа синхронизации почты для представления счетов. |
-| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Класс запроса почтовой транзакции для представления счетов. |
-| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Класс ответа на почтовую транзакцию для представления счета. |
+| [PresentmentMailRequest](./presentmentmailrequest) | Класс запроса почтового представления счета. |
+| [PresentmentMailResponse](./presentmentmailresponse) | Класс ответа почтового представления счета. |
+| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Класс запроса синхронизации почтового представления счета. |
+| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Класс ответа синхронизации почтового представления счета. |
+| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Класс запроса транзакции почтового представления счета. |
+| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Класс ответа транзакции почтового представления счета. |
 | [PresentmentNotifyRequest](./presentmentnotifyrequest) | Класс запроса уведомления о доставке. |
-| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Класс ответа на уведомление о доставке. |
+| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Класс ответа уведомления о доставке. |
 | [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Класс запроса транзакции уведомления о доставке. |
 | [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Класс ответа транзакции уведомления о доставке. |
-| [StatementImage](./statementimage) | Класс предоставляет один или несколько URL-адресов, указывающих на полностью визуализированное изображение счета в формате HTML. |
-## перечисление
+| [StatementImage](./statementimage) | Класс предоставляет один или несколько URL, указывающих на полностью отрисованное изображение счета в формате HTML. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Код статуса оплаты счета enum. |
-| [BillStatusCodeEnum](./billstatuscodeenum) | Код статуса счета enum. |
-| [BillTypeEnum](./billtypeenum) | Тип счета enum. |
-| [StatusModByEnum](./statusmodbyenum) | Статус изменен enum. |
+| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Перечисление кода статуса оплаты счета. |
+| [BillStatusCodeEnum](./billstatuscodeenum) | Перечисление кода статуса счета. |
+| [BillTypeEnum](./billtypeenum) | Перечисление типа счета. |
+| [StatusModByEnum](./statusmodbyenum) | Перечисление статуса, изменённого кем. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

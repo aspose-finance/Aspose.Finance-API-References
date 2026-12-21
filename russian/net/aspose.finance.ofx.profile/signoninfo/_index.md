@@ -1,14 +1,14 @@
 ---
-title: SignonInfo
-second_title: Справочник по API Aspose.Finance для .NET
-description: Класс информации о входе в систему.
+title: "SignonInfo"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Класс информации о входе."
 type: docs
-weight: 4770
+weight: 4790
 url: /ru/net/aspose.finance.ofx.profile/signoninfo/
 ---
 ## SignonInfo class
 
-Класс информации о входе в систему.
+Класс информации о входе.
 
 ```csharp
 public class SignonInfo
@@ -18,34 +18,34 @@ public class SignonInfo
 
 | Имя | Описание |
 | --- | --- |
-| [SignonInfo](signoninfo)() | Инициализирует новый экземпляр[`SignonInfo`](../signoninfo) класс. |
+| [SignonInfo](signoninfo)() | Инициализирует новый экземпляр класса [`SignonInfo`](../signoninfo). |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire) { get; set; } | Получает или задает, требует ли сервер ACCESSTOKEN для всех запросов, кроме profile. |
-| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst) { get; set; } | Получает или задает, требует ли сервер от клиентов отправки AUTHTOKEN при первом входе в систему. |
-| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl) { get; set; } | Получает или задает URL-адрес, по которому информация AUTHTOKEN предоставляется учреждением, управляющим сервером OFX. |
+| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire) { get; set; } | Получает или задает, требуется ли серверу ACCESSTOKEN для всех запросов, кроме профиля. |
+| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst) { get; set; } | Получает или задает, требуется ли серверу, чтобы клиенты отправляли AUTHTOKEN в рамках первого входа. |
+| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl) { get; set; } | Получает или задает URL, где информация AUTHTOKEN предоставляется учреждением, эксплуатирующим сервер OFX. |
 | [AuthTokenLabel](../../aspose.finance.ofx.profile/signoninfo/authtokenlabel) { get; set; } | Получает или задает текстовую метку для AUTHTOKEN. |
-| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive) { get; set; } | Возвращает или задает регистрозависимость пароля. |
-| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst) { get; set; } | Получает или задает, требует ли сервер от клиентов смены пароля пользователя при первом входе в систему. |
-| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype) { get; set; } | Получает или задает допустимый тип символов в пароле. |
+| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive) { get; set; } | Получает или задает, чувствителен ли пароль к регистру. |
+| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst) { get; set; } | Получает или задает, требуется ли серверу, чтобы клиенты изменили пароль пользователя в рамках первого входа. |
+| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype) { get; set; } | Получает или задает тип символов, разрешённых в пароле. |
 | [ClientuidRequire](../../aspose.finance.ofx.profile/signoninfo/clientuidrequire) { get; set; } | Получает или задает, требуется ли CLIENTUID. |
 | [Max](../../aspose.finance.ofx.profile/signoninfo/max) { get; set; } | Получает или задает максимальное количество символов пароля |
-| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst) { get; set; } | Получает или задает, должен ли клиент отправлять MFACHALLENGERQ как часть первого входа в систему перед отправкой любых других запросов. |
+| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst) { get; set; } | Получает или задает, требуется ли клиенту отправлять MFACHALLENGERQ в рамках первого входа, до отправки любых других запросов. |
 | [MFAChallengeSupport](../../aspose.finance.ofx.profile/signoninfo/mfachallengesupport) { get; set; } | Получает или задает, поддерживает ли сервер функциональность MFACHALLENGE. |
 | [Min](../../aspose.finance.ofx.profile/signoninfo/min) { get; set; } | Получает или задает минимальное количество символов пароля. |
-| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch) { get; set; } | Получает или задает, поддерживает ли сервер запросы на изменение PIN-кода. |
-| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm) { get; set; } | Получает или устанавливает идентификаторы этой области. |
-| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces) { get; set; } | Получает или задает, разрешены ли пробелы сверх этих символов. |
-| [Special](../../aspose.finance.ofx.profile/signoninfo/special) { get; set; } | Получает или задает, разрешены ли специальные символы помимо этих символов. |
-| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label) { get; set; } | Получает или задает текстовое приглашение для учетных данных пользователя. Если он присутствует, требуются третьи учетные данные (USERCRED1) в дополнение к USERID и USERPASS. |
-| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label) { get; set; } | Получает или задает текстовое приглашение для учетных данных пользователя. Если он присутствует, требуются четвертые учетные данные (USERCRED2) в дополнение к USERID, USERPASS и USERCRED1. Если присутствует, UserCredential1Label также должен присутствовать. |
+| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch) { get; set; } | Получает или задает, поддерживает ли сервер запросы на изменение PIN. |
+| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm) { get; set; } | Получает или задает идентификатор этой области. |
+| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces) { get; set; } | Получает или задает, разрешены ли пробелы помимо указанных символов. |
+| [Special](../../aspose.finance.ofx.profile/signoninfo/special) { get; set; } | Получает или задает, разрешены ли специальные символы помимо указанных символов. |
+| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label) { get; set; } | Получает или задает текстовый запрос для учётных данных пользователя. Если он присутствует, требуется третье учётное данные (USERCRED1) в дополнение к USERID и USERPASS. |
+| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label) { get; set; } | Получает или задает текстовый запрос для учётных данных пользователя. Если он присутствует, требуется четвёртое учётное данные (USERCRED2) в дополнение к USERID, USERPASS и USERCRED1. Если присутствует, также должно быть указано UserCredential1Label. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

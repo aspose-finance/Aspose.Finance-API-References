@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Investment
-second_title: Справочник по API Aspose.Finance для .NET
+title: "Aspose.Finance.Ofx.Investment"
+second_title: "Aspose.Finance для .NET справочник API"
 description: 
 type: docs
 weight: 110
@@ -10,112 +10,112 @@ url: /ru/net/aspose.finance.ofx.investment/
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AbstractInvestmentBuyTransaction](./abstractinvestmentbuytransaction) | Абстрактный базовый класс классов, связанных с инвестиционной транзакцией покупки. |
-| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Абстрактный базовый класс классов, связанных с инвестиционной транзакцией продажи. |
-| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Абстрактный базовый класс классов, связанных с инвестиционной транзакцией (не покупка/продажа). |
-| [AbstractInvestmentTransactionBase](./abstractinvestmenttransactionbase) | Абстрактный базовый класс классов, связанных с инвестиционными транзакциями. |
+| [AbstractInvestmentBuyTransaction](./abstractinvestmentbuytransaction) | Абстрактный базовый класс, относящийся к классам транзакций покупки инвестиций. |
+| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Абстрактный базовый класс, относящийся к классам транзакций продажи инвестиций. |
+| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Абстрактный базовый класс, относящийся к классам транзакций инвестиций (не покупка/продажа). |
+| [AbstractInvestmentTransactionBase](./abstractinvestmenttransactionbase) | Абстрактный базовый класс, относящийся к классам транзакций инвестиций. |
 | [AbstractOpenOrder](./abstractopenorder) | Абстрактный базовый класс для всех классов, связанных с открытыми ордерами. |
-| [AbstractPositionBase](./abstractpositionbase) | Абстрактный базовый класс классов, связанных с инвестиционной позицией. |
-| [BuyDebt](./buydebt) | Класс сделки по инвестиционной покупке долга. |
-| [BuyMutualFund](./buymutualfund) | Класс сделки инвестиционного паевого инвестиционного фонда. |
-| [BuyOption](./buyoption) | Класс транзакции инвестиционного опциона на покупку. |
-| [BuyOther](./buyother) | Инвестиционная покупка другого класса транзакции. |
-| [BuyStock](./buystock) | Класс сделки по покупке акций. |
-| [ClosureOption](./closureoption) | Инвестиционное закрытие позиции для опционного класса сделки. |
+| [AbstractPositionBase](./abstractpositionbase) | Абстрактный базовый класс, относящийся к классам позиций инвестиций. |
+| [BuyDebt](./buydebt) | Класс транзакции покупки долговой инвестиции. |
+| [BuyMutualFund](./buymutualfund) | Класс транзакции покупки паевого инвестиционного фонда. |
+| [BuyOption](./buyoption) | Класс транзакции покупки опциона инвестиций. |
+| [BuyOther](./buyother) | Класс транзакции покупки прочих инвестиций. |
+| [BuyStock](./buystock) | Класс транзакции покупки акций инвестиций. |
+| [ClosureOption](./closureoption) | Класс транзакции закрытия позиции по опциону инвестиций. |
 | [ContributionAmt](./contributionamt) | Класс распределения суммы взноса. |
-| [ContributionPct](./contributionpct) | Класс распределения процентов вклада. |
-| [Contributions](./contributions) | 401(k) класс взносов, включая платежи по кредиту. |
-| [ContributionSecurity](./contributionsecurity) | Класс безопасности вклада. |
-| [Earnings](./earnings) | 401(k) класс дохода. Это изменение рыночной стоимости. Сюда входят дивиденды/проценты и прирост капитала - реализованные и нереализованные. |
+| [ContributionPct](./contributionpct) | Класс распределения процента взноса. |
+| [Contributions](./contributions) | Класс взноса 401(k), включает выплаты по кредиту. |
+| [ContributionSecurity](./contributionsecurity) | Класс обеспечения взноса. |
+| [Earnings](./earnings) | Класс доходов 401(k). Это изменение рыночной стоимости. Включает дивиденды/проценты и прирост капитала — реализованный и нереализованный. |
 | [GeneralOpenOrder](./generalopenorder) | Класс содержит поля, общие для всех открытых ордеров. |
-| [InceptToDate](./incepttodate) | Всего взносов на сегодняшний день (с момента создания) |
-| [Income](./income) | Класс инвестиционного дохода. |
-| [IncPosition](./incposition) | Включить инвестиционные позиции в ответ. |
-| [Investment401k](./investment401k) | Инвестиционный класс 401(k) счета информации. |
-| [Investment401kBalance](./investment401kbalance) | Класс содержит необязательный баланс денежных средств. Он также содержит сальдо стандартных субсчетов 401(k). |
-| [Investment401kSummary](./investment401ksummary) | Список взносов на счет 401(k). |
-| [InvestmentBalance](./investmentbalance) | Класс сальдо инвестиций. |
-| [InvestmentBankTransaction](./investmentbanktransaction) | Этот класс используется для загрузки банковских транзакций при загрузке отчета об инвестициях. |
-| [InvestmentBuy](./investmentbuy) | Класс транзакции инвестиционной покупки. |
-| [InvestmentClosing](./investmentclosing) | Этот класс предоставляет информацию об изображениях для извлечения клиентом изображений инвестиционных отчетов. |
-| [InvestmentExpense](./investmentexpense) | Класс инвестиционных расходов. |
-| [InvestmentMailRequest](./investmentmailrequest) | Класс инвестиционных запросов по электронной почте. |
-| [InvestmentMailResponse](./investmentmailresponse) | Класс ответа по электронной почте об инвестициях. |
-| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Инвестиционная электронная почта Класс запроса на синхронизацию. |
-| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Инвестиционная электронная почта Класс ответа на синхронизацию. |
-| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Класс запросов инвестиционных транзакций по электронной почте. |
-| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Класс ответа по инвестиционной электронной почте для транзакций. |
-| [InvestmentOpenOrderList](./investmentopenorderlist) | Класс списка открытых инвестиционных ордеров. |
+| [InceptToDate](./incepttodate) | Общие взносы на текущий момент (с момента создания) |
+| [Income](./income) | Класс доходов от инвестиций. |
+| [IncPosition](./incposition) | Включить позиции инвестиций в ответ. |
+| [Investment401k](./investment401k) | Класс информации о счёте 401(k) инвестиций. |
+| [Investment401kBalance](./investment401kbalance) | Класс содержит необязательный денежный баланс. Он также содержит балансы стандартных субсчетов 401(k). |
+| [Investment401kSummary](./investment401ksummary) | Список взносов в счёт 401(k). |
+| [InvestmentBalance](./investmentbalance) | Класс балансов инвестиций. |
+| [InvestmentBankTransaction](./investmentbanktransaction) | Этот класс используется для загрузки банковских транзакций при загрузке инвестиционной выписки. |
+| [InvestmentBuy](./investmentbuy) | Класс транзакции покупки инвестиций. |
+| [InvestmentClosing](./investmentclosing) | Этот класс предоставляет информацию об изображениях для получения клиентом изображений инвестиционной выписки. |
+| [InvestmentExpense](./investmentexpense) | Класс расходов инвестиций. |
+| [InvestmentMailRequest](./investmentmailrequest) | Класс запроса электронной почты инвестиций. |
+| [InvestmentMailResponse](./investmentmailresponse) | Класс ответа электронной почты инвестиций. |
+| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Класс запроса синхронизации электронной почты инвестиций. |
+| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Класс ответа синхронизации электронной почты инвестиций. |
+| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Класс запроса транзакции электронной почты инвестиций. |
+| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Класс ответа транзакции электронной почты инвестиций. |
+| [InvestmentOpenOrderList](./investmentopenorderlist) | Класс списка открытых ордеров инвестиций. |
 | [InvestmentPosition](./investmentposition) | Класс содержит поля, относящиеся ко всем типам инвестиционных позиций. |
 | [InvestmentPositionList](./investmentpositionlist) | Класс списка инвестиционных позиций. |
 | [InvestmentSell](./investmentsell) | Класс транзакции продажи инвестиций. |
-| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Класс запроса заявления о закрытии. |
-| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Класс ответов на заключительное заявление. |
-| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Класс запроса транзакции отчета о закрытии инвестиций. |
-| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Класс ответа транзакции отчета о закрытии инвестиций. |
-| [InvestmentStatementRequest](./investmentstatementrequest) | Класс запроса отчета об инвестициях. |
-| [InvestmentStatementResponse](./investmentstatementresponse) | Класс ответа на отчет об инвестициях. |
-| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Запрос на транзакцию отчета об инвестициях class |
-| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Класс ответа транзакции отчета об инвестициях. |
+| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Класс запроса закрывающего отчёта. |
+| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Класс ответа закрывающего отчёта. |
+| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Класс запроса транзакции закрывающей выписки инвестиций. |
+| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Класс ответа транзакции закрывающей выписки инвестиций. |
+| [InvestmentStatementRequest](./investmentstatementrequest) | Класс запроса инвестиционной выписки. |
+| [InvestmentStatementResponse](./investmentstatementresponse) | Класс ответа инвестиционной выписки. |
+| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Класс запроса транзакции инвестиционной выписки |
+| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Класс ответа транзакции инвестиционной выписки. |
 | [InvestmentTransaction](./investmenttransaction) | Этот класс содержит поля, общие для многих инвестиционных транзакций. |
 | [InvestmentTransactionList](./investmenttransactionlist) | Класс списка инвестиционных транзакций. |
-| [JournalFund](./journalfund) | Ведение журнала остатков денежных средств между субсчетами в рамках одного инвестиционного счета. |
-| [JournalSecurity](./journalsecurity) | Ведение журнала вложений ценных бумаг между субсчетами в рамках одного инвестиционного счета. |
-| [LoanInfo](./loaninfo) | Непогашенные кредиты по счету |
-| [MarginInterest](./margininterest) | Процентный класс инвестиционной маржи. |
-| [MatchInfo](./matchinfo) | Этот класс содержит информацию о соответствии работодателю. |
-| [OpenOrderBuyDebt](./openorderbuydebt) | Открытый ордер на покупку класса долга. |
-| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Открытый ордер на покупку класса взаимных фондов. |
-| [OpenOrderBuyOption](./openorderbuyoption) | Класс опциона на покупку открытого ордера. |
-| [OpenOrderBuyOther](./openorderbuyother) | Открыть ордер на покупку другого класса. |
-| [OpenOrderBuyStock](./openorderbuystock) | Открытый ордер на покупку класса акций. |
-| [OpenOrderSellDebt](./openorderselldebt) | Класс открытого ордера на продажу долга. |
-| [OpenOrderSellMutualFund](./openordersellmutualfund) | Класс открытого ордера на продажу взаимных фондов. |
-| [OpenOrderSellOption](./openorderselloption) | Класс опциона на продажу открытого ордера. |
-| [OpenOrderSellOther](./openordersellother) | Открыть ордер на продажу другого класса. |
-| [OpenOrderSellStock](./openordersellstock) | Открытый ордер на продажу класса акций. |
-| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Открыть класс взаимных фондов с переключением ордеров. |
-| [PeriodToDate](./periodtodate) | Взносы на дату за период. |
-| [PositionDebt](./positiondebt) | Класс долга по инвестиционной позиции. |
-| [PositionMutualFund](./positionmutualfund) | Класс долга по инвестиционной позиции. |
-| [PositionOption](./positionoption) | Класс опциона инвестиционной позиции. |
-| [PositionOther](./positionother) | Инвестиционная позиция другого класса. |
-| [PositionStock](./positionstock) | Класс акций инвестиционной позиции. |
-| [Reinvest](./reinvest) | Реинвестирование доходного класса. |
-| [ReturnOfCapital](./returnofcapital) | Возврат капитального класса. |
-| [SellDebt](./selldebt) | Инвестиционный класс долга по продаже. |
-| [SellMutualFund](./sellmutualfund) | Класс инвестиционных взаимных фондов для продажи. |
-| [SellOption](./selloption) | Класс инвестиционных опционов на продажу. |
-| [SellOther](./sellother) | Инвестиционная продажа другого класса ценных бумаг. |
-| [SellStock](./sellstock) | Инвестиционная продажа класса акций. |
-| [Split](./split) | Класс разделения инвестиционных акций или взаимных фондов. |
-| [Transfer](./transfer) | Класс передачи инвестиций. |
-| [VestInfo](./vestinfo) | Даты смены жилета. Предоставляет процент наделения правами на любую конкретную прошлую, текущую или будущую дату. |
-| [Withdrawals](./withdrawals) | 401(k) класс снятия средств, включая снятие кредита. |
-| [YearToDate](./yeartodate) | Взносы на сегодняшний день за этот календарный год. |
-## перечисление
+| [JournalFund](./journalfund) | Ведение журнала денежных средств между субсчетами в рамках одного инвестиционного счёта. |
+| [JournalSecurity](./journalsecurity) | Ведение журнала ценных бумаг между субсчетами в рамках одного инвестиционного счета. |
+| [LoanInfo](./loaninfo) | Незакрытые займы по счету. |
+| [MarginInterest](./margininterest) | Класс маржинального процента по инвестициям. |
+| [MatchInfo](./matchinfo) | Этот класс содержит информацию о совпадении со стороны работодателя. |
+| [OpenOrderBuyDebt](./openorderbuydebt) | Класс открытого ордера на покупку долговых ценных бумаг. |
+| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Класс открытого ордера на покупку паевых инвестиционных фондов. |
+| [OpenOrderBuyOption](./openorderbuyoption) | Класс открытого ордера на покупку опционов. |
+| [OpenOrderBuyOther](./openorderbuyother) | Класс открытого ордера на покупку прочих ценных бумаг. |
+| [OpenOrderBuyStock](./openorderbuystock) | Класс открытого ордера на покупку акций. |
+| [OpenOrderSellDebt](./openorderselldebt) | Класс открытого ордера на продажу долговых ценных бумаг. |
+| [OpenOrderSellMutualFund](./openordersellmutualfund) | Класс открытого ордера на продажу паевых инвестиционных фондов. |
+| [OpenOrderSellOption](./openorderselloption) | Класс открытого ордера на продажу опционов. |
+| [OpenOrderSellOther](./openordersellother) | Класс открытого ордера на продажу прочих ценных бумаг. |
+| [OpenOrderSellStock](./openordersellstock) | Класс открытого ордера на продажу акций. |
+| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Класс открытого ордера на переключение паевых инвестиционных фондов. |
+| [PeriodToDate](./periodtodate) | Взносы на текущую дату за период. |
+| [PositionDebt](./positiondebt) | Класс инвестиционной позиции по долговым ценным бумагам. |
+| [PositionMutualFund](./positionmutualfund) | Класс инвестиционной позиции по долговым ценным бумагам. |
+| [PositionOption](./positionoption) | Класс инвестиционной позиции по опционам. |
+| [PositionOther](./positionother) | Класс инвестиционной позиции по прочим ценным бумагам. |
+| [PositionStock](./positionstock) | Класс инвестиционной позиции по акциям. |
+| [Reinvest](./reinvest) | Класс реинвестирования дохода. |
+| [ReturnOfCapital](./returnofcapital) | Класс возврата капитала. |
+| [SellDebt](./selldebt) | Класс продажи долговых ценных бумаг. |
+| [SellMutualFund](./sellmutualfund) | Класс продажи паевых инвестиционных фондов. |
+| [SellOption](./selloption) | Класс продажи опционов. |
+| [SellOther](./sellother) | Класс продажи инвестиций другого типа ценных бумаг. |
+| [SellStock](./sellstock) | Класс продажи инвестиций акций. |
+| [Split](./split) | Класс разделения инвестиций акций или паевых фондов. |
+| [Transfer](./transfer) | Класс перевода инвестиций. |
+| [VestInfo](./vestinfo) | Изменение дат вестинга. Предоставляет процент вестинга на любую конкретную прошедшую, текущую или будущую дату. |
+| [Withdrawals](./withdrawals) | Класс снятия средств 401(k), включая снятие займов. |
+| [YearToDate](./yeartodate) | Взносы к текущей дате за этот календарный год. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [BuyEnum](./buyenum) | Тип покупки enum. |
+| [BuyEnum](./buyenum) | Перечисление типа покупки. |
 | [ContributionAmtTypeEnum](./contributionamttypeenum) |  |
-| [ContributionPctTypeEnum](./contributionpcttypeenum) | Тип вклада в процентах enum. |
-| [ContributionTypeEnum](./contributiontypeenum) | Тип распределения взносов. |
-| [DurationEnum](./durationenum) | Длительность enum. |
-| [IncomeEnum](./incomeenum) | Тип инвестиционного дохода enum. |
-| [InOutEnum](./inoutenum) | Тип действия передачи enum. |
-| [OptionActionEnum](./optionactionenum) | Тип действия опции enum. |
-| [OptionBuyEnum](./optionbuyenum) | Тип покупки опциона enum. |
-| [OptionSellEnum](./optionsellenum) | Вариант продажи enum. |
-| [PositionTypeEnum](./positiontypeenum) | Тип позиции enum. |
-| [RelatedEnum](./relatedenum) | Тип транзакции связанного опциона enum. |
+| [ContributionPctTypeEnum](./contributionpcttypeenum) | Перечисление типа процента взноса. |
+| [ContributionTypeEnum](./contributiontypeenum) | Тип распределения взноса. |
+| [DurationEnum](./durationenum) | Перечисление длительности. |
+| [IncomeEnum](./incomeenum) | Перечисление типа дохода от инвестиций. |
+| [InOutEnum](./inoutenum) | Перечисление типа действия перевода. |
+| [OptionActionEnum](./optionactionenum) | Перечисление типа действия опциона. |
+| [OptionBuyEnum](./optionbuyenum) | Перечисление типа покупки опциона. |
+| [OptionSellEnum](./optionsellenum) | Перечисление продажи опциона. |
+| [PositionTypeEnum](./positiontypeenum) | Перечисление типа позиции. |
+| [RelatedEnum](./relatedenum) | Перечисление типа связанной операции опциона. |
 | [RestrictionEnum](./restrictionenum) | Перечисление ограничений. |
-| [SecuredEnum](./securedenum) | Защищенный тип enum. |
-| [SellReasonEnum](./sellreasonenum) | Причина продажи enum. |
-| [SellTypeEnum](./selltypeenum) | Тип продажи enum. |
-| [SubAccountEnum](./subaccountenum) | Тип дополнительной учетной записи enum. |
-| [UnitTypeEnum](./unittypeenum) | Тип устройства enum. |
+| [SecuredEnum](./securedenum) | Перечисление типа обеспечения. |
+| [SellReasonEnum](./sellreasonenum) | Перечисление причины продажи. |
+| [SellTypeEnum](./selltypeenum) | Перечисление типа продажи. |
+| [SubAccountEnum](./subaccountenum) | Перечисление типа субсчёта. |
+| [UnitTypeEnum](./unittypeenum) | Перечисление типа единицы. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

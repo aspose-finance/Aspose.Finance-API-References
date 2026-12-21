@@ -1,53 +1,53 @@
 ---
-title: SchemaRef
-second_title: Справочник по API Aspose.Finance для .NET
-description: Этот класс является ссылкой на схему таксономии которая становится частью DTS поддерживающей экземпляр XBRL.
+title: "SchemaRef"
+second_title: "Aspose.Finance для .NET справочник API"
+description: "Этот класс представляет собой ссылку на схему таксономии, которая становится частью DTS, поддерживающей экземпляр XBRL."
 type: docs
-weight: 8010
+weight: 8060
 url: /ru/net/aspose.finance.xbrl/schemaref/
 ---
 ## SchemaRef class
 
-Этот класс является ссылкой на схему таксономии, которая становится частью DTS, поддерживающей экземпляр XBRL.
+Этот класс представляет собой ссылку на схему таксономии, которая становится частью DTS, поддерживающей экземпляр XBRL.
 
 ```csharp
 public class SchemaRef : SimpleLink
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Получает или задает атрибут активации простой ссылки. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Получает или задает роль дуги простой ссылки. |
-| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Получает коллекцию[`ArcroleType`](../arcroletype) объекты в схеме. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Получает или задает атрибут actuate простого соединения. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Получает или задает arcrole простого соединения. |
+| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Получает коллекцию объектов [`ArcroleType`](../arcroletype) в схеме. |
 | [ChildSchemas](../../aspose.finance.xbrl/schemaref/childschemas) { get; } | Получает дочерние схемы. |
-| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Получает коллекцию[`Concept`](../concept) определено в схеме. |
-| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Получает или задает URI href простой ссылки. |
-| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Получает[`LinkbaseRefCollection`](./linkbaserefcollection) в схеме. |
-| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Получает или задает префикс пространства имен схемы в экземпляре XBRL. |
+| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Получает коллекцию [`Concept`](../concept), определённых в схеме. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Получает или задает URI href простого соединения. |
+| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Получает [`LinkbaseRefCollection`](./linkbaserefcollection) в схеме. |
+| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Получает или задает префикс пространства имён схемы в XBRL‑экземпляре. |
 | [NamespaceUri](../../aspose.finance.xbrl/schemaref/namespaceuri) { get; set; } | Получает или задает URI пространства имен схемы в экземпляре XBRL. |
-| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Получает или задает роль простой ссылки. |
-| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Получает коллекцию[`RoleType`](../roletype) объекты в схеме. |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Получает или задает атрибут показа простой ссылки. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Получает или задает роль простого соединения. |
+| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Получает коллекцию объектов [`RoleType`](../roletype) в схеме. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Получает или задает атрибут show простого соединения. |
 | [TargetNamespace](../../aspose.finance.xbrl/schemaref/targetnamespace) { get; set; } | Получает или задает целевое пространство имен схемы. |
-| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Получает или задает простой заголовок ссылки. |
-| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Получает тип ссылки. |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Получает или задает заголовок простого соединения. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Получает тип соединения. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [GetArcroleTypeByURI](../../aspose.finance.xbrl/schemaref/getarcroletypebyuri)(string) | Получает ArcroleType с указанным uri. |
-| [GetConceptById](../../aspose.finance.xbrl/schemaref/getconceptbyid)(string) | Получает концепт с указанным идентификатором. |
-| [GetConceptByLoc](../../aspose.finance.xbrl/schemaref/getconceptbyloc)(Loc) | Получает концепт по локатору. |
-| [GetConceptByName](../../aspose.finance.xbrl/schemaref/getconceptbyname)(string) | Получает концепт с указанным именем. |
-| [GetRoleTypeByURI](../../aspose.finance.xbrl/schemaref/getroletypebyuri)(string) | Получает RoleType с указанным uri. |
+| [GetArcroleTypeByURI](../../aspose.finance.xbrl/schemaref/getarcroletypebyuri)(string) | Получает ArcroleType, имеющий указанный uri. |
+| [GetConceptById](../../aspose.finance.xbrl/schemaref/getconceptbyid)(string) | Получает концепцию, имеющую указанный идентификатор. |
+| [GetConceptByLoc](../../aspose.finance.xbrl/schemaref/getconceptbyloc)(Loc) | Получает концепцию по локатору. |
+| [GetConceptByName](../../aspose.finance.xbrl/schemaref/getconceptbyname)(string) | Получает концепцию, имеющую указанное имя. |
+| [GetRoleTypeByURI](../../aspose.finance.xbrl/schemaref/getroletypebyuri)(string) | Получает RoleType, имеющий указанный uri. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleLink](../simplelink)
-* пространство имен [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* сборка [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->

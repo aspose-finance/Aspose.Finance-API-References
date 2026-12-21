@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Bank
-second_title: Справочник по API Aspose.Finance для .NET
+title: "Aspose.Finance.Ofx.Bank"
+second_title: "Aspose.Finance для .NET справочник API"
 description: 
 type: docs
 weight: 30
@@ -10,64 +10,64 @@ url: /ru/net/aspose.finance.ofx.bank/
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AbstractCheckInfo](./abstractcheckinfo) | Абстрактный базовый класс для всех классов, связанных с проверкой информации. |
-| [AbstractIntraRequest](./abstractintrarequest) | Абстрактный базовый класс для всех классов, связанных с запросом на внутрибанковский перевод. |
-| [AbstractIntraResponse](./abstractintraresponse) | Абстрактный базовый класс для всех классов, связанных с откликом на внутрибанковский перевод. |
+| [AbstractCheckInfo](./abstractcheckinfo) | Абстрактный базовый класс для всех классов, связанных с информацией о чеке. |
+| [AbstractIntraRequest](./abstractintrarequest) | Абстрактный базовый класс для всех классов, связанных с запросами внутрибанковского перевода. |
+| [AbstractIntraResponse](./abstractintraresponse) | Абстрактный базовый класс для всех классов, связанных с ответами на внутрибанковский перевод. |
 | [AbstractMailResponse](./abstractmailresponse) | Абстрактный базовый класс для всех классов, связанных с ответами банковской почты. |
-| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Абстрактный базовый класс для всех классов, связанных с повторяющимися внутрибанковскими запросами на перевод. |
-| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Абстрактный базовый класс для всех классов, связанных с повторяющимися ответами на внутрибанковские переводы. |
-| [BankMailRequest](./bankmailrequest) | Класс запроса электронной почты банка. |
-| [BankMailResponse](./bankmailresponse) | Класс ответа на электронную почту банка. |
+| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Абстрактный базовый класс для всех классов, связанных с запросами периодических внутрибанковских переводов. |
+| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Абстрактный базовый класс для всех классов, связанных с ответами на периодические внутрибанковские переводы. |
+| [BankMailRequest](./bankmailrequest) | Класс запроса банковского электронного письма. |
+| [BankMailResponse](./bankmailresponse) | Класс ответа банковского электронного письма. |
 | [BankMailSyncRequest](./bankmailsyncrequest) | Класс запроса синхронизации банковской почты. |
 | [BankMailSyncResponse](./bankmailsyncresponse) | Класс ответа синхронизации банковской почты. |
 | [BankMailTransactionRequest](./bankmailtransactionrequest) | Класс запроса транзакции банковской почты. |
-| [BankMailTransactionResponse](./bankmailtransactionresponse) | Класс ответа на банковскую почтовую транзакцию. |
-| [CheckDescription](./checkdescription) | Описание чека должно включать имя или описание получателя платежа. Он также может включать номер чека, дату, когда пользователь выписал чек, и сумму транзакции. |
-| [CheckMailResponse](./checkmailresponse) | Проверить класс ответа на почтовое уведомление. Сервер возвращает этот ответ (когда чек был возвращен), если он получает сообщение синхронизации банковской электронной почты. |
-| [CheckRange](./checkrange) | Проверить класс диапазона. |
-| [Closing](./closing) | Текущий, сберегательный, денежный рынок, депозитный счет или счет кредитной линии используют класс для описания информации о закрытии выписки. |
-| [DepositMailResponse](./depositmailresponse) | Класс ответа на уведомление о депонировании почты. Сервер возвращает этот ответ (когда депозит был возвращен), если он получает сообщение синхронизации банковской электронной почты. |
-| [IntraCancellationRequest](./intracancellationrequest) | Класс заявки на отмену внутрибанковского перевода. |
-| [IntraCancellationResponse](./intracancellationresponse) | Класс ответа на отмену внутрибанковского перевода. |
-| [IntraModRequest](./intramodrequest) | Класс запроса на изменение внутрибанковского перевода. |
-| [IntraModResponse](./intramodresponse) | Класс ответа на модификацию внутрибанковского перевода. |
-| [IntraRequest](./intrarequest) | Класс заявки на внутрибанковский перевод. |
+| [BankMailTransactionResponse](./bankmailtransactionresponse) | Класс ответа транзакции банковской почты. |
+| [CheckDescription](./checkdescription) | Описание чека должно включать имя получателя или описание. Оно также может включать номер чека, дату, когда пользователь выписал чек, и сумму транзакции. |
+| [CheckMailResponse](./checkmailresponse) | Класс ответа сообщения уведомления о чеке по почте. Сервер возвращает этот ответ (когда чек был возвращён), если получает сообщение синхронизации банковской электронной почты. |
+| [CheckRange](./checkrange) | Класс диапазона чеков. |
+| [Closing](./closing) | Счёт текущий, сберегательный, денежного рынка, депозитный сертификат (CD) или кредитной линии использует этот класс для описания информации о закрытии выписки. |
+| [DepositMailResponse](./depositmailresponse) | Класс ответа сообщения уведомления о депозите по почте. Сервер возвращает этот ответ (когда депозит был возвращён), если получает сообщение синхронизации банковской электронной почты. |
+| [IntraCancellationRequest](./intracancellationrequest) | Класс запроса отмены внутрибанковского перевода. |
+| [IntraCancellationResponse](./intracancellationresponse) | Класс ответа отмены внутрибанковского перевода. |
+| [IntraModRequest](./intramodrequest) | Класс запроса изменения внутрибанковского перевода. |
+| [IntraModResponse](./intramodresponse) | Класс ответа изменения внутрибанковского перевода. |
+| [IntraRequest](./intrarequest) | Класс запроса внутрибанковского перевода. |
 | [IntraResponse](./intraresponse) | Класс ответа внутрибанковского перевода. |
-| [IntraSyncRequest](./intrasyncrequest) | Класс запроса синхронизации внутрибанковских транзакций. |
-| [IntraSyncResponse](./intrasyncresponse) | Класс ответа синхронизации внутрибанковских транзакций. |
+| [IntraSyncRequest](./intrasyncrequest) | Класс запроса синхронизации внутрибанковской транзакции. |
+| [IntraSyncResponse](./intrasyncresponse) | Класс ответа синхронизации внутрибанковской транзакции. |
 | [IntraTransactionRequest](./intratransactionrequest) | Класс запроса транзакции внутрибанковского перевода. |
 | [IntraTransactionResponse](./intratransactionresponse) | Класс ответа транзакции внутрибанковского перевода. |
-| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Класс запроса на отмену повторяющегося внутрибанковского перевода. |
-| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Класс ответа на повторяющуюся отмену внутрибанковского перевода. |
-| [RecurringIntraModRequest](./recurringintramodrequest) | Класс повторяющихся внутрибанковских запросов на изменение. |
-| [RecurringIntraModResponse](./recurringintramodresponse) | Класс ответов на повторяющиеся внутрибанковские изменения. |
+| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Класс запроса отмены повторяющегося внутрибанковского перевода. |
+| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Класс ответа отмены повторяющегося внутрибанковского перевода. |
+| [RecurringIntraModRequest](./recurringintramodrequest) | Класс запроса изменения повторяющегося внутрибанковского перевода. |
+| [RecurringIntraModResponse](./recurringintramodresponse) | Класс ответа изменения повторяющегося внутрибанковского перевода. |
 | [RecurringIntraRequest](./recurringintrarequest) | Класс запроса повторяющегося внутрибанковского перевода. |
-| [RecurringIntraResponse](./recurringintraresponse) | Класс ответов на повторяющиеся внутрибанковские переводы. |
+| [RecurringIntraResponse](./recurringintraresponse) | Класс ответа повторяющегося внутрибанковского перевода. |
 | [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Класс запроса синхронизации повторяющихся внутрибанковских транзакций. |
-| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Класс ответа на повторяющуюся внутрибанковскую синхронизацию транзакций. |
-| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Класс запросов повторяющихся внутрибанковских транзакций. |
-| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Класс ответов на повторяющиеся внутрибанковские транзакции. |
-| [StatementEndRequest](./statementendrequest) | Класс запроса заявления о закрытии. |
-| [StatementEndResponse](./statementendresponse) | Класс ответов на заключительное заявление. |
-| [StatementEndTransactionRequest](./statementendtransactionrequest) | Класс запроса транзакции заявления о закрытии. |
-| [StatementEndTransactionResponse](./statementendtransactionresponse) | Класс ответа на транзакцию заявления о закрытии. |
-| [StatementRequest](./statementrequest) | Заявление о запросе class |
-| [StatementResponse](./statementresponse) | Класс ответа на оператор. |
-| [StatementTransactionRequest](./statementtransactionrequest) | Класс запроса транзакции выписки. |
-| [StatementTransactionResponse](./statementtransactionresponse) | Класс ответа транзакции оператора. |
-| [StopCheckNumber](./stopchecknumber) | Прекратить проверку класса элемента. |
-| [StopCheckRequest](./stopcheckrequest) | Класс запросов на остановку проверки. |
-| [StopCheckResponse](./stopcheckresponse) | Класс ответа на проверку остановки. |
-| [StopCheckSyncRequest](./stopchecksyncrequest) | Прекратить проверку класса запроса синхронизации. |
-| [StopCheckSyncResponse](./stopchecksyncresponse) | Остановить проверку класса ответа синхронизации. |
-| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Прекратить проверку класса запроса транзакции. |
-| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Прекратить проверку класса ответа транзакции. |
-## перечисление
+| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Класс ответа синхронизации повторяющихся внутрибанковских транзакций. |
+| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Класс запроса повторяющейся внутрибанковской транзакции. |
+| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Класс ответа повторяющейся внутрибанковской транзакции. |
+| [StatementEndRequest](./statementendrequest) | Класс запроса закрывающего отчёта. |
+| [StatementEndResponse](./statementendresponse) | Класс ответа закрывающего отчёта. |
+| [StatementEndTransactionRequest](./statementendtransactionrequest) | Класс запроса транзакции закрывающего отчёта. |
+| [StatementEndTransactionResponse](./statementendtransactionresponse) | Класс ответа транзакции закрывающего отчёта. |
+| [StatementRequest](./statementrequest) | Класс запроса отчёта |
+| [StatementResponse](./statementresponse) | Класс ответа отчёта. |
+| [StatementTransactionRequest](./statementtransactionrequest) | Класс запроса транзакции отчёта. |
+| [StatementTransactionResponse](./statementtransactionresponse) | Класс ответа транзакции отчёта. |
+| [StopCheckNumber](./stopchecknumber) | Класс элемента проверки остановки. |
+| [StopCheckRequest](./stopcheckrequest) | Класс запроса проверки остановки. |
+| [StopCheckResponse](./stopcheckresponse) | Класс ответа проверки остановки. |
+| [StopCheckSyncRequest](./stopchecksyncrequest) | Класс запроса синхронизации проверки остановки. |
+| [StopCheckSyncResponse](./stopchecksyncresponse) | Класс ответа синхронизации проверки остановки. |
+| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Класс запроса транзакции проверки остановки. |
+| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Класс ответа транзакции проверки остановки. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [CheckStatusEnum](./checkstatusenum) | Проверить статус enum. |
+| [CheckStatusEnum](./checkstatusenum) | Перечисление статуса проверки. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- НЕ РЕДАКТИРОВАТЬ: сгенерировано xmldocmd для Aspose.Finance.dll -->
