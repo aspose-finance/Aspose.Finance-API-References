@@ -1,52 +1,52 @@
 ---
-title: LoanAccountInfo
-second_title: Aspose.Finance for .NET API Referansı
-description: Kredi hesabı bilgileri.
+title: "LoanAccountInfo"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Kredi hesabı bilgisi."
 type: docs
-weight: 4030
+weight: 4050
 url: /tr/net/aspose.finance.ofx/loanaccountinfo/
 ---
 ## LoanAccountInfo class
 
-Kredi hesabı bilgileri.
+Kredi hesabı bilgisi.
 
 ```csharp
 public class LoanAccountInfo : AbstractAccountInfo
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LoanAccountInfo](loanaccountinfo)() | Yeni bir örneğini başlatır[`LoanAccountInfo`](../loanaccountinfo) sınıf. |
+| [LoanAccountInfo](loanaccountinfo)() | [`LoanAccountInfo`](../loanaccountinfo) sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [AccountClassification](../../aspose.finance.ofx/loanaccountinfo/accountclassification) { get; set; } | Hesap sınıflandırmasını alır veya ayarlar. |
-| [BalloonAmount](../../aspose.finance.ofx/loanaccountinfo/balloonamount) { get; set; } | Balon tutarını alır veya ayarlar, Dahil değildir veya normal krediler için sıfır, aksi takdirde Balon tutarı. |
-| [LoanAccountFrom](../../aspose.finance.ofx/loanaccountinfo/loanaccountfrom) { get; set; } | Kimden alır veya ayarlar[`LoanAccount`](../loanaccount) . |
-| [LoanFrequency](../../aspose.finance.ofx/loanaccountinfo/loanfrequency) { get; set; } | Ödemelerin sıklığını alır veya ayarlar. |
-| [LoanInitialBalance](../../aspose.finance.ofx/loanaccountinfo/loaninitialbalance) { get; set; } | Başlangıç kredi bakiyesini alır veya ayarlar |
-| [LoanInitialNumberPayments](../../aspose.finance.ofx/loanaccountinfo/loaninitialnumberpayments) { get; set; } | İlk kredi ödemesi sayısını alır veya ayarlar. |
-| [LoanInterest](../../aspose.finance.ofx/loanaccountinfo/loaninterest) { get; set; } | Kredi Faizini alır veya ayarlar. |
-| [LoanInterestRate](../../aspose.finance.ofx/loanaccountinfo/loaninterestrate) { get; set; } | Ödünç oranını alır veya ayarlar. |
+| [BalloonAmount](../../aspose.finance.ofx/loanaccountinfo/balloonamount) { get; set; } | Balon tutarını alır veya ayarlar, normal krediler için dahil edilmez veya sıfırdır, aksi takdirde balon tutarı. |
+| [LoanAccountFrom](../../aspose.finance.ofx/loanaccountinfo/loanaccountfrom) { get; set; } | [`LoanAccount`](../loanaccount) öğesinin kaynağını alır veya ayarlar. |
+| [LoanFrequency](../../aspose.finance.ofx/loanaccountinfo/loanfrequency) { get; set; } | Ödeme sıklığını alır veya ayarlar. |
+| [LoanInitialBalance](../../aspose.finance.ofx/loanaccountinfo/loaninitialbalance) { get; set; } | İlk kredi bakiyesini alır veya ayarlar. |
+| [LoanInitialNumberPayments](../../aspose.finance.ofx/loanaccountinfo/loaninitialnumberpayments) { get; set; } | İlk kredi ödeme sayısını alır veya ayarlar. |
+| [LoanInterest](../../aspose.finance.ofx/loanaccountinfo/loaninterest) { get; set; } | Kredi faizini alır veya ayarlar. |
+| [LoanInterestRate](../../aspose.finance.ofx/loanaccountinfo/loaninterestrate) { get; set; } | Kredi oranını alır veya ayarlar. |
 | [LoanMaturityDate](../../aspose.finance.ofx/loanaccountinfo/loanmaturitydate) { get; set; } | Beklenen kredi bitiş tarihini alır veya ayarlar. |
 | [LoanPayment](../../aspose.finance.ofx/loanaccountinfo/loanpayment) { get; set; } | Kredi ödemesini alır veya ayarlar. |
-| [LoanRemainingPayments](../../aspose.finance.ofx/loanaccountinfo/loanremainingpayments) { get; set; } | Kalan kredi ödemesi sayısını alır veya ayarlar |
+| [LoanRemainingPayments](../../aspose.finance.ofx/loanaccountinfo/loanremainingpayments) { get; set; } | Kredi ödemelerinin kalan sayısını alır veya ayarlar |
 | [LoanStartDate](../../aspose.finance.ofx/loanaccountinfo/loanstartdate) { get; set; } | Kredinin başlangıç tarihini alır veya ayarlar. |
-| [LoanType](../../aspose.finance.ofx/loanaccountinfo/loantype) { get; set; } | Ödünç türünü alır veya ayarlar. |
+| [LoanType](../../aspose.finance.ofx/loanaccountinfo/loantype) { get; set; } | Kredi türünü alır veya ayarlar. |
 | [PrincipalBalance](../../aspose.finance.ofx/loanaccountinfo/principalbalance) { get; set; } | Kredi anapara bakiyesi türünü alır veya ayarlar. |
 | [ServiceStatus](../../aspose.finance.ofx/loanaccountinfo/servicestatus) { get; set; } | Hesabın durumunu alır veya ayarlar. |
-| [SupportTransactionDetailDownload](../../aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload) { get; set; } | Hesap, işlem ayrıntısı indirmelerini destekliyorsa, evet, yalnızca bakiye varsa hayır. |
-| [TransferDestination](../../aspose.finance.ofx/loanaccountinfo/transferdestination) { get; set; } | hesap, banka içi veya bankalararası transfer için hedef olarak etkinleştirilmişse, evet, aksi halde hayır. |
-| [TransferSource](../../aspose.finance.ofx/loanaccountinfo/transfersource) { get; set; } | Hesap, banka içi veya bankalararası transfer için kaynak olarak etkinleştirilmişse, evet, aksi halde hayır. |
+| [SupportTransactionDetailDownload](../../aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload) { get; set; } | Hesap işlem ayrıntısı indirmelerini destekliyorsa, evet; sadece bakiye ise, hayır. |
+| [TransferDestination](../../aspose.finance.ofx/loanaccountinfo/transferdestination) { get; set; } | eğer hesap iç banka veya dış banka transferi için bir hedef olarak etkinleştirilmişse, evet, aksi takdirde hayır. |
+| [TransferSource](../../aspose.finance.ofx/loanaccountinfo/transfersource) { get; set; } | Hesap iç banka veya dış banka transferi için bir kaynak olarak etkinleştirilmişse, evet, aksi takdirde hayır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractAccountInfo](../abstractaccountinfo)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

@@ -1,46 +1,46 @@
 ---
-title: FindBillerRequest
-second_title: Aspose.Finance for .NET API Referansı
-description: Fatura talep sınıfını bulun.
+title: "FindBillerRequest"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Fatura kesen bulma isteği sınıfı."
 type: docs
 weight: 1860
 url: /tr/net/aspose.finance.ofx.billerdirectory/findbillerrequest/
 ---
 ## FindBillerRequest class
 
-Fatura talep sınıfını bulun.
+Fatura kesen bulma isteği sınıfı.
 
 ```csharp
 public class FindBillerRequest
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [FindBillerRequest](findbillerrequest)() | Yeni bir örneğini başlatır[`FindBillerRequest`](../findbillerrequest) sınıf. |
+| [FindBillerRequest](findbillerrequest)() | Yeni bir [`FindBillerRequest`](../findbillerrequest) sınıfı örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | Faturayı ödeyenin adres satırını alır veya ayarlar 1. |
-| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | Faturayı ödeyenin adres satırını alır veya ayarlar 2. |
-| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | Faturayı ödeyenin adres satırını alır veya ayarlar 3. |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | Bu fatura yayıncısındaki bu fatura sahibinin kimliğini alır veya ayarlar. |
-| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | Faturayı ödeyenin şehrini alır veya ayarlar. |
-| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | Sunucunun müşterinin alanında iş yapmayan faturaları filtrelemesine izin vermek için müşterinin posta kodunu alır veya ayarlar |
-| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | Faturayı ödeyenin ülke kodunu alır veya ayarlar. ISO/DIS-3166 3 harfli ülke kodu standardı. |
-| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | İstemci resimlerin (logoların) döndürülmesini istiyorsa doğrudur. |
-| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | Faturayı ödeyenin adını alır veya ayarlar. |
-| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | Faturayı ödeyenin posta kodunu alır veya ayarlar. |
-| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | Faturayı ödeyenin standart endüstri kodunu alır veya ayarlar. |
-| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | Faturayı ödeyenin durumunu alır veya ayarlar. |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | Sunucu tarafından önceki sorguda bildirildiği gibi herhangi bir fatura girişinde yapılan son değişikliğin tarihini ve saatini alır veya ayarlar. |
+| [Address1](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address1) { get; set; } | Alır veya ayarlar fatura sahibinin adres satırı 1'i. |
+| [Address2](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address2) { get; set; } | Alır veya ayarlar fatura sahibinin adres satırı 2'i. |
+| [Address3](../../aspose.finance.ofx.billerdirectory/findbillerrequest/address3) { get; set; } | Alır veya ayarlar fatura sahibinin adres satırı 3'i. |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/findbillerrequest/billerid) { get; set; } | Bu faturalayıcının bu fatura yayıncısındaki kimliğini alır veya ayarlar. |
+| [City](../../aspose.finance.ofx.billerdirectory/findbillerrequest/city) { get; set; } | Alır veya ayarlar fatura sahibinin şehrini. |
+| [ConsumerPostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode) { get; set; } | Müşterinin posta kodunu alır veya ayarlar, böylece sunucu müşterinin bölgesinde faaliyet göstermeyen faturacıları filtreleyebilir. |
+| [Country](../../aspose.finance.ofx.billerdirectory/findbillerrequest/country) { get; set; } | Faturacının ülke kodunu alır veya ayarlar. ISO/DIS-3166 3 harfli ülke kodu standardı. |
+| [IncludeImages](../../aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages) { get; set; } | İstemci resimlerin (logoların) döndürülmesini istiyorsa doğru. |
+| [Name](../../aspose.finance.ofx.billerdirectory/findbillerrequest/name) { get; set; } | Faturacının adını alır veya ayarlar. |
+| [PostalCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/postalcode) { get; set; } | Alır veya ayarlar fatura sahibinin posta kodunu. |
+| [StandardIndustryCode](../../aspose.finance.ofx.billerdirectory/findbillerrequest/standardindustrycode) { get; set; } | Faturacının standart endüstri kodunu alır veya ayarlar. |
+| [State](../../aspose.finance.ofx.billerdirectory/findbillerrequest/state) { get; set; } | Faturacının eyaletini alır veya ayarlar. |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate) { get; set; } | Sunucu tarafından önceki sorguda bildirilen herhangi bir faturacı kaydındaki son değişikliğin tarih ve saatini alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

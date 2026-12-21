@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Investment
-second_title: Aspose.Finance for .NET API Referansı
+title: "Aspose.Finance.Ofx.Investment"
+second_title: "Aspose.Finance .NET için API Referansı"
 description: 
 type: docs
 weight: 110
@@ -8,114 +8,114 @@ url: /tr/net/aspose.finance.ofx.investment/
 ---
 
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
 | [AbstractInvestmentBuyTransaction](./abstractinvestmentbuytransaction) | Yatırım satın alma işlemiyle ilgili sınıfların soyut temel sınıfı. |
-| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Yatırım satış işlemiyle ilgili sınıfların soyut temel sınıfı. |
-| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Yatırım işlemiyle (al/sat değil) ilgili sınıfların soyut temel sınıfı. |
+| [AbstractInvestmentSellTransaction](./abstractinvestmentselltransaction) | Yatırım satma işlemiyle ilgili sınıfların soyut temel sınıfı. |
+| [AbstractInvestmentTransaction](./abstractinvestmenttransaction) | Yatırım işlemi (satın alma/satma değil) ile ilgili sınıfların soyut temel sınıfı. |
 | [AbstractInvestmentTransactionBase](./abstractinvestmenttransactionbase) | Yatırım işlemiyle ilgili sınıfların soyut temel sınıfı. |
-| [AbstractOpenOrder](./abstractopenorder) | Açık siparişle ilgili tüm sınıflar için soyut temel sınıf. |
-| [AbstractPositionBase](./abstractpositionbase) | Yatırım pozisyonuyla ilgili sınıfların soyut temel sınıfı. |
-| [BuyDebt](./buydebt) | Yatırım satın alma borcu işlem sınıfı. |
-| [BuyMutualFund](./buymutualfund) | Yatırım satın alma yatırım fonu işlem sınıfı. |
-| [BuyOption](./buyoption) | Yatırım satın alma opsiyonu işlem sınıfı. |
-| [BuyOther](./buyother) | Yatırım, diğer işlem sınıfını satın alın. |
-| [BuyStock](./buystock) | Yatırım satın alma hisse senedi işlem sınıfı. |
-| [ClosureOption](./closureoption) | Yatırım, bir opsiyon işlem sınıfı için bir pozisyonu kapatın. |
+| [AbstractOpenOrder](./abstractopenorder) | Tüm açık siparişle ilgili sınıflar için soyut temel sınıf. |
+| [AbstractPositionBase](./abstractpositionbase) | Yatırım pozisyonu ile ilgili sınıfların soyut temel sınıfı. |
+| [BuyDebt](./buydebt) | Yatırım satın alma borç işlemi sınıfı. |
+| [BuyMutualFund](./buymutualfund) | Yatırım satın alma ortak fon işlemi sınıfı. |
+| [BuyOption](./buyoption) | Yatırım satın alma opsiyon işlemi sınıfı. |
+| [BuyOther](./buyother) | Yatırım satın alma diğer işlem sınıfı. |
+| [BuyStock](./buystock) | Yatırım satın alma hisse senedi işlemi sınıfı. |
+| [ClosureOption](./closureoption) | Opsiyon işlemi için pozisyon kapatma yatırım sınıfı. |
 | [ContributionAmt](./contributionamt) | Katkı tutarı tahsis sınıfı. |
-| [ContributionPct](./contributionpct) | Katkı yüzdesi ayırma sınıfı. |
-| [Contributions](./contributions) | 401(k) katkı sınıfı, buna kredi ödemeleri dahildir. |
+| [ContributionPct](./contributionpct) | Katkı yüzde tahsis sınıfı. |
+| [Contributions](./contributions) | 401(k) katkı sınıfı, bu kredi ödemelerini içerir. |
 | [ContributionSecurity](./contributionsecurity) | Katkı güvenlik sınıfı. |
-| [Earnings](./earnings) | 401(k) kazanç sınıfı. Bu, piyasa değeri değişimidir. Temettüleri/faizi ve sermaye kazançlarını içerir - gerçekleşmiş ve gerçekleşmemiş. |
-| [GeneralOpenOrder](./generalopenorder) | Sınıf, tüm açık siparişler için ortak alanlar içerir. |
-| [InceptToDate](./incepttodate) | Bugüne kadar toplam katkı (başlangıçtan beri) |
-| [Income](./income) | Yatırım gelir sınıfı. |
-| [IncPosition](./incposition) | Yanıta yatırım pozisyonlarını dahil edin. |
-| [Investment401k](./investment401k) | Investment 401(k) hesap bilgileri sınıfı. |
-| [Investment401kBalance](./investment401kbalance) | Sınıf, isteğe bağlı bir nakit bakiyesi içerir. Ayrıca standart 401(k) alt hesaplarının bakiyelerini de içerir. |
+| [Earnings](./earnings) | 401(k) kazanç sınıfı. Bu, piyasa değerindeki değişikliktir. Temettü/faiz ve sermaye kazançlarını (gerçekleşmiş ve gerçekleşmemiş) içerir. |
+| [GeneralOpenOrder](./generalopenorder) | Sınıf, tüm açık siparişlerde ortak olan alanları içerir. |
+| [InceptToDate](./incepttodate) | Bugüne kadar toplam katkılar (başlangıçtan itibaren) |
+| [Income](./income) | Yatırım geliri sınıfı. |
+| [IncPosition](./incposition) | Yanıtta yatırım pozisyonlarını dahil et. |
+| [Investment401k](./investment401k) | Yatırım 401(k) hesap bilgisi sınıfı. |
+| [Investment401kBalance](./investment401kbalance) | Sınıf isteğe bağlı bir nakit bakiyesi içerir. Ayrıca standart 401(k) alt hesaplarının bakiyelerini de içerir. |
 | [Investment401kSummary](./investment401ksummary) | 401(k) hesabına yapılan katkıların listesi. |
 | [InvestmentBalance](./investmentbalance) | Yatırım bakiyeleri sınıfı. |
-| [InvestmentBankTransaction](./investmentbanktransaction) | Bu sınıf, bir yatırım ekstresi indirme işleminde banka işlemlerini indirmek için kullanılır. |
+| [InvestmentBankTransaction](./investmentbanktransaction) | Bu sınıf, bir yatırım bildirimi indirme işleminde banka işlemlerini indirmek için kullanılır. |
 | [InvestmentBuy](./investmentbuy) | Yatırım satın alma işlemi sınıfı. |
-| [InvestmentClosing](./investmentclosing) | Bu sınıf, yatırım beyanı görüntülerinin istemci tarafından alınması için görüntü bilgisi sağlar. |
-| [InvestmentExpense](./investmentexpense) | Yatırım gider sınıfı. |
-| [InvestmentMailRequest](./investmentmailrequest) | Yatırım e-postası istek sınıfı. |
-| [InvestmentMailResponse](./investmentmailresponse) | Yatırım e-postası yanıt sınıfı. |
-| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Yatırım e-postası Senkronizasyon isteği sınıfı. |
-| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Yatırım e-postası Senkronizasyon yanıt sınıfı. |
-| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Yatırım e-postası işlem isteği sınıfı. |
-| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Yatırım e-postası işlem yanıt sınıfı. |
+| [InvestmentClosing](./investmentclosing) | Bu sınıf, müşterinin yatırım bildirimi görüntülerini alması için görüntü bilgileri sağlar. |
+| [InvestmentExpense](./investmentexpense) | Yatırım gideri sınıfı. |
+| [InvestmentMailRequest](./investmentmailrequest) | Yatırım e-posta isteği sınıfı. |
+| [InvestmentMailResponse](./investmentmailresponse) | Yatırım e-posta yanıtı sınıfı. |
+| [InvestmentMailSyncRequest](./investmentmailsyncrequest) | Yatırım e-posta Senkronizasyon isteği sınıfı. |
+| [InvestmentMailSyncResponse](./investmentmailsyncresponse) | Yatırım e-posta Senkronizasyon yanıtı sınıfı. |
+| [InvestmentMailTransactionRequest](./investmentmailtransactionrequest) | Yatırım e-posta işlem isteği sınıfı. |
+| [InvestmentMailTransactionResponse](./investmentmailtransactionresponse) | Yatırım e-posta işlem yanıtı sınıfı. |
 | [InvestmentOpenOrderList](./investmentopenorderlist) | Yatırım açık sipariş listesi sınıfı. |
-| [InvestmentPosition](./investmentposition) | Sınıf, tüm yatırım pozisyonu türleriyle ilgili alanları içerir. |
-| [InvestmentPositionList](./investmentpositionlist) | Yatırım pozisyonu listesi sınıfı. |
+| [InvestmentPosition](./investmentposition) | Sınıf, tüm yatırım pozisyon türleriyle ilgili alanları içerir. |
+| [InvestmentPositionList](./investmentpositionlist) | Yatırım pozisyon listesi sınıfı. |
 | [InvestmentSell](./investmentsell) | Yatırım satış işlemi sınıfı. |
-| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Kapanış ifadesi istek sınıfı. |
-| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Kapanış ifadesi yanıt sınıfı. |
-| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Yatırım kapanış beyanı işlem isteği sınıfı. |
-| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Yatırım kapanış beyanı işlem yanıt sınıfı. |
-| [InvestmentStatementRequest](./investmentstatementrequest) | Yatırım beyanı istek sınıfı. |
-| [InvestmentStatementResponse](./investmentstatementresponse) | Yatırım beyanı yanıt sınıfı. |
-| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Yatırım ekstresi işlem isteği class |
-| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Yatırım beyanı işlem yanıt sınıfı. |
-| [InvestmentTransaction](./investmenttransaction) | Bu sınıf, birçok yatırım işleminde ortak olan alanları içerir. |
-| [InvestmentTransactionList](./investmenttransactionlist) | Yatırım işlemi listesi sınıfı. |
-| [JournalFund](./journalfund) | Aynı yatırım hesabındaki alt hesaplar arasındaki nakit tutarlarının günlüğe kaydedilmesi. |
-| [JournalSecurity](./journalsecurity) | Aynı yatırım hesabı içindeki alt hesaplar arasında güvenlik varlıklarının günlüğe kaydedilmesi. |
-| [LoanInfo](./loaninfo) | Hesaba karşı ödenmemiş krediler |
+| [InvestmentStatementEndRequest](./investmentstatementendrequest) | Kapanış beyanı isteği sınıfı. |
+| [InvestmentStatementEndResponse](./investmentstatementendresponse) | Kapanış beyanı yanıtı sınıfı. |
+| [InvestmentStatementEndTransactionRequest](./investmentstatementendtransactionrequest) | Yatırım kapanış bildirimi işlem isteği sınıfı. |
+| [InvestmentStatementEndTransactionResponse](./investmentstatementendtransactionresponse) | Yatırım kapanış bildirimi işlem yanıtı sınıfı. |
+| [InvestmentStatementRequest](./investmentstatementrequest) | Yatırım bildirimi isteği sınıfı. |
+| [InvestmentStatementResponse](./investmentstatementresponse) | Yatırım bildirimi yanıtı sınıfı. |
+| [InvestmentStatementTransactionRequest](./investmentstatementtransactionrequest) | Yatırım bildirimi işlem isteği sınıfı |
+| [InvestmentStatementTransactionResponse](./investmentstatementtransactionresponse) | Yatırım bildirimi işlem yanıtı sınıfı. |
+| [InvestmentTransaction](./investmenttransaction) | Bu sınıf, birçok yatırım işlemi için ortak alanları içerir. |
+| [InvestmentTransactionList](./investmenttransactionlist) | Yatırım işlem listesi sınıfı. |
+| [JournalFund](./journalfund) | Aynı yatırım hesabı içindeki alt hesaplar arasında nakit tutarlarının günlük kaydı. |
+| [JournalSecurity](./journalsecurity) | Aynı yatırım hesabı içindeki alt hesaplar arasında menkul kıymet tutarlarının günlük kaydı. |
+| [LoanInfo](./loaninfo) | Hesaba karşı mevcut olan krediler |
 | [MarginInterest](./margininterest) | Yatırım marjı faiz sınıfı. |
-| [MatchInfo](./matchinfo) | Bu sınıf, işveren eşleşme bilgilerini içerir. |
-| [OpenOrderBuyDebt](./openorderbuydebt) | Açık sipariş borç sınıfını satın alın. |
-| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Açık sipariş yatırım fonu sınıfı satın alın. |
-| [OpenOrderBuyOption](./openorderbuyoption) | Açık sipariş satın alma opsiyonu sınıfı. |
-| [OpenOrderBuyOther](./openorderbuyother) | Açık sipariş, diğer sınıfı satın alın. |
-| [OpenOrderBuyStock](./openorderbuystock) | Açık sipariş stok sınıfını satın alın. |
-| [OpenOrderSellDebt](./openorderselldebt) | Açık sipariş satış borç sınıfı. |
-| [OpenOrderSellMutualFund](./openordersellmutualfund) | Açık emir satış yatırım fonu sınıfı. |
-| [OpenOrderSellOption](./openorderselloption) | Açık sipariş satış opsiyonu sınıfı. |
-| [OpenOrderSellOther](./openordersellother) | Açık sipariş diğer sınıfı sat. |
-| [OpenOrderSellStock](./openordersellstock) | Açık sipariş stok sınıfını sat. |
-| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Açık sipariş anahtarı yatırım fonu sınıfı. |
+| [MatchInfo](./matchinfo) | Bu sınıf, işveren eşleştirme bilgilerini içerir. |
+| [OpenOrderBuyDebt](./openorderbuydebt) | Açık sipariş alım borç sınıfı. |
+| [OpenOrderBuyMutualFund](./openorderbuymutualfund) | Açık sipariş alım yatırım fonu sınıfı. |
+| [OpenOrderBuyOption](./openorderbuyoption) | Açık sipariş alım opsiyon sınıfı. |
+| [OpenOrderBuyOther](./openorderbuyother) | Açık sipariş alım diğer sınıf. |
+| [OpenOrderBuyStock](./openorderbuystock) | Açık sipariş alım hisse sınıfı. |
+| [OpenOrderSellDebt](./openorderselldebt) | Açık sipariş satım borç sınıfı. |
+| [OpenOrderSellMutualFund](./openordersellmutualfund) | Açık sipariş satım yatırım fonu sınıfı. |
+| [OpenOrderSellOption](./openorderselloption) | Açık sipariş satım opsiyon sınıfı. |
+| [OpenOrderSellOther](./openordersellother) | Açık sipariş satım diğer sınıf. |
+| [OpenOrderSellStock](./openordersellstock) | Açık sipariş satım hisse sınıfı. |
+| [OpenOrderSwitchMutualFund](./openorderswitchmutualfund) | Açık sipariş değiştirme yatırım fonu sınıfı. |
 | [PeriodToDate](./periodtodate) | Dönem için bugüne kadar yapılan katkılar. |
 | [PositionDebt](./positiondebt) | Yatırım pozisyonu borç sınıfı. |
 | [PositionMutualFund](./positionmutualfund) | Yatırım pozisyonu borç sınıfı. |
 | [PositionOption](./positionoption) | Yatırım pozisyonu opsiyon sınıfı. |
 | [PositionOther](./positionother) | Yatırım pozisyonu diğer sınıf. |
-| [PositionStock](./positionstock) | Yatırım pozisyonu stok sınıfı. |
-| [Reinvest](./reinvest) | Gelir sınıfının yeniden yatırımı. |
-| [ReturnOfCapital](./returnofcapital) | Sermaye sınıfının dönüşü. |
-| [SellDebt](./selldebt) | Yatırım satışı borç sınıfı. |
-| [SellMutualFund](./sellmutualfund) | Yatırım satışı yatırım fonu sınıfı. |
-| [SellOption](./selloption) | Yatırım satış opsiyonu sınıfı. |
-| [SellOther](./sellother) | Yatırım, başka türde bir güvenlik sınıfı satar. |
-| [SellStock](./sellstock) | Yatırım hisse senedi sınıfı sat. |
-| [Split](./split) | Yatırım hissesi veya yatırım fonu bölünmüş sınıfı. |
+| [PositionStock](./positionstock) | Yatırım pozisyonu hisse sınıfı. |
+| [Reinvest](./reinvest) | Gelirin yeniden yatırım sınıfı. |
+| [ReturnOfCapital](./returnofcapital) | Sermaye iadesi sınıfı. |
+| [SellDebt](./selldebt) | Yatırım satım borç sınıfı. |
+| [SellMutualFund](./sellmutualfund) | Yatırım satım yatırım fonu sınıfı. |
+| [SellOption](./selloption) | Yatırım satım opsiyon sınıfı. |
+| [SellOther](./sellother) | Yatırım satışı diğer menkul kıymet türü sınıfı. |
+| [SellStock](./sellstock) | Yatırım satışı hisse senedi sınıfı. |
+| [Split](./split) | Yatırım hisse senedi veya yatırım fonu bölünme sınıfı. |
 | [Transfer](./transfer) | Yatırım transfer sınıfı. |
-| [VestInfo](./vestinfo) | Yelek değişim tarihleri. Belirli bir geçmiş, şimdiki veya gelecekteki tarih itibariyle hak kazanma yüzdesini sağlar. |
-| [Withdrawals](./withdrawals) | 401(k) para çekme sınıfı, buna kredi çekme de dahildir. |
-| [YearToDate](./yeartodate) | Bu takvim yılı için bugüne kadarki katkılar. |
-## numaralandırma
+| [VestInfo](./vestinfo) | Hak kazanma değişim tarihleri. Belirli bir geçmiş, mevcut veya gelecekteki tarihe göre hak kazanma yüzdesini sağlar. |
+| [Withdrawals](./withdrawals) | 401(k) çekim sınıfı, bu kredi çekimlerini de içerir. |
+| [YearToDate](./yeartodate) | Bu takvim yılı için bugüne kadar yapılan katkılar. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [BuyEnum](./buyenum) | satın alma türü enum. |
+| [BuyEnum](./buyenum) | Alım türü enum. |
 | [ContributionAmtTypeEnum](./contributionamttypeenum) |  |
 | [ContributionPctTypeEnum](./contributionpcttypeenum) | Katkı yüzde türü enum. |
 | [ContributionTypeEnum](./contributiontypeenum) | Katkı tahsis türü. |
-| [DurationEnum](./durationenum) | Süre numaralandırma. |
-| [IncomeEnum](./incomeenum) | Yatırım gelir türü enum. |
-| [InOutEnum](./inoutenum) | Aktarım eylemi türü enum. |
-| [OptionActionEnum](./optionactionenum) | Seçenek eylem türü enum. |
-| [OptionBuyEnum](./optionbuyenum) | Seçenek satın alma türü enum. |
-| [OptionSellEnum](./optionsellenum) | Seçenek sat enum. |
-| [PositionTypeEnum](./positiontypeenum) | Konum türü numaralandırma. |
-| [RelatedEnum](./relatedenum) | İlgili seçenek işlem türü enum. |
+| [DurationEnum](./durationenum) | Süre enum. |
+| [IncomeEnum](./incomeenum) | Yatırım geliri türü enum. |
+| [InOutEnum](./inoutenum) | Transfer eylem türü enum. |
+| [OptionActionEnum](./optionactionenum) | Opsiyon eylem türü enum. |
+| [OptionBuyEnum](./optionbuyenum) | Opsiyon alım türü enum. |
+| [OptionSellEnum](./optionsellenum) | Opsiyon satım enum. |
+| [PositionTypeEnum](./positiontypeenum) | Pozisyon türü enum. |
+| [RelatedEnum](./relatedenum) | İlgili opsiyon işlem türü enum. |
 | [RestrictionEnum](./restrictionenum) | Kısıtlama enum. |
-| [SecuredEnum](./securedenum) | Güvenli tür enum. |
+| [SecuredEnum](./securedenum) | Güvenceli tür enum. |
 | [SellReasonEnum](./sellreasonenum) | Satış nedeni enum. |
-| [SellTypeEnum](./selltypeenum) | Satış türü numaralandırma. |
+| [SellTypeEnum](./selltypeenum) | Satış türü enum. |
 | [SubAccountEnum](./subaccountenum) | Alt hesap türü enum. |
-| [UnitTypeEnum](./unittypeenum) | Birim türü numaralandırma. |
+| [UnitTypeEnum](./unittypeenum) | Birim türü enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

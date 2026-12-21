@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDelivery
-second_title: Aspose.Finance for .NET API Referansı
+title: "Aspose.Finance.Ofx.BillerDelivery"
+second_title: "Aspose.Finance .NET için API Referansı"
 description: 
 type: docs
 weight: 40
@@ -8,57 +8,57 @@ url: /tr/net/aspose.finance.ofx.billerdelivery/
 ---
 
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [BillDetailRow](./billdetailrow) | Fatura ayrıntısı satır sınıfı. |
-| [BillDetailTable](./billdetailtable) | Fatura ayrıntı tablosu, fatura sahiplerinin müşteriye esnek bir şekilde tablo verileri göndermesine olanak tanır. Tablo, bir telefon faturasından gelen telefon aramalarını veya bir elektrik faturası için elektrik sayacı okumalarını içerebilir. |
+| [BillDetailRow](./billdetailrow) | Bill detail row sınıfı. |
+| [BillDetailTable](./billdetailtable) | Fatura detay tablosu, fatura kesenlerin müşteriye tablo şeklinde verileri esnek bir şekilde göndermesini sağlar. Tablo, telefon faturasından telefon aramaları ya da bir hizmet faturasından elektrik sayacı okumalarını içerebilir. |
 | [BillPaymentStatus](./billpaymentstatus) | Fatura ödeme durumu sınıfı. |
-| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Fatura Ödeme Durumu Sayım sınıfı. |
+| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Fatura ödeme durumu sayımları sınıfı. |
 | [BillStatus](./billstatus) | Fatura durumu sınıfı. |
-| [BillStatusCounts](./billstatuscounts) | Fatura durumu sınıfı sayar. |
-| [BillStatusModRequest](./billstatusmodrequest) | Fatura durumu değişiklik isteği sınıfı. |
-| [BillStatusModResponse](./billstatusmodresponse) | Fatura durumu değişiklik yanıt sınıfı. |
-| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Fatura durumu değişiklik işlem isteği sınıfı. |
-| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Fatura durumu değişikliği işlem yanıt sınıfı. |
-| [BillTableStructureRequest](./billtablestructurerequest) | Tablo yapısı istek sınıfı. |
-| [BillTableStructureResponse](./billtablestructureresponse) | Tablo yapısı yanıt sınıfı. |
-| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Fatura tablosu yapısı işlem isteği sınıfı. |
-| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Fatura tablosu yapısı işlem yanıt sınıfı. |
-| [ColumnDefinition](./columndefinition) | Sütun tanımlama sınıfı. |
-| [PresentmentBillInfo](./presentmentbillinfo) | Fatura Bilgileri sınıfı. |
+| [BillStatusCounts](./billstatuscounts) | Fatura durumu sayımları sınıfı. |
+| [BillStatusModRequest](./billstatusmodrequest) | Fatura durumu değişikliği isteği sınıfı. |
+| [BillStatusModResponse](./billstatusmodresponse) | Fatura durumu değişikliği yanıtı sınıfı. |
+| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Fatura durumu değişikliği işlem isteği sınıfı. |
+| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Fatura durumu değişikliği işlem yanıtı sınıfı. |
+| [BillTableStructureRequest](./billtablestructurerequest) | Tablo yapısı isteği sınıfı. |
+| [BillTableStructureResponse](./billtablestructureresponse) | Tablo yapısı yanıtı sınıfı. |
+| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Fatura tablo yapısı işlem isteği sınıfı. |
+| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Fatura tablo yapısı işlem yanıtı sınıfı. |
+| [ColumnDefinition](./columndefinition) | Sütun tanımı sınıfı. |
+| [PresentmentBillInfo](./presentmentbillinfo) | Fatura Bilgisi sınıfı. |
 | [PresentmentCounts](./presentmentcounts) | Fatura Sayımları sınıfı. |
-| [PresentmentDeliveryId](./presentmentdeliveryid) | Bu sınıf, bir fatura teslimatı örneğini tanımlar ve faturanın ne zaman görüldüğünü önerir. |
-| [PresentmentDetail](./presentmentdetail) | Sunum ayrıntı sınıfı. |
-| [PresentmentDetailRequest](./presentmentdetailrequest) | Fatura ayrıntısı istek sınıfı. |
-| [PresentmentDetailResponse](./presentmentdetailresponse) | Fatura ayrıntısı yanıt sınıfı. |
-| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Fatura ayrıntısı işlem isteği sınıfı. |
-| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Fatura ayrıntısı işlem yanıt sınıfı. |
-| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Grup hesabı bilgileri işlem isteği sınıfı. Bu sınıf, istemcinin tek bir kullanıcı için mi yoksa bir grup kullanıcı için mi hesap bilgisi istediğini belirtir. |
-| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Grup hesabı bilgileri işlem yanıt sınıfı. |
-| [PresentmentListRequest](./presentmentlistrequest) | Fatura listesi istek sınıfı. Müşteri, bir fatura yayıncısından tarih aralığına göre fatura talep ediyor. |
+| [PresentmentDeliveryId](./presentmentdeliveryid) | Bu sınıf bir fatura teslimat örneğini tanımlar ve faturanın ne zaman görüldüğünü önerir. |
+| [PresentmentDetail](./presentmentdetail) | Sunum detayı sınıfı. |
+| [PresentmentDetailRequest](./presentmentdetailrequest) | Fatura detay isteği sınıfı. |
+| [PresentmentDetailResponse](./presentmentdetailresponse) | Fatura detay yanıtı sınıfı. |
+| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Fatura detay işlem isteği sınıfı. |
+| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Fatura detay işlem yanıtı sınıfı. |
+| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Grup hesap bilgisi işlem isteği sınıfı. Bu sınıf, istemcinin tek bir kullanıcı için mi yoksa bir grup kullanıcı için mi hesap bilgisi istediğini belirtir. |
+| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Grup hesap bilgisi işlem yanıtı sınıfı. |
+| [PresentmentListRequest](./presentmentlistrequest) | Fatura listesi isteği sınıfı. İstemci, bir fatura yayıncısından tarih aralığına göre faturalar talep eder. |
 | [PresentmentListResponse](./presentmentlistresponse) | Fatura listesi yanıt sınıfı. |
 | [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | Fatura listesi işlem isteği sınıfı. |
-| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Fatura listesi işlem yanıt sınıfı. |
-| [PresentmentMailRequest](./presentmentmailrequest) | Fatura ibrazı posta isteği sınıfı. |
-| [PresentmentMailResponse](./presentmentmailresponse) | Fatura sunumu posta yanıt sınıfı. |
-| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Fatura sunumu posta senkronizasyon isteği sınıfı. |
-| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Fatura sunumu posta senkronizasyon yanıt sınıfı. |
-| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Fatura ibraz postası işlem istek sınıfı. |
-| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Fatura ibraz postası işlem yanıt sınıfı. |
+| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Fatura listesi işlem yanıtı sınıfı. |
+| [PresentmentMailRequest](./presentmentmailrequest) | Fatura sunum posta isteği sınıfı. |
+| [PresentmentMailResponse](./presentmentmailresponse) | Fatura sunum posta yanıtı sınıfı. |
+| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Fatura sunum posta senkronizasyon isteği sınıfı. |
+| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Fatura sunum posta senkronizasyon yanıtı sınıfı. |
+| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Fatura sunum posta işlemi isteği sınıfı. |
+| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Fatura sunum posta işlemi yanıtı sınıfı. |
 | [PresentmentNotifyRequest](./presentmentnotifyrequest) | Teslimat bildirimi isteği sınıfı. |
-| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Teslimat bildirimi yanıt sınıfı. |
-| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Teslimat bildirimi işlem isteği sınıfı. |
-| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Teslimat bildirimi işlem yanıt sınıfı. |
-| [StatementImage](./statementimage) | Sınıf, HTML olarak faturanın tam olarak oluşturulmuş bir görüntüsüne işaret eden bir veya daha fazla URL sağlar. |
-## numaralandırma
+| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Teslimat bildirimi yanıtı sınıfı. |
+| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Teslimat bildirimi işlemi isteği sınıfı. |
+| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Teslimat bildirimi işlemi yanıtı sınıfı. |
+| [StatementImage](./statementimage) | Sınıf, faturanın tam olarak render edilmiş bir görüntüsüne, HTML olarak işaret eden bir veya daha fazla URL sağlar. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Fatura ödeme durum kodu enum. |
+| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Fatura ödeme durumu kodu enum. |
 | [BillStatusCodeEnum](./billstatuscodeenum) | Fatura durumu kodu enum. |
-| [BillTypeEnum](./billtypeenum) | Fatura türü numaralandırma. |
-| [StatusModByEnum](./statusmodbyenum) | Durum enum. tarafından değiştirildi |
+| [BillTypeEnum](./billtypeenum) | Fatura türü enum. |
+| [StatusModByEnum](./statusmodbyenum) | Durum değiştiren tarafından enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

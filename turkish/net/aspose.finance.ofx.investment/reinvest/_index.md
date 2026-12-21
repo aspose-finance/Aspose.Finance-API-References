@@ -1,49 +1,49 @@
 ---
-title: Reinvest
-second_title: Aspose.Finance for .NET API Referansı
-description: Gelir sınıfının yeniden yatırımı.
+title: "Yeniden Yatır"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Gelirin yeniden yatırım sınıfı."
 type: docs
-weight: 3430
+weight: 3440
 url: /tr/net/aspose.finance.ofx.investment/reinvest/
 ---
 ## Reinvest class
 
-Gelir sınıfının yeniden yatırımı.
+Gelirin yeniden yatırım sınıfı.
 
 ```csharp
 public class Reinvest : AbstractInvestmentTransaction
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Reinvest](reinvest)() | Yeni bir örneğini başlatır[`Reinvest`](../reinvest) sınıf. |
+| [Reinvest](reinvest)() | Yeni bir [`Reinvest`](../reinvest) sınıf örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Commission](../../aspose.finance.ofx.investment/reinvest/commission) { get; set; } | İşlem komisyonunu alır veya ayarlar. |
-| [Currency](../../aspose.finance.ofx.investment/reinvest/currency) { get; set; } | Alır veya ayarlar[`Currency`](./currency) . |
-| [Fees](../../aspose.finance.ofx.investment/reinvest/fees) { get; set; } | Ticarete uygulanan ücretleri alır veya ayarlar. |
+| [Currency](../../aspose.finance.ofx.investment/reinvest/currency) { get; set; } | [`Currency`](./currency) öğesini alır veya ayarlar. |
+| [Fees](../../aspose.finance.ofx.investment/reinvest/fees) { get; set; } | İşleme uygulanan ücretleri alır veya ayarlar. |
 | [IncomeType](../../aspose.finance.ofx.investment/reinvest/incometype) { get; set; } | Yatırım gelirinin türünü alır veya ayarlar. |
 | [Investment401kSource](../../aspose.finance.ofx.investment/reinvest/investment401ksource) { get; set; } | Bu işlem için para kaynağını alır veya ayarlar. |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | Alır veya ayarlar[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) . |
-| [Load](../../aspose.finance.ofx.investment/reinvest/load) { get; set; } | İşlemdeki yükü alır veya ayarlar. |
-| [OriginCurrency](../../aspose.finance.ofx.investment/reinvest/origincurrency) { get; set; } | Kökeni alır veya ayarlar[`Currency`](./currency) . |
-| [SecurityId](../../aspose.finance.ofx.investment/reinvest/securityid) { get; set; } | Alır veya ayarlar[`SecurityId`](./securityid) . |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) nesnesini alır veya ayarlar. |
+| [Load](../../aspose.finance.ofx.investment/reinvest/load) { get; set; } | İşlem üzerindeki yükü alır veya ayarlar. |
+| [OriginCurrency](../../aspose.finance.ofx.investment/reinvest/origincurrency) { get; set; } | Köken [`Currency`](./currency) birimini alır veya ayarlar. |
+| [SecurityId](../../aspose.finance.ofx.investment/reinvest/securityid) { get; set; } | [`SecurityId`](./securityid) değerini alır veya ayarlar. |
 | [SubAccountSecurity](../../aspose.finance.ofx.investment/reinvest/subaccountsecurity) { get; set; } | Güvenlik için alt hesap türünü alır veya ayarlar. |
-| [Taxes](../../aspose.finance.ofx.investment/reinvest/taxes) { get; set; } | Ticaretteki vergileri alır veya ayarlar. |
-| [TaxExempt](../../aspose.finance.ofx.investment/reinvest/taxexempt) { get; set; } | Vergiden muaf işlem olup olmadığını alır veya ayarlar. |
+| [Taxes](../../aspose.finance.ofx.investment/reinvest/taxes) { get; set; } | İşlem üzerindeki vergileri alır veya ayarlar. |
+| [TaxExempt](../../aspose.finance.ofx.investment/reinvest/taxexempt) { get; set; } | Vergiden muaf bir işlem olup olmadığını alır veya ayarlar. |
 | [Total](../../aspose.finance.ofx.investment/reinvest/total) { get; set; } | İşlem toplamını alır veya ayarlar. |
-| [UnitPrice](../../aspose.finance.ofx.investment/reinvest/unitprice) { get; set; } | Yaygın olarak belirtilen birim başına fiyatı alır veya ayarlar. İşaretleme/işaretleme içermez. Hisse senetleri, yatırım fonları ve diğerleri için hisse fiyatı. Tahviller için par yüzdesi. Seçenekler için hisse başına (sözleşme değil). |
-| [Units](../../aspose.finance.ofx.investment/reinvest/units) { get; set; } | Birimleri alır veya ayarlar. Stok bölmeleri dışındaki güvenlik tabanlı eylemler için. Hisse senetleri, yatırım fonları ve diğerleri için hisse senetleri. Tahviller için nominal değer. Seçenekler için sözleşmeler. |
+| [UnitPrice](../../aspose.finance.ofx.investment/reinvest/unitprice) { get; set; } | Yaygın olarak alıntılanan birim başına fiyatı alır veya ayarlar. Marj/İndirim içermez. Hisse senetleri, yatırım fonları ve diğerleri için hisse fiyatı. Tahviller için nominal yüzde. Opsiyonlar için hisse başına (sözleşme değil) fiyat. |
+| [Units](../../aspose.finance.ofx.investment/reinvest/units) { get; set; } | Birimleri alır veya ayarlar. Hisse bölünmeleri dışındaki güvenlik temelli işlemler için. Hisse senetleri, yatırım fonları ve diğerleri için paylar. Tahviller için nominal değer. Opsiyonlar için sözleşmeler. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
-* ad alanı [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

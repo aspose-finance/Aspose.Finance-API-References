@@ -1,45 +1,45 @@
 ---
-title: InlineNonfraction
-second_title: Aspose.Finance for .NET API Referansı
-description: Bu sınıf satır içi XBRL belgesinde fractionItemType olmayan XBRL sayısal öğesi içindir.
+title: "InlineNonfraction"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bu sınıf, satır içi XBRL belgesinde fractionItemType olmayan XBRL sayısal öğesi için kullanılır."
 type: docs
-weight: 7700
+weight: 7740
 url: /tr/net/aspose.finance.xbrl.inline/inlinenonfraction/
 ---
 ## InlineNonfraction class
 
-Bu sınıf, satır içi XBRL belgesinde fractionItemType olmayan XBRL sayısal öğesi içindir.
+Bu sınıf, satır içi XBRL belgesinde fractionItemType olmayan XBRL sayısal öğesi için kullanılır.
 
 ```csharp
 public class InlineNonfraction : InlineFact
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonfraction/contextref) { get; set; } | Referansı alır veya ayarlar.[`Context`](../../aspose.finance.xbrl/context) arasında[`InlineNonfraction`](../inlinenonfraction) . |
-| [Decimals](../../aspose.finance.xbrl.inline/inlinenonfraction/decimals) { get; set; } | Ondalık sayıyı alır veya ayarlar.[`InlineNonfraction`](../inlinenonfraction) . |
-| [Format](../../aspose.finance.xbrl.inline/inlinenonfraction/format) { get; set; } | Dosyanın biçimini alır veya ayarlar.[`InlineNonfraction`](../inlinenonfraction) . |
+| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonfraction/contextref) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin [`Context`](../../aspose.finance.xbrl/context) referansını. |
+| [Decimals](../../aspose.finance.xbrl.inline/inlinenonfraction/decimals) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin ondalığını. |
+| [Format](../../aspose.finance.xbrl.inline/inlinenonfraction/format) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin biçimini. |
 | [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Bu gerçeğin gizli olup olmadığını alır veya ayarlar. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Satır içi gerçeğin kimliğini alır veya ayarlar. |
-| [InfiniteDecimals](../../aspose.finance.xbrl.inline/inlinenonfraction/infinitedecimals) { get; set; } | Sonsuz ondalık sayıya sahip olup olmadığını alır veya ayarlar. |
-| [InfinitePrecision](../../aspose.finance.xbrl.inline/inlinenonfraction/infiniteprecision) { get; set; } | Sonsuz kesinliğe sahip olup olmadığını alır veya ayarlar. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Satır içi olgunun nitelikli adını alır veya ayarlar. |
-| [Order](../../aspose.finance.xbrl.inline/inlinenonfraction/order) { get; set; } | Sırasını alır veya ayarlar.[`InlineNonfraction`](../inlinenonfraction) . |
-| [Precision](../../aspose.finance.xbrl.inline/inlinenonfraction/precision) { get; set; } | [`InlineNonfraction`](../inlinenonfraction) . |
-| [Scale](../../aspose.finance.xbrl.inline/inlinenonfraction/scale) { get; set; } | [`InlineNonfraction`](../inlinenonfraction) . |
-| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept) { get; } | [`InlineNonfraction`](../inlinenonfraction) . |
-| [Sign](../../aspose.finance.xbrl.inline/inlinenonfraction/sign) { get; set; } | İşaretini alır veya ayarlar.[`InlineNonfraction`](../inlinenonfraction) . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinenonfraction/targetid) { get; set; } | Hedef kimliğini alır veya ayarlar[`InlineNonfraction`](../inlinenonfraction) . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonfraction/tuplerefid) { get; set; } | [`InlineNonfraction`](../inlinenonfraction) . |
-| [UnitRef](../../aspose.finance.xbrl.inline/inlinenonfraction/unitref) { get; set; } | Referansı alır veya ayarlar.[`Unit`](../../aspose.finance.xbrl/unit) arasında[`InlineNonfraction`](../inlinenonfraction) . |
-| [Value](../../aspose.finance.xbrl.inline/inlinenonfraction/value) { get; set; } | Değeri alır veya ayarlar[`InlineNonfraction`](../inlinenonfraction) . |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Inline gerçeğin kimliğini alır veya ayarlar. |
+| [InfiniteDecimals](../../aspose.finance.xbrl.inline/inlinenonfraction/infinitedecimals) { get; set; } | Alır veya ayarlar sınırsız ondalığa sahip olup olmadığını. |
+| [InfinitePrecision](../../aspose.finance.xbrl.inline/inlinenonfraction/infiniteprecision) { get; set; } | Alır veya ayarlar sınırsız hassasiyete sahip olup olmadığını. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Inline gerçeğin nitelikli adını alır veya ayarlar. |
+| [Order](../../aspose.finance.xbrl.inline/inlinenonfraction/order) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin sırasını. |
+| [Precision](../../aspose.finance.xbrl.inline/inlinenonfraction/precision) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin hassasiyetini. |
+| [Scale](../../aspose.finance.xbrl.inline/inlinenonfraction/scale) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin ölçeğini. |
+| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept) { get; } | Alır [`InlineNonfraction`](../inlinenonfraction) öğesinin kavramını. |
+| [Sign](../../aspose.finance.xbrl.inline/inlinenonfraction/sign) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin işaretini. |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinenonfraction/targetid) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin hedef kimliğini. |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonfraction/tuplerefid) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin tuple referans kimliğini. |
+| [UnitRef](../../aspose.finance.xbrl.inline/inlinenonfraction/unitref) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin [`Unit`](../../aspose.finance.xbrl/unit) referansını. |
+| [Value](../../aspose.finance.xbrl.inline/inlinenonfraction/value) { get; set; } | Alır veya ayarlar [`InlineNonfraction`](../inlinenonfraction) öğesinin değerini. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [InlineFact](../inlinefact)
-* ad alanı [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

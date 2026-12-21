@@ -1,44 +1,44 @@
 ---
-title: BankResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Referansı
-description: Banka yanıt mesajları sürüm 1 sınıfını belirledi.
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bank response messages set version 1 sınıfı."
 type: docs
 weight: 810
 url: /tr/net/aspose.finance.ofx/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 class
 
-Banka yanıt mesajları, sürüm 1 sınıfını belirledi.
+Bank response messages set version 1 sınıfı.
 
 ```csharp
 public class BankResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | Yeni bir örneğini başlatır[`BankResponseMessageSetV1`](../bankresponsemessagesetv1) sınıf. |
+| [BankResponseMessageSetV1](bankresponsemessagesetv1)() | Yeni bir [`BankResponseMessageSetV1`](../bankresponsemessagesetv1) sınıf örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BankMailSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailsyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`BankMailSyncResponse`](../../aspose.finance.ofx.bank/bankmailsyncresponse) . |
-| [BankMailTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailtransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`BankMailTransactionResponse`](../../aspose.finance.ofx.bank/bankmailtransactionresponse) . |
-| [IntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intrasyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`IntraSyncResponse`](../../aspose.finance.ofx.bank/intrasyncresponse) . |
-| [IntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intratransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`IntraTransactionResponse`](../../aspose.finance.ofx.bank/intratransactionresponse) . |
-| [RecurringIntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringIntraSyncResponse`](../../aspose.finance.ofx.bank/recurringintrasyncresponse) . |
-| [RecurringIntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintratransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringIntraTransactionResponse`](../../aspose.finance.ofx.bank/recurringintratransactionresponse) . |
-| [StatementEndTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementendtransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`StatementEndTransactionResponse`](../../aspose.finance.ofx.bank/statementendtransactionresponse) . |
-| [StatementTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementtransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`StatementTransactionResponse`](../../aspose.finance.ofx.bank/statementtransactionresponse) . |
-| [StopCheckSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`StopCheckSyncResponse`](../../aspose.finance.ofx.bank/stopchecksyncresponse) . |
-| [StopCheckTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`StopCheckTransactionResponse`](../../aspose.finance.ofx.bank/stopchecktransactionresponse) . |
+| [BankMailSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailsyncresponses) { get; set; } | [`BankMailSyncResponse`](../../aspose.finance.ofx.bank/bankmailsyncresponse) koleksiyonunu alır veya ayarlar. |
+| [BankMailTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/bankmailtransactionresponses) { get; set; } | [`BankMailTransactionResponse`](../../aspose.finance.ofx.bank/bankmailtransactionresponse) koleksiyonunu alır veya ayarlar. |
+| [IntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intrasyncresponses) { get; set; } | [`IntraSyncResponse`](../../aspose.finance.ofx.bank/intrasyncresponse) koleksiyonunu alır veya ayarlar. |
+| [IntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/intratransactionresponses) { get; set; } | [`IntraTransactionResponse`](../../aspose.finance.ofx.bank/intratransactionresponse) koleksiyonunu alır veya ayarlar. |
+| [RecurringIntraSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintrasyncresponses) { get; set; } | [`RecurringIntraSyncResponse`](../../aspose.finance.ofx.bank/recurringintrasyncresponse) koleksiyonunu alır veya ayarlar. |
+| [RecurringIntraTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/recurringintratransactionresponses) { get; set; } | [`RecurringIntraTransactionResponse`](../../aspose.finance.ofx.bank/recurringintratransactionresponse) koleksiyonunu alır veya ayarlar. |
+| [StatementEndTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementendtransactionresponses) { get; set; } | [`StatementEndTransactionResponse`](../../aspose.finance.ofx.bank/statementendtransactionresponse) koleksiyonunu alır veya ayarlar. |
+| [StatementTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/statementtransactionresponses) { get; set; } | [`StatementTransactionResponse`](../../aspose.finance.ofx.bank/statementtransactionresponse) koleksiyonunu alır veya ayarlar. |
+| [StopCheckSyncResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecksyncresponses) { get; set; } | [`StopCheckSyncResponse`](../../aspose.finance.ofx.bank/stopchecksyncresponse) koleksiyonunu alır veya ayarlar. |
+| [StopCheckTransactionResponses](../../aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses) { get; set; } | [`StopCheckTransactionResponse`](../../aspose.finance.ofx.bank/stopchecktransactionresponse) koleksiyonunu alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

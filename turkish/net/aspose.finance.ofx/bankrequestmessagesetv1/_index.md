@@ -1,44 +1,44 @@
 ---
-title: BankRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Referansı
-description: Banka istek mesajları sürüm 1 sınıfını belirledi.
+title: "BankRequestMessageSetV1"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bank request messages set version 1 sınıfı."
 type: docs
 weight: 800
 url: /tr/net/aspose.finance.ofx/bankrequestmessagesetv1/
 ---
 ## BankRequestMessageSetV1 class
 
-Banka istek mesajları, sürüm 1 sınıfını belirledi.
+Bank request messages set version 1 sınıfı.
 
 ```csharp
 public class BankRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BankRequestMessageSetV1](bankrequestmessagesetv1)() | Yeni bir örneğini başlatır[`BankRequestMessageSetV1`](../bankrequestmessagesetv1) sınıf. |
+| [BankRequestMessageSetV1](bankrequestmessagesetv1)() | Yeni bir [`BankRequestMessageSetV1`](../bankrequestmessagesetv1) sınıf örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BankMailSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailsyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`BankMailSyncRequest`](../../aspose.finance.ofx.bank/bankmailsyncrequest) . |
-| [BankMailTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`BankMailTransactionRequest`](../../aspose.finance.ofx.bank/bankmailtransactionrequest) . |
-| [IntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intrasyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`IntraSyncRequest`](../../aspose.finance.ofx.bank/intrasyncrequest) . |
-| [IntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`IntraTransactionRequest`](../../aspose.finance.ofx.bank/intratransactionrequest) . |
-| [RecurringIntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintrasyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringIntraSyncRequest`](../../aspose.finance.ofx.bank/recurringintrasyncrequest) . |
-| [RecurringIntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintratransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringIntraTransactionRequest`](../../aspose.finance.ofx.bank/recurringintratransactionrequest) . |
-| [StatementEndTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementendtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`StatementEndTransactionRequest`](../../aspose.finance.ofx.bank/statementendtransactionrequest) . |
-| [StatementTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`StatementTransactionRequest`](../../aspose.finance.ofx.bank/statementtransactionrequest) . |
-| [StopCheckSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`StopCheckSyncRequest`](../../aspose.finance.ofx.bank/stopchecksyncrequest) . |
-| [StopCheckTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`StopCheckTransactionRequest`](../../aspose.finance.ofx.bank/stopchecktransactionrequest) . |
+| [BankMailSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailsyncrequests) { get; set; } | [`BankMailSyncRequest`](../../aspose.finance.ofx.bank/bankmailsyncrequest) koleksiyonunu alır veya ayarlar. |
+| [BankMailTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/bankmailtransactionrequests) { get; set; } | [`BankMailTransactionRequest`](../../aspose.finance.ofx.bank/bankmailtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [IntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intrasyncrequests) { get; set; } | [`IntraSyncRequest`](../../aspose.finance.ofx.bank/intrasyncrequest) koleksiyonunu alır veya ayarlar. |
+| [IntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests) { get; set; } | [`IntraTransactionRequest`](../../aspose.finance.ofx.bank/intratransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [RecurringIntraSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintrasyncrequests) { get; set; } | [`RecurringIntraSyncRequest`](../../aspose.finance.ofx.bank/recurringintrasyncrequest) koleksiyonunu alır veya ayarlar. |
+| [RecurringIntraTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/recurringintratransactionrequests) { get; set; } | [`RecurringIntraTransactionRequest`](../../aspose.finance.ofx.bank/recurringintratransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [StatementEndTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementendtransactionrequests) { get; set; } | [`StatementEndTransactionRequest`](../../aspose.finance.ofx.bank/statementendtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [StatementTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests) { get; set; } | [`StatementTransactionRequest`](../../aspose.finance.ofx.bank/statementtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [StopCheckSyncRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecksyncrequests) { get; set; } | [`StopCheckSyncRequest`](../../aspose.finance.ofx.bank/stopchecksyncrequest) koleksiyonunu alır veya ayarlar. |
+| [StopCheckTransactionRequests](../../aspose.finance.ofx/bankrequestmessagesetv1/stopchecktransactionrequests) { get; set; } | [`StopCheckTransactionRequest`](../../aspose.finance.ofx.bank/stopchecktransactionrequest) koleksiyonunu alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

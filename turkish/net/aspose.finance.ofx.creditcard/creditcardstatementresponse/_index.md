@@ -1,7 +1,7 @@
 ---
-title: CreditCardStatementResponse
-second_title: Aspose.Finance for .NET API Referansı
-description: Kredi kartı indirme yanıt sınıfı.
+title: "CreditCardStatementResponse"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Kredi kartı indirme yanıt sınıfı."
 type: docs
 weight: 2010
 url: /tr/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/
@@ -14,33 +14,33 @@ Kredi kartı indirme yanıt sınıfı.
 public class CreditCardStatementResponse
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [CreditCardStatementResponse](creditcardstatementresponse)() | Yeni bir örneğini başlatır[`CreditCardStatementResponse`](../creditcardstatementresponse) sınıf. |
+| [CreditCardStatementResponse](creditcardstatementresponse)() | Yeni bir [`CreditCardStatementResponse`](../creditcardstatementresponse) sınıfı örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance) { get; set; } | Kimden alır veya ayarlar[`AvailableBalance`](./availablebalance) . |
-| [BalanceList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/balancelist) { get; set; } | Koleksiyonunu alır veya ayarlar[`Balance`](../../aspose.finance.ofx/balance) . |
-| [BankTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist) { get; set; } | Kimden alır veya ayarlar[`BankTransactionList`](./banktransactionlist) . |
-| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount) { get; set; } | İndirme sırasında nakit avanslar için geçerli bakiye tutarını alır veya ayarlar. |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardaccountfrom) { get; set; } | Kimden alır veya ayarlar[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) . |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/currency) { get; set; } | İfade için varsayılan para birimini alır veya ayarlar. |
-| [InterestRateCash](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash) { get; set; } | İndirme sırasında geçerli olan nakit avanslar için geçerli faiz oranını alır veya ayarlar. |
-| [InterestRatePurchases](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratepurchases) { get; set; } | İndirme sırasında geçerli olan satın almalar için geçerli faiz oranını alır veya ayarlar. |
-| [InterestRateTransfer](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratetransfer) { get; set; } | İndirme sırasında geçerli olan bakiye transferleri için geçerli faiz oranını alır veya ayarlar. |
-| [LedgerBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance) { get; set; } | Kimden alır veya ayarlar[`LedgerBalance`](./ledgerbalance) . |
+| [AvailableBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance) { get; set; } | Alır veya ayarlar [`AvailableBalance`](./availablebalance) kaynağını. |
+| [BalanceList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/balancelist) { get; set; } | Alır veya ayarlar [`Balance`](../../aspose.finance.ofx/balance) koleksiyonunu. |
+| [BankTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist) { get; set; } | Alır veya ayarlar [`BankTransactionList`](./banktransactionlist) kaynağını. |
+| [CashAdvanceBalanceAmount](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount) { get; set; } | İndirme zamanında nakit avanslar için mevcut bakiye tutarını alır veya ayarlar. |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardaccountfrom) { get; set; } | Alır veya ayarlar [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) kaynağını. |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/currency) { get; set; } | Ekstre için varsayılan para birimini alır veya ayarlar. |
+| [InterestRateCash](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratecash) { get; set; } | İndirme sırasında geçerli nakit avanslar için mevcut faiz oranını alır veya ayarlar. |
+| [InterestRatePurchases](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratepurchases) { get; set; } | İndirme sırasında geçerli alışverişler için mevcut faiz oranını alır veya ayarlar. |
+| [InterestRateTransfer](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratetransfer) { get; set; } | İndirme sırasında geçerli bakiye transferleri için mevcut faiz oranını alır veya ayarlar. |
+| [LedgerBalance](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/ledgerbalance) { get; set; } | Alır veya ayarlar [`LedgerBalance`](./ledgerbalance) kaynağını. |
 | [MarketingInformation](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/marketinginformation) { get; set; } | Pazarlama bilgilerini alır veya ayarlar. |
-| [PendingTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist) { get; set; } | Kimden alır veya ayarlar[`PendingTransactionList`](./pendingtransactionlist) . |
-| [RewardInfo](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo) { get; set; } | Alır veya ayarlar[`RewardInfoType`](../../aspose.finance.ofx/rewardinfotype) . |
+| [PendingTransactionList](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist) { get; set; } | Alır veya ayarlar [`PendingTransactionList`](./pendingtransactionlist) kaynağını. |
+| [RewardInfo](../../aspose.finance.ofx.creditcard/creditcardstatementresponse/rewardinfo) { get; set; } | Alır veya ayarlar [`RewardInfoType`](../../aspose.finance.ofx/rewardinfotype) öğesini. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

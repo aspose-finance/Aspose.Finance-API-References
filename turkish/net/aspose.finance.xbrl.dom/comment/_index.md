@@ -1,59 +1,59 @@
 ---
-title: Comment
-second_title: Aspose.Finance for .NET API Referansı
-description: CharacterData öğesinden devralır ve bir yorumun içeriğini temsil eder.
+title: "Yorum"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "CharacterData'dan miras alır ve bir yorumun içeriğini temsil eder."
 type: docs
-weight: 6650
+weight: 6680
 url: /tr/net/aspose.finance.xbrl.dom/comment/
 ---
 ## Comment class
 
-CharacterData öğesinden devralır ve bir yorumun içeriğini temsil eder.
+CharacterData'dan miras alır ve bir yorumun içeriğini temsil eder.
 
 ```csharp
 public class Comment : CharacterData
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Bu düğümün mutlak temel URI'sini alır veya uygulama mutlak bir URI alamazsa null değerini alır. |
+| virtual [BaseURI](../../aspose.finance.xbrl.dom/node/baseuri) { get; } | Bu düğümün mutlak temel URI'sını alır; uygulama mutlak bir URI elde edemezse null döner. |
 | [ChildNodes](../../aspose.finance.xbrl.dom/node/childnodes) { get; } | Alt düğümleri alır. |
-| [Data](../../aspose.finance.xbrl.dom/characterdata/data) { get; set; } | Bu arabirimi uygulayan düğümün karakter verilerini alır veya ayarlar. |
-| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Bu düğümün ilk çocuğunu alır. Böyle bir düğüm yoksa, bu null değerini döndürür. |
-| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Bu düğümün alt öğesi olup olmadığını alır. |
-| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Bu düğümün son çocuğunu alır. Böyle bir düğüm yoksa, bu null değerini döndürür. |
-| [Length](../../aspose.finance.xbrl.dom/characterdata/length) { get; } | Veriler aracılığıyla kullanılabilen 16 bitlik birimlerin sayısını alır. Bu, sıfır değerine sahip olabilir, yani, CharacterData düğümleri boş olabilir. |
-| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Bu düğümün nitelikli adının yerel bölümünü alır. |
-| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Bu düğümün ad alanı URI'sini alır. |
-| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Bu düğümden hemen sonraki düğümü alır. Böyle bir düğüm yoksa, bu null değerini döndürür. |
+| [Data](../../aspose.finance.xbrl.dom/characterdata/data) { get; set; } | Bu arayüzü uygulayan düğümün karakter verisini alır veya ayarlar. |
+| [FirstChild](../../aspose.finance.xbrl.dom/node/firstchild) { get; } | Bu düğümün ilk çocuğunu alır. Böyle bir düğüm yoksa null döner. |
+| [HasChildNodes](../../aspose.finance.xbrl.dom/node/haschildnodes) { get; } | Bu düğümün herhangi bir çocuğu olup olmadığını alır. |
+| [LastChild](../../aspose.finance.xbrl.dom/node/lastchild) { get; } | Bu düğümün son çocuğunu alır. Böyle bir düğüm yoksa null döner. |
+| [Length](../../aspose.finance.xbrl.dom/characterdata/length) { get; } | Veri aracılığıyla erişilebilen 16-bit birimlerin sayısını alır. Bu değer sıfır olabilir, yani CharacterData düğümleri boş olabilir. |
+| virtual [LocalName](../../aspose.finance.xbrl.dom/node/localname) { get; } | Bu düğümün nitelikli adının yerel kısmını alır. |
+| virtual [NamespaceURI](../../aspose.finance.xbrl.dom/node/namespaceuri) { get; } | Bu düğümün ad alanı URI'sını alır. |
+| [NextSibling](../../aspose.finance.xbrl.dom/node/nextsibling) { get; } | Bu düğümü hemen izleyen düğümü alır. Böyle bir düğüm yoksa null döner. |
 | override [NodeName](../../aspose.finance.xbrl.dom/comment/nodename) { get; } | Yorumun düğüm adını alır. |
-| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Düğüm türünü alır. |
-| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Türüne bağlı olarak bu düğümün değerini alır veya ayarlar. |
+| [NodeType](../../aspose.finance.xbrl.dom/node/nodetype) { get; } | Düğüm tipini alır. |
+| virtual [NodeValue](../../aspose.finance.xbrl.dom/node/nodevalue) { get; set; } | Bu düğümün değerini, tipine bağlı olarak alır veya ayarlar. |
 | [OwnerDocument](../../aspose.finance.xbrl.dom/node/ownerdocument) { get; } | Bu düğümle ilişkili belge nesnesini alır. |
 | [ParentNode](../../aspose.finance.xbrl.dom/node/parentnode) { get; } | Üst düğümü alır. |
 | virtual [Prefix](../../aspose.finance.xbrl.dom/node/prefix) { get; set; } | Bu düğümün ad alanı önekini alır veya ayarlar. |
-| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Bu düğümden hemen önceki düğümü alır. Böyle bir düğüm yoksa, bu null değerini döndürür. |
-| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Bu düğümün ve onun soyundan gelenlerin metin içeriğini alır veya ayarlar. |
+| [PreviousSibling](../../aspose.finance.xbrl.dom/node/previoussibling) { get; } | Bu düğümden hemen önce gelen düğümü alır. Böyle bir düğüm yoksa, bu null döndürür. |
+| virtual [TextContent](../../aspose.finance.xbrl.dom/node/textcontent) { get; set; } | Bu düğümün ve alt düğümlerinin metin içeriğini alır veya ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | newChild düğümünü bu düğümün alt öğeleri listesinin sonuna ekler. |
-| virtual [AppendData](../../aspose.finance.xbrl.dom/characterdata/appenddata)(string) | Dizeyi, düğümün karakter verilerinin sonuna ekler. |
-| virtual [DeleteData](../../aspose.finance.xbrl.dom/characterdata/deletedata)(int, int) | Düğümdeki bir dizi içeriği kaldırır. |
-| virtual [InsertData](../../aspose.finance.xbrl.dom/characterdata/insertdata)(int, string) | Belirtilen uzaklığa bir dize ekler. |
-| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | Eski alt öğe tarafından belirtilen alt düğümü alt öğe listesinden kaldırır. |
-| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Alt düğüm eski alt öğesini, alt öğe listesinde yeni alt öğeyle değiştirir ve eski alt düğümü döndürür. |
-| virtual [ReplaceData](../../aspose.finance.xbrl.dom/characterdata/replacedata)(int, int, string) | Belirtilen uzaklıktan başlayan karakterleri belirtilen dizeyle değiştirir. |
-| virtual [Substring](../../aspose.finance.xbrl.dom/characterdata/substring)(int, int) | Düğümden bir dizi veri çıkarır. |
+| [AppendChild](../../aspose.finance.xbrl.dom/node/appendchild)(Node) | newChild düğümünü bu düğümün çocuk listesine sonuna ekler. |
+| virtual [AppendData](../../aspose.finance.xbrl.dom/characterdata/appenddata)(string) | Düğümün karakter verisinin sonuna dizeyi ekler. |
+| virtual [DeleteData](../../aspose.finance.xbrl.dom/characterdata/deletedata)(int, int) | Düğümden bir içerik aralığını kaldırır. |
+| virtual [InsertData](../../aspose.finance.xbrl.dom/characterdata/insertdata)(int, string) | Belirtilen konumda bir dize ekler. |
+| [RemoveChild](../../aspose.finance.xbrl.dom/node/removechild)(Node) | old child tarafından gösterilen çocuk düğümünü çocuk listesinden kaldırır. |
+| [ReplaceChild](../../aspose.finance.xbrl.dom/node/replacechild)(Node, Node) | Çocuk listesindeki eski çocuk düğümünü (old child) yeni çocuk (new child) ile değiştirir ve eski çocuk düğümünü döndürür. |
+| virtual [ReplaceData](../../aspose.finance.xbrl.dom/characterdata/replacedata)(int, int, string) | Belirtilen konumdan başlayan karakterleri belirtilen dizeyle değiştirir. |
+| virtual [Substring](../../aspose.finance.xbrl.dom/characterdata/substring)(int, int) | Düğümden bir veri aralığını çıkarır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [CharacterData](../characterdata)
-* ad alanı [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->
