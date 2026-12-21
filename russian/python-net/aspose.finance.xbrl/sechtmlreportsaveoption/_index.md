@@ -34,8 +34,7 @@ The SecHtmlReportSaveOption type exposes the following members:
 | [save_format](/finance/python-net/aspose.finance.xbrl/sechtmlreportsaveoption/save_format) | Gets and sets the save file format. |
 | [save_schemas_to_destication_folder](/finance/python-net/aspose.finance.xbrl/sechtmlreportsaveoption/save_schemas_to_destication_folder) | Gets or sets whether copy local schema files to save folder. |
 | [save_linkbases_to_destication_folder](/finance/python-net/aspose.finance.xbrl/sechtmlreportsaveoption/save_linkbases_to_destication_folder) | Gets or sets whether copy local linkbase files to save folder. |
-| [attached_files_directory](/finance/python-net/aspose.finance.xbrl/sechtmlreportsaveoption/attached_files_directory) | The directory that the attached files will be saved to.
-<br/>Only for saving to html stream. |
+| [attached_files_directory](/finance/python-net/aspose.finance.xbrl/sechtmlreportsaveoption/attached_files_directory) | The directory that the attached files will be saved to.<br/>Only for saving to html stream. |
 
 
 ### See Also

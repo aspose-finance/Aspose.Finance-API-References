@@ -45,9 +45,7 @@ is_root: false
 | [PresentmentDlvProfile](/finance/python-net/aspose.finance.ofx.profile/presentmentdlvprofile) | Biller delivery profile class. |
 | [ProfileMessageSet](/finance/python-net/aspose.finance.ofx.profile/profilemessageset) | Profile message set. |
 | [ProfileMessageSetV1](/finance/python-net/aspose.finance.ofx.profile/profilemessagesetv1) |  |
-| [ProfileRequest](/finance/python-net/aspose.finance.ofx.profile/profilerequest) | A profile request indicates which profile components a client desires. It also indicates what the client’s
-<br/>routing capability is. Profiles returned by the FI must be compatible with the requested routing style, or the
-<br/>server returns an error. |
+| [ProfileRequest](/finance/python-net/aspose.finance.ofx.profile/profilerequest) | A profile request indicates which profile components a client desires. It also indicates what the client’s<br/>routing capability is. Profiles returned by the FI must be compatible with the requested routing style, or the<br/>server returns an error. |
 | [ProfileResponse](/finance/python-net/aspose.finance.ofx.profile/profileresponse) | Profile response class. |
 | [ProfileTransactionRequest](/finance/python-net/aspose.finance.ofx.profile/profiletransactionrequest) | Profile transaction request class. |
 | [ProfileTransactionResponse](/finance/python-net/aspose.finance.ofx.profile/profiletransactionresponse) | Profile transaction response class. |
