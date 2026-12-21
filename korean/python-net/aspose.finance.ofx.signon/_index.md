@@ -13,8 +13,7 @@ is_root: false
 ### Classes
 | Class | Description |
 | :- | :- |
-| [ChallengeRequest](/finance/python-net/aspose.finance.ofx.signon/challengerequest) | Challenge request class. A challenge request is the first step in Type 1 application-level security. Essentially, it asks for some
-<br/>random data from the server.The challenge response provides that server-generated random data and is the second step in Type 1 security. |
+| [ChallengeRequest](/finance/python-net/aspose.finance.ofx.signon/challengerequest) | Challenge request class. A challenge request is the first step in Type 1 application-level security. Essentially, it asks for some<br/>random data from the server.The challenge response provides that server-generated random data and is the second step in Type 1 security. |
 | [ChallengeResponse](/finance/python-net/aspose.finance.ofx.signon/challengeresponse) | Challenge response class. |
 | [ChallengeTransactionRequest](/finance/python-net/aspose.finance.ofx.signon/challengetransactionrequest) | Challenge transaction request class. |
 | [ChallengeTransactionResponse](/finance/python-net/aspose.finance.ofx.signon/challengetransactionresponse) | Challenge transaction response class. |
