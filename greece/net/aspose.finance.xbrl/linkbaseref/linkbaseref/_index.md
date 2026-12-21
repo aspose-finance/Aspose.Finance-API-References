@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRef.LinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRef κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLinkbaseRef τάξη.
+title: "LinkbaseRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LinkbaseRefaspose.finance.xbrl/linkbaseref."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/linkbaseref/linkbaseref/
 ---
 ## LinkbaseRef constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LinkbaseRef`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LinkbaseRef`](../../linkbaseref).
 
 ```csharp
 public LinkbaseRef()
@@ -16,8 +16,8 @@ public LinkbaseRef()
 
 ### Δείτε επίσης
 
-* class [LinkbaseRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaseref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

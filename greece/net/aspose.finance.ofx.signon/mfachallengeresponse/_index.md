@@ -1,14 +1,14 @@
 ---
-title: Class MFAChallengeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.MFAChallengeResponse τάξη. Κατηγορία απάντησης πρόκλησης MFA.
+title: "MFAChallengeResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης πρόκλησης MFA."
 type: docs
 weight: 5370
 url: /el/net/aspose.finance.ofx.signon/mfachallengeresponse/
 ---
 ## MFAChallengeResponse class
 
-Κατηγορία απάντησης πρόκλησης MFA.
+Κλάση απόκρισης πρόκλησης MFA.
 
 ```csharp
 public class MFAChallengeResponse
@@ -16,19 +16,19 @@ public class MFAChallengeResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MFAChallengeResponse](mfachallengeresponse/)() | Αρχικοποιεί μια νέα παρουσία του`MFAChallengeResponse` τάξη. |
+| [MFAChallengeResponse](mfachallengeresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`MFAChallengeResponse`](../mfachallengeresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MFAChallenges](../../aspose.finance.ofx.signon/mfachallengeresponse/mfachallenges/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`MFAChallenge`](../mfachallenge/) . |
+| [MFAChallenges](../../aspose.finance.ofx.signon/mfachallengeresponse/mfachallenges) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`MFAChallenge`](../mfachallenge). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

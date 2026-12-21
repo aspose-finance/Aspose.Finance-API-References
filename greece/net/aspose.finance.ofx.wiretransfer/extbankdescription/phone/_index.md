@@ -1,7 +1,7 @@
 ---
-title: ExtBankDescription.Phone
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου της τράπεζας.
+title: "Phone"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου της τράπεζας."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.wiretransfer/extbankdescription/phone/
@@ -16,8 +16,8 @@ public string Phone { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtBankDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,28 +1,28 @@
 ---
-title: ReferenceArc.GetToRefereces
-second_title: Aspose.Finance for .NET API Reference
-description: ReferenceArc μέθοδος. Λαμβάνει τη συλλογή των toReference στοReferenceArc .
+title: "GetToRefereces"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά τη συλλογή προς Referenceaspose.finance.xbrl/reference στο ReferenceArcaspose.finance.xbrl/referencearc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/referencearc/gettorefereces/
 ---
 ## ReferenceArc.GetToRefereces method
 
-Λαμβάνει τη συλλογή των to[`Reference`](../../reference/) στο[`ReferenceArc`](../) .
+Αποκτά τη συλλογή προς [`Reference`](../../reference) στο [`ReferenceArc`](../../referencearc).
 
 ```csharp
 public List<Reference> GetToRefereces()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συλλογή του να[`Reference`](../../reference/).
+Η συλλογή προς [`Reference`](../../reference).
 
 ### Δείτε επίσης
 
-* class [Reference](../../reference/)
-* class [ReferenceArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../referencearc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Reference](../../reference)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

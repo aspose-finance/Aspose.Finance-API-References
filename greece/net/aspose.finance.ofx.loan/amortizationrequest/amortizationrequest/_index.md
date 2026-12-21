@@ -1,14 +1,14 @@
 ---
-title: AmortizationRequest.AmortizationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAmortizationRequest τάξη.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης AmortizationRequestaspose.finance.ofx.loan/amortizationrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/amortizationrequest/amortizationrequest/
 ---
 ## AmortizationRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AmortizationRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`AmortizationRequest`](../../amortizationrequest).
 
 ```csharp
 public AmortizationRequest()
@@ -16,8 +16,8 @@ public AmortizationRequest()
 
 ### Δείτε επίσης
 
-* class [AmortizationRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

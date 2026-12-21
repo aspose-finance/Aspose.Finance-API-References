@@ -1,30 +1,30 @@
 ---
-title: Enum BillTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillTypeEnum αρίθμηση. Αριθμός τύπου λογαριασμού.
+title: "BillTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαρίθμηση τύπου τιμολογίου."
 type: docs
 weight: 1570
 url: /el/net/aspose.finance.ofx.billerdelivery/billtypeenum/
 ---
 ## BillTypeEnum enumeration
 
-Αριθμός τύπου λογαριασμού.
+Απαρίθμηση τύπου τιμολογίου.
 
 ```csharp
 public enum BillTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| BILL | `0` | Τιμολόγιο ποσού οφειλόμενου στον χρεώστη που είναι πληρωτέα. |
-| STATEMENT | `1` | Ιστορικό δραστηριότητας σε λογαριασμό με τον χρεώστη που δεν είναι πληρωτέα. |
-| NOTICE | `2` | Γενική επιστολή είτε από τον τιμολόγιο είτε από τον εκδότη λογαριασμών που δεν είναι πληρωτέα. |
+| BILL | `0` | Τιμολόγιο ποσού που οφείλεται στον χρεωστή και είναι πληρωτέο. |
+| STATEMENT | `1` | Ιστορικό δραστηριότητας σε λογαριασμό με τον χρεωστή που δεν είναι πληρωτέο. |
+| NOTICE | `2` | Γενική επιστολή είτε από τον χρεωστή είτε από τον εκδότη λογαριασμού που δεν είναι πληρωτέο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

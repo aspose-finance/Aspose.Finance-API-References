@@ -1,7 +1,7 @@
 ---
-title: InvestmentAccountInfo.UsProductType
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει την ταξινόμηση του λογαριασμού.
+title: "UsProductType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ταξινόμηση του λογαριασμού."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/investmentaccountinfo/usproducttype/
@@ -16,9 +16,9 @@ public UsProductEnum UsProductType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [UsProductEnum](../../usproductenum/)
-* class [InvestmentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [UsProductEnum](../../usproductenum)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

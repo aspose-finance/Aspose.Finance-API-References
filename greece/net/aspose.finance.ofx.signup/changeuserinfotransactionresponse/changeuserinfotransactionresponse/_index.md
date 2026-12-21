@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoTransactionResponse.ChangeUserInfoTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουChangeUserInfoTransactionResponse τάξη.
+title: "ChangeUserInfoTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία του ChangeUserInfoTransactionResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinfotransactionresponse/
 ---
 ## ChangeUserInfoTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ChangeUserInfoTransactionResponse`](../) τάξη.
+Δημιουργεί μια νέα παρουσία του [`ChangeUserInfoTransactionResponse`](../../changeuserinfotransactionresponse) class.
 
 ```csharp
 public ChangeUserInfoTransactionResponse()
@@ -16,8 +16,8 @@ public ChangeUserInfoTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoTransactionResponse](../../changeuserinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

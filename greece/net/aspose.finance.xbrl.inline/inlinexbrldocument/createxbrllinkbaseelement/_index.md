@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.CreateXbrlLinkbaseElement
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Δημιουργεί ένα στοιχείο βάσης σύνδεσης xbrl.
+title: "CreateXbrlLinkbaseElement"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα στοιχείο linkbase xbrl."
 type: docs
 weight: 150
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement/
 ---
 ## InlineXbrlDocument.CreateXbrlLinkbaseElement method
 
-Δημιουργεί ένα στοιχείο βάσης σύνδεσης xbrl.
+Δημιουργεί ένα στοιχείο linkbase xbrl.
 
 ```csharp
 public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix = null)
@@ -16,18 +16,18 @@ public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το τοπικό όνομα της βάσης σύνδεσης xbrl. |
-| prefix | String | Το πρόθεμα στοιχείου βάσης σύνδεσης xbrl. |
+| name | String | Το τοπικό όνομα του xbrl linkbase. |
+| prefix | String | Το πρόθεμα στοιχείου του xbrl linkbase. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το στοιχείο της βάσης σύνδεσης xbrl που δημιουργήθηκε.
+Το δημιουργημένο στοιχείο xbrl linkbase.
 
 ### Δείτε επίσης
 
-* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

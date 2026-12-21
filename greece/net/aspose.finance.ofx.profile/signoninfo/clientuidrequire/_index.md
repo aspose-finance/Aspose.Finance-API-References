@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.ClientuidRequire
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo ιδιοκτησία. Λαμβάνει ή ορίζει εάν απαιτείται CLIENTUID.
+title: "ClientuidRequire"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει αν απαιτείται CLIENTUID."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.profile/signoninfo/clientuidrequire/
 ---
 ## SignonInfo.ClientuidRequire property
 
-Λαμβάνει ή ορίζει εάν απαιτείται CLIENTUID.
+Αποκτά ή ορίζει αν απαιτείται CLIENTUID.
 
 ```csharp
 public bool ClientuidRequire { get; set; }
@@ -16,8 +16,8 @@ public bool ClientuidRequire { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

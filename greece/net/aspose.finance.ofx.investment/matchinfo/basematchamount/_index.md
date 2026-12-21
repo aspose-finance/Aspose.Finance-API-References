@@ -1,14 +1,14 @@
 ---
-title: MatchInfo.BaseMatchAmount
-second_title: Aspose.Finance for .NET API Reference
-description: MatchInfo ιδιοκτησία. Λαμβάνει ή ορίζει το σταθερό ποσό σε δολάρια που συνεισφέρει ο εργοδότης εάν ο εργαζόμενος συμμετέχει καθόλου στο πρόγραμμα.
+title: "BaseMatchAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σταθερό ποσό σε δολάρια που συνεισφέρει ο εργοδότης εάν ο υπάλληλος συμμετέχει καθόλου στο πρόγραμμα."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/matchinfo/basematchamount/
 ---
 ## MatchInfo.BaseMatchAmount property
 
-Λαμβάνει ή ορίζει το σταθερό ποσό σε δολάρια που συνεισφέρει ο εργοδότης εάν ο εργαζόμενος συμμετέχει καθόλου στο πρόγραμμα.
+Λαμβάνει ή ορίζει το σταθερό ποσό σε δολάρια που συνεισφέρει ο εργοδότης εάν ο υπάλληλος συμμετέχει καθόλου στο πρόγραμμα.
 
 ```csharp
 public string BaseMatchAmount { get; set; }
@@ -16,8 +16,8 @@ public string BaseMatchAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [MatchInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

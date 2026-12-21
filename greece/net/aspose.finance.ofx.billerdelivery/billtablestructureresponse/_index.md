@@ -1,14 +1,14 @@
 ---
-title: Class BillTableStructureResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureResponse τάξη. Κατηγορία απόκρισης δομής πίνακα.
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης δομής πίνακα."
 type: docs
 weight: 1540
 url: /el/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/
 ---
 ## BillTableStructureResponse class
 
-Κατηγορία απόκρισης δομής πίνακα.
+Κλάση απάντησης δομής πίνακα.
 
 ```csharp
 public class BillTableStructureResponse
@@ -16,21 +16,21 @@ public class BillTableStructureResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillTableStructureResponse](billtablestructureresponse/)() | Αρχικοποιεί μια νέα παρουσία του`BillTableStructureResponse` τάξη. |
+| [BillTableStructureResponse](billtablestructureresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillTableStructureResponse`](../billtablestructureresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πίνακα. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό δήλωσης. |
-| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ColumnDefinition`](../columndefinition/) . |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του πίνακα. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της δήλωσης. |
+| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`ColumnDefinition`](../columndefinition). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

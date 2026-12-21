@@ -1,14 +1,14 @@
 ---
-title: IntraRequest.IntraRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIntraRequest τάξη.
+title: "IntraRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης IntraRequestaspose.finance.ofx.bank/intrarequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/intrarequest/intrarequest/
 ---
 ## IntraRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`IntraRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`IntraRequest`](../../intrarequest).
 
 ```csharp
 public IntraRequest()
@@ -16,8 +16,8 @@ public IntraRequest()
 
 ### Δείτε επίσης
 
-* class [IntraRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intrarequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraRequest](../../intrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrarequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

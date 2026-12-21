@@ -1,14 +1,14 @@
 ---
-title: Class MessageSetList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.MessageSetList τάξη. κλάση πληροφοριών λίστας μηνυμάτων.
+title: "MessageSetList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση πληροφοριών λίστας συνόλου μηνυμάτων."
 type: docs
 weight: 4620
 url: /el/net/aspose.finance.ofx.profile/messagesetlist/
 ---
 ## MessageSetList class
 
-κλάση πληροφοριών λίστας μηνυμάτων.
+Κλάση πληροφοριών λίστας συνόλου μηνυμάτων.
 
 ```csharp
 public class MessageSetList
@@ -16,19 +16,19 @@ public class MessageSetList
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageSetList](messagesetlist/)() | Αρχικοποιεί μια νέα παρουσία του`MessageSetList` τάξη. |
+| [MessageSetList](messagesetlist)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`MessageSetList`](../messagesetlist). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του συνόλου μηνυμάτων που βασίζεται[`AbstractMessageSet`](../abstractmessageset/) . |
+| [MessageSets](../../aspose.finance.ofx.profile/messagesetlist/messagesets) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των συνόλων μηνυμάτων που βασίζεται στο [`AbstractMessageSet`](../abstractmessageset). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

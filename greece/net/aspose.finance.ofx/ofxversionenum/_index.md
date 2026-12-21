@@ -1,30 +1,30 @@
 ---
-title: Enum OfxVersionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxVersionEnum αρίθμηση. Αριθμός έκδοσης Ofx.
+title: "OfxVersionEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum έκδοσης OFX."
 type: docs
 weight: 4250
 url: /el/net/aspose.finance.ofx/ofxversionenum/
 ---
 ## OfxVersionEnum enumeration
 
-Αριθμός έκδοσης Ofx.
+Enum έκδοσης OFX.
 
 ```csharp
 public enum OfxVersionEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | Unkown | `0` | Άγνωστη έκδοση. |
-| V1x | `1` | Έκδοση 1.x, μορφή αρχείου sgml. |
-| V2x | `2` | Έκδοση 2.x, μορφή αρχείου xml. |
+| V1x | `1` | 1.x έκδοση, μορφή αρχείου sgml. |
+| V2x | `2` | 2.x έκδοση, μορφή αρχείου xml. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

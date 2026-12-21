@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument.Save
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlDocument μέθοδος. Δημιουργεί και αποθηκεύει το αρχείο XBRL στο δίσκο.
+title: "Αποθήκευση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί και αποθηκεύει το αρχείο XBRL στο δίσκο."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/xbrldocument/save/
@@ -16,13 +16,13 @@ public void Save(string fileName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου που δημιουργήθηκε. |
+| fileName | String | Το όνομα του δημιουργημένου αρχείου. |
 
 ### Δείτε επίσης
 
-* class [XbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -36,15 +36,15 @@ public void Save(string fileName, SaveOptions saveOptions)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου. |
+| fileName | String | Το όνομα αρχείου. |
 | saveOptions | SaveOptions | Οι επιλογές αποθήκευσης. |
 
 ### Δείτε επίσης
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -58,14 +58,14 @@ public void Save(Stream stream, SaveOptions saveOptions)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | Η ροή του αρχείου. |
+| ροή | Ροή | Η ροή αρχείου. |
 | saveOptions | SaveOptions | Οι επιλογές αποθήκευσης. |
 
 ### Δείτε επίσης
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

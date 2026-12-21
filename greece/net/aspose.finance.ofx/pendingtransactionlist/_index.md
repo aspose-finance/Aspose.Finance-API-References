@@ -1,14 +1,14 @@
 ---
-title: Class PendingTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.PendingTransactionList τάξη. Συλλογή δεδομένων συναλλαγής σε εκκρεμότητα class
+title: "PendingTransactionList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συλλογής δεδομένων εκκρεμών συναλλαγών κατάστασης"
 type: docs
 weight: 4280
 url: /el/net/aspose.finance.ofx/pendingtransactionlist/
 ---
 ## PendingTransactionList class
 
-Συλλογή δεδομένων συναλλαγής σε εκκρεμότητα class
+Κλάση συλλογής δεδομένων εκκρεμών συναλλαγών κατάστασης
 
 ```csharp
 public class PendingTransactionList
@@ -16,20 +16,20 @@ public class PendingTransactionList
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PendingTransactionList](pendingtransactionlist/)() | Αρχικοποιεί μια νέα παρουσία του`PendingTransactionList` τάξη. |
+| [PendingTransactionList](pendingtransactionlist)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`PendingTransactionList`](../pendingtransactionlist). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/pendingtransactionlist/dateasof/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα που δημιουργήθηκε αυτό το σύνολο εκκρεμών συναλλαγών. |
-| [PendingTransactions](../../aspose.finance.ofx/pendingtransactionlist/pendingtransactions/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PendingTransaction`](../pendingtransaction/) . |
+| [DateAsOf](../../aspose.finance.ofx/pendingtransactionlist/dateasof) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα που δημιουργήθηκε αυτό το σύνολο εκκρεμών συναλλαγών. |
+| [PendingTransactions](../../aspose.finance.ofx/pendingtransactionlist/pendingtransactions) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PendingTransaction`](../pendingtransaction). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

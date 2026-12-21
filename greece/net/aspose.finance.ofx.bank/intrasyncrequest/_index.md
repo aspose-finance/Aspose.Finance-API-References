@@ -1,14 +1,14 @@
 ---
-title: Class IntraSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraSyncRequest τάξη. Κατηγορία αιτήματος συγχρονισμού ενδοτραπεζικών συναλλαγών.
+title: "IntraSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αίτησης συγχρονισμού ενδοτραπεζικής συναλλαγής."
 type: docs
 weight: 490
 url: /el/net/aspose.finance.ofx.bank/intrasyncrequest/
 ---
 ## IntraSyncRequest class
 
-Κατηγορία αιτήματος συγχρονισμού ενδοτραπεζικών συναλλαγών.
+Κλάση αίτησης συγχρονισμού ενδοτραπεζικής συναλλαγής.
 
 ```csharp
 public class IntraSyncRequest : AbstractSyncRequest
@@ -16,26 +16,26 @@ public class IntraSyncRequest : AbstractSyncRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IntraSyncRequest](intrasyncrequest/)() | Αρχικοποιεί μια νέα παρουσία του`IntraSyncRequest` τάξη. |
+| [IntraSyncRequest](intrasyncrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`IntraSyncRequest`](../intrasyncrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/intrasyncrequest/accountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) ή[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [IntraTransactionRequests](../../aspose.finance.ofx.bank/intrasyncrequest/intratransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`IntraTransactionRequest`](../intratransactionrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.bank/intrasyncrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | Λαμβάνει ή ορίζει εάν θα ζητηθεί ανανέωση της τρέχουσας κατάστασης. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | Εάν ναι, μην επεξεργάζεστε αιτήματα εάν το διακριτικό πελάτη είναι ξεπερασμένο. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | Παίρνει ή ορίζει το διακριτικό. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | Λαμβάνει ή ορίζει εάν θα ζητηθεί μόνο το τρέχον διακριτικό χωρίς το ιστορικό. |
+| [AccountFrom](../../aspose.finance.ofx.bank/intrasyncrequest/accountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) ή του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [IntraTransactionRequests](../../aspose.finance.ofx.bank/intrasyncrequest/intratransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`IntraTransactionRequest`](../intratransactionrequest). |
+| [OfxExtension](../../aspose.finance.ofx.bank/intrasyncrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Λαμβάνει ή ορίζει αν υπάρχει αίτημα για ανανέωση της τρέχουσας κατάστασης. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Αν ναι, μην επεξεργάζεστε αιτήματα εάν το διακριτικό του πελάτη είναι παλιό. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Λαμβάνει ή ορίζει το διακριτικό. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Λαμβάνει ή ορίζει αν υπάρχει αίτημα μόνο για το τρέχον διακριτικό χωρίς το ιστορικό. |
 
 ### Δείτε επίσης
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

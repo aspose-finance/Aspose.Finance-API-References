@@ -1,7 +1,7 @@
 ---
-title: ContributionAmt.Type
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionAmt ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο ποσού συνεισφοράς.
+title: "Τύπος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο ποσού συνεισφοράς."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/contributionamt/type/
@@ -16,9 +16,9 @@ public ContributionAmtTypeEnum Type { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ContributionAmtTypeEnum](../../contributionamttypeenum/)
-* class [ContributionAmt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ContributionAmtTypeEnum](../../contributionamttypeenum)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

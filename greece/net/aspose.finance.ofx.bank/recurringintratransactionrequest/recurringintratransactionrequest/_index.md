@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraTransactionRequest.RecurringIntraTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringIntraTransactionRequest τάξη.
+title: "RecurringIntraTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/recurringintratransactionrequest/recurringintratransactionrequest/
 ---
 ## RecurringIntraTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringIntraTransactionRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest).
 
 ```csharp
 public RecurringIntraTransactionRequest()
@@ -16,8 +16,8 @@ public RecurringIntraTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [RecurringIntraTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintratransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Concept.IsExplicitDimension
-second_title: Aspose.Finance for .NET API Reference
-description: Concept ιδιοκτησία. Βρίσκει αν πρόκειται για ρητή έννοια διάστασης.
+title: "IsExplicitDimension"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει αν είναι explicit dimension concept."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl/concept/isexplicitdimension/
 ---
 ## Concept.IsExplicitDimension property
 
-Βρίσκει αν πρόκειται για ρητή έννοια διάστασης.
+Λαμβάνει αν είναι explicit dimension concept.
 
 ```csharp
 public bool IsExplicitDimension { get; }
@@ -16,8 +16,8 @@ public bool IsExplicitDimension { get; }
 
 ### Δείτε επίσης
 
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

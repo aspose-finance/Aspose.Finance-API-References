@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.TransferSource
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccountInfo ιδιοκτησία. Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά ναι διαφορετικά όχι.
+title: "TransferSource"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά όχι."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/creditcardaccountinfo/transfersource/
 ---
 ## CreditCardAccountInfo.TransferSource property
 
-Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
+Αν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
 
 ```csharp
 public bool TransferSource { get; set; }
@@ -16,8 +16,8 @@ public bool TransferSource { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

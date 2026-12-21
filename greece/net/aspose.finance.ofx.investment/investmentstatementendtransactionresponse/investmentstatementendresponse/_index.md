@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementEndTransactionResponse.InvestmentStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementEndTransactionResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοInvestmentStatementEndResponse .
+title: "InvestmentStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το InvestmentStatementEndResponseaspose.finance.ofx.investment/investmentstatementendtransactionresponse/investmentstatementendresponse."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investmentstatementendtransactionresponse/investmentstatementendresponse/
 ---
 ## InvestmentStatementEndTransactionResponse.InvestmentStatementEndResponse property
 
-Λαμβάνει ή ορίζει το`InvestmentStatementEndResponse` .
+Λαμβάνει ή ορίζει το `InvestmentStatementEndResponse`.
 
 ```csharp
 public InvestmentStatementEndResponse InvestmentStatementEndResponse { get; set; }
@@ -16,9 +16,9 @@ public InvestmentStatementEndResponse InvestmentStatementEndResponse { get; set;
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementEndResponse](../../investmentstatementendresponse/)
-* class [InvestmentStatementEndTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* class [InvestmentStatementEndTransactionResponse](../../investmentstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

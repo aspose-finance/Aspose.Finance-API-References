@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanId
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInfo ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό αυτού του δανείου.
+title: "LoanId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το αναγνωριστικό αυτού του δανείου."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.investment/loaninfo/loanid/
 ---
 ## LoanInfo.LoanId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό αυτού του δανείου.
+Αποκτά ή ορίζει το αναγνωριστικό αυτού του δανείου.
 
 ```csharp
 public string LoanId { get; set; }
@@ -16,8 +16,8 @@ public string LoanId { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

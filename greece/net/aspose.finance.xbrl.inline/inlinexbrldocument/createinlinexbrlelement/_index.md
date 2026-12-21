@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.CreateInlineXbrlElement
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Δημιουργεί ένα ενσωματωμένο στοιχείο xbrl.
+title: "CreateInlineXbrlElement"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα ενσωματωμένο στοιχείο xbrl."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement/
@@ -16,18 +16,18 @@ public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = nu
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το ενσωματωμένο τοπικό όνομα στοιχείου xbrl. |
-| prefix | String | Το ενσωματωμένο πρόθεμα στοιχείου xbrl. |
+| name | String | Το τοπικό όνομα του ενσωματωμένου στοιχείου xbrl. |
+| prefix | String | Το πρόθεμα του ενσωματωμένου στοιχείου xbrl. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Το δημιουργημένο ενσωματωμένο στοιχείο xbrl.
 
 ### Δείτε επίσης
 
-* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

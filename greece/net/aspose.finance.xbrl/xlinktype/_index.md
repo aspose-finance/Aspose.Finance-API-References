@@ -1,34 +1,34 @@
 ---
-title: Enum XlinkType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XlinkType αρίθμηση. Xlink type enum.
+title: "XlinkType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "enum τύπου Xlink."
 type: docs
 weight: 8280
 url: /el/net/aspose.finance.xbrl/xlinktype/
 ---
 ## XlinkType enumeration
 
-Xlink type enum.
+enum τύπου Xlink.
 
 ```csharp
 public enum XlinkType
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | Unspecified | `0` | Ένας άγνωστος τύπος συνδέσμου. |
-| Simple | `1` | Ο "απλός" τύπος συνδέσμου. |
-| Extended | `2` | Ο "εκτεταμένος" τύπος συνδέσμου. |
-| Locator | `3` | Ο τύπος συνδέσμου "locator". |
-| Arc | `4` | Ο τύπος συνδέσμου "τόξου". |
-| Resource | `5` | Ο τύπος συνδέσμου "πόρος". |
-| Title | `6` | Ο τύπος συνδέσμου "τίτλος". |
+| Simple | `1` | Ο "simple" τύπος συνδέσμου. |
+| Extended | `2` | Ο "extended" τύπος συνδέσμου. |
+| Locator | `3` | Ο "locator" τύπος συνδέσμου. |
+| Arc | `4` | Ο "arc" τύπος συνδέσμου. |
+| Resource | `5` | Ο "resource" τύπος συνδέσμου. |
+| Title | `6` | Ο "title" τύπος συνδέσμου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

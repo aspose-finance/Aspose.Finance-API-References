@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.DetailAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει εάν είναι διαθέσιμες δομημένες λεπτομέρειες.
+title: "DetailAvailable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν είναι διαθέσιμες δομημένες λεπτομέρειες."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable/
 ---
 ## PresentmentBillInfo.DetailAvailable property
 
-Λαμβάνει ή ορίζει εάν είναι διαθέσιμες δομημένες λεπτομέρειες.
+Λαμβάνει ή ορίζει αν είναι διαθέσιμες δομημένες λεπτομέρειες.
 
 ```csharp
 public bool DetailAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool DetailAvailable { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

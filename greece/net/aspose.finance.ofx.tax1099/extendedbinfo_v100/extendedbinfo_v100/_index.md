@@ -1,14 +1,14 @@
 ---
-title: ExtendedBInfo_V100.ExtendedBInfo_V100
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedBInfo_V100 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουExtendedBInfo_V100 τάξη.
+title: "ExtendedBInfo_V100"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντίγραφο της κλάσης ExtendedBInfo_V100aspose.finance.ofx.tax1099/extendedbinfo_v100."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/extendedbinfo_v100/
 ---
 ## ExtendedBInfo_V100 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ExtendedBInfo_V100`](../) τάξη.
+Αρχικοποιεί ένα νέο αντίγραφο της κλάσης [`ExtendedBInfo_V100`](../../extendedbinfo_v100).
 
 ```csharp
 public ExtendedBInfo_V100()
@@ -16,8 +16,8 @@ public ExtendedBInfo_V100()
 
 ### Δείτε επίσης
 
-* class [ExtendedBInfo_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../extendedbinfo_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedBInfo_V100](../../extendedbinfo_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../extendedbinfo_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

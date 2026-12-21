@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.ChildSchemas
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef ιδιοκτησία. Λαμβάνει τα θυγατρικά σχήματα.
+title: "ChildSchemas"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει τα υποσχήματα."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/schemaref/childschemas/
 ---
 ## SchemaRef.ChildSchemas property
 
-Λαμβάνει τα θυγατρικά σχήματα.
+Επιστρέφει τα υποσχήματα.
 
 ```csharp
 public List<SchemaRef> ChildSchemas { get; }
@@ -16,8 +16,8 @@ public List<SchemaRef> ChildSchemas { get; }
 
 ### Δείτε επίσης
 
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

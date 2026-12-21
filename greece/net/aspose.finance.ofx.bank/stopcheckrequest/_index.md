@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StopCheckRequest τάξη. Διακοπή κλάσης αιτήματος ελέγχου.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος διακοπής ελέγχου."
 type: docs
 weight: 720
 url: /el/net/aspose.finance.ofx.bank/stopcheckrequest/
 ---
 ## StopCheckRequest class
 
-Διακοπή κλάσης αιτήματος ελέγχου.
+Κλάση αιτήματος διακοπής ελέγχου.
 
 ```csharp
 public class StopCheckRequest
@@ -16,20 +16,20 @@ public class StopCheckRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest/)() | Αρχικοποιεί μια νέα παρουσία του`StopCheckRequest` τάξη. |
+| [StopCheckRequest](stopcheckrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`StopCheckRequest`](../stopcheckrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo/) { get; set; } | Λαμβάνει ή ορίζει τις πληροφορίες ελέγχου,[`CheckRange`](../checkrange/) ή[`CheckDescription`](../checkdescription/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | Λαμβάνει ή ορίζει τις πληροφορίες της επιταγής, [`CheckRange`](../checkrange) ή [`CheckDescription`](../checkdescription). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

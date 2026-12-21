@@ -1,14 +1,14 @@
 ---
-title: NodeList.Item
-second_title: Aspose.Finance for .NET API Reference
-description: NodeList ιδιοκτησία. Παίρνει τον κόμβο στο καθορισμένο ευρετήριο στη λίστα.
+title: "Item"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τον κόμβο στο καθορισμένο δείκτη στη λίστα."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.dom/nodelist/item/
 ---
 ## NodeList indexer
 
-Παίρνει τον κόμβο στο καθορισμένο ευρετήριο στη λίστα.
+Λαμβάνει τον κόμβο στο καθορισμένο δείκτη στη λίστα.
 
 ```csharp
 public Node this[int index] { get; }
@@ -16,17 +16,17 @@ public Node this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο μηδενικός δείκτης του κόμβου. |
+| index | Ο δείκτης μηδενικής βάσης του κόμβου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ο κόμβος στο καθορισμένο ευρετήριο.
+Ο κόμβος στον καθορισμένο δείκτη.
 
 ### Δείτε επίσης
 
-* class [Node](../../node/)
-* class [NodeList](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Node](../../node)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

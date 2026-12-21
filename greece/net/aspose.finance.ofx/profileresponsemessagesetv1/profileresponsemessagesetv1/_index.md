@@ -1,14 +1,14 @@
 ---
-title: ProfileResponseMessageSetV1.ProfileResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουProfileResponseMessageSetV1 τάξη.
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της ProfileResponseMessageSetV1aspose.finance.ofx/profileresponsemessagesetv1 κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/profileresponsemessagesetv1/profileresponsemessagesetv1/
 ---
 ## ProfileResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ProfileResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της [`ProfileResponseMessageSetV1`](../../profileresponsemessagesetv1) κλάσης.
 
 ```csharp
 public ProfileResponseMessageSetV1()
@@ -16,8 +16,8 @@ public ProfileResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [ProfileResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../profileresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../profileresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

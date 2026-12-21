@@ -1,14 +1,14 @@
 ---
-title: ArcroleType.UsedOns
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType ιδιοκτησία. Λαμβάνει τη συλλογή των από που χρησιμοποιείται σε αναφορά στοArcroleType .
+title: "UsedOns"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του from που χρησιμοποιείται στην αναφορά στο ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/arcroletype/usedons/
 ---
 ## ArcroleType.UsedOns property
 
-Λαμβάνει τη συλλογή των από που χρησιμοποιείται σε αναφορά στο[`ArcroleType`](../) .
+Λαμβάνει τη συλλογή του from που χρησιμοποιείται στην αναφορά στο [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public List<string> UsedOns { get; set; }
@@ -16,8 +16,8 @@ public List<string> UsedOns { get; set; }
 
 ### Δείτε επίσης
 
-* class [ArcroleType](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arcroletype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

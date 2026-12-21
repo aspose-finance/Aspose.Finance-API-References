@@ -1,14 +1,14 @@
 ---
-title: Class BankMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.BankMessageSetV1 τάξη. Έκδοση 1 του συνόλου τραπεζικών μηνυμάτων.
+title: "BankMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Έκδοση 1 του τραπεζικού συνόλου μηνυμάτων."
 type: docs
 weight: 4400
 url: /el/net/aspose.finance.ofx.profile/bankmessagesetv1/
 ---
 ## BankMessageSetV1 class
 
-Έκδοση 1 του συνόλου τραπεζικών μηνυμάτων.
+Έκδοση 1 του τραπεζικού συνόλου μηνυμάτων.
 
 ```csharp
 public class BankMessageSetV1 : AbstractMessageSetVersion
@@ -16,27 +16,27 @@ public class BankMessageSetV1 : AbstractMessageSetVersion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankMessageSetV1](bankmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`BankMessageSetV1` τάξη. |
+| [BankMessageSetV1](bankmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`BankMessageSetV1`](../bankmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable/) { get; set; } | Λαμβάνει ή ορίζει εάν είναι διαθέσιμες οι πληροφορίες της δήλωσης κλεισίματος |
-| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`EmailProfile`](./emailprofile/) . |
-| [ImageProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/imageprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`ImageProfile`](./imageprofile/) . |
-| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του τύπου λογαριασμού που δεν υποστηρίζεται. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Λαμβάνει ή ορίζει το[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PendingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/pendingavailable/) { get; set; } | Λαμβάνει ή ορίζει την υποστηριζόμενη σημαία λήψης της συναλλαγής σε εκκρεμότητα, η προεπιλογή είναι ψευδής. |
-| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`StopCheckProfile`](./stopcheckprofile/) . |
-| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`TransferProfile`](./transferprofile/) . |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable) { get; set; } | Λαμβάνει ή ορίζει εάν οι πληροφορίες κλεισίματος λογαριασμού είναι διαθέσιμες |
+| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile) { get; set; } | Λαμβάνει ή ορίζει το [`EmailProfile`](./emailprofile). |
+| [ImageProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/imageprofile) { get; set; } | Λαμβάνει ή ορίζει το [`ImageProfile`](./imageprofile). |
+| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των τύπων λογαριασμού που δεν υποστηρίζονται. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Λαμβάνει ή ορίζει το [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [PendingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/pendingavailable) { get; set; } | Λαμβάνει ή ορίζει τη σημαία υποστήριξης λήψης εκκρεμών συναλλαγών, προεπιλογή false. |
+| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile) { get; set; } | Λαμβάνει ή ορίζει το [`StopCheckProfile`](./stopcheckprofile). |
+| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile) { get; set; } | Λαμβάνει ή ορίζει το [`TransferProfile`](./transferprofile). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

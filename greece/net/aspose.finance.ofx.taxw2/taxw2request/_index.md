@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2Request
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TaxW2.TaxW2Request τάξη. Φόρος W2 κατηγορία αιτήματος. Αυτό ζητά το φορολογικό έντυπο W2 από τον διακομιστή.
+title: "TaxW2Request"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος φόρου W2. Αυτό ζητά τη φόρμα φόρου W2 από τον διακομιστή."
 type: docs
 weight: 6210
 url: /el/net/aspose.finance.ofx.taxw2/taxw2request/
 ---
 ## TaxW2Request class
 
-Φόρος W2 κατηγορία αιτήματος. Αυτό ζητά το φορολογικό έντυπο W2 από τον διακομιστή.
+Κλάση αιτήματος φόρου W2. Αυτό ζητά τη φόρμα φόρου W2 από τον διακομιστή.
 
 ```csharp
 public class TaxW2Request
@@ -16,20 +16,20 @@ public class TaxW2Request
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TaxW2Request](taxw2request/)() | Αρχικοποιεί μια νέα παρουσία του`TaxW2Request` τάξη. |
+| [TaxW2Request](taxw2request)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TaxW2Request`](../taxw2request). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SSN](../../aspose.finance.ofx.taxw2/taxw2request/ssn/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό κοινωνικής ασφάλισης του υπαλλήλου. |
-| [TaxYears](../../aspose.finance.ofx.taxw2/taxw2request/taxyears/) { get; set; } | Λαμβάνει ή ορίζει τα φορολογικά έτη των αιτούμενων εντύπων, σε μορφή "YYYY". |
+| [SSN](../../aspose.finance.ofx.taxw2/taxw2request/ssn) { get; set; } | Λαμβάνει ή ορίζει τον Αριθμό Κοινωνικής Ασφάλισης του υπαλλήλου. |
+| [TaxYears](../../aspose.finance.ofx.taxw2/taxw2request/taxyears) { get; set; } | Λαμβάνει ή ορίζει τα φορολογικά έτη των ζητούμενων φορμών, σε μορφή “YYYY”. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

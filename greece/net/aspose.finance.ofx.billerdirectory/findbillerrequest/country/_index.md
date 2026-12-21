@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.Country
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό χώρας του εκδότη. Πρότυπο κωδικού χώρας ISO/DIS3166 3 γραμμάτων.
+title: "Χώρα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κωδικό χώρας του χρεωστών. Πρότυπο κωδικού χώρας ISO/DIS-3166 τριών γραμμάτων."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
 ---
 ## FindBillerRequest.Country property
 
-Λαμβάνει ή ορίζει τον κωδικό χώρας του εκδότη. Πρότυπο κωδικού χώρας ISO/DIS-3166 3 γραμμάτων.
+Λαμβάνει ή ορίζει τον κωδικό χώρας του χρεωστή. Πρότυπο κωδικού χώρας ISO/DIS-3166 τριών γραμμάτων.
 
 ```csharp
 public string Country { get; set; }
@@ -16,8 +16,8 @@ public string Country { get; set; }
 
 ### Δείτε επίσης
 
-* class [FindBillerRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

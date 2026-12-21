@@ -1,14 +1,14 @@
 ---
-title: Tax1099Response.RecipientId
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099Response ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό του παραλήπτη.
+title: "RecipientId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID του παραλήπτη."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.tax1099/tax1099response/recipientid/
 ---
 ## Tax1099Response.RecipientId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό του παραλήπτη.
+Λαμβάνει ή ορίζει το ID του παραλήπτη.
 
 ```csharp
 public string RecipientId { get; set; }
@@ -16,8 +16,8 @@ public string RecipientId { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099Response](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099response/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099Response](../../tax1099response)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

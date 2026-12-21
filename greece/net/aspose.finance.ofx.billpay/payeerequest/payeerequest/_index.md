@@ -1,14 +1,14 @@
 ---
-title: PayeeRequest.PayeeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPayeeRequest τάξη.
+title: "PayeeRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PayeeRequestaspose.finance.ofx.billpay/payeerequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/payeerequest/payeerequest/
 ---
 ## PayeeRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PayeeRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PayeeRequest`](../../payeerequest).
 
 ```csharp
 public PayeeRequest()
@@ -16,8 +16,8 @@ public PayeeRequest()
 
 ### Δείτε επίσης
 
-* class [PayeeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

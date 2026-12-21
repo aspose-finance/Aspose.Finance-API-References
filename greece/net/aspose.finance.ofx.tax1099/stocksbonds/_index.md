@@ -1,7 +1,7 @@
 ---
-title: Class StocksBonds
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.StocksBonds τάξη. Μετοχές ομόλογα κ.λπ.
+title: "StocksBonds"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Μετοχές, ομόλογα κ.λπ."
 type: docs
 weight: 6010
 url: /el/net/aspose.finance.ofx.tax1099/stocksbonds/
@@ -16,21 +16,21 @@ public class StocksBonds
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StocksBonds](stocksbonds/)() | Αρχικοποιεί μια νέα παρουσία του`StocksBonds` τάξη. |
+| [StocksBonds](stocksbonds)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`StocksBonds`](../stocksbonds). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό των μετοχών, των ομολόγων κ.λπ. |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross/) { get; set; } | Λαμβάνει ή ορίζει τα ακαθάριστα έσοδα. |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/) { get; set; } | Λαμβάνει ή ορίζει τα ακαθάριστα έσοδα μείον τις προμήθειες και τα ασφάλιστρα προαίρεσης. |
+| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό των μετοχών, ομολόγων κ.λπ. |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | Λαμβάνει ή ορίζει τα ακαθάριστα έσοδα. |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | Λαμβάνει ή ορίζει τα ακαθάριστα έσοδα μετά από προμήθειες και ασφάλιστρα επιλογών. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

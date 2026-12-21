@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.ExtendedName
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει το διευρυμένο όνομα του δικαιούχου πληρωμής ή την περιγραφή της συναλλαγής.
+title: "ExtendedName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το εκτεταμένο όνομα του δικαιούχου ή την περιγραφή της συναλλαγής."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/pendingtransaction/extendedname/
 ---
 ## PendingTransaction.ExtendedName property
 
-Λαμβάνει ή ορίζει το διευρυμένο όνομα του δικαιούχου πληρωμής ή την περιγραφή της συναλλαγής.
+Λαμβάνει ή ορίζει το εκτεταμένο όνομα του δικαιούχου ή την περιγραφή της συναλλαγής.
 
 ```csharp
 public string ExtendedName { get; set; }
@@ -16,8 +16,8 @@ public string ExtendedName { get; set; }
 
 ### Δείτε επίσης
 
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

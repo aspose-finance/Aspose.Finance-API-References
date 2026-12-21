@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.MessageSetList
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοMessageSetList .
+title: "MessageSetList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
 ---
 ## ProfileResponse.MessageSetList property
 
-Λαμβάνει ή ορίζει το`MessageSetList` .
+Λαμβάνει ή ορίζει το `MessageSetList`.
 
 ```csharp
 public MessageSetList MessageSetList { get; set; }
@@ -16,9 +16,9 @@ public MessageSetList MessageSetList { get; set; }
 
 ### Δείτε επίσης
 
-* class [MessageSetList](../../messagesetlist/)
-* class [ProfileResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

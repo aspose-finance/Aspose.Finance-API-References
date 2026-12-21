@@ -1,14 +1,14 @@
 ---
-title: PayeeResponse.PayeeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPayeeResponse τάξη.
+title: "PayeeResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PayeeResponseaspose.finance.ofx.billpay/payeeresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/payeeresponse/payeeresponse/
 ---
 ## PayeeResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PayeeResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PayeeResponse`](../../payeeresponse).
 
 ```csharp
 public PayeeResponse()
@@ -16,8 +16,8 @@ public PayeeResponse()
 
 ### Δείτε επίσης
 
-* class [PayeeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../payeeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayeeResponse](../../payeeresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

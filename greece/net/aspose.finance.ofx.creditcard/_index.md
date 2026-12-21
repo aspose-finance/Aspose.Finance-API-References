@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.CreditCard
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.CreditCard"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 70
@@ -8,18 +8,18 @@ url: /el/net/aspose.finance.ofx.creditcard/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [CreditCardClosing](./creditcardclosing/) | Ένας λογαριασμός πιστωτικής κάρτας χρησιμοποιεί την κλάση CreditCardClosing για να περιγράψει τις πληροφορίες κλεισίματος της δήλωσης. |
-| [CreditCardStatementEndRequest](./creditcardstatementendrequest/) | Κατηγορία αιτήματος δήλωσης κλεισίματος πιστωτικής κάρτας. |
-| [CreditCardStatementEndResponse](./creditcardstatementendresponse/) | Κατηγορία απάντησης δήλωσης κλεισίματος πιστωτικής κάρτας. |
-| [CreditCardStatementEndTransactionRequest](./creditcardstatementendtransactionrequest/) | Κατηγορία αιτήματος συναλλαγής δήλωσης κλεισίματος πιστωτικής κάρτας. |
-| [CreditCardStatementEndTransactionResponse](./creditcardstatementendtransactionresponse/) | Κατηγορία απάντησης συναλλαγής δήλωσης κλεισίματος πιστωτικής κάρτας. |
-| [CreditCardStatementRequest](./creditcardstatementrequest/) | Το αίτημα λήψης πιστωτικής κάρτας είναι σημασιολογικά ταυτόσημο με το αίτημα λήψης τραπεζικού λογαριασμού. |
-| [CreditCardStatementResponse](./creditcardstatementresponse/) | Κατηγορία απόκρισης λήψης πιστωτικής κάρτας. |
-| [CreditCardStatementTransactionRequest](./creditcardstatementtransactionrequest/) | Κατηγορία αιτήματος συναλλαγής λήψης πιστωτικής κάρτας. |
-| [CreditCardStatementTransactionResponse](./creditcardstatementtransactionresponse/) | Κατηγορία απόκρισης συναλλαγών λήψης πιστωτικής κάρτας. |
+| [CreditCardClosing](./creditcardclosing) | Ένας λογαριασμός πιστωτικής κάρτας χρησιμοποιεί την κλάση CreditCardClosing για να περιγράψει τις πληροφορίες κλεισίματος κατάστασης. |
+| [CreditCardStatementEndRequest](./creditcardstatementendrequest) | Κλάση αιτήματος κλεισίματος λογαριασμού πιστωτικής κάρτας. |
+| [CreditCardStatementEndResponse](./creditcardstatementendresponse) | Κλάση απάντησης κλεισίματος λογαριασμού πιστωτικής κάρτας. |
+| [CreditCardStatementEndTransactionRequest](./creditcardstatementendtransactionrequest) | Κλάση αιτήματος συναλλαγής κλεισίματος λογαριασμού πιστωτικής κάρτας. |
+| [CreditCardStatementEndTransactionResponse](./creditcardstatementendtransactionresponse) | Κλάση απάντησης συναλλαγής κλεισίματος λογαριασμού πιστωτικής κάρτας. |
+| [CreditCardStatementRequest](./creditcardstatementrequest) | Το credit card download request είναι σημασιολογικά ταυτόσημο με το bank statement download request. |
+| [CreditCardStatementResponse](./creditcardstatementresponse) | Κλάση απάντησης λήψης πιστωτικής κάρτας. |
+| [CreditCardStatementTransactionRequest](./creditcardstatementtransactionrequest) | Κλάση αιτήματος συναλλαγής λήψης πιστωτικής κάρτας. |
+| [CreditCardStatementTransactionResponse](./creditcardstatementtransactionresponse) | Κλάση απάντησης συναλλαγής λήψης πιστωτικής κάρτας. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

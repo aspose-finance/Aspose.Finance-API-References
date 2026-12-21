@@ -1,14 +1,14 @@
 ---
-title: StopCheckProfile.StopCheckProfile
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckProfile κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStopCheckProfile τάξη.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StopCheckProfile`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`StopCheckProfile`](../../stopcheckprofile).
 
 ```csharp
 public StopCheckProfile()
@@ -16,8 +16,8 @@ public StopCheckProfile()
 
 ### Δείτε επίσης
 
-* class [StopCheckProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

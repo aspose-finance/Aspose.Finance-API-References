@@ -1,7 +1,7 @@
 ---
-title: Reinvest.Total
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest ιδιοκτησία. Λαμβάνει ή ορίζει το σύνολο της συναλλαγής.
+title: "Total"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σύνολο της συναλλαγής."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.investment/reinvest/total/
@@ -16,8 +16,8 @@ public string Total { get; set; }
 
 ### Δείτε επίσης
 
-* class [Reinvest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

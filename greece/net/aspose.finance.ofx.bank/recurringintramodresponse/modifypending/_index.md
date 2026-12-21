@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraModResponse.ModifyPending
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraModResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα.
+title: "ModifyPending"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/recurringintramodresponse/modifypending/
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringIntraModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringIntraModResponse](../../recurringintramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

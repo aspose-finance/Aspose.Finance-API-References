@@ -1,7 +1,7 @@
 ---
-title: Tax1099R_V100.TaxableAmount
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099R_V100 ιδιοκτησία. Λαμβάνει ή ορίζει το φορολογητέο ποσό.
+title: "TaxableAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το φορολογητέο ποσό."
 type: docs
 weight: 210
 url: /el/net/aspose.finance.ofx.tax1099/tax1099r_v100/taxableamount/
@@ -16,8 +16,8 @@ public string TaxableAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099R_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

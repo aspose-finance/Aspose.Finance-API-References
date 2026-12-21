@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentMailRequest τάξη. Κατηγορία αιτημάτων email επένδυσης.
+title: "InvestmentMailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Investment email request κλάση."
 type: docs
 weight: 2980
 url: /el/net/aspose.finance.ofx.investment/investmentmailrequest/
 ---
 ## InvestmentMailRequest class
 
-Κατηγορία αιτημάτων email επένδυσης.
+Investment email request κλάση.
 
 ```csharp
 public class InvestmentMailRequest
@@ -16,20 +16,20 @@ public class InvestmentMailRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentMailRequest](investmentmailrequest/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentMailRequest` τάξη. |
+| [InvestmentMailRequest](investmentmailrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`InvestmentMailRequest`](../investmentmailrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [Mail](../../aspose.finance.ofx.investment/investmentmailrequest/mail/) { get; set; } | Λαμβάνει ή ορίζει το[`Mail`](./mail/) . |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [Mail](../../aspose.finance.ofx.investment/investmentmailrequest/mail) { get; set; } | Λαμβάνει ή ορίζει το [`Mail`](./mail). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

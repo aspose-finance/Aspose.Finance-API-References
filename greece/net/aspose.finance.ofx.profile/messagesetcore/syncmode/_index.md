@@ -1,14 +1,14 @@
 ---
-title: MessageSetCore.SyncMode
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore ιδιοκτησία. Λαμβάνει ή ρυθμίζει τη λειτουργία συγχρονισμού.
+title: "SyncMode"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη λειτουργία συγχρονισμού."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.profile/messagesetcore/syncmode/
 ---
 ## MessageSetCore.SyncMode property
 
-Λαμβάνει ή ρυθμίζει τη λειτουργία συγχρονισμού.
+Λαμβάνει ή ορίζει τη λειτουργία συγχρονισμού.
 
 ```csharp
 public SyncEnum SyncMode { get; set; }
@@ -16,9 +16,9 @@ public SyncEnum SyncMode { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SyncEnum](../../syncenum/)
-* class [MessageSetCore](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SyncEnum](../../syncenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

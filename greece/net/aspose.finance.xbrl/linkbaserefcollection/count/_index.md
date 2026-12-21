@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.Count
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection ιδιοκτησία. Ο αριθμός αναφοράς βάσης συνδέσμων σε αυτήν τη συλλογή.
+title: "Count"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο αριθμός των αναφορών linkbase σε αυτή τη συλλογή."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/linkbaserefcollection/count/
 ---
 ## LinkbaseRefCollection.Count property
 
-Ο αριθμός αναφοράς βάσης συνδέσμων σε αυτήν τη συλλογή.
+Ο αριθμός των αναφορών linkbase σε αυτή τη συλλογή.
 
 ```csharp
 public int Count { get; }
@@ -16,8 +16,8 @@ public int Count { get; }
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

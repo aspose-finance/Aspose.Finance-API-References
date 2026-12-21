@@ -1,14 +1,14 @@
 ---
-title: Discount.DiscountRate
-second_title: Aspose.Finance for .NET API Reference
-description: Discount ιδιοκτησία. Λαμβάνει ή ορίζει το επιτόκιο έκπτωσης.
+title: "DiscountRate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσοστό έκπτωσης."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/discount/discountrate/
 ---
 ## Discount.DiscountRate property
 
-Λαμβάνει ή ορίζει το επιτόκιο έκπτωσης.
+Λαμβάνει ή ορίζει το ποσοστό έκπτωσης.
 
 ```csharp
 public string DiscountRate { get; set; }
@@ -16,8 +16,8 @@ public string DiscountRate { get; set; }
 
 ### Δείτε επίσης
 
-* class [Discount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../discount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

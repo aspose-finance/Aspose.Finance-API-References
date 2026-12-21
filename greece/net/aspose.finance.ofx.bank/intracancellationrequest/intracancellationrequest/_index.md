@@ -1,14 +1,14 @@
 ---
-title: IntraCancellationRequest.IntraCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraCancellationRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIntraCancellationRequest τάξη.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationrequest/
 ---
 ## IntraCancellationRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`IntraCancellationRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`IntraCancellationRequest`](../../intracancellationrequest).
 
 ```csharp
 public IntraCancellationRequest()
@@ -16,8 +16,8 @@ public IntraCancellationRequest()
 
 ### Δείτε επίσης
 
-* class [IntraCancellationRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intracancellationrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraCancellationRequest](../../intracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

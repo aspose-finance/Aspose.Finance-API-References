@@ -1,14 +1,14 @@
 ---
-title: Class LoanStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementRequest τάξη. Κατηγορία αιτήματος λήψης δανείου.
+title: "LoanStatementRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος λήψης δανείου."
 type: docs
 weight: 3960
 url: /el/net/aspose.finance.ofx.loan/loanstatementrequest/
 ---
 ## LoanStatementRequest class
 
-Κατηγορία αιτήματος λήψης δανείου.
+Κλάση αιτήματος λήψης δανείου.
 
 ```csharp
 public class LoanStatementRequest
@@ -16,21 +16,21 @@ public class LoanStatementRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanStatementRequest](loanstatementrequest/)() | Αρχικοποιεί μια νέα παρουσία του`LoanStatementRequest` τάξη. |
+| [LoanStatementRequest](loanstatementrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LoanStatementRequest`](../loanstatementrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/) { get; set; } | Λαμβάνει ή ορίζει εάν περιλαμβάνει δεδομένα για εικόνες συναλλαγών |
-| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction/) { get; set; } | Λαμβάνει ή ορίζει το[`IncTransaction`](./inctransaction/) . |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
+| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | Λαμβάνει ή ορίζει αν θα συμπεριληφθούν δεδομένα για εικόνες συναλλαγών |
+| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | Λαμβάνει ή ορίζει το [`IncTransaction`](./inctransaction). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

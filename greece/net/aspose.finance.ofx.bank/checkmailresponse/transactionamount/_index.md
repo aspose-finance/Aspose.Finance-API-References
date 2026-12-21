@@ -1,7 +1,7 @@
 ---
-title: CheckMailResponse.TransactionAmount
-second_title: Aspose.Finance for .NET API Reference
-description: CheckMailResponse ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της επιταγής.
+title: "TransactionAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό της επιταγής."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.bank/checkmailresponse/transactionamount/
@@ -16,8 +16,8 @@ public string TransactionAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [CheckMailResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

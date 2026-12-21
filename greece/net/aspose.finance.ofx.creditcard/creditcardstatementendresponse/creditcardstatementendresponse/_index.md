@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndResponse.CreditCardStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementEndResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditCardStatementEndResponse τάξη.
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της CreditCardStatementEndResponseaspose.finance.ofx.creditcard/creditcardstatementendresponse κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditCardStatementEndResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα του [`CreditCardStatementEndResponse`](../../creditcardstatementendresponse) κλάσης.
 
 ```csharp
 public CreditCardStatementEndResponse()
@@ -16,8 +16,8 @@ public CreditCardStatementEndResponse()
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementEndResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: WireTransferResponseMessageSetV1.WireTransferResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWireTransferResponseMessageSetV1 τάξη.
+title: "WireTransferResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης WireTransferResponseMessageSetV1aspose.finance.ofx/wiretransferresponsemessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransferresponsemessagesetv1/
 ---
 ## WireTransferResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`WireTransferResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`WireTransferResponseMessageSetV1`](../../wiretransferresponsemessagesetv1).
 
 ```csharp
 public WireTransferResponseMessageSetV1()
@@ -16,8 +16,8 @@ public WireTransferResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [WireTransferResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

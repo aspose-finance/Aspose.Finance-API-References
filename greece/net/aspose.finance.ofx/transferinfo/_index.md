@@ -1,14 +1,14 @@
 ---
-title: Class TransferInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TransferInfo τάξη. Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος της μεταφοράς το χρηματικό ποσό που θα μεταφερθεί και την ημερομηνία της μεταφοράς.
+title: "TransferInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος του ποσού μεταφοράς χρημάτων που θα μεταφερθεί και της ημερομηνίας της μεταφοράς."
 type: docs
 weight: 6300
 url: /el/net/aspose.finance.ofx/transferinfo/
 ---
 ## TransferInfo class
 
-Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος της μεταφοράς, το χρηματικό ποσό που θα μεταφερθεί και την ημερομηνία της μεταφοράς.
+Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος της μεταφοράς, το ποσό που θα μεταφερθεί και την ημερομηνία της μεταφοράς.
 
 ```csharp
 public class TransferInfo
@@ -16,23 +16,23 @@ public class TransferInfo
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TransferInfo](transferinfo/)() | Αρχικοποιεί μια νέα παρουσία του`TransferInfo` τάξη. |
+| [TransferInfo](transferinfo)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TransferInfo`](../transferinfo). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx/transferinfo/accountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../bankaccount/) ή[`CreditCardAccount`](../creditcardaccount/) ή[`LoanAccount`](../loanaccount/) . |
-| [AccountTo](../../aspose.finance.ofx/transferinfo/accountto/) { get; set; } | Λαμβάνει ή ορίζει το σε[`BankAccount`](../bankaccount/) ή[`CreditCardAccount`](../creditcardaccount/) ή[`LoanAccount`](../loanaccount/) . |
-| [DateDue](../../aspose.finance.ofx/transferinfo/datedue/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία αποστολής της μεταφοράς. |
-| [LoanTransactionAmount](../../aspose.finance.ofx/transferinfo/loantransactionamount/) { get; set; } | Λαμβάνει ή ορίζει το[`LoanTransactionAmount`](./loantransactionamount/) . |
-| [TransferAmount](../../aspose.finance.ofx/transferinfo/transferamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό της μεταφοράς |
+| [AccountFrom](../../aspose.finance.ofx/transferinfo/accountfrom) { get; set; } | Λαμβάνει ή ορίζει το «from» του [`BankAccount`](../bankaccount) ή του [`CreditCardAccount`](../creditcardaccount) ή του [`LoanAccount`](../loanaccount). |
+| [AccountTo](../../aspose.finance.ofx/transferinfo/accountto) { get; set; } | Λαμβάνει ή ορίζει το «to» του [`BankAccount`](../bankaccount) ή του [`CreditCardAccount`](../creditcardaccount) ή του [`LoanAccount`](../loanaccount). |
+| [DateDue](../../aspose.finance.ofx/transferinfo/datedue) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία που θα σταλεί η μεταφορά. |
+| [LoanTransactionAmount](../../aspose.finance.ofx/transferinfo/loantransactionamount) { get; set; } | Λαμβάνει ή ορίζει το [`LoanTransactionAmount`](./loantransactionamount). |
+| [TransferAmount](../../aspose.finance.ofx/transferinfo/transferamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό της μεταφοράς |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: CharacterData.InsertData
-second_title: Aspose.Finance for .NET API Reference
-description: CharacterData μέθοδος. Εισάγει μια συμβολοσειρά στην καθορισμένη μετατόπιση.
+title: "InsertData"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εισάγει μια συμβολοσειρά στην καθορισμένη μετατόπιση."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl.dom/characterdata/insertdata/
@@ -16,13 +16,13 @@ public virtual void InsertData(int offset, string data)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| offset | Int32 | Το offset. |
+| offset | Int32 | Η μετατόπιση. |
 | data | String | Τα δεδομένα περιεχομένου. |
 
 ### Δείτε επίσης
 
-* class [CharacterData](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

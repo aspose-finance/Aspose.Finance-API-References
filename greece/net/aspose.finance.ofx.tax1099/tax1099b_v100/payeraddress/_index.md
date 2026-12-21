@@ -1,14 +1,14 @@
 ---
-title: Tax1099B_V100.PayerAddress
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099B_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τοPayerAddress .
+title: "PayerAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το PayerAddressaspose.finance.ofx.tax1099/tax1099b_v100/payeraddress."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress/
 ---
 ## Tax1099B_V100.PayerAddress property
 
-Λαμβάνει ή ορίζει το`PayerAddress` .
+Λαμβάνει ή ορίζει το `PayerAddress`.
 
 ```csharp
 public PayerAddress PayerAddress { get; set; }
@@ -16,9 +16,9 @@ public PayerAddress PayerAddress { get; set; }
 
 ### Δείτε επίσης
 
-* class [PayerAddress](../../payeraddress/)
-* class [Tax1099B_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

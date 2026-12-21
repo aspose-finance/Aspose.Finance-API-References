@@ -1,14 +1,14 @@
 ---
-title: AccountRequest.AccountRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAccountRequest τάξη.
+title: "AccountRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης AccountRequestaspose.finance.ofx.signup/accountrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/accountrequest/accountrequest/
 ---
 ## AccountRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AccountRequest`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`AccountRequest`](../../accountrequest).
 
 ```csharp
 public AccountRequest()
@@ -16,8 +16,8 @@ public AccountRequest()
 
 ### Δείτε επίσης
 
-* class [AccountRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accountrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

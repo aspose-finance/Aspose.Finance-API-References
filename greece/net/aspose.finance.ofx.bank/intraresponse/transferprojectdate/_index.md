@@ -1,7 +1,7 @@
 ---
-title: IntraResponse.TransferProjectDate
-second_title: Aspose.Finance for .NET API Reference
-description: IntraResponse ιδιοκτησία. Λαμβάνει ή ορίζει την προβλεπόμενη ημερομηνία της μεταφοράς.
+title: "TransferProjectDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την προβλεπόμενη ημερομηνία της μεταφοράς."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.bank/intraresponse/transferprojectdate/
@@ -16,8 +16,8 @@ public string TransferProjectDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [IntraResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

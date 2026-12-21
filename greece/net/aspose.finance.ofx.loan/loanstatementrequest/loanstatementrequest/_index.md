@@ -1,14 +1,14 @@
 ---
-title: LoanStatementRequest.LoanStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanStatementRequest τάξη.
+title: "LoanStatementRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης LoanStatementRequestaspose.finance.ofx.loan/loanstatementrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loanstatementrequest/loanstatementrequest/
 ---
 ## LoanStatementRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanStatementRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LoanStatementRequest`](../../loanstatementrequest).
 
 ```csharp
 public LoanStatementRequest()
@@ -16,8 +16,8 @@ public LoanStatementRequest()
 
 ### Δείτε επίσης
 
-* class [LoanStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

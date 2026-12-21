@@ -1,14 +1,14 @@
 ---
-title: Class Status
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Status τάξη. Σφάλμα αναφοράς κλάσης.
+title: "Κατάσταση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αναφοράς σφαλμάτων."
 type: docs
 weight: 5740
 url: /el/net/aspose.finance.ofx/status/
 ---
 ## Status class
 
-Σφάλμα αναφοράς κλάσης.
+Κλάση αναφοράς σφαλμάτων.
 
 ```csharp
 public class Status
@@ -16,21 +16,21 @@ public class Status
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Status](status/)() | Αρχικοποιεί μια νέα παρουσία του`Status` τάξη. |
+| [Status](status)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Status`](../status). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό σφάλματος. |
-| [Message](../../aspose.finance.ofx/status/message/) { get; set; } | Λαμβάνει ή ορίζει την επεξήγηση κειμένου από το FI. |
-| [Severity](../../aspose.finance.ofx/status/severity/) { get; set; } | Λαμβάνει ή ορίζει τη σοβαρότητα του σφάλματος. |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό σφάλματος. |
+| [Message](../../aspose.finance.ofx/status/message) { get; set; } | Λαμβάνει ή ορίζει την κειμενική εξήγηση από το FI. |
+| [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | Λαμβάνει ή ορίζει τη σοβαρότητα του σφάλματος. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

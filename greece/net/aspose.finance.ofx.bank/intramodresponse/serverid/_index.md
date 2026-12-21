@@ -1,14 +1,14 @@
 ---
-title: IntraModResponse.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: IntraModResponse ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στη μεταφορά που τροποποιείται.
+title: "ServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στη μεταφορά που τροποποιείται."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.bank/intramodresponse/serverid/
 ---
 ## IntraModResponse.ServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στη μεταφορά που τροποποιείται.
+Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στη μεταφορά που τροποποιείται.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [IntraModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intramodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraModResponse](../../intramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

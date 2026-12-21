@@ -1,14 +1,14 @@
 ---
-title: PresentmentAccountInfo.PresentmentAccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει το από τουPresentmentAccount .
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το from του PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/presentmentaccountinfo/presentmentaccountfrom/
 ---
 ## PresentmentAccountInfo.PresentmentAccountFrom property
 
-Λαμβάνει ή ορίζει το από του[`PresentmentAccount`](../../presentmentaccount/) .
+Λαμβάνει ή ορίζει το from του [`PresentmentAccount`](../../presentmentaccount).
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public PresentmentAccount PresentmentAccountFrom { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentAccount](../../presentmentaccount/)
-* class [PresentmentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

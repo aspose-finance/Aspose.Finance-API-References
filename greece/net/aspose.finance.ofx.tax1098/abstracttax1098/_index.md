@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTax1098
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1098.AbstractTax1098 τάξη. Αφηρημένη βασική κατηγορία φορολογικού εντύπου 1098 τάξεις.
+title: "AbstractTax1098"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση των κλάσεων φόρμας φορολογίας 1098."
 type: docs
 weight: 5750
 url: /el/net/aspose.finance.ofx.tax1098/abstracttax1098/
 ---
 ## AbstractTax1098 class
 
-Αφηρημένη βασική κατηγορία φορολογικού εντύπου 1098 τάξεις.
+Αφηρημένη βασική κλάση των κλάσεων φόρμας φορολογίας 1098.
 
 ```csharp
 public abstract class AbstractTax1098
@@ -16,7 +16,7 @@ public abstract class AbstractTax1098
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

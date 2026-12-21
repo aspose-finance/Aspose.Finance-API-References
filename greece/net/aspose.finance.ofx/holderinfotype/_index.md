@@ -1,14 +1,14 @@
 ---
-title: Class HolderInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.HolderInfoType τάξη. Στοιχεία κατόχου λογαριασμού περιλαμβάνουν κύρια και δευτερεύοντα στοιχεία κατόχου.
+title: "HolderInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Οι πληροφορίες του κατόχου λογαριασμού περιλαμβάνουν πληροφορίες πρωτεύοντος και δευτερεύοντος κατόχου."
 type: docs
 weight: 2260
 url: /el/net/aspose.finance.ofx/holderinfotype/
 ---
 ## HolderInfoType class
 
-Στοιχεία κατόχου λογαριασμού, περιλαμβάνουν κύρια και δευτερεύοντα στοιχεία κατόχου.
+Πληροφορίες κατόχου λογαριασμού, περιλαμβάνει πληροφορίες πρωτεύοντος και δευτερεύοντος κατόχου.
 
 ```csharp
 public class HolderInfoType
@@ -16,20 +16,20 @@ public class HolderInfoType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [HolderInfoType](holderinfotype/)() | Αρχικοποιεί μια νέα παρουσία του`HolderInfoType` τάξη. |
+| [HolderInfoType](holderinfotype)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`HolderInfoType`](../holderinfotype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder/) { get; set; } | Λαμβάνει ή ορίζει το κύριο του[`AccountHolderType`](../accountholdertype/) . |
-| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder/) { get; set; } | Λαμβάνει ή ορίζει το δευτερεύον του[`AccountHolderType`](../accountholdertype/) . |
+| [PrimaryHolder](../../aspose.finance.ofx/holderinfotype/primaryholder) { get; set; } | Λαμβάνει ή ορίζει τον πρωτεύοντα του [`AccountHolderType`](../accountholdertype). |
+| [SecondaryHolder](../../aspose.finance.ofx/holderinfotype/secondaryholder) { get; set; } | Λαμβάνει ή ορίζει τον δευτερεύοντα του [`AccountHolderType`](../accountholdertype). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

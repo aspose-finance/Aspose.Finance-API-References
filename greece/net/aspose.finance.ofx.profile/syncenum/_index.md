@@ -1,29 +1,29 @@
 ---
-title: Enum SyncEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SyncEnum αρίθμηση. Αριθμός λειτουργίας συγχρονισμού.
+title: "SyncEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμητικός τύπος λειτουργίας συγχρονισμού."
 type: docs
 weight: 4850
 url: /el/net/aspose.finance.ofx.profile/syncenum/
 ---
 ## SyncEnum enumeration
 
-Αριθμός λειτουργίας συγχρονισμού.
+Απαριθμητικός τύπος λειτουργίας συγχρονισμού.
 
 ```csharp
 public enum SyncEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| FULL | `0` | Δυνατότητα πλήρους συγχρονισμού |
-| LITE | `1` | Δυνατότητα συγχρονισμού Lite |
+| FULL | `0` | Πλήρης δυνατότητα συγχρονισμού |
+| LITE | `1` | Ελαφριά δυνατότητα συγχρονισμού |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

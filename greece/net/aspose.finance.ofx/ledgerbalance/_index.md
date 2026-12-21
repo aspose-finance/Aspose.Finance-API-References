@@ -1,14 +1,14 @@
 ---
-title: Class LedgerBalance
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LedgerBalance τάξη. Κατηγορία υπολοίπου καθολικού.
+title: "LedgerBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση υπολοίπου λογιστικού βιβλίου."
 type: docs
 weight: 3730
 url: /el/net/aspose.finance.ofx/ledgerbalance/
 ---
 ## LedgerBalance class
 
-Κατηγορία υπολοίπου καθολικού.
+Κλάση υπολοίπου λογιστικού βιβλίου.
 
 ```csharp
 public class LedgerBalance
@@ -16,20 +16,20 @@ public class LedgerBalance
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LedgerBalance](ledgerbalance/)() | Αρχικοποιεί μια νέα παρουσία του`LedgerBalance` τάξη. |
+| [LedgerBalance](ledgerbalance)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LedgerBalance`](../ledgerbalance). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό του υπολοίπου του καθολικού. |
-| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία υπολοίπου. |
+| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό του υπολοίπου λογιστικού. |
+| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία υπολοίπου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

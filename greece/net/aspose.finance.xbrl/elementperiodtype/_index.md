@@ -1,22 +1,22 @@
 ---
-title: Enum ElementPeriodType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ElementPeriodType αρίθμηση. Concept τύπος περιόδου enum.
+title: "ElementPeriodType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου περιόδου Concept./concept."
 type: docs
 weight: 7630
 url: /el/net/aspose.finance.xbrl/elementperiodtype/
 ---
 ## ElementPeriodType enumeration
 
-[`Concept`](../concept/) τύπος περιόδου enum.
+[`Concept`](../concept) period type enum.
 
 ```csharp
 public enum ElementPeriodType
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | Unknown | `0` | Άγνωστος τύπος περιόδου. |
 | Instant | `1` | Τύπος στιγμιαίας περιόδου. |
@@ -24,7 +24,7 @@ public enum ElementPeriodType
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

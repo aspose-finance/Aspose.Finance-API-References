@@ -1,14 +1,14 @@
 ---
-title: Class PositionOption
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionOption τάξη. Κατηγορία επιλογής επενδυτικής θέσης.
+title: "PositionOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία θέσης επένδυσης επιλογής."
 type: docs
 weight: 3400
 url: /el/net/aspose.finance.ofx.investment/positionoption/
 ---
 ## PositionOption class
 
-Κατηγορία επιλογής επενδυτικής θέσης.
+Κατηγορία θέσης επένδυσης επιλογής.
 
 ```csharp
 public class PositionOption : AbstractPositionBase
@@ -16,21 +16,21 @@ public class PositionOption : AbstractPositionBase
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PositionOption](positionoption/)() | Αρχικοποιεί μια νέα παρουσία του`PositionOption` τάξη. |
+| [PositionOption](positionoption)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PositionOption`](../positionoption). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [Secured](../../aspose.finance.ofx.investment/positionoption/secured/) { get; set; } | Λαμβάνει ή ρυθμίζει τον τρόπο με τον οποίο διασφαλίζεται η επιλογή. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Ανακτά ή ορίζει το [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [Secured](../../aspose.finance.ofx.investment/positionoption/secured) { get; set; } | Λαμβάνει ή ορίζει πώς εξασφαλίζεται η επιλογή. |
 
 ### Δείτε επίσης
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

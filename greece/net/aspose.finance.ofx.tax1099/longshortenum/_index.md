@@ -1,22 +1,22 @@
 ---
-title: Enum LongShortEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.LongShortEnum αρίθμηση. Μακρύς σύντομος αριθμός.
+title: "LongShortEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum μακράς/σύντομης."
 type: docs
 weight: 5950
 url: /el/net/aspose.finance.ofx.tax1099/longshortenum/
 ---
 ## LongShortEnum enumeration
 
-Μακρύς σύντομος αριθμός.
+Enum μακράς/σύντομης.
 
 ```csharp
 public enum LongShortEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | LONG | `0` | Long |
 | SHORT | `1` | Short |
@@ -24,7 +24,7 @@ public enum LongShortEnum
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

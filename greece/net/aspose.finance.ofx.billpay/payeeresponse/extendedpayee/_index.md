@@ -1,14 +1,14 @@
 ---
-title: PayeeResponse.ExtendedPayee
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοExtendedPayee .
+title: "ExtendedPayee"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ExtendedPayeeaspose.finance.ofx.billpay/extendedpayee."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/payeeresponse/extendedpayee/
 ---
 ## PayeeResponse.ExtendedPayee property
 
-Λαμβάνει ή ορίζει το[`ExtendedPayee`](../../extendedpayee/) .
+Λαμβάνει ή ορίζει το [`ExtendedPayee`](../../extendedpayee).
 
 ```csharp
 public ExtendedPayee ExtendedPayee { get; set; }
@@ -16,9 +16,9 @@ public ExtendedPayee ExtendedPayee { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtendedPayee](../../extendedpayee/)
-* class [PayeeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../payeeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* class [PayeeResponse](../../payeeresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

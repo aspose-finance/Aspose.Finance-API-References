@@ -1,14 +1,14 @@
 ---
-title: DefinitionLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API Reference
-description: DefinitionLinkbaseRef ιδιοκτησία. Λαμβάνει τη συλλογή τουDefinitionLink .
+title: "Σύνδεσμοι"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του DefinitionLinkaspose.finance.xbrl/definitionlink."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/definitionlinkbaseref/links/
 ---
 ## DefinitionLinkbaseRef.Links property
 
-Λαμβάνει τη συλλογή του[`DefinitionLink`](../../definitionlink/) .
+Λαμβάνει τη συλλογή του [`DefinitionLink`](../../definitionlink).
 
 ```csharp
 public List<DefinitionLink> Links { get; }
@@ -16,9 +16,9 @@ public List<DefinitionLink> Links { get; }
 
 ### Δείτε επίσης
 
-* class [DefinitionLink](../../definitionlink/)
-* class [DefinitionLinkbaseRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../definitionlinkbaseref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DefinitionLink](../../definitionlink)
+* class [DefinitionLinkbaseRef](../../definitionlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../definitionlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

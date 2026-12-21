@@ -1,14 +1,14 @@
 ---
-title: Class TransferProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.TransferProcessingStatus τάξη. Η κατάσταση επεξεργασίας μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει αλλαγές κατάστασης στη σχετική μεταφορά μετά τη δημιουργία.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η Κατάσταση Επεξεργασίας Μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει τις αλλαγές κατάστασης στην σχετική μεταφορά μετά τη δημιουργία."
 type: docs
 weight: 6310
 url: /el/net/aspose.finance.ofx/transferprocessingstatus/
 ---
 ## TransferProcessingStatus class
 
-Η κατάσταση επεξεργασίας μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει αλλαγές κατάστασης στη σχετική μεταφορά μετά τη δημιουργία.
+Η Κατάσταση Επεξεργασίας Μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει τις αλλαγές κατάστασης στην σχετική μεταφορά μετά τη δημιουργία.
 
 ```csharp
 public class TransferProcessingStatus
@@ -16,20 +16,20 @@ public class TransferProcessingStatus
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TransferProcessingStatus](transferprocessingstatus/)() | Αρχικοποιεί μια νέα παρουσία του`TransferProcessingStatus` τάξη. |
+| [TransferProcessingStatus](transferprocessingstatus)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`TransferProcessingStatus`](../transferprocessingstatus). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό επεξεργασίας μεταφοράς. |
-| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία επεξεργασίας μεταφοράς. |
+| [TransferProcessingCode](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingcode) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό επεξεργασίας μεταφοράς. |
+| [TransferProcessingDate](../../aspose.finance.ofx/transferprocessingstatus/transferprocessingdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία επεξεργασίας μεταφοράς. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

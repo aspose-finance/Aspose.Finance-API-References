@@ -1,14 +1,14 @@
 ---
-title: Class PayeeTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeTransactionResponse τάξη. Κατηγορία απόκρισης συναλλαγής δικαιούχου πληρωμής.
+title: "PayeeTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης συναλλαγής δικαιούχου."
 type: docs
 weight: 1040
 url: /el/net/aspose.finance.ofx.billpay/payeetransactionresponse/
 ---
 ## PayeeTransactionResponse class
 
-Κατηγορία απόκρισης συναλλαγής δικαιούχου πληρωμής.
+Κλάση απάντησης συναλλαγής δικαιούχου.
 
 ```csharp
 public class PayeeTransactionResponse : AbstractTransactionResponse
@@ -16,24 +16,24 @@ public class PayeeTransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeTransactionResponse](payeetransactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PayeeTransactionResponse` τάξη. |
+| [PayeeTransactionResponse](payeetransactionresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PayeeTransactionResponse`](../payeetransactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.billpay/payeetransactionresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Response](../../aspose.finance.ofx.billpay/payeetransactionresponse/response/) { get; set; } | Λαμβάνει ή ορίζει το[`PayeeResponse`](../payeeresponse/) ή[`PayeeModResponse`](../payeemodresponse/) ή[`PayeeDeleteResponse`](../payeedeleteresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.billpay/payeetransactionresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Response](../../aspose.finance.ofx.billpay/payeetransactionresponse/response) { get; set; } | Λαμβάνει ή ορίζει το [`PayeeResponse`](../payeeresponse) ή το [`PayeeModResponse`](../payeemodresponse) ή το [`PayeeDeleteResponse`](../payeedeleteresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

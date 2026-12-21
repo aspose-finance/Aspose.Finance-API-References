@@ -1,14 +1,14 @@
 ---
-title: BuyOption.OptionBuyType
-second_title: Aspose.Finance for .NET API Reference
-description: BuyOption ιδιοκτησία. Λαμβάνει ή ορίζει την επιλογή τύπου αγοράς.
+title: "OptionBuyType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο αγοράς επιλογής."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/buyoption/optionbuytype/
 ---
 ## BuyOption.OptionBuyType property
 
-Λαμβάνει ή ορίζει την επιλογή τύπου αγοράς.
+Λαμβάνει ή ορίζει τον τύπο αγοράς επιλογής.
 
 ```csharp
 public OptionBuyEnum OptionBuyType { get; set; }
@@ -16,9 +16,9 @@ public OptionBuyEnum OptionBuyType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [OptionBuyEnum](../../optionbuyenum/)
-* class [BuyOption](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../buyoption/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [OptionBuyEnum](../../optionbuyenum)
+* class [BuyOption](../../buyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

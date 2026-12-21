@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraResponse.RecurringServerId
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraResponse ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί στον διακομιστή για αυτό το μοντέλο.
+title: "RecurringServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID που έχει εκχωρηθεί από τον διακομιστή για αυτό το μοντέλο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.bank/recurringintraresponse/recurringserverid/
 ---
 ## RecurringIntraResponse.RecurringServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί στον διακομιστή για αυτό το μοντέλο.
+Λαμβάνει ή ορίζει το ID που έχει εκχωρηθεί από τον διακομιστή για αυτό το μοντέλο.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -16,8 +16,8 @@ public string RecurringServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringIntraResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintraresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringIntraResponse](../../recurringintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

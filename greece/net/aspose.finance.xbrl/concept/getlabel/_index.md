@@ -1,14 +1,14 @@
 ---
-title: Concept.GetLabel
-second_title: Aspose.Finance for .NET API Reference
-description: Concept μέθοδος. Παίρνει την ετικέτα της έννοιας από τους συνδέσμους Label.
+title: "GetLabel"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την ετικέτα του concept από τους συνδέσμους Label."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.xbrl/concept/getlabel/
 ---
 ## Concept.GetLabel method
 
-Παίρνει την ετικέτα της έννοιας από τους συνδέσμους Label.
+Λαμβάνει την ετικέτα του concept από τους συνδέσμους Label.
 
 ```csharp
 public string GetLabel(string preferredLabel)
@@ -18,14 +18,14 @@ public string GetLabel(string preferredLabel)
 | --- | --- | --- |
 | preferredLabel | String | Η προτιμώμενη ετικέτα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ετικέτα έννοιας.
+Η ετικέτα της έννοιας.
 
 ### Δείτε επίσης
 
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

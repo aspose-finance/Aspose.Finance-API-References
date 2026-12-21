@@ -1,14 +1,14 @@
 ---
-title: Tax1099OID_V100.Tax1099OID_V100
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099OID_V100 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTax1099OID_V100 τάξη.
+title: "Tax1099OID_V100"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της Tax1099OID_V100aspose.finance.ofx.tax1099/tax1099oid_v100 κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.tax1099/tax1099oid_v100/tax1099oid_v100/
 ---
 ## Tax1099OID_V100 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Tax1099OID_V100`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα της [`Tax1099OID_V100`](../../tax1099oid_v100) κλάση.
 
 ```csharp
 public Tax1099OID_V100()
@@ -16,8 +16,8 @@ public Tax1099OID_V100()
 
 ### Δείτε επίσης
 
-* class [Tax1099OID_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

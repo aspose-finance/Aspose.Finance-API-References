@@ -1,14 +1,14 @@
 ---
-title: Earnings.Earnings
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEarnings τάξη.
+title: "Earnings"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Earningsaspose.finance.ofx.investment/earnings."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/earnings/earnings/
 ---
 ## Earnings constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Earnings`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Earnings`](../../earnings).
 
 ```csharp
 public Earnings()
@@ -16,8 +16,8 @@ public Earnings()
 
 ### Δείτε επίσης
 
-* class [Earnings](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../earnings/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.HolderType
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο κατόχου λογαριασμού.
+title: "HolderType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο του κατόχου λογαριασμού."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx/accountholdertype/holdertype/
 ---
 ## AccountHolderType.HolderType property
 
-Λαμβάνει ή ορίζει τον τύπο κατόχου λογαριασμού.
+Λαμβάνει ή ορίζει τον τύπο του κατόχου λογαριασμού.
 
 ```csharp
 public HolderTypeEnum HolderType { get; set; }
@@ -16,9 +16,9 @@ public HolderTypeEnum HolderType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [HolderTypeEnum](../../holdertypeenum/)
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [HolderTypeEnum](../../holdertypeenum)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

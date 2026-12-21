@@ -1,7 +1,7 @@
 ---
-title: CheckDescription.CheckNumber
-second_title: Aspose.Finance for .NET API Reference
-description: CheckDescription ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό επιταγής.
+title: "CheckNumber"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό επιταγής."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.bank/checkdescription/checknumber/
@@ -16,8 +16,8 @@ public string CheckNumber { get; set; }
 
 ### Δείτε επίσης
 
-* class [CheckDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

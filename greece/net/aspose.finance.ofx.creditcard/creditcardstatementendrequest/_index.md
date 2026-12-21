@@ -1,14 +1,14 @@
 ---
-title: Class CreditCardStatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndRequest τάξη. Κατηγορία αιτήματος δήλωσης κλεισίματος πιστωτικής κάρτας.
+title: "CreditCardStatementEndRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος κλεισίματος λογαριασμού πιστωτικής κάρτας."
 type: docs
 weight: 1960
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementendrequest/
 ---
 ## CreditCardStatementEndRequest class
 
-Κατηγορία αιτήματος δήλωσης κλεισίματος πιστωτικής κάρτας.
+Κλάση αιτήματος κλεισίματος λογαριασμού πιστωτικής κάρτας.
 
 ```csharp
 public class CreditCardStatementEndRequest
@@ -16,22 +16,22 @@ public class CreditCardStatementEndRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardStatementEndRequest](creditcardstatementendrequest/)() | Αρχικοποιεί μια νέα παρουσία του`CreditCardStatementEndRequest` τάξη. |
+| [CreditCardStatementEndRequest](creditcardstatementendrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`CreditCardStatementEndRequest`](../creditcardstatementendrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) . |
-| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος της δήλωσης. |
-| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage/) { get; set; } | Λαμβάνει ή ορίζει εάν περιλαμβάνει δεδομένα για εικόνες κλεισίματος δηλώσεων. |
-| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης για τις πληροφορίες κλεισίματος της δήλωσης. |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/creditcardaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [EndDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/enddate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία λήξης των πληροφοριών κλεισίματος δήλωσης. |
+| [IncludeStatementImage](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/includestatementimage) { get; set; } | Λαμβάνει ή ορίζει εάν θα συμπεριληφθούν δεδομένα για εικόνες κλεισίματος δήλωσης. |
+| [StartDate](../../aspose.finance.ofx.creditcard/creditcardstatementendrequest/startdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία έναρξης των πληροφοριών κλεισίματος δήλωσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

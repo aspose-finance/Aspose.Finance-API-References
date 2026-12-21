@@ -1,14 +1,14 @@
 ---
-title: LocalTaxWithheldAggregate.LocalDistribution
-second_title: Aspose.Finance for .NET API Reference
-description: LocalTaxWithheldAggregate ιδιοκτησία. Λαμβάνει ή ορίζει την τοπική διανομή.
+title: "LocalDistribution"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τοπική κατανομή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/
 ---
 ## LocalTaxWithheldAggregate.LocalDistribution property
 
-Λαμβάνει ή ορίζει την τοπική διανομή.
+Λαμβάνει ή ορίζει την τοπική κατανομή.
 
 ```csharp
 public string LocalDistribution { get; set; }
@@ -16,8 +16,8 @@ public string LocalDistribution { get; set; }
 
 ### Δείτε επίσης
 
-* class [LocalTaxWithheldAggregate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LocalTaxWithheldAggregate](../../localtaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../localtaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

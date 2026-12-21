@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AbstractTransactionResponse τάξη. Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με την απόκριση συναλλαγών.
+title: "AbstractTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κατηγορία για κλάσεις σχετικές με αποκρίσεις συναλλαγής."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.ofx/abstracttransactionresponse/
 ---
 ## AbstractTransactionResponse class
 
-Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με την απόκριση συναλλαγών.
+Αφηρημένη βασική κατηγορία για κλάσεις σχετικές με αποκρίσεις συναλλαγής.
 
 ```csharp
 public class AbstractTransactionResponse : AbstractResponse
@@ -16,16 +16,16 @@ public class AbstractTransactionResponse : AbstractResponse
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](./status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](./status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractResponse](../abstractresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponse](../abstractresponse)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

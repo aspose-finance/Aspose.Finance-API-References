@@ -1,14 +1,14 @@
 ---
-title: BankMailSyncRequest.BankMailSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBankMailSyncRequest τάξη.
+title: "BankMailSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης BankMailSyncRequestaspose.finance.ofx.bank/bankmailsyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/bankmailsyncrequest/bankmailsyncrequest/
 ---
 ## BankMailSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BankMailSyncRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`BankMailSyncRequest`](../../bankmailsyncrequest).
 
 ```csharp
 public BankMailSyncRequest()
@@ -16,8 +16,8 @@ public BankMailSyncRequest()
 
 ### Δείτε επίσης
 
-* class [BankMailSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

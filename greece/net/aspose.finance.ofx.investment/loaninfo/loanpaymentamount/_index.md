@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanPaymentAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInfo ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό πληρωμής του δανείου.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το ποσό πληρωμής του δανείου."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.investment/loaninfo/loanpaymentamount/
 ---
 ## LoanInfo.LoanPaymentAmount property
 
-Λαμβάνει ή ορίζει το ποσό πληρωμής του δανείου.
+Αποκτά ή ορίζει το ποσό πληρωμής του δανείου.
 
 ```csharp
 public string LoanPaymentAmount { get; set; }
@@ -16,8 +16,8 @@ public string LoanPaymentAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

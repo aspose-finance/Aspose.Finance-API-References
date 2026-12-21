@@ -1,7 +1,7 @@
 ---
-title: StatementTransaction.CheckNumber
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό επιταγής.
+title: "CheckNumber"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό επιταγής."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/statementtransaction/checknumber/
@@ -16,8 +16,8 @@ public string CheckNumber { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

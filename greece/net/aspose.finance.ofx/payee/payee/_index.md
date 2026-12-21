@@ -1,14 +1,14 @@
 ---
-title: Payee.Payee
-second_title: Aspose.Finance for .NET API Reference
-description: Payee κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPayee τάξη.
+title: "Δικαιούχος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Payeeaspose.finance.ofx/payee."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/payee/payee/
 ---
 ## Payee constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Payee`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Payee`](../../payee).
 
 ```csharp
 public Payee()
@@ -16,8 +16,8 @@ public Payee()
 
 ### Δείτε επίσης
 
-* class [Payee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../payee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Element.GetAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Λαμβάνει μια τιμή χαρακτηριστικού με το όνομα.
+title: "GetAttribute"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την τιμή ενός χαρακτηριστικού με βάση το όνομα."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.xbrl.dom/element/getattribute/
 ---
 ## Element.GetAttribute method
 
-Λαμβάνει μια τιμή χαρακτηριστικού με το όνομα.
+Λαμβάνει την τιμή ενός χαρακτηριστικού με βάση το όνομα.
 
 ```csharp
 public string GetAttribute(string name)
@@ -16,16 +16,16 @@ public string GetAttribute(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| name | String | Το όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η τιμή του χαρακτηριστικού.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

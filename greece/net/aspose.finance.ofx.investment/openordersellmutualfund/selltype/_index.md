@@ -1,7 +1,7 @@
 ---
-title: OpenOrderSellMutualFund.SellType
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderSellMutualFund ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο της πώλησης.
+title: "SellType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο της πώλησης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/openordersellmutualfund/selltype/
@@ -16,9 +16,9 @@ public SellTypeEnum SellType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SellTypeEnum](../../selltypeenum/)
-* class [OpenOrderSellMutualFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SellTypeEnum](../../selltypeenum)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

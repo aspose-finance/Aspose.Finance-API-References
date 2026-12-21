@@ -1,14 +1,14 @@
 ---
-title: Class LineItem
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LineItem τάξη. Κατηγορία στοιχείου γραμμής.
+title: "LineItem"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση γραμμικού στοιχείου."
 type: docs
 weight: 3740
 url: /el/net/aspose.finance.ofx/lineitem/
 ---
 ## LineItem class
 
-Κατηγορία στοιχείου γραμμής.
+Κλάση γραμμικού στοιχείου.
 
 ```csharp
 public class LineItem
@@ -16,20 +16,20 @@ public class LineItem
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LineItem](lineitem/)() | Αρχικοποιεί μια νέα παρουσία του`LineItem` τάξη. |
+| [LineItem](lineitem)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`LineItem`](../lineitem). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount/) { get; set; } | Λαμβάνει ή ορίζει την ποσότητα του στοιχείου γραμμής. |
-| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription/) { get; set; } | Λαμβάνει ή ορίζει την περιγραφή του στοιχείου γραμμής. |
+| [LineItemAmount](../../aspose.finance.ofx/lineitem/lineitemamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό του στοιχείου γραμμής. |
+| [LineItemDescription](../../aspose.finance.ofx/lineitem/lineitemdescription) { get; set; } | Λαμβάνει ή ορίζει την περιγραφή του στοιχείου γραμμής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

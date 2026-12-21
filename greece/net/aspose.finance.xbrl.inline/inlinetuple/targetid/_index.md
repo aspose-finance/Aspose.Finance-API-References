@@ -1,14 +1,14 @@
 ---
-title: InlineTuple.TargetId
-second_title: Aspose.Finance for .NET API Reference
-description: InlineTuple ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό προορισμού τουInlineTuple .
+title: "TargetId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό στόχου του InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.inline/inlinetuple/targetid/
 ---
 ## InlineTuple.TargetId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό προορισμού του[`InlineTuple`](../) .
+Λαμβάνει ή ορίζει το αναγνωριστικό στόχου του [`InlineTuple`](../../inlinetuple).
 
 ```csharp
 public string TargetId { get; set; }
@@ -16,8 +16,8 @@ public string TargetId { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineTuple](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

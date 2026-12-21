@@ -1,14 +1,14 @@
 ---
-title: EmailMessageSet.EmailMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: EmailMessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEmailMessageSet τάξη.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης EmailMessageSetaspose.finance.ofx.profile/emailmessageset."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/emailmessageset/emailmessageset/
 ---
 ## EmailMessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`EmailMessageSet`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`EmailMessageSet`](../../emailmessageset).
 
 ```csharp
 public EmailMessageSet()
@@ -16,8 +16,8 @@ public EmailMessageSet()
 
 ### Δείτε επίσης
 
-* class [EmailMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../emailmessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EmailMessageSet](../../emailmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

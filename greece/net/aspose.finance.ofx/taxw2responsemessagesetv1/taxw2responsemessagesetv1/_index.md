@@ -1,14 +1,14 @@
 ---
-title: TaxW2ResponseMessageSetV1.TaxW2ResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2ResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTaxW2ResponseMessageSetV1 τάξη.
+title: "TaxW2ResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TaxW2ResponseMessageSetV1aspose.finance.ofx/taxw2responsemessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2responsemessagesetv1/
 ---
 ## TaxW2ResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`TaxW2ResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TaxW2ResponseMessageSetV1`](../../taxw2responsemessagesetv1).
 
 ```csharp
 public TaxW2ResponseMessageSetV1()
@@ -16,8 +16,8 @@ public TaxW2ResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [TaxW2ResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2ResponseMessageSetV1](../../taxw2responsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

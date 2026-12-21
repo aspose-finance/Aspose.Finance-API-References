@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.PresentmentNameAddress
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentNameAddress τάξη.
+title: "PresentmentNameAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/presentmentnameaddress/
 ---
 ## PresentmentNameAddress constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentNameAddress`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentNameAddress`](../../presentmentnameaddress).
 
 ```csharp
 public PresentmentNameAddress()
@@ -16,8 +16,8 @@ public PresentmentNameAddress()
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

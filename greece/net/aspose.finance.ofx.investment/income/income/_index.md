@@ -1,14 +1,14 @@
 ---
-title: Income.Income
-second_title: Aspose.Finance for .NET API Reference
-description: Income κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIncome τάξη.
+title: "Εισόδημα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της Incomeaspose.finance.ofx.investment/income κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/income/income/
 ---
 ## Income constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Income`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`Income`](../../income) κλάσης.
 
 ```csharp
 public Income()
@@ -16,8 +16,8 @@ public Income()
 
 ### Δείτε επίσης
 
-* class [Income](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../income/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

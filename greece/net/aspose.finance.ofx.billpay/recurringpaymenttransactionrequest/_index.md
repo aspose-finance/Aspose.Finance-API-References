@@ -1,14 +1,14 @@
 ---
-title: Class RecurringPaymentTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentTransactionRequest τάξη. Κατηγορία αιτήματος επαναλαμβανόμενης συναλλαγής πληρωμής.
+title: "RecurringPaymentTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής επαναλαμβανόμενης πληρωμής."
 type: docs
 weight: 1360
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/
 ---
 ## RecurringPaymentTransactionRequest class
 
-Κατηγορία αιτήματος επαναλαμβανόμενης συναλλαγής πληρωμής.
+Κλάση αιτήματος συναλλαγής επαναλαμβανόμενης πληρωμής.
 
 ```csharp
 public class RecurringPaymentTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class RecurringPaymentTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringPaymentTransactionRequest` τάξη. |
+| [RecurringPaymentTransactionRequest](recurringpaymenttransactionrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`RecurringPaymentTransactionRequest`](../recurringpaymenttransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request/) { get; set; } | Λαμβάνει ή ορίζει το[`RecurringPaymentRequest`](../recurringpaymentrequest/) ή[`RecurringPaymentModRequest`](../recurringpaymentmodrequest/) ή[`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Request](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request) { get; set; } | Λαμβάνει ή ορίζει το [`RecurringPaymentRequest`](../recurringpaymentrequest) ή το [`RecurringPaymentModRequest`](../recurringpaymentmodrequest) ή το [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

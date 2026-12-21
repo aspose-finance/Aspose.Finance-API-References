@@ -1,14 +1,14 @@
 ---
-title: PaymentSyncRequest.PaymentSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPaymentSyncRequest τάξη.
+title: "PaymentSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymentsyncrequest/
 ---
 ## PaymentSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PaymentSyncRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PaymentSyncRequest`](../../paymentsyncrequest).
 
 ```csharp
 public PaymentSyncRequest()
@@ -16,8 +16,8 @@ public PaymentSyncRequest()
 
 ### Δείτε επίσης
 
-* class [PaymentSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentSyncRequest](../../paymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

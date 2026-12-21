@@ -1,14 +1,14 @@
 ---
-title: BillDetailTable.BillDetailTable
-second_title: Aspose.Finance for .NET API Reference
-description: BillDetailTable κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillDetailTable τάξη.
+title: "BillDetailTable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtable/
 ---
 ## BillDetailTable constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillDetailTable`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`BillDetailTable`](../../billdetailtable) class.
 
 ```csharp
 public BillDetailTable()
@@ -16,8 +16,8 @@ public BillDetailTable()
 
 ### Δείτε επίσης
 
-* class [BillDetailTable](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

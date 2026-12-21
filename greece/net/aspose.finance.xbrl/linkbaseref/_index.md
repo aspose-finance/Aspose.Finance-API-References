@@ -1,14 +1,14 @@
 ---
-title: Class LinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.LinkbaseRef τάξη. Αυτή η κλάση χρησιμοποιείται για αναφορά στη βάση σύνδεσης.
+title: "LinkbaseRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση χρησιμοποιείται για την αναφορά linkbase."
 type: docs
 weight: 7850
 url: /el/net/aspose.finance.xbrl/linkbaseref/
 ---
 ## LinkbaseRef class
 
-Αυτή η κλάση χρησιμοποιείται για αναφορά στη βάση σύνδεσης.
+Αυτή η κλάση χρησιμοποιείται για την αναφορά linkbase.
 
 ```csharp
 public abstract class LinkbaseRef : SimpleLink
@@ -16,28 +16,28 @@ public abstract class LinkbaseRef : SimpleLink
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LinkbaseRef](linkbaseref/)() | Αρχικοποιεί μια νέα παρουσία του`LinkbaseRef` τάξη. |
+| [LinkbaseRef](linkbaseref)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`LinkbaseRef`](../linkbaseref). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate/) { get; set; } | Λαμβάνει ή ορίζει την ιδιότητα ενεργοποίησης απλής σύνδεσης. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole/) { get; set; } | Λαμβάνει ή ορίζει το απλό arcrole συνδέσμου. |
-| [ArcroleReferences](../../aspose.finance.xbrl/linkbaseref/arcrolereferences/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ArcroleReference`](../arcrolereference/) αντικείμενα στη βάση σύνδεσης. |
-| [Href](../../aspose.finance.xbrl/simplelink/href/) { get; set; } | Λαμβάνει ή ορίζει τον απλό σύνδεσμο href URI. |
-| [Role](../../aspose.finance.xbrl/simplelink/role/) { get; set; } | Λαμβάνει ή ορίζει τον απλό ρόλο συνδέσμου. |
-| [RoleReferences](../../aspose.finance.xbrl/linkbaseref/rolereferences/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`RoleReference`](../rolereference/) αντικείμενα στη βάση σύνδεσης. |
-| [Show](../../aspose.finance.xbrl/simplelink/show/) { get; set; } | Λαμβάνει ή ορίζει το χαρακτηριστικό απλής εμφάνισης συνδέσμου. |
-| [Title](../../aspose.finance.xbrl/simplelink/title/) { get; set; } | Λαμβάνει ή ορίζει τον τίτλο του απλού συνδέσμου. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Λαμβάνει τον τύπο συνδέσμου. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Αποκτά ή ορίζει το χαρακτηριστικό actuate του απλού συνδέσμου. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Αποκτά ή ορίζει το arcrole του απλού συνδέσμου. |
+| [ArcroleReferences](../../aspose.finance.xbrl/linkbaseref/arcrolereferences) { get; set; } | Αποκτά ή ορίζει τη συλλογή των αντικειμένων [`ArcroleReference`](../arcrolereference) στο linkbase. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Αποκτά ή ορίζει το href URI του απλού συνδέσμου. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Αποκτά ή ορίζει το role του απλού συνδέσμου. |
+| [RoleReferences](../../aspose.finance.xbrl/linkbaseref/rolereferences) { get; set; } | Αποκτά ή ορίζει τη συλλογή των αντικειμένων [`RoleReference`](../rolereference) στο linkbase. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Αποκτά ή ορίζει το χαρακτηριστικό show του απλού συνδέσμου. |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Αποκτά ή ορίζει τον τίτλο του απλού συνδέσμου. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Αποκτά τον τύπο του συνδέσμου. |
 
 ### Δείτε επίσης
 
-* class [SimpleLink](../simplelink/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* class [SimpleLink](../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

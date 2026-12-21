@@ -1,14 +1,14 @@
 ---
-title: Class FindBillerTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDirectory.FindBillerTransactionRequest τάξη. Εύρεση κλάσης αιτήματος συναλλαγής χρεώστη.
+title: "FindBillerTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συναλλαγής εύρεσης χρεωστή."
 type: docs
 weight: 1880
 url: /el/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest class
 
-Εύρεση κλάσης αιτήματος συναλλαγής χρεώστη.
+Κλάση αιτήματος συναλλαγής εύρεσης χρεωστή.
 
 ```csharp
 public class FindBillerTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class FindBillerTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FindBillerTransactionRequest](findbillertransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`FindBillerTransactionRequest` τάξη. |
+| [FindBillerTransactionRequest](findbillertransactionrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`FindBillerTransactionRequest`](../findbillertransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`FindBillerRequest`](./findbillerrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest) { get; set; } | Λαμβάνει ή ορίζει το [`FindBillerRequest`](./findbillerrequest). |
+| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

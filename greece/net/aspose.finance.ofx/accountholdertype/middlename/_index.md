@@ -1,7 +1,7 @@
 ---
-title: AccountHolderType.MiddleName
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType ιδιοκτησία. Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη.
+title: "Μεσαίο Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μεσαίο όνομα του χρήστη."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx/accountholdertype/middlename/
@@ -16,8 +16,8 @@ public string MiddleName { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,28 +1,28 @@
 ---
-title: Enum XbrlExceptionType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XbrlExceptionType αρίθμηση. Αντιπροσωπεύει τον προσαρμοσμένο κωδικό τύπου εξαίρεσης.
+title: "XbrlExceptionType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αναπαριστά τον κωδικό τύπου προσαρμοσμένης εξαίρεσης."
 type: docs
 weight: 8240
 url: /el/net/aspose.finance.xbrl/xbrlexceptiontype/
 ---
 ## XbrlExceptionType enumeration
 
-Αντιπροσωπεύει τον προσαρμοσμένο κωδικό τύπου εξαίρεσης.
+Αναπαριστά τον κωδικό τύπου προσαρμοσμένης εξαίρεσης.
 
 ```csharp
 public enum XbrlExceptionType
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | InvalidData | `0` | Μη έγκυρα δεδομένα. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

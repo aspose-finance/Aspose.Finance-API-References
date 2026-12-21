@@ -1,14 +1,14 @@
 ---
-title: LoanPaymentAmount.LateFeeAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanPaymentAmount ιδιοκτησία. Λαμβάνει ή ορίζει τις καθυστερημένες χρεώσεις.
+title: "LateFeeAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα καθυστερημένα τέλη."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 ---
 ## LoanPaymentAmount.LateFeeAmount property
 
-Λαμβάνει ή ορίζει τις καθυστερημένες χρεώσεις.
+Λαμβάνει ή ορίζει τα καθυστερημένα τέλη.
 
 ```csharp
 public string LateFeeAmount { get; set; }
@@ -16,8 +16,8 @@ public string LateFeeAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanPaymentAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

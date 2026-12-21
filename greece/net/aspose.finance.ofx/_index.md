@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 20
@@ -8,145 +8,145 @@ url: /el/net/aspose.finance.ofx/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [AbstractAccount](./abstractaccount/) | Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με λογαριασμό. |
-| [AbstractAccountInfo](./abstractaccountinfo/) | Αφηρημένη βασική κλάση για όλες τις κλάσεις που σχετίζονται με πληροφορίες λογαριασμού. |
-| [AbstractRequest](./abstractrequest/) | Αφηρημένη βασική κλάση για όλες τις κλάσεις που σχετίζονται με αιτήματα. |
-| [AbstractRequestMessageSet](./abstractrequestmessageset/) | Αφηρημένη βασική κλάση για όλες τις τάξεις συνόλου μηνυμάτων αιτήματος. |
-| [AbstractResponse](./abstractresponse/) | Αφηρημένη βασική κλάση για όλες τις κλάσεις που σχετίζονται με την απόκριση. |
-| [AbstractResponseMessageSet](./abstractresponsemessageset/) | Αφηρημένη βασική κλάση για όλες τις κατηγορίες συνόλων μηνυμάτων απάντησης. |
-| [AbstractStringType](./abstractstringtype/) | Αφηρημένη βασική κλάση κλάσεων που σχετίζονται με συμβολοσειρές. |
-| [AbstractSyncRequest](./abstractsyncrequest/) | Αφηρημένη βασική κλάση σχετικών κλάσεων αιτήματος συγχρονισμού |
-| [AbstractSyncResponse](./abstractsyncresponse/) | Αφηρημένη βασική κλάση σχετικών κλάσεων απόκρισης συγχρονισμού |
-| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset/) | Αφηρημένη βασική κλάση για όλες τις τάξεις συνόλου μηνυμάτων αιτημάτων και απαντήσεων. |
-| [AbstractTransactionRequest](./abstracttransactionrequest/) | Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με αιτήματα συναλλαγής. |
-| [AbstractTransactionResponse](./abstracttransactionresponse/) | Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με την απόκριση συναλλαγών. |
-| [AccountHolderType](./accountholdertype/) | Κατηγορία πληροφοριών κατόχου λογαριασμού. |
-| [AccountInfo](./accountinfo/) | Κατηγορία πληροφοριών λογαριασμού. |
-| [AccountInfoRequest](./accountinforequest/) | Ο πελάτης χρησιμοποιεί αυτήν την κλάση για να ζητήσει πληροφορίες σχετικά με λογαριασμούς των οποίων η κατάσταση έχει αλλάξει από την τελευταία φορά που υποβλήθηκε το αίτημα. Αυτό το αίτημα χρησιμοποιείται συνήθως για την ανάκτηση μιας λίστας λογαριασμών των οποίων η κατάσταση έχει αλλάξει από PEND σε ACTIVE. |
-| [AccountInfoResponse](./accountinforesponse/) | Κατηγορία απόκρισης πληροφοριών λογαριασμού. |
-| [Adjustment](./adjustment/) | Κατηγορία προσαρμογής. |
-| [AvailableBalance](./availablebalance/) | Διαθέσιμη κατηγορία υπολοίπου. |
-| [Balance](./balance/) | Αρκετές απαντήσεις επιτρέπουν στα χρηματοπιστωτικά ιδρύματα να στέλνουν ένα αυθαίρετο σύνολο πληροφοριών υπολοίπου ως μέρος μιας απάντησης, για παράδειγμα μια λήψη τραπεζικού λογαριασμού. Τα FI μπορεί να θέλουν να στείλουν πληροφορίες για τα εκκρεμή υπόλοιπα, τις ημερομηνίες πληρωμής, τα επιτόκια κ.λπ. |
-| [BankAccount](./bankaccount/) | Το OFX χρησιμοποιεί τα συγκεντρωτικά στοιχεία τραπεζικών λογαριασμών για την αναγνώριση ενός λογαριασμού σε ένα FI. Τα συγκεντρωτικά στοιχεία περιέχουν αρκετές πληροφορίες για τον μοναδικό προσδιορισμό ενός λογαριασμού για τους σκοπούς της λήψης αντίγραφου κίνησης, της πληρωμής λογαριασμών και της μεταφοράς χρημάτων. |
-| [BankAccountInfo](./bankaccountinfo/) | Το OFX χρησιμοποιεί το σύνολο πληροφοριών τραπεζικού λογαριασμού για τη λήψη πληροφοριών λογαριασμού από ένα FI. |
-| [BankRequestMessageSetV1](./bankrequestmessagesetv1/) | Σύνολο μηνυμάτων τραπεζικών αιτημάτων έκδοσης 1 κατηγορίας. |
-| [BankResponseMessageSetV1](./bankresponsemessagesetv1/) | Τα μηνύματα απάντησης τράπεζας σετ έκδοσης 1 κατηγορίας. |
-| [BankTransactionList](./banktransactionlist/) | Κατηγορία συλλογής δεδομένων συναλλαγών κίνησης. |
-| [BillPaymentAccountInfo](./billpaymentaccountinfo/) | Το OFX χρησιμοποιεί την κλάση πληροφοριών λογαριασμού πληρωμών για λήψη πληροφοριών λογαριασμού από ένα FI. |
-| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1/) | Μηνύματα αιτήματος πληρωμής λογαριασμού σετ έκδοση 1 κατηγορίας. |
-| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1/) | Μηνύματα απάντησης πληρωμής λογαριασμού σετ έκδοση 1 τάξη. |
-| [CharType](./chartype/) | Κλάση τύπου συμβολοσειράς χαρακτήρων. |
-| [CreditCardAccount](./creditcardaccount/) | Το OFX χρησιμοποιεί το σύνολο του λογαριασμού πιστωτικής κάρτας για να προσδιορίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Το άθροισμα περιέχει αρκετές πληροφορίες για τον μοναδικό προσδιορισμό ενός λογαριασμού για τους σκοπούς των λήψεων κίνησης και της μεταφοράς χρημάτων. |
-| [CreditCardAccountInfo](./creditcardaccountinfo/) | Το OFX χρησιμοποιεί το άθροισμα πληροφοριών λογαριασμού πιστωτικής κάρτας για λήψη πληροφοριών λογαριασμού από ένα FI. |
-| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1/) | Τα μηνύματα αιτημάτων πιστωτικής κάρτας σετ έκδοσης 1 κατηγορίας. |
-| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1/) | Τα μηνύματα απάντησης πιστωτικής κάρτας σετ έκδοσης 1 κατηγορίας. |
-| [CreditLineInfoType](./creditlineinfotype/) | Συλλογή πληροφοριών που παρέχει πρόσθετες πληροφορίες για λογαριασμούς CREDITLINE. Δεν χρησιμοποιείται για άλλους τύπους λογαριασμού. |
-| [Currency](./currency/) | Κατηγορία νομίσματος. |
-| [Discount](./discount/) | Κατηγορία έκπτωσης. |
-| [EmailRequestMessageSetV1](./emailrequestmessagesetv1/) | Μήνυμα αιτήματος ηλεκτρονικού ταχυδρομείου σετ κλάσης έκδοσης 1. |
-| [EmailResponseMessageSetV1](./emailresponsemessagesetv1/) | Απάντηση μηνυμάτων ηλεκτρονικού ταχυδρομείου σειρά έκδοσης 1 κατηγορίας. |
-| [EscrowAmount](./escrowamount/) | Κατηγορία ποσού μεσεγγύησης. |
-| [HolderInfoType](./holderinfotype/) | Στοιχεία κατόχου λογαριασμού, περιλαμβάνουν κύρια και δευτερεύοντα στοιχεία κατόχου. |
-| [ImageData](./imagedata/) | Κατηγορία πληροφοριών εικόνας. |
-| [ImageRequestMessageSetV1](./imagerequestmessagesetv1/) | Μηνύματα αιτήματος εικόνας σύνολο κλάσης έκδοσης 1. |
-| [IncTransaction](./inctransaction/) | Συμπερίληψη συναλλαγών class |
-| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1/) | Τα μηνύματα αιτήματος διατραπεζικής μεταφοράς σετ έκδοσης 1 κατηγορίας. |
-| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1/) | Τα μηνύματα απάντησης διατραπεζικής μεταφοράς σετ έκδοσης 1 κλάσης. |
-| [InvestmentAccount](./investmentaccount/) | Κατηγορία λογαριασμού επένδυσης. |
-| [InvestmentAccountInfo](./investmentaccountinfo/) | Κατηγορία πληροφοριών λογαριασμού επένδυσης. |
-| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1/) | Μηνύματα αιτήματος δήλωσης επένδυσης σύνολο έκδοσης 1 κατηγορίας. |
-| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1/) | Τα μηνύματα απάντησης δήλωσης επένδυσης σετ έκδοση 1 κατηγορίας. |
-| [Invoice](./invoice/) | Κατηγορία τιμολογίου. |
-| [IOConfig](./ioconfig/) |  |
-| [LastPmtInfoType](./lastpmtinfotype/) | Κατηγορία τύπου πληροφοριών τελευταίας πληρωμής. |
-| [LedgerBalance](./ledgerbalance/) | Κατηγορία υπολοίπου καθολικού. |
-| [LineItem](./lineitem/) | Κατηγορία στοιχείου γραμμής. |
-| [LoadOptions](./loadoptions/) | Η βασική κλάση για τη διαμόρφωση των επιλογών στη φόρτωση αρχείων για διαφορετικούς τύπους |
-| [LoanAccount](./loanaccount/) | Το Open Financial Exchange χρησιμοποιεί τον Λογαριασμό Δανείου για να προσδιορίσει έναν λογαριασμό δανείου σε ένα χρηματοπιστωτικό ίδρυμα. Η τάξη περιέχει αρκετές πληροφορίες για να προσδιορίσει μοναδικά έναν λογαριασμό με σκοπό τη λήψη του λογαριασμού και τη μεταφορά κεφαλαίων. |
-| [LoanAccountInfo](./loanaccountinfo/) | Στοιχεία λογαριασμού δανείου. |
-| [LoanDetailType](./loandetailtype/) | Κατηγορία λεπτομερειών δανείου. |
-| [LoanInterestType](./loaninteresttype/) | Καταβλήθηκαν τόκοι δανείου. |
-| [LoanPaymentAmount](./loanpaymentamount/) | Κατηγορία ποσού πληρωμής δανείου. |
-| [LoanRateType](./loanratetype/) | Κατηγορία επιτοκίου δανείου. |
-| [LoanRequestMessageSetV1](./loanrequestmessagesetv1/) | Μηνύματα αιτήματος δανείου σύνολο έκδοσης 1 κατηγορίας. |
-| [LoanResponseMessageSetV1](./loanresponsemessagesetv1/) | Μηνύματα απάντησης δανείου σετ έκδοση 1 κατηγορίας. |
-| [LoanTransactionAmount](./loantransactionamount/) | Κατηγορία ποσού συναλλαγής δανείου. |
-| [Mail](./mail/) | Κατηγορία αλληλογραφίας. |
-| [MessageType](./messagetype/) | Κατηγορία τύπου συμβολοσειράς μηνύματος. |
-| [OfxElementType](./ofxelementtype/) | Προσαρμοσμένη κατηγορία στοιχείων Ofx. |
-| [OfxException](./ofxexception/) | Κατηγορία εξαίρεσης Ofx. |
-| [OfxExtensionType](./ofxextensiontype/) | κλάση επέκτασης OFX. |
-| [OfxRequestDocument](./ofxrequestdocument/) | Κατηγορία εγγράφου αιτήματος Ofx. |
-| [OfxResponseDocument](./ofxresponsedocument/) | Κατηγορία εγγράφου απάντησης Ofx. |
-| [Payee](./payee/) | Αυτή η κλάση καθορίζει μια πλήρη διεύθυνση χρέωσης για έναν δικαιούχο πληρωμής. |
-| [PendingTransaction](./pendingtransaction/) | Αυτή η κλάση περιγράφει μια μεμονωμένη συναλλαγή σε εκκρεμότητα. Προσδιορίζει τον τύπο της συναλλαγής και την ημερομηνία έναρξης. Η κλάση μπορεί επίσης να παρέχει πρόσθετες πληροφορίες για να βοηθήσει τον πελάτη να αναγνωρίσει τη συναλλαγή: αριθμός επιταγής, όνομα δικαιούχου πληρωμής και σημείωση. |
-| [PendingTransactionList](./pendingtransactionlist/) | Συλλογή δεδομένων συναλλαγής σε εκκρεμότητα class |
-| [PresentmentAccount](./presentmentaccount/) | Αυτή η κλάση προσδιορίζει μοναδικά τον λογαριασμό ενός πελάτη με έναν χρεώστη με τον συνδυασμό εκδότη λογαριασμών, αναγνωριστικού λογαριασμού και αριθμού λογαριασμού. |
-| [PresentmentAccountInfo](./presentmentaccountinfo/) | Κατηγορία πληροφοριών λογαριασμού παρουσίασης λογαριασμού. |
-| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1/) | Τα μηνύματα αιτήματος παράδοσης χρεογράφων σειράς έκδοσης 1 κατηγορίας. |
-| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1/) | Τα μηνύματα απάντησης παράδοσης χρεογράφων σειράς έκδοσης 1 κατηγορίας. |
-| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1/) | Μηνύματα αιτήματος καταλόγου χρεογράφων σύνολο έκδοσης 1 κατηγορίας. |
-| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1/) | Μηνύματα απόκρισης καταλόγου Biller set έκδοση 1 class. |
-| [PresentmentNameAddress](./presentmentnameaddress/) | Πληροφορίες πελάτη με τον χρεώστη. |
-| [PrincipalBalanceType](./principalbalancetype/) | Υπόλοιπο κεφαλαίου δανείου. |
-| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1/) | Μηνύματα αιτήματος προφίλ σύνολο κλάσης έκδοσης 1. |
-| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1/) | Μηνύματα απόκρισης προφίλ σύνολο κλάσης έκδοσης 1. |
-| [RecurringInstructions](./recurringinstructions/) | Κατηγορία επαναλαμβανόμενων οδηγιών. |
-| [RewardInfoType](./rewardinfotype/) | Άνοιγμα συγκεντρωτικών στοιχείων για τρέχουσες πληροφορίες προγράμματος επιβράβευσης/βαθμών. |
-| [SaveOptions](./saveoptions/) | Αντιπροσωπεύει επιλογές αποθήκευσης. |
-| [SecurityId](./securityid/) | Οι κινητές αξίες πρέπει να προσδιορίζονται με συνέπεια ώστε να επιτρέπεται στις εφαρμογές πελατών να προετοιμάζουν ακριβείς αναφορές Invest σε όλους τους λογαριασμούς επενδύσεων χρηστών, ακόμη και σε πολλαπλά FI. Προς το παρόν, ούτε ένα όνομα ασφαλείας ούτε είναι τυποποιημένο. Ως εκ τούτου, το OFX χρησιμοποιεί αριθμούς CUSIP (ένα μοναδικό 9 -digit alphanumeric identifier) για τον προσδιορισμό των τίτλων. Οι αριθμοί CUSIP είναι διαθέσιμοι για τη συντριπτική πλειονότητα των τίτλων που διαπραγματεύονται σήμερα, συμπεριλαμβανομένων εκείνων χωρίς σύμβολα όπως ομόλογα. Για έναν τίτλο που δεν διαθέτει CUSIP, ένα χρηματοπιστωτικό ίδρυμα πρέπει να ακολουθήσει την τυπική διαδικασία εκχώρησης ενός CUSIP χρησιμοποιώντας τον εαυτό του ως εκδότη για να αποφύγει τη σύγκρουση με οποιοδήποτε άλλο CUSIP. |
-| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1/) | Μηνύματα αιτήματος λίστας ασφαλείας σύνολο κλάσης έκδοσης 1. |
-| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1/) | Μηνύματα απόκρισης λίστας ασφαλείας σύνολο κλάσης έκδοσης 1. |
-| [SignonRequestMessageSetV1](./signonrequestmessagesetv1/) | Μηνύματα αιτήματος σύνδεσης σύνολο έκδοσης 1 κατηγορίας. |
-| [SignonResponseMessageSetV1](./signonresponsemessagesetv1/) | Μηνύματα απόκρισης σύνδεσης σετ έκδοση 1 κατηγορίας. |
-| [SignupRequestMessageSetV1](./signuprequestmessagesetv1/) | Μηνύματα αιτήματος εγγραφής σύνολο έκδοσης 1 κατηγορίας. |
-| [SignupResponseMessageSetV1](./signupresponsemessagesetv1/) | Σύνολο μηνυμάτων απάντησης εγγραφής κατηγορίας έκδοσης 1. |
-| [StatementTransaction](./statementtransaction/) | Αυτή η κλάση περιγράφει μια μεμονωμένη συναλλαγή. Προσδιορίζει τον τύπο της συναλλαγής και την ημερομηνία ανάρτησής της. Η τάξη μπορεί επίσης να παρέχει πρόσθετες πληροφορίες για να βοηθήσει τον πελάτη να αναγνωρίσει τη συναλλαγή: αριθμός επιταγής, όνομα δικαιούχου πληρωμής και σημείωμα. Η συναλλαγή μπορεί να έχει έναν Τυπικό Βιομηχανικό Κώδικα που μπορεί να χρησιμοποιήσει ένας πελάτης για να κατηγοριοποιήσει τη συναλλαγή. |
-| [Status](./status/) | Σφάλμα αναφοράς κλάσης. |
-| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1/) | Tax 1098 αιτήματα μηνυμάτων σειρά έκδοσης 1 class. |
-| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1/) | Φορολογικά 1098 μηνύματα απάντησης σειρά έκδοσης 1 κατηγορίας. |
-| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1/) | Φορολογικά 1099 μηνύματα αιτήματος σύνολο έκδοσης 1 κατηγορίας. |
-| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1/) | Φόρος 1099 μηνυμάτων απάντησης σειρά έκδοσης 1 κατηγορίας. |
-| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1/) | Tax W2 αιτήματα μηνυμάτων σειρά έκδοσης 1 κατηγορίας. |
-| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1/) | Tax W2 απόκριση μηνυμάτων κλάσης έκδοσης 1. |
-| [TransferInfo](./transferinfo/) | Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος της μεταφοράς, το χρηματικό ποσό που θα μεταφερθεί και την ημερομηνία της μεταφοράς. |
-| [TransferProcessingStatus](./transferprocessingstatus/) | Η κατάσταση επεξεργασίας μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει αλλαγές κατάστασης στη σχετική μεταφορά μετά τη δημιουργία. |
-| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1/) | Μήνυμα αιτήματος τραπεζικού εμβάσματος σετ έκδοση 1 κατηγορίας. |
-| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1/) | Απάντηση μηνυμάτων τραπεζικής μεταφοράς σετ έκδοσης 1 κλάσης. |
+| [AbstractAccount](./abstractaccount) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με λογαριασμούς. |
+| [AbstractAccountInfo](./abstractaccountinfo) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με πληροφορίες λογαριασμού. |
+| [AbstractRequest](./abstractrequest) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με αιτήματα. |
+| [AbstractRequestMessageSet](./abstractrequestmessageset) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις συνόλου μηνυμάτων αιτήματος. |
+| [AbstractResponse](./abstractresponse) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις σχετικές με αποκρίσεις. |
+| [AbstractResponseMessageSet](./abstractresponsemessageset) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις συνόλου μηνυμάτων απόκρισης. |
+| [AbstractStringType](./abstractstringtype) | Αφηρημένη βασική κατηγορία των κλάσεων σχετικών με συμβολοσειρές. |
+| [AbstractSyncRequest](./abstractsyncrequest) | Αφηρημένη βασική κατηγορία των κλάσεων σχετικών με αιτήματα συγχρονισμού |
+| [AbstractSyncResponse](./abstractsyncresponse) | Αφηρημένη βασική κατηγορία των κλάσεων σχετικών με αποκρίσεις συγχρονισμού |
+| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset) | Αφηρημένη βασική κατηγορία για όλες τις κλάσεις συνόλου μηνυμάτων αιτήματος και απόκρισης. |
+| [AbstractTransactionRequest](./abstracttransactionrequest) | Αφηρημένη βασική κατηγορία για κλάσεις σχετικές με αιτήματα συναλλαγής. |
+| [AbstractTransactionResponse](./abstracttransactionresponse) | Αφηρημένη βασική κατηγορία για κλάσεις σχετικές με αποκρίσεις συναλλαγής. |
+| [AccountHolderType](./accountholdertype) | Κατηγορία πληροφοριών κατόχου λογαριασμού. |
+| [AccountInfo](./accountinfo) | Κατηγορία πληροφοριών λογαριασμού. |
+| [AccountInfoRequest](./accountinforequest) | Ο πελάτης χρησιμοποιεί αυτήν την κατηγορία για να ζητήσει πληροφορίες σχετικά με λογαριασμούς των οποίων η κατάσταση έχει αλλάξει από την τελευταία φορά που έγινε το αίτημα. Αυτό το αίτημα χρησιμοποιείται συνήθως για την ανάκτηση λίστας λογαριασμών των οποίων η κατάσταση έχει μεταβεί από PEND σε ACTIVE. |
+| [AccountInfoResponse](./accountinforesponse) | Κατηγορία απόκρισης πληροφοριών λογαριασμού. |
+| [Adjustment](./adjustment) | Κατηγορία προσαρμογής. |
+| [AvailableBalance](./availablebalance) | Κατηγορία διαθέσιμου υπολοίπου. |
+| [Balance](./balance) | Πολλές αποκρίσεις επιτρέπουν στα FIs να στείλουν ένα αυθαίρετο σύνολο πληροφοριών υπολοίπου ως μέρος μιας απόκρισης, για παράδειγμα τη λήψη κατάστασης λογαριασμού. Τα FIs μπορεί να θέλουν να στείλουν πληροφορίες σχετικά με εκκρεμή υπόλοιπα, ημερομηνίες πληρωμής, επιτόκια κ.ά. |
+| [BankAccount](./bankaccount) | Το OFX χρησιμοποιεί τις συγκεντρώσεις Banking Account για να αναγνωρίσει έναν λογαριασμό σε ένα FI. Οι συγκεντρώσεις περιέχουν επαρκείς πληροφορίες για να αναγνωρίζουν μοναδικά έναν λογαριασμό για τους σκοπούς statement download, bill payment, και funds transfer. |
+| [BankAccountInfo](./bankaccountinfo) | Το OFX χρησιμοποιεί τη bank account information aggregate για να κατεβάσει πληροφορίες λογαριασμού από ένα FI. |
+| [BankRequestMessageSetV1](./bankrequestmessagesetv1) | Bank request messages set version 1 κλάση. |
+| [BankResponseMessageSetV1](./bankresponsemessagesetv1) | Bank response messages set version 1 κλάση. |
+| [BankTransactionList](./banktransactionlist) | Statement transaction data collection κλάση. |
+| [BillPaymentAccountInfo](./billpaymentaccountinfo) | Το OFX χρησιμοποιεί την payments account information class για να κατεβάσει πληροφορίες λογαριασμού από ένα FI. |
+| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1) | Bill pay request messages set version 1 κλάση. |
+| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1) | Bill pay response messages set version 1 κλάση. |
+| [CharType](./chartype) | Char string type κλάση. |
+| [CreditCardAccount](./creditcardaccount) | Το OFX χρησιμοποιεί τη Credit Card Account aggregate για να αναγνωρίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Η aggregate περιέχει επαρκείς πληροφορίες για να αναγνωρίζει μοναδικά έναν λογαριασμό για τους σκοπούς statement downloads και funds transfer. |
+| [CreditCardAccountInfo](./creditcardaccountinfo) | Το OFX χρησιμοποιεί τη credit card account information aggregate για να κατεβάσει πληροφορίες λογαριασμού από ένα FI. |
+| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1) | Creditcard request messages set version 1 κλάση. |
+| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1) | Creditcard response messages set version 1 κλάση. |
+| [CreditLineInfoType](./creditlineinfotype) | Συλλογή πληροφοριών που παρέχει πρόσθετες πληροφορίες για λογαριασμούς CREDITLINE. Δεν χρησιμοποιείται για άλλους τύπους λογαριασμών. |
+| [Currency](./currency) | Currency κλάση. |
+| [Discount](./discount) | Discount κλάση. |
+| [EmailRequestMessageSetV1](./emailrequestmessagesetv1) | Email request messages set version 1 κλάση. |
+| [EmailResponseMessageSetV1](./emailresponsemessagesetv1) | Email response messages set version 1 κλάση. |
+| [EscrowAmount](./escrowamount) | Escrow amount κλάση. |
+| [HolderInfoType](./holderinfotype) | Πληροφορίες κατόχου λογαριασμού, περιλαμβάνει πληροφορίες πρωτεύοντος και δευτερεύοντος κατόχου. |
+| [ImageData](./imagedata) | Image information κλάση. |
+| [ImageRequestMessageSetV1](./imagerequestmessagesetv1) | Image request messages set version 1 κλάση. |
+| [IncTransaction](./inctransaction) | Include transactions κλάση |
+| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1) | Interbank Transfer request messages set version 1 κλάση. |
+| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1) | Interbank Transfer response messages set version 1 κλάση. |
+| [InvestmentAccount](./investmentaccount) | Κλάση λογαριασμού επένδυσης. |
+| [InvestmentAccountInfo](./investmentaccountinfo) | Κλάση πληροφοριών λογαριασμού επένδυσης. |
+| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αίτησης δήλωσης επένδυσης έκδοση 1. |
+| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης δήλωσης επένδυσης έκδοση 1. |
+| [Invoice](./invoice) | Κλάση τιμολογίου. |
+| [IOConfig](./ioconfig) |  |
+| [LastPmtInfoType](./lastpmtinfotype) | Κλάση τύπου πληροφοριών τελευταίας πληρωμής. |
+| [LedgerBalance](./ledgerbalance) | Κλάση υπολοίπου λογιστικού βιβλίου. |
+| [LineItem](./lineitem) | Κλάση γραμμικού στοιχείου. |
+| [LoadOptions](./loadoptions) | Η βασική κλάση για τη διαμόρφωση επιλογών στη φόρτωση αρχείων για διαφορετικούς τύπους |
+| [LoanAccount](./loanaccount) | Το Open Financial Exchange χρησιμοποιεί το Loan Account για την αναγνώριση ενός λογαριασμού δανείου σε χρηματοπιστωτικό ίδρυμα. Η κλάση περιέχει επαρκείς πληροφορίες για την μοναδική αναγνώριση ενός λογαριασμού για σκοπό λήψης κατάστασης και μεταφοράς κεφαλαίων. |
+| [LoanAccountInfo](./loanaccountinfo) | Πληροφορίες λογαριασμού δανείου. |
+| [LoanDetailType](./loandetailtype) | Κλάση λεπτομερειών δανείου. |
+| [LoanInterestType](./loaninteresttype) | Τόκος δανείου καταβλημένος. |
+| [LoanPaymentAmount](./loanpaymentamount) | Κλάση ποσού πληρωμής δανείου. |
+| [LoanRateType](./loanratetype) | Κλάση επιτοκίου δανείου. |
+| [LoanRequestMessageSetV1](./loanrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αίτησης δανείου έκδοση 1. |
+| [LoanResponseMessageSetV1](./loanresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης δανείου έκδοση 1. |
+| [LoanTransactionAmount](./loantransactionamount) | Κλάση ποσού συναλλαγής δανείου. |
+| [Mail](./mail) | Κλάση αλληλογραφίας. |
+| [MessageType](./messagetype) | Κλάση τύπου συμβολοσειράς μηνύματος. |
+| [OfxElementType](./ofxelementtype) | Κλάση προσαρμοσμένου στοιχείου Ofx. |
+| [OfxException](./ofxexception) | Κλάση εξαίρεσης Ofx. |
+| [OfxExtensionType](./ofxextensiontype) | Κλάση επέκτασης OFX. |
+| [OfxRequestDocument](./ofxrequestdocument) | Κλάση εγγράφου αίτησης Ofx. |
+| [OfxResponseDocument](./ofxresponsedocument) | Κλάση εγγράφου απόκρισης Ofx. |
+| [Payee](./payee) | Αυτή η κλάση καθορίζει μια πλήρη διεύθυνση χρέωσης για έναν δικαιούχο. |
+| [PendingTransaction](./pendingtransaction) | Αυτή η κλάση περιγράφει μια ενιαία εκκρεμή συναλλαγή. Αναγνωρίζει τον τύπο της συναλλαγής και την ημερομηνία έναρξής της. Η κλάση μπορεί επίσης να παρέχει πρόσθετες πληροφορίες για να βοηθήσει τον πελάτη να αναγνωρίσει τη συναλλαγή: αριθμός επιταγής, όνομα δικαιούχου και σημείωση. |
+| [PendingTransactionList](./pendingtransactionlist) | Κλάση συλλογής δεδομένων εκκρεμών συναλλαγών κατάστασης |
+| [PresentmentAccount](./presentmentaccount) | Αυτή η κλάση αναγνωρίζει μοναδικά τον λογαριασμό ενός πελάτη με τον χρεωστή μέσω του συνδυασμού εκδότη λογαριασμού, ταυτότητας χρεωστή και αριθμού λογαριασμού. |
+| [PresentmentAccountInfo](./presentmentaccountinfo) | Κλάση πληροφοριών λογαριασμού παρουσίασης λογαριασμού. |
+| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος παράδοσης χρεωστή έκδοση 1. |
+| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης παράδοσης χρεωστή έκδοση 1. |
+| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος καταλόγου χρεωστή έκδοση 1. |
+| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης καταλόγου χρεωστή έκδοση 1. |
+| [PresentmentNameAddress](./presentmentnameaddress) | Πληροφορίες πελάτη με τον χρεωστή. |
+| [PrincipalBalanceType](./principalbalancetype) | Υπόλοιπο κύριου δανείου. |
+| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος προφίλ έκδοση 1. |
+| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης προφίλ έκδοση 1. |
+| [RecurringInstructions](./recurringinstructions) | Κλάση επαναλαμβανόμενων οδηγιών. |
+| [RewardInfoType](./rewardinfotype) | Άνοιγμα συγκεντρωτικού στοιχείου για τρέχουσες πληροφορίες προγράμματος ανταμοιβών/πόντων. |
+| [SaveOptions](./saveoptions) | Αναπαριστά επιλογές αποθήκευσης. |
+| [SecurityId](./securityid) | Τα securities πρέπει να ταυτοποιούνται σταθερά ώστε οι εφαρμογές πελατών να μπορούν να ετοιμάζουν ακριβείς επενδυτικές αναφορές για όλους τους λογαριασμούς επενδύσεων των χρηστών, ακόμη και σε πολλαπλές FIs. Αυτή τη στιγμή, ούτε το όνομα του security ούτε το σύμβολό του δεν είναι τυποποιημένα. Επομένως, το OFX χρησιμοποιεί αριθμούς CUSIP (ένας μοναδικός αλφαριθμητικός ταυτοποιητής 9 ψηφίων) για την ταυτοποίηση των securities. Οι αριθμοί CUSIP είναι διαθέσιμοι για τη μεγάλη πλειονότητα των securities που διαπραγματεύονται σήμερα, συμπεριλαμβανομένων εκείνων χωρίς σύμβολα όπως τα ομόλογα. Για ένα security που δεν διαθέτει CUSIP, ένας χρηματοπιστωτικός οργανισμός πρέπει να ακολουθήσει τη στάνταρ διαδικασία ανάθεσης CUSIP χρησιμοποιώντας τον εαυτό του ως εκδότη ώστε να αποφευχθεί σύγκρουση με οποιοδήποτε άλλο CUSIP. |
+| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος λίστας securities έκδοση 1. |
+| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης λίστας securities έκδοση 1. |
+| [SignonRequestMessageSetV1](./signonrequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος σύνδεσης έκδοση 1. |
+| [SignonResponseMessageSetV1](./signonresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης σύνδεσης έκδοση 1. |
+| [SignupRequestMessageSetV1](./signuprequestmessagesetv1) | Κλάση συνόλου μηνυμάτων αιτήματος εγγραφής έκδοση 1. |
+| [SignupResponseMessageSetV1](./signupresponsemessagesetv1) | Κλάση συνόλου μηνυμάτων απόκρισης εγγραφής έκδοση 1. |
+| [StatementTransaction](./statementtransaction) | Αυτή η κλάση περιγράφει μια ενιαία συναλλαγή. Αναγνωρίζει τον τύπο της συναλλαγής και την ημερομηνία καταχώρησής της. Η κλάση μπορεί επίσης να παρέχει πρόσθετες πληροφορίες για να βοηθήσει τον πελάτη να αναγνωρίσει τη συναλλαγή: αριθμός επιταγής, όνομα δικαιούχου και σημείωση. Η συναλλαγή μπορεί να έχει έναν Standard Industrial Code που μπορεί να χρησιμοποιήσει ο πελάτης για την κατηγοριοποίηση της συναλλαγής. |
+| [Status](./status) | Κλάση αναφοράς σφαλμάτων. |
+| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1) | Η κλάση του συνόλου μηνυμάτων αιτήματος Tax 1098 έκδοση 1. |
+| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1) | Η κλάση του συνόλου μηνυμάτων αιτήματος Tax 1099 έκδοση 1. |
+| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1) | Η κλάση του συνόλου μηνυμάτων απάντησης Tax 1098 έκδοση 1. |
+| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1) | Η κλάση του συνόλου μηνυμάτων απάντησης Tax 1099 έκδοση 1. |
+| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1) | Η κλάση του συνόλου μηνυμάτων αιτήματος Tax W2 έκδοση 1. |
+| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1) | Η κλάση του συνόλου μηνυμάτων απάντησης Tax W2 έκδοση 1. |
+| [TransferInfo](./transferinfo) | Αυτή η κλάση προσδιορίζει λογαριασμούς που αποτελούν μέρος της μεταφοράς, το ποσό που θα μεταφερθεί και την ημερομηνία της μεταφοράς. |
+| [TransferProcessingStatus](./transferprocessingstatus) | Η Κατάσταση Επεξεργασίας Μεταφοράς περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια μεταφορά. Αυτή η κλάση προορίζεται να περιγράψει τις αλλαγές κατάστασης στην σχετική μεταφορά μετά τη δημιουργία. |
+| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1) | Η κλάση του συνόλου μηνυμάτων αιτήματος ενσύρματης μεταφοράς έκδοση 1. |
+| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1) | Η κλάση του συνόλου μηνυμάτων απάντησης ενσύρματης μεταφοράς έκδοση 1. |
 ## Απαρίθμηση
 
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
-| [AccountClassificationEnum](./accountclassificationenum/) | Αριθμός τύπου ταξινόμησης λογαριασμού. |
-| [AccountEnum](./accountenum/) | Ο τύπος λογαριασμού enum. |
-| [BalanceEnum](./balanceenum/) | Τύπος υπολοίπου enum |
-| [CheckSupportEnum](./checksupportenum/) | Ελέγξτε τον αριθμό υποστήριξης. |
-| [CorrectiveActionEnum](./correctiveactionenum/) | Αριθμός διορθωτικών ενεργειών. |
-| [CurrencyEnum](./currencyenum/) | Αριθμός αναγνωριστικών νομισμάτων, με βάση το ISO-4217. |
-| [FrequencyEnum](./frequencyenum/) | Αριθμός τύπου συχνότητας. |
-| [HolderTypeEnum](./holdertypeenum/) | Τύπος κατόχου λογαριασμού enum. |
-| [ImageRefTypeEnum](./imagereftypeenum/) | Αριθμός τύπου αναφοράς εικόνας. |
-| [ImageTypeEnum](./imagetypeenum/) | Αριθμός τύπου εικόνας. |
-| [Investment401kSourceEnum](./investment401ksourceenum/) | Για λογαριασμούς 401(k), τύπος πηγής χρημάτων enum. |
-| [InvestmentAccountEnum](./investmentaccountenum/) | Αριθμός τύπου επενδυτικού λογαριασμού. |
-| [InvestmentFrequencyEnum](./investmentfrequencyenum/) | Αριθμός τύπου συχνότητας επένδυσης. |
-| [LanguageEnum](./languageenum/) | Αριθμός γλώσσας. |
-| [LoanAccountEnum](./loanaccountenum/) | Τύπος λογαριασμού δανείου enum |
-| [LoanFrequencyEnum](./loanfrequencyenum/) | Αριθμός συχνότητας δανείου. |
-| [LoanPaymentEnum](./loanpaymentenum/) | Αριθμός τύπου πληρωμής δανείου. |
-| [LoanRateEnum](./loanrateenum/) | Αριθμός τύπου επιτόκιο δανείου. |
-| [LoanTypeEnum](./loantypeenum/) | Αριθμός τύπου δανείου. |
-| [OfxExceptionType](./ofxexceptiontype/) | Ofx τύπος εξαίρεσης enum. |
-| [OfxVersionEnum](./ofxversionenum/) | Αριθμός έκδοσης Ofx. |
-| [ServiceStatus2Enum](./servicestatus2enum/) | Κατάσταση της υπηρεσίας παρουσίασης λογαριασμού αρίθμηση. |
-| [ServiceStatusEnum](./servicestatusenum/) | Κατάσταση υπηρεσίας enum |
-| [SeverityEnum](./severityenum/) | Αριθμός σοβαρότητας. |
-| [TransactionEnum](./transactionenum/) | Αριθμός τύπου συναλλαγής. |
-| [TransferStatusEnum](./transferstatusenum/) | Μεταφορά τιμών κατάστασης επεξεργασίας enum. |
-| [UsProductEnum](./usproductenum/) | ταξινομεί τους λογαριασμούς ανάλογα με τον τύπο λογαριασμού τους. |
+| [AccountClassificationEnum](./accountclassificationenum) | Απαριθμός τύπου ταξινόμησης λογαριασμού. |
+| [AccountEnum](./accountenum) | Ο απαριθμός τύπου λογαριασμού. |
+| [BalanceEnum](./balanceenum) | Απαριθμός τύπου υπολοίπου |
+| [CheckSupportEnum](./checksupportenum) | Απαριθμός υποστήριξης επιταγών. |
+| [CorrectiveActionEnum](./correctiveactionenum) | Απαριθμός διορθωτικής ενέργειας. |
+| [CurrencyEnum](./currencyenum) | Απαριθμός ταυτοποιητών νομισμάτων, βασισμένος στο ISO-4217. |
+| [FrequencyEnum](./frequencyenum) | Απαριθμός τύπου συχνότητας. |
+| [HolderTypeEnum](./holdertypeenum) | Απαριθμός τύπου κατόχου λογαριασμού. |
+| [ImageRefTypeEnum](./imagereftypeenum) | Απαριθμός τύπου αναφοράς εικόνας. |
+| [ImageTypeEnum](./imagetypeenum) | Απαριθμός τύπου εικόνας. |
+| [Investment401kSourceEnum](./investment401ksourceenum) | Για λογαριασμούς 401(k), απαριθμός τύπου πηγής χρημάτων. |
+| [InvestmentAccountEnum](./investmentaccountenum) | Απαριθμός τύπου επενδυτικού λογαριασμού. |
+| [InvestmentFrequencyEnum](./investmentfrequencyenum) | Απαριθμός τύπου συχνότητας επένδυσης. |
+| [LanguageEnum](./languageenum) | Απαριθμός γλώσσας. |
+| [LoanAccountEnum](./loanaccountenum) | Απαριθμός τύπου λογαριασμού δανείου |
+| [LoanFrequencyEnum](./loanfrequencyenum) | Enum συχνότητας δανείου. |
+| [LoanPaymentEnum](./loanpaymentenum) | Enum τύπου πληρωμής δανείου. |
+| [LoanRateEnum](./loanrateenum) | Enum τύπου επιτοκίου δανείου. |
+| [LoanTypeEnum](./loantypeenum) | Enum τύπου δανείου. |
+| [OfxExceptionType](./ofxexceptiontype) | Enum τύπου εξαίρεσης OFX. |
+| [OfxVersionEnum](./ofxversionenum) | Enum έκδοσης OFX. |
+| [ServiceStatus2Enum](./servicestatus2enum) | Enum κατάστασης της υπηρεσίας Παρουσίασης Λογαριασμού. |
+| [ServiceStatusEnum](./servicestatusenum) | Enum κατάστασης υπηρεσίας |
+| [SeverityEnum](./severityenum) | Enum σοβαρότητας. |
+| [TransactionEnum](./transactionenum) | Enum τύπου συναλλαγής. |
+| [TransferStatusEnum](./transferstatusenum) | Enum τιμών κατάστασης επεξεργασίας μεταφοράς. |
+| [UsProductEnum](./usproductenum) | Κατηγοριοποίηση λογαριασμών σύμφωνα με τον τύπο λογαριασμού τους. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

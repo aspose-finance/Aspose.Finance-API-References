@@ -1,7 +1,7 @@
 ---
-title: Class Locator
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Locator τάξη. Η βασική αφηρημένη κλάση του Xlink με τύπο Locator.
+title: "Locator"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η βασική αφηρημένη κλάση του Xlink με τύπο Locator."
 type: docs
 weight: 7900
 url: /el/net/aspose.finance.xbrl/locator/
@@ -16,24 +16,24 @@ public abstract class Locator : Xlink
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Locator](locator/)() | Αρχικοποιεί μια νέα παρουσία του`Locator` τάξη. |
+| [Locator](locator)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Locator`](../locator). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Href](../../aspose.finance.xbrl/locator/href/) { get; set; } | Λαμβάνει ή ορίζει το href URI του εντοπιστή. |
-| [Label](../../aspose.finance.xbrl/locator/label/) { get; set; } | Παίρνει ή ορίζει την ετικέτα του εντοπιστή. |
-| [Role](../../aspose.finance.xbrl/locator/role/) { get; set; } | Παίρνει ή ορίζει το ρόλο του εντοπιστή. |
-| [Title](../../aspose.finance.xbrl/locator/title/) { get; set; } | Λαμβάνει ή ορίζει τον τίτλο του εντοπιστή. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Λαμβάνει τον τύπο συνδέσμου. |
+| [Href](../../aspose.finance.xbrl/locator/href) { get; set; } | Λαμβάνει ή ορίζει το href URI του εντοπιστή. |
+| [Label](../../aspose.finance.xbrl/locator/label) { get; set; } | Λαμβάνει ή ορίζει την ετικέτα του εντοπιστή. |
+| [Role](../../aspose.finance.xbrl/locator/role) { get; set; } | Λαμβάνει ή ορίζει το ρόλο του εντοπιστή. |
+| [Title](../../aspose.finance.xbrl/locator/title) { get; set; } | Λαμβάνει ή ορίζει τον τίτλο του εντοπιστή. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Αποκτά τον τύπο του συνδέσμου. |
 
 ### Δείτε επίσης
 
-* class [Xlink](../xlink/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* class [Xlink](../xlink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

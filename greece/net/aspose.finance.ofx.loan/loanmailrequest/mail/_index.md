@@ -1,14 +1,14 @@
 ---
-title: LoanMailRequest.Mail
-second_title: Aspose.Finance for .NET API Reference
-description: LoanMailRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοMail .
+title: "Αλληλογραφία"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει το Mailaspose.finance.ofx.loan/loanmailrequest/mail."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.loan/loanmailrequest/mail/
 ---
 ## LoanMailRequest.Mail property
 
-Λαμβάνει ή ορίζει το`Mail` .
+Λαμβάνει ή ορίζει το `Mail`.
 
 ```csharp
 public Mail Mail { get; set; }
@@ -16,9 +16,9 @@ public Mail Mail { get; set; }
 
 ### Δείτε επίσης
 
-* class [Mail](../../../aspose.finance.ofx/mail/)
-* class [LoanMailRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanmailrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Mail](../../../aspose.finance.ofx/mail)
+* class [LoanMailRequest](../../loanmailrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

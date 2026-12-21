@@ -1,7 +1,7 @@
 ---
-title: Closing.MarketingInformation
-second_title: Aspose.Finance for .NET API Reference
-description: Closing ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ.
+title: "MarketingInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.ofx.bank/closing/marketinginformation/
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [Closing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../closing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

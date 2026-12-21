@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailSyncRequest.IncludeImages
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentMailSyncRequest ιδιοκτησία. True εάν ο πελάτης δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος. Λάθος εάν ο πελάτης δεν δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος.
+title: "IncludeImages"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αληθές εάν ο πελάτης δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος. Ψευδές εάν ο πελάτης δεν δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investmentmailsyncrequest/includeimages/
 ---
 ## InvestmentMailSyncRequest.IncludeImages property
 
-True εάν ο πελάτης δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος. Λάθος εάν ο πελάτης δεν δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος.
+Αληθές εάν ο πελάτης δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος. Ψευδές εάν ο πελάτης δεν δέχεται αλληλογραφία με εικόνες στο σώμα του μηνύματος.
 
 ```csharp
 public bool IncludeImages { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeImages { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentMailSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../investmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

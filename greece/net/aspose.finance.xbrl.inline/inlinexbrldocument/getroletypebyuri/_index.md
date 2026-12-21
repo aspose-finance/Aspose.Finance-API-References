@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.GetRoleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Λαμβάνει το RoleType που έχει το καθορισμένο uri.
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το RoleType που έχει το καθορισμένο uri."
 type: docs
 weight: 230
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getroletypebyuri/
@@ -16,17 +16,17 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| roleTypeUri | String | Ο τύπος ρόλου uri. |
+| roleTypeUri | String | Το URI του τύπου ρόλου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το RoleType.
+Ο τύπος ρόλου.
 
 ### Δείτε επίσης
 
-* class [RoleType](../../../aspose.finance.xbrl/roletype/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../../aspose.finance.xbrl/roletype)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

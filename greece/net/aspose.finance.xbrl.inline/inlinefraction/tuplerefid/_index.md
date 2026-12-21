@@ -1,14 +1,14 @@
 ---
-title: InlineFraction.TupleRefId
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFraction ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας αναφοράς τουInlineFraction .
+title: "TupleRefId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς πλειάδας του InlineFractionaspose.finance.xbrl.inline/inlinefraction."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl.inline/inlinefraction/tuplerefid/
 ---
 ## InlineFraction.TupleRefId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας αναφοράς του[`InlineFraction`](../) .
+Λαμβάνει ή ορίζει το αναγνωριστικό αναφοράς πλειάδας του [`InlineFraction`](../../inlinefraction).
 
 ```csharp
 public string TupleRefId { get; set; }
@@ -16,8 +16,8 @@ public string TupleRefId { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineFraction](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

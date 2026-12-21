@@ -1,7 +1,7 @@
 ---
-title: BankAccountInfo.AccountClassification
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει την ταξινόμηση λογαριασμού.
+title: "AccountClassification"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ταξινόμηση λογαριασμού."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/bankaccountinfo/accountclassification/
@@ -16,9 +16,9 @@ public AccountClassificationEnum AccountClassification { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AccountClassificationEnum](../../accountclassificationenum/)
-* class [BankAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AccountClassificationEnum](../../accountclassificationenum)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

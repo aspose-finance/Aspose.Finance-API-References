@@ -1,14 +1,14 @@
 ---
-title: Class BuyOption
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.BuyOption τάξη. Κατηγορία συναλλαγών με δικαίωμα αγοράς επένδυσης.
+title: "BuyOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συναλλαγής αγοράς επιλογής επένδυσης."
 type: docs
 weight: 2710
 url: /el/net/aspose.finance.ofx.investment/buyoption/
 ---
 ## BuyOption class
 
-Κατηγορία συναλλαγών με δικαίωμα αγοράς επένδυσης.
+Κλάση συναλλαγής αγοράς επιλογής επένδυσης.
 
 ```csharp
 public class BuyOption : AbstractInvestmentBuyTransaction
@@ -16,22 +16,22 @@ public class BuyOption : AbstractInvestmentBuyTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BuyOption](buyoption/)() | Αρχικοποιεί μια νέα παρουσία του`BuyOption` τάξη. |
+| [BuyOption](buyoption)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BuyOption`](../buyoption). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
-| [OptionBuyType](../../aspose.finance.ofx.investment/buyoption/optionbuytype/) { get; set; } | Λαμβάνει ή ορίζει την επιλογή τύπου αγοράς. |
-| [SharePerContract](../../aspose.finance.ofx.investment/buyoption/sharepercontract/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό των μετοχών ανά συμβόλαιο. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy). |
+| [OptionBuyType](../../aspose.finance.ofx.investment/buyoption/optionbuytype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς επιλογής. |
+| [SharePerContract](../../aspose.finance.ofx.investment/buyoption/sharepercontract) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό των μετοχών ανά σύμβαση. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

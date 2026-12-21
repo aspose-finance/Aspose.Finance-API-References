@@ -1,14 +1,14 @@
 ---
-title: Class LoanMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanMailRequest τάξη. Κατηγορία αιτήματος email δανείου.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος email δανείου."
 type: docs
 weight: 3860
 url: /el/net/aspose.finance.ofx.loan/loanmailrequest/
 ---
 ## LoanMailRequest class
 
-Κατηγορία αιτήματος email δανείου.
+Κλάση αιτήματος email δανείου.
 
 ```csharp
 public class LoanMailRequest
@@ -16,20 +16,20 @@ public class LoanMailRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanMailRequest](loanmailrequest/)() | Αρχικοποιεί μια νέα παρουσία του`LoanMailRequest` τάξη. |
+| [LoanMailRequest](loanmailrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LoanMailRequest`](../loanmailrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail/) { get; set; } | Λαμβάνει ή ορίζει το[`Mail`](./mail/) . |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailrequest/loanaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το πεδίο from του [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [Mail](../../aspose.finance.ofx.loan/loanmailrequest/mail) { get; set; } | Λαμβάνει ή ορίζει το [`Mail`](./mail). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

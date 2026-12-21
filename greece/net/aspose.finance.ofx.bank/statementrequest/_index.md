@@ -1,14 +1,14 @@
 ---
-title: Class StatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StatementRequest τάξη. Αίτημα δήλωσης class
+title: "StatementRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος δήλωσης"
 type: docs
 weight: 670
 url: /el/net/aspose.finance.ofx.bank/statementrequest/
 ---
 ## StatementRequest class
 
-Αίτημα δήλωσης class
+Κλάση αιτήματος δήλωσης
 
 ```csharp
 public class StatementRequest
@@ -16,22 +16,22 @@ public class StatementRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StatementRequest](statementrequest/)() | Αρχικοποιεί μια νέα παρουσία του`StatementRequest` τάξη. |
+| [StatementRequest](statementrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`StatementRequest`](../statementrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending/) { get; set; } | Λαμβάνει ή ορίζει εάν περιλαμβάνει σημαία συναλλαγής σε εκκρεμότητα; |
-| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage/) { get; set; } | Λαμβάνει ή ορίζει εάν περιλαμβάνει πληροφορίες εικόνας συναλλαγής. |
-| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction/) { get; set; } | Λαμβάνει ή ορίζει το[`IncTransaction`](./inctransaction/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending) { get; set; } | Λαμβάνει ή ορίζει εάν να συμπεριληφθεί η σημαία εκκρεμών συναλλαγών; |
+| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage) { get; set; } | Λαμβάνει ή ορίζει εάν να συμπεριληφθεί η πληροφορία εικόνας συναλλαγής. |
+| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction) { get; set; } | Λαμβάνει ή ορίζει το [`IncTransaction`](./inctransaction). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

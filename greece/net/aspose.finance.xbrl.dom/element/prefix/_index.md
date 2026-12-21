@@ -1,14 +1,14 @@
 ---
-title: Element.Prefix
-second_title: Aspose.Finance for .NET API Reference
-description: Element ιδιοκτησία. Παίρνει το πρόθεμα του στοιχείου.
+title: "Prefix"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το πρόθεμα του στοιχείου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.xbrl.dom/element/prefix/
 ---
 ## Element.Prefix property
 
-Παίρνει το πρόθεμα του στοιχείου.
+Λαμβάνει το πρόθεμα του στοιχείου.
 
 ```csharp
 public override string Prefix { get; }
@@ -16,8 +16,8 @@ public override string Prefix { get; }
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

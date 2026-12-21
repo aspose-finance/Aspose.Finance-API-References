@@ -1,14 +1,14 @@
 ---
-title: Class Xlink
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Xlink τάξη. Abstract class για όλα τα είδη συνδέσμων στο XBRL όπως απλός σύνδεσμος επέκταση σύνδεσης και ούτω καθεξής.
+title: "Xlink"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη κλάση για όλα τα είδη συνδέσμων στο XBRL, όπως απλός σύνδεσμος, επεκτατικός σύνδεσμος κ.λπ."
 type: docs
 weight: 8270
 url: /el/net/aspose.finance.xbrl/xlink/
 ---
 ## Xlink class
 
-Abstract class για όλα τα είδη συνδέσμων στο XBRL, όπως απλός σύνδεσμος, επέκταση σύνδεσης και ούτω καθεξής.
+Αφηρημένη κλάση για όλα τα είδη συνδέσμων στο XBRL, όπως simple link, extend link κ.λπ.
 
 ```csharp
 public abstract class Xlink
@@ -16,13 +16,13 @@ public abstract class Xlink
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Λαμβάνει τον τύπο συνδέσμου. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Αποκτά τον τύπο του συνδέσμου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

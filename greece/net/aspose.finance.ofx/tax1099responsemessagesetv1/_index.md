@@ -1,14 +1,14 @@
 ---
-title: Class Tax1099ResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099ResponseMessageSetV1 τάξη. Φόρος 1099 μηνυμάτων απάντησης σειρά έκδοσης 1 κατηγορίας.
+title: "Tax1099ResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η κλάση του συνόλου μηνυμάτων απάντησης Tax 1099 έκδοση 1."
 type: docs
 weight: 6130
 url: /el/net/aspose.finance.ofx/tax1099responsemessagesetv1/
 ---
 ## Tax1099ResponseMessageSetV1 class
 
-Φόρος 1099 μηνυμάτων απάντησης σειρά έκδοσης 1 κατηγορίας.
+Η κλάση του συνόλου μηνυμάτων απάντησης Tax 1099 έκδοση 1.
 
 ```csharp
 public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class Tax1099ResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1099ResponseMessageSetV1](tax1099responsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`Tax1099ResponseMessageSetV1` τάξη. |
+| [Tax1099ResponseMessageSetV1](tax1099responsemessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Tax1099ResponseMessageSetV1`](../tax1099responsemessagesetv1) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1099TransactionResponses](../../aspose.finance.ofx/tax1099responsemessagesetv1/tax1099transactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`Tax1099TransactionResponse`](../../aspose.finance.ofx.tax1099/tax1099transactionresponse/) . |
+| [Tax1099TransactionResponses](../../aspose.finance.ofx/tax1099responsemessagesetv1/tax1099transactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`Tax1099TransactionResponse`](../../aspose.finance.ofx.tax1099/tax1099transactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoRequest.PostalCode
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα.
+title: "Ταχυδρομικός Κώδικας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.signup/changeuserinforequest/postalcode/
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

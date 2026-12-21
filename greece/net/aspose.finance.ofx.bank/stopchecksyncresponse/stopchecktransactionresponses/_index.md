@@ -1,14 +1,14 @@
 ---
-title: StopCheckSyncResponse.StopCheckTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckSyncResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουStopCheckTransactionResponse .
+title: "StopCheckTransactionResponses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.bank/stopchecksyncresponse/stopchecktransactionresponses/
 ---
 ## StopCheckSyncResponse.StopCheckTransactionResponses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`StopCheckTransactionResponse`](../../stopchecktransactionresponse/) .
+Λαμβάνει ή ορίζει τη συλλογή των [`StopCheckTransactionResponse`](../../stopchecktransactionresponse).
 
 ```csharp
 public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; s
 
 ### Δείτε επίσης
 
-* class [StopCheckTransactionResponse](../../stopchecktransactionresponse/)
-* class [StopCheckSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopchecksyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* class [StopCheckSyncResponse](../../stopchecksyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecksyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.GetArcroleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef μέθοδος. Λαμβάνει το ArcroleType που έχει το καθορισμένο uri.
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το ArcroleType που έχει το συγκεκριμένο uri."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.xbrl/schemaref/getarcroletypebyuri/
 ---
 ## SchemaRef.GetArcroleTypeByURI method
 
-Λαμβάνει το ArcroleType που έχει το καθορισμένο uri.
+Λαμβάνει το ArcroleType που έχει το συγκεκριμένο uri.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
@@ -16,17 +16,17 @@ public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| arcroleTypeUri | String | Ο ρόλος τόξου τύπου uri. |
+| arcroleTypeUri | String | Το URI τύπου arc role. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το ArcroleType.
+Ο ArcroleType.
 
 ### Δείτε επίσης
 
-* class [ArcroleType](../../arcroletype/)
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

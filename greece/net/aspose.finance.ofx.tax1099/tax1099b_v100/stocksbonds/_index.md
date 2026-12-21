@@ -1,14 +1,14 @@
 ---
-title: Tax1099B_V100.StocksBonds
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099B_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τοStocksBonds .
+title: "StocksBonds"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το StocksBondsaspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds."
 type: docs
 weight: 150
 url: /el/net/aspose.finance.ofx.tax1099/tax1099b_v100/stocksbonds/
 ---
 ## Tax1099B_V100.StocksBonds property
 
-Λαμβάνει ή ορίζει το`StocksBonds` .
+Λαμβάνει ή ορίζει το `StocksBonds`.
 
 ```csharp
 public StocksBonds StocksBonds { get; set; }
@@ -16,9 +16,9 @@ public StocksBonds StocksBonds { get; set; }
 
 ### Δείτε επίσης
 
-* class [StocksBonds](../../stocksbonds/)
-* class [Tax1099B_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

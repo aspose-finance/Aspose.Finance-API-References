@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraSyncResponse.RecurringIntraSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraSyncResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringIntraSyncResponse τάξη.
+title: "RecurringIntraSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/recurringintrasyncresponse/recurringintrasyncresponse/
 ---
 ## RecurringIntraSyncResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringIntraSyncResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`RecurringIntraSyncResponse`](../../recurringintrasyncresponse) κλάσης.
 
 ```csharp
 public RecurringIntraSyncResponse()
@@ -16,8 +16,8 @@ public RecurringIntraSyncResponse()
 
 ### Δείτε επίσης
 
-* class [RecurringIntraSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../recurringintrasyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringIntraSyncResponse](../../recurringintrasyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSetV1.ClosingAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν είναι διαθέσιμες πληροφορίες δήλωσης κλεισίματος.
+title: "ClosingAvailable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν είναι διαθέσιμες πληροφορίες κλεισίματος δήλωσης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/
 ---
 ## CreditcardMessageSetV1.ClosingAvailable property
 
-Λαμβάνει ή ορίζει εάν είναι διαθέσιμες πληροφορίες δήλωσης κλεισίματος.
+Λαμβάνει ή ορίζει αν είναι διαθέσιμες πληροφορίες κλεισίματος δήλωσης.
 
 ```csharp
 public bool ClosingAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool ClosingAvailable { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditcardMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

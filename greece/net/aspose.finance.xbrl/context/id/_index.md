@@ -1,14 +1,14 @@
 ---
-title: Context.Id
-second_title: Aspose.Finance for .NET API Reference
-description: Context ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό του περιβάλλοντος.
+title: "Id"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό του πλαισίου."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/context/id/
 ---
 ## Context.Id property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό του περιβάλλοντος.
+Λαμβάνει ή ορίζει το αναγνωριστικό του πλαισίου.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Δείτε επίσης
 
-* class [Context](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../context/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class GetMimeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Email.GetMimeResponse τάξη. MIME λήψη κλάσης απόκρισης.
+title: "GetMimeResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης GET MIME."
 type: docs
 weight: 2130
 url: /el/net/aspose.finance.ofx.email/getmimeresponse/
 ---
 ## GetMimeResponse class
 
-MIME λήψη κλάσης απόκρισης.
+Κλάση απόκρισης GET MIME.
 
 ```csharp
 public class GetMimeResponse
@@ -16,19 +16,19 @@ public class GetMimeResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [GetMimeResponse](getmimeresponse/)() | Αρχικοποιεί μια νέα παρουσία του`GetMimeResponse` τάξη. |
+| [GetMimeResponse](getmimeresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`GetMimeResponse`](../getmimeresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimeresponse/url/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση URL. |
+| [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | Λαμβάνει ή ορίζει το URL. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

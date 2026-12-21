@@ -1,14 +1,14 @@
 ---
-title: Class AbstractWireResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.WireTransfer.AbstractWireResponse τάξη. Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με την απόκριση καλωδίων.
+title: "AbstractWireResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για κλάσεις σχετικές με απαντήσεις ενσύρματης μεταφοράς."
 type: docs
 weight: 6350
 url: /el/net/aspose.finance.ofx.wiretransfer/abstractwireresponse/
 ---
 ## AbstractWireResponse class
 
-Αφηρημένη βασική κλάση για κλάσεις που σχετίζονται με την απόκριση καλωδίων.
+Αφηρημένη βασική κλάση για κλάσεις σχετικές με απαντήσεις ενσύρματης μεταφοράς.
 
 ```csharp
 public abstract class AbstractWireResponse
@@ -16,7 +16,7 @@ public abstract class AbstractWireResponse
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

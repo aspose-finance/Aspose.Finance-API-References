@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRecurringIntraResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.AbstractRecurringIntraResponse τάξη. Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες τάξεις απόκρισης ενδοτραπεζικής μεταφοράς.
+title: "AbstractRecurringIntraResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αποκρίσεις επαναλαμβανόμενης ενδοτραπεζικής μεταφοράς."
 type: docs
 weight: 300
 url: /el/net/aspose.finance.ofx.bank/abstractrecurringintraresponse/
 ---
 ## AbstractRecurringIntraResponse class
 
-Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες τάξεις απόκρισης ενδοτραπεζικής μεταφοράς.
+Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αποκρίσεις επαναλαμβανόμενης ενδοτραπεζικής μεταφοράς.
 
 ```csharp
 public abstract class AbstractRecurringIntraResponse
@@ -16,7 +16,7 @@ public abstract class AbstractRecurringIntraResponse
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: StopCheckRequest.CheckInfo
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckRequest ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες ελέγχουCheckRange ήCheckDescription .
+title: "CheckInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες ελέγχου CheckRangeaspose.finance.ofx.bank/checkrange ή CheckDescriptionaspose.finance.ofx.bank/checkdescription."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/stopcheckrequest/checkinfo/
 ---
 ## StopCheckRequest.CheckInfo property
 
-Λαμβάνει ή ορίζει τις πληροφορίες ελέγχου,[`CheckRange`](../../checkrange/) ή[`CheckDescription`](../../checkdescription/) .
+Λαμβάνει ή ορίζει τις πληροφορίες ελέγχου, [`CheckRange`](../../checkrange) ή [`CheckDescription`](../../checkdescription).
 
 ```csharp
 public AbstractCheckInfo CheckInfo { get; set; }
@@ -16,9 +16,9 @@ public AbstractCheckInfo CheckInfo { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractCheckInfo](../../abstractcheckinfo/)
-* class [StopCheckRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractCheckInfo](../../abstractcheckinfo)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

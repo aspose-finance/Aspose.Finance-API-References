@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSetV1.BalanceDownload
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν ο διακομιστής FI πραγματοποιεί λήψη των υπολοίπων επένδυσης.
+title: "BalanceDownload"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν ο διακομιστής FI κατεβάζει υπόλοιπα επενδύσεων."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/balancedownload/
 ---
 ## InvestmentStatementMessageSetV1.BalanceDownload property
 
-Λαμβάνει ή ορίζει εάν ο διακομιστής FI πραγματοποιεί λήψη των υπολοίπων επένδυσης.
+Λαμβάνει ή ορίζει αν ο διακομιστής FI κατεβάζει υπόλοιπα επενδύσεων.
 
 ```csharp
 public bool BalanceDownload { get; set; }
@@ -16,8 +16,8 @@ public bool BalanceDownload { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

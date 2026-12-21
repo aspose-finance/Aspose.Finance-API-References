@@ -1,7 +1,7 @@
 ---
-title: Document.DocumentURI
-second_title: Aspose.Finance for .NET API Reference
-description: Document ιδιοκτησία. Λαμβάνει το URI του εγγράφου.
+title: "DocumentURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το URI του εγγράφου."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl.dom/document/documenturi/
@@ -16,8 +16,8 @@ public string DocumentURI { get; }
 
 ### Δείτε επίσης
 
-* class [Document](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../document/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

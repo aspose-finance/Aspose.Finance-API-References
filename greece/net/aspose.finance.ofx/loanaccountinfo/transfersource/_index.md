@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.TransferSource
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά ναι διαφορετικά όχι.
+title: "TransferSource"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά όχι."
 type: docs
 weight: 190
 url: /el/net/aspose.finance.ofx/loanaccountinfo/transfersource/
 ---
 ## LoanAccountInfo.TransferSource property
 
-Εάν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
+Αν ο λογαριασμός είναι ενεργοποιημένος ως πηγή για ενδοτραπεζική ή διατραπεζική μεταφορά, ναι, διαφορετικά, όχι.
 
 ```csharp
 public bool TransferSource { get; set; }
@@ -16,8 +16,8 @@ public bool TransferSource { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

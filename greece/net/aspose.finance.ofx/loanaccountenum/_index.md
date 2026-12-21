@@ -1,36 +1,36 @@
 ---
-title: Enum LoanAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanAccountEnum αρίθμηση. Τύπος λογαριασμού δανείου enum
+title: "LoanAccountEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμός τύπου λογαριασμού δανείου"
 type: docs
 weight: 4040
 url: /el/net/aspose.finance.ofx/loanaccountenum/
 ---
 ## LoanAccountEnum enumeration
 
-Τύπος λογαριασμού δανείου enum
+Απαριθμός τύπου λογαριασμού δανείου
 
 ```csharp
 public enum LoanAccountEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| AUTO | `0` | Δάνειο αυτοκινήτου |
-| CONSUMER | `1` | Καταναλωτικό Δάνειο |
-| MORTGAGE | `2` | Στεγαστικό Δάνειο |
+| AUTO | `0` | Δάνειο Αυτοκινήτου |
+| CONSUMER | `1` | Δάνειο Καταναλωτή |
+| MORTGAGE | `2` | Δάνειο Υποθήκης |
 | COMMERCIAL | `3` | Εμπορικό Δάνειο |
 | STUDENT | `4` | Φοιτητικό Δάνειο |
-| MILITARY | `5` | Στρατιωτικό δάνειο |
-| SMB | `6` | Δάνειο Μικρών Επιχειρήσεων |
-| CONSTR | `7` | Οικοδομικό Δάνειο |
-| HOMEEQUITY | `8` | Μετοχικό Δάνειο Κατοικίας |
+| MILITARY | `5` | Στρατιωτικό Δάνειο |
+| SMB | `6` | Δάνειο Μικρής Επιχείρησης |
+| CONSTR | `7` | Δάνειο Κατασκευής |
+| HOMEEQUITY | `8` | Δάνειο Ιδιοκτησίας Κατοικίας |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

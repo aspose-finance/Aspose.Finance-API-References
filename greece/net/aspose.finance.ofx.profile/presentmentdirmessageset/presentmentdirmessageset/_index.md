@@ -1,14 +1,14 @@
 ---
-title: PresentmentDirMessageSet.PresentmentDirMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDirMessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentDirMessageSet τάξη.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentDirMessageSet`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της [`PresentmentDirMessageSet`](../../presentmentdirmessageset) κλάσης.
 
 ```csharp
 public PresentmentDirMessageSet()
@@ -16,8 +16,8 @@ public PresentmentDirMessageSet()
 
 ### Δείτε επίσης
 
-* class [PresentmentDirMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDirMessageSet](../../presentmentdirmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

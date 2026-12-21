@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.BillerInfo
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillerInfo τάξη.
+title: "BillerInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της κλάσης BillerInfoaspose.finance.ofx.billerdirectory/billerinfo."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/billerinfo/
 ---
 ## BillerInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillerInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`BillerInfo`](../../billerinfo).
 
 ```csharp
 public BillerInfo()
@@ -16,8 +16,8 @@ public BillerInfo()
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

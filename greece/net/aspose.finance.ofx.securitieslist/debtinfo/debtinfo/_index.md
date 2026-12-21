@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.DebtInfo
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουDebtInfo τάξη.
+title: "DebtInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του DebtInfoaspose.finance.ofx.securitieslist/debtinfo κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/debtinfo/
 ---
 ## DebtInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`DebtInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`DebtInfo`](../../debtinfo) κλάση.
 
 ```csharp
 public DebtInfo()
@@ -16,8 +16,8 @@ public DebtInfo()
 
 ### Δείτε επίσης
 
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

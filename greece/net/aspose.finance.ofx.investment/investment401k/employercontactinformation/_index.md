@@ -1,14 +1,14 @@
 ---
-title: Investment401k.EmployerContactInformation
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του υπεύθυνου επικοινωνίας στον εργοδότη καθώς και τυχόν διαθέσιμα στοιχεία επικοινωνίας όπως τον αριθμό τηλεφώνου.
+title: "EmployerContactInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του ατόμου επαφής στον εργοδότη, καθώς και τυχόν διαθέσιμες πληροφορίες επαφής όπως αριθμός τηλεφώνου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.investment/investment401k/employercontactinformation/
 ---
 ## Investment401k.EmployerContactInformation property
 
-Λαμβάνει ή ορίζει το όνομα του υπεύθυνου επικοινωνίας στον εργοδότη, καθώς και τυχόν διαθέσιμα στοιχεία επικοινωνίας, όπως τον αριθμό τηλεφώνου.
+Λαμβάνει ή ορίζει το όνομα του ατόμου επαφής στον εργοδότη, καθώς και τυχόν διαθέσιμες πληροφορίες επαφής, όπως αριθμό τηλεφώνου.
 
 ```csharp
 public string EmployerContactInformation { get; set; }
@@ -16,8 +16,8 @@ public string EmployerContactInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [Investment401k](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

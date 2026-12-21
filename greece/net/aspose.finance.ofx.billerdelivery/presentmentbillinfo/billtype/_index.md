@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillType
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο λογαριασμού.
+title: "BillType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο του τιμολογίου."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype/
 ---
 ## PresentmentBillInfo.BillType property
 
-Λαμβάνει ή ορίζει τον τύπο λογαριασμού.
+Λαμβάνει ή ορίζει τον τύπο του τιμολογίου.
 
 ```csharp
 public BillTypeEnum BillType { get; set; }
@@ -16,9 +16,9 @@ public BillTypeEnum BillType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [BillTypeEnum](../../billtypeenum/)
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [BillTypeEnum](../../billtypeenum)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

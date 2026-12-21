@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl.Dom.XbrlLinkbase
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Xbrl.Dom.XbrlLinkbase"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 260
@@ -8,14 +8,14 @@ url: /el/net/aspose.finance.xbrl.dom.xbrllinkbase/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [XbrlLinkbaseArcroleRefElement](./xbrllinkbasearcrolerefelement/) | Η κλάση αντιπροσωπεύει το στοιχείο xbrl linkbase arcroleRef. |
-| [XbrlLinkbaseElement](./xbrllinkbaseelement/) | Η βασική κλάση του στοιχείου βάσης σύνδεσης xbrl. |
-| [XbrlLinkbaseLinkbaseRefElement](./xbrllinkbaselinkbaserefelement/) | Η κλάση αντιπροσωπεύει το στοιχείο xbrl linkbase linkbaseRef. |
-| [XbrlLinkbaseRoleRefElement](./xbrllinkbaserolerefelement/) | Η κλάση αντιπροσωπεύει το στοιχείο xbrl linkbase roleRef. |
-| [XbrlLinkbaseSchemaRefElement](./xbrllinkbaseschemarefelement/) | Η κλάση αντιπροσωπεύει το στοιχείο xbrl linkbase schemaRef. |
+| [XbrlLinkbaseArcroleRefElement](./xbrllinkbasearcrolerefelement) | Η κλάση αντιπροσωπεύει το στοιχείο arcroleRef του xbrl linkbase. |
+| [XbrlLinkbaseElement](./xbrllinkbaseelement) | Η βασική κλάση του στοιχείου xbrl linkbase. |
+| [XbrlLinkbaseLinkbaseRefElement](./xbrllinkbaselinkbaserefelement) | Η κλάση αντιπροσωπεύει το στοιχείο linkbaseRef του xbrl linkbase. |
+| [XbrlLinkbaseRoleRefElement](./xbrllinkbaserolerefelement) | Η κλάση αντιπροσωπεύει το στοιχείο roleRef του xbrl linkbase. |
+| [XbrlLinkbaseSchemaRefElement](./xbrllinkbaseschemarefelement) | Η κλάση αντιπροσωπεύει το στοιχείο schemaRef του xbrl linkbase. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

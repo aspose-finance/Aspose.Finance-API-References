@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequest.Include401K
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest ιδιοκτησία. Λαμβάνει ή ορίζει εάν περιλαμβάνει πληροφορίες 401k ως απάντηση.
+title: "Include401K"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν να συμπεριλάβει πληροφορίες 401k στην απόκριση."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investmentstatementrequest/include401k/
 ---
 ## InvestmentStatementRequest.Include401K property
 
-Λαμβάνει ή ορίζει εάν περιλαμβάνει πληροφορίες 401(k) ως απάντηση.
+Λαμβάνει ή ορίζει εάν θα συμπεριληφθεί η πληροφορία 401(k) στην απόκριση.
 
 ```csharp
 public bool Include401K { get; set; }
@@ -16,8 +16,8 @@ public bool Include401K { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

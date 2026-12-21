@@ -1,14 +1,14 @@
 ---
-title: PresentmentDirRequestMessageSetV1.FindBillerTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDirRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουFindBillerTransactionRequest .
+title: "FindBillerTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του FindBillerTransactionRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/presentmentdirrequestmessagesetv1/findbillertransactionrequests/
 ---
 ## PresentmentDirRequestMessageSetV1.FindBillerTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`FindBillerTransactionRequest`](../../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`FindBillerTransactionRequest`](../../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest).
 
 ```csharp
 public List<FindBillerTransactionRequest> FindBillerTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<FindBillerTransactionRequest> FindBillerTransactionRequests { get; s
 
 ### Δείτε επίσης
 
-* class [FindBillerTransactionRequest](../../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/)
-* class [PresentmentDirRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentdirrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FindBillerTransactionRequest](../../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest)
+* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdirrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

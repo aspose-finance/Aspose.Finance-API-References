@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementEndTransactionResponse.InvestmentStatementEndTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementEndTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentStatementEndTransactionResponse τάξη.
+title: "InvestmentStatementEndTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentStatementEndTransactionResponseaspose.finance.ofx.investment/investmentstatementendtransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentstatementendtransactionresponse/investmentstatementendtransactionresponse/
 ---
 ## InvestmentStatementEndTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentStatementEndTransactionResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentStatementEndTransactionResponse`](../../investmentstatementendtransactionresponse).
 
 ```csharp
 public InvestmentStatementEndTransactionResponse()
@@ -16,8 +16,8 @@ public InvestmentStatementEndTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementEndTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionResponse](../../investmentstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

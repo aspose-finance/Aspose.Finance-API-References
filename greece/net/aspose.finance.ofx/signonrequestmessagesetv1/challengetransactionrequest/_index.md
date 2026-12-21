@@ -1,14 +1,14 @@
 ---
-title: SignonRequestMessageSetV1.ChallengeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τοChallengeTransactionRequest .
+title: "ChallengeTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/signonrequestmessagesetv1/challengetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.ChallengeTransactionRequest property
 
-Λαμβάνει ή ορίζει το[`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest/) .
+Λαμβάνει ή ορίζει το [`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest).
 
 ```csharp
 public ChallengeTransactionRequest ChallengeTransactionRequest { get; set; }
@@ -16,9 +16,9 @@ public ChallengeTransactionRequest ChallengeTransactionRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChallengeTransactionRequest](../../../aspose.finance.ofx.signon/challengetransactionrequest/)
-* class [SignonRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeTransactionRequest](../../../aspose.finance.ofx.signon/challengetransactionrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.AdditionalStateTaxWithheldAggregate τάξη. Παρακρατείται κρατικός φόρος όταν πρέπει να αναφέρονται περισσότερες από μία πολιτείες
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Φόρος κράτους που παρακρατήθηκε όταν πρέπει να αναφερθούν περισσότερες από μία πολιτείες."
 type: docs
 weight: 5900
 url: /el/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/
 ---
 ## AdditionalStateTaxWithheldAggregate class
 
-Παρακρατείται κρατικός φόρος όταν πρέπει να αναφέρονται περισσότερες από μία πολιτείες
+Φόρος κράτους που παρακρατήθηκε όταν πρέπει να αναφερθούν περισσότερες από μία πολιτείες.
 
 ```csharp
 public class AdditionalStateTaxWithheldAggregate
@@ -16,22 +16,22 @@ public class AdditionalStateTaxWithheldAggregate
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate/)() | Αρχικοποιεί μια νέα παρουσία του`AdditionalStateTaxWithheldAggregate` τάξη. |
+| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`AdditionalStateTaxWithheldAggregate`](../additionalstatetaxwithheldaggregate). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayerState](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstate/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό κατάστασης του πληρωτή. |
-| [PayerStateId](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstateid/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό ταυτότητας του κράτους του πληρωτή. |
-| [StateIncome](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome/) { get; set; } | Λαμβάνει ή ορίζει το ποσό του κρατικού εισοδήματος. |
-| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld/) { get; set; } | Λαμβάνει ή ορίζει τον κρατικό φόρο που παρακρατείται. |
+| [PayerState](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstate) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό πολιτείας του πληρωτή. |
+| [PayerStateId](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstateid) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό ταυτοποίησης του κράτους του πληρωτή. |
+| [StateIncome](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome) { get; set; } | Λαμβάνει ή ορίζει το ποσό εισοδήματος πολιτείας. |
+| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld) { get; set; } | Λαμβάνει ή ορίζει τον παρακρατημένο φόρο πολιτείας. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class SellStock
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellStock τάξη. Κατηγορία μετοχών πώλησης επενδύσεων.
+title: "SellStock"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επένδυση πώληση μετοχής class."
 type: docs
 weight: 3540
 url: /el/net/aspose.finance.ofx.investment/sellstock/
 ---
 ## SellStock class
 
-Κατηγορία μετοχών πώλησης επενδύσεων.
+Επένδυση πώληση μετοχής class.
 
 ```csharp
 public class SellStock : AbstractInvestmentSellTransaction
@@ -16,21 +16,21 @@ public class SellStock : AbstractInvestmentSellTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SellStock](sellstock/)() | Αρχικοποιεί μια νέα παρουσία του`SellStock` τάξη. |
+| [SellStock](sellstock)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`SellStock`](../sellstock). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πώλησης. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [SellType](../../aspose.finance.ofx.investment/sellstock/selltype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πώλησης. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

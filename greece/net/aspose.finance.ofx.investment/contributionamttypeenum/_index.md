@@ -1,7 +1,7 @@
 ---
-title: Enum ContributionAmtTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.ContributionAmtTypeEnum αρίθμηση. 
+title: "ContributionAmtTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 2760
 url: /el/net/aspose.finance.ofx.investment/contributionamttypeenum/
@@ -12,21 +12,21 @@ url: /el/net/aspose.finance.ofx.investment/contributionamttypeenum/
 public enum ContributionAmtTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| PRETAXCONTRIBAMT | `0` | Σταθερό ποσό κάθε εισφοράς νέου υπαλλήλου προ φόρου που διατίθεται σε αυτήν την ασφάλεια. |
-| AFTERTAXCONTRIBAMT | `1` | Σταθερό ποσό κάθε εισφοράς νέου υπαλλήλου προ φόρου που διατίθεται σε αυτήν την ασφάλεια. |
-| MATCHCONTRIBAMT | `2` | Σταθερό ποσό κάθε εισφοράς αντιστοίχισης νέου εργοδότη που διατίθεται σε αυτήν την ασφάλεια. |
-| PROFITSHARINGCONTRIBAMT | `3` | Σταθερό ποσό κάθε νέας εισφοράς συμμετοχής στα κέρδη του εργοδότη που διατίθεται σε αυτόν τον τίτλο. |
-| ROLLOVERCONTRIBAMT | `4` | Σταθερό ποσό των νέων συνεισφορών μετατροπής που κατανεμήθηκαν σε αυτόν τον τίτλο. |
-| OTHERVESTAMT | `5` | Σταθερό ποσό κάθε νέας εισφοράς άλλου εργοδότη που διατίθεται σε αυτήν την ασφάλεια. |
-| OTHERNONVESTAMT | `6` | Σταθερό ποσό κάθε νέας συνεισφοράς άλλου υπαλλήλου που διατίθεται σε αυτήν την ασφάλεια. |
+| PRETAXCONTRIBAMT | `0` | Σταθερό ποσό κάθε νέας προ-φορολογικής συνεισφοράς υπαλλήλου που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
+| AFTERTAXCONTRIBAMT | `1` | Σταθερό ποσό κάθε νέας προ-φορολογικής συνεισφοράς υπαλλήλου που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
+| MATCHCONTRIBAMT | `2` | Σταθερό ποσό κάθε νέας αντιστοίχισης συνεισφοράς εργοδότη που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
+| PROFITSHARINGCONTRIBAMT | `3` | Σταθερό ποσό κάθε νέας συνεισφοράς συμμετοχής κερδών εργοδότη που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
+| ROLLOVERCONTRIBAMT | `4` | Σταθερό ποσό νέων συνεισφορών μεταφοράς που κατανεμήθηκαν σε αυτό το χρηματοοικονομικό προϊόν. |
+| OTHERVESTAMT | `5` | Σταθερό ποσό κάθε νέας άλλης συνεισφοράς εργοδότη που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
+| OTHERNONVESTAMT | `6` | Σταθερό ποσό κάθε νέας άλλης συνεισφοράς υπαλλήλου που κατανεμήθηκε σε αυτό το χρηματοοικονομικό προϊόν. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentRequest.RecurringPaymentRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringPaymentRequest τάξη.
+title: "RecurringPaymentRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης RecurringPaymentRequestaspose.finance.ofx.billpay/recurringpaymentrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentrequest/recurringpaymentrequest/
 ---
 ## RecurringPaymentRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringPaymentRequest`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`RecurringPaymentRequest`](../../recurringpaymentrequest).
 
 ```csharp
 public RecurringPaymentRequest()
@@ -16,8 +16,8 @@ public RecurringPaymentRequest()
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentRequest](../../recurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

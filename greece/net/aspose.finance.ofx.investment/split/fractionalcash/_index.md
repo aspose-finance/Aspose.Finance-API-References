@@ -1,14 +1,14 @@
 ---
-title: Split.FractionalCash
-second_title: Aspose.Finance for .NET API Reference
-description: Split ιδιοκτησία. Λαμβάνει ή ορίζει τα μετρητά για κλασματικές μονάδες.
+title: "FractionalCash"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μετρητό για κλασματικές μονάδες."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/split/fractionalcash/
 ---
 ## Split.FractionalCash property
 
-Λαμβάνει ή ορίζει τα μετρητά για κλασματικές μονάδες.
+Λαμβάνει ή ορίζει το μετρητό για κλασματικές μονάδες.
 
 ```csharp
 public string FractionalCash { get; set; }
@@ -16,8 +16,8 @@ public string FractionalCash { get; set; }
 
 ### Δείτε επίσης
 
-* class [Split](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../split/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

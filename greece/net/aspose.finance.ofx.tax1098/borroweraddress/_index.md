@@ -1,14 +1,14 @@
 ---
-title: Class BorrowerAddress
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1098.BorrowerAddress τάξη. Κατηγορία διεύθυνσης δανειολήπτη.
+title: "BorrowerAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση διεύθυνσης δανειολήπτη."
 type: docs
 weight: 5760
 url: /el/net/aspose.finance.ofx.tax1098/borroweraddress/
 ---
 ## BorrowerAddress class
 
-Κατηγορία διεύθυνσης δανειολήπτη.
+Κλάση διεύθυνσης δανειολήπτη.
 
 ```csharp
 public class BorrowerAddress
@@ -16,25 +16,25 @@ public class BorrowerAddress
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BorrowerAddress](borroweraddress/)() | Αρχικοποιεί μια νέα παρουσία του`BorrowerAddress` τάξη. |
+| [BorrowerAddress](borroweraddress)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`BorrowerAddress`](../borroweraddress). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση δανειολήπτη, γραμμή 1. |
-| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση δανειολήπτη, γραμμή 2. |
-| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση δανειολήπτη, γραμμή 3. |
-| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername/) { get; set; } | Λαμβάνει ή ορίζει το όνομα του δανειολήπτη. |
-| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city/) { get; set; } | Λαμβάνει ή ορίζει την πόλη της διεύθυνσης δανειολήπτη. |
-| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode/) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη ταχυδρομικός κώδικας. |
-| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state/) { get; set; } | Λαμβάνει ή ορίζει την κατάσταση διεύθυνσης δανειολήπτη. |
+| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη, γραμμή 1. |
+| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη, γραμμή 2. |
+| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3) { get; set; } | Λαμβάνει ή ορίζει τη διεύθυνση του δανειολήπτη, γραμμή 3. |
+| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername) { get; set; } | Λαμβάνει ή ορίζει το όνομα του δανειολήπτη. |
+| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city) { get; set; } | Λαμβάνει ή ορίζει την πόλη της διεύθυνσης του δανειολήπτη. |
+| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode) { get; set; } | Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα της διεύθυνσης του δανειολήπτη. |
+| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state) { get; set; } | Λαμβάνει ή ορίζει την πολιτεία της διεύθυνσης του δανειολήπτη. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PaymentResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentResponse τάξη. Κατηγορία απάντησης πληρωμής.
+title: "PaymentResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης πληρωμής."
 type: docs
 weight: 1230
 url: /el/net/aspose.finance.ofx.billpay/paymentresponse/
 ---
 ## PaymentResponse class
 
-Κατηγορία απάντησης πληρωμής.
+Κλάση απόκρισης πληρωμής.
 
 ```csharp
 public class PaymentResponse : AbstractPaymentResponse
@@ -16,27 +16,27 @@ public class PaymentResponse : AbstractPaymentResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentResponse](paymentresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentResponse` τάξη. |
+| [PaymentResponse](paymentresponse)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PaymentResponse`](../paymentresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.billpay/paymentresponse/checknumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό επιταγής |
-| [Currency](../../aspose.finance.ofx.billpay/paymentresponse/currency/) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Απόκριση πληρωμής. |
-| [ExtendedPayee](../../aspose.finance.ofx.billpay/paymentresponse/extendedpayee/) { get; set; } | Λαμβάνει ή ορίζει το[`ExtendedPayee`](./extendedpayee/) . |
-| [PayeeListId](../../aspose.finance.ofx.billpay/paymentresponse/payeelistid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εγγραφής λίστας δικαιούχων πληρωμής που έχει εκχωρηθεί στον διακομιστή για αυτόν τον δικαιούχο. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentresponse/paymentinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentInfo`](./paymentinfo/) . |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentProcessingStatus`](./paymentprocessingstatus/) . |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/paymentresponse/referenceserverid/) { get; set; } | Λαμβάνει ή ορίζει τις αναφορές της πληρωμής, εάν δημιουργήθηκε από μια πληρωμή. |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή. |
+| [CheckNumber](../../aspose.finance.ofx.billpay/paymentresponse/checknumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό επιταγής |
+| [Currency](../../aspose.finance.ofx.billpay/paymentresponse/currency) { get; set; } | Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Payment Response. |
+| [ExtendedPayee](../../aspose.finance.ofx.billpay/paymentresponse/extendedpayee) { get; set; } | Λαμβάνει ή ορίζει το [`ExtendedPayee`](./extendedpayee). |
+| [PayeeListId](../../aspose.finance.ofx.billpay/paymentresponse/payeelistid) { get; set; } | Λαμβάνει ή ορίζει το ID εγγραφής λίστας δικαιούχου που εκχωρήθηκε από τον διακομιστή για αυτόν τον payee. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentresponse/paymentinfo) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentInfo`](./paymentinfo). |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentresponse/paymentprocessingstatus) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentProcessingStatus`](./paymentprocessingstatus). |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/paymentresponse/referenceserverid) { get; set; } | Λαμβάνει ή ορίζει τις αναφορές στην πληρωμή εάν δημιουργήθηκε από μια πληρωμή. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή. |
 
 ### Δείτε επίσης
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

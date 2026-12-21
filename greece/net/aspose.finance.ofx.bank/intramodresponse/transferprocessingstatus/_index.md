@@ -1,14 +1,14 @@
 ---
-title: IntraModResponse.TransferProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: IntraModResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοTransferProcessingStatus .
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το TransferProcessingStatusaspose.finance.ofx.bank/intramodresponse/transferprocessingstatus."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus/
 ---
 ## IntraModResponse.TransferProcessingStatus property
 
-Λαμβάνει ή ορίζει το`TransferProcessingStatus` .
+Λαμβάνει ή ορίζει το `TransferProcessingStatus`.
 
 ```csharp
 public TransferProcessingStatus TransferProcessingStatus { get; set; }
@@ -16,9 +16,9 @@ public TransferProcessingStatus TransferProcessingStatus { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus/)
-* class [IntraModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intramodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus)
+* class [IntraModResponse](../../intramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

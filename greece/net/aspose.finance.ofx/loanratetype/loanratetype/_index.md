@@ -1,14 +1,14 @@
 ---
-title: LoanRateType.LoanRateType
-second_title: Aspose.Finance for .NET API Reference
-description: LoanRateType κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanRateType τάξη.
+title: "LoanRateType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης LoanRateTypeaspose.finance.ofx/loanratetype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/loanratetype/loanratetype/
 ---
 ## LoanRateType constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanRateType`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`LoanRateType`](../../loanratetype).
 
 ```csharp
 public LoanRateType()
@@ -16,8 +16,8 @@ public LoanRateType()
 
 ### Δείτε επίσης
 
-* class [LoanRateType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanratetype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanRateType](../../loanratetype)
+* namespace [Aspose.Finance.Ofx](../../loanratetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

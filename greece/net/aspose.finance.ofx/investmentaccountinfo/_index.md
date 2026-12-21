@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentAccountInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InvestmentAccountInfo τάξη. Κατηγορία πληροφοριών λογαριασμού επένδυσης.
+title: "InvestmentAccountInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση πληροφοριών λογαριασμού επένδυσης."
 type: docs
 weight: 3660
 url: /el/net/aspose.finance.ofx/investmentaccountinfo/
 ---
 ## InvestmentAccountInfo class
 
-Κατηγορία πληροφοριών λογαριασμού επένδυσης.
+Κλάση πληροφοριών λογαριασμού επένδυσης.
 
 ```csharp
 public class InvestmentAccountInfo : AbstractAccountInfo
@@ -16,25 +16,25 @@ public class InvestmentAccountInfo : AbstractAccountInfo
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentAccountInfo](investmentaccountinfo/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentAccountInfo` τάξη. |
+| [InvestmentAccountInfo](investmentaccountinfo)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentAccountInfo`](../investmentaccountinfo). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Checking](../../aspose.finance.ofx/investmentaccountinfo/checking/) { get; set; } | Λαμβάνει ή ορίζει εάν ο λογαριασμός έχει δικαιώματα εγγραφής επιταγών. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`InvestmentAccount`](../investmentaccount/) . |
-| [InvestmentAccountType](../../aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του λογαριασμού. |
-| [OptionLevel](../../aspose.finance.ofx/investmentaccountinfo/optionlevel/) { get; set; } | Λαμβάνει ή ορίζει την περιγραφή κειμένου των προνομίων διαπραγμάτευσης δικαιωμάτων προαίρεσης. |
-| [ServiceStatus](../../aspose.finance.ofx/investmentaccountinfo/servicestatus/) { get; set; } | Λαμβάνει ή ορίζει την κατάσταση ενεργοποίησης για τη λήψη της δήλωσης επένδυσης για τον λογαριασμό. |
-| [UsProductType](../../aspose.finance.ofx/investmentaccountinfo/usproducttype/) { get; set; } | Λαμβάνει ή ορίζει την ταξινόμηση του λογαριασμού. |
+| [Checking](../../aspose.finance.ofx/investmentaccountinfo/checking) { get; set; } | Λαμβάνει ή ορίζει αν ο λογαριασμός έχει δικαίωμα έκδοσης επιταγών. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει τη μορφή του [`InvestmentAccount`](../investmentaccount). |
+| [InvestmentAccountType](../../aspose.finance.ofx/investmentaccountinfo/investmentaccounttype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του λογαριασμού. |
+| [OptionLevel](../../aspose.finance.ofx/investmentaccountinfo/optionlevel) { get; set; } | Λαμβάνει ή ορίζει την περιγραφή κειμένου των δικαιωμάτων εμπορίας επιλογών. |
+| [ServiceStatus](../../aspose.finance.ofx/investmentaccountinfo/servicestatus) { get; set; } | Λαμβάνει ή ορίζει την κατάσταση ενεργοποίησης για τη λήψη της επενδυτικής δήλωσης για τον λογαριασμό. |
+| [UsProductType](../../aspose.finance.ofx/investmentaccountinfo/usproducttype) { get; set; } | Λαμβάνει ή ορίζει την ταξινόμηση του λογαριασμού. |
 
 ### Δείτε επίσης
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

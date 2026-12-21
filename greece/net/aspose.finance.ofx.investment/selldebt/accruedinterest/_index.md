@@ -1,14 +1,14 @@
 ---
-title: SellDebt.AccruedInterest
-second_title: Aspose.Finance for .NET API Reference
-description: SellDebt ιδιοκτησία. Λαμβάνει ή ορίζει τους δεδουλευμένους τόκους.
+title: "AccruedInterest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το συσσωρευμένο επιτόκιο."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/selldebt/accruedinterest/
 ---
 ## SellDebt.AccruedInterest property
 
-Λαμβάνει ή ορίζει τους δεδουλευμένους τόκους.
+Λαμβάνει ή ορίζει το συσσωρευμένο επιτόκιο.
 
 ```csharp
 public string AccruedInterest { get; set; }
@@ -16,8 +16,8 @@ public string AccruedInterest { get; set; }
 
 ### Δείτε επίσης
 
-* class [SellDebt](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InterCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.InterCancellationResponse τάξη. Κατηγορία απόκρισης ακύρωσης διατραπεζικής μεταφοράς.
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης ακύρωσης ενδοτραπεζικής μεταφοράς."
 type: docs
 weight: 2410
 url: /el/net/aspose.finance.ofx.intertransfer/intercancellationresponse/
 ---
 ## InterCancellationResponse class
 
-Κατηγορία απόκρισης ακύρωσης διατραπεζικής μεταφοράς.
+Κλάση απόκρισης ακύρωσης ενδοτραπεζικής μεταφοράς.
 
 ```csharp
 public class InterCancellationResponse : AbstractInterResponse
@@ -16,20 +16,20 @@ public class InterCancellationResponse : AbstractInterResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterCancellationResponse](intercancellationresponse/)() | Αρχικοποιεί μια νέα παρουσία του`InterCancellationResponse` τάξη. |
+| [InterCancellationResponse](intercancellationresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`InterCancellationResponse`](../intercancellationresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της μεταφοράς για ακύρωση. |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intercancellationresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID της μεταφοράς προς ακύρωση. |
 
 ### Δείτε επίσης
 
-* class [AbstractInterResponse](../abstractinterresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInterResponse](../abstractinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

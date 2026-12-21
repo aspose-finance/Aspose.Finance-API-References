@@ -1,14 +1,14 @@
 ---
-title: DimensionMember.DimensionMember
-second_title: Aspose.Finance for .NET API Reference
-description: DimensionMember κατασκευαστής. Αρχικοποιεί μια νέα παρουσία πληκτρολογημένηDimensionMember τάξη.
+title: "DimensionMember"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης typed DimensionMemberaspose.finance.xbrl/dimensionmember."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/dimensionmember/dimensionmember/
 ---
 ## DimensionMember(Concept, Element) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία πληκτρολογημένη[`DimensionMember`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης typed [`DimensionMember`](../../dimensionmember).
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Element typeMember)
@@ -16,22 +16,22 @@ public DimensionMember(Concept dimensionConcept, Element typeMember)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dimensionConcept | Concept | Η έννοια της διάστασης. |
-| typeMember | Element | Το πληκτρολογημένο στοιχείο μέλους. |
+| dimensionConcept | Concept | Το dimension concept. |
+| typeMember | Element | Το typed member element. |
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [DimensionMember](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../dimensionmember/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## DimensionMember(Concept, Concept) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία ρητού[`DimensionMember`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της ρητής [`DimensionMember`](../../dimensionmember) κλάσης.
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
@@ -39,14 +39,14 @@ public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| dimensionConcept | Concept | Η έννοια της διάστασης. |
-| explicitMemberConcept | Concept | Η ρητή έννοια του μέλους. |
+| dimensionConcept | Concept | Το dimension concept. |
+| explicitMemberConcept | Concept | Η έννοια του ρητού μέλους. |
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../dimensionmember/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

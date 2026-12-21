@@ -1,7 +1,7 @@
 ---
-title: PaymentResponse.CheckNumber
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentResponse ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό επιταγής
+title: "CheckNumber"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό επιταγής"
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billpay/paymentresponse/checknumber/
@@ -16,8 +16,8 @@ public string CheckNumber { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

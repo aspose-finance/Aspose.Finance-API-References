@@ -1,14 +1,14 @@
 ---
-title: SecurityListResponseMessageSetV1.SecurityListResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSecurityListResponseMessageSetV1 τάξη.
+title: "SecurityListResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης SecurityListResponseMessageSetV1aspose.finance.ofx/securitylistresponsemessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/securitylistresponsemessagesetv1/securitylistresponsemessagesetv1/
 ---
 ## SecurityListResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SecurityListResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SecurityListResponseMessageSetV1`](../../securitylistresponsemessagesetv1).
 
 ```csharp
 public SecurityListResponseMessageSetV1()
@@ -16,8 +16,8 @@ public SecurityListResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [SecurityListResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SecurityListResponseMessageSetV1](../../securitylistresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

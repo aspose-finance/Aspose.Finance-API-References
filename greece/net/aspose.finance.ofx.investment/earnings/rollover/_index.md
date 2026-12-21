@@ -1,14 +1,14 @@
 ---
-title: Earnings.Rollover
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings ιδιοκτησία. Λαμβάνει ή ορίζει τα κέρδη από τη μετατροπή.
+title: "Rollover"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα κέρδη μεταφοράς."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.investment/earnings/rollover/
 ---
 ## Earnings.Rollover property
 
-Λαμβάνει ή ορίζει τα κέρδη από τη μετατροπή.
+Λαμβάνει ή ορίζει τα κέρδη μεταφοράς.
 
 ```csharp
 public string Rollover { get; set; }
@@ -16,8 +16,8 @@ public string Rollover { get; set; }
 
 ### Δείτε επίσης
 
-* class [Earnings](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../earnings/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

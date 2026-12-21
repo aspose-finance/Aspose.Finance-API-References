@@ -1,35 +1,35 @@
 ---
-title: Enum LoanTransactionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanTransactionEnum αρίθμηση. Αριθμός τύπου συναλλαγής δανείου.
+title: "LoanTransactionEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum τύπου συναλλαγής δανείου."
 type: docs
 weight: 4010
 url: /el/net/aspose.finance.ofx.loan/loantransactionenum/
 ---
 ## LoanTransactionEnum enumeration
 
-Αριθμός τύπου συναλλαγής δανείου.
+Enum τύπου συναλλαγής δανείου.
 
 ```csharp
 public enum LoanTransactionEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| PAYMENT | `0` | Πληρωμή δανείου - σύνολο κεφαλαίου, τόκοι, μεσεγγύηση |
-| FEE | `1` | Προμήθεια δανείου |
-| LATE | `2` | Τέλη καθυστέρησης |
-| INT | `3` | Χρεώθηκαν τόκοι, προστίθενται στο υπόλοιπο του δανείου |
-| ADVANCE | `4` | Προκαταβολή μετρητών που προστίθεται στο Κύριο Υπόλοιπο |
-| XFER | `5` | Μεταφορά κεφαλαίου προς/από άλλο λογαριασμό, δάνειο ή DDA |
-| BALLOON | `6` | Πληρωμή ποσού Balloon |
+| PAYMENT | `0` | Πληρωμή Δανείου - σύνολο κύριου ποσού, τόκων, εγγυήσεων |
+| FEE | `1` | Τέλος Δανείου |
+| LATE | `2` | Τέλος Καθυστέρησης |
+| INT | `3` | Τόκος χρεώνεται, προστίθεται στο υπόλοιπο του δανείου |
+| ADVANCE | `4` | Προκαταβολή μετρητών που προστίθεται στο Υπόλοιπο Κύριου Ποσού |
+| XFER | `5` | Μεταφορά κύριου ποσού προς/από άλλο λογαριασμό, δάνειο ή DDA |
+| BALLOON | `6` | Πληρωμή του ποσού Balloon |
 | OTHER | `7` | Άλλο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

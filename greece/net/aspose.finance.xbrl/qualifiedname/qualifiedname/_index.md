@@ -1,14 +1,14 @@
 ---
-title: QualifiedName.QualifiedName
-second_title: Aspose.Finance for .NET API Reference
-description: QualifiedName κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουQualifiedName τάξη.
+title: "QualifiedName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης QualifiedNameaspose.finance.xbrl/qualifiedname."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/qualifiedname/qualifiedname/
 ---
 ## QualifiedName constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`QualifiedName`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`QualifiedName`](../../qualifiedname).
 
 ```csharp
 public QualifiedName(string localName, string ns, string namespaceUri)
@@ -22,8 +22,8 @@ public QualifiedName(string localName, string ns, string namespaceUri)
 
 ### Δείτε επίσης
 
-* class [QualifiedName](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../qualifiedname/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

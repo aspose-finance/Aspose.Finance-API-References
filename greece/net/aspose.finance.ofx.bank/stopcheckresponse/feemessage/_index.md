@@ -1,14 +1,14 @@
 ---
-title: StopCheckResponse.FeeMessage
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckResponse ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή της χρέωσης.
+title: "FeeMessage"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή του τέλους."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
 ---
 ## StopCheckResponse.FeeMessage property
 
-Λαμβάνει ή ορίζει την περιγραφή της χρέωσης.
+Λαμβάνει ή ορίζει την περιγραφή του τέλους.
 
 ```csharp
 public string FeeMessage { get; set; }
@@ -16,8 +16,8 @@ public string FeeMessage { get; set; }
 
 ### Δείτε επίσης
 
-* class [StopCheckResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopcheckresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckResponse](../../stopcheckresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

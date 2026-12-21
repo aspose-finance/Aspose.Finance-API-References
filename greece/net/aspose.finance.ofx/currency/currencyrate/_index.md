@@ -1,14 +1,14 @@
 ---
-title: Currency.CurrencyRate
-second_title: Aspose.Finance for .NET API Reference
-description: Currency ιδιοκτησία. Λαμβάνει ή ορίζει την αναλογία με δεκαδικό συμβολισμό.
+title: "CurrencyRate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το λόγο σε δεκαδική μορφή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/currency/currencyrate/
 ---
 ## Currency.CurrencyRate property
 
-Λαμβάνει ή ορίζει την αναλογία, με δεκαδικό συμβολισμό.
+Λαμβάνει ή ορίζει το λόγο, σε δεκαδική μορφή.
 
 ```csharp
 public string CurrencyRate { get; set; }
@@ -16,8 +16,8 @@ public string CurrencyRate { get; set; }
 
 ### Δείτε επίσης
 
-* class [Currency](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../currency/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

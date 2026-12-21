@@ -1,14 +1,14 @@
 ---
-title: Class PaymentInstrument
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrument τάξη. Κατηγορία μέσων πληρωμής.
+title: "PaymentInstrument"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση μέσου πληρωμής."
 type: docs
 weight: 1900
 url: /el/net/aspose.finance.ofx.billerdirectory/paymentinstrument/
 ---
 ## PaymentInstrument class
 
-Κατηγορία μέσων πληρωμής.
+Κλάση μέσου πληρωμής.
 
 ```csharp
 public class PaymentInstrument
@@ -16,20 +16,20 @@ public class PaymentInstrument
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentInstrument](paymentinstrument/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentInstrument` τάξη. |
+| [PaymentInstrument](paymentinstrument)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PaymentInstrument`](../paymentinstrument). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand/) { get; set; } | Λαμβάνει ή ορίζει την αποδεκτή επωνυμία για συγκεκριμένο τύπο πληρωμής. |
-| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πληρωμής. |
+| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand) { get; set; } | Λαμβάνει ή ορίζει το αποδεκτό εμπορικό σήμα για τον δεδομένο τύπο πληρωμής. |
+| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πληρωμής. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

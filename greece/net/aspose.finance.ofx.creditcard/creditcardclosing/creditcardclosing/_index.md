@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.CreditCardClosing
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditCardClosing τάξη.
+title: "CreditCardClosing"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της CreditCardClosingaspose.finance.ofx.creditcard/creditcardclosing κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/creditcardclosing/
 ---
 ## CreditCardClosing constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditCardClosing`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα του [`CreditCardClosing`](../../creditcardclosing) κλάσης.
 
 ```csharp
 public CreditCardClosing()
@@ -16,8 +16,8 @@ public CreditCardClosing()
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

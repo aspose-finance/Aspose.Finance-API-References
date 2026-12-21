@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanInfo
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanInfo τάξη.
+title: "LoanInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο του LoanInfoaspose.finance.ofx.investment/loaninfo κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/loaninfo/loaninfo/
 ---
 ## LoanInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LoanInfo`](../../loaninfo).
 
 ```csharp
 public LoanInfo()
@@ -16,8 +16,8 @@ public LoanInfo()
 
 ### Δείτε επίσης
 
-* class [LoanInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

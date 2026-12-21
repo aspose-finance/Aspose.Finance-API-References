@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.SecurityName
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralSecurityInfo ιδιοκτησία. Λαμβάνει ή ορίζει το πλήρες όνομα της ασφάλειας.
+title: "SecurityName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το πλήρες όνομα του τίτλου."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/securityname/
 ---
 ## GeneralSecurityInfo.SecurityName property
 
-Λαμβάνει ή ορίζει το πλήρες όνομα της ασφάλειας.
+Λαμβάνει ή ορίζει το πλήρες όνομα του τίτλου.
 
 ```csharp
 public string SecurityName { get; set; }
@@ -16,8 +16,8 @@ public string SecurityName { get; set; }
 
 ### Δείτε επίσης
 
-* class [GeneralSecurityInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

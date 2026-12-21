@@ -1,14 +1,14 @@
 ---
-title: Codes.Code
-second_title: Aspose.Finance for .NET API Reference
-description: Codes ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό πλαισίου 12.
+title: "Code"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κώδικα του πλαισίου 12."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.taxw2/codes/code/
 ---
 ## Codes.Code property
 
-Λαμβάνει ή ορίζει τον κωδικό πλαισίου 12.
+Λαμβάνει ή ορίζει τον κώδικα του πλαισίου 12.
 
 ```csharp
 public string Code { get; set; }
@@ -16,8 +16,8 @@ public string Code { get; set; }
 
 ### Δείτε επίσης
 
-* class [Codes](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

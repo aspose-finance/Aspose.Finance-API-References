@@ -1,14 +1,14 @@
 ---
-title: PresentmentNotifyTransactionRequest.PresentmentNotifyTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNotifyTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentNotifyTransactionRequest τάξη.
+title: "PresentmentNotifyTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PresentmentNotifyTransactionRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifytransactionrequest/
 ---
 ## PresentmentNotifyTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentNotifyTransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentNotifyTransactionRequest`](../../presentmentnotifytransactionrequest).
 
 ```csharp
 public PresentmentNotifyTransactionRequest()
@@ -16,8 +16,8 @@ public PresentmentNotifyTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [PresentmentNotifyTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNotifyTransactionRequest](../../presentmentnotifytransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

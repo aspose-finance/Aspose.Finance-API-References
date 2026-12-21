@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουInvestmentStatementEndTransactionRequest .
+title: "InvestmentStatementEndTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του InvestmentStatementEndTransactionRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest).
 
 ```csharp
 public List<InvestmentStatementEndTransactionRequest> 
@@ -17,9 +17,9 @@ public List<InvestmentStatementEndTransactionRequest>
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

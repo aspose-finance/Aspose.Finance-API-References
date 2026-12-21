@@ -1,14 +1,14 @@
 ---
-title: LineItem.LineItem
-second_title: Aspose.Finance for .NET API Reference
-description: LineItem κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLineItem τάξη.
+title: "LineItem"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LineItemaspose.finance.ofx/lineitem."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/lineitem/lineitem/
 ---
 ## LineItem constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LineItem`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LineItem`](../../lineitem).
 
 ```csharp
 public LineItem()
@@ -16,8 +16,8 @@ public LineItem()
 
 ### Δείτε επίσης
 
-* class [LineItem](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../lineitem/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

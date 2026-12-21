@@ -1,14 +1,14 @@
 ---
-title: Attr.IsId
-second_title: Aspose.Finance for .NET API Reference
-description: Attr ιδιοκτησία. Επιστρέφει εάν αυτό το χαρακτηριστικό είναι γνωστό ότι είναι τύπου ID δηλαδή ότι περιέχει ένα αναγνωριστικό για το στοιχείο κατόχου του ή όχι.
+title: "IsId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει αν αυτό το χαρακτηριστικό είναι γνωστό ότι είναι τύπου ID, δηλαδή αν περιέχει ένα αναγνωριστικό για το στοιχείο ιδιοκτήτη ή όχι."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.dom/attr/isid/
 ---
 ## Attr.IsId property
 
-Επιστρέφει εάν αυτό το χαρακτηριστικό είναι γνωστό ότι είναι τύπου ID (δηλαδή ότι περιέχει ένα αναγνωριστικό για το στοιχείο κατόχου του) ή όχι.
+Επιστρέφει αν αυτό το χαρακτηριστικό είναι γνωστό ότι είναι τύπου ID (δηλαδή περιέχει αναγνωριστικό για το στοιχείο ιδιοκτήτη) ή όχι.
 
 ```csharp
 public bool IsId { get; }
@@ -16,8 +16,8 @@ public bool IsId { get; }
 
 ### Δείτε επίσης
 
-* class [Attr](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../attr/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PaymentModRequest.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentModRequest ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή που τροποποιείται.
+title: "ServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή που τροποποιείται."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/paymentmodrequest/serverid/
 ---
 ## PaymentModRequest.ServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή που τροποποιείται.
+Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή που τροποποιείται.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentModRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentModRequest](../../paymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

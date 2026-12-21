@@ -1,14 +1,14 @@
 ---
-title: AccountInfoResponse.AccountUpdateDate
-second_title: Aspose.Finance for .NET API Reference
-description: AccountInfoResponse ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της τελευταίας ενημέρωσης στις πληροφορίες λογαριασμού στο διακομιστή.
+title: "AccountUpdateDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία και ώρα της τελευταίας ενημέρωσης των πληροφοριών λογαριασμού στον διακομιστή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/accountinforesponse/accountupdatedate/
 ---
 ## AccountInfoResponse.AccountUpdateDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της τελευταίας ενημέρωσης στις πληροφορίες λογαριασμού στο διακομιστή.
+Λαμβάνει ή ορίζει την ημερομηνία και ώρα της τελευταίας ενημέρωσης των πληροφοριών λογαριασμού στον διακομιστή.
 
 ```csharp
 public string AccountUpdateDate { get; set; }
@@ -16,8 +16,8 @@ public string AccountUpdateDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountInfoResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountinforesponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountInfoResponse](../../accountinforesponse)
+* namespace [Aspose.Finance.Ofx](../../accountinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

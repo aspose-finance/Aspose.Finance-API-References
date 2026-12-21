@@ -1,29 +1,29 @@
 ---
-title: Enum SecuredEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SecuredEnum αρίθμηση. Αριθμός ασφαλούς τύπου.
+title: "SecuredEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος εξασφαλισμένου enum."
 type: docs
 weight: 3480
 url: /el/net/aspose.finance.ofx.investment/securedenum/
 ---
 ## SecuredEnum enumeration
 
-Αριθμός ασφαλούς τύπου.
+Τύπος εξασφαλισμένου enum.
 
 ```csharp
 public enum SecuredEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| NAKED | `0` | Γυμνό |
-| COVERED | `1` | Καλυμμένο |
+| NAKED | `0` | Naked |
+| COVERED | `1` | Covered |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

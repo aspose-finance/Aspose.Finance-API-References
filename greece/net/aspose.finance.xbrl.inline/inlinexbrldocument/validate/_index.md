@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.Validate
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Επικυρώνει αυτό το ενσωματωμένο έγγραφο XBRL.
+title: "Επικύρωση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επικυρώνει αυτό το inline XBRL έγγραφο."
 type: docs
 weight: 280
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/validate/
 ---
 ## InlineXbrlDocument.Validate method
 
-Επικυρώνει αυτό το ενσωματωμένο έγγραφο XBRL.
+Επικυρώνει αυτό το inline XBRL έγγραφο.
 
 ```csharp
 public void Validate()
@@ -16,8 +16,8 @@ public void Validate()
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

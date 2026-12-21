@@ -1,7 +1,7 @@
 ---
-title: InterResponse.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: InterResponse ιδιοκτησία. Λαμβάνει ή ορίζει το νόμισμα που χρησιμοποιείται στη μεταφορά.
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το νόμισμα που χρησιμοποιείται στη μεταφορά."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.intertransfer/interresponse/currency/
@@ -16,9 +16,9 @@ public CurrencyEnum Currency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [InterResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillPubInfo.BillPubInfo
-second_title: Aspose.Finance for .NET API Reference
-description: BillPubInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillPubInfo τάξη.
+title: "BillPubInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης BillPubInfoaspose.finance.ofx.billpay/billpubinfo."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/billpubinfo/billpubinfo/
 ---
 ## BillPubInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillPubInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`BillPubInfo`](../../billpubinfo).
 
 ```csharp
 public BillPubInfo()
@@ -16,8 +16,8 @@ public BillPubInfo()
 
 ### Δείτε επίσης
 
-* class [BillPubInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../billpubinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../billpubinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

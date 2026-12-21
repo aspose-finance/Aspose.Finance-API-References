@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StopCheckSyncRequest τάξη. Διακοπή κλάσης αιτήματος συγχρονισμού ελέγχου.
+title: "StopCheckSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος συγχρονισμού διακοπής ελέγχου."
 type: docs
 weight: 740
 url: /el/net/aspose.finance.ofx.bank/stopchecksyncrequest/
 ---
 ## StopCheckSyncRequest class
 
-Διακοπή κλάσης αιτήματος συγχρονισμού ελέγχου.
+Κλάση αιτήματος συγχρονισμού διακοπής ελέγχου.
 
 ```csharp
 public class StopCheckSyncRequest : AbstractSyncRequest
@@ -16,26 +16,26 @@ public class StopCheckSyncRequest : AbstractSyncRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [StopCheckSyncRequest](stopchecksyncrequest/)() | Αρχικοποιεί μια νέα παρουσία του`StopCheckSyncRequest` τάξη. |
+| [StopCheckSyncRequest](stopchecksyncrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`StopCheckSyncRequest`](../stopchecksyncrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopchecksyncrequest/bankaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [OfxExtension](../../aspose.finance.ofx.bank/stopchecksyncrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | Λαμβάνει ή ορίζει εάν θα ζητηθεί ανανέωση της τρέχουσας κατάστασης. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | Εάν ναι, μην επεξεργάζεστε αιτήματα εάν το διακριτικό πελάτη είναι ξεπερασμένο. |
-| [StopCheckTransactionRequests](../../aspose.finance.ofx.bank/stopchecksyncrequest/stopchecktransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`StopCheckTransactionRequest`](../stopchecktransactionrequest/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | Παίρνει ή ορίζει το διακριτικό. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | Λαμβάνει ή ορίζει εάν θα ζητηθεί μόνο το τρέχον διακριτικό χωρίς το ιστορικό. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopchecksyncrequest/bankaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [OfxExtension](../../aspose.finance.ofx.bank/stopchecksyncrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Λαμβάνει ή ορίζει αν υπάρχει αίτημα για ανανέωση της τρέχουσας κατάστασης. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Αν ναι, μην επεξεργάζεστε αιτήματα εάν το διακριτικό του πελάτη είναι παλιό. |
+| [StopCheckTransactionRequests](../../aspose.finance.ofx.bank/stopchecksyncrequest/stopchecktransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`StopCheckTransactionRequest`](../stopchecktransactionrequest). |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Λαμβάνει ή ορίζει το διακριτικό. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Λαμβάνει ή ορίζει αν υπάρχει αίτημα μόνο για το τρέχον διακριτικό χωρίς το ιστορικό. |
 
 ### Δείτε επίσης
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

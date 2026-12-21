@@ -1,14 +1,14 @@
 ---
-title: LoanInterestType.LoanInterestYearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInterestType ιδιοκτησία. Λαμβάνει ή ορίζει τον συνολικό τόκο που καταβλήθηκε μέχρι σήμερα.
+title: "LoanInterestYearToDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το συνολικό επιτόκιο που έχει πληρωθεί μέχρι σήμερα του έτους."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/
 ---
 ## LoanInterestType.LoanInterestYearToDate property
 
-Λαμβάνει ή ορίζει τον συνολικό τόκο που καταβλήθηκε μέχρι σήμερα.
+Λαμβάνει ή ορίζει το συνολικό επιτόκιο που έχει πληρωθεί μέχρι σήμερα του έτους.
 
 ```csharp
 public string LoanInterestYearToDate { get; set; }
@@ -16,8 +16,8 @@ public string LoanInterestYearToDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInterestType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loaninteresttype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

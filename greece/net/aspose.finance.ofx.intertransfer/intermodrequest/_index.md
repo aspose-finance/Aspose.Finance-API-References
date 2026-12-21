@@ -1,14 +1,14 @@
 ---
-title: Class InterModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.InterModRequest τάξη. Κατηγορία αιτήματος τροποποίησης διατραπεζικής μεταφοράς.
+title: "InterModRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος τροποποίησης διατραπεζικής μεταφοράς."
 type: docs
 weight: 2420
 url: /el/net/aspose.finance.ofx.intertransfer/intermodrequest/
 ---
 ## InterModRequest class
 
-Κατηγορία αιτήματος τροποποίησης διατραπεζικής μεταφοράς.
+Κλάση αιτήματος τροποποίησης διατραπεζικής μεταφοράς.
 
 ```csharp
 public class InterModRequest : AbstractInterRequest
@@ -16,21 +16,21 @@ public class InterModRequest : AbstractInterRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterModRequest](intermodrequest/)() | Αρχικοποιεί μια νέα παρουσία του`InterModRequest` τάξη. |
+| [InterModRequest](intermodrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`InterModRequest`](../intermodrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στη μεταφορά που τροποποιείται. |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`TransferInfo`](./transferinfo/) . |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρείται από τον διακομιστή στη μεταφορά που τροποποιείται. |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo) { get; set; } | Λαμβάνει ή ορίζει το [`TransferInfo`](./transferinfo). |
 
 ### Δείτε επίσης
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

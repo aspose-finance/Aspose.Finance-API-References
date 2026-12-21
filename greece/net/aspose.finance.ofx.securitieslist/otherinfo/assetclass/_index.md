@@ -1,14 +1,14 @@
 ---
-title: OtherInfo.AssetClass
-second_title: Aspose.Finance for .NET API Reference
-description: OtherInfo ιδιοκτησία. Λαμβάνει ή ορίζει την κατηγορία στοιχείων.
+title: "AssetClass"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την κατηγορία περιουσιακού στοιχείου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.securitieslist/otherinfo/assetclass/
 ---
 ## OtherInfo.AssetClass property
 
-Λαμβάνει ή ορίζει την κατηγορία στοιχείων.
+Λαμβάνει ή ορίζει την κατηγορία περιουσιακού στοιχείου.
 
 ```csharp
 public AssetClassEnum AssetClass { get; set; }
@@ -16,9 +16,9 @@ public AssetClassEnum AssetClass { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AssetClassEnum](../../assetclassenum/)
-* class [OtherInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AssetClassEnum](../../assetclassenum)
+* class [OtherInfo](../../otherinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../otherinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

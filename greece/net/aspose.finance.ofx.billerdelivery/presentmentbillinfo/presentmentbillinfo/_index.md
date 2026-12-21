@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.PresentmentBillInfo
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentBillInfo τάξη.
+title: "PresentmentBillInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PresentmentBillInfoaspose.finance.ofx.billerdelivery/presentmentbillinfo."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentbillinfo/
 ---
 ## PresentmentBillInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentBillInfo`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentBillInfo`](../../presentmentbillinfo).
 
 ```csharp
 public PresentmentBillInfo()
@@ -16,8 +16,8 @@ public PresentmentBillInfo()
 
 ### Δείτε επίσης
 
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RoleReference.RoleReference
-second_title: Aspose.Finance for .NET API Reference
-description: RoleReference κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRoleReference τάξη.
+title: "RoleReference"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης RoleReferenceaspose.finance.xbrl/rolereference."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/rolereference/rolereference/
 ---
 ## RoleReference constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RoleReference`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`RoleReference`](../../rolereference).
 
 ```csharp
 public RoleReference(RoleType roleType)
@@ -16,14 +16,14 @@ public RoleReference(RoleType roleType)
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| href | Το href URI. |
-| roleURI | Ο ρόλος URI. |
+| href | Το URI href. |
+| roleURI | Το URI του ρόλου. |
 
 ### Δείτε επίσης
 
-* class [RoleType](../../roletype/)
-* class [RoleReference](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../rolereference/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class IntraCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraCancellationRequest τάξη. Κατηγορία αιτήματος ακύρωσης ενδοτραπεζικής μεταφοράς.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αίτησης ακύρωσης ενδοτραπεζικής μεταφοράς."
 type: docs
 weight: 430
 url: /el/net/aspose.finance.ofx.bank/intracancellationrequest/
 ---
 ## IntraCancellationRequest class
 
-Κατηγορία αιτήματος ακύρωσης ενδοτραπεζικής μεταφοράς.
+Κλάση αίτησης ακύρωσης ενδοτραπεζικής μεταφοράς.
 
 ```csharp
 public class IntraCancellationRequest : AbstractIntraRequest
@@ -16,20 +16,20 @@ public class IntraCancellationRequest : AbstractIntraRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [IntraCancellationRequest](intracancellationrequest/)() | Αρχικοποιεί μια νέα παρουσία του`IntraCancellationRequest` τάξη. |
+| [IntraCancellationRequest](intracancellationrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`IntraCancellationRequest`](../intracancellationrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intracancellationrequest/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της μεταφοράς που θέλει να ακυρώσει ο χρήστης. |
+| [ServerId](../../aspose.finance.ofx.bank/intracancellationrequest/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID της μεταφοράς που θέλει να ακυρώσει ο χρήστης. |
 
 ### Δείτε επίσης
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

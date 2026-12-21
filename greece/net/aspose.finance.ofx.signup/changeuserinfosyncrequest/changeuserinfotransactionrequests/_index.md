@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoSyncRequest.ChangeUserInfoTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoSyncRequest ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουChangeUserInfoTransactionRequest .
+title: "ChangeUserInfoTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή των ChangeUserInfoTransactionRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signup/changeuserinfosyncrequest/changeuserinfotransactionrequests/
 ---
 ## ChangeUserInfoSyncRequest.ChangeUserInfoTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή των [`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest).
 
 ```csharp
 public List<ChangeUserInfoTransactionRequest> ChangeUserInfoTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<ChangeUserInfoTransactionRequest> ChangeUserInfoTransactionRequests 
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest/)
-* class [ChangeUserInfoSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest)
+* class [ChangeUserInfoSyncRequest](../../changeuserinfosyncrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PendingTransactionList.PendingTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransactionList κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPendingTransactionList τάξη.
+title: "PendingTransactionList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PendingTransactionListaspose.finance.ofx/pendingtransactionlist."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactionlist/
 ---
 ## PendingTransactionList constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PendingTransactionList`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PendingTransactionList`](../../pendingtransactionlist).
 
 ```csharp
 public PendingTransactionList()
@@ -16,8 +16,8 @@ public PendingTransactionList()
 
 ### Δείτε επίσης
 
-* class [PendingTransactionList](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

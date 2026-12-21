@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementResponse.DateAsOf
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementResponse ιδιοκτησία. 
+title: "DateAsOf"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: 
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/investmentstatementresponse/dateasof/
@@ -14,8 +14,8 @@ public string DateAsOf { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

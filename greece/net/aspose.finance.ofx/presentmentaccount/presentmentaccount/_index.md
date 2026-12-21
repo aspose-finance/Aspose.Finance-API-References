@@ -1,14 +1,14 @@
 ---
-title: PresentmentAccount.PresentmentAccount
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentAccount κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentAccount τάξη.
+title: "PresentmentAccount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/presentmentaccount/presentmentaccount/
 ---
 ## PresentmentAccount constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentAccount`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentAccount`](../../presentmentaccount).
 
 ```csharp
 public PresentmentAccount()
@@ -16,8 +16,8 @@ public PresentmentAccount()
 
 ### Δείτε επίσης
 
-* class [PresentmentAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

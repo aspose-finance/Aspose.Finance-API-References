@@ -1,14 +1,14 @@
 ---
-title: Balance.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: Balance ιδιοκτησία. Παίρνει ή ορίζει το νόμισμα.
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το νόμισμα."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/balance/currency/
 ---
 ## Balance.Currency property
 
-Παίρνει ή ορίζει το νόμισμα.
+Λαμβάνει ή ορίζει το νόμισμα.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Δείτε επίσης
 
-* class [Currency](../../currency/)
-* class [Balance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../balance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

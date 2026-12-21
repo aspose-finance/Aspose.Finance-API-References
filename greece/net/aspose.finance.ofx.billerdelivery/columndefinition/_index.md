@@ -1,14 +1,14 @@
 ---
-title: Class ColumnDefinition
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.ColumnDefinition τάξη. Κατηγορία ορισμού στήλης.
+title: "ColumnDefinition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση ορισμού στήλης."
 type: docs
 weight: 1580
 url: /el/net/aspose.finance.ofx.billerdelivery/columndefinition/
 ---
 ## ColumnDefinition class
 
-Κατηγορία ορισμού στήλης.
+Κλάση ορισμού στήλης.
 
 ```csharp
 public class ColumnDefinition
@@ -16,20 +16,20 @@ public class ColumnDefinition
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ColumnDefinition](columndefinition/)() | Αρχικοποιεί μια νέα παρουσία του`ColumnDefinition` τάξη. |
+| [ColumnDefinition](columndefinition)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`ColumnDefinition`](../columndefinition). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ColumnName](../../aspose.finance.ofx.billerdelivery/columndefinition/columnname/) { get; set; } | Λαμβάνει ή ορίζει το όνομα της στήλης. |
-| [ColumnType](../../aspose.finance.ofx.billerdelivery/columndefinition/columntype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο στήλης. |
+| [ColumnName](../../aspose.finance.ofx.billerdelivery/columndefinition/columnname) { get; set; } | Λαμβάνει ή ορίζει το όνομα της στήλης. |
+| [ColumnType](../../aspose.finance.ofx.billerdelivery/columndefinition/columntype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο της στήλης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

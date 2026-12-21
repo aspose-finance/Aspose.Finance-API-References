@@ -1,14 +1,14 @@
 ---
-title: WireTransactionResponse.Response
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransactionResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοWireResponse ήWireCancellationResponse .
+title: "Απάντηση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το WireResponseaspose.finance.ofx.wiretransfer/wireresponse ή το WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.wiretransfer/wiretransactionresponse/response/
 ---
 ## WireTransactionResponse.Response property
 
-Λαμβάνει ή ορίζει το[`WireResponse`](../../wireresponse/) ή[`WireCancellationResponse`](../../wirecancellationresponse/) .
+Λαμβάνει ή ορίζει το [`WireResponse`](../../wireresponse) ή το [`WireCancellationResponse`](../../wirecancellationresponse).
 
 ```csharp
 public AbstractWireResponse Response { get; set; }
@@ -16,9 +16,9 @@ public AbstractWireResponse Response { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractWireResponse](../../abstractwireresponse/)
-* class [WireTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractWireResponse](../../abstractwireresponse)
+* class [WireTransactionResponse](../../wiretransactionresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

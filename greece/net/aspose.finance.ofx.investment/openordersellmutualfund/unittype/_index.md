@@ -1,7 +1,7 @@
 ---
-title: OpenOrderSellMutualFund.UnitType
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderSellMutualFund ιδιοκτησία. Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες.
+title: "UnitType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/openordersellmutualfund/unittype/
@@ -16,9 +16,9 @@ public UnitTypeEnum UnitType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [UnitTypeEnum](../../unittypeenum/)
-* class [OpenOrderSellMutualFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [UnitTypeEnum](../../unittypeenum)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

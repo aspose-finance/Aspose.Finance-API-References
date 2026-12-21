@@ -1,14 +1,14 @@
 ---
-title: Context.Context
-second_title: Aspose.Finance for .NET API Reference
-description: Context κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουContext τάξη.
+title: "Πλαίσιο"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο παράδειγμα της κλάσης Contextaspose.finance.xbrl/context."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/context/context/
 ---
 ## Context constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Context`](../) τάξη.
+Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`Context`](../../context).
 
 ```csharp
 public Context(ContextPeriod period, ContextEntity entity)
@@ -16,15 +16,15 @@ public Context(ContextPeriod period, ContextEntity entity)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| period | ContextPeriod | Η περίοδος πλαισίου. |
-| entity | ContextEntity | Η οντότητα περιβάλλοντος. |
+| period | ContextPeriod | Η περίοδος του πλαισίου. |
+| entity | ContextEntity | Η οντότητα του πλαισίου. |
 
 ### Δείτε επίσης
 
-* class [ContextPeriod](../../contextperiod/)
-* class [ContextEntity](../../contextentity/)
-* class [Context](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../context/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* class [ContextEntity](../../contextentity)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

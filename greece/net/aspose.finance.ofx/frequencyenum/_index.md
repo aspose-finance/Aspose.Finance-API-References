@@ -1,36 +1,36 @@
 ---
-title: Enum FrequencyEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.FrequencyEnum αρίθμηση. Αριθμός τύπου συχνότητας.
+title: "FrequencyEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμός τύπου συχνότητας."
 type: docs
 weight: 2250
 url: /el/net/aspose.finance.ofx/frequencyenum/
 ---
 ## FrequencyEnum enumeration
 
-Αριθμός τύπου συχνότητας.
+Απαριθμός τύπου συχνότητας.
 
 ```csharp
 public enum FrequencyEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| WEEKLY | `0` | Weekly |
-| BIWEEKLY | `1` | Biweekly |
+| WEEKLY | `0` | Εβδομαδιαία |
+| BIWEEKLY | `1` | Δυοεβδομαδιαία |
 | TWICEMONTHLY | `2` | Δύο φορές το μήνα |
-| MONTHLY | `3` | Μηνιαίο |
+| MONTHLY | `3` | Μηνιαία |
 | FOURWEEKS | `4` | Κάθε τέσσερις εβδομάδες |
-| BIMONTHLY | `5` | Διμηνιαίο |
+| BIMONTHLY | `5` | Δυομηνιαία |
 | QUARTERLY | `6` | Τριμηνιαία |
-| SEMIANNUALLY | `7` | Εξαμηνιαία |
-| ANNUALLY | `8` | Ετήσια |
+| SEMIANNUALLY | `7` | Ανά εξάμηνο |
+| ANNUALLY | `8` | Ετησίως |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

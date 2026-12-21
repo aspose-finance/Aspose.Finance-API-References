@@ -1,14 +1,14 @@
 ---
-title: ProfileTransactionRequest.ProfileTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουProfileTransactionRequest τάξη.
+title: "ProfileTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία του ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/profiletransactionrequest/profiletransactionrequest/
 ---
 ## ProfileTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ProfileTransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ProfileTransactionRequest`](../../profiletransactionrequest).
 
 ```csharp
 public ProfileTransactionRequest()
@@ -16,8 +16,8 @@ public ProfileTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [ProfileTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileTransactionRequest](../../profiletransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

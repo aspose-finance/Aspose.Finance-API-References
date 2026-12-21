@@ -1,7 +1,7 @@
 ---
-title: StockInfo.StockType
-second_title: Aspose.Finance for .NET API Reference
-description: StockInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο μετοχής
+title: "StockType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο μετοχής"
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.securitieslist/stockinfo/stocktype/
@@ -16,9 +16,9 @@ public StockEnum StockType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [StockEnum](../../stockenum/)
-* class [StockInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [StockEnum](../../stockenum)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

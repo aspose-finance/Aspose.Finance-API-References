@@ -1,30 +1,30 @@
 ---
-title: Enum RestrictionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.RestrictionEnum αρίθμηση. Αριθμός περιορισμού.
+title: "RestrictionEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Περιορισμός enum."
 type: docs
 weight: 3460
 url: /el/net/aspose.finance.ofx.investment/restrictionenum/
 ---
 ## RestrictionEnum enumeration
 
-Αριθμός περιορισμού.
+Περιορισμός enum.
 
 ```csharp
 public enum RestrictionEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | ALLORNONE | `0` | Όλα ή Κανένα |
-| MINUNITS | `1` | Ελάχιστες μονάδες |
-| NONE | `2` | Κανένα |
+| MINUNITS | `1` | Ελάχιστες Μονάδες |
+| NONE | `2` | None |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

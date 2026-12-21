@@ -1,14 +1,14 @@
 ---
-title: EnrollRequest.SecurityName
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest ιδιοκτησία. Λαμβάνει ή ορίζει το πατρικό όνομα της μητέρας ή το αντίστοιχο.
+title: "SecurityName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το επώνυμο παρθένου της μητέρας ή το ισοδύναμο."
 type: docs
 weight: 160
 url: /el/net/aspose.finance.ofx.signup/enrollrequest/securityname/
 ---
 ## EnrollRequest.SecurityName property
 
-Λαμβάνει ή ορίζει το πατρικό όνομα της μητέρας ή το αντίστοιχο.
+Λαμβάνει ή ορίζει το επώνυμο της μητέρας ή ισοδύναμο.
 
 ```csharp
 public string SecurityName { get; set; }
@@ -16,8 +16,8 @@ public string SecurityName { get; set; }
 
 ### Δείτε επίσης
 
-* class [EnrollRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

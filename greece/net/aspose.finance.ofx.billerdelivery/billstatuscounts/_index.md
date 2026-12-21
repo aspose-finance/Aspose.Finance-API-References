@@ -1,14 +1,14 @@
 ---
-title: Class BillStatusCounts
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusCounts τάξη. Η κατάσταση λογαριασμού μετράει κατηγορία.
+title: "BillStatusCounts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση καταμέτρησης καταστάσεων λογαριασμού."
 type: docs
 weight: 1480
 url: /el/net/aspose.finance.ofx.billerdelivery/billstatuscounts/
 ---
 ## BillStatusCounts class
 
-Η κατάσταση λογαριασμού μετράει κατηγορία.
+Κλάση καταμέτρησης καταστάσεων λογαριασμού.
 
 ```csharp
 public class BillStatusCounts
@@ -16,20 +16,20 @@ public class BillStatusCounts
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillStatusCounts](billstatuscounts/)() | Αρχικοποιεί μια νέα παρουσία του`BillStatusCounts` τάξη. |
+| [BillStatusCounts](billstatuscounts)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillStatusCounts`](../billstatuscounts). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/) { get; set; } | Λαμβάνει ή ορίζει τον κωδικό κατάστασης λογαριασμού. |
-| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό των λογαριασμών με τον δεδομένο κωδικό κατάστασης λογαριασμού. |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode) { get; set; } | Ανακτά ή ορίζει τον κωδικό κατάστασης του τιμολογίου. |
+| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count) { get; set; } | Λαμβάνει ή ορίζει το πλήθος των τιμολογίων με τον δεδομένο κωδικό κατάστασης τιμολογίου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

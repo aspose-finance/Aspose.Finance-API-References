@@ -1,7 +1,7 @@
 ---
-title: AbstractResponseMessageSet.AbstractResponseMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractResponseMessageSet κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/abstractresponsemessageset/abstractresponsemessageset/
@@ -16,8 +16,8 @@ public AbstractResponseMessageSet()
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../abstractresponsemessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractResponseMessageSet](../../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../abstractresponsemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

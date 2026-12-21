@@ -1,14 +1,14 @@
 ---
-title: MatchInfo.MatchInfo
-second_title: Aspose.Finance for .NET API Reference
-description: MatchInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMatchInfo τάξη.
+title: "MatchInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MatchInfoaspose.finance.ofx.investment/matchinfo."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/matchinfo/matchinfo/
 ---
 ## MatchInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MatchInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`MatchInfo`](../../matchinfo).
 
 ```csharp
 public MatchInfo()
@@ -16,8 +16,8 @@ public MatchInfo()
 
 ### Δείτε επίσης
 
-* class [MatchInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

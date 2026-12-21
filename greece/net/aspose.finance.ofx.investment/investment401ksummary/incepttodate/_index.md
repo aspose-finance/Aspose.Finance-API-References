@@ -1,14 +1,14 @@
 ---
-title: Investment401kSummary.InceptToDate
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401kSummary ιδιοκτησία. Λαμβάνει ή ορίζει τις συνολικές συνεισφορές μέχρι σήμερα από την αρχή
+title: "InceptToDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τις συνολικές συνεισφορές μέχρι σήμερα από την έναρξη"
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/investment401ksummary/incepttodate/
 ---
 ## Investment401kSummary.InceptToDate property
 
-Λαμβάνει ή ορίζει τις συνολικές συνεισφορές μέχρι σήμερα (από την αρχή)
+Λαμβάνει ή ορίζει το συνολικό ποσό συνεισφορών μέχρι σήμερα (από την έναρξη).
 
 ```csharp
 public InceptToDate InceptToDate { get; set; }
@@ -16,9 +16,9 @@ public InceptToDate InceptToDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [InceptToDate](../../incepttodate/)
-* class [Investment401kSummary](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401ksummary/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* class [Investment401kSummary](../../investment401ksummary)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401ksummary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

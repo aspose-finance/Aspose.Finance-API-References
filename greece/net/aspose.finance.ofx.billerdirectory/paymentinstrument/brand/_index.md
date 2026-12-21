@@ -1,14 +1,14 @@
 ---
-title: PaymentInstrument.Brand
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInstrument ιδιοκτησία. Λαμβάνει ή ορίζει την αποδεκτή επωνυμία για συγκεκριμένο τύπο πληρωμής.
+title: "Brand"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αποδεκτό εμπορικό σήμα για τον δεδομένο τύπο πληρωμής."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdirectory/paymentinstrument/brand/
 ---
 ## PaymentInstrument.Brand property
 
-Λαμβάνει ή ορίζει την αποδεκτή επωνυμία για συγκεκριμένο τύπο πληρωμής.
+Λαμβάνει ή ορίζει το αποδεκτό εμπορικό σήμα για τον δεδομένο τύπο πληρωμής.
 
 ```csharp
 public string Brand { get; set; }
@@ -16,8 +16,8 @@ public string Brand { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentInstrument](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

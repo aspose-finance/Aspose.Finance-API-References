@@ -1,14 +1,14 @@
 ---
-title: Unit.Id
-second_title: Aspose.Finance for .NET API Reference
-description: Unit ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό μονάδας.
+title: "Id"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το αναγνωριστικό μονάδας."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/unit/id/
 ---
 ## Unit.Id property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό μονάδας.
+Αποκτά ή ορίζει το αναγνωριστικό μονάδας.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Δείτε επίσης
 
-* class [Unit](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../unit/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

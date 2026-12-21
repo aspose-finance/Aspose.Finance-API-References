@@ -1,7 +1,7 @@
 ---
-title: MessageSetCore.Version
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό έκδοσης του συνόλου μηνυμάτων.
+title: "Version"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό έκδοσης του συνόλου μηνυμάτων."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx.profile/messagesetcore/version/
@@ -16,8 +16,8 @@ public string Version { get; set; }
 
 ### Δείτε επίσης
 
-* class [MessageSetCore](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

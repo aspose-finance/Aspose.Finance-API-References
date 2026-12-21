@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentTransactionBase
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentTransactionBase τάξη. Αφηρημένη βασική κατηγορία κλάσεων που σχετίζονται με επενδυτικές συναλλαγές.
+title: "AbstractInvestmentTransactionBase"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με συναλλαγές επένδυσης."
 type: docs
 weight: 2650
 url: /el/net/aspose.finance.ofx.investment/abstractinvestmenttransactionbase/
 ---
 ## AbstractInvestmentTransactionBase class
 
-Αφηρημένη βασική κατηγορία κλάσεων που σχετίζονται με επενδυτικές συναλλαγές.
+Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με συναλλαγές επένδυσης.
 
 ```csharp
 public abstract class AbstractInvestmentTransactionBase
@@ -16,7 +16,7 @@ public abstract class AbstractInvestmentTransactionBase
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: SchemaRef.GetRoleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef μέθοδος. Λαμβάνει το RoleType που έχει το καθορισμένο uri.
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το RoleType που έχει το καθορισμένο uri."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.xbrl/schemaref/getroletypebyuri/
@@ -16,17 +16,17 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| roleTypeUri | String | Ο τύπος ρόλου uri. |
+| roleTypeUri | String | Το URI του τύπου ρόλου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το RoleType.
+Ο τύπος ρόλου.
 
 ### Δείτε επίσης
 
-* class [RoleType](../../roletype/)
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: FootnoteLink.Footnotes
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink ιδιοκτησία. Λαμβάνει τη συλλογή τουFootnote .
+title: "Υποσημειώσεις"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του Footnoteaspose.finance.xbrl/footnote."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/footnotelink/footnotes/
 ---
 ## FootnoteLink.Footnotes property
 
-Λαμβάνει τη συλλογή του[`Footnote`](../../footnote/) .
+Λαμβάνει τη συλλογή του [`Footnote`](../../footnote).
 
 ```csharp
 public List<Footnote> Footnotes { get; }
@@ -16,9 +16,9 @@ public List<Footnote> Footnotes { get; }
 
 ### Δείτε επίσης
 
-* class [Footnote](../../footnote/)
-* class [FootnoteLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

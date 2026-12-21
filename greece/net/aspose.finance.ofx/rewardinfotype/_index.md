@@ -1,14 +1,14 @@
 ---
-title: Class RewardInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.RewardInfoType τάξη. Άνοιγμα συγκεντρωτικών στοιχείων για τρέχουσες πληροφορίες προγράμματος επιβράβευσης/βαθμών.
+title: "RewardInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Άνοιγμα συγκεντρωτικού στοιχείου για τρέχουσες πληροφορίες προγράμματος ανταμοιβών/πόντων."
 type: docs
 weight: 4990
 url: /el/net/aspose.finance.ofx/rewardinfotype/
 ---
 ## RewardInfoType class
 
-Άνοιγμα συγκεντρωτικών στοιχείων για τρέχουσες πληροφορίες προγράμματος επιβράβευσης/βαθμών.
+Άνοιγμα συγκεντρωτικού στοιχείου για τρέχουσες πληροφορίες προγράμματος ανταμοιβών/πόντων.
 
 ```csharp
 public class RewardInfoType
@@ -16,21 +16,21 @@ public class RewardInfoType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RewardInfoType](rewardinfotype/)() | Αρχικοποιεί μια νέα παρουσία του`RewardInfoType` τάξη. |
+| [RewardInfoType](rewardinfotype)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`RewardInfoType`](../rewardinfotype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/rewardinfotype/name/) { get; set; } | Λαμβάνει ή ορίζει το όνομα του προγράμματος επιβράβευσης. |
-| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance/) { get; set; } | Λαμβάνει ή ορίζει το τρέχον υπόλοιπο ανταμοιβών από τη στιγμή της λήψης. |
-| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned/) { get; set; } | Λαμβάνει ή ορίζει το ποσό ανταμοιβής που κερδίζεται YTD από τη στιγμή της λήψης. |
+| [Name](../../aspose.finance.ofx/rewardinfotype/name) { get; set; } | Λαμβάνει ή ορίζει το όνομα του προγράμματος ανταμοιβής. |
+| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance) { get; set; } | Λαμβάνει ή ορίζει το τρέχον υπόλοιπο ανταμοιβών τη στιγμή της λήψης. |
+| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | Λαμβάνει ή ορίζει το ποσό ανταμοιβής που κερδήθηκε YTD τη στιγμή της λήψης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

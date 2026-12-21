@@ -1,7 +1,7 @@
 ---
-title: ChallengeRequest.FICertificateId
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeRequest ιδιοκτησία. Λαμβάνει ή ορίζει το προαιρετικό αναγνωριστικό πιστοποιητικού διακομιστή.
+title: "FICertificateId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το προαιρετικό αναγνωριστικό πιστοποιητικού διακομιστή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signon/challengerequest/ficertificateid/
@@ -16,8 +16,8 @@ public string FICertificateId { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChallengeRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

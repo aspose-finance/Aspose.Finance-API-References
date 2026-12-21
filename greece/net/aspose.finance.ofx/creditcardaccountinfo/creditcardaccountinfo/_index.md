@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.CreditCardAccountInfo
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccountInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουCreditCardAccountInfo τάξη.
+title: "CreditCardAccountInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της CreditCardAccountInfoaspose.finance.ofx/creditcardaccountinfo κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/creditcardaccountinfo/creditcardaccountinfo/
 ---
 ## CreditCardAccountInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`CreditCardAccountInfo`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία του [`CreditCardAccountInfo`](../../creditcardaccountinfo) κλάσης.
 
 ```csharp
 public CreditCardAccountInfo()
@@ -16,8 +16,8 @@ public CreditCardAccountInfo()
 
 ### Δείτε επίσης
 
-* class [CreditCardAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

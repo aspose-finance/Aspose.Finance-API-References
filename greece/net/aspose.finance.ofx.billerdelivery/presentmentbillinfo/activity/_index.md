@@ -1,7 +1,7 @@
 ---
-title: PresentmentBillInfo.Activity
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo ιδιοκτησία. Λαμβάνει ή ορίζει τις καθαρές εισροές και εκροές για τον λογαριασμό από την τελευταία περίοδο.
+title: "Activity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις καθαρές εισροές και εκροές για τον λογαριασμό από την τελευταία περίοδο."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/activity/
@@ -16,8 +16,8 @@ public string Activity { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentBillInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

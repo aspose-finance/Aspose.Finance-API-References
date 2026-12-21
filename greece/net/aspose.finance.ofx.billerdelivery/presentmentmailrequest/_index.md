@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentMailRequest τάξη. Κατηγορία αιτήματος αλληλογραφίας επίδειξης λογαριασμού.
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος αποστολής παρουσίασης τιμολογίου."
 type: docs
 weight: 1730
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/
 ---
 ## PresentmentMailRequest class
 
-Κατηγορία αιτήματος αλληλογραφίας επίδειξης λογαριασμού.
+Κλάση αιτήματος αποστολής παρουσίασης τιμολογίου.
 
 ```csharp
 public class PresentmentMailRequest
@@ -16,20 +16,20 @@ public class PresentmentMailRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentMailRequest](presentmentmailrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentMailRequest` τάξη. |
+| [PresentmentMailRequest](presentmentmailrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentMailRequest`](../presentmentmailrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail/) { get; set; } | Λαμβάνει ή ορίζει το[`Mail`](./mail/) . |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom/) { get; set; } | Λαμβάνει ή ορίζει το από του[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail) { get; set; } | Λαμβάνει ή ορίζει το [`Mail`](./mail). |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom) { get; set; } | Λαμβάνει ή ορίζει το from του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

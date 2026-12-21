@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetUnitById
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance μέθοδος. Λαμβάνει τη μονάδα που έχει το καθορισμένο αναγνωριστικό.
+title: "GetUnitById"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη μονάδα που έχει το καθορισμένο id."
 type: docs
 weight: 230
 url: /el/net/aspose.finance.xbrl/xbrlinstance/getunitbyid/
 ---
 ## XbrlInstance.GetUnitById method
 
-Λαμβάνει τη μονάδα που έχει το καθορισμένο αναγνωριστικό.
+Λαμβάνει τη μονάδα που έχει το καθορισμένο id.
 
 ```csharp
 public Unit GetUnitById(string id)
@@ -18,15 +18,15 @@ public Unit GetUnitById(string id)
 | --- | --- | --- |
 | id | String | Αναγνωριστικό μονάδας |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η μονάδα.
 
 ### Δείτε επίσης
 
-* class [Unit](../../unit/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

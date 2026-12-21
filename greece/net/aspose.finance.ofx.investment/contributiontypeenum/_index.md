@@ -1,7 +1,7 @@
 ---
-title: Enum ContributionTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.ContributionTypeEnum αρίθμηση. Τύπος κατανομής συνεισφοράς.
+title: "ContributionTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος κατανομής συνεισφοράς."
 type: docs
 weight: 2800
 url: /el/net/aspose.finance.ofx.investment/contributiontypeenum/
@@ -14,16 +14,16 @@ url: /el/net/aspose.finance.ofx.investment/contributiontypeenum/
 public enum ContributionTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | PCT | `0` | Ποσοστό |
 | AMT | `1` | Ποσό |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

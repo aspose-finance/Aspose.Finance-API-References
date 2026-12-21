@@ -1,7 +1,7 @@
 ---
-title: NamedNodeMap.GetNamedItem
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap μέθοδος. Λαμβάνει το χαρακτηριστικό που καθορίζεται με το όνομα.
+title: "GetNamedItem"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το χαρακτηριστικό που καθορίζεται με το όνομα."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl.dom/namednodemap/getnameditem/
@@ -16,17 +16,17 @@ public Attr GetNamedItem(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| name | String | Το όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το χαρακτηριστικό με το όνομα.
+Η ιδιότητα με το όνομα.
 
 ### Δείτε επίσης
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

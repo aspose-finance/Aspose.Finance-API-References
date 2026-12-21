@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.ClientDate
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της αίτησης από τον υπολογιστήπελάτη.
+title: "ClientDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την ημερομηνία και ώρα του αιτήματος από τον υπολογιστή του πελάτη."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.signon/signonrequest/clientdate/
 ---
 ## SignonRequest.ClientDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της αίτησης από τον υπολογιστή-πελάτη.
+Λαμβάνει ή ορίζει την ημερομηνία και ώρα του αιτήματος από τον υπολογιστή του πελάτη.
 
 ```csharp
 public string ClientDate { get; set; }
@@ -16,8 +16,8 @@ public string ClientDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

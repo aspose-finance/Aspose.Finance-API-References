@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.UserCredential1Label
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo ιδιοκτησία. Λαμβάνει ή ορίζει το μήνυμα κειμένου για τα διαπιστευτήρια χρήστη. Εάν υπάρχει απαιτείται ένα τρίτο διαπιστευτήριο USERCRED1 εκτός από το USERID και το USERPASS.
+title: "UserCredential1Label"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το κείμενο προτροπής για τα διαπιστευτήρια χρήστη. Εάν είναι παρόν, απαιτείται ένα τρίτο διαπιστευτήριο USERCRED1 επιπλέον των USERID και USERPASS."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.ofx.profile/signoninfo/usercredential1label/
 ---
 ## SignonInfo.UserCredential1Label property
 
-Λαμβάνει ή ορίζει το μήνυμα κειμένου για τα διαπιστευτήρια χρήστη. Εάν υπάρχει, απαιτείται ένα τρίτο διαπιστευτήριο (USERCRED1) εκτός από το USERID και το USERPASS.
+Αποκτά ή ορίζει το κείμενο προτροπής για τα διαπιστευτήρια χρήστη. Εάν υπάρχει, απαιτείται ένα τρίτο διαπιστευτήριο (USERCRED1) εκτός από USERID και USERPASS.
 
 ```csharp
 public string UserCredential1Label { get; set; }
@@ -16,8 +16,8 @@ public string UserCredential1Label { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

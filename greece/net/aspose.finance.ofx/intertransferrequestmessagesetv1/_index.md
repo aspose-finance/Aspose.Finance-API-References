@@ -1,14 +1,14 @@
 ---
-title: Class InterTransferRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransferRequestMessageSetV1 τάξη. Τα μηνύματα αιτήματος διατραπεζικής μεταφοράς σετ έκδοσης 1 κατηγορίας.
+title: "InterTransferRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Interbank Transfer request messages set version 1 κλάση."
 type: docs
 weight: 2600
 url: /el/net/aspose.finance.ofx/intertransferrequestmessagesetv1/
 ---
 ## InterTransferRequestMessageSetV1 class
 
-Τα μηνύματα αιτήματος διατραπεζικής μεταφοράς σετ έκδοσης 1 κατηγορίας.
+Interbank Transfer request messages set version 1 κλάση.
 
 ```csharp
 public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,23 +16,23 @@ public class InterTransferRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`InterTransferRequestMessageSetV1` τάξη. |
+| [InterTransferRequestMessageSetV1](intertransferrequestmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InterTransferRequestMessageSetV1`](../intertransferrequestmessagesetv1) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`InterSyncRequest`](../../aspose.finance.ofx.intertransfer/intersyncrequest/) . |
-| [InterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intertransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`InterTransactionRequest`](../../aspose.finance.ofx.intertransfer/intertransactionrequest/) . |
-| [RecurringInterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`RecurringInterSyncRequest`](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest/) . |
-| [RecurringInterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`RecurringInterTransactionRequest`](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/) . |
+| [InterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intersyncrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`InterSyncRequest`](../../aspose.finance.ofx.intertransfer/intersyncrequest). |
+| [InterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/intertransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`InterTransactionRequest`](../../aspose.finance.ofx.intertransfer/intertransactionrequest). |
+| [RecurringInterSyncRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintersyncrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`RecurringInterSyncRequest`](../../aspose.finance.ofx.intertransfer/recurringintersyncrequest). |
+| [RecurringInterTransactionRequests](../../aspose.finance.ofx/intertransferrequestmessagesetv1/recurringintertransactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`RecurringInterTransactionRequest`](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

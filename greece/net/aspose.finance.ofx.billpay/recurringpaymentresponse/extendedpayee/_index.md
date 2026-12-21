@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentResponse.ExtendedPayee
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοExtendedPayee .
+title: "ExtendedPayee"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ExtendedPayeeaspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee/
 ---
 ## RecurringPaymentResponse.ExtendedPayee property
 
-Λαμβάνει ή ορίζει το`ExtendedPayee` .
+Λαμβάνει ή ορίζει το `ExtendedPayee`.
 
 ```csharp
 public ExtendedPayee ExtendedPayee { get; set; }
@@ -16,9 +16,9 @@ public ExtendedPayee ExtendedPayee { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtendedPayee](../../extendedpayee/)
-* class [RecurringPaymentResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

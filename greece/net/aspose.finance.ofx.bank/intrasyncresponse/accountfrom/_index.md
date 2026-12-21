@@ -1,14 +1,14 @@
 ---
-title: IntraSyncResponse.AccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: IntraSyncResponse ιδιοκτησία. Λαμβάνει ή ορίζει το από τουBankAccount ήCreditCardAccount ήLoanAccount .
+title: "Λογαριασμός Από"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το πεδίο from του BankAccountaspose.finance.ofx/bankaccount ή CreditCardAccountaspose.finance.ofx/creditcardaccount ή LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.bank/intrasyncresponse/accountfrom/
 ---
 ## IntraSyncResponse.AccountFrom property
 
-Λαμβάνει ή ορίζει το από του[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) ή[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Λαμβάνει ή ορίζει το από του [`BankAccount`](../../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) ή του [`LoanAccount`](../../../aspose.finance.ofx/loanaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
@@ -16,9 +16,9 @@ public AbstractAccount AccountFrom { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [IntraSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intrasyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [IntraSyncResponse](../../intrasyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

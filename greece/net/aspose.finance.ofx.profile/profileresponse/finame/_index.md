@@ -1,7 +1,7 @@
 ---
-title: ProfileResponse.FIName
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του ιδρύματος.
+title: "FIName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του ιδρύματος."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.profile/profileresponse/finame/
@@ -16,8 +16,8 @@ public string FIName { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProfileResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

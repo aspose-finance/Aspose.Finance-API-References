@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.ContextPeriod
-second_title: Aspose.Finance for .NET API Reference
-description: ContextPeriod κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουContextPeriod τάξη με τύπο διάρκειας.
+title: "ContextPeriod"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της ContextPeriodaspose.finance.xbrl/contextperiod κλάσης με τύπο Duration."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/contextperiod/contextperiod/
 ---
 ## ContextPeriod(DateTime, DateTime) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`ContextPeriod`](../) τάξη με τύπο διάρκειας.
+Αρχικοποιεί μια νέα παρουσία του [`ContextPeriod`](../../contextperiod) κλάσης με τύπο Duration.
 
 ```csharp
 public ContextPeriod(DateTime startDate, DateTime endDate)
@@ -21,15 +21,15 @@ public ContextPeriod(DateTime startDate, DateTime endDate)
 
 ### Δείτε επίσης
 
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(DateTime) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`ContextPeriod`](../) τάξη με τύπο Instant.
+Αρχικοποιεί μια νέα παρουσία του [`ContextPeriod`](../../contextperiod) κλάσης με τύπο Instant.
 
 ```csharp
 public ContextPeriod(DateTime instantDate)
@@ -37,19 +37,19 @@ public ContextPeriod(DateTime instantDate)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| instantDate | DateTime | Το στιγμιαίο ραντεβού. |
+| instantDate | DateTime | Η ημερομηνία στιγμής. |
 
 ### Δείτε επίσης
 
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(ContextPeriodType) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`ContextPeriod`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`ContextPeriod`](../../contextperiod) κλάσης.
 
 ```csharp
 public ContextPeriod(ContextPeriodType peroidType)
@@ -57,13 +57,13 @@ public ContextPeriod(ContextPeriodType peroidType)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| peroidType | ContextPeriodType | Το είδος της περιόδου. |
+| peroidType | ContextPeriodType | Ο τύπος περιόδου. |
 
 ### Δείτε επίσης
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

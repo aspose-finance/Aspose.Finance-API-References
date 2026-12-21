@@ -1,7 +1,7 @@
 ---
-title: Document.CharacterSet
-second_title: Aspose.Finance for .NET API Reference
-description: Document ιδιοκτησία. Λαμβάνει την κωδικοποίηση του εγγράφου.
+title: "CharacterSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την κωδικοποίηση του εγγράφου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl.dom/document/characterset/
@@ -16,8 +16,8 @@ public string CharacterSet { get; }
 
 ### Δείτε επίσης
 
-* class [Document](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../document/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

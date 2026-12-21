@@ -1,14 +1,14 @@
 ---
-title: PaymentProcessingStatus.PaymentProcessStatusCode
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentProcessingStatus ιδιοκτησία. Λαμβάνει ή ορίζει τον κωδικό κατάστασης διεκπεραίωσης πληρωμής.
+title: "PaymentProcessStatusCode"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον κωδικό κατάστασης επεξεργασίας πληρωμής."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/
 ---
 ## PaymentProcessingStatus.PaymentProcessStatusCode property
 
-Λαμβάνει ή ορίζει τον κωδικό κατάστασης διεκπεραίωσης πληρωμής.
+Λαμβάνει ή ορίζει τον κωδικό κατάστασης επεξεργασίας πληρωμής.
 
 ```csharp
 public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
@@ -16,9 +16,9 @@ public PaymentProcessStatusEnum PaymentProcessStatusCode { get; set; }
 
 ### Δείτε επίσης
 
-* enum [PaymentProcessStatusEnum](../../paymentprocessstatusenum/)
-* class [PaymentProcessingStatus](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [PaymentProcessStatusEnum](../../paymentprocessstatusenum)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

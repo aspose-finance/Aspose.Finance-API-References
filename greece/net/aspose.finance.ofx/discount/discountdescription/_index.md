@@ -1,7 +1,7 @@
 ---
-title: Discount.DiscountDescription
-second_title: Aspose.Finance for .NET API Reference
-description: Discount ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή της έκπτωσης.
+title: "DiscountDescription"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή της έκπτωσης."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/discount/discountdescription/
@@ -16,8 +16,8 @@ public string DiscountDescription { get; set; }
 
 ### Δείτε επίσης
 
-* class [Discount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../discount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

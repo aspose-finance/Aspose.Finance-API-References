@@ -1,14 +1,14 @@
 ---
-title: Class AvailableBalance
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AvailableBalance τάξη. Διαθέσιμη κατηγορία υπολοίπου.
+title: "AvailableBalance"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία διαθέσιμου υπολοίπου."
 type: docs
 weight: 220
 url: /el/net/aspose.finance.ofx/availablebalance/
 ---
 ## AvailableBalance class
 
-Διαθέσιμη κατηγορία υπολοίπου.
+Κατηγορία διαθέσιμου υπολοίπου.
 
 ```csharp
 public class AvailableBalance
@@ -16,20 +16,20 @@ public class AvailableBalance
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AvailableBalance](availablebalance/)() | Αρχικοποιεί μια νέα παρουσία του`AvailableBalance` τάξη. |
+| [AvailableBalance](availablebalance)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`AvailableBalance`](../availablebalance). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount/) { get; set; } | Λαμβάνει ή ορίζει το διαθέσιμο ποσό υπολοίπου. |
-| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία υπολοίπου. |
+| [BalanceAmount](../../aspose.finance.ofx/availablebalance/balanceamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό του διαθέσιμου υπολοίπου. |
+| [DateAsOf](../../aspose.finance.ofx/availablebalance/dateasof) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία υπολοίπου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

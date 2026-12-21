@@ -1,14 +1,14 @@
 ---
-title: DebtInfo.YieldToCall
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo ιδιοκτησία. Λαμβάνει ή ορίζει την απόδοση στην επόμενη κλήση.
+title: "YieldToCall"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την απόδοση μέχρι την επόμενη κλήση."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/yieldtocall/
 ---
 ## DebtInfo.YieldToCall property
 
-Λαμβάνει ή ορίζει την απόδοση στην επόμενη κλήση.
+Λαμβάνει ή ορίζει την απόδοση μέχρι την επόμενη κλήση.
 
 ```csharp
 public string YieldToCall { get; set; }
@@ -16,8 +16,8 @@ public string YieldToCall { get; set; }
 
 ### Δείτε επίσης
 
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

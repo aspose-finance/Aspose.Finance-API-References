@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndTransactionResponse.CreditCardStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementEndTransactionResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοCreditCardStatementEndResponse .
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το CreditCardStatementEndResponseaspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/creditcardstatementendresponse."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndTransactionResponse.CreditCardStatementEndResponse property
 
-Λαμβάνει ή ορίζει το`CreditCardStatementEndResponse` .
+Λαμβάνει ή ορίζει το `CreditCardStatementEndResponse`.
 
 ```csharp
 public CreditCardStatementEndResponse CreditCardStatementEndResponse { get; set; }
@@ -16,9 +16,9 @@ public CreditCardStatementEndResponse CreditCardStatementEndResponse { get; set;
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse/)
-* class [CreditCardStatementEndTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse)
+* class [CreditCardStatementEndTransactionResponse](../../creditcardstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

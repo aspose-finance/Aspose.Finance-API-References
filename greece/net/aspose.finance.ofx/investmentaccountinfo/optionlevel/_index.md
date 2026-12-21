@@ -1,14 +1,14 @@
 ---
-title: InvestmentAccountInfo.OptionLevel
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει την περιγραφή κειμένου των προνομίων διαπραγμάτευσης δικαιωμάτων προαίρεσης.
+title: "OptionLevel"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την περιγραφή κειμένου των δικαιωμάτων εμπορίας επιλογών."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/investmentaccountinfo/optionlevel/
 ---
 ## InvestmentAccountInfo.OptionLevel property
 
-Λαμβάνει ή ορίζει την περιγραφή κειμένου των προνομίων διαπραγμάτευσης δικαιωμάτων προαίρεσης.
+Λαμβάνει ή ορίζει την περιγραφή κειμένου των δικαιωμάτων εμπορίας επιλογών.
 
 ```csharp
 public string OptionLevel { get; set; }
@@ -16,8 +16,8 @@ public string OptionLevel { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

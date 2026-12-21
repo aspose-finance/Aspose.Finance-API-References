@@ -1,14 +1,14 @@
 ---
-title: Class MFAChallengeAnswer
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signon.MFAChallengeAnswer τάξη. Signon απαντήσεις σε ερωτήσεις πρόκλησης.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαντήσεις σύνδεσης σε ερωτήσεις πρόκλησης."
 type: docs
 weight: 5350
 url: /el/net/aspose.finance.ofx.signon/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer class
 
-Signon απαντήσεις σε ερωτήσεις πρόκλησης.
+Απαντήσεις σύνδεσης σε ερωτήσεις πρόκλησης.
 
 ```csharp
 public class MFAChallengeAnswer
@@ -16,20 +16,20 @@ public class MFAChallengeAnswer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MFAChallengeAnswer](mfachallengeanswer/)() | Αρχικοποιεί μια νέα παρουσία του`MFAChallengeAnswer` τάξη. |
+| [MFAChallengeAnswer](mfachallengeanswer)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MFAChallengeAnswer`](../mfachallengeanswer). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/) { get; set; } | Λαμβάνει ή ορίζει την απάντηση του χρήστη στην ερώτηση πρόκλησης. |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό για την ερώτηση πρόκλησης. Θα πρέπει να είναι μοναδικό για αυτήν την ερώτηση πρόκλησης αλλά όχι μοναδικό για τον χρήστη, περίοδο λειτουργίας. |
+| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer) { get; set; } | Λαμβάνει ή ορίζει την απάντηση του χρήστη στην ερώτηση πρόκλησης. |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό για την ερώτηση πρόκλησης. Θα πρέπει να είναι μοναδικό για αυτήν την ερώτηση πρόκλησης, αλλά όχι μοναδικό για τον χρήστη ή τη συνεδρία. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

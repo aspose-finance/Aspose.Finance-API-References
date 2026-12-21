@@ -1,14 +1,14 @@
 ---
-title: BillDetailRow.Types
-second_title: Aspose.Finance for .NET API Reference
-description: BillDetailRow ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουMessageType ήCharType .
+title: "Τύποι"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή των MessageTypeaspose.finance.ofx/messagetype ή CharTypeaspose.finance.ofx/chartype."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdelivery/billdetailrow/types/
 ---
 ## BillDetailRow.Types property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`MessageType`](../../../aspose.finance.ofx/messagetype/) ή[`CharType`](../../../aspose.finance.ofx/chartype/) .
+Λαμβάνει ή ορίζει τη συλλογή των [`MessageType`](../../../aspose.finance.ofx/messagetype) ή [`CharType`](../../../aspose.finance.ofx/chartype).
 
 ```csharp
 public List<AbstractStringType> Types { get; set; }
@@ -16,9 +16,9 @@ public List<AbstractStringType> Types { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractStringType](../../../aspose.finance.ofx/abstractstringtype/)
-* class [BillDetailRow](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billdetailrow/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractStringType](../../../aspose.finance.ofx/abstractstringtype)
+* class [BillDetailRow](../../billdetailrow)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailrow)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Attr.Prefix
-second_title: Aspose.Finance for .NET API Reference
-description: Attr ιδιοκτησία. Παίρνει το πρόθεμα χώρου ονομάτων του χαρακτηριστικού.
+title: "Prefix"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το πρόθεμα του χώρου ονομάτων του χαρακτηριστικού."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl.dom/attr/prefix/
 ---
 ## Attr.Prefix property
 
-Παίρνει το πρόθεμα χώρου ονομάτων του χαρακτηριστικού.
+Λαμβάνει το πρόθεμα του χώρου ονομάτων του χαρακτηριστικού.
 
 ```csharp
 public string Prefix { get; }
@@ -16,8 +16,8 @@ public string Prefix { get; }
 
 ### Δείτε επίσης
 
-* class [Attr](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../attr/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

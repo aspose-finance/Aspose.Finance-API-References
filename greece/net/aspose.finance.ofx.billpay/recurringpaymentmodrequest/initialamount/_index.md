@@ -1,7 +1,7 @@
 ---
-title: RecurringPaymentModRequest.InitialAmount
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentModRequest ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της αρχικής πληρωμής.
+title: "InitialAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό της αρχικής πληρωμής."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/initialamount/
@@ -16,8 +16,8 @@ public string InitialAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentModRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

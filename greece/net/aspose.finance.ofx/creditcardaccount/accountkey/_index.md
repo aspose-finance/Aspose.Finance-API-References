@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccount.AccountKey
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardAccount ιδιοκτησία. Λαμβάνει ή ορίζει το άθροισμα ελέγχου για διεθνείς τράπεζες.
+title: "AccountKey"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το checksum για διεθνείς τράπεζες."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/creditcardaccount/accountkey/
 ---
 ## CreditCardAccount.AccountKey property
 
-Λαμβάνει ή ορίζει το άθροισμα ελέγχου για διεθνείς τράπεζες.
+Λαμβάνει ή ορίζει το checksum για διεθνείς τράπεζες.
 
 ```csharp
 public string AccountKey { get; set; }
@@ -16,8 +16,8 @@ public string AccountKey { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardAccount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditcardaccount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Enum SellTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellTypeEnum αρίθμηση. Τύπος πώλησης enum.
+title: "SellTypeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος πώλησης enum."
 type: docs
 weight: 3550
 url: /el/net/aspose.finance.ofx.investment/selltypeenum/
@@ -14,16 +14,16 @@ url: /el/net/aspose.finance.ofx.investment/selltypeenum/
 public enum SellTypeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | SELL | `0` | Πώληση |
-| SELLSHORT | `1` | Πώληση Short |
+| SELLSHORT | `1` | Πώληση σε σύντομη θέση |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

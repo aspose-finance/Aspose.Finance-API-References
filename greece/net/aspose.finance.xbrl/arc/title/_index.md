@@ -1,14 +1,14 @@
 ---
-title: Arc.Title
-second_title: Aspose.Finance for .NET API Reference
-description: Arc ιδιοκτησία. Παίρνει ή ορίζει τον τίτλο του τόξου.
+title: "Τίτλος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τίτλο του arc."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.xbrl/arc/title/
 ---
 ## Arc.Title property
 
-Παίρνει ή ορίζει τον τίτλο του τόξου.
+Λαμβάνει ή ορίζει τον τίτλο του arc.
 
 ```csharp
 public string Title { get; set; }
@@ -16,8 +16,8 @@ public string Title { get; set; }
 
 ### Δείτε επίσης
 
-* class [Arc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.CanModificationModels
-second_title: Aspose.Finance for .NET API Reference
-description: TransferProfile ιδιοκτησία. Λαμβάνει ή ορίζει εάν επιτρέπουν τροποποιήσεις σε μοντέλα.
+title: "CanModificationModels"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν επιτρέπεται η τροποποίηση των μοντέλων."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
 ---
 ## TransferProfile.CanModificationModels property
 
-Λαμβάνει ή ορίζει εάν επιτρέπουν τροποποιήσεις σε μοντέλα.
+Λαμβάνει ή ορίζει αν επιτρέπεται η τροποποίηση των μοντέλων.
 
 ```csharp
 public bool CanModificationModels { get; set; }
@@ -16,8 +16,8 @@ public bool CanModificationModels { get; set; }
 
 ### Δείτε επίσης
 
-* class [TransferProfile](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

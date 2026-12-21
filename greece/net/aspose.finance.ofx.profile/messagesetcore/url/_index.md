@@ -1,14 +1,14 @@
 ---
-title: MessageSetCore.Url
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore ιδιοκτησία. Λαμβάνει ή ορίζει τη διεύθυνση URL όπου θα σταλούν τα μηνύματα σε αυτό το σύνολο.
+title: "Url"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το URL όπου θα αποστέλλονται τα μηνύματα αυτού του συνόλου."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.profile/messagesetcore/url/
 ---
 ## MessageSetCore.Url property
 
-Λαμβάνει ή ορίζει τη διεύθυνση URL όπου θα σταλούν τα μηνύματα σε αυτό το σύνολο.
+Λαμβάνει ή ορίζει το URL όπου θα αποστέλλονται τα μηνύματα αυτού του συνόλου.
 
 ```csharp
 public string Url { get; set; }
@@ -16,8 +16,8 @@ public string Url { get; set; }
 
 ### Δείτε επίσης
 
-* class [MessageSetCore](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

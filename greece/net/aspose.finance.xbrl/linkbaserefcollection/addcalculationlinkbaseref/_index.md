@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.AddCalculationLinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection μέθοδος. Προσθήκη αCalculationLinkbaseRefστη συλλογή.
+title: "AddCalculationLinkbaseRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέστε ένα CalculationLinkbaseRefaspose.finance.xbrl/calculationlinkbaseref στη συλλογή."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/linkbaserefcollection/addcalculationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddCalculationLinkbaseRef method
 
-Προσθήκη α[`CalculationLinkbaseRef`](../../calculationlinkbaseref/)στη συλλογή.
+Προσθέστε ένα [`CalculationLinkbaseRef`](../../calculationlinkbaseref) στη συλλογή.
 
 ```csharp
 public void AddCalculationLinkbaseRef(string href)
@@ -16,12 +16,12 @@ public void AddCalculationLinkbaseRef(string href)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| href | String | Η βάση σύνδεσης υπολογισμού href. |
+| href | String | Το href του calculation linkbase. |
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

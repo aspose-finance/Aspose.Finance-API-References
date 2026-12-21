@@ -1,14 +1,14 @@
 ---
-title: PositionOption.PositionOption
-second_title: Aspose.Finance for .NET API Reference
-description: PositionOption κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPositionOption τάξη.
+title: "PositionOption"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PositionOption`](../../positionoption)."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/positionoption/positionoption/
 ---
 ## PositionOption constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PositionOption`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund.
 
 ```csharp
 public PositionOption()
@@ -16,8 +16,8 @@ public PositionOption()
 
 ### Δείτε επίσης
 
-* class [PositionOption](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../positionoption/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PositionOption](../../positionoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

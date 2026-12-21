@@ -1,14 +1,14 @@
 ---
-title: SignonMessageSet.SignonMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: SignonMessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSignonMessageSet τάξη.
+title: "SignonMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης SignonMessageSetaspose.finance.ofx.profile/signonmessageset."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/signonmessageset/signonmessageset/
 ---
 ## SignonMessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SignonMessageSet`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SignonMessageSet`](../../signonmessageset).
 
 ```csharp
 public SignonMessageSet()
@@ -16,8 +16,8 @@ public SignonMessageSet()
 
 ### Δείτε επίσης
 
-* class [SignonMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../signonmessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonMessageSet](../../signonmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signonmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

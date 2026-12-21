@@ -1,14 +1,14 @@
 ---
-title: LoanMailTransactionResponse.LoanMailTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: LoanMailTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanMailTransactionResponse τάξη.
+title: "LoanMailTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης LoanMailTransactionResponseaspose.finance.ofx.loan/loanmailtransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loanmailtransactionresponse/loanmailtransactionresponse/
 ---
 ## LoanMailTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanMailTransactionResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LoanMailTransactionResponse`](../../loanmailtransactionresponse).
 
 ```csharp
 public LoanMailTransactionResponse()
@@ -16,8 +16,8 @@ public LoanMailTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [LoanMailTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanmailtransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanMailTransactionResponse](../../loanmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

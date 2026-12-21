@@ -1,14 +1,14 @@
 ---
-title: Class MutualFundInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.MutualFundInfo τάξη. Κατηγορία πληροφοριών αμοιβαίων κεφαλαίων.
+title: "MutualFundInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση πληροφοριών αμοιβαίου κεφαλαίου."
 type: docs
 weight: 5100
 url: /el/net/aspose.finance.ofx.securitieslist/mutualfundinfo/
 ---
 ## MutualFundInfo class
 
-Κατηγορία πληροφοριών αμοιβαίων κεφαλαίων.
+Κλάση πληροφοριών αμοιβαίου κεφαλαίου.
 
 ```csharp
 public class MutualFundInfo : AbstractSecurityInfo
@@ -16,25 +16,25 @@ public class MutualFundInfo : AbstractSecurityInfo
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MutualFundInfo](mutualfundinfo/)() | Αρχικοποιεί μια νέα παρουσία του`MutualFundInfo` τάξη. |
+| [MutualFundInfo](mutualfundinfo)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`MutualFundInfo`](../mutualfundinfo). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FIMutualFundAssetClass](../../aspose.finance.ofx.securitieslist/mutualfundinfo/fimutualfundassetclass/) { get; set; } | Λαμβάνει ή ορίζει την ανάλυση της κατηγορίας περιουσιακών στοιχείων που ορίζεται από FI για το αμοιβαίο κεφάλαιο. |
-| [MutualFundAssetClass](../../aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundassetclass/) { get; set; } | Λαμβάνει ή ορίζει την ανάλυση της κατηγορίας ενεργητικού για το αμοιβαίο κεφάλαιο. |
-| [MutualFundType](../../aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundtype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αμοιβαίου κεφαλαίου. |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralSecurityInfo`](../generalsecurityinfo/) . |
-| [Yield](../../aspose.finance.ofx.securitieslist/mutualfundinfo/yield/) { get; set; } | Λαμβάνει ή ορίζει την τρέχουσα απόδοση που αναφέρεται ως μέρος του ενεργητικού του ταμείου. |
-| [YieldAsOfDate](../../aspose.finance.ofx.securitieslist/mutualfundinfo/yieldasofdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία ως ημερομηνία για την τιμή απόδοσης. |
+| [FIMutualFundAssetClass](../../aspose.finance.ofx.securitieslist/mutualfundinfo/fimutualfundassetclass) { get; set; } | Λαμβάνει ή ορίζει τη διάρθρωση της τάξης περιουσιακών στοιχείων που ορίζεται από το FI για το αμοιβαίο κεφάλαιο. |
+| [MutualFundAssetClass](../../aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundassetclass) { get; set; } | Λαμβάνει ή ορίζει τη διάρθρωση της τάξης περιουσιακών στοιχείων για το αμοιβαίο κεφάλαιο. |
+| [MutualFundType](../../aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundtype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο του αμοιβαίου κεφαλαίου. |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [Yield](../../aspose.finance.ofx.securitieslist/mutualfundinfo/yield) { get; set; } | Λαμβάνει ή ορίζει την τρέχουσα απόδοση που αναφέρεται ως μέρος των περιουσιακών στοιχείων του κεφαλαίου. |
+| [YieldAsOfDate](../../aspose.finance.ofx.securitieslist/mutualfundinfo/yieldasofdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία αναφοράς για την τιμή απόδοσης. |
 
 ### Δείτε επίσης
 
-* class [AbstractSecurityInfo](../abstractsecurityinfo/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractSecurityInfo](../abstractsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

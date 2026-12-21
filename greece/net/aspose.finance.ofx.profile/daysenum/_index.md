@@ -1,22 +1,22 @@
 ---
-title: Enum DaysEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.DaysEnum αρίθμηση. Αριθμός ημέρας της εβδομάδας.
+title: "DaysEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Απαριθμητικός τύπος ημέρας της εβδομάδας."
 type: docs
 weight: 4480
 url: /el/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-Αριθμός ημέρας της εβδομάδας.
+Απαριθμητικός τύπος ημέρας της εβδομάδας.
 
 ```csharp
 public enum DaysEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | MONDAY | `0` | Δευτέρα |
 | TUESDAY | `1` | Τρίτη |
@@ -28,7 +28,7 @@ public enum DaysEnum
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

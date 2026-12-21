@@ -1,14 +1,14 @@
 ---
-title: SignupRequestMessageSetV1.AccountInfoTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: SignupRequestMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουAccountInfoTransactionRequest .
+title: "AccountInfoTransactionRequests"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests/
 ---
 ## SignupRequestMessageSetV1.AccountInfoTransactionRequests property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`AccountInfoTransactionRequest`](../../../aspose.finance.ofx.signup/accountinfotransactionrequest/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`AccountInfoTransactionRequest`](../../../aspose.finance.ofx.signup/accountinfotransactionrequest).
 
 ```csharp
 public List<AccountInfoTransactionRequest> AccountInfoTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<AccountInfoTransactionRequest> AccountInfoTransactionRequests { get;
 
 ### Δείτε επίσης
 
-* class [AccountInfoTransactionRequest](../../../aspose.finance.ofx.signup/accountinfotransactionrequest/)
-* class [SignupRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../signuprequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountInfoTransactionRequest](../../../aspose.finance.ofx.signup/accountinfotransactionrequest)
+* class [SignupRequestMessageSetV1](../../signuprequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signuprequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

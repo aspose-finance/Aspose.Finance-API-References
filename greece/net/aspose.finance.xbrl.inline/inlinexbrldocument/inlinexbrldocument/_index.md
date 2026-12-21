@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.InlineXbrlDocument
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInlineXbrlDocument τάξη και ανοίξτε ένα αρχείο.
+title: "InlineXbrlDocument"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument και ανοίγει ένα αρχείο."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/inlinexbrldocument/
 ---
-## InlineXbrlDocument(string) {#constructor_2}
+## InlineXbrlDocument(string) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`InlineXbrlDocument`](../) τάξη και ανοίξτε ένα αρχείο.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`InlineXbrlDocument`](../../inlinexbrldocument) και ανοίγει ένα αρχείο.
 
 ```csharp
 public InlineXbrlDocument(string fileName)
@@ -16,39 +16,19 @@ public InlineXbrlDocument(string fileName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου. |
+| fileName | String | Το όνομα αρχείου. |
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## InlineXbrlDocument(Stream) {#constructor}
+## InlineXbrlDocument(string, LoadOptions) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`InlineXbrlDocument`](../) τάξη και την ανοίγει με ροή..
-
-```csharp
-public InlineXbrlDocument(Stream stream)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Η ροή του αρχείου. |
-
-### Δείτε επίσης
-
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
----
-
-## InlineXbrlDocument(string, LoadOptions) {#constructor_3}
-
-Αρχικοποιεί μια νέα παρουσία του[`InlineXbrlDocument`](../) τάξη και ανοίξτε ένα αρχείο.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`InlineXbrlDocument`](../../inlinexbrldocument) και ανοίγει ένα αρχείο.
 
 ```csharp
 public InlineXbrlDocument(string fileName, LoadOptions options)
@@ -56,36 +36,14 @@ public InlineXbrlDocument(string fileName, LoadOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| fileName | String | Το όνομα του αρχείου. |
+| fileName | String | Το όνομα αρχείου. |
 | options | LoadOptions | Οι επιλογές φόρτωσης. |
 
 ### Δείτε επίσης
 
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## InlineXbrlDocument(Stream, LoadOptions) {#constructor_1}
-
-Αρχικοποιεί μια νέα παρουσία του[`InlineXbrlDocument`](../) τάξη και την ανοίγει με ροή.
-
-```csharp
-public InlineXbrlDocument(Stream stream, LoadOptions options)
-```
-
-| Παράμετρος | Τύπος | Περιγραφή |
-| --- | --- | --- |
-| stream | Stream | Το όνομα του αρχείου. |
-| options | LoadOptions | Οι επιλογές φόρτωσης. |
-
-### Δείτε επίσης
-
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
-
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

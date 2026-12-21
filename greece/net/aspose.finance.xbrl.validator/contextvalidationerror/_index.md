@@ -1,14 +1,14 @@
 ---
-title: Class ContextValidationError
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Validator.ContextValidationError τάξη. Αυτή η κλάση προορίζεται για σφάλμα που σχετίζεται με την επικύρωση περιβάλλοντος.
+title: "ContextValidationError"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση είναι για σφάλμα σχετικό με την επικύρωση Context."
 type: docs
 weight: 8140
 url: /el/net/aspose.finance.xbrl.validator/contextvalidationerror/
 ---
 ## ContextValidationError class
 
-Αυτή η κλάση προορίζεται για σφάλμα που σχετίζεται με την επικύρωση περιβάλλοντος.
+Αυτή η κλάση είναι για σφάλμα σχετικό με την επικύρωση Context.
 
 ```csharp
 public class ContextValidationError : ValidationError
@@ -16,16 +16,16 @@ public class ContextValidationError : ValidationError
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
-| [Object](../../aspose.finance.xbrl.validator/contextvalidationerror/object/) { get; } | Λαμβάνει το[`Context`](../../aspose.finance.xbrl/context/)αντικείμενο που έχει σφάλμα επικύρωσης. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Λαμβάνει τον κωδικό σφάλματος επικύρωσης. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Λαμβάνει το μήνυμα σφάλματος. |
+| [Object](../../aspose.finance.xbrl.validator/contextvalidationerror/object) { get; } | Λαμβάνει το αντικείμενο [`Context`](../../aspose.finance.xbrl/context) που έχει σφάλμα επικύρωσης. |
 
 ### Δείτε επίσης
 
-* class [ValidationError](../validationerror/)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* συνέλευση [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

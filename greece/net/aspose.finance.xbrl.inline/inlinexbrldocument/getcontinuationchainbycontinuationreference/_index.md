@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.GetContinuationChainByContinuationReference
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Λαμβάνει την αλυσίδα συνέχειας σύμφωνα με την αναφορά συνέχειας.
+title: "GetContinuationChainByContinuationReference"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την αλυσίδα συνέχειας σύμφωνα με την αναφορά συνέχειας."
 type: docs
 weight: 220
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getcontinuationchainbycontinuationreference/
@@ -17,17 +17,17 @@ public List<InlineContinuation> GetContinuationChainByContinuationReference(
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| continuationReference | String | Η αναφορά στη συνέχεια |
+| continuationReference | String | Η αναφορά συνέχειας |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
 Η αλυσίδα συνέχειας.
 
 ### Δείτε επίσης
 
-* class [InlineContinuation](../../inlinecontinuation/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

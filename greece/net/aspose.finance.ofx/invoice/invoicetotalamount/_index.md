@@ -1,14 +1,14 @@
 ---
-title: Invoice.InvoiceTotalAmount
-second_title: Aspose.Finance for .NET API Reference
-description: Invoice ιδιοκτησία. Λαμβάνει ή ορίζει το συνολικό ποσό τιμολογίου.
+title: "InvoiceTotalAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το συνολικό ποσό του τιμολογίου."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/invoice/invoicetotalamount/
 ---
 ## Invoice.InvoiceTotalAmount property
 
-Λαμβάνει ή ορίζει το συνολικό ποσό τιμολογίου.
+Λαμβάνει ή ορίζει το συνολικό ποσό του τιμολογίου.
 
 ```csharp
 public string InvoiceTotalAmount { get; set; }
@@ -16,8 +16,8 @@ public string InvoiceTotalAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [Invoice](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../invoice/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

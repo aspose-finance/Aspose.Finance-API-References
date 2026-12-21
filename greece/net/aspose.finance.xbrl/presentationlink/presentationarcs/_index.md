@@ -1,14 +1,14 @@
 ---
-title: PresentationLink.PresentationArcs
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationLink ιδιοκτησία. Λαμβάνει τη συλλογή τουPresentationArc .
+title: "PresentationArcs"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του PresentationArcaspose.finance.xbrl/presentationarc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/presentationlink/presentationarcs/
 ---
 ## PresentationLink.PresentationArcs property
 
-Λαμβάνει τη συλλογή του[`PresentationArc`](../../presentationarc/) .
+Λαμβάνει τη συλλογή του [`PresentationArc`](../../presentationarc).
 
 ```csharp
 public List<PresentationArc> PresentationArcs { get; }
@@ -16,9 +16,9 @@ public List<PresentationArc> PresentationArcs { get; }
 
 ### Δείτε επίσης
 
-* class [PresentationArc](../../presentationarc/)
-* class [PresentationLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../presentationlink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentationArc](../../presentationarc)
+* class [PresentationLink](../../presentationlink)
+* namespace [Aspose.Finance.Xbrl](../../presentationlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.BANKID
-second_title: Aspose.Finance for .NET API Reference
-description: ExtBankDescription ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό τράπεζας. Δρομολόγηση αριθμός ABA ή αριθμός SWIFT.
+title: "BANKID"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό τράπεζας. Αριθμός δρομολόγησης ABA ή αριθμός S.W.I.F.T."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.wiretransfer/extbankdescription/bankid/
 ---
 ## ExtBankDescription.BANKID property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό τράπεζας. Δρομολόγηση: αριθμός ABA ή αριθμός SWIFT.
+Λαμβάνει ή ορίζει το αναγνωριστικό τράπεζας. Δρομολόγηση: αριθμός ABA ή αριθμός S.W.I.F.T.
 
 ```csharp
 public string BANKID { get; set; }
@@ -16,8 +16,8 @@ public string BANKID { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtBankDescription](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

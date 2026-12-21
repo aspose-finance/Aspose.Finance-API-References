@@ -1,14 +1,14 @@
 ---
-title: BillPaymentAccountInfo.BillPaymentAccountInfo
-second_title: Aspose.Finance for .NET API Reference
-description: BillPaymentAccountInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillPaymentAccountInfo τάξη.
+title: "BillPaymentAccountInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης BillPaymentAccountInfoaspose.finance.ofx/billpaymentaccountinfo."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/billpaymentaccountinfo/billpaymentaccountinfo/
 ---
 ## BillPaymentAccountInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillPaymentAccountInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`BillPaymentAccountInfo`](../../billpaymentaccountinfo).
 
 ```csharp
 public BillPaymentAccountInfo()
@@ -16,8 +16,8 @@ public BillPaymentAccountInfo()
 
 ### Δείτε επίσης
 
-* class [BillPaymentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../billpaymentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPaymentAccountInfo](../../billpaymentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../billpaymentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: LoanDetailType.LoanFrequency
-second_title: Aspose.Finance for .NET API Reference
-description: LoanDetailType ιδιοκτησία. Λαμβάνει ή ορίζει τη συχνότητα των πληρωμών.
+title: "LoanFrequency"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συχνότητα των πληρωμών."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/loandetailtype/loanfrequency/
@@ -16,9 +16,9 @@ public LoanFrequencyEnum LoanFrequency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [LoanFrequencyEnum](../../loanfrequencyenum/)
-* class [LoanDetailType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loandetailtype/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [LoanFrequencyEnum](../../loanfrequencyenum)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

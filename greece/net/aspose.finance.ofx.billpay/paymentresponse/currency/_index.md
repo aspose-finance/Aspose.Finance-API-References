@@ -1,14 +1,14 @@
 ---
-title: PaymentResponse.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentResponse ιδιοκτησία. Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Απόκριση πληρωμής.
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Payment Response."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/paymentresponse/currency/
 ---
 ## PaymentResponse.Currency property
 
-Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Απόκριση πληρωμής.
+Λαμβάνει ή ορίζει το προεπιλεγμένο νόμισμα για την Payment Response.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -16,9 +16,9 @@ public CurrencyEnum Currency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [PaymentResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PresentmentDetailRequest.BillDetailTableType
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDetailRequest ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο του πίνακα λεπτομερειών λογαριασμού.
+title: "BillDetailTableType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο του πίνακα λεπτομερειών λογαριασμού."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype/
@@ -16,8 +16,8 @@ public string BillDetailTableType { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentDetailRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

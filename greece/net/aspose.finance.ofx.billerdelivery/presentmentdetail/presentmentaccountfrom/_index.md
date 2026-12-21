@@ -1,14 +1,14 @@
 ---
-title: PresentmentDetail.PresentmentAccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDetail ιδιοκτησία. Λαμβάνει ή ορίζει το από τουPresentmentAccount .
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το from του PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentaccountfrom/
 ---
 ## PresentmentDetail.PresentmentAccountFrom property
 
-Λαμβάνει ή ορίζει το από του[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/) .
+Λαμβάνει ή ορίζει τη μορφή του [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public PresentmentAccount PresentmentAccountFrom { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount/)
-* class [PresentmentDetail](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

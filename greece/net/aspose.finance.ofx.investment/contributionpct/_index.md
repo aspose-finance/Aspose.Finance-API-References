@@ -1,14 +1,14 @@
 ---
-title: Class ContributionPct
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.ContributionPct τάξη. Κατηγορία κατανομής ποσοστού συνεισφοράς.
+title: "ContributionPct"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση κατανομής ποσοστού συνεισφοράς."
 type: docs
 weight: 2770
 url: /el/net/aspose.finance.ofx.investment/contributionpct/
 ---
 ## ContributionPct class
 
-Κατηγορία κατανομής ποσοστού συνεισφοράς.
+Κλάση κατανομής ποσοστού συνεισφοράς.
 
 ```csharp
 public class ContributionPct
@@ -16,20 +16,20 @@ public class ContributionPct
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ContributionPct](contributionpct/)() | Αρχικοποιεί μια νέα παρουσία του`ContributionPct` τάξη. |
+| [ContributionPct](contributionpct)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`ContributionPct`](../contributionpct). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionpct/type/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο ποσοστού συνεισφοράς. |
-| [Value](../../aspose.finance.ofx.investment/contributionpct/value/) { get; set; } | Λαμβάνει ή ορίζει την τιμή. |
+| [Type](../../aspose.finance.ofx.investment/contributionpct/type) { get; set; } | Λαμβάνει ή ορίζει τον τύπο ποσοστού συνεισφοράς. |
+| [Value](../../aspose.finance.ofx.investment/contributionpct/value) { get; set; } | Λαμβάνει ή ορίζει την τιμή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

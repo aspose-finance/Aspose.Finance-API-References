@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndTransactionRequest.LoanStatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοLoanStatementEndRequest .
+title: "LoanStatementEndRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει το LoanStatementEndRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendrequest/
 ---
 ## LoanStatementEndTransactionRequest.LoanStatementEndRequest property
 
-Λαμβάνει ή ορίζει το`LoanStatementEndRequest` .
+Ανακτά ή ορίζει το `LoanStatementEndRequest`.
 
 ```csharp
 public LoanStatementEndRequest LoanStatementEndRequest { get; set; }
@@ -16,9 +16,9 @@ public LoanStatementEndRequest LoanStatementEndRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanStatementEndRequest](../../loanstatementendrequest/)
-* class [LoanStatementEndTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanStatementEndRequest](../../loanstatementendrequest)
+* class [LoanStatementEndTransactionRequest](../../loanstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

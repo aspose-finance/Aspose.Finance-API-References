@@ -1,7 +1,7 @@
 ---
-title: CreditCardStatementResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementResponse ιδιοκτησία. Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ.
+title: "MarketingInformation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις πληροφορίες μάρκετινγκ."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/marketinginformation/
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardStatementResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

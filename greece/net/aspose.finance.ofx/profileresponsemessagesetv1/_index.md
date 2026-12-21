@@ -1,14 +1,14 @@
 ---
-title: Class ProfileResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ProfileResponseMessageSetV1 τάξη. Μηνύματα απόκρισης προφίλ σύνολο κλάσης έκδοσης 1.
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συνόλου μηνυμάτων απόκρισης προφίλ έκδοση 1."
 type: docs
 weight: 4970
 url: /el/net/aspose.finance.ofx/profileresponsemessagesetv1/
 ---
 ## ProfileResponseMessageSetV1 class
 
-Μηνύματα απόκρισης προφίλ σύνολο κλάσης έκδοσης 1.
+Κλάση συνόλου μηνυμάτων απόκρισης προφίλ έκδοση 1.
 
 ```csharp
 public class ProfileResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,20 +16,20 @@ public class ProfileResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ProfileResponseMessageSetV1](profileresponsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`ProfileResponseMessageSetV1` τάξη. |
+| [ProfileResponseMessageSetV1](profileresponsemessagesetv1)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`ProfileResponseMessageSetV1`](../profileresponsemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ProfileTransactionResponses](../../aspose.finance.ofx/profileresponsemessagesetv1/profiletransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ProfileTransactionResponse`](../../aspose.finance.ofx.profile/profiletransactionresponse/) . |
+| [ProfileTransactionResponses](../../aspose.finance.ofx/profileresponsemessagesetv1/profiletransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`ProfileTransactionResponse`](../../aspose.finance.ofx.profile/profiletransactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

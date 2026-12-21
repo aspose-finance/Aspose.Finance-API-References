@@ -1,14 +1,14 @@
 ---
-title: Class PayeeModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PayeeModRequest τάξη. Κατηγορία αιτήματος τροποποίησης δικαιούχου πληρωμής.
+title: "PayeeModRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος τροποποίησης δικαιούχου."
 type: docs
 weight: 970
 url: /el/net/aspose.finance.ofx.billpay/payeemodrequest/
 ---
 ## PayeeModRequest class
 
-Κατηγορία αιτήματος τροποποίησης δικαιούχου πληρωμής.
+Κλάση αιτήματος τροποποίησης δικαιούχου.
 
 ```csharp
 public class PayeeModRequest : AbstractPayeeRequest
@@ -16,23 +16,23 @@ public class PayeeModRequest : AbstractPayeeRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PayeeModRequest](payeemodrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PayeeModRequest` τάξη. |
+| [PayeeModRequest](payeemodrequest)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PayeeModRequest`](../payeemodrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto/) { get; set; } | Λαμβάνει ή ορίζει τον προορισμό[`BankAccount`](../../aspose.finance.ofx/bankaccount/) για χώρες που πληρώνουν με εμβάσματα. |
-| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee/) { get; set; } | Λαμβάνει ή ορίζει το[`Payee`](./payee/) πληροφορίες για τροποποίηση. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη συλλογής με τον δικαιούχο πληρωμής. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό εγγραφής που έχει εκχωρηθεί στον διακομιστή για αυτήν την εγγραφή δικαιούχου πληρωμής. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | Λαμβάνει ή ορίζει τον προορισμό του [`BankAccount`](../../aspose.finance.ofx/bankaccount) για χώρες που πληρώνουν μέσω μεταφορών. |
+| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | Λαμβάνει ή ορίζει τις πληροφορίες του [`Payee`](./payee) για τροποποίηση. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό λογαριασμού του χρήστη στη συλλογή με τον δικαιούχο. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | Λαμβάνει ή ορίζει το ID εγγραφής που εκχωρεί ο διακομιστής για αυτήν την εγγραφή δικαιούχου. |
 
 ### Δείτε επίσης
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

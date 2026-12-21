@@ -1,14 +1,14 @@
 ---
-title: TaxW2MessageSet.TaxW2MessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: TaxW2MessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTaxW2MessageSet τάξη.
+title: "TaxW2MessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης TaxW2MessageSetaspose.finance.ofx.profile/taxw2messageset."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/taxw2messageset/taxw2messageset/
 ---
 ## TaxW2MessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`TaxW2MessageSet`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`TaxW2MessageSet`](../../taxw2messageset).
 
 ```csharp
 public TaxW2MessageSet()
@@ -16,8 +16,8 @@ public TaxW2MessageSet()
 
 ### Δείτε επίσης
 
-* class [TaxW2MessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../taxw2messageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [TaxW2MessageSet](../../taxw2messageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

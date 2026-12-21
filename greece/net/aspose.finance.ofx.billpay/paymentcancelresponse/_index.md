@@ -1,14 +1,14 @@
 ---
-title: Class PaymentCancelResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentCancelResponse τάξη. Κατηγορία απάντησης ακύρωσης πληρωμής.
+title: "PaymentCancelResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης ακύρωσης πληρωμής."
 type: docs
 weight: 1060
 url: /el/net/aspose.finance.ofx.billpay/paymentcancelresponse/
 ---
 ## PaymentCancelResponse class
 
-Κατηγορία απάντησης ακύρωσης πληρωμής.
+Κλάση απόκρισης ακύρωσης πληρωμής.
 
 ```csharp
 public class PaymentCancelResponse : AbstractPaymentResponse
@@ -16,20 +16,20 @@ public class PaymentCancelResponse : AbstractPaymentResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentCancelResponse](paymentcancelresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentCancelResponse` τάξη. |
+| [PaymentCancelResponse](paymentcancelresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PaymentCancelResponse`](../paymentcancelresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή. |
 
 ### Δείτε επίσης
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Tax1099MISC_V100.NonemployeeCompensation
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MISC_V100 ιδιοκτησία. Λαμβάνει ή ορίζει την αποζημίωση μη εργαζομένων.
+title: "NonemployeeCompensation"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την αποζημίωση μη υπαλλήλου."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.tax1099/tax1099misc_v100/nonemployeecompensation/
 ---
 ## Tax1099MISC_V100.NonemployeeCompensation property
 
-Λαμβάνει ή ορίζει την αποζημίωση μη εργαζομένων.
+Λαμβάνει ή ορίζει την αποζημίωση μη υπαλλήλου.
 
 ```csharp
 public string NonemployeeCompensation { get; set; }
@@ -16,8 +16,8 @@ public string NonemployeeCompensation { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099MISC_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

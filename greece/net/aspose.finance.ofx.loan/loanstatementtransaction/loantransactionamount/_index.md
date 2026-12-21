@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransaction.LoanTransactionAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τοLoanTransactionAmount .
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το LoanTransactionAmountaspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount/
 ---
 ## LoanStatementTransaction.LoanTransactionAmount property
 
-Λαμβάνει ή ορίζει το`LoanTransactionAmount` .
+Λαμβάνει ή ορίζει το `LoanTransactionAmount`.
 
 ```csharp
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
@@ -16,9 +16,9 @@ public LoanTransactionAmount LoanTransactionAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount/)
-* class [LoanStatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

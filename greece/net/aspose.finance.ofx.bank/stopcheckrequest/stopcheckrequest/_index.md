@@ -1,14 +1,14 @@
 ---
-title: StopCheckRequest.StopCheckRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουStopCheckRequest τάξη.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο στιγμιότυπο της κλάσης StopCheckRequestaspose.finance.ofx.bank/stopcheckrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/stopcheckrequest/stopcheckrequest/
 ---
 ## StopCheckRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`StopCheckRequest`](../) τάξη.
+Δημιουργεί ένα νέο στιγμιότυπο της κλάσης [`StopCheckRequest`](../../stopcheckrequest).
 
 ```csharp
 public StopCheckRequest()
@@ -16,8 +16,8 @@ public StopCheckRequest()
 
 ### Δείτε επίσης
 
-* class [StopCheckRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

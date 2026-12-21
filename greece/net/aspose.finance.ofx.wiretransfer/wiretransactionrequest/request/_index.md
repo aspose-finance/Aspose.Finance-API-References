@@ -1,14 +1,14 @@
 ---
-title: WireTransactionRequest.Request
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοWireRequest ήWireCancellationRequest .
+title: "Αίτηση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το WireRequestaspose.finance.ofx.wiretransfer/wirerequest ή το WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/request/
 ---
 ## WireTransactionRequest.Request property
 
-Λαμβάνει ή ορίζει το[`WireRequest`](../../wirerequest/) ή[`WireCancellationRequest`](../../wirecancellationrequest/) .
+Λαμβάνει ή ορίζει το [`WireRequest`](../../wirerequest) ή το [`WireCancellationRequest`](../../wirecancellationrequest).
 
 ```csharp
 public AbstractWireRequest Request { get; set; }
@@ -16,9 +16,9 @@ public AbstractWireRequest Request { get; set; }
 
 ### Δείτε επίσης
 
-* class [AbstractWireRequest](../../abstractwirerequest/)
-* class [WireTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AbstractWireRequest](../../abstractwirerequest)
+* class [WireTransactionRequest](../../wiretransactionrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InvestmentBalance.BuyPower
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance ιδιοκτησία. Παίρνει ή ρυθμίζει την αγοραστική δύναμη.
+title: "BuyPower"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη δυνατότητα αγοράς."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/investmentbalance/buypower/
 ---
 ## InvestmentBalance.BuyPower property
 
-Παίρνει ή ρυθμίζει την αγοραστική δύναμη.
+Λαμβάνει ή ορίζει τη δυνατότητα αγοράς.
 
 ```csharp
 public string BuyPower { get; set; }
@@ -16,8 +16,8 @@ public string BuyPower { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

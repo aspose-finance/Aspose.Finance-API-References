@@ -1,14 +1,14 @@
 ---
-title: Transfer.UnitPrice
-second_title: Aspose.Finance for .NET API Reference
-description: Transfer ιδιοκτησία. Λαμβάνει ή ορίζει την τιμή ανά μονάδα που αναφέρεται συνήθως. Δεν περιλαμβάνει σήμανση/μαρκάρισμα. Τιμή μετοχής για μετοχές αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή όχι συμβόλαιο για δικαιώματα προαίρεσης.
+title: "UnitPrice"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την τιμή ανά συνηθισμένη μονάδα. Δεν περιλαμβάνει markup/markdown. Τιμή μετοχής για μετοχές, αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή, όχι σύμβαση για επιλογές."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.investment/transfer/unitprice/
 ---
 ## Transfer.UnitPrice property
 
-Λαμβάνει ή ορίζει την τιμή ανά μονάδα που αναφέρεται συνήθως. Δεν περιλαμβάνει σήμανση/μαρκάρισμα. Τιμή μετοχής για μετοχές, αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή (όχι συμβόλαιο) για δικαιώματα προαίρεσης.
+Λαμβάνει ή ορίζει την τιμή ανά κοινά αναφερόμενη μονάδα. Δεν περιλαμβάνει περιθώριο κέρδους/ζημίας. Τιμή μετοχής για μετοχές, αμοιβαία κεφάλαια και άλλα. Ποσοστό ονομαστικής αξίας για ομόλογα. Ανά μετοχή (όχι σύμβαση) για επιλογές.
 
 ```csharp
 public string UnitPrice { get; set; }
@@ -16,8 +16,8 @@ public string UnitPrice { get; set; }
 
 ### Δείτε επίσης
 
-* class [Transfer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../transfer/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

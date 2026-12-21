@@ -1,14 +1,14 @@
 ---
-title: Reinvest.TaxExempt
-second_title: Aspose.Finance for .NET API Reference
-description: Reinvest ιδιοκτησία. Λαμβάνει ή ορίζει εάν πρόκειται για συναλλαγή απαλλαγμένη από φόρους.
+title: "TaxExempt"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν είναι συναλλαγή απαλλαγμένη από φόρους."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx.investment/reinvest/taxexempt/
 ---
 ## Reinvest.TaxExempt property
 
-Λαμβάνει ή ορίζει εάν πρόκειται για συναλλαγή απαλλαγμένη από φόρους.
+Λαμβάνει ή ορίζει αν είναι συναλλαγή απαλλαγμένη από φόρους.
 
 ```csharp
 public bool TaxExempt { get; set; }
@@ -16,8 +16,8 @@ public bool TaxExempt { get; set; }
 
 ### Δείτε επίσης
 
-* class [Reinvest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

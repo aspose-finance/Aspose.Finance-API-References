@@ -1,14 +1,14 @@
 ---
-title: RoleType.UsedOns
-second_title: Aspose.Finance for .NET API Reference
-description: RoleType ιδιοκτησία. Λαμβάνει τη συλλογή των από που χρησιμοποιείται σε αναφορά στοRoleType .
+title: "UsedOns"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή από την αναφορά που χρησιμοποιείται στο RoleTypeaspose.finance.xbrl/roletype."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/roletype/usedons/
 ---
 ## RoleType.UsedOns property
 
-Λαμβάνει τη συλλογή των από που χρησιμοποιείται σε αναφορά στο[`RoleType`](../) .
+Λαμβάνει τη συλλογή από την αναφορά που χρησιμοποιείται στο [`RoleType`](../../roletype).
 
 ```csharp
 public List<string> UsedOns { get; set; }
@@ -16,8 +16,8 @@ public List<string> UsedOns { get; set; }
 
 ### Δείτε επίσης
 
-* class [RoleType](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../roletype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

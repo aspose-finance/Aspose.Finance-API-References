@@ -1,14 +1,14 @@
 ---
-title: Class SellOther
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellOther τάξη. Επενδυτική πώληση άλλου τύπου κατηγορίας ασφάλειας.
+title: "SellOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επένδυση πώληση άλλου τύπου ασφαλείας class."
 type: docs
 weight: 3520
 url: /el/net/aspose.finance.ofx.investment/sellother/
 ---
 ## SellOther class
 
-Επενδυτική πώληση άλλου τύπου κατηγορίας ασφάλειας.
+Επένδυση πώληση άλλου τύπου ασφαλείας class.
 
 ```csharp
 public class SellOther : AbstractInvestmentSellTransaction
@@ -16,20 +16,20 @@ public class SellOther : AbstractInvestmentSellTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SellOther](sellother/)() | Αρχικοποιεί μια νέα παρουσία του`SellOther` τάξη. |
+| [SellOther](sellother)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`SellOther`](../sellother). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

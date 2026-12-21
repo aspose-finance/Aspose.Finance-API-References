@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.ValidationErrors
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance ιδιοκτησία. Λαμβάνει τη συλλογή του σφάλματος επικύρωσης.
+title: "ValidationErrors"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή των σφαλμάτων επικύρωσης."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.xbrl/xbrlinstance/validationerrors/
 ---
 ## XbrlInstance.ValidationErrors property
 
-Λαμβάνει τη συλλογή του σφάλματος επικύρωσης.
+Λαμβάνει τη συλλογή των σφαλμάτων επικύρωσης.
 
 ```csharp
 public List<ValidationError> ValidationErrors { get; }
@@ -16,9 +16,9 @@ public List<ValidationError> ValidationErrors { get; }
 
 ### Δείτε επίσης
 
-* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

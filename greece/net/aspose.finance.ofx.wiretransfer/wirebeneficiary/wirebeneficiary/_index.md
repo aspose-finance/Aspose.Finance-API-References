@@ -1,14 +1,14 @@
 ---
-title: WireBeneficiary.WireBeneficiary
-second_title: Aspose.Finance for .NET API Reference
-description: WireBeneficiary κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWireBeneficiary τάξη.
+title: "WireBeneficiary"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της WireBeneficiaryaspose.finance.ofx.wiretransfer/wirebeneficiary κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.wiretransfer/wirebeneficiary/wirebeneficiary/
 ---
 ## WireBeneficiary constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`WireBeneficiary`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`WireBeneficiary`](../../wirebeneficiary) κλάση.
 
 ```csharp
 public WireBeneficiary()
@@ -16,8 +16,8 @@ public WireBeneficiary()
 
 ### Δείτε επίσης
 
-* class [WireBeneficiary](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireBeneficiary](../../wirebeneficiary)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirebeneficiary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

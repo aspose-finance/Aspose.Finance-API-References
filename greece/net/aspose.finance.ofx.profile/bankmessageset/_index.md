@@ -1,14 +1,14 @@
 ---
-title: Class BankMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.BankMessageSet τάξη. Σύνολο μηνυμάτων για τραπεζικές συναλλαγές.
+title: "BankMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων για τραπεζικές υπηρεσίες."
 type: docs
 weight: 4390
 url: /el/net/aspose.finance.ofx.profile/bankmessageset/
 ---
 ## BankMessageSet class
 
-Σύνολο μηνυμάτων για τραπεζικές συναλλαγές.
+Σύνολο μηνυμάτων για τραπεζικές υπηρεσίες.
 
 ```csharp
 public class BankMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class BankMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankMessageSet](bankmessageset/)() | Αρχικοποιεί μια νέα παρουσία του`BankMessageSet` τάξη. |
+| [BankMessageSet](bankmessageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`BankMessageSet`](../bankmessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`BankMessageSetV1`](./bankmessagesetv1/) . |
+| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`BankMessageSetV1`](./bankmessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

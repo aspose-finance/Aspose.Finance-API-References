@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoResponse.FirstName
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoResponse ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του χρήστη.
+title: "Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του χρήστη."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.signup/changeuserinforesponse/firstname/
@@ -16,8 +16,8 @@ public string FirstName { get; set; }
 
 ### Δείτε επίσης
 
-* class [ChangeUserInfoResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

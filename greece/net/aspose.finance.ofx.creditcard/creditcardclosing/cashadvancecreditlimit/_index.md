@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.CashAdvanceCreditLimit
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το τρέχον πιστωτικό όριο προκαταβολής μετρητών.
+title: "CashAdvanceCreditLimit"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τρέχον όριο πίστωσης για προπληρωμές μετρητών."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/cashadvancecreditlimit/
 ---
 ## CreditCardClosing.CashAdvanceCreditLimit property
 
-Λαμβάνει ή ορίζει το τρέχον πιστωτικό όριο προκαταβολής μετρητών.
+Λαμβάνει ή ορίζει το τρέχον όριο πίστωσης για προπληρωμές μετρητών.
 
 ```csharp
 public string CashAdvanceCreditLimit { get; set; }
@@ -16,8 +16,8 @@ public string CashAdvanceCreditLimit { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

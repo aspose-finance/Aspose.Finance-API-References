@@ -1,14 +1,14 @@
 ---
-title: Class CreditCardAccount
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CreditCardAccount τάξη. Το OFX χρησιμοποιεί το σύνολο του λογαριασμού πιστωτικής κάρτας για να προσδιορίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Το άθροισμα περιέχει αρκετές πληροφορίες για τον μοναδικό προσδιορισμό ενός λογαριασμού για τους σκοπούς των λήψεων κίνησης και της μεταφοράς χρημάτων.
+title: "CreditCardAccount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Το OFX χρησιμοποιεί τη Credit Card Account aggregate για να αναγνωρίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Η aggregate περιέχει επαρκείς πληροφορίες για να αναγνωρίζει μοναδικά έναν λογαριασμό για τους σκοπούς statement downloads και funds transfer."
 type: docs
 weight: 2040
 url: /el/net/aspose.finance.ofx/creditcardaccount/
 ---
 ## CreditCardAccount class
 
-Το OFX χρησιμοποιεί το σύνολο του λογαριασμού πιστωτικής κάρτας για να προσδιορίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Το άθροισμα περιέχει αρκετές πληροφορίες για τον μοναδικό προσδιορισμό ενός λογαριασμού για τους σκοπούς των λήψεων κίνησης και της μεταφοράς χρημάτων.
+Το OFX χρησιμοποιεί τη Credit Card Account aggregate για να αναγνωρίσει έναν λογαριασμό πιστωτικής κάρτας σε ένα FI. Η aggregate περιέχει επαρκείς πληροφορίες για να αναγνωρίζει μοναδικά έναν λογαριασμό για τους σκοπούς statement downloads και funds transfer.
 
 ```csharp
 public class CreditCardAccount : AbstractAccount
@@ -16,21 +16,21 @@ public class CreditCardAccount : AbstractAccount
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [CreditCardAccount](creditcardaccount/)() | Αρχικοποιεί μια νέα παρουσία του`CreditCardAccount` τάξη. |
+| [CreditCardAccount](creditcardaccount)() | Δημιουργεί μια νέα παρουσία της κλάσης [`CreditCardAccount`](../creditcardaccount). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/creditcardaccount/accountid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό λογαριασμού. |
-| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey/) { get; set; } | Λαμβάνει ή ορίζει το άθροισμα ελέγχου για διεθνείς τράπεζες. |
+| [AccountId](../../aspose.finance.ofx/creditcardaccount/accountid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό λογαριασμού. |
+| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey) { get; set; } | Λαμβάνει ή ορίζει το checksum για διεθνείς τράπεζες. |
 
 ### Δείτε επίσης
 
-* class [AbstractAccount](../abstractaccount/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

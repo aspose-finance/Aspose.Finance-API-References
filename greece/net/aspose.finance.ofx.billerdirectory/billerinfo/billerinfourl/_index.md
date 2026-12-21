@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.BillerInfoUrl
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo ιδιοκτησία. Λαμβάνει ή ορίζει τη διεύθυνση URL της αναγνώσιμης από τον άνθρωπο περιγραφής πρόσθετων πληροφοριών που θα ήθελε να έχει ο πελάτης σχετικά με την εγγραφή του.
+title: "BillerInfoUrl"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το URL της περιγραφής σε ανθρώπινη μορφή για πρόσθετες πληροφορίες που ο χρεωστής θα ήθελε ο πελάτης να έχει σχετικά με την εγγραφή."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl/
 ---
 ## BillerInfo.BillerInfoUrl property
 
-Λαμβάνει ή ορίζει τη διεύθυνση URL της αναγνώσιμης από τον άνθρωπο περιγραφής πρόσθετων πληροφοριών που θα ήθελε να έχει ο πελάτης σχετικά με την εγγραφή του.
+Λαμβάνει ή ορίζει το URL της περιγραφής σε ανθρώπινη μορφή για πρόσθετες πληροφορίες που ο χρεωστής θα ήθελε ο πελάτης να έχει σχετικά με την εγγραφή.
 
 ```csharp
 public string BillerInfoUrl { get; set; }
@@ -16,8 +16,8 @@ public string BillerInfoUrl { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

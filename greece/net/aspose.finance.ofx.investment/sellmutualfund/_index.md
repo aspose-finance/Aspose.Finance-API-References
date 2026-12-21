@@ -1,14 +1,14 @@
 ---
-title: Class SellMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellMutualFund τάξη. Κατηγορία επενδυτικών πωλήσεων αμοιβαίων κεφαλαίων.
+title: "SellMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κατηγορία πώλησης επένδυσης αμοιβαίου κεφαλαίου."
 type: docs
 weight: 3500
 url: /el/net/aspose.finance.ofx.investment/sellmutualfund/
 ---
 ## SellMutualFund class
 
-Κατηγορία επενδυτικών πωλήσεων αμοιβαίων κεφαλαίων.
+Κατηγορία πώλησης επένδυσης αμοιβαίου κεφαλαίου.
 
 ```csharp
 public class SellMutualFund : AbstractInvestmentSellTransaction
@@ -16,23 +16,23 @@ public class SellMutualFund : AbstractInvestmentSellTransaction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SellMutualFund](sellmutualfund/)() | Αρχικοποιεί μια νέα παρουσία του`SellMutualFund` τάξη. |
+| [SellMutualFund](sellmutualfund)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SellMutualFund`](../sellmutualfund). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis/) { get; set; } | Λαμβάνει ή ορίζει τη βάση του μέσου κόστους. |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό της σχετικής συναλλαγής. |
-| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πώλησης. |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis) { get; set; } | Λαμβάνει ή ορίζει τη μέση βάση κόστους. |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell). |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid) { get; set; } | Λαμβάνει ή ορίζει το ID της σχετικής συναλλαγής. |
+| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πώλησης. |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

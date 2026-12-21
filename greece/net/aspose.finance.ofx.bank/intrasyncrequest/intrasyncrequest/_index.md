@@ -1,14 +1,14 @@
 ---
-title: IntraSyncRequest.IntraSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraSyncRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIntraSyncRequest τάξη.
+title: "IntraSyncRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/intrasyncrequest/intrasyncrequest/
 ---
 ## IntraSyncRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`IntraSyncRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`IntraSyncRequest`](../../intrasyncrequest).
 
 ```csharp
 public IntraSyncRequest()
@@ -16,8 +16,8 @@ public IntraSyncRequest()
 
 ### Δείτε επίσης
 
-* class [IntraSyncRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intrasyncrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraSyncRequest](../../intrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: MutualFundInfo.MutualFundInfo
-second_title: Aspose.Finance for .NET API Reference
-description: MutualFundInfo κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMutualFundInfo τάξη.
+title: "MutualFundInfo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo κλάση."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundinfo/
 ---
 ## MutualFundInfo constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MutualFundInfo`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`MutualFundInfo`](../../mutualfundinfo) κλάση.
 
 ```csharp
 public MutualFundInfo()
@@ -16,8 +16,8 @@ public MutualFundInfo()
 
 ### Δείτε επίσης
 
-* class [MutualFundInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

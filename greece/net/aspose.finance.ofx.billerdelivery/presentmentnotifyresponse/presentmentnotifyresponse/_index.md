@@ -1,14 +1,14 @@
 ---
-title: PresentmentNotifyResponse.PresentmentNotifyResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNotifyResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentNotifyResponse τάξη.
+title: "PresentmentNotifyResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της PresentmentNotifyResponseaspose.finance.ofx.billerdelivery/presentmentnotifyresponse κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentnotifyresponse/
 ---
 ## PresentmentNotifyResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentNotifyResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`PresentmentNotifyResponse`](../../presentmentnotifyresponse) κλάσης.
 
 ```csharp
 public PresentmentNotifyResponse()
@@ -16,8 +16,8 @@ public PresentmentNotifyResponse()
 
 ### Δείτε επίσης
 
-* class [PresentmentNotifyResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNotifyResponse](../../presentmentnotifyresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

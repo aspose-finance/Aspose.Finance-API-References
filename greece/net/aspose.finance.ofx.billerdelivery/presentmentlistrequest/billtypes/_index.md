@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest.BillTypes
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest ιδιοκτησία. Λαμβάνει ή ορίζει τους τύπους λογαριασμών.
+title: "BillTypes"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τους τύπους του τιμολογίου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billtypes/
 ---
 ## PresentmentListRequest.BillTypes property
 
-Λαμβάνει ή ορίζει τους τύπους λογαριασμών.
+Λαμβάνει ή ορίζει τους τύπους του τιμολογίου.
 
 ```csharp
 public List<BillTypeEnum> BillTypes { get; set; }
@@ -16,9 +16,9 @@ public List<BillTypeEnum> BillTypes { get; set; }
 
 ### Δείτε επίσης
 
-* enum [BillTypeEnum](../../billtypeenum/)
-* class [PresentmentListRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [BillTypeEnum](../../billtypeenum)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

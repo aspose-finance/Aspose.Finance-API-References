@@ -1,14 +1,14 @@
 ---
-title: PresentmentListTransactionResponse.PresentmentListTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentListTransactionResponse τάξη.
+title: "PresentmentListTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της PresentmentListTransactionResponseaspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/presentmentlisttransactionresponse/
 ---
 ## PresentmentListTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentListTransactionResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`PresentmentListTransactionResponse`](../../presentmentlisttransactionresponse) κλάσης.
 
 ```csharp
 public PresentmentListTransactionResponse()
@@ -16,8 +16,8 @@ public PresentmentListTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [PresentmentListTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentListTransactionResponse](../../presentmentlisttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

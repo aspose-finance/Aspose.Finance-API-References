@@ -1,14 +1,14 @@
 ---
-title: Closing.Closing
-second_title: Aspose.Finance for .NET API Reference
-description: Closing κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουClosing τάξη.
+title: "Closing"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της Closingaspose.finance.ofx.bank/closing κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/closing/closing/
 ---
 ## Closing constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Closing`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`Closing`](../../closing) κλάσης.
 
 ```csharp
 public Closing()
@@ -16,8 +16,8 @@ public Closing()
 
 ### Δείτε επίσης
 
-* class [Closing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../closing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

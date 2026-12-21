@@ -1,14 +1,14 @@
 ---
-title: FootnoteLink.FootnoteLink
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteLink κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFootnoteLink τάξη.
+title: "FootnoteLink"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης FootnoteLinkaspose.finance.xbrl/footnotelink."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/footnotelink/footnotelink/
 ---
 ## FootnoteLink constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`FootnoteLink`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`FootnoteLink`](../../footnotelink).
 
 ```csharp
 public FootnoteLink()
@@ -16,8 +16,8 @@ public FootnoteLink()
 
 ### Δείτε επίσης
 
-* class [FootnoteLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

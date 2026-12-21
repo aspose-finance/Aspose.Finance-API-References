@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.LinkbaseRefCollection
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance ιδιοκτησία. Λαμβάνει τοLinkbaseRefCollection στοXbrlInstance .
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το LinkbaseRefCollectionaspose.finance.xbrl/xbrlinstance/linkbaserefcollection στην XbrlInstanceaspose.finance.xbrl/xbrlinstance."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl/xbrlinstance/linkbaserefcollection/
 ---
 ## XbrlInstance.LinkbaseRefCollection property
 
-Λαμβάνει το`LinkbaseRefCollection` στο[`XbrlInstance`](../) .
+Λαμβάνει το `LinkbaseRefCollection` στην [`XbrlInstance`](../../xbrlinstance).
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
@@ -16,9 +16,9 @@ public LinkbaseRefCollection LinkbaseRefCollection { get; }
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

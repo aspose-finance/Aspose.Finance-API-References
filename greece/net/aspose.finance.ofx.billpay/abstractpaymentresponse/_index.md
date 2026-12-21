@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPaymentResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.AbstractPaymentResponse τάξη. Αφηρημένη βασική κλάση για όλες τις τάξεις που σχετίζονται με την απόκριση δικαιούχου πληρωμής.
+title: "AbstractPaymentResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με απαντήσεις δικαιούχου."
 type: docs
 weight: 860
 url: /el/net/aspose.finance.ofx.billpay/abstractpaymentresponse/
 ---
 ## AbstractPaymentResponse class
 
-Αφηρημένη βασική κλάση για όλες τις τάξεις που σχετίζονται με την απόκριση δικαιούχου πληρωμής.
+Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με απαντήσεις δικαιούχου.
 
 ```csharp
 public abstract class AbstractPaymentResponse
@@ -16,13 +16,13 @@ public abstract class AbstractPaymentResponse
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρεί ο διακομιστής στην πληρωμή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

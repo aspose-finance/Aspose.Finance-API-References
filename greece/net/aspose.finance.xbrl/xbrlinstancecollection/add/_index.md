@@ -1,27 +1,27 @@
 ---
-title: XbrlInstanceCollection.Add
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection μέθοδος. Προσθήκη αXbrlInstanceστη συλλογή.
+title: "Προσθήκη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέτει ένα XbrlInstanceaspose.finance.xbrl/xbrlinstance στη συλλογή."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/xbrlinstancecollection/add/
 ---
 ## XbrlInstanceCollection.Add method
 
-Προσθήκη α[`XbrlInstance`](../../xbrlinstance/)στη συλλογή.
+Προσθέτει ένα [`XbrlInstance`](../../xbrlinstance) στη συλλογή.
 
 ```csharp
 public int Add()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-[`XbrlInstance`](../../xbrlinstance/) ευρετήριο αντικειμένου.
+[`XbrlInstance`](../../xbrlinstance) object index.
 
 ### Δείτε επίσης
 
-* class [XbrlInstanceCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

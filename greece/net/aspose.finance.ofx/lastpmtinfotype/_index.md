@@ -1,14 +1,14 @@
 ---
-title: Class LastPmtInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LastPmtInfoType τάξη. Κατηγορία τύπου πληροφοριών τελευταίας πληρωμής.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση τύπου πληροφοριών τελευταίας πληρωμής."
 type: docs
 weight: 3720
 url: /el/net/aspose.finance.ofx/lastpmtinfotype/
 ---
 ## LastPmtInfoType class
 
-Κατηγορία τύπου πληροφοριών τελευταίας πληρωμής.
+Κλάση τύπου πληροφοριών τελευταίας πληρωμής.
 
 ```csharp
 public class LastPmtInfoType
@@ -16,20 +16,20 @@ public class LastPmtInfoType
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LastPmtInfoType](lastpmtinfotype/)() | Αρχικοποιεί μια νέα παρουσία του`LastPmtInfoType` τάξη. |
+| [LastPmtInfoType](lastpmtinfotype)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`LastPmtInfoType`](../lastpmtinfotype). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/) { get; set; } | Λαμβάνει ή ορίζει το ποσό πληρωμής που λαμβάνεται για τον λογαριασμό. |
-| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία της τελευταίας πληρωμής που έλαβε για τον λογαριασμό. |
+| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount) { get; set; } | Λαμβάνει ή ορίζει το ποσό της πληρωμής που ελήφθη για τον λογαριασμό. |
+| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία της τελευταίας πληρωμής που ελήφθη για τον λογαριασμό. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.DayPhone
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου του πελάτη κατά τη διάρκεια της ημέρας.
+title: "Τηλέφωνο Ημέρας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου ημέρας του πελάτη."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/dayphone/
 ---
 ## PresentmentNameAddress.DayPhone property
 
-Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου του πελάτη κατά τη διάρκεια της ημέρας.
+Λαμβάνει ή ορίζει τον αριθμό τηλεφώνου ημέρας του πελάτη.
 
 ```csharp
 public string DayPhone { get; set; }
@@ -16,8 +16,8 @@ public string DayPhone { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

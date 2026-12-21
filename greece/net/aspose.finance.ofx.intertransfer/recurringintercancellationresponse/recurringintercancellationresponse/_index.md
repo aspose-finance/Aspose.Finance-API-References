@@ -1,14 +1,14 @@
 ---
-title: RecurringInterCancellationResponse.RecurringInterCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterCancellationResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRecurringInterCancellationResponse τάξη.
+title: "RecurringInterCancellationResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης RecurringInterCancellationResponseaspose.finance.ofx.intertransfer/recurringintercancellationresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/recurringintercancellationresponse/
 ---
 ## RecurringInterCancellationResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`RecurringInterCancellationResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringInterCancellationResponse`](../../recurringintercancellationresponse).
 
 ```csharp
 public RecurringInterCancellationResponse()
@@ -16,8 +16,8 @@ public RecurringInterCancellationResponse()
 
 ### Δείτε επίσης
 
-* class [RecurringInterCancellationResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInterCancellationResponse](../../recurringintercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

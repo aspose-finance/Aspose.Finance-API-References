@@ -1,14 +1,14 @@
 ---
-title: RoleType.Definition
-second_title: Aspose.Finance for .NET API Reference
-description: RoleType ιδιοκτησία. Παίρνει τον ορισμό στοRoleType .
+title: "Definition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τον ορισμό στο RoleTypeaspose.finance.xbrl/roletype."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/roletype/definition/
 ---
 ## RoleType.Definition property
 
-Παίρνει τον ορισμό στο[`RoleType`](../) .
+Λαμβάνει τον ορισμό στο [`RoleType`](../../roletype).
 
 ```csharp
 public string Definition { get; set; }
@@ -16,8 +16,8 @@ public string Definition { get; set; }
 
 ### Δείτε επίσης
 
-* class [RoleType](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../roletype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

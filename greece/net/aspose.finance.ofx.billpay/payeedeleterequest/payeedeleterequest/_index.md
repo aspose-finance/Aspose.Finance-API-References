@@ -1,14 +1,14 @@
 ---
-title: PayeeDeleteRequest.PayeeDeleteRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeDeleteRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPayeeDeleteRequest τάξη.
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί μια νέα παρουσία της κλάσης PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/payeedeleterequest/payeedeleterequest/
 ---
 ## PayeeDeleteRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PayeeDeleteRequest`](../) τάξη.
+Δημιουργεί μια νέα παρουσία της κλάσης [`PayeeDeleteRequest`](../../payeedeleterequest).
 
 ```csharp
 public PayeeDeleteRequest()
@@ -16,8 +16,8 @@ public PayeeDeleteRequest()
 
 ### Δείτε επίσης
 
-* class [PayeeDeleteRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayeeDeleteRequest](../../payeedeleterequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.BalanceClose
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το υπόλοιπο της δήλωσης κλεισίματος.
+title: "BalanceClose"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το υπόλοιπο κλεισίματος δήλωσης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/balanceclose/
 ---
 ## CreditCardClosing.BalanceClose property
 
-Λαμβάνει ή ορίζει το υπόλοιπο της δήλωσης κλεισίματος.
+Λαμβάνει ή ορίζει το υπόλοιπο κλεισίματος δήλωσης.
 
 ```csharp
 public string BalanceClose { get; set; }
@@ -16,8 +16,8 @@ public string BalanceClose { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

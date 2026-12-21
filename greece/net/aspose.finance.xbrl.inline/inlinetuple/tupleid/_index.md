@@ -1,14 +1,14 @@
 ---
-title: InlineTuple.TupleId
-second_title: Aspose.Finance for .NET API Reference
-description: InlineTuple ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας τουInlineTuple .
+title: "TupleId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό tuple του InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl.inline/inlinetuple/tupleid/
 ---
 ## InlineTuple.TupleId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό πλειάδας του[`InlineTuple`](../) .
+Λαμβάνει ή ορίζει το αναγνωριστικό tuple του [`InlineTuple`](../../inlinetuple).
 
 ```csharp
 public string TupleId { get; set; }
@@ -16,8 +16,8 @@ public string TupleId { get; set; }
 
 ### Δείτε επίσης
 
-* class [InlineTuple](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

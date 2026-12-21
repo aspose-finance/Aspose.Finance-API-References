@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.NoncoveredSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: ProceedDescription_V100 ιδιοκτησία. Λαμβάνει ή ορίζει την ασφάλεια που δεν καλύπτεται.
+title: "NoncoveredSecurity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μη καλυπτόμενο security."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.tax1099/proceeddescription_v100/noncoveredsecurity/
 ---
 ## ProceedDescription_V100.NoncoveredSecurity property
 
-Λαμβάνει ή ορίζει την ασφάλεια που δεν καλύπτεται.
+Λαμβάνει ή ορίζει το μη καλυπτόμενο security.
 
 ```csharp
 public bool NoncoveredSecurity { get; set; }
@@ -16,8 +16,8 @@ public bool NoncoveredSecurity { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProceedDescription_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,30 +1,30 @@
 ---
-title: Enum OptionActionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OptionActionEnum αρίθμηση. Αριθμός τύπου ενέργειας επιλογής.
+title: "OptionActionEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος ενέργειας επιλογής enum."
 type: docs
 weight: 3340
 url: /el/net/aspose.finance.ofx.investment/optionactionenum/
 ---
 ## OptionActionEnum enumeration
 
-Αριθμός τύπου ενέργειας επιλογής.
+Τύπος ενέργειας επιλογής enum.
 
 ```csharp
 public enum OptionActionEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| EXERCISE | `0` | Άσκηση |
+| EXERCISE | `0` | Exercise |
 | ASSIGN | `1` | Assign |
-| EXPIRE | `2` | Λήξη |
+| EXPIRE | `2` | Expire |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

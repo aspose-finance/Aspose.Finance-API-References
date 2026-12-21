@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSellMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellMutualFund τάξη. Ανοικτή εντολή πώλησης κατηγορία αμοιβαίων κεφαλαίων.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή πώλησης αμοιβαίου κεφαλαίου κατηγορίας."
 type: docs
 weight: 3290
 url: /el/net/aspose.finance.ofx.investment/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund class
 
-Ανοικτή εντολή πώλησης κατηγορία αμοιβαίων κεφαλαίων.
+Ανοιχτή εντολή πώλησης αμοιβαίου κεφαλαίου κατηγορίας.
 
 ```csharp
 public class OpenOrderSellMutualFund : AbstractOpenOrder
@@ -16,23 +16,23 @@ public class OpenOrderSellMutualFund : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderSellMutualFund](openordersellmutualfund/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderSellMutualFund` τάξη. |
+| [OpenOrderSellMutualFund](openordersellmutualfund)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`OpenOrderSellMutualFund`](../openordersellmutualfund). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
-| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall/) { get; set; } | Λαμβάνει ή ορίζει εάν θα πουληθεί ολόκληρη η συμμετοχή. |
-| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο της πώλησης. |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype/) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
+| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall) { get; set; } | Λαμβάνει ή ορίζει εάν πουλήσει ολόκληρη τη θέση. |
+| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο της πώλησης. |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype) { get; set; } | Λαμβάνει ή ορίζει τι αντιπροσωπεύουν οι μονάδες. |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: WireRequest.PaymentInstruction
-second_title: Aspose.Finance for .NET API Reference
-description: WireRequest ιδιοκτησία. Λαμβάνει ή ορίζει τις οδηγίες πληρωμής.
+title: "PaymentInstruction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις οδηγίες πληρωμής."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.wiretransfer/wirerequest/paymentinstruction/
@@ -16,8 +16,8 @@ public string PaymentInstruction { get; set; }
 
 ### Δείτε επίσης
 
-* class [WireRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

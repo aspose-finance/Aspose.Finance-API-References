@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryId.BillId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryId ιδιοκτησία. Λαμβάνει ή ορίζει το λογαριασμό από το δεδομένο biler
+title: "BillId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τιμολόγιο από τον δεδομένο χρεωστή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/
 ---
 ## PresentmentDeliveryId.BillId property
 
-Λαμβάνει ή ορίζει το λογαριασμό από το δεδομένο biler
+Λαμβάνει ή ορίζει το τιμολόγιο από τον δεδομένο χρεωστή.
 
 ```csharp
 public string BillId { get; set; }
@@ -16,8 +16,8 @@ public string BillId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentDeliveryId](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

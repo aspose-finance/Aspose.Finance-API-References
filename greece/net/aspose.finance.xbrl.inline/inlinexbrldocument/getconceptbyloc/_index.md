@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptByLoc
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Λαμβάνει την ιδέα από τον εντοπιστή.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια με βάση τον εντοπιστή."
 type: docs
 weight: 190
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyloc/
 ---
 ## InlineXbrlDocument.GetConceptByLoc method
 
-Λαμβάνει την ιδέα από τον εντοπιστή.
+Λαμβάνει την έννοια με βάση τον εντοπιστή.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
@@ -18,16 +18,16 @@ public Concept GetConceptByLoc(Loc loc)
 | --- | --- | --- |
 | loc | Loc | Ο εντοπιστής |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ιδέα.
+Η έννοια.
 
 ### Δείτε επίσης
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [Loc](../../../aspose.finance.xbrl/loc/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [Loc](../../../aspose.finance.xbrl/loc)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

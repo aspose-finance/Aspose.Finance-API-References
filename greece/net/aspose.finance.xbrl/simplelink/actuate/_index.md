@@ -1,14 +1,14 @@
 ---
-title: SimpleLink.Actuate
-second_title: Aspose.Finance for .NET API Reference
-description: SimpleLink ιδιοκτησία. Λαμβάνει ή ορίζει την ιδιότητα ενεργοποίησης απλής σύνδεσης.
+title: "Actuate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει το χαρακτηριστικό actuate του απλού συνδέσμου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/simplelink/actuate/
 ---
 ## SimpleLink.Actuate property
 
-Λαμβάνει ή ορίζει την ιδιότητα ενεργοποίησης απλής σύνδεσης.
+Αποκτά ή ορίζει το χαρακτηριστικό actuate του απλού συνδέσμου.
 
 ```csharp
 public string Actuate { get; set; }
@@ -16,8 +16,8 @@ public string Actuate { get; set; }
 
 ### Δείτε επίσης
 
-* class [SimpleLink](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../simplelink/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

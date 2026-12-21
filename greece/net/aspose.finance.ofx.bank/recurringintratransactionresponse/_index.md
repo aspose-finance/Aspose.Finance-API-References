@@ -1,14 +1,14 @@
 ---
-title: Class RecurringIntraTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.RecurringIntraTransactionResponse τάξη. Κατηγορία απόκρισης επαναλαμβανόμενων ενδοτραπεζικών συναλλαγών.
+title: "RecurringIntraTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης επαναλαμβανόμενης ενδοτραπεζικής συναλλαγής."
 type: docs
 weight: 620
 url: /el/net/aspose.finance.ofx.bank/recurringintratransactionresponse/
 ---
 ## RecurringIntraTransactionResponse class
 
-Κατηγορία απόκρισης επαναλαμβανόμενων ενδοτραπεζικών συναλλαγών.
+Κλάση απάντησης επαναλαμβανόμενης ενδοτραπεζικής συναλλαγής.
 
 ```csharp
 public class RecurringIntraTransactionResponse : AbstractTransactionResponse
@@ -16,24 +16,24 @@ public class RecurringIntraTransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RecurringIntraTransactionResponse](recurringintratransactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`RecurringIntraTransactionResponse` τάξη. |
+| [RecurringIntraTransactionResponse](recurringintratransactionresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`RecurringIntraTransactionResponse`](../recurringintratransactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [OfxExtension](../../aspose.finance.ofx.bank/recurringintratransactionresponse/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Response](../../aspose.finance.ofx.bank/recurringintratransactionresponse/response/) { get; set; } | Λαμβάνει ή ορίζει το[`RecurringIntraResponse`](../recurringintraresponse/) ή[`RecurringIntraModResponse`](../recurringintramodresponse/) ή[`RecurringIntraCancellationResponse`](../recurringintracancellationresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [OfxExtension](../../aspose.finance.ofx.bank/recurringintratransactionresponse/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Response](../../aspose.finance.ofx.bank/recurringintratransactionresponse/response) { get; set; } | Λαμβάνει ή ορίζει το [`RecurringIntraResponse`](../recurringintraresponse) ή [`RecurringIntraModResponse`](../recurringintramodresponse) ή [`RecurringIntraCancellationResponse`](../recurringintracancellationresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Earnings.Total
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings ιδιοκτησία. Λαμβάνει ή ορίζει το άθροισμα των κερδών από όλες τις πηγές κεφαλαίων.
+title: "Total"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σύνολο των κερδών από όλες τις πηγές κεφαλαίων."
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.investment/earnings/total/
 ---
 ## Earnings.Total property
 
-Λαμβάνει ή ορίζει το άθροισμα των κερδών από όλες τις πηγές κεφαλαίων.
+Λαμβάνει ή ορίζει το σύνολο των κερδών από όλες τις πηγές κεφαλαίων.
 
 ```csharp
 public string Total { get; set; }
@@ -16,8 +16,8 @@ public string Total { get; set; }
 
 ### Δείτε επίσης
 
-* class [Earnings](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../earnings/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRecurringPaymentRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.AbstractRecurringPaymentRequest τάξη. Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες που σχετίζονται με αιτήματα πληρωμής.
+title: "AbstractRecurringPaymentRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα επαναλαμβανόμενης πληρωμής."
 type: docs
 weight: 870
 url: /el/net/aspose.finance.ofx.billpay/abstractrecurringpaymentrequest/
 ---
 ## AbstractRecurringPaymentRequest class
 
-Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες που σχετίζονται με αιτήματα πληρωμής.
+Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα επαναλαμβανόμενης πληρωμής.
 
 ```csharp
 public abstract class AbstractRecurringPaymentRequest
@@ -16,7 +16,7 @@ public abstract class AbstractRecurringPaymentRequest
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

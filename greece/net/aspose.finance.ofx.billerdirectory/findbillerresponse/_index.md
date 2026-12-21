@@ -1,14 +1,14 @@
 ---
-title: Class FindBillerResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDirectory.FindBillerResponse τάξη. Εύρεση κλάσης απόκρισης χρεώστη.
+title: "FindBillerResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απάντησης εύρεσης χρεωστή."
 type: docs
 weight: 1870
 url: /el/net/aspose.finance.ofx.billerdirectory/findbillerresponse/
 ---
 ## FindBillerResponse class
 
-Εύρεση κλάσης απόκρισης χρεώστη.
+Κλάση απάντησης εύρεσης χρεωστή.
 
 ```csharp
 public class FindBillerResponse
@@ -16,20 +16,20 @@ public class FindBillerResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FindBillerResponse](findbillerresponse/)() | Αρχικοποιεί μια νέα παρουσία του`FindBillerResponse` τάξη. |
+| [FindBillerResponse](findbillerresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`FindBillerResponse`](../findbillerresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillerInfos](../../aspose.finance.ofx.billerdirectory/findbillerresponse/billerinfos/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillerInfo`](../billerinfo/) . |
-| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate/) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και την ώρα της τελευταίας προσθήκης ή τροποποίησης στις εγγραφές στον κατάλογο, είτε αποτελούν μέρος αυτής της απάντησης είτε όχι. |
+| [BillerInfos](../../aspose.finance.ofx.billerdirectory/findbillerresponse/billerinfos) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`BillerInfo`](../billerinfo). |
+| [UpdateDate](../../aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate) { get; set; } | Λαμβάνει ή ορίζει την ημερομηνία και ώρα της τελευταίας προσθήκης ή τροποποίησης των εγγραφών στον κατάλογο, είτε μέρος αυτής της απόκρισης είτε όχι. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.FinancialInstitution
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοFinancialInstitution .
+title: "FinancialInstitution"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το FinancialInstitutionaspose.finance.ofx.signon/signonrequest/financialinstitution."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.ofx.signon/signonrequest/financialinstitution/
 ---
 ## SignonRequest.FinancialInstitution property
 
-Λαμβάνει ή ορίζει το`FinancialInstitution` .
+Λαμβάνει ή ορίζει το `FinancialInstitution`.
 
 ```csharp
 public FinancialInstitution FinancialInstitution { get; set; }
@@ -16,9 +16,9 @@ public FinancialInstitution FinancialInstitution { get; set; }
 
 ### Δείτε επίσης
 
-* class [FinancialInstitution](../../financialinstitution/)
-* class [SignonRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

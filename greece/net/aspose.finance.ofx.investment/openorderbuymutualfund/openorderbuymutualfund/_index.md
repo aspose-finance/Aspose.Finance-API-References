@@ -1,14 +1,14 @@
 ---
-title: OpenOrderBuyMutualFund.OpenOrderBuyMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderBuyMutualFund κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουOpenOrderBuyMutualFund τάξη.
+title: "OpenOrderBuyMutualFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της OpenOrderBuyMutualFundaspose.finance.ofx.investment/openorderbuymutualfund κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/openorderbuymutualfund/openorderbuymutualfund/
 ---
 ## OpenOrderBuyMutualFund constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`OpenOrderBuyMutualFund`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της [`OpenOrderBuyMutualFund`](../../openorderbuymutualfund) κλάσης.
 
 ```csharp
 public OpenOrderBuyMutualFund()
@@ -16,8 +16,8 @@ public OpenOrderBuyMutualFund()
 
 ### Δείτε επίσης
 
-* class [OpenOrderBuyMutualFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OpenOrderBuyMutualFund](../../openorderbuymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

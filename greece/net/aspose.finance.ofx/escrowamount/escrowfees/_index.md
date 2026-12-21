@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowFees
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowAmount ιδιοκτησία. Λαμβάνει ή καθορίζει το ποσό των προμηθειών που παρακρατούνται στο Escrow.
+title: "EscrowFees"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό των τελών που έχουν αποθηκευτεί σε Escrow."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/escrowamount/escrowfees/
 ---
 ## EscrowAmount.EscrowFees property
 
-Λαμβάνει ή καθορίζει το ποσό των προμηθειών που παρακρατούνται στο Escrow.
+Λαμβάνει ή ορίζει το ποσό των τελών που έχουν αποθηκευτεί σε Escrow.
 
 ```csharp
 public string EscrowFees { get; set; }
@@ -16,8 +16,8 @@ public string EscrowFees { get; set; }
 
 ### Δείτε επίσης
 
-* class [EscrowAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../escrowamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

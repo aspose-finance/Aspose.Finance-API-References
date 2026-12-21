@@ -1,14 +1,14 @@
 ---
-title: PaymentCancelResponse.PaymentCancelResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentCancelResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPaymentCancelResponse τάξη.
+title: "PaymentCancelResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PaymentCancelResponseaspose.finance.ofx.billpay/paymentcancelresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/paymentcancelresponse/paymentcancelresponse/
 ---
 ## PaymentCancelResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PaymentCancelResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PaymentCancelResponse`](../../paymentcancelresponse).
 
 ```csharp
 public PaymentCancelResponse()
@@ -16,8 +16,8 @@ public PaymentCancelResponse()
 
 ### Δείτε επίσης
 
-* class [PaymentCancelResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentcancelresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentCancelResponse](../../paymentcancelresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

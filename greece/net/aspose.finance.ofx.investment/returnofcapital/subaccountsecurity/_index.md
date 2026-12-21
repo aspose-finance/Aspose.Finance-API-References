@@ -1,14 +1,14 @@
 ---
-title: ReturnOfCapital.SubAccountSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: ReturnOfCapital ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο δευτερεύοντος λογαριασμού για την ασφάλεια.
+title: "SubAccountSecurity"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο υπολογαριασμού για το security."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.investment/returnofcapital/subaccountsecurity/
 ---
 ## ReturnOfCapital.SubAccountSecurity property
 
-Λαμβάνει ή ορίζει τον τύπο δευτερεύοντος λογαριασμού για την ασφάλεια.
+Λαμβάνει ή ορίζει τον τύπο υπολογαριασμού για το security.
 
 ```csharp
 public SubAccountEnum SubAccountSecurity { get; set; }
@@ -16,9 +16,9 @@ public SubAccountEnum SubAccountSecurity { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [ReturnOfCapital](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

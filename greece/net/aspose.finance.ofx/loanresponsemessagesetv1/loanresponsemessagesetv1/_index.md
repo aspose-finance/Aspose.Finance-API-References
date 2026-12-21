@@ -1,14 +1,14 @@
 ---
-title: LoanResponseMessageSetV1.LoanResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: LoanResponseMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanResponseMessageSetV1 τάξη.
+title: "LoanResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης LoanResponseMessageSetV1aspose.finance.ofx/loanresponsemessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/loanresponsemessagesetv1/loanresponsemessagesetv1/
 ---
 ## LoanResponseMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanResponseMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`LoanResponseMessageSetV1`](../../loanresponsemessagesetv1).
 
 ```csharp
 public LoanResponseMessageSetV1()
@@ -16,8 +16,8 @@ public LoanResponseMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [LoanResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

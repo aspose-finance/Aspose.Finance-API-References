@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.PeriodStartDate
-second_title: Aspose.Finance for .NET API Reference
-description: ContextPeriod ιδιοκτησία. Λαμβάνει ή ορίζει την ημερομηνία έναρξης περιόδου.
+title: "PeriodStartDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει ή ορίζει την ημερομηνία έναρξης περιόδου."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/contextperiod/periodstartdate/
 ---
 ## ContextPeriod.PeriodStartDate property
 
-Λαμβάνει ή ορίζει την ημερομηνία έναρξης περιόδου.
+Επιστρέφει ή ορίζει την ημερομηνία έναρξης περιόδου.
 
 ```csharp
 public DateTime PeriodStartDate { get; set; }
@@ -16,8 +16,8 @@ public DateTime PeriodStartDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

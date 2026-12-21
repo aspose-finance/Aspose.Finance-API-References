@@ -1,14 +1,14 @@
 ---
-title: RecurringInstructions.Frequency
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInstructions ιδιοκτησία. Λαμβάνει ή ρυθμίζει τη συχνότητα.
+title: "Frequency"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συχνότητα."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/recurringinstructions/frequency/
 ---
 ## RecurringInstructions.Frequency property
 
-Λαμβάνει ή ρυθμίζει τη συχνότητα.
+Λαμβάνει ή ορίζει τη συχνότητα.
 
 ```csharp
 public FrequencyEnum Frequency { get; set; }
@@ -16,9 +16,9 @@ public FrequencyEnum Frequency { get; set; }
 
 ### Δείτε επίσης
 
-* enum [FrequencyEnum](../../frequencyenum/)
-* class [RecurringInstructions](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../recurringinstructions/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [FrequencyEnum](../../frequencyenum)
+* class [RecurringInstructions](../../recurringinstructions)
+* namespace [Aspose.Finance.Ofx](../../recurringinstructions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PresentmentNameAddress.PostalCode
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentNameAddress ιδιοκτησία. Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα του πελάτη.
+title: "Ταχυδρομικός Κώδικας"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον ταχυδρομικό κώδικα του πελάτη."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx/presentmentnameaddress/postalcode/
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentNameAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

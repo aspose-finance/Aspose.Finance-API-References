@@ -1,14 +1,14 @@
 ---
-title: Employee.MiddleName
-second_title: Aspose.Finance for .NET API Reference
-description: Employee ιδιοκτησία. Λαμβάνει ή ορίζει το μεσαίο όνομα ή το αρχικό του υπαλλήλου
+title: "Μεσαίο Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το μεσαίο όνομα ή αρχικό του υπαλλήλου"
 type: docs
 weight: 90
 url: /el/net/aspose.finance.ofx.taxw2/employee/middlename/
 ---
 ## Employee.MiddleName property
 
-Λαμβάνει ή ορίζει το μεσαίο όνομα ή το αρχικό του υπαλλήλου,
+Λαμβάνει ή ορίζει το μεσαίο όνομα ή αρχικό του υπαλλήλου,
 
 ```csharp
 public string MiddleName { get; set; }
@@ -16,8 +16,8 @@ public string MiddleName { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Tax1098_V100.LenderAddress
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τοLenderAddress .
+title: "LenderAddress"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το LenderAddressaspose.finance.ofx.tax1098/tax1098_v100/lenderaddress."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.tax1098/tax1098_v100/lenderaddress/
 ---
 ## Tax1098_V100.LenderAddress property
 
-Λαμβάνει ή ορίζει το`LenderAddress` .
+Λαμβάνει ή ορίζει το `LenderAddress`.
 
 ```csharp
 public LenderAddress LenderAddress { get; set; }
@@ -16,9 +16,9 @@ public LenderAddress LenderAddress { get; set; }
 
 ### Δείτε επίσης
 
-* class [LenderAddress](../../lenderaddress/)
-* class [Tax1098_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

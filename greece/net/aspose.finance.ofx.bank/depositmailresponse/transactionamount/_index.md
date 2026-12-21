@@ -1,7 +1,7 @@
 ---
-title: DepositMailResponse.TransactionAmount
-second_title: Aspose.Finance for .NET API Reference
-description: DepositMailResponse ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό της κατάθεσης.
+title: "TransactionAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό της κατάθεσης."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.bank/depositmailresponse/transactionamount/
@@ -16,8 +16,8 @@ public string TransactionAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [DepositMailResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

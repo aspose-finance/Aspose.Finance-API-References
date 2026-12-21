@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderBuyStock
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyStock τάξη. Ανοικτή εντολή αγοράς μετοχών κατηγορία.
+title: "OpenOrderBuyStock"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανοιχτή εντολή αγοράς μετοχής κατηγορίας."
 type: docs
 weight: 3270
 url: /el/net/aspose.finance.ofx.investment/openorderbuystock/
 ---
 ## OpenOrderBuyStock class
 
-Ανοικτή εντολή αγοράς μετοχών κατηγορία.
+Ανοιχτή εντολή αγοράς μετοχής κατηγορίας.
 
 ```csharp
 public class OpenOrderBuyStock : AbstractOpenOrder
@@ -16,21 +16,21 @@ public class OpenOrderBuyStock : AbstractOpenOrder
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenOrderBuyStock](openorderbuystock/)() | Αρχικοποιεί μια νέα παρουσία του`OpenOrderBuyStock` τάξη. |
+| [OpenOrderBuyStock](openorderbuystock)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`OpenOrderBuyStock`](../openorderbuystock). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Λαμβάνει ή ορίζει το[`GeneralOpenOrder`](../generalopenorder/) . |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο αγοράς. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Λαμβάνει ή ορίζει το [`GeneralOpenOrder`](../generalopenorder). |
 
 ### Δείτε επίσης
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

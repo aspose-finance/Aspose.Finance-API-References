@@ -1,14 +1,14 @@
 ---
-title: Class LoanPaymentAmount
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.LoanPaymentAmount τάξη. Κατηγορία ποσού πληρωμής δανείου.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση ποσού πληρωμής δανείου."
 type: docs
 weight: 4090
 url: /el/net/aspose.finance.ofx/loanpaymentamount/
 ---
 ## LoanPaymentAmount class
 
-Κατηγορία ποσού πληρωμής δανείου.
+Κλάση ποσού πληρωμής δανείου.
 
 ```csharp
 public class LoanPaymentAmount
@@ -16,23 +16,23 @@ public class LoanPaymentAmount
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanPaymentAmount](loanpaymentamount/)() | Αρχικοποιεί μια νέα παρουσία του`LoanPaymentAmount` τάξη. |
+| [LoanPaymentAmount](loanpaymentamount)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`LoanPaymentAmount`](../loanpaymentamount). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount/) { get; set; } | Λαμβάνει ή ορίζει το[`EscrowAmount`](./escrowamount/) για στεγαστικά δάνεια. |
-| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount/) { get; set; } | Λαμβάνει ή ορίζει τις καθυστερημένες χρεώσεις. |
-| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype/) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πληρωμής. |
-| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount/) { get; set; } | Λαμβάνει ή ορίζει το επόμενο ποσό πληρωμής δανείου. |
-| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate/) { get; set; } | Λαμβάνει ή ορίζει την επόμενη ημερομηνία λήξης πληρωμής |
+| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount) { get; set; } | Λαμβάνει ή ορίζει το [`EscrowAmount`](./escrowamount) για υποθήκες. |
+| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount) { get; set; } | Λαμβάνει ή ορίζει τα καθυστερημένα τέλη. |
+| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype) { get; set; } | Λαμβάνει ή ορίζει τον τύπο πληρωμής. |
+| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount) { get; set; } | Λαμβάνει ή ορίζει το επόμενο ποσό πληρωμής δανείου. |
+| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate) { get; set; } | Λαμβάνει ή ορίζει την επόμενη ημερομηνία λήξης πληρωμής |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

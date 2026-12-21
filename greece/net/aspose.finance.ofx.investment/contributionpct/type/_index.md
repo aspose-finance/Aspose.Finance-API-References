@@ -1,7 +1,7 @@
 ---
-title: ContributionPct.Type
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionPct ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο ποσοστού συνεισφοράς.
+title: "Τύπος"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο ποσοστού συνεισφοράς."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/contributionpct/type/
@@ -16,9 +16,9 @@ public ContributionPctTypeEnum Type { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ContributionPctTypeEnum](../../contributionpcttypeenum/)
-* class [ContributionPct](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributionpct/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ContributionPctTypeEnum](../../contributionpcttypeenum)
+* class [ContributionPct](../../contributionpct)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

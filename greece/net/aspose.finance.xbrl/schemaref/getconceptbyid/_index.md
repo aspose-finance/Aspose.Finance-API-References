@@ -1,7 +1,7 @@
 ---
-title: SchemaRef.GetConceptById
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef μέθοδος. Λαμβάνει την έννοια που έχει το καθορισμένο αναγνωριστικό.
+title: "GetConceptById"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια που έχει το καθορισμένο αναγνωριστικό."
 type: docs
 weight: 100
 url: /el/net/aspose.finance.xbrl/schemaref/getconceptbyid/
@@ -18,15 +18,15 @@ public Concept GetConceptById(string conceptId)
 | --- | --- | --- |
 | conceptId | String | Αναγνωριστικό έννοιας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ιδέα.
+Η έννοια.
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

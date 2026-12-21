@@ -1,14 +1,14 @@
 ---
-title: ArcroleReference.ArcroleUri
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleReference ιδιοκτησία. Λαμβάνει το URI arcrole.
+title: "ArcroleUri"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το URI του arcrole."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
 ---
 ## ArcroleReference.ArcroleUri property
 
-Λαμβάνει το URI arcrole.
+Λαμβάνει το URI του arcrole.
 
 ```csharp
 public Uri ArcroleUri { get; }
@@ -16,8 +16,8 @@ public Uri ArcroleUri { get; }
 
 ### Δείτε επίσης
 
-* class [ArcroleReference](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arcrolereference/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

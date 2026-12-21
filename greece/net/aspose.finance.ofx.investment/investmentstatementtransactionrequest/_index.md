@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentStatementTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementTransactionRequest τάξη. Αίτημα συναλλαγής δήλωσης επένδυσης class
+title: "InvestmentStatementTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Investment statement transaction request κλάση"
 type: docs
 weight: 3140
 url: /el/net/aspose.finance.ofx.investment/investmentstatementtransactionrequest/
 ---
 ## InvestmentStatementTransactionRequest class
 
-Αίτημα συναλλαγής δήλωσης επένδυσης class
+Investment statement transaction request κλάση
 
 ```csharp
 public class InvestmentStatementTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class InvestmentStatementTransactionRequest : AbstractTransactionRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentStatementTransactionRequest](investmentstatementtransactionrequest/)() | Αρχικοποιεί μια νέα παρουσία του`InvestmentStatementTransactionRequest` τάξη. |
+| [InvestmentStatementTransactionRequest](investmentstatementtransactionrequest)() | Αρχικοποιεί ένα νέο παράδειγμα της κλάσης [`InvestmentStatementTransactionRequest`](../investmentstatementtransactionrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [InvestmentStatementRequest](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/investmentstatementrequest/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentStatementRequest`](./investmentstatementrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/ofxextension/) { get; set; } | Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης συναλλαγής. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [InvestmentStatementRequest](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/investmentstatementrequest) { get; set; } | Ανακτά ή ορίζει το [`InvestmentStatementRequest`](./investmentstatementrequest). |
+| [OfxExtension](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/ofxextension) { get; set; } | Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Λαμβάνει ή ορίζει τον αριθμό εξουσιοδότησης της συναλλαγής. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

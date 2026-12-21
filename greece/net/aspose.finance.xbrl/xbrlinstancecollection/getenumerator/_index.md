@@ -1,28 +1,28 @@
 ---
-title: XbrlInstanceCollection.GetEnumerator
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "GetEnumerator"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει έναν enumerator που διατρέχει τη συλλογή."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl/xbrlinstancecollection/getenumerator/
 ---
 ## XbrlInstanceCollection.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν enumerator που διατρέχει τη συλλογή.
 
 ```csharp
 public IEnumerator<XbrlInstance> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για την επανάληψη στη συλλογή.
 
 ### Δείτε επίσης
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

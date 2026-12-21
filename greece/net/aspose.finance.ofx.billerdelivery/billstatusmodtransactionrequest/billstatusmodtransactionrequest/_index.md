@@ -1,14 +1,14 @@
 ---
-title: BillStatusModTransactionRequest.BillStatusModTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: BillStatusModTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBillStatusModTransactionRequest τάξη.
+title: "BillStatusModTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης BillStatusModTransactionRequestaspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodtransactionrequest/
 ---
 ## BillStatusModTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BillStatusModTransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`BillStatusModTransactionRequest`](../../billstatusmodtransactionrequest).
 
 ```csharp
 public BillStatusModTransactionRequest()
@@ -16,8 +16,8 @@ public BillStatusModTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [BillStatusModTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillStatusModTransactionRequest](../../billstatusmodtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

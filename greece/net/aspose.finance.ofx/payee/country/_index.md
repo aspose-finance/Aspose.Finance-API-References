@@ -1,14 +1,14 @@
 ---
-title: Payee.Country
-second_title: Aspose.Finance for .NET API Reference
-description: Payee ιδιοκτησία. Λαμβάνει ή ορίζει τη χώρα του δικαιούχου πληρωμής κωδικό χώρας 3 γραμμάτων από ISO/DIS3166.
+title: "Χώρα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τριψήφιο κωδικό χώρας του δικαιούχου από το ISO/DIS-3166."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx/payee/country/
 ---
 ## Payee.Country property
 
-Λαμβάνει ή ορίζει τη χώρα του δικαιούχου πληρωμής, κωδικό χώρας 3 γραμμάτων από ISO/DIS-3166.
+Λαμβάνει ή ορίζει τη χώρα του δικαιούχου, κωδικός χώρας 3 γραμμάτων σύμφωνα με το ISO/DIS-3166.
 
 ```csharp
 public string Country { get; set; }
@@ -16,8 +16,8 @@ public string Country { get; set; }
 
 ### Δείτε επίσης
 
-* class [Payee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../payee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

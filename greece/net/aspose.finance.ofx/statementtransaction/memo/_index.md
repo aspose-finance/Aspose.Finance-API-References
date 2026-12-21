@@ -1,7 +1,7 @@
 ---
-title: StatementTransaction.Memo
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τις επιπλέον πληροφορίες.
+title: "Memo"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις επιπλέον πληροφορίες."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx/statementtransaction/memo/
@@ -16,8 +16,8 @@ public string Memo { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../statementtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

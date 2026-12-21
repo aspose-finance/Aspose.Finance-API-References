@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSet.InvestmentStatementMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSet κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentStatementMessageSet τάξη.
+title: "InvestmentStatementMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InvestmentStatementMessageSetaspose.finance.ofx.profile/investmentstatementmessageset."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessageset/
 ---
 ## InvestmentStatementMessageSet constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentStatementMessageSet`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentStatementMessageSet`](../../investmentstatementmessageset).
 
 ```csharp
 public InvestmentStatementMessageSet()
@@ -16,8 +16,8 @@ public InvestmentStatementMessageSet()
 
 ### Δείτε επίσης
 
-* class [InvestmentStatementMessageSet](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../investmentstatementmessageset/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSet](../../investmentstatementmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

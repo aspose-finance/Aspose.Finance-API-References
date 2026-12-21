@@ -1,14 +1,14 @@
 ---
-title: Currency.CurSym
-second_title: Aspose.Finance for .NET API Reference
-description: Currency ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό νομίσματος.
+title: "CurSym"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό του νομίσματος."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx/currency/cursym/
 ---
 ## Currency.CurSym property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό νομίσματος.
+Λαμβάνει ή ορίζει το αναγνωριστικό του νομίσματος.
 
 ```csharp
 public CurrencyEnum CurSym { get; set; }
@@ -16,9 +16,9 @@ public CurrencyEnum CurSym { get; set; }
 
 ### Δείτε επίσης
 
-* enum [CurrencyEnum](../../currencyenum/)
-* class [Currency](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../currency/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../currencyenum)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

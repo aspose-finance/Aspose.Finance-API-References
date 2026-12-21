@@ -1,14 +1,14 @@
 ---
-title: CreditLineInfoType.MinPaymentDue
-second_title: Aspose.Finance for .NET API Reference
-description: CreditLineInfoType ιδιοκτησία. Λαμβάνει ή ορίζει το ελάχιστο οφειλόμενο ποσό.
+title: "MinPaymentDue"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ελάχιστο ποσό που οφείλεται."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/creditlineinfotype/minpaymentdue/
 ---
 ## CreditLineInfoType.MinPaymentDue property
 
-Λαμβάνει ή ορίζει το ελάχιστο οφειλόμενο ποσό.
+Λαμβάνει ή ορίζει το ελάχιστο ποσό που οφείλεται.
 
 ```csharp
 public string MinPaymentDue { get; set; }
@@ -16,8 +16,8 @@ public string MinPaymentDue { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditLineInfoType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

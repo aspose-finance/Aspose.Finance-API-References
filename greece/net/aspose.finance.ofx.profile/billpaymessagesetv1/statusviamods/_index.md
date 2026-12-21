@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.StatusViaMods
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSetV1 ιδιοκτησία. Εάν αληθεύει ο διακομιστής υποστηρίζει την επικοινωνία των αλλαγών κατάστασης πληρωμής που εκκινούνται από διακομιστή μέσω του μηνύματος PaymentModResponse.
+title: "StatusViaMods"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εάν είναι αληθές, ο διακομιστής υποστηρίζει την επικοινωνία αλλαγών κατάστασης πληρωμής που ξεκινούν από τον διακομιστή μέσω του μηνύματος PaymentModResponse."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.ofx.profile/billpaymessagesetv1/statusviamods/
 ---
 ## BillPayMessageSetV1.StatusViaMods property
 
-Εάν αληθεύει, ο διακομιστής υποστηρίζει την επικοινωνία των αλλαγών κατάστασης πληρωμής που εκκινούνται από διακομιστή μέσω του μηνύματος PaymentModResponse.
+Εάν είναι true, ο διακομιστής υποστηρίζει την επικοινωνία αλλαγών κατάστασης πληρωμής που ξεκινούν από τον διακομιστή μέσω του μηνύματος !:PaymentModResponse.
 
 ```csharp
 public bool StatusViaMods { get; set; }
@@ -16,8 +16,8 @@ public bool StatusViaMods { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillPayMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.State
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo ιδιοκτησία. Λαμβάνει ή ρυθμίζει την κατάσταση του χρεώστη.
+title: "State"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πολιτεία του χρεωστού."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.ofx.billerdirectory/billerinfo/state/
 ---
 ## BillerInfo.State property
 
-Λαμβάνει ή ρυθμίζει την κατάσταση του χρεώστη.
+Λαμβάνει ή ορίζει την πολιτεία του χρεωστή.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Δείτε επίσης
 
-* class [BillerInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

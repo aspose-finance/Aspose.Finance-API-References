@@ -1,14 +1,14 @@
 ---
-title: AccountInfoTransactionResponse.AccountInfoTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: AccountInfoTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουAccountInfoTransactionResponse τάξη.
+title: "AccountInfoTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης AccountInfoTransactionResponseaspose.finance.ofx.signup/accountinfotransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signup/accountinfotransactionresponse/accountinfotransactionresponse/
 ---
 ## AccountInfoTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`AccountInfoTransactionResponse`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`AccountInfoTransactionResponse`](../../accountinfotransactionresponse).
 
 ```csharp
 public AccountInfoTransactionResponse()
@@ -16,8 +16,8 @@ public AccountInfoTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [AccountInfoTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountInfoTransactionResponse](../../accountinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

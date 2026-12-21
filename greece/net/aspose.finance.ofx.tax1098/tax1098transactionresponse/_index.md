@@ -1,7 +1,7 @@
 ---
-title: Class Tax1098TransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1098.Tax1098TransactionResponse τάξη. Κλάση απόκρισης συναλλαγής Tax 1098.
+title: "Tax1098TransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης συναλλαγής Tax 1098."
 type: docs
 weight: 5850
 url: /el/net/aspose.finance.ofx.tax1098/tax1098transactionresponse/
@@ -16,23 +16,23 @@ public class Tax1098TransactionResponse : AbstractTransactionResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1098TransactionResponse](tax1098transactionresponse/)() | Αρχικοποιεί μια νέα παρουσία του`Tax1098TransactionResponse` τάξη. |
+| [Tax1098TransactionResponse](tax1098transactionresponse)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`Tax1098TransactionResponse`](../tax1098transactionresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που πρέπει να επαναληφθούν στην απάντηση συναλλαγής |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Λαμβάνει ή ορίζει το[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [Tax1098Response](../../aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098response/) { get; set; } | Λαμβάνει ή ορίζει το[`Tax1098Response`](./tax1098response/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Λαμβάνει ή ορίζει το καθολικά μοναδικό αναγνωριστικό που έχει εκχωρηθεί από τον πελάτη για αυτήν τη συναλλαγή. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Λαμβάνει ή ορίζει τα δεδομένα που θα επαναληφθούν στην απόκριση της συναλλαγής |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Λαμβάνει ή ορίζει το [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [Tax1098Response](../../aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098response) { get; set; } | Λαμβάνει ή ορίζει το [`Tax1098Response`](./tax1098response). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Λαμβάνει ή ορίζει το από τον πελάτη καθορισμένο παγκοσμίως μοναδικό αναγνωριστικό για αυτή τη συναλλαγή. |
 
 ### Δείτε επίσης
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

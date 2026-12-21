@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.PastDueAmount
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing ιδιοκτησία. Λαμβάνει ή ορίζει το ποσό του MinPaymentDue εάν υπάρχει το οποίο αντικατοπτρίζει ένα ποσό καθυστέρησης.
+title: "PastDueAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του MinPaymentDue εάν υπάρχει, το οποίο αντικατοπτρίζει ένα ποσό σε καθυστέρηση."
 type: docs
 weight: 240
 url: /el/net/aspose.finance.ofx.creditcard/creditcardclosing/pastdueamount/
 ---
 ## CreditCardClosing.PastDueAmount property
 
-Λαμβάνει ή ορίζει το ποσό του MinPaymentDue, εάν υπάρχει, το οποίο αντικατοπτρίζει ένα ποσό καθυστέρησης.
+Λαμβάνει ή ορίζει το ποσό του MinPaymentDue, εάν υπάρχει, το οποίο αντικατοπτρίζει ένα καθυστερημένο ποσό.
 
 ```csharp
 public string PastDueAmount { get; set; }
@@ -16,8 +16,8 @@ public string PastDueAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditCardClosing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

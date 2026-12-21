@@ -1,14 +1,14 @@
 ---
-title: PayerAddress.City
-second_title: Aspose.Finance for .NET API Reference
-description: PayerAddress ιδιοκτησία. Λαμβάνει ή ορίζει την πόλη πληρωμής.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη του πληρωτή."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.tax1099/payeraddress/city/
 ---
 ## PayerAddress.City property
 
-Λαμβάνει ή ορίζει την πόλη πληρωμής.
+Λαμβάνει ή ορίζει την πόλη του πληρωτή.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [PayerAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

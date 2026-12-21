@@ -1,14 +1,14 @@
 ---
-title: InterTransferMessageSetV1.InterTransferMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransferMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInterTransferMessageSetV1 τάξη.
+title: "InterTransferMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης InterTransferMessageSetV1aspose.finance.ofx.profile/intertransfermessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/intertransfermessagesetv1/intertransfermessagesetv1/
 ---
 ## InterTransferMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InterTransferMessageSetV1`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InterTransferMessageSetV1`](../../intertransfermessagesetv1).
 
 ```csharp
 public InterTransferMessageSetV1()
@@ -16,8 +16,8 @@ public InterTransferMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [InterTransferMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

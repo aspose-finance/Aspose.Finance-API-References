@@ -1,14 +1,14 @@
 ---
-title: Withdrawals.Withdrawals
-second_title: Aspose.Finance for .NET API Reference
-description: Withdrawals κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWithdrawals τάξη.
+title: "Withdrawals"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του Withdrawalsaspose.finance.ofx.investment/withdrawals κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/withdrawals/withdrawals/
 ---
 ## Withdrawals constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Withdrawals`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`Withdrawals`](../../withdrawals) κλάσης.
 
 ```csharp
 public Withdrawals()
@@ -16,8 +16,8 @@ public Withdrawals()
 
 ### Δείτε επίσης
 
-* class [Withdrawals](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSetV1.PendingAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: CreditcardMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει την υποστηριζόμενη σημαία λήψης της συναλλαγής σε εκκρεμότητα η προεπιλογή είναι ψευδής.
+title: "PendingAvailable"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη σημαία υποστήριξης λήψης εκκρεμών συναλλαγών, η προεπιλογή είναι false."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable/
 ---
 ## CreditcardMessageSetV1.PendingAvailable property
 
-Λαμβάνει ή ορίζει την υποστηριζόμενη σημαία λήψης της συναλλαγής σε εκκρεμότητα, η προεπιλογή είναι ψευδής.
+Λαμβάνει ή ορίζει τη σημαία υποστήριξης λήψης εκκρεμών συναλλαγών, προεπιλογή false.
 
 ```csharp
 public bool PendingAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool PendingAvailable { get; set; }
 
 ### Δείτε επίσης
 
-* class [CreditcardMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

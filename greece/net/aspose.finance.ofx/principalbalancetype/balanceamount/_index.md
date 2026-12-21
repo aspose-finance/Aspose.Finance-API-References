@@ -1,14 +1,14 @@
 ---
-title: PrincipalBalanceType.BalanceAmount
-second_title: Aspose.Finance for .NET API Reference
-description: PrincipalBalanceType ιδιοκτησία. Λαμβάνει ή ορίζει το τρέχον υπόλοιπο κεφαλαίου του δανείου
+title: "BalanceAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το τρέχον κύριο υπόλοιπο δανείου"
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/principalbalancetype/balanceamount/
 ---
 ## PrincipalBalanceType.BalanceAmount property
 
-Λαμβάνει ή ορίζει το τρέχον υπόλοιπο κεφαλαίου του δανείου
+Λαμβάνει ή ορίζει το τρέχον κύριο υπόλοιπο δανείου
 
 ```csharp
 public string BalanceAmount { get; set; }
@@ -16,8 +16,8 @@ public string BalanceAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [PrincipalBalanceType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../principalbalancetype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

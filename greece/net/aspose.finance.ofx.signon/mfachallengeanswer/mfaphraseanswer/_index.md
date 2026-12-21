@@ -1,7 +1,7 @@
 ---
-title: MFAChallengeAnswer.MFAPhraseAnswer
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeAnswer ιδιοκτησία. Λαμβάνει ή ορίζει την απάντηση του χρήστη στην ερώτηση πρόκλησης.
+title: "MFAPhraseAnswer"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την απάντηση του χρήστη στην ερώτηση πρόκλησης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/
@@ -16,8 +16,8 @@ public string MFAPhraseAnswer { get; set; }
 
 ### Δείτε επίσης
 
-* class [MFAChallengeAnswer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MFAChallengeAnswer](../../mfachallengeanswer)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeanswer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

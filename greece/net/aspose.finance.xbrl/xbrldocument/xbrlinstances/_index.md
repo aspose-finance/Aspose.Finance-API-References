@@ -1,14 +1,14 @@
 ---
-title: XbrlDocument.XbrlInstances
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlDocument ιδιοκτησία. Λαμβάνει συλλογή παρουσίας XBRL
+title: "XbrlInstances"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή των αντικειμένων XBRL."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/xbrldocument/xbrlinstances/
 ---
 ## XbrlDocument.XbrlInstances property
 
-Λαμβάνει συλλογή παρουσίας XBRL
+Λαμβάνει τη συλλογή των αντικειμένων XBRL.
 
 ```csharp
 public XbrlInstanceCollection XbrlInstances { get; }
@@ -16,9 +16,9 @@ public XbrlInstanceCollection XbrlInstances { get; }
 
 ### Δείτε επίσης
 
-* class [XbrlInstanceCollection](../../xbrlinstancecollection/)
-* class [XbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Node.FirstChild
-second_title: Aspose.Finance for .NET API Reference
-description: Node ιδιοκτησία. Λαμβάνει το πρώτο παιδί αυτού του κόμβου. Εάν δεν υπάρχει τέτοιος κόμβος αυτός επιστρέφει null.
+title: "FirstChild"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει το πρώτο παιδί αυτού του κόμβου. Εάν δεν υπάρχει τέτοιος κόμβος, επιστρέφει null."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.dom/node/firstchild/
 ---
 ## Node.FirstChild property
 
-Λαμβάνει το πρώτο παιδί αυτού του κόμβου. Εάν δεν υπάρχει τέτοιος κόμβος, αυτός επιστρέφει null.
+Λαμβάνει το πρώτο παιδί αυτού του κόμβου. Εάν δεν υπάρχει τέτοιος κόμβος, επιστρέφει null.
 
 ```csharp
 public Node FirstChild { get; }
@@ -16,8 +16,8 @@ public Node FirstChild { get; }
 
 ### Δείτε επίσης
 
-* class [Node](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../node/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

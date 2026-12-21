@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.LoanInitialNumberPayments
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον αρχικό αριθμό πληρωμών δανείου.
+title: "LoanInitialNumberPayments"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αρχικό αριθμό των δόσεων του δανείου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/loanaccountinfo/loaninitialnumberpayments/
 ---
 ## LoanAccountInfo.LoanInitialNumberPayments property
 
-Λαμβάνει ή ορίζει τον αρχικό αριθμό πληρωμών δανείου.
+Λαμβάνει ή ορίζει τον αρχικό αριθμό των δόσεων του δανείου.
 
 ```csharp
 public string LoanInitialNumberPayments { get; set; }
@@ -16,8 +16,8 @@ public string LoanInitialNumberPayments { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

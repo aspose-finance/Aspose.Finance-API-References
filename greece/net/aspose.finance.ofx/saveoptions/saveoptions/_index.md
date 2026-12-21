@@ -1,7 +1,7 @@
 ---
-title: SaveOptions.SaveOptions
-second_title: Aspose.Finance for .NET API Reference
-description: SaveOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "SaveOptions"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/saveoptions/saveoptions/
@@ -16,8 +16,8 @@ public SaveOptions()
 
 ### Δείτε επίσης
 
-* class [SaveOptions](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../saveoptions/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Ofx](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

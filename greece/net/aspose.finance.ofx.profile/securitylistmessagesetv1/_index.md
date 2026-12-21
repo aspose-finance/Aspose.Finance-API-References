@@ -1,7 +1,7 @@
 ---
-title: Class SecurityListMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSetV1 τάξη. Έκδοση 1 του συνόλου μηνυμάτων πληροφοριών ασφαλείας.
+title: "SecurityListMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Έκδοση 1 του συνόλου μηνυμάτων πληροφοριών ασφαλείας."
 type: docs
 weight: 4780
 url: /el/net/aspose.finance.ofx.profile/securitylistmessagesetv1/
@@ -16,21 +16,21 @@ public class SecurityListMessageSetV1 : AbstractMessageSetVersion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityListMessageSetV1](securitylistmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`SecurityListMessageSetV1` τάξη. |
+| [SecurityListMessageSetV1](securitylistmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SecurityListMessageSetV1`](../securitylistmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Λαμβάνει ή ορίζει το[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [SecurityListRequestDownload](../../aspose.finance.ofx.profile/securitylistmessagesetv1/securitylistrequestdownload/) { get; set; } | Λαμβάνει ή ορίζει εάν ο διακομιστής FI ανταποκρίνεται σε αιτήματα λίστας ασφαλείας. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Λαμβάνει ή ορίζει το [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [SecurityListRequestDownload](../../aspose.finance.ofx.profile/securitylistmessagesetv1/securitylistrequestdownload) { get; set; } | Λαμβάνει ή ορίζει αν ο διακομιστής FI ανταποκρίνεται σε αιτήματα λίστας ασφαλείας. |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

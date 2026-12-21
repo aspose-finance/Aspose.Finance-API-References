@@ -1,14 +1,14 @@
 ---
-title: StatementEndTransactionRequest.StatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StatementEndTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει τοStatementEndRequest .
+title: "StatementEndRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το StatementEndRequestaspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest/
 ---
 ## StatementEndTransactionRequest.StatementEndRequest property
 
-Λαμβάνει ή ορίζει το`StatementEndRequest` .
+Λαμβάνει ή ορίζει το `StatementEndRequest`.
 
 ```csharp
 public StatementEndRequest StatementEndRequest { get; set; }
@@ -16,9 +16,9 @@ public StatementEndRequest StatementEndRequest { get; set; }
 
 ### Δείτε επίσης
 
-* class [StatementEndRequest](../../statementendrequest/)
-* class [StatementEndTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

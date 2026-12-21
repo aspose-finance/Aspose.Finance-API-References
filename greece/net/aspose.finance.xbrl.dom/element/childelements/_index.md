@@ -1,14 +1,14 @@
 ---
-title: Element.ChildElements
-second_title: Aspose.Finance for .NET API Reference
-description: Element ιδιοκτησία. Παίρνει τα θυγατρικά στοιχεία του στοιχείου.
+title: "ChildElements"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τα θυγατρικά στοιχεία του στοιχείου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl.dom/element/childelements/
 ---
 ## Element.ChildElements property
 
-Παίρνει τα θυγατρικά στοιχεία του στοιχείου.
+Λαμβάνει τα θυγατρικά στοιχεία του στοιχείου.
 
 ```csharp
 public ElementList ChildElements { get; }
@@ -16,9 +16,9 @@ public ElementList ChildElements { get; }
 
 ### Δείτε επίσης
 
-* class [ElementList](../../elementlist/)
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ElementList](../../elementlist)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

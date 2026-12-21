@@ -1,14 +1,14 @@
 ---
-title: ArcroleType.Definition
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleType ιδιοκτησία. Παίρνει τον ορισμό στοArcroleType .
+title: "Definition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τον ορισμό στο ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/arcroletype/definition/
 ---
 ## ArcroleType.Definition property
 
-Παίρνει τον ορισμό στο[`ArcroleType`](../) .
+Λαμβάνει τον ορισμό στο [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public string Definition { get; set; }
@@ -16,8 +16,8 @@ public string Definition { get; set; }
 
 ### Δείτε επίσης
 
-* class [ArcroleType](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arcroletype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.GetConceptByName
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef μέθοδος. Παίρνει την έννοια που έχει το καθορισμένο όνομα.
+title: "GetConceptByName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια που έχει το καθορισμένο όνομα."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.xbrl/schemaref/getconceptbyname/
 ---
 ## SchemaRef.GetConceptByName method
 
-Παίρνει την έννοια που έχει το καθορισμένο όνομα.
+Λαμβάνει την έννοια που έχει το καθορισμένο όνομα.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
@@ -18,15 +18,15 @@ public Concept GetConceptByName(string conceptName)
 | --- | --- | --- |
 | conceptName | String | Όνομα έννοιας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ιδέα.
+Η έννοια.
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../schemaref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

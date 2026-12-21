@@ -1,7 +1,7 @@
 ---
-title: DebtInfo.CallDate
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo ιδιοκτησία. Λαμβάνει ή ορίζει την επόμενη ημερομηνία κλήσης.
+title: "CallDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την επόμενη ημερομηνία κλήσης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.securitieslist/debtinfo/calldate/
@@ -16,8 +16,8 @@ public string CallDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [DebtInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

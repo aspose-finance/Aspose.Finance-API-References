@@ -1,14 +1,14 @@
 ---
-title: LoanMailRequest.LoanMailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanMailRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουLoanMailRequest τάξη.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της LoanMailRequestaspose.finance.ofx.loan/loanmailrequest κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.loan/loanmailrequest/loanmailrequest/
 ---
 ## LoanMailRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`LoanMailRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`LoanMailRequest`](../../loanmailrequest) κλάσης.
 
 ```csharp
 public LoanMailRequest()
@@ -16,8 +16,8 @@ public LoanMailRequest()
 
 ### Δείτε επίσης
 
-* class [LoanMailRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../loanmailrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanMailRequest](../../loanmailrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

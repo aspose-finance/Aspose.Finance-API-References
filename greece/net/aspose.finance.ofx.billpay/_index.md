@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillPay
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.BillPay"
+second_title: "Aspose.Finance για .NET API Αναφορά"
 description: 
 type: docs
 weight: 60
@@ -8,68 +8,68 @@ url: /el/net/aspose.finance.ofx.billpay/
 ---
 
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [AbstractPayeeRequest](./abstractpayeerequest/) | Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με αιτήματα δικαιούχου πληρωμής. |
-| [AbstractPayeeResponse](./abstractpayeeresponse/) | Αφηρημένη βασική κλάση για όλες τις τάξεις που σχετίζονται με την απόκριση δικαιούχου πληρωμής. |
-| [AbstractPaymentRequest](./abstractpaymentrequest/) | Αφηρημένη βασική κλάση για όλες τις κατηγορίες που σχετίζονται με αιτήματα πληρωμής. |
-| [AbstractPaymentResponse](./abstractpaymentresponse/) | Αφηρημένη βασική κλάση για όλες τις τάξεις που σχετίζονται με την απόκριση δικαιούχου πληρωμής. |
-| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest/) | Αφηρημένη βασική κλάση για όλες τις επαναλαμβανόμενες κατηγορίες που σχετίζονται με αιτήματα πληρωμής. |
-| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse/) | Αφηρημένη βασική κλάση για όλες τις τάξεις που σχετίζονται με επαναλαμβανόμενες απαντήσεις πληρωμής. |
-| [BillPubInfo](./billpubinfo/) | Πληροφορίες εκδότη τιμολογίου για την πληρωμή. |
-| [ExtendedPayee](./extendedpayee/) | Η κλάση κοινοποιεί ένα αναγνωριστικό δικαιούχου πληρωμής στον πελάτη. Περιέχει επίσης τις παραμέτρους της ημέρας επεξεργασίας για έναν δικαιούχο πληρωμής. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο πληρωμής του οποίου οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή, ακόμη και για δικαιούχους χωρίς πληρωμή. |
-| [ExtendedPayment](./extendedpayment/) | Η κλάση παρέχει στον δικαιούχο πληροφορίες για την εφαρμογή μιας πληρωμής σε πολλαπλά τιμολόγια. Είναι δομημένη ώστε να επιτρέπει την ηλεκτρονική επεξεργασία των δεδομένων τιμολογίου και επιτρέπει τον καθορισμό πολλαπλών τιμολογίων, καθώς και πολλαπλών στοιχείων γραμμής ανά τιμολόγιο. |
-| [ExtendedPaymentInvoice](./extendedpaymentinvoice/) | Εκτεταμένη κατηγορία τιμολογίου πληρωμής. |
-| [PayeeDeleteRequest](./payeedeleterequest/) | Κατηγορία αιτήματος διαγραφής δικαιούχου πληρωμής. |
-| [PayeeDeleteResponse](./payeedeleteresponse/) | Κατηγορία απόκρισης διαγραφής δικαιούχου πληρωμής. |
-| [PayeeModRequest](./payeemodrequest/) | Κατηγορία αιτήματος τροποποίησης δικαιούχου πληρωμής. |
-| [PayeeModResponse](./payeemodresponse/) | Κατηγορία απόκρισης τροποποίησης δικαιούχου πληρωμής. |
-| [PayeeRequest](./payeerequest/) | Κατηγορία αιτήματος προσθήκης δικαιούχου πληρωμής. |
-| [PayeeResponse](./payeeresponse/) | Κατηγορία απόκρισης προσθήκης δικαιούχου πληρωμής. |
-| [PayeeSyncRequest](./payeesyncrequest/) | Κατηγορία αιτήματος συγχρονισμού λίστας δικαιούχων. |
-| [PayeeSyncResponse](./payeesyncresponse/) | Κατηγορία απόκρισης συγχρονισμού λίστας δικαιούχων. |
-| [PayeeTransactionRequest](./payeetransactionrequest/) | Κατηγορία αιτήματος συναλλαγής δικαιούχου πληρωμής. |
-| [PayeeTransactionResponse](./payeetransactionresponse/) | Κατηγορία απόκρισης συναλλαγής δικαιούχου πληρωμής. |
-| [PaymentCancelRequest](./paymentcancelrequest/) | Κατηγορία αιτήματος ακύρωσης πληρωμής. |
-| [PaymentCancelResponse](./paymentcancelresponse/) | Κατηγορία απάντησης ακύρωσης πληρωμής. |
-| [PaymentInfo](./paymentinfo/) | Η κλάση Πληροφορίες πληρωμής χρησιμοποιείται για τον καθορισμό λεπτομερών πληροφοριών πληρωμής. Χρησιμοποιείται τόσο για μεμονωμένες πληρωμές όσο και για επαναλαμβανόμενες πληρωμές. |
-| [PaymentInquiryRequest](./paymentinquiryrequest/) | Κατηγορία αιτήματος αιτήματος κατάστασης πληρωμής. |
-| [PaymentInquiryResponse](./paymentinquiryresponse/) | Κατηγορία απάντησης ερωτήματος κατάστασης πληρωμής. |
-| [PaymentInquiryTransactionRequest](./paymentinquirytransactionrequest/) | Κατηγορία αιτήματος συναλλαγής ερωτήματος κατάστασης πληρωμής. |
-| [PaymentInquiryTransactionResponse](./paymentinquirytransactionresponse/) | Κατηγορία απάντησης συναλλαγής ερωτήματος κατάστασης πληρωμής. |
-| [PaymentMailRequest](./paymentmailrequest/) | Κατηγορία αιτήματος ηλεκτρονικού ταχυδρομείου πληρωμής. |
-| [PaymentMailResponse](./paymentmailresponse/) | Κατηγορία απάντησης ηλεκτρονικού ταχυδρομείου πληρωμής. |
-| [PaymentMailSyncRequest](./paymentmailsyncrequest/) | Κατηγορία αιτήματος συγχρονισμού αλληλογραφίας πληρωμής. |
-| [PaymentMailSyncResponse](./paymentmailsyncresponse/) | Κλάση απάντησης συγχρονισμού αλληλογραφίας πληρωμής. |
-| [PaymentMailTransactionRequest](./paymentmailtransactionrequest/) | Κατηγορία αιτήματος συναλλαγής μέσω email πληρωμής. |
-| [PaymentMailTransactionResponse](./paymentmailtransactionresponse/) | Κατηγορία απάντησης συναλλαγών μέσω ηλεκτρονικού ταχυδρομείου πληρωμής. |
-| [PaymentModRequest](./paymentmodrequest/) | Κατηγορία αιτήματος τροποποίησης πληρωμής. |
-| [PaymentModResponse](./paymentmodresponse/) | Κατηγορία απάντησης τροποποίησης πληρωμής. |
-| [PaymentProcessingStatus](./paymentprocessingstatus/) | Η κλάση περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια πληρωμή. Αυτή η κλάση προορίζεται να περιγράψει αλλαγές κατάστασης στη σχετική πληρωμή μετά τη δημιουργία. |
-| [PaymentRequest](./paymentrequest/) | Κατηγορία αιτήματος πληρωμής. |
-| [PaymentResponse](./paymentresponse/) | Κατηγορία απάντησης πληρωμής. |
-| [PaymentSyncRequest](./paymentsyncrequest/) | Κατηγορία αιτήματος συγχρονισμού πληρωμών. |
-| [PaymentSyncResponse](./paymentsyncresponse/) | Κλάση απόκρισης συγχρονισμού πληρωμών. |
-| [PaymentTransactionRequest](./paymenttransactionrequest/) | Κατηγορία αιτήματος συναλλαγής πληρωμής. |
-| [PaymentTransactionResponse](./paymenttransactionresponse/) | Κατηγορία απόκρισης συναλλαγής πληρωμής. |
-| [RecurringPaymentCancelRequest](./recurringpaymentcancelrequest/) | Κατηγορία αιτήματος ακύρωσης επαναλαμβανόμενης πληρωμής. |
-| [RecurringPaymentCancelResponse](./recurringpaymentcancelresponse/) | Κατηγορία απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής. |
-| [RecurringPaymentModRequest](./recurringpaymentmodrequest/) | Κατηγορία επαναλαμβανόμενων αιτημάτων τροποποίησης πληρωμής. |
-| [RecurringPaymentModResponse](./recurringpaymentmodresponse/) | Κατηγορία απόκρισης επαναλαμβανόμενης τροποποίησης πληρωμής. |
-| [RecurringPaymentRequest](./recurringpaymentrequest/) | Κατηγορία επαναλαμβανόμενων αιτημάτων πληρωμής. |
-| [RecurringPaymentResponse](./recurringpaymentresponse/) | Κατηγορία απόκρισης επαναλαμβανόμενων πληρωμών. |
-| [RecurringPaymentSyncRequest](./recurringpaymentsyncrequest/) | Κατηγορία αιτήματος επαναλαμβανόμενου συγχρονισμού πληρωμών. |
-| [RecurringPaymentSyncResponse](./recurringpaymentsyncresponse/) | Κλάση απόκρισης επαναλαμβανόμενου συγχρονισμού πληρωμών. |
-| [RecurringPaymentTransactionRequest](./recurringpaymenttransactionrequest/) | Κατηγορία αιτήματος επαναλαμβανόμενης συναλλαγής πληρωμής. |
-| [RecurringPaymentTransactionResponse](./recurringpaymenttransactionresponse/) | Κατηγορία απόκρισης επαναλαμβανόμενης συναλλαγής πληρωμής. |
+| [AbstractPayeeRequest](./abstractpayeerequest) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα δικαιούχου. |
+| [AbstractPayeeResponse](./abstractpayeeresponse) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με απαντήσεις δικαιούχου. |
+| [AbstractPaymentRequest](./abstractpaymentrequest) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα πληρωμής. |
+| [AbstractPaymentResponse](./abstractpaymentresponse) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με απαντήσεις δικαιούχου. |
+| [AbstractRecurringPaymentRequest](./abstractrecurringpaymentrequest) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με αιτήματα επαναλαμβανόμενης πληρωμής. |
+| [AbstractRecurringPaymentResponse](./abstractrecurringpaymentresponse) | Αφηρημένη βασική κλάση για όλες τις κλάσεις σχετικές με απαντήσεις επαναλαμβανόμενης πληρωμής. |
+| [BillPubInfo](./billpubinfo) | Πληροφορίες εκδότη λογαριασμού για την πληρωμή. |
+| [ExtendedPayee](./extendedpayee) | Η κλάση επικοινωνεί ένα αναγνωριστικό δικαιούχου στον πελάτη. Περιέχει επίσης τις παραμέτρους ημέρας επεξεργασίας για έναν δικαιούχο. Μπορεί να σταλεί στον πελάτη για οποιονδήποτε δικαιούχο των οποίων οι παράμετροι ημέρας επεξεργασίας διαφέρουν από τις προεπιλεγμένες τιμές του επεξεργαστή, ακόμη και για δικαιούχους χωρίς payeeid. |
+| [ExtendedPayment](./extendedpayment) | Η κλάση παρέχει στον δικαιούχο πληροφορίες για την εφαρμογή μιας πληρωμής σε πολλαπλά τιμολόγια. Είναι δομημένη ώστε να επιτρέπει την ηλεκτρονική επεξεργασία των δεδομένων του τιμολογίου, και επιτρέπει τον καθορισμό πολλαπλών τιμολογίων, καθώς και πολλαπλών στοιχείων γραμμής ανά τιμολόγιο. |
+| [ExtendedPaymentInvoice](./extendedpaymentinvoice) | Εκτεταμένη κλάση τιμολογίου πληρωμής. |
+| [PayeeDeleteRequest](./payeedeleterequest) | Κλάση αιτήματος διαγραφής δικαιούχου. |
+| [PayeeDeleteResponse](./payeedeleteresponse) | Κλάση απάντησης διαγραφής δικαιούχου. |
+| [PayeeModRequest](./payeemodrequest) | Κλάση αιτήματος τροποποίησης δικαιούχου. |
+| [PayeeModResponse](./payeemodresponse) | Κλάση απάντησης τροποποίησης δικαιούχου. |
+| [PayeeRequest](./payeerequest) | Κλάση αιτήματος προσθήκης δικαιούχου. |
+| [PayeeResponse](./payeeresponse) | Κλάση απάντησης προσθήκης δικαιούχου. |
+| [PayeeSyncRequest](./payeesyncrequest) | Κλάση αιτήματος συγχρονισμού λίστας δικαιούχων. |
+| [PayeeSyncResponse](./payeesyncresponse) | Κλάση απάντησης συγχρονισμού λίστας δικαιούχων. |
+| [PayeeTransactionRequest](./payeetransactionrequest) | Κλάση αιτήματος συναλλαγής δικαιούχου. |
+| [PayeeTransactionResponse](./payeetransactionresponse) | Κλάση απάντησης συναλλαγής δικαιούχου. |
+| [PaymentCancelRequest](./paymentcancelrequest) | Κλάση αιτήματος ακύρωσης πληρωμής. |
+| [PaymentCancelResponse](./paymentcancelresponse) | Κλάση απόκρισης ακύρωσης πληρωμής. |
+| [PaymentInfo](./paymentinfo) | Η κλάση Payment Information χρησιμοποιείται για τον καθορισμό λεπτομερών πληροφοριών πληρωμής. Χρησιμοποιείται τόσο για μεμονωμένες πληρωμές όσο και για επαναλαμβανόμενες πληρωμές. |
+| [PaymentInquiryRequest](./paymentinquiryrequest) | Κλάση αιτήματος ερώτησης κατάστασης πληρωμής. |
+| [PaymentInquiryResponse](./paymentinquiryresponse) | Κλάση απόκρισης ερώτησης κατάστασης πληρωμής. |
+| [PaymentInquiryTransactionRequest](./paymentinquirytransactionrequest) | Κλάση αιτήματος συναλλαγής ερώτησης κατάστασης πληρωμής. |
+| [PaymentInquiryTransactionResponse](./paymentinquirytransactionresponse) | Κλάση απόκρισης συναλλαγής ερώτησης κατάστασης πληρωμής. |
+| [PaymentMailRequest](./paymentmailrequest) | Κλάση αιτήματος email πληρωμής. |
+| [PaymentMailResponse](./paymentmailresponse) | Κλάση απόκρισης email πληρωμής. |
+| [PaymentMailSyncRequest](./paymentmailsyncrequest) | Κλάση αιτήματος συγχρονισμού αλληλογραφίας πληρωμής. |
+| [PaymentMailSyncResponse](./paymentmailsyncresponse) | Κλάση απόκρισης συγχρονισμού αλληλογραφίας πληρωμής. |
+| [PaymentMailTransactionRequest](./paymentmailtransactionrequest) | Κλάση αιτήματος συναλλαγής email πληρωμής. |
+| [PaymentMailTransactionResponse](./paymentmailtransactionresponse) | Κλάση απόκρισης συναλλαγής email πληρωμής. |
+| [PaymentModRequest](./paymentmodrequest) | Κλάση αιτήματος τροποποίησης πληρωμής. |
+| [PaymentModResponse](./paymentmodresponse) | Κλάση απόκρισης τροποποίησης πληρωμής. |
+| [PaymentProcessingStatus](./paymentprocessingstatus) | Η κλάση περιέχει την τρέχουσα κατάσταση επεξεργασίας για μια πληρωμή. Αυτή η κλάση προορίζεται να περιγράψει τις αλλαγές κατάστασης στην σχετική πληρωμή μετά τη δημιουργία. |
+| [PaymentRequest](./paymentrequest) | Κλάση αιτήματος πληρωμής. |
+| [PaymentResponse](./paymentresponse) | Κλάση απόκρισης πληρωμής. |
+| [PaymentSyncRequest](./paymentsyncrequest) | Κλάση αιτήματος συγχρονισμού πληρωμής. |
+| [PaymentSyncResponse](./paymentsyncresponse) | Κλάση απόκρισης συγχρονισμού πληρωμής. |
+| [PaymentTransactionRequest](./paymenttransactionrequest) | Κλάση αιτήματος συναλλαγής πληρωμής. |
+| [PaymentTransactionResponse](./paymenttransactionresponse) | Κλάση απόκρισης συναλλαγής πληρωμής. |
+| [RecurringPaymentCancelRequest](./recurringpaymentcancelrequest) | Κλάση αιτήματος ακύρωσης επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentCancelResponse](./recurringpaymentcancelresponse) | Κλάση απόκρισης ακύρωσης επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentModRequest](./recurringpaymentmodrequest) | Κλάση αιτήματος τροποποίησης επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentModResponse](./recurringpaymentmodresponse) | Κλάση απόκρισης τροποποίησης επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentRequest](./recurringpaymentrequest) | Κλάση αιτήματος επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentResponse](./recurringpaymentresponse) | Κλάση απάντησης επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentSyncRequest](./recurringpaymentsyncrequest) | Κλάση αιτήματος συγχρονισμού επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentSyncResponse](./recurringpaymentsyncresponse) | Κλάση απάντησης συγχρονισμού επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentTransactionRequest](./recurringpaymenttransactionrequest) | Κλάση αιτήματος συναλλαγής επαναλαμβανόμενης πληρωμής. |
+| [RecurringPaymentTransactionResponse](./recurringpaymenttransactionresponse) | Κλάση απάντησης συναλλαγής επαναλαμβανόμενης πληρωμής. |
 ## Απαρίθμηση
 
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
-| [ExtendedPaymentForEnum](./extendedpaymentforenum/) | Πληρωμή για τον τύπο enum. |
-| [IdScopeEnum](./idscopeenum/) | Αριθμός εμβέλειας αναγνωριστικού δικαιούχου πληρωμής. |
-| [PaymentProcessStatusEnum](./paymentprocessstatusenum/) | Αριθμός κατάστασης διεκπεραίωσης πληρωμής. |
+| [ExtendedPaymentForEnum](./extendedpaymentforenum) | Απαρίθμηση τύπου πληρωμής. |
+| [IdScopeEnum](./idscopeenum) | Απαρίθμηση τύπου εμβέλειας ID δικαιούχου. |
+| [PaymentProcessStatusEnum](./paymentprocessstatusenum) | Απαρίθμηση κατάστασης επεξεργασίας πληρωμής. |
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

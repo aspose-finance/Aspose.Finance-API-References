@@ -1,7 +1,7 @@
 ---
-title: ValidationError.Message
-second_title: Aspose.Finance for .NET API Reference
-description: ValidationError ιδιοκτησία. Λαμβάνει το μήνυμα σφάλματος.
+title: "Message"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το μήνυμα σφάλματος."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl.validator/validationerror/message/
@@ -16,8 +16,8 @@ public string Message { get; }
 
 ### Δείτε επίσης
 
-* class [ValidationError](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Validator](../../validationerror/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ValidationError](../../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

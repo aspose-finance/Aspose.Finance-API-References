@@ -1,7 +1,7 @@
 ---
-title: ElementList.Add
-second_title: Aspose.Finance for .NET API Reference
-description: ElementList μέθοδος. Προσθέτει το στοιχείο στο τέλος της λίστας.
+title: "Προσθήκη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέτει το στοιχείο στο τέλος της λίστας."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl.dom/elementlist/add/
@@ -16,13 +16,13 @@ public void Add(Element node)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| node | Element |  |
+| κόμβος | Element |  |
 
 ### Δείτε επίσης
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

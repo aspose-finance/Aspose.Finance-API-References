@@ -1,14 +1,14 @@
 ---
-title: XbrlInstanceCollection.Item
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstanceCollection ιδιοκτησία. Παίρνει και στήνειXbrlInstance στοιχείο στο καθορισμένο ευρετήριο της συλλογής.
+title: "Item"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει και ορίζει το στοιχείο XbrlInstanceaspose.finance.xbrl/xbrlinstance στο καθορισμένο δείκτη στη συλλογή."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/xbrlinstancecollection/item/
 ---
 ## XbrlInstanceCollection indexer
 
-Παίρνει και στήνει[`XbrlInstance`](../../xbrlinstance/) στοιχείο στο καθορισμένο ευρετήριο της συλλογής.
+Λαμβάνει και ορίζει το στοιχείο [`XbrlInstance`](../../xbrlinstance) στο καθορισμένο δείκτη στη συλλογή.
 
 ```csharp
 public XbrlInstance this[int index] { get; set; }
@@ -18,15 +18,15 @@ public XbrlInstance this[int index] { get; set; }
 | --- | --- |
 | index | Ο μηδενικός δείκτης του στοιχείου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το στοιχείο στο καθορισμένο ευρετήριο.
+Το στοιχείο στον καθορισμένο δείκτη.
 
 ### Δείτε επίσης
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: EmailMessageSetV1.GetMimeSupport
-second_title: Aspose.Finance for .NET API Reference
-description: EmailMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει εάν υποστηρίζεταιGetMimeRequest .
+title: "GetMimeSupport"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει αν υποστηρίζεται το GetMimeRequestaspose.finance.ofx.email/getmimerequest."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/
 ---
 ## EmailMessageSetV1.GetMimeSupport property
 
-Λαμβάνει ή ορίζει εάν υποστηρίζεται[`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest/) .
+Αποκτά ή ορίζει αν υποστηρίζεται το [`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest).
 
 ```csharp
 public bool GetMimeSupport { get; set; }
@@ -16,8 +16,8 @@ public bool GetMimeSupport { get; set; }
 
 ### Δείτε επίσης
 
-* class [EmailMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EmailMessageSetV1](../../emailmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Mail.To
-second_title: Aspose.Finance for .NET API Reference
-description: Mail ιδιοκτησία. Λαμβάνει ή ορίζει σε ποιον πρέπει να παραδοθεί το μήνυμα.
+title: "To"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει σε ποιον πρέπει να παραδοθεί το μήνυμα."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/mail/to/
@@ -16,8 +16,8 @@ public string To { get; set; }
 
 ### Δείτε επίσης
 
-* class [Mail](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../mail/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

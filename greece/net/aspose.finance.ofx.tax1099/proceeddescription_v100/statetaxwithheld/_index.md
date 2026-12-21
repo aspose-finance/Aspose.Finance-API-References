@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.StateTaxWithheld
-second_title: Aspose.Finance for .NET API Reference
-description: ProceedDescription_V100 ιδιοκτησία. Λαμβάνει ή καθορίζει το ποσό που παρακρατήθηκε από τον κρατικό φόρο εισοδήματος.
+title: "StateTaxWithheld"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ποσό του κρατικού φόρου εισοδήματος που παρακρατήθηκε."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.ofx.tax1099/proceeddescription_v100/statetaxwithheld/
 ---
 ## ProceedDescription_V100.StateTaxWithheld property
 
-Λαμβάνει ή καθορίζει το ποσό που παρακρατήθηκε από τον κρατικό φόρο εισοδήματος.
+Λαμβάνει ή ορίζει το ποσό του κρατικού φόρου εισοδήματος που παρακρατήθηκε.
 
 ```csharp
 public string StateTaxWithheld { get; set; }
@@ -16,8 +16,8 @@ public string StateTaxWithheld { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProceedDescription_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

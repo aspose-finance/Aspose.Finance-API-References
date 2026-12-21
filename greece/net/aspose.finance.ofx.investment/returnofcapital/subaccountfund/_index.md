@@ -1,14 +1,14 @@
 ---
-title: ReturnOfCapital.SubAccountFund
-second_title: Aspose.Finance for .NET API Reference
-description: ReturnOfCapital ιδιοκτησία. Παίρνει ή ορίζει από πού προήλθαν ή πήγαν τα χρήματα για τη συναλλαγή.
+title: "SubAccountFund"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει από πού προήλθε ή πού πήγε το χρήμα για τη συναλλαγή."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.investment/returnofcapital/subaccountfund/
 ---
 ## ReturnOfCapital.SubAccountFund property
 
-Παίρνει ή ορίζει από πού προήλθαν ή πήγαν τα χρήματα για τη συναλλαγή.
+Λαμβάνει ή ορίζει από πού προήλθε ή πού πήγε το χρήμα για τη συναλλαγή.
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
@@ -16,9 +16,9 @@ public SubAccountEnum SubAccountFund { get; set; }
 
 ### Δείτε επίσης
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [ReturnOfCapital](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

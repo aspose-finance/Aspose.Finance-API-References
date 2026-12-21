@@ -1,7 +1,7 @@
 ---
-title: InvestmentSell.Load
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentSell ιδιοκτησία. Λαμβάνει ή ορίζει το φορτίο στη συναλλαγή.
+title: "Φόρτωση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το φορτίο στη συναλλαγή."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.investment/investmentsell/load/
@@ -16,8 +16,8 @@ public string Load { get; set; }
 
 ### Δείτε επίσης
 
-* class [InvestmentSell](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PaymentInquiryRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryRequest τάξη. Κατηγορία αιτήματος αιτήματος κατάστασης πληρωμής.
+title: "PaymentInquiryRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος ερώτησης κατάστασης πληρωμής."
 type: docs
 weight: 1080
 url: /el/net/aspose.finance.ofx.billpay/paymentinquiryrequest/
 ---
 ## PaymentInquiryRequest class
 
-Κατηγορία αιτήματος αιτήματος κατάστασης πληρωμής.
+Κλάση αιτήματος ερώτησης κατάστασης πληρωμής.
 
 ```csharp
 public class PaymentInquiryRequest
@@ -16,19 +16,19 @@ public class PaymentInquiryRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentInquiryRequest](paymentinquiryrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentInquiryRequest` τάξη. |
+| [PaymentInquiryRequest](paymentinquiryrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PaymentInquiryRequest`](../paymentinquiryrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό που έχει εκχωρηθεί από τον διακομιστή στην πληρωμή που ζητείται. |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid) { get; set; } | Λαμβάνει ή ορίζει το ID που εκχωρήθηκε από τον διακομιστή στην πληρωμή που ερωτάται. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

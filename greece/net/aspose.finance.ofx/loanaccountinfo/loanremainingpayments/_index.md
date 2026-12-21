@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.LoanRemainingPayments
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον υπόλοιπο αριθμό πληρωμών δανείου
+title: "LoanRemainingPayments"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον εναπομείναντα αριθμό πληρωμών δανείου"
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx/loanaccountinfo/loanremainingpayments/
 ---
 ## LoanAccountInfo.LoanRemainingPayments property
 
-Λαμβάνει ή ορίζει τον υπόλοιπο αριθμό πληρωμών δανείου
+Λαμβάνει ή ορίζει τον εναπομείναντα αριθμό πληρωμών δανείου
 
 ```csharp
 public string LoanRemainingPayments { get; set; }
@@ -16,8 +16,8 @@ public string LoanRemainingPayments { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

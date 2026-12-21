@@ -1,30 +1,30 @@
 ---
-title: Enum DurationEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.DurationEnum αρίθμηση. Αριθμός διάρκειας.
+title: "DurationEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Διάρκεια enum."
 type: docs
 weight: 2820
 url: /el/net/aspose.finance.ofx.investment/durationenum/
 ---
 ## DurationEnum enumeration
 
-Αριθμός διάρκειας.
+Διάρκεια enum.
 
 ```csharp
 public enum DurationEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| DAY | `0` | Day |
-| GOODTILCANCEL | `1` | Καλό Til Cancel |
-| IMMEDIATE | `2` | Άμεσο |
+| DAY | `0` | Ημέρα |
+| GOODTILCANCEL | `1` | Έγκυρο μέχρι ακύρωση |
+| IMMEDIATE | `2` | Άμεση |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

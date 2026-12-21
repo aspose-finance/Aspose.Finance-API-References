@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.AddPresentationLinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection μέθοδος. Προσθήκη αPresentationLinkbaseRefστη συλλογή.
+title: "AddPresentationLinkbaseRef"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Προσθέστε ένα PresentationLinkbaseRefaspose.finance.xbrl/presentationlinkbaseref στη συλλογή."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.xbrl/linkbaserefcollection/addpresentationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddPresentationLinkbaseRef method
 
-Προσθήκη α[`PresentationLinkbaseRef`](../../presentationlinkbaseref/)στη συλλογή.
+Προσθέστε ένα [`PresentationLinkbaseRef`](../../presentationlinkbaseref) στη συλλογή.
 
 ```csharp
 public void AddPresentationLinkbaseRef(string href)
@@ -16,12 +16,12 @@ public void AddPresentationLinkbaseRef(string href)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| href | String | Η βάση σύνδεσης παρουσίασης href. |
+| href | String | Το href του presentation linkbase. |
 
 ### Δείτε επίσης
 
-* class [LinkbaseRefCollection](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentSellTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentSellTransaction τάξη. Αφηρημένη βασική κατηγορία επενδύσεων που σχετίζονται με τις συναλλαγές πωλήσεων.
+title: "AbstractInvestmentSellTransaction"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με συναλλαγές πώλησης επένδυσης."
 type: docs
 weight: 2630
 url: /el/net/aspose.finance.ofx.investment/abstractinvestmentselltransaction/
 ---
 ## AbstractInvestmentSellTransaction class
 
-Αφηρημένη βασική κατηγορία επενδύσεων που σχετίζονται με τις συναλλαγές πωλήσεων.
+Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με συναλλαγές πώλησης επένδυσης.
 
 ```csharp
 public class AbstractInvestmentSellTransaction : AbstractInvestmentTransactionBase
@@ -16,14 +16,14 @@ public class AbstractInvestmentSellTransaction : AbstractInvestmentTransactionBa
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentSell`](./investmentsell/) . |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentSell`](./investmentsell). |
 
 ### Δείτε επίσης
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

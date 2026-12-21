@@ -1,28 +1,28 @@
 ---
-title: PresentationArc.GetFromLocs
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationArc μέθοδος. Λαμβάνει τη συλλογή απόLoc στοPresentationArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή από Locaspose.finance.xbrl/loc στο PresentationArcaspose.finance.xbrl/presentationarc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/presentationarc/getfromlocs/
 ---
 ## PresentationArc.GetFromLocs method
 
-Λαμβάνει τη συλλογή από[`Loc`](../../loc/) στο[`PresentationArc`](../) .
+Λαμβάνει τη συλλογή από [`Loc`](../../loc) στο [`PresentationArc`](../../presentationarc).
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συλλογή από[`Loc`](../../loc/).
+Η συλλογή από [`Loc`](../../loc).
 
 ### Δείτε επίσης
 
-* class [Loc](../../loc/)
-* class [PresentationArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../presentationarc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

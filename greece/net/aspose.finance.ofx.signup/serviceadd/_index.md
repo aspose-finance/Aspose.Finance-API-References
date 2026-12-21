@@ -1,7 +1,7 @@
 ---
-title: Class ServiceAdd
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.ServiceAdd τάξη. Κλάση προσθήκης υπηρεσίας.
+title: "ServiceAdd"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση προσθήκης υπηρεσίας."
 type: docs
 weight: 5670
 url: /el/net/aspose.finance.ofx.signup/serviceadd/
@@ -16,20 +16,20 @@ public class ServiceAdd : AbstractServiceAction
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ServiceAdd](serviceadd/)() | Αρχικοποιεί μια νέα παρουσία του`ServiceAdd` τάξη. |
+| [ServiceAdd](serviceadd)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`ServiceAdd`](../serviceadd) class. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto/) { get; set; } | Λαμβάνει ή ορίζει το σε[`BankAccount`](../../aspose.finance.ofx/bankaccount/) ή[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) ή[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) ή[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [AccountTo](../../aspose.finance.ofx.signup/serviceadd/accountto) { get; set; } | Λαμβάνει ή ορίζει το to του [`BankAccount`](../../aspose.finance.ofx/bankaccount) ή του [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) ή του [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) ή του [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
 
 ### Δείτε επίσης
 
-* class [AbstractServiceAction](../abstractserviceaction/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractServiceAction](../abstractserviceaction)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

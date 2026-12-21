@@ -1,14 +1,14 @@
 ---
-title: Investment401kBalance.Total
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401kBalance ιδιοκτησία. Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με όλες τις συνεισφορές.
+title: "Total"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με όλες τις συνεισφορές."
 type: docs
 weight: 110
 url: /el/net/aspose.finance.ofx.investment/investment401kbalance/total/
 ---
 ## Investment401kBalance.Total property
 
-Λαμβάνει ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράζονται με όλες τις συνεισφορές.
+Ανακτά ή ορίζει την τρέχουσα αξία όλων των τίτλων που αγοράστηκαν με όλες τις συνεισφορές.
 
 ```csharp
 public string Total { get; set; }
@@ -16,8 +16,8 @@ public string Total { get; set; }
 
 ### Δείτε επίσης
 
-* class [Investment401kBalance](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investment401kbalance/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Investment401kBalance](../../investment401kbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401kbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

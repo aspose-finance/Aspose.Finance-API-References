@@ -1,14 +1,14 @@
 ---
-title: GeneralSecurityInfo.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralSecurityInfo ιδιοκτησία. Λαμβάνει ή ορίζει τοCurrency .
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το Currencyaspose.finance.ofx.securitieslist/generalsecurityinfo/currency."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/currency/
 ---
 ## GeneralSecurityInfo.Currency property
 
-Λαμβάνει ή ορίζει το`Currency` .
+Λαμβάνει ή ορίζει το `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Δείτε επίσης
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [GeneralSecurityInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

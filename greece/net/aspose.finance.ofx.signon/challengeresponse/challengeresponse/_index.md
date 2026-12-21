@@ -1,14 +1,14 @@
 ---
-title: ChallengeResponse.ChallengeResponse
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουChallengeResponse τάξη.
+title: "ChallengeResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης ChallengeResponseaspose.finance.ofx.signon/challengeresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signon/challengeresponse/challengeresponse/
 ---
 ## ChallengeResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ChallengeResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`ChallengeResponse`](../../challengeresponse).
 
 ```csharp
 public ChallengeResponse()
@@ -16,8 +16,8 @@ public ChallengeResponse()
 
 ### Δείτε επίσης
 
-* class [ChallengeResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../challengeresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ChallengeResponse](../../challengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

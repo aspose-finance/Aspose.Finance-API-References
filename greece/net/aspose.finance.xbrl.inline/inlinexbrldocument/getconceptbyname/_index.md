@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptByName
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Παίρνει την έννοια που έχει το καθορισμένο όνομα.
+title: "GetConceptByName"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει την έννοια που έχει το καθορισμένο όνομα."
 type: docs
 weight: 200
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname/
 ---
 ## InlineXbrlDocument.GetConceptByName method
 
-Παίρνει την έννοια που έχει το καθορισμένο όνομα.
+Λαμβάνει την έννοια που έχει το καθορισμένο όνομα.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
@@ -18,15 +18,15 @@ public Concept GetConceptByName(string conceptName)
 | --- | --- | --- |
 | conceptName | String | Όνομα έννοιας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η ιδέα.
+Η έννοια.
 
 ### Δείτε επίσης
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

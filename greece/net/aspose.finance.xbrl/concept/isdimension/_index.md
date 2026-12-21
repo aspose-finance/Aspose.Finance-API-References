@@ -1,14 +1,14 @@
 ---
-title: Concept.IsDimension
-second_title: Aspose.Finance for .NET API Reference
-description: Concept ιδιοκτησία. Καταλαβαίνει εάν πρόκειται για έννοια διάστασης.
+title: "IsDimension"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει αν είναι concept διάστασης."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl/concept/isdimension/
 ---
 ## Concept.IsDimension property
 
-Καταλαβαίνει εάν πρόκειται για έννοια διάστασης.
+Λαμβάνει αν είναι concept διάστασης.
 
 ```csharp
 public bool IsDimension { get; }
@@ -16,8 +16,8 @@ public bool IsDimension { get; }
 
 ### Δείτε επίσης
 
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

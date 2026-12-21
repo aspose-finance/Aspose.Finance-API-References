@@ -1,7 +1,7 @@
 ---
-title: SignonRequest.AppVersion
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest ιδιοκτησία. Λαμβάνει ή ορίζει την έκδοση της εφαρμογής πελάτη.
+title: "AppVersion"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την έκδοση της εφαρμογής πελάτη."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.signon/signonrequest/appversion/
@@ -16,8 +16,8 @@ public string AppVersion { get; set; }
 
 ### Δείτε επίσης
 
-* class [SignonRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

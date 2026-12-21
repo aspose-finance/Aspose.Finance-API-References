@@ -1,29 +1,29 @@
 ---
-title: Enum UnitType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.UnitType αρίθμηση. Ο τύπος μονάδας enum.
+title: "UnitType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η enum τύπου μονάδας."
 type: docs
 weight: 8120
 url: /el/net/aspose.finance.xbrl/unittype/
 ---
 ## UnitType enumeration
 
-Ο τύπος μονάδας enum.
+Η enum τύπου μονάδας.
 
 ```csharp
 public enum UnitType
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | Measure | `0` | Τύπος μέτρησης. |
 | Divide | `1` | Τύπος διαίρεσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

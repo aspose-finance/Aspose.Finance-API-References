@@ -1,14 +1,14 @@
 ---
-title: RecurringInterModResponse.ModifyPending
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterModResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα. Ναι εάν ο πελάτης ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. Όχι εάν ο πελάτης δεν ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές.
+title: "ModifyPending"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη σημαία modify pending. Ναι εάν ο πελάτης ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. Όχι εάν ο πελάτης δεν ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.intertransfer/recurringintermodresponse/modifypending/
 ---
 ## RecurringInterModResponse.ModifyPending property
 
-Λαμβάνει ή ορίζει τη σημαία τροποποίησης σε εκκρεμότητα. Ναι, εάν ο πελάτης ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. Όχι, εάν ο πελάτης δεν ζήτησε από τον διακομιστή να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές.
+Λαμβάνει ή ορίζει τη σημαία modify pending. Ναι εάν ο πελάτης ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές. Όχι εάν ο πελάτης δεν ζήτησε ο διακομιστής να τροποποιήσει τις εκκρεμείς και μελλοντικές μεταφορές.
 
 ```csharp
 public bool ModifyPending { get; set; }
@@ -16,8 +16,8 @@ public bool ModifyPending { get; set; }
 
 ### Δείτε επίσης
 
-* class [RecurringInterModResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringInterModResponse](../../recurringintermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

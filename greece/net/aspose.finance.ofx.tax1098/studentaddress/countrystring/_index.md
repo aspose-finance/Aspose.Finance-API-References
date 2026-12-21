@@ -1,14 +1,14 @@
 ---
-title: StudentAddress.CountryString
-second_title: Aspose.Finance for .NET API Reference
-description: StudentAddress ιδιοκτησία. Λαμβάνει ή ορίζει τη χώρα διεύθυνσης μαθητή.
+title: "CountryString"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη χώρα της διεύθυνσης του φοιτητή."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.tax1098/studentaddress/countrystring/
 ---
 ## StudentAddress.CountryString property
 
-Λαμβάνει ή ορίζει τη χώρα διεύθυνσης μαθητή.
+Λαμβάνει ή ορίζει τη χώρα της διεύθυνσης του φοιτητή.
 
 ```csharp
 public string CountryString { get; set; }
@@ -16,8 +16,8 @@ public string CountryString { get; set; }
 
 ### Δείτε επίσης
 
-* class [StudentAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

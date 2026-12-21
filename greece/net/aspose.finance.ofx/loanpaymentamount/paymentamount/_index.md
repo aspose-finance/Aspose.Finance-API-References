@@ -1,7 +1,7 @@
 ---
-title: LoanPaymentAmount.PaymentAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LoanPaymentAmount ιδιοκτησία. Λαμβάνει ή ορίζει το επόμενο ποσό πληρωμής δανείου.
+title: "PaymentAmount"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το επόμενο ποσό πληρωμής δανείου."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/loanpaymentamount/paymentamount/
@@ -16,8 +16,8 @@ public string PaymentAmount { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanPaymentAmount](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

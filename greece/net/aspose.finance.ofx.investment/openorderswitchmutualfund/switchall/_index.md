@@ -1,14 +1,14 @@
 ---
-title: OpenOrderSwitchMutualFund.SwitchAll
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderSwitchMutualFund ιδιοκτησία. Λαμβάνει ή ρυθμίζει εάν αλλάζει ολόκληρη την κράτηση.
+title: "SwitchAll"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει εάν η εναλλαγή καλύπτει ολόκληρη τη θέση."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/openorderswitchmutualfund/switchall/
 ---
 ## OpenOrderSwitchMutualFund.SwitchAll property
 
-Λαμβάνει ή ρυθμίζει εάν αλλάζει ολόκληρη την κράτηση.
+Λαμβάνει ή ορίζει εάν η εναλλαγή καλύπτει ολόκληρη τη θέση.
 
 ```csharp
 public bool SwitchAll { get; set; }
@@ -16,8 +16,8 @@ public bool SwitchAll { get; set; }
 
 ### Δείτε επίσης
 
-* class [OpenOrderSwitchMutualFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OpenOrderSwitchMutualFund](../../openorderswitchmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

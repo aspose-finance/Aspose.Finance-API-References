@@ -1,14 +1,14 @@
 ---
-title: Tax1099MISC_V100.ExcessGolden
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MISC_V100 ιδιοκτησία. Λαμβάνει ή ορίζει τις επιπλέον πληρωμές με χρυσό αλεξίπτωτο.
+title: "ExcessGolden"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις υπερβολικές πληρωμές χρυσής αλεξίπτωσης."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.tax1099/tax1099misc_v100/excessgolden/
 ---
 ## Tax1099MISC_V100.ExcessGolden property
 
-Λαμβάνει ή ορίζει τις επιπλέον πληρωμές με χρυσό αλεξίπτωτο.
+Λαμβάνει ή ορίζει τις υπερβολικές πληρωμές χρυσής αλεξίπτωσης.
 
 ```csharp
 public string ExcessGolden { get; set; }
@@ -16,8 +16,8 @@ public string ExcessGolden { get; set; }
 
 ### Δείτε επίσης
 
-* class [Tax1099MISC_V100](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

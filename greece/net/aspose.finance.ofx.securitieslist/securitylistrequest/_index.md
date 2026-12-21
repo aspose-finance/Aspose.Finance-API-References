@@ -1,14 +1,14 @@
 ---
-title: Class SecurityListRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityListRequest τάξη. Αίτημα λίστας ασφαλείας class
+title: "SecurityListRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος λίστας ασφαλιστηρίων"
 type: docs
 weight: 5170
 url: /el/net/aspose.finance.ofx.securitieslist/securitylistrequest/
 ---
 ## SecurityListRequest class
 
-Αίτημα λίστας ασφαλείας class
+Κλάση αιτήματος λίστας ασφαλιστηρίων
 
 ```csharp
 public class SecurityListRequest
@@ -16,19 +16,19 @@ public class SecurityListRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityListRequest](securitylistrequest/)() | Αρχικοποιεί μια νέα παρουσία του`SecurityListRequest` τάξη. |
+| [SecurityListRequest](securitylistrequest)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`SecurityListRequest`](../securitylistrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`SecurityRequest`](../securityrequest/) . |
+| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`SecurityRequest`](../securityrequest). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class EmailResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.EmailResponseMessageSetV1 τάξη. Απάντηση μηνυμάτων ηλεκτρονικού ταχυδρομείου σειρά έκδοσης 1 κατηγορίας.
+title: "EmailResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Email response messages set version 1 κλάση."
 type: docs
 weight: 2230
 url: /el/net/aspose.finance.ofx/emailresponsemessagesetv1/
 ---
 ## EmailResponseMessageSetV1 class
 
-Απάντηση μηνυμάτων ηλεκτρονικού ταχυδρομείου σειρά έκδοσης 1 κατηγορίας.
+Email response messages set version 1 κλάση.
 
 ```csharp
 public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,22 +16,22 @@ public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [EmailResponseMessageSetV1](emailresponsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`EmailResponseMessageSetV1` τάξη. |
+| [EmailResponseMessageSetV1](emailresponsemessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`EmailResponseMessageSetV1`](../emailresponsemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse/) . |
-| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse/) . |
-| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse/) . |
+| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse). |
+| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse). |
+| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

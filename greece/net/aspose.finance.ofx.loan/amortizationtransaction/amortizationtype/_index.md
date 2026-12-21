@@ -1,7 +1,7 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο απόσβεσης.
+title: "AmortizationType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο απόσβεσης."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
@@ -16,9 +16,9 @@ public AmortizationType AmortizationType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

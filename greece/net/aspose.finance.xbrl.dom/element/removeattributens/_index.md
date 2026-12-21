@@ -1,14 +1,14 @@
 ---
-title: Element.RemoveAttributeNS
-second_title: Aspose.Finance for .NET API Reference
-description: Element μέθοδος. Καταργεί ένα χαρακτηριστικό βάσει τοπικού ονόματος και URI χώρου ονομάτων.
+title: "RemoveAttributeNS"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφαιρεί ένα χαρακτηριστικό με βάση το τοπικό όνομα και το URI του χώρου ονομάτων."
 type: docs
 weight: 140
 url: /el/net/aspose.finance.xbrl.dom/element/removeattributens/
 ---
 ## Element.RemoveAttributeNS method
 
-Καταργεί ένα χαρακτηριστικό βάσει τοπικού ονόματος και URI χώρου ονομάτων.
+Αφαιρεί ένα χαρακτηριστικό με βάση το τοπικό όνομα και το URI του χώρου ονομάτων.
 
 ```csharp
 public bool RemoveAttributeNS(string namespaceURI, string localName)
@@ -16,17 +16,17 @@ public bool RemoveAttributeNS(string namespaceURI, string localName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| namespaceURI | String | Το χαρακτηριστικό URI χώρου ονομάτων. |
-| localName | String | Το τοπικό όνομα του χαρακτηριστικού. |
+| namespaceURI | String | Το URI του χώρου ονομάτων της ιδιότητας. |
+| localName | String | Το τοπικό όνομα της ιδιότητας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Σωστό εάν βρείτε και αφαιρέσετε το χαρακτηριστικό, διαφορετικά false.
+Αληθές εάν βρεθεί και αφαιρεθεί το χαρακτηριστικό, διαφορετικά ψευδές.
 
 ### Δείτε επίσης
 
-* class [Element](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../element/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

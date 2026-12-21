@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.PresentmentDeliveryResponseMessageSetV1 τάξη. Τα μηνύματα απάντησης παράδοσης χρεογράφων σειράς έκδοσης 1 κατηγορίας.
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση συνόλου μηνυμάτων απόκρισης παράδοσης χρεωστή έκδοση 1."
 type: docs
 weight: 4320
 url: /el/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/
 ---
 ## PresentmentDeliveryResponseMessageSetV1 class
 
-Τα μηνύματα απάντησης παράδοσης χρεογράφων σειράς έκδοσης 1 κατηγορίας.
+Κλάση συνόλου μηνυμάτων απόκρισης παράδοσης χρεωστή έκδοση 1.
 
 ```csharp
 public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,27 +16,27 @@ public class PresentmentDeliveryResponseMessageSetV1 : AbstractResponseMessageSe
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentDeliveryResponseMessageSetV1` τάξη. |
+| [PresentmentDeliveryResponseMessageSetV1](presentmentdeliveryresponsemessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PresentmentDeliveryResponseMessageSetV1`](../presentmentdeliveryresponsemessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/) . |
-| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/) . |
-| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse/) . |
-| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/) . |
-| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/) . |
-| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse/) . |
-| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse/) . |
-| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/) . |
+| [BillStatusModTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billstatusmodtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`BillStatusModTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse). |
+| [BillTableStructureTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`BillTableStructureTransactionResponse`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse). |
+| [PresentmentDetailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentdetailtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentDetailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionresponse). |
+| [PresentmentGroupAccountInfoTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentGroupAccountInfoTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse). |
+| [PresentmentListTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentListTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse). |
+| [PresentmentMailSyncResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailsyncresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentMailSyncResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncresponse). |
+| [PresentmentMailTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentmailtransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentMailTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse). |
+| [PresentmentNotifyTransactionResponses](../../aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentnotifytransactionresponses) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή των [`PresentmentNotifyTransactionResponse`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse). |
 
 ### Δείτε επίσης
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

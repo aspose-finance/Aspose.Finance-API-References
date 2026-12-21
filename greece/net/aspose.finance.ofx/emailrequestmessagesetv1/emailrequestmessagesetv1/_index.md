@@ -1,14 +1,14 @@
 ---
-title: EmailRequestMessageSetV1.EmailRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: EmailRequestMessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουEmailRequestMessageSetV1 τάξη.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx/emailrequestmessagesetv1/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`EmailRequestMessageSetV1`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1).
 
 ```csharp
 public EmailRequestMessageSetV1()
@@ -16,8 +16,8 @@ public EmailRequestMessageSetV1()
 
 ### Δείτε επίσης
 
-* class [EmailRequestMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../emailrequestmessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

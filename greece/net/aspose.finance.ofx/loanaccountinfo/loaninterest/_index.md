@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.LoanInterest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τόκο του δανείου.
+title: "LoanInterest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το επιτόκιο του δανείου."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx/loanaccountinfo/loaninterest/
 ---
 ## LoanAccountInfo.LoanInterest property
 
-Λαμβάνει ή ορίζει τον τόκο του δανείου.
+Λαμβάνει ή ορίζει το επιτόκιο του δανείου.
 
 ```csharp
 public LoanInterestType LoanInterest { get; set; }
@@ -16,9 +16,9 @@ public LoanInterestType LoanInterest { get; set; }
 
 ### Δείτε επίσης
 
-* class [LoanInterestType](../../loaninteresttype/)
-* class [LoanAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

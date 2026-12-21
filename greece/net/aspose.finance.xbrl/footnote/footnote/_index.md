@@ -1,14 +1,14 @@
 ---
-title: Footnote.Footnote
-second_title: Aspose.Finance for .NET API Reference
-description: Footnote κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFootnote τάξη.
+title: "Footnote"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης Footnoteaspose.finance.xbrl/footnote."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/footnote/footnote/
 ---
 ## Footnote constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Footnote`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`Footnote`](../../footnote).
 
 ```csharp
 public Footnote(string label)
@@ -16,12 +16,12 @@ public Footnote(string label)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| label | String | Η ετικέτα της υποσημείωσης. |
+| label | String | Η ετικέτα υποσημείωσης. |
 
 ### Δείτε επίσης
 
-* class [Footnote](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnote/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

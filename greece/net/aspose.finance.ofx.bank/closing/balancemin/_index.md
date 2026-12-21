@@ -1,7 +1,7 @@
 ---
-title: Closing.BalanceMin
-second_title: Aspose.Finance for .NET API Reference
-description: Closing ιδιοκτησία. Λαμβάνει ή ορίζει το ελάχιστο υπόλοιπο στην περίοδο δήλωσης.
+title: "BalanceMin"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ελάχιστο υπόλοιπο στην περίοδο δήλωσης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.bank/closing/balancemin/
@@ -16,8 +16,8 @@ public string BalanceMin { get; set; }
 
 ### Δείτε επίσης
 
-* class [Closing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../closing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

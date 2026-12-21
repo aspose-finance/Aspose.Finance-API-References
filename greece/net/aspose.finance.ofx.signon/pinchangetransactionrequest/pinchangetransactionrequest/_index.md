@@ -1,14 +1,14 @@
 ---
-title: PinChangeTransactionRequest.PinChangeTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PinChangeTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPinChangeTransactionRequest τάξη.
+title: "PinChangeTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangetransactionrequest/
 ---
 ## PinChangeTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PinChangeTransactionRequest`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`PinChangeTransactionRequest`](../../pinchangetransactionrequest).
 
 ```csharp
 public PinChangeTransactionRequest()
@@ -16,8 +16,8 @@ public PinChangeTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [PinChangeTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PinChangeTransactionRequest](../../pinchangetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayment.ExtendedPaymentInvoice
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayment ιδιοκτησία. Λαμβάνει ή ορίζει τοExtendedPaymentInvoice .
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ExtendedPaymentInvoiceaspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice/
 ---
 ## ExtendedPayment.ExtendedPaymentInvoice property
 
-Λαμβάνει ή ορίζει το`ExtendedPaymentInvoice` .
+Λαμβάνει ή ορίζει το `ExtendedPaymentInvoice`.
 
 ```csharp
 public ExtendedPaymentInvoice ExtendedPaymentInvoice { get; set; }
@@ -16,9 +16,9 @@ public ExtendedPaymentInvoice ExtendedPaymentInvoice { get; set; }
 
 ### Δείτε επίσης
 
-* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice/)
-* class [ExtendedPayment](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../extendedpayment/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)
+* class [ExtendedPayment](../../extendedpayment)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

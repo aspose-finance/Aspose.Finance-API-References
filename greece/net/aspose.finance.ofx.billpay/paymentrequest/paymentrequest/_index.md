@@ -1,14 +1,14 @@
 ---
-title: PaymentRequest.PaymentRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPaymentRequest τάξη.
+title: "PaymentRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του PaymentRequestaspose.finance.ofx.billpay/paymentrequest class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/paymentrequest/paymentrequest/
 ---
 ## PaymentRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PaymentRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`PaymentRequest`](../../paymentrequest) class.
 
 ```csharp
 public PaymentRequest()
@@ -16,8 +16,8 @@ public PaymentRequest()
 
 ### Δείτε επίσης
 
-* class [PaymentRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentRequest](../../paymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

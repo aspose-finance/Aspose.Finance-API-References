@@ -1,14 +1,14 @@
 ---
-title: Class ExtendedBInfo_V100
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.ExtendedBInfo_V100 τάξη. Εκτεταμένες πληροφορίες 1099B που συνήθως βρίσκονται σε συνοπτικές αναφορές μεσίτη 1099B.
+title: "ExtendedBInfo_V100"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Εκτεταμένες πληροφορίες 1099B που συνήθως βρίσκονται σε αναφορές σύνοψης μεσίτη 1099B."
 type: docs
 weight: 5920
 url: /el/net/aspose.finance.ofx.tax1099/extendedbinfo_v100/
 ---
 ## ExtendedBInfo_V100 class
 
-Εκτεταμένες πληροφορίες 1099B που συνήθως βρίσκονται σε συνοπτικές αναφορές μεσίτη 1099B.
+Εκτεταμένες πληροφορίες 1099B που συνήθως βρίσκονται σε αναφορές σύνοψης μεσίτη 1099B.
 
 ```csharp
 public class ExtendedBInfo_V100
@@ -16,20 +16,20 @@ public class ExtendedBInfo_V100
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ExtendedBInfo_V100](extendedbinfo_v100/)() | Αρχικοποιεί μια νέα παρουσία του`ExtendedBInfo_V100` τάξη. |
+| [ExtendedBInfo_V100](extendedbinfo_v100)() | Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`ExtendedBInfo_V100`](../extendedbinfo_v100). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ProceedDescription_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceeddescription_v100s/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ProceedDescription_V100`](../proceeddescription_v100/) . |
-| [ProceedSummary_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`ProceedSummary_V100`](../proceedsummary_v100/) . |
+| [ProceedDescription_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceeddescription_v100s) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`ProceedDescription_V100`](../proceeddescription_v100). |
+| [ProceedSummary_V100s](../../aspose.finance.ofx.tax1099/extendedbinfo_v100/proceedsummary_v100s) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`ProceedSummary_V100`](../proceedsummary_v100). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

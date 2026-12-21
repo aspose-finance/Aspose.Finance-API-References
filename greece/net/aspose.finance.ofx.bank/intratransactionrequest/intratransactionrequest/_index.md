@@ -1,14 +1,14 @@
 ---
-title: IntraTransactionRequest.IntraTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουIntraTransactionRequest τάξη.
+title: "IntraTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.bank/intratransactionrequest/intratransactionrequest/
 ---
 ## IntraTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`IntraTransactionRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`IntraTransactionRequest`](../../intratransactionrequest).
 
 ```csharp
 public IntraTransactionRequest()
@@ -16,8 +16,8 @@ public IntraTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [IntraTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../intratransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IntraTransactionRequest](../../intratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

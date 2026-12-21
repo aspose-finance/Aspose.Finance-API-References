@@ -1,14 +1,14 @@
 ---
-title: PaymentProcessingStatus.PaymentProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentProcessingStatus κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPaymentProcessingStatus τάξη.
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PaymentProcessingStatusaspose.finance.ofx.billpay/paymentprocessingstatus."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessingstatus/
 ---
 ## PaymentProcessingStatus constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PaymentProcessingStatus`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PaymentProcessingStatus`](../../paymentprocessingstatus).
 
 ```csharp
 public PaymentProcessingStatus()
@@ -16,8 +16,8 @@ public PaymentProcessingStatus()
 
 ### Δείτε επίσης
 
-* class [PaymentProcessingStatus](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

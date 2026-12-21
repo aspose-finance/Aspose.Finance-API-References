@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.City
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType ιδιοκτησία. Παίρνει ή ρυθμίζει την πόλη.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx/accountholdertype/city/
 ---
 ## AccountHolderType.City property
 
-Παίρνει ή ρυθμίζει την πόλη.
+Λαμβάνει ή ορίζει την πόλη.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [AccountHolderType](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../accountholdertype/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

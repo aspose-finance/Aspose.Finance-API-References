@@ -1,14 +1,14 @@
 ---
-title: PresentmentListResponse.PresentmentCounts
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοPresentmentCounts .
+title: "PresentmentCounts"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/
 ---
 ## PresentmentListResponse.PresentmentCounts property
 
-Λαμβάνει ή ορίζει το`PresentmentCounts` .
+Λαμβάνει ή ορίζει το `PresentmentCounts`.
 
 ```csharp
 public PresentmentCounts PresentmentCounts { get; set; }
@@ -16,9 +16,9 @@ public PresentmentCounts PresentmentCounts { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentCounts](../../presentmentcounts/)
-* class [PresentmentListResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentCounts](../../presentmentcounts)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

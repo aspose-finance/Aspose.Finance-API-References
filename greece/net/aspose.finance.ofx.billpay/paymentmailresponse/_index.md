@@ -1,14 +1,14 @@
 ---
-title: Class PaymentMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.PaymentMailResponse τάξη. Κατηγορία απάντησης ηλεκτρονικού ταχυδρομείου πληρωμής.
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση απόκρισης email πληρωμής."
 type: docs
 weight: 1130
 url: /el/net/aspose.finance.ofx.billpay/paymentmailresponse/
 ---
 ## PaymentMailResponse class
 
-Κατηγορία απάντησης ηλεκτρονικού ταχυδρομείου πληρωμής.
+Κλάση απόκρισης email πληρωμής.
 
 ```csharp
 public class PaymentMailResponse
@@ -16,21 +16,21 @@ public class PaymentMailResponse
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PaymentMailResponse](paymentmailresponse/)() | Αρχικοποιεί μια νέα παρουσία του`PaymentMailResponse` τάξη. |
+| [PaymentMailResponse](paymentmailresponse)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`PaymentMailResponse`](../paymentmailresponse). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail/) { get; set; } | Λαμβάνει ή ορίζει το[`Mail`](./mail/) . |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo/) { get; set; } | Λαμβάνει ή ορίζει το[`PaymentInfo`](./paymentinfo/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid/) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό συναλλαγής της πληρωμής που αποτελεί το αντικείμενο της αλληλογραφίας. |
+| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail) { get; set; } | Λαμβάνει ή ορίζει το [`Mail`](./mail). |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo) { get; set; } | Λαμβάνει ή ορίζει το [`PaymentInfo`](./paymentinfo). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid) { get; set; } | Λαμβάνει ή ορίζει το αναγνωριστικό συναλλαγής της πληρωμής που αποτελεί αντικείμενο της αλληλογραφίας. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

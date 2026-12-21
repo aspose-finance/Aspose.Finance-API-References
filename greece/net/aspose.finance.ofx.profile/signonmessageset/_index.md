@@ -1,7 +1,7 @@
 ---
-title: Class SignonMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SignonMessageSet τάξη. Σύνολο μηνυμάτων σύνδεσης.
+title: "SignonMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων σύνδεσης."
 type: docs
 weight: 4800
 url: /el/net/aspose.finance.ofx.profile/signonmessageset/
@@ -16,20 +16,20 @@ public class SignonMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SignonMessageSet](signonmessageset/)() | Αρχικοποιεί μια νέα παρουσία του`SignonMessageSet` τάξη. |
+| [SignonMessageSet](signonmessageset)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SignonMessageSet`](../signonmessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`SignonMessageSetV1`](./signonmessagesetv1/) . |
+| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`SignonMessageSetV1`](./signonmessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

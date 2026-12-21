@@ -1,14 +1,14 @@
 ---
-title: BorrowerAddress.City
-second_title: Aspose.Finance for .NET API Reference
-description: BorrowerAddress ιδιοκτησία. Λαμβάνει ή ορίζει την πόλη της διεύθυνσης δανειολήπτη.
+title: "Πόλη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την πόλη της διεύθυνσης του δανειολήπτη."
 type: docs
 weight: 60
 url: /el/net/aspose.finance.ofx.tax1098/borroweraddress/city/
 ---
 ## BorrowerAddress.City property
 
-Λαμβάνει ή ορίζει την πόλη της διεύθυνσης δανειολήπτη.
+Λαμβάνει ή ορίζει την πόλη της διεύθυνσης του δανειολήπτη.
 
 ```csharp
 public string City { get; set; }
@@ -16,8 +16,8 @@ public string City { get; set; }
 
 ### Δείτε επίσης
 
-* class [BorrowerAddress](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

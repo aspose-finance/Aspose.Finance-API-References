@@ -1,14 +1,14 @@
 ---
-title: MailRequest.MailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: MailRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMailRequest τάξη.
+title: "MailRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MailRequestaspose.finance.ofx.email/mailrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.email/mailrequest/mailrequest/
 ---
 ## MailRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MailRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MailRequest`](../../mailrequest).
 
 ```csharp
 public MailRequest()
@@ -16,8 +16,8 @@ public MailRequest()
 
 ### Δείτε επίσης
 
-* class [MailRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Email](../../mailrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

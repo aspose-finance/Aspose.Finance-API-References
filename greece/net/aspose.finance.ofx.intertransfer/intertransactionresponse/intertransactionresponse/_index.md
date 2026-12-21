@@ -1,14 +1,14 @@
 ---
-title: InterTransactionResponse.InterTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: InterTransactionResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInterTransactionResponse τάξη.
+title: "InterTransactionResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.intertransfer/intertransactionresponse/intertransactionresponse/
 ---
 ## InterTransactionResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InterTransactionResponse`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`InterTransactionResponse`](../../intertransactionresponse).
 
 ```csharp
 public InterTransactionResponse()
@@ -16,8 +16,8 @@ public InterTransactionResponse()
 
 ### Δείτε επίσης
 
-* class [InterTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../intertransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InterTransactionResponse](../../intertransactionresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Earnings.AfterTax
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings ιδιοκτησία. Λαμβάνει ή ορίζει τα κέρδη μετά από φόρους
+title: "AfterTax"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τα κέρδη μετά φόρων."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/earnings/aftertax/
 ---
 ## Earnings.AfterTax property
 
-Λαμβάνει ή ορίζει τα κέρδη μετά από φόρους
+Λαμβάνει ή ορίζει τα κέρδη μετά φόρων.
 
 ```csharp
 public string AfterTax { get; set; }
@@ -16,8 +16,8 @@ public string AfterTax { get; set; }
 
 ### Δείτε επίσης
 
-* class [Earnings](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../earnings/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

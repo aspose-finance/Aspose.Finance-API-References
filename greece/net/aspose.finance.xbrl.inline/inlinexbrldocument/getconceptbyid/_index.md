@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptById
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Λαμβάνει το περιβάλλον που έχει το καθορισμένο αναγνωριστικό.
+title: "GetConceptById"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το context που έχει το συγκεκριμένο id."
 type: docs
 weight: 180
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
 ---
 ## InlineXbrlDocument.GetConceptById method
 
-Λαμβάνει το περιβάλλον που έχει το καθορισμένο αναγνωριστικό.
+Λαμβάνει το context που έχει το συγκεκριμένο id.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
@@ -18,15 +18,15 @@ public Concept GetConceptById(string conceptId)
 | --- | --- | --- |
 | conceptId | String | Αναγνωριστικό περιβάλλοντος |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το περιεχόμενο.
+Το περιβάλλον.
 
 ### Δείτε επίσης
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

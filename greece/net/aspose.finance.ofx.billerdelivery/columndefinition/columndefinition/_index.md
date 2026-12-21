@@ -1,14 +1,14 @@
 ---
-title: ColumnDefinition.ColumnDefinition
-second_title: Aspose.Finance for .NET API Reference
-description: ColumnDefinition κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουColumnDefinition τάξη.
+title: "ColumnDefinition"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/columndefinition/columndefinition/
 ---
 ## ColumnDefinition constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`ColumnDefinition`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο του [`ColumnDefinition`](../../columndefinition) κλάσης.
 
 ```csharp
 public ColumnDefinition()
@@ -16,8 +16,8 @@ public ColumnDefinition()
 
 ### Δείτε επίσης
 
-* class [ColumnDefinition](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

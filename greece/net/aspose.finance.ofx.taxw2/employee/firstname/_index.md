@@ -1,7 +1,7 @@
 ---
-title: Employee.FirstName
-second_title: Aspose.Finance for .NET API Reference
-description: Employee ιδιοκτησία. Λαμβάνει ή ορίζει το όνομα του υπαλλήλου.
+title: "Όνομα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το όνομα του υπαλλήλου."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx.taxw2/employee/firstname/
@@ -16,8 +16,8 @@ public string FirstName { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

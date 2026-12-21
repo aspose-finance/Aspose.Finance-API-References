@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPositionBase
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.AbstractPositionBase τάξη. Αφηρημένη βασική κατηγορία κλάσεων που σχετίζονται με επενδυτικές θέσεις.
+title: "AbstractPositionBase"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με θέσεις επένδυσης."
 type: docs
 weight: 2670
 url: /el/net/aspose.finance.ofx.investment/abstractpositionbase/
 ---
 ## AbstractPositionBase class
 
-Αφηρημένη βασική κατηγορία κλάσεων που σχετίζονται με επενδυτικές θέσεις.
+Αφηρημένη βασική κλάση των κλάσεων που σχετίζονται με θέσεις επένδυσης.
 
 ```csharp
 public abstract class AbstractPositionBase
@@ -16,13 +16,13 @@ public abstract class AbstractPositionBase
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Λαμβάνει ή ορίζει το[`InvestmentPosition`](./investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Λαμβάνει ή ορίζει το [`InvestmentPosition`](./investmentposition). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

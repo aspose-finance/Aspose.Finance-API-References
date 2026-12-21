@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.PeriodType
-second_title: Aspose.Finance for .NET API Reference
-description: ContextPeriod ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο περιόδου περιβάλλοντος.
+title: "PeriodType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει ή ορίζει τον τύπο περιόδου του context."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.xbrl/contextperiod/periodtype/
 ---
 ## ContextPeriod.PeriodType property
 
-Λαμβάνει ή ορίζει τον τύπο περιόδου περιβάλλοντος.
+Επιστρέφει ή ορίζει τον τύπο περιόδου του context.
 
 ```csharp
 public ContextPeriodType PeriodType { get; set; }
@@ -16,9 +16,9 @@ public ContextPeriodType PeriodType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

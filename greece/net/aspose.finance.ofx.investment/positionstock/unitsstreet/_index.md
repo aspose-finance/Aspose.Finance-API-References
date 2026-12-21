@@ -1,14 +1,14 @@
 ---
-title: PositionStock.UnitsStreet
-second_title: Aspose.Finance for .NET API Reference
-description: PositionStock ιδιοκτησία. Λαμβάνει ή ορίζει τις μονάδες στο όνομα της οδού του FI.
+title: "UnitsStreet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις μονάδες στο όνομα οδού του FIs."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/positionstock/unitsstreet/
 ---
 ## PositionStock.UnitsStreet property
 
-Λαμβάνει ή ορίζει τις μονάδες στο όνομα της οδού του FI.
+Ανακτά ή ορίζει τις μονάδες στο όνομα του FI στο δρόμο.
 
 ```csharp
 public string UnitsStreet { get; set; }
@@ -16,8 +16,8 @@ public string UnitsStreet { get; set; }
 
 ### Δείτε επίσης
 
-* class [PositionStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

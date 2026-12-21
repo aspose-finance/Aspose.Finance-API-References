@@ -1,14 +1,14 @@
 ---
-title: Class AbstractMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.AbstractMessageSet τάξη. Αφηρημένη βασική κλάση συνόλου μηνυμάτων σχετικών κλάσεων.
+title: "AbstractMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφηρημένη βασική κλάση των σχετικών κλάσεων συνόλου μηνυμάτων."
 type: docs
 weight: 4370
 url: /el/net/aspose.finance.ofx.profile/abstractmessageset/
 ---
 ## AbstractMessageSet class
 
-Αφηρημένη βασική κλάση συνόλου μηνυμάτων σχετικών κλάσεων.
+Αφηρημένη βασική κλάση των σχετικών κλάσεων συνόλου μηνυμάτων.
 
 ```csharp
 public abstract class AbstractMessageSet
@@ -16,7 +16,7 @@ public abstract class AbstractMessageSet
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PresentmentListTransactionRequest.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListTransactionRequest ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό χρήστη.
+title: "UserId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το αναγνωριστικό χρήστη."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/userid/
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Δείτε επίσης
 
-* class [PresentmentListTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

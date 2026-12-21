@@ -1,14 +1,14 @@
 ---
-title: ElementList.Item
-second_title: Aspose.Finance for .NET API Reference
-description: ElementList ιδιοκτησία. Παίρνει το στοιχείο στο καθορισμένο ευρετήριο στη λίστα.
+title: "Item"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει το στοιχείο στη συγκεκριμένη θέση στη λίστα."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl.dom/elementlist/item/
 ---
 ## ElementList indexer
 
-Παίρνει το στοιχείο στο καθορισμένο ευρετήριο στη λίστα.
+Λαμβάνει το στοιχείο στη συγκεκριμένη θέση στη λίστα.
 
 ```csharp
 public Element this[int index] { get; }
@@ -18,15 +18,15 @@ public Element this[int index] { get; }
 | --- | --- |
 | index | Ο μηδενικός δείκτης του στοιχείου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το στοιχείο στο καθορισμένο ευρετήριο.
+Το στοιχείο στον καθορισμένο δείκτη.
 
 ### Δείτε επίσης
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

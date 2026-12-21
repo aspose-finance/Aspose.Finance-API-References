@@ -1,14 +1,14 @@
 ---
-title: Class Tax1098RequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1098RequestMessageSetV1 τάξη. Tax 1098 αιτήματα μηνυμάτων σειρά έκδοσης 1 class.
+title: "Tax1098RequestMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Η κλάση του συνόλου μηνυμάτων αιτήματος Tax 1098 έκδοση 1."
 type: docs
 weight: 5870
 url: /el/net/aspose.finance.ofx/tax1098requestmessagesetv1/
 ---
 ## Tax1098RequestMessageSetV1 class
 
-Tax 1098 αιτήματα μηνυμάτων σειρά έκδοσης 1 class.
+Η κλάση του συνόλου μηνυμάτων αιτήματος Tax 1098 έκδοση 1.
 
 ```csharp
 public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`Tax1098RequestMessageSetV1` τάξη. |
+| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Tax1098RequestMessageSetV1`](../tax1098requestmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests/) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του[`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest/) . |
+| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests) { get; set; } | Λαμβάνει ή ορίζει τη συλλογή του [`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest). |
 
 ### Δείτε επίσης
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

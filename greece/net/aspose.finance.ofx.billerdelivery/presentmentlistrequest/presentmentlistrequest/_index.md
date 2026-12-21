@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest.PresentmentListRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentListRequest τάξη.
+title: "PresentmentListRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlistrequest."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/presentmentlistrequest/
 ---
 ## PresentmentListRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentListRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`PresentmentListRequest`](../../presentmentlistrequest).
 
 ```csharp
 public PresentmentListRequest()
@@ -16,8 +16,8 @@ public PresentmentListRequest()
 
 ### Δείτε επίσης
 
-* class [PresentmentListRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

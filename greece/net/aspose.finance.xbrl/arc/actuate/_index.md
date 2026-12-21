@@ -1,14 +1,14 @@
 ---
-title: Arc.Actuate
-second_title: Aspose.Finance for .NET API Reference
-description: Arc ιδιοκτησία. Λαμβάνει ή ορίζει την ενεργοποίηση του τόξου.
+title: "Actuate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το actuate του arc."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/arc/actuate/
 ---
 ## Arc.Actuate property
 
-Λαμβάνει ή ορίζει την ενεργοποίηση του τόξου.
+Λαμβάνει ή ορίζει το actuate του arc.
 
 ```csharp
 public string Actuate { get; set; }
@@ -16,8 +16,8 @@ public string Actuate { get; set; }
 
 ### Δείτε επίσης
 
-* class [Arc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../arc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

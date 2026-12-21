@@ -1,14 +1,14 @@
 ---
-title: License.License
-second_title: Aspose.Finance for .NET API Reference
-description: License κατασκευαστής. Αρχικοποιεί μια νέα παρουσία αυτής της κλάσης.
+title: "Άδεια"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο αυτής της κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance/license/license/
 ---
 ## License constructor
 
-Αρχικοποιεί μια νέα παρουσία αυτής της κλάσης.
+Αρχικοποιεί ένα νέο αντικείμενο αυτής της κλάσης.
 
 ```csharp
 public License()
@@ -16,7 +16,7 @@ public License()
 
 ### Παραδείγματα
 
-Σε αυτό το παράδειγμα, θα γίνει μια προσπάθεια να βρεθεί ένα αρχείο άδειας με το όνομα MyLicense.lic στο φάκελο που περιέχει  το στοιχείο, στο φάκελο που περιέχει τη συγκρότηση κλήσης, στο φάκελο της διάταξης καταχώρησης και, στη συνέχεια, στους ενσωματωμένους πόρους της συγκρότησης κλήσης.
+Σε αυτό το παράδειγμα, θα γίνει προσπάθεια να βρεθεί ένα αρχείο άδειας με όνομα MyLicense.lic στον φάκελο που περιέχει το στοιχείο, στον φάκελο που περιέχει το καλούντα σύνολο, στον φάκελο του κύριου συνόλου και, στη συνέχεια, στους ενσωματωμένους πόρους του καλούντα συνόλου.
 
 ```csharp
 [C#]
@@ -40,8 +40,8 @@ license.setLicense("MyLicense.lic");
 
 ### Δείτε επίσης
 
-* class [License](../)
-* χώρος ονομάτων [Aspose.Finance](../../license/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentNotifyRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyRequest τάξη. Κατηγορία αιτήματος ειδοποίησης παράδοσης.
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος ειδοποίησης παράδοσης."
 type: docs
 weight: 1790
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyRequest class
 
-Κατηγορία αιτήματος ειδοποίησης παράδοσης.
+Κλάση αιτήματος ειδοποίησης παράδοσης.
 
 ```csharp
 public class PresentmentNotifyRequest
@@ -16,19 +16,19 @@ public class PresentmentNotifyRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest/)() | Αρχικοποιεί μια νέα παρουσία του`PresentmentNotifyRequest` τάξη. |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`PresentmentNotifyRequest`](../presentmentnotifyrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/) { get; set; } | Λαμβάνει ή ορίζει το[`PresentmentDeliveryId`](./presentmentdeliveryid/) . |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | Ανακτά ή ορίζει το [`PresentmentDeliveryId`](./presentmentdeliveryid). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

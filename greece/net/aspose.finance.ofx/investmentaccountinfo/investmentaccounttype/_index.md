@@ -1,7 +1,7 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountType
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccountInfo ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο του λογαριασμού.
+title: "InvestmentAccountType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο του λογαριασμού."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/
@@ -16,9 +16,9 @@ public InvestmentAccountEnum InvestmentAccountType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [InvestmentAccountEnum](../../investmentaccountenum/)
-* class [InvestmentAccountInfo](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [InvestmentAccountEnum](../../investmentaccountenum)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

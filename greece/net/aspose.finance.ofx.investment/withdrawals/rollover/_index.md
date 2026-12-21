@@ -1,14 +1,14 @@
 ---
-title: Withdrawals.Rollover
-second_title: Aspose.Finance for .NET API Reference
-description: Withdrawals ιδιοκτησία. Λαμβάνει ή ορίζει τις αναλήψεις με ανατροπή.
+title: "Rollover"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις αναλήψεις μεταφοράς."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.investment/withdrawals/rollover/
 ---
 ## Withdrawals.Rollover property
 
-Λαμβάνει ή ορίζει τις αναλήψεις με ανατροπή.
+Λαμβάνει ή ορίζει τις αναλήψεις μεταφοράς.
 
 ```csharp
 public string Rollover { get; set; }
@@ -16,8 +16,8 @@ public string Rollover { get; set; }
 
 ### Δείτε επίσης
 
-* class [Withdrawals](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

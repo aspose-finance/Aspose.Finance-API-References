@@ -1,7 +1,7 @@
 ---
-title: Closing.ChecksAndDebits
-second_title: Aspose.Finance for .NET API Reference
-description: Closing ιδιοκτησία. Λαμβάνει ή ορίζει το σύνολο των επιταγών και χρεώσεων συμπεριλαμβανομένων των τελών.
+title: "ChecksAndDebits"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σύνολο των επιταγών και χρεώσεων συμπεριλαμβανομένων των τελών."
 type: docs
 weight: 50
 url: /el/net/aspose.finance.ofx.bank/closing/checksanddebits/
@@ -16,8 +16,8 @@ public string ChecksAndDebits { get; set; }
 
 ### Δείτε επίσης
 
-* class [Closing](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Bank](../../closing/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

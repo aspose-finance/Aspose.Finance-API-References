@@ -1,34 +1,34 @@
 ---
-title: Enum Investment401kSourceEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment401kSourceEnum αρίθμηση. Για λογαριασμούς 401k τύπος πηγής χρημάτων enum.
+title: "Investment401kSourceEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Για λογαριασμούς 401k, η πηγή του τύπου χρημάτων enum."
 type: docs
 weight: 3630
 url: /el/net/aspose.finance.ofx/investment401ksourceenum/
 ---
 ## Investment401kSourceEnum enumeration
 
-Για λογαριασμούς 401(k), τύπος πηγής χρημάτων enum.
+Για λογαριασμούς 401(k), απαριθμός τύπου πηγής χρημάτων.
 
 ```csharp
 public enum Investment401kSourceEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
 | PRETAX | `0` | PreTax |
 | AFTERTAX | `1` | AfterTax |
-| MATCH | `2` | Ταίριασμα |
-| PROFITSHARING | `3` | Κατανομή κερδών |
+| MATCH | `2` | Match |
+| PROFITSHARING | `3` | Profit Sharing |
 | ROLLOVER | `4` | Rollover |
-| OTHERVEST | `5` | Άλλο γιλέκο |
-| OTHERNONVEST | `6` | Άλλο Nonvest |
+| OTHERVEST | `5` | Other Vest |
+| OTHERNONVEST | `6` | Other Nonvest |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

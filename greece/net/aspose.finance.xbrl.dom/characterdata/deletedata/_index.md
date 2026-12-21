@@ -1,14 +1,14 @@
 ---
-title: CharacterData.DeleteData
-second_title: Aspose.Finance for .NET API Reference
-description: CharacterData μέθοδος. Αφαιρεί μια σειρά περιεχομένου από τον κόμβο.
+title: "DeleteData"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αφαιρεί μια περιοχή περιεχομένου από τον κόμβο."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.xbrl.dom/characterdata/deletedata/
 ---
 ## CharacterData.DeleteData method
 
-Αφαιρεί μια σειρά περιεχομένου από τον κόμβο.
+Αφαιρεί μια περιοχή περιεχομένου από τον κόμβο.
 
 ```csharp
 public virtual void DeleteData(int offset, int count)
@@ -16,13 +16,13 @@ public virtual void DeleteData(int offset, int count)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| offset | Int32 | Το offset. |
-| count | Int32 | Το μέτρημα. |
+| offset | Int32 | Η μετατόπιση. |
+| count | Int32 | Ο αριθμός. |
 
 ### Δείτε επίσης
 
-* class [CharacterData](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

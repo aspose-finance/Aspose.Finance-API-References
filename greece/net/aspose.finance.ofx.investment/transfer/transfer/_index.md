@@ -1,14 +1,14 @@
 ---
-title: Transfer.Transfer
-second_title: Aspose.Finance for .NET API Reference
-description: Transfer κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTransfer τάξη.
+title: "Μεταφορά"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης Transferaspose.finance.ofx.investment/transfer."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/transfer/transfer/
 ---
 ## Transfer constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Transfer`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`Transfer`](../../transfer).
 
 ```csharp
 public Transfer()
@@ -16,8 +16,8 @@ public Transfer()
 
 ### Δείτε επίσης
 
-* class [Transfer](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../transfer/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

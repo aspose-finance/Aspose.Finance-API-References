@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRef.RoleReferences
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRef ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουRoleReference αντικείμενα στη βάση σύνδεσης.
+title: "RoleReferences"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή των αντικειμένων RoleReferenceaspose.finance.xbrl/rolereference στο linkbase."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/linkbaseref/rolereferences/
 ---
 ## LinkbaseRef.RoleReferences property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`RoleReference`](../../rolereference/) αντικείμενα στη βάση σύνδεσης.
+Λαμβάνει ή ορίζει τη συλλογή των αντικειμένων [`RoleReference`](../../rolereference) στο linkbase.
 
 ```csharp
 public List<RoleReference> RoleReferences { get; set; }
@@ -16,9 +16,9 @@ public List<RoleReference> RoleReferences { get; set; }
 
 ### Δείτε επίσης
 
-* class [RoleReference](../../rolereference/)
-* class [LinkbaseRef](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../linkbaseref/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RoleReference](../../rolereference)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

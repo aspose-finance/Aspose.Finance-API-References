@@ -1,14 +1,14 @@
 ---
-title: Item.Item
-second_title: Aspose.Finance for .NET API Reference
-description: Item κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουItem τάξη.
+title: "Item"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της κλάσης Itemaspose.finance.xbrl/item."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.xbrl/item/item/
 ---
 ## Item constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Item`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`Item`](../../item).
 
 ```csharp
 public Item(Concept concept)
@@ -16,13 +16,13 @@ public Item(Concept concept)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| concept | Concept | Έννοια που ορίζεται στο[`SchemaRef`](../../schemaref/) |
+| concept | Concept | Η έννοια ορίζεται στο [`SchemaRef`](../../schemaref) |
 
 ### Δείτε επίσης
 
-* class [Concept](../../concept/)
-* class [Item](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../item/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

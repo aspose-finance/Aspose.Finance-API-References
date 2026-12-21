@@ -1,14 +1,14 @@
 ---
-title: SecurityListRequest.SecurityListRequest
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSecurityListRequest τάξη.
+title: "SecurityListRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο της SecurityListRequestaspose.finance.ofx.securitieslist/securitylistrequest κλάσης."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.securitieslist/securitylistrequest/securitylistrequest/
 ---
 ## SecurityListRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`SecurityListRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της [`SecurityListRequest`](../../securitylistrequest) κλάσης.
 
 ```csharp
 public SecurityListRequest()
@@ -16,8 +16,8 @@ public SecurityListRequest()
 
 ### Δείτε επίσης
 
-* class [SecurityListRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

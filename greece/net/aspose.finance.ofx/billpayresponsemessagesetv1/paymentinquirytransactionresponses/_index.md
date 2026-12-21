@@ -1,14 +1,14 @@
 ---
-title: BillPayResponseMessageSetV1.PaymentInquiryTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayResponseMessageSetV1 ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουPaymentInquiryTransactionResponse .
+title: "PaymentInquiryTransactionResponses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του PaymentInquiryTransactionResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/
 ---
 ## BillPayResponseMessageSetV1.PaymentInquiryTransactionResponses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`PaymentInquiryTransactionResponse`](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse).
 
 ```csharp
 public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<PaymentInquiryTransactionResponse> PaymentInquiryTransactionResponse
 
 ### Δείτε επίσης
 
-* class [PaymentInquiryTransactionResponse](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/)
-* class [BillPayResponseMessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentInquiryTransactionResponse](../../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse)
+* class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

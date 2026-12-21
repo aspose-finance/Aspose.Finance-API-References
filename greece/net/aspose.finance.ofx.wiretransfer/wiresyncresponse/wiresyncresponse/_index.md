@@ -1,14 +1,14 @@
 ---
-title: WireSyncResponse.WireSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: WireSyncResponse κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουWireSyncResponse τάξη.
+title: "WireSyncResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Δημιουργεί ένα νέο αντικείμενο της κλάσης WireSyncResponseaspose.finance.ofx.wiretransfer/wiresyncresponse."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.wiretransfer/wiresyncresponse/wiresyncresponse/
 ---
 ## WireSyncResponse constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`WireSyncResponse`](../) τάξη.
+Δημιουργεί ένα νέο αντικείμενο της κλάσης [`WireSyncResponse`](../../wiresyncresponse).
 
 ```csharp
 public WireSyncResponse()
@@ -16,8 +16,8 @@ public WireSyncResponse()
 
 ### Δείτε επίσης
 
-* class [WireSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.WireTransfer](../../wiresyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [WireSyncResponse](../../wiresyncresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

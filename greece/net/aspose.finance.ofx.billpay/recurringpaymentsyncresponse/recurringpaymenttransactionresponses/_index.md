@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentSyncResponse.RecurringPaymentTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentSyncResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη συλλογή τουRecurringPaymentTransactionResponse .
+title: "RecurringPaymentTransactionResponses"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη συλλογή του RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/recurringpaymenttransactionresponses/
 ---
 ## RecurringPaymentSyncResponse.RecurringPaymentTransactionResponses property
 
-Λαμβάνει ή ορίζει τη συλλογή του[`RecurringPaymentTransactionResponse`](../../recurringpaymenttransactionresponse/) .
+Λαμβάνει ή ορίζει τη συλλογή του [`RecurringPaymentTransactionResponse`](../../recurringpaymenttransactionresponse).
 
 ```csharp
 public List<RecurringPaymentTransactionResponse> RecurringPaymentTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<RecurringPaymentTransactionResponse> RecurringPaymentTransactionResp
 
 ### Δείτε επίσης
 
-* class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse/)
-* class [RecurringPaymentSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)
+* class [RecurringPaymentSyncResponse](../../recurringpaymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

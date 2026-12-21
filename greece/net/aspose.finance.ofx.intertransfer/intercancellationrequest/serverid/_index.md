@@ -1,14 +1,14 @@
 ---
-title: InterCancellationRequest.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: InterCancellationRequest ιδιοκτησία. Λαμβάνει ή ορίζει το αναγνωριστικό της μεταφοράς για ακύρωση.
+title: "ServerId"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το ID της μεταφοράς προς ακύρωση."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.intertransfer/intercancellationrequest/serverid/
 ---
 ## InterCancellationRequest.ServerId property
 
-Λαμβάνει ή ορίζει το αναγνωριστικό της μεταφοράς για ακύρωση.
+Λαμβάνει ή ορίζει το ID της μεταφοράς προς ακύρωση.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Δείτε επίσης
 
-* class [InterCancellationRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InterCancellationRequest](../../intercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

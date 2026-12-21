@@ -1,7 +1,7 @@
 ---
-title: JournalFund.Total
-second_title: Aspose.Finance for .NET API Reference
-description: JournalFund ιδιοκτησία. Λαμβάνει ή ορίζει το σύνολο της συναλλαγής.
+title: "Total"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το σύνολο της συναλλαγής."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/journalfund/total/
@@ -16,8 +16,8 @@ public string Total { get; set; }
 
 ### Δείτε επίσης
 
-* class [JournalFund](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../journalfund/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [JournalFund](../../journalfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

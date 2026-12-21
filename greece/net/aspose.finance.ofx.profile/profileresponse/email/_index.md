@@ -1,7 +1,7 @@
 ---
-title: ProfileResponse.Email
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse ιδιοκτησία. Λαμβάνει ή ορίζει τη διεύθυνση email για το FI.
+title: "Ηλεκτρονική διεύθυνση"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τη διεύθυνση email για το FI."
 type: docs
 weight: 80
 url: /el/net/aspose.finance.ofx.profile/profileresponse/email/
@@ -16,8 +16,8 @@ public string Email { get; set; }
 
 ### Δείτε επίσης
 
-* class [ProfileResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.TransactionType
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο συναλλαγής.
+title: "TransactionType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αποκτά ή ορίζει τον τύπο της συναλλαγής."
 type: docs
 weight: 120
 url: /el/net/aspose.finance.ofx/pendingtransaction/transactiontype/
 ---
 ## PendingTransaction.TransactionType property
 
-Λαμβάνει ή ορίζει τον τύπο συναλλαγής.
+Αποκτά ή ορίζει τον τύπο της συναλλαγής.
 
 ```csharp
 public TransactionEnum TransactionType { get; set; }
@@ -16,9 +16,9 @@ public TransactionEnum TransactionType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [TransactionEnum](../../transactionenum/)
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [TransactionEnum](../../transactionenum)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

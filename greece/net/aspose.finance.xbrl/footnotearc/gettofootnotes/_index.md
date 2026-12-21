@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.GetToFootnotes
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteArc μέθοδος. Λαμβάνει τη συλλογή των toFootnote στοFootnoteArc .
+title: "GetToFootnotes"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει τη συλλογή του προς Footnoteaspose.finance.xbrl/footnote στο FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/footnotearc/gettofootnotes/
 ---
 ## FootnoteArc.GetToFootnotes method
 
-Λαμβάνει τη συλλογή των to[`Footnote`](../../footnote/) στο[`FootnoteArc`](../) .
+Λαμβάνει τη συλλογή του προς [`Footnote`](../../footnote) στο [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public List<Footnote> GetToFootnotes()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Η συλλογή του να[`Footnote`](../../footnote/).
+Η συλλογή του προς [`Footnote`](../../footnote).
 
 ### Δείτε επίσης
 
-* class [Footnote](../../footnote/)
-* class [FootnoteArc](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../footnotearc/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction ιδιοκτησία. Λαμβάνει ή ορίζει τοCurrency .
+title: "Νόμισμα"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το νόμισμα aspose.finance.ofx/pendingtransaction/currency."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx/pendingtransaction/currency/
 ---
 ## PendingTransaction.Currency property
 
-Λαμβάνει ή ορίζει το`Currency` .
+Λαμβάνει ή ορίζει το `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Δείτε επίσης
 
-* class [Currency](../../currency/)
-* class [PendingTransaction](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../pendingtransaction/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

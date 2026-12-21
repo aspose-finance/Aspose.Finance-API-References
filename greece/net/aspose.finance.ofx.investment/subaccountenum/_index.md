@@ -1,31 +1,31 @@
 ---
-title: Enum SubAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SubAccountEnum αρίθμηση. Αριθμός τύπου δευτερεύοντος λογαριασμού.
+title: "SubAccountEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος υπολογαριασμού enum."
 type: docs
 weight: 3570
 url: /el/net/aspose.finance.ofx.investment/subaccountenum/
 ---
 ## SubAccountEnum enumeration
 
-Αριθμός τύπου δευτερεύοντος λογαριασμού.
+Τύπος υπολογαριασμού enum.
 
 ```csharp
 public enum SubAccountEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| CASH | `0` | Μετρητά |
-| MARGIN | `1` | Περιθώριο |
+| CASH | `0` | Cash |
+| MARGIN | `1` | Margin |
 | SHORT | `2` | Short |
 | OTHER | `3` | Άλλο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

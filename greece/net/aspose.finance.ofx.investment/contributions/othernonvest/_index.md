@@ -1,14 +1,14 @@
 ---
-title: Contributions.OtherNonvest
-second_title: Aspose.Finance for .NET API Reference
-description: Contributions ιδιοκτησία. Λαμβάνει ή ορίζει τις άλλες μη κατοχυρωμένες συνεισφορές.
+title: "OtherNonvest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τις άλλες μη δικαιούσες συνεισφορές."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.investment/contributions/othernonvest/
 ---
 ## Contributions.OtherNonvest property
 
-Λαμβάνει ή ορίζει τις άλλες μη κατοχυρωμένες συνεισφορές.
+Λαμβάνει ή ορίζει τις άλλες μη δικαιούσες συνεισφορές.
 
 ```csharp
 public string OtherNonvest { get; set; }
@@ -16,8 +16,8 @@ public string OtherNonvest { get; set; }
 
 ### Δείτε επίσης
 
-* class [Contributions](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../contributions/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

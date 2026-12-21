@@ -1,27 +1,27 @@
 ---
-title: InlineXbrlDocument.IsValid
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument μέθοδος. Ελέγχει εάν αυτό το έγγραφο inlince XBRL είναι έγκυρο.
+title: "IsValid"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Ελέγχει αν αυτό το inlince XBRL έγγραφο είναι έγκυρο."
 type: docs
 weight: 250
 url: /el/net/aspose.finance.xbrl.inline/inlinexbrldocument/isvalid/
 ---
 ## InlineXbrlDocument.IsValid method
 
-Ελέγχει εάν αυτό το έγγραφο inlince XBRL είναι έγκυρο.
+Ελέγχει αν αυτό το inlince XBRL έγγραφο είναι έγκυρο.
 
 ```csharp
 public bool IsValid()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Εάν ισχύει, επιστρέψτε true, διαφορετικά false.
+Εάν είναι έγκυρο, επιστρέφει true, διαφορετικά false.
 
 ### Δείτε επίσης
 
-* class [InlineXbrlDocument](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

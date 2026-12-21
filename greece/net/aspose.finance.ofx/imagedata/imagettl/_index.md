@@ -1,7 +1,7 @@
 ---
-title: ImageData.ImageTtl
-second_title: Aspose.Finance for .NET API Reference
-description: ImageData ιδιοκτησία. Λαμβάνει ή ορίζει τον αριθμό των ημερολογιακών ημερών που η εικόνα θα παραμείνει διαθέσιμη στον κεντρικό υπολογιστή μόλις η εικόνα γίνει διαθέσιμη.
+title: "ImageTtl"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον αριθμό των ημερολογιακών ημερών που η εικόνα θα παραμείνει διαθέσιμη στον κεντρικό υπολογιστή μόλις η εικόνα γίνει διαθέσιμη."
 type: docs
 weight: 70
 url: /el/net/aspose.finance.ofx/imagedata/imagettl/
@@ -16,8 +16,8 @@ public string ImageTtl { get; set; }
 
 ### Δείτε επίσης
 
-* class [ImageData](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../imagedata/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,30 +1,30 @@
 ---
-title: Enum SeverityEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SeverityEnum αρίθμηση. Αριθμός σοβαρότητας.
+title: "SeverityEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Enum σοβαρότητας."
 type: docs
 weight: 5280
 url: /el/net/aspose.finance.ofx/severityenum/
 ---
 ## SeverityEnum enumeration
 
-Αριθμός σοβαρότητας.
+Enum σοβαρότητας.
 
 ```csharp
 public enum SeverityEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| INFO | `0` | Ενημερωτικό μόνο |
-| WARN | `1` | Παρουσιάστηκε κάποιο πρόβλημα με το αίτημα, αλλά εξακολουθεί να υπάρχει έγκυρη απάντηση. |
-| ERROR | `2` | Ένα πρόβλημα αρκετά σοβαρό που δεν ήταν δυνατή η απάντηση. |
+| INFO | `0` | Μόνο πληροφοριακό |
+| WARN | `1` | Παρουσιάστηκε κάποιο πρόβλημα με το αίτημα, αλλά υπάρχει ακόμη έγκυρη απάντηση. |
+| ERROR | `2` | Ένα πρόβλημα τόσο σοβαρό που δεν ήταν δυνατή η δημιουργία απάντησης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

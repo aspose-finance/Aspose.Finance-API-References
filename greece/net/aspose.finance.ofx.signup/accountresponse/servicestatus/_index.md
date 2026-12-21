@@ -1,7 +1,7 @@
 ---
-title: AccountResponse.ServiceStatus
-second_title: Aspose.Finance for .NET API Reference
-description: AccountResponse ιδιοκτησία. Λαμβάνει ή ορίζει την κατάσταση της υπηρεσίας.
+title: "ServiceStatus"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει την κατάσταση της υπηρεσίας."
 type: docs
 weight: 40
 url: /el/net/aspose.finance.ofx.signup/accountresponse/servicestatus/
@@ -16,9 +16,9 @@ public ServiceStatusEnum ServiceStatus { get; set; }
 
 ### Δείτε επίσης
 
-* enum [ServiceStatusEnum](../../../aspose.finance.ofx/servicestatusenum/)
-* class [AccountResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Signup](../../accountresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../../aspose.finance.ofx/servicestatusenum)
+* class [AccountResponse](../../accountresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.InstantDate
-second_title: Aspose.Finance for .NET API Reference
-description: ContextPeriod ιδιοκτησία. Λαμβάνει ή ορίζει τη στιγμιαία ημερομηνία περιόδου.
+title: "InstantDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιστρέφει ή ορίζει την ημερομηνία στιγμιαίας περιόδου."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.xbrl/contextperiod/instantdate/
 ---
 ## ContextPeriod.InstantDate property
 
-Λαμβάνει ή ορίζει τη στιγμιαία ημερομηνία περιόδου.
+Επιστρέφει ή ορίζει την ημερομηνία στιγμιαίας περιόδου.
 
 ```csharp
 public DateTime InstantDate { get; set; }
@@ -16,8 +16,8 @@ public DateTime InstantDate { get; set; }
 
 ### Δείτε επίσης
 
-* class [ContextPeriod](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../contextperiod/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

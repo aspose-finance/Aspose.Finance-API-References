@@ -1,7 +1,7 @@
 ---
-title: OpenOrderBuyStock.BuyType
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderBuyStock ιδιοκτησία. Λαμβάνει ή ορίζει τον τύπο αγοράς.
+title: "BuyType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει τον τύπο αγοράς."
 type: docs
 weight: 20
 url: /el/net/aspose.finance.ofx.investment/openorderbuystock/buytype/
@@ -16,9 +16,9 @@ public BuyEnum BuyType { get; set; }
 
 ### Δείτε επίσης
 
-* enum [BuyEnum](../../buyenum/)
-* class [OpenOrderBuyStock](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../openorderbuystock/)
-* συνέλευση [Aspose.Finance](../../../)
+* enum [BuyEnum](../../buyenum)
+* class [OpenOrderBuyStock](../../openorderbuystock)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuystock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

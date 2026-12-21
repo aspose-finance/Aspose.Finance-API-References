@@ -1,29 +1,29 @@
 ---
-title: Enum OptionSellEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OptionSellEnum αρίθμηση. Option sell enum.
+title: "OptionSellEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Επιλογή πώληση enum."
 type: docs
 weight: 3360
 url: /el/net/aspose.finance.ofx.investment/optionsellenum/
 ---
 ## OptionSellEnum enumeration
 
-Option sell enum.
+Επιλογή πώληση enum.
 
 ```csharp
 public enum OptionSellEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| SELLTOOPEN | `0` | Πώληση σε Open |
-| SELLTOCLOSE | `1` | Πώληση προς Κλείσιμο |
+| SELLTOOPEN | `0` | Πώληση για άνοιγμα |
+| SELLTOCLOSE | `1` | Πώληση για κλείσιμο |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

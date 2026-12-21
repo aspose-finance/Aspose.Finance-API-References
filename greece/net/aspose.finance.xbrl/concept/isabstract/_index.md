@@ -1,14 +1,14 @@
 ---
-title: Concept.IsAbstract
-second_title: Aspose.Finance for .NET API Reference
-description: Concept ιδιοκτησία. Λήψη ή ορίζει εάν αυτή η έννοια είναι αφηρημένη.
+title: "IsAbstract"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν αυτό το concept είναι αφηρημένο."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.xbrl/concept/isabstract/
 ---
 ## Concept.IsAbstract property
 
-Λήψη ή ορίζει εάν αυτή η έννοια είναι αφηρημένη.
+Λαμβάνει ή ορίζει αν αυτό το concept είναι αφηρημένο.
 
 ```csharp
 public bool IsAbstract { get; set; }
@@ -16,8 +16,8 @@ public bool IsAbstract { get; set; }
 
 ### Δείτε επίσης
 
-* class [Concept](../)
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../concept/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

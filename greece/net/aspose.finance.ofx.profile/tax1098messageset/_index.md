@@ -1,7 +1,7 @@
 ---
-title: Class Tax1098MessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.Tax1098MessageSet τάξη. Σύνολο μηνυμάτων φόρου 1098.
+title: "Tax1098MessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων φόρου 1098."
 type: docs
 weight: 4860
 url: /el/net/aspose.finance.ofx.profile/tax1098messageset/
@@ -16,20 +16,20 @@ public class Tax1098MessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1098MessageSet](tax1098messageset/)() | Αρχικοποιεί μια νέα παρουσία του`Tax1098MessageSet` τάξη. |
+| [Tax1098MessageSet](tax1098messageset)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`Tax1098MessageSet`](../tax1098messageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Tax1098MessageSetV1](../../aspose.finance.ofx.profile/tax1098messageset/tax1098messagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`Tax1098MessageSetV1`](./tax1098messagesetv1/) . |
+| [Tax1098MessageSetV1](../../aspose.finance.ofx.profile/tax1098messageset/tax1098messagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`Tax1098MessageSetV1`](./tax1098messagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

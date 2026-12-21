@@ -1,14 +1,14 @@
 ---
-title: PaymentInquiryTransactionResponse.PaymentInquiryResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInquiryTransactionResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοPaymentInquiryResponse .
+title: "PaymentInquiryResponse"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το PaymentInquiryResponseaspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse/
 ---
 ## PaymentInquiryTransactionResponse.PaymentInquiryResponse property
 
-Λαμβάνει ή ορίζει το`PaymentInquiryResponse` .
+Λαμβάνει ή ορίζει το `PaymentInquiryResponse`.
 
 ```csharp
 public PaymentInquiryResponse PaymentInquiryResponse { get; set; }
@@ -16,9 +16,9 @@ public PaymentInquiryResponse PaymentInquiryResponse { get; set; }
 
 ### Δείτε επίσης
 
-* class [PaymentInquiryResponse](../../paymentinquiryresponse/)
-* class [PaymentInquiryTransactionResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PaymentInquiryResponse](../../paymentinquiryresponse)
+* class [PaymentInquiryTransactionResponse](../../paymentinquirytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquirytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,32 +1,32 @@
 ---
-title: Enum IncomeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.IncomeEnum αρίθμηση. Αριθμός τύπου εισοδήματος επένδυσης.
+title: "IncomeEnum"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Τύπος εισοδήματος επένδυσης enum."
 type: docs
 weight: 2890
 url: /el/net/aspose.finance.ofx.investment/incomeenum/
 ---
 ## IncomeEnum enumeration
 
-Αριθμός τύπου εισοδήματος επένδυσης.
+Τύπος εισοδήματος επένδυσης enum.
 
 ```csharp
 public enum IncomeEnum
 ```
 
-### Αξίες
+### Values
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Value | Περιγραφή |
 | --- | --- | --- |
-| CGLONG | `0` | Κεφάλαια-μακροπρόθεσμα |
-| CGSHORT | `1` | Κεφάλαια-βραχυπρόθεσμα |
-| DIV | `2` | Μέρισμα |
+| CGLONG | `0` | Κεφαλαιακά κέρδη-μακροπρόθεσμα |
+| CGSHORT | `1` | Κεφαλαιακά κέρδη-βραχυπρόθεσμα |
+| DIV | `2` | Μερίσματα |
 | INTEREST | `3` | Τόκος |
 | MISC | `4` | Διάφορα |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

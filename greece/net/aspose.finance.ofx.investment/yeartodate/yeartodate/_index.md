@@ -1,14 +1,14 @@
 ---
-title: YearToDate.YearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουYearToDate τάξη.
+title: "YearToDate"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης YearToDateaspose.finance.ofx.investment/yeartodate."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 ---
 ## YearToDate constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`YearToDate`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`YearToDate`](../../yeartodate).
 
 ```csharp
 public YearToDate()
@@ -16,8 +16,8 @@ public YearToDate()
 
 ### Δείτε επίσης
 
-* class [YearToDate](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

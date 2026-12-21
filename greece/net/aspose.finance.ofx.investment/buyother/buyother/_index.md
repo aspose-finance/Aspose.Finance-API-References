@@ -1,14 +1,14 @@
 ---
-title: BuyOther.BuyOther
-second_title: Aspose.Finance for .NET API Reference
-description: BuyOther κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουBuyOther τάξη.
+title: "BuyOther"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης BuyOtheraspose.finance.ofx.investment/buyother."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/buyother/buyother/
 ---
 ## BuyOther constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`BuyOther`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`BuyOther`](../../buyother).
 
 ```csharp
 public BuyOther()
@@ -16,8 +16,8 @@ public BuyOther()
 
 ### Δείτε επίσης
 
-* class [BuyOther](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../buyother/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [BuyOther](../../buyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

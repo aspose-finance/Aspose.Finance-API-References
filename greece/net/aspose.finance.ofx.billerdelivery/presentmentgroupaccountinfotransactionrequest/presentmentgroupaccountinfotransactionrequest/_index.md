@@ -1,14 +1,14 @@
 ---
-title: PresentmentGroupAccountInfoTransactionRequest.PresentmentGroupAccountInfoTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentGroupAccountInfoTransactionRequest κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουPresentmentGroupAccountInfoTransactionRequest τάξη.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο στιγμιότυπο του PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/presentmentgroupaccountinfotransactionrequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`PresentmentGroupAccountInfoTransactionRequest`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο του [`PresentmentGroupAccountInfoTransactionRequest`](../../presentmentgroupaccountinfotransactionrequest) class.
 
 ```csharp
 public PresentmentGroupAccountInfoTransactionRequest()
@@ -16,8 +16,8 @@ public PresentmentGroupAccountInfoTransactionRequest()
 
 ### Δείτε επίσης
 
-* class [PresentmentGroupAccountInfoTransactionRequest](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionRequest](../../presentmentgroupaccountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

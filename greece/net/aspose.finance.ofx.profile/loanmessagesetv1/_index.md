@@ -1,14 +1,14 @@
 ---
-title: Class LoanMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.LoanMessageSetV1 τάξη. Έκδοση 1 του σετ δανειακών μηνυμάτων.
+title: "LoanMessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Έκδοση 1 του συνόλου μηνυμάτων δανείου."
 type: docs
 weight: 4600
 url: /el/net/aspose.finance.ofx.profile/loanmessagesetv1/
 ---
 ## LoanMessageSetV1 class
 
-Έκδοση 1 του σετ δανειακών μηνυμάτων.
+Έκδοση 1 του συνόλου μηνυμάτων δανείου.
 
 ```csharp
 public class LoanMessageSetV1 : AbstractMessageSetVersion
@@ -16,25 +16,25 @@ public class LoanMessageSetV1 : AbstractMessageSetVersion
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoanMessageSetV1](loanmessagesetv1/)() | Αρχικοποιεί μια νέα παρουσία του`LoanMessageSetV1` τάξη. |
+| [LoanMessageSetV1](loanmessagesetv1)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`LoanMessageSetV1`](../loanmessagesetv1). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AmortizationAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/amortizationavailable/) { get; set; } | Λαμβάνει ή ορίζει εάν είναι διαθέσιμες οι πληροφορίες της κατάστασης απόσβεσης |
-| [CanEmail](../../aspose.finance.ofx.profile/loanmessagesetv1/canemail/) { get; set; } | Λαμβάνει ή ορίζει εάν υποστηρίζει γενικευμένο e-mail δανείου. |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/closingavailable/) { get; set; } | Λαμβάνει ή ορίζει εάν είναι διαθέσιμες οι πληροφορίες της δήλωσης κλεισίματος |
-| [ImageProfile](../../aspose.finance.ofx.profile/loanmessagesetv1/imageprofile/) { get; set; } | Λαμβάνει ή ορίζει το[`ImageProfile`](./imageprofile/) . |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Λαμβάνει ή ορίζει το[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload/) { get; set; } | Λαμβάνει ή ρυθμίζει εάν είναι διαθέσιμη η λήψη των συναλλαγών της δήλωσης δανείου. |
+| [AmortizationAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/amortizationavailable) { get; set; } | Λαμβάνει ή ορίζει αν οι πληροφορίες του πίνακα αποσβέσεων είναι διαθέσιμες |
+| [CanEmail](../../aspose.finance.ofx.profile/loanmessagesetv1/canemail) { get; set; } | Λαμβάνει ή ορίζει αν υποστηρίζεται γενικευμένο email δανείου. |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/closingavailable) { get; set; } | Λαμβάνει ή ορίζει αν οι πληροφορίες του λογαριασμού κλεισίματος είναι διαθέσιμες |
+| [ImageProfile](../../aspose.finance.ofx.profile/loanmessagesetv1/imageprofile) { get; set; } | Λαμβάνει ή ορίζει το [`ImageProfile`](./imageprofile). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Λαμβάνει ή ορίζει το [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload) { get; set; } | Λαμβάνει ή ορίζει αν η λήψη συναλλαγών του λογαριασμού δανείου είναι διαθέσιμη. |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

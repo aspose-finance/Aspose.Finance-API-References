@@ -1,14 +1,14 @@
 ---
-title: Class InlineRelationship
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Inline.InlineRelationship τάξη. Αυτή η κλάση είναι για σχέσεις σε ενσωματωμένο έγγραφο XBRL.
+title: "InlineRelationship"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση προορίζεται για σχέσεις σε inline XBRL document."
 type: docs
 weight: 7770
 url: /el/net/aspose.finance.xbrl.inline/inlinerelationship/
 ---
 ## InlineRelationship class
 
-Αυτή η κλάση είναι για σχέσεις σε ενσωματωμένο έγγραφο XBRL.
+Αυτή η κλάση προορίζεται για σχέσεις σε inline XBRL document.
 
 ```csharp
 public class InlineRelationship
@@ -16,17 +16,17 @@ public class InlineRelationship
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole/) { get; set; } | Παίρνει ή ορίζει το τόξο του`InlineRelationship` . |
-| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid/) { get; set; } | Λαμβάνει ή ορίζει τα αναγνωριστικά αναφοράς από το`InlineRelationship` . |
-| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole/) { get; set; } | Λαμβάνει ή ορίζει το ρόλο σύνδεσης του`InlineRelationship` . |
-| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order/) { get; set; } | Λαμβάνει ή ορίζει τη σειρά του`InlineRelationship` . |
-| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid/) { get; set; } | Λαμβάνει ή ορίζει το σε αναγνωριστικά αναφοράς του`InlineRelationship` . |
+| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | Λαμβάνει ή ορίζει το arcrole του [`InlineRelationship`](../inlinerelationship). |
+| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | Λαμβάνει ή ορίζει τα αναγνωριστικά αναφοράς προέλευσης του [`InlineRelationship`](../inlinerelationship). |
+| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | Λαμβάνει ή ορίζει το ρόλο συνδέσμου του [`InlineRelationship`](../inlinerelationship). |
+| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | Λαμβάνει ή ορίζει τη σειρά του [`InlineRelationship`](../inlinerelationship). |
+| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | Λαμβάνει ή ορίζει τα αναγνωριστικά αναφοράς προορισμού του [`InlineRelationship`](../inlinerelationship). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

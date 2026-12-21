@@ -1,7 +1,7 @@
 ---
-title: Class SecurityListMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSet τάξη. Σύνολο μηνυμάτων πληροφοριών ασφαλείας.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Σύνολο μηνυμάτων πληροφοριών ασφαλείας."
 type: docs
 weight: 4770
 url: /el/net/aspose.finance.ofx.profile/securitylistmessageset/
@@ -16,20 +16,20 @@ public class SecurityListMessageSet : AbstractMessageSet
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityListMessageSet](securitylistmessageset/)() | Αρχικοποιεί μια νέα παρουσία του`SecurityListMessageSet` τάξη. |
+| [SecurityListMessageSet](securitylistmessageset)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`SecurityListMessageSet`](../securitylistmessageset). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1/) { get; set; } | Λαμβάνει ή ορίζει το[`SecurityListMessageSetV1`](./securitylistmessagesetv1/) . |
+| [SecurityListMessageSetV1](../../aspose.finance.ofx.profile/securitylistmessageset/securitylistmessagesetv1) { get; set; } | Λαμβάνει ή ορίζει το [`SecurityListMessageSetV1`](./securitylistmessagesetv1). |
 
 ### Δείτε επίσης
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

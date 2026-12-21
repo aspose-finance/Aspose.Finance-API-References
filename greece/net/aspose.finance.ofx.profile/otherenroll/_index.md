@@ -1,7 +1,7 @@
 ---
-title: Class OtherEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.OtherEnroll τάξη. Κάποια άλλη διαδικασία εγγραφής
+title: "OtherEnroll"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κάποια άλλη διαδικασία εγγραφής"
 type: docs
 weight: 4630
 url: /el/net/aspose.finance.ofx.profile/otherenroll/
@@ -16,19 +16,19 @@ public class OtherEnroll
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OtherEnroll](otherenroll/)() | Αρχικοποιεί μια νέα παρουσία του`OtherEnroll` τάξη. |
+| [OtherEnroll](otherenroll)() | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`OtherEnroll`](../otherenroll). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message/) { get; set; } | Λαμβάνει ή ορίζει το μήνυμα στον καταναλωτή σχετικά με το τι πρέπει να κάνει στη συνέχεια. |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | Λαμβάνει ή ορίζει το μήνυμα προς τον καταναλωτή σχετικά με το τι πρέπει να κάνει στη συνέχεια. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

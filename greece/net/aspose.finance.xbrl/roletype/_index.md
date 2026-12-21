@@ -1,14 +1,14 @@
 ---
-title: Class RoleType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.RoleType τάξη. Αυτή η κλάση χρησιμοποιείται για τον καθορισμό προσαρμοσμένου τύπου ρόλου.
+title: "RoleType"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αυτή η κλάση χρησιμοποιείται για τον ορισμό προσαρμοσμένου τύπου ρόλου."
 type: docs
 weight: 8030
 url: /el/net/aspose.finance.xbrl/roletype/
 ---
 ## RoleType class
 
-Αυτή η κλάση χρησιμοποιείται για τον καθορισμό προσαρμοσμένου τύπου ρόλου.
+Αυτή η κλάση χρησιμοποιείται για τον ορισμό προσαρμοσμένου τύπου ρόλου.
 
 ```csharp
 public class RoleType
@@ -16,16 +16,16 @@ public class RoleType
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Definition](../../aspose.finance.xbrl/roletype/definition/) { get; set; } | Παίρνει τον ορισμό στο`RoleType` . |
-| [Id](../../aspose.finance.xbrl/roletype/id/) { get; set; } | Παίρνει το αναγνωριστικό στο`RoleType` . |
-| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri/) { get; set; } | Λαμβάνει το ρόλο URI στο`RoleType` . |
-| [UsedOns](../../aspose.finance.xbrl/roletype/usedons/) { get; set; } | Λαμβάνει τη συλλογή των από που χρησιμοποιείται σε αναφορά στο`RoleType` . |
+| [Definition](../../aspose.finance.xbrl/roletype/definition) { get; set; } | Λαμβάνει τον ορισμό στο [`RoleType`](../roletype). |
+| [Id](../../aspose.finance.xbrl/roletype/id) { get; set; } | Λαμβάνει το id στο [`RoleType`](../roletype). |
+| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri) { get; set; } | Λαμβάνει το URI του ρόλου στο [`RoleType`](../roletype). |
+| [UsedOns](../../aspose.finance.xbrl/roletype/usedons) { get; set; } | Λαμβάνει τη συλλογή από που χρησιμοποιείται στην αναφορά στο [`RoleType`](../roletype). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

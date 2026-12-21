@@ -1,14 +1,14 @@
 ---
-title: Employee.Suffix
-second_title: Aspose.Finance for .NET API Reference
-description: Employee ιδιοκτησία. Λαμβάνει ή ορίζει το επίθημα υπαλλήλου.
+title: "Κατάληξη"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το επίθημα του υπαλλήλου."
 type: docs
 weight: 130
 url: /el/net/aspose.finance.ofx.taxw2/employee/suffix/
 ---
 ## Employee.Suffix property
 
-Λαμβάνει ή ορίζει το επίθημα υπαλλήλου.
+Λαμβάνει ή ορίζει το επίθημα του υπαλλήλου.
 
 ```csharp
 public string Suffix { get; set; }
@@ -16,8 +16,8 @@ public string Suffix { get; set; }
 
 ### Δείτε επίσης
 
-* class [Employee](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

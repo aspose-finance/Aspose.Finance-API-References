@@ -1,14 +1,14 @@
 ---
-title: InvestmentOpenOrderList.InvestmentOpenOrderList
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentOpenOrderList κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουInvestmentOpenOrderList τάξη.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`InvestmentOpenOrderList`](../../investmentopenorderlist)."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.investment/investmentopenorderlist/investmentopenorderlist/
 ---
 ## InvestmentOpenOrderList constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`InvestmentOpenOrderList`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης MarginInterestaspose.finance.ofx.investment/margininterest.
 
 ```csharp
 public InvestmentOpenOrderList()
@@ -16,8 +16,8 @@ public InvestmentOpenOrderList()
 
 ### Δείτε επίσης
 
-* class [InvestmentOpenOrderList](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../investmentopenorderlist/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [InvestmentOpenOrderList](../../investmentopenorderlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentopenorderlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

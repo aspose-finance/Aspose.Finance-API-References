@@ -1,14 +1,14 @@
 ---
-title: Class SecurityRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityRequest τάξη. Κατηγορία αιτήματος λίστας ασφαλείας.
+title: "SecurityRequest"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Κλάση αιτήματος λίστας ασφαλιστηρίων."
 type: docs
 weight: 5200
 url: /el/net/aspose.finance.ofx.securitieslist/securityrequest/
 ---
 ## SecurityRequest class
 
-Κατηγορία αιτήματος λίστας ασφαλείας.
+Κλάση αιτήματος λίστας ασφαλιστηρίων.
 
 ```csharp
 public class SecurityRequest
@@ -16,21 +16,21 @@ public class SecurityRequest
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [SecurityRequest](securityrequest/)() | Αρχικοποιεί μια νέα παρουσία του`SecurityRequest` τάξη. |
+| [SecurityRequest](securityrequest)() | Αρχικοποιεί μια νέα παρουσία της κλάσης [`SecurityRequest`](../securityrequest). |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid/) { get; set; } | Λαμβάνει ή ορίζει το συγκεκριμένο αναγνωριστικό FI για την ασφάλεια. |
-| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid/) { get; set; } | Λαμβάνει ή ορίζει το[`SecurityId`](./securityid/) . |
-| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker/) { get; set; } | Λαμβάνει ή ορίζει το σύμβολο ticker. |
+| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | Λαμβάνει ή ορίζει το συγκεκριμένο ID του FI για το security. |
+| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid) { get; set; } | Λαμβάνει ή ορίζει το [`SecurityId`](./securityid). |
+| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker) { get; set; } | Λαμβάνει ή ορίζει το σύμβολο ticker. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* συνέλευση [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Tax1099MessageSetV1.Tax1099MessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MessageSetV1 κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουTax1099MessageSetV1 τάξη.
+title: "Tax1099MessageSetV1"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Αρχικοποιεί μια νέα παρουσία της Tax1099MessageSetV1aspose.finance.ofx.profile/tax1099messagesetv1 class."
 type: docs
 weight: 10
 url: /el/net/aspose.finance.ofx.profile/tax1099messagesetv1/tax1099messagesetv1/
 ---
 ## Tax1099MessageSetV1 constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`Tax1099MessageSetV1`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της [`Tax1099MessageSetV1`](../../tax1099messagesetv1) class.
 
 ```csharp
 public Tax1099MessageSetV1()
@@ -16,8 +16,8 @@ public Tax1099MessageSetV1()
 
 ### Δείτε επίσης
 
-* class [Tax1099MessageSetV1](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Profile](../../tax1099messagesetv1/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [Tax1099MessageSetV1](../../tax1099messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../tax1099messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

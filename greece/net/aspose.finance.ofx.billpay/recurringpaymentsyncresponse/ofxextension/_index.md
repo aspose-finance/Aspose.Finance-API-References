@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentSyncResponse.OfxExtension
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentSyncResponse ιδιοκτησία. Λαμβάνει ή ορίζει τοOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει το OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/ofxextension/
 ---
 ## RecurringPaymentSyncResponse.OfxExtension property
 
-Λαμβάνει ή ορίζει το[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Λαμβάνει ή ορίζει το [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -16,9 +16,9 @@ public OfxExtensionType OfxExtension { get; set; }
 
 ### Δείτε επίσης
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [RecurringPaymentSyncResponse](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [RecurringPaymentSyncResponse](../../recurringpaymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->

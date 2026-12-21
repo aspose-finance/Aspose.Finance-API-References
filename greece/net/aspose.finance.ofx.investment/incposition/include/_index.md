@@ -1,14 +1,14 @@
 ---
-title: IncPosition.Include
-second_title: Aspose.Finance for .NET API Reference
-description: IncPosition ιδιοκτησία. Λαμβάνει ή ορίζει εάν θα συμπεριληφθούν θέσεις στη λήψη της δήλωσης.
+title: "Include"
+second_title: "Aspose.Finance για .NET API Αναφορά"
+description: "Λαμβάνει ή ορίζει αν θα συμπεριληφθούν οι θέσεις στη λήψη της δήλωσης."
 type: docs
 weight: 30
 url: /el/net/aspose.finance.ofx.investment/incposition/include/
 ---
 ## IncPosition.Include property
 
-Λαμβάνει ή ορίζει εάν θα συμπεριληφθούν θέσεις στη λήψη της δήλωσης.
+Λαμβάνει ή ορίζει αν θα συμπεριληφθούν οι θέσεις στη λήψη της δήλωσης.
 
 ```csharp
 public bool Include { get; set; }
@@ -16,8 +16,8 @@ public bool Include { get; set; }
 
 ### Δείτε επίσης
 
-* class [IncPosition](../)
-* χώρος ονομάτων [Aspose.Finance.Ofx.Investment](../../incposition/)
-* συνέλευση [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../incposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- ΜΗΝ ΕΠΕΞΕΡΓΑΣΕΤΕ: δημιουργήθηκε από το xmldocmd για το Aspose.Finance.dll -->
