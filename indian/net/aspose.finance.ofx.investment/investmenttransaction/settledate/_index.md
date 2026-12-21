@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.SettleDate
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransaction संपत्त. नपटन तथ प्रप्त य सेट करत है स्टक वभजन के लए नष्पदन दनंक.
+title: "SettleDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टॉक स्प्लिट्स के निष्पादन तिथि के लिए निपटान तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/investmenttransaction/settledate/
 ---
 ## InvestmentTransaction.SettleDate property
 
-निपटान तिथि प्राप्त या सेट करता है; स्टॉक विभाजन के लिए, निष्पादन दिनांक.
+सेटलमेंट तिथि को प्राप्त करता है या सेट करता है; स्टॉक स्प्लिट्स के लिए, निष्पादन तिथि।
 
 ```csharp
 public string SettleDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

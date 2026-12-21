@@ -1,36 +1,36 @@
 ---
-title: Class RecurringInterRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterRequest कक्ष. आवर्त इंटरबैंक स्थनंतरण अनुरध वर्ग.
+title: "RecurringInterRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती इंटरबैंक ट्रांसफ़र अनुरोध क्लास."
 type: docs
 weight: 2540
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringinterrequest/
 ---
 ## RecurringInterRequest class
 
-आवर्ती इंटरबैंक स्थानांतरण अनुरोध वर्ग.
+आवर्ती इंटरबैंक ट्रांसफ़र अनुरोध क्लास.
 
 ```csharp
 public class RecurringInterRequest : AbstractRecurringInterRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringInterRequest](recurringinterrequest/)() | का एक नया उदाहरण शुरू करता है`RecurringInterRequest` वर्ग. |
+| [RecurringInterRequest](recurringinterrequest)() | एक नया उदाहरण प्रारंभ करता है [`RecurringInterRequest`](../recurringinterrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest/) { get; set; } | हो जाता है या सेट करता है[`InterRequest`](./interrequest/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions/) { get; set; } | हो जाता है या सेट करता है[`RecurringInstructions`](./recurringinstructions/) . |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest) { get; set; } | प्राप्त करता है या सेट करता है [`InterRequest`](./interrequest)। |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

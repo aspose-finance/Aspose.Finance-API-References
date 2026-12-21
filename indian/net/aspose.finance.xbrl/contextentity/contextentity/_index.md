@@ -1,14 +1,14 @@
 ---
-title: ContextEntity.ContextEntity
-second_title: Aspose.Finance for .NET API Reference
-description: ContextEntity नर्मत. क एक नय उदहरण शुरू करत हैContextEntity वर्ग.
+title: "ContextEntity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ContextEntityaspose.finance.xbrl/contextentity क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/contextentity/contextentity/
 ---
 ## ContextEntity constructor
 
-का एक नया उदाहरण शुरू करता है[`ContextEntity`](../) वर्ग.
+[`ContextEntity`](../../contextentity) क्लास का एक नया उदाहरण इनिशियलाइज़ करता है।
 
 ```csharp
 public ContextEntity(string identifierScheme, string identifier)
@@ -17,12 +17,12 @@ public ContextEntity(string identifierScheme, string identifier)
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
 | identifierScheme | String | पहचान योजना। |
-| identifier | String | पहचानकर्ता। |
+| identifier | String | पहचान। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ContextEntity](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../contextentity/)
-* सभा [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

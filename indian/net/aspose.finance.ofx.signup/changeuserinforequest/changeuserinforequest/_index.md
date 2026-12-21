@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoRequest.ChangeUserInfoRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoRequest नर्मत. क एक नय उदहरण शुरू करत हैChangeUserInfoRequest वर्ग.
+title: "ChangeUserInfoRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinforequest क्लास का"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signup/changeuserinforequest/changeuserinforequest/
 ---
 ## ChangeUserInfoRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`ChangeUserInfoRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ChangeUserInfoRequest`](../../changeuserinforequest) क्लास का
 
 ```csharp
 public ChangeUserInfoRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChangeUserInfoRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: SimpleLink.Arcrole
-second_title: Aspose.Finance for .NET API Reference
-description: SimpleLink संपत्त. सरल लंक तर क प्रप्त य सेट करत है
+title: "Arcrole"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है सरल लिंक arcrole।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/simplelink/arcrole/
 ---
 ## SimpleLink.Arcrole property
 
-सरल लिंक तीर को प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है सरल लिंक arcrole।
 
 ```csharp
 public string Arcrole { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SimpleLink](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../simplelink/)
-* सभा [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

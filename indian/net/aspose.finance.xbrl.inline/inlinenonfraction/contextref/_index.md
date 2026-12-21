@@ -1,24 +1,24 @@
 ---
-title: InlineNonfraction.ContextRef
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonfraction संपत्त. के संदर्भ क प्रप्त य सेट करत हैContext कInlineNonfraction .
+title: "ContextRef"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है reference को Contextaspose.finance.xbrl/context का InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction से।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.inline/inlinenonfraction/contextref/
 ---
 ## InlineNonfraction.ContextRef property
 
-के संदर्भ को प्राप्त या सेट करता है[`Context`](../../../aspose.finance.xbrl/context/) की[`InlineNonfraction`](../) .
+संदर्भ को प्राप्त करता है या सेट करता है [`Context`](../../../aspose.finance.xbrl/context) का, जो [`InlineNonfraction`](../../inlinenonfraction) का है.
 
 ```csharp
 public Context ContextRef { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineNonfraction](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* सभा [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

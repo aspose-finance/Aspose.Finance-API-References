@@ -1,28 +1,28 @@
 ---
-title: Class AbstractMessageSetVersion
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.AbstractMessageSetVersion कक्ष. संदेश सेट कर्यन्वयन संबंधत वर्गं क सर आधर वर्ग
+title: "AbstractMessageSetVersion"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदेश सेट कार्यान्वयन से संबंधित वर्गों का सारभूत आधार वर्ग।"
 type: docs
 weight: 4380
 url: /hi/net/aspose.finance.ofx.profile/abstractmessagesetversion/
 ---
 ## AbstractMessageSetVersion class
 
-संदेश सेट कार्यान्वयन संबंधित वर्गों का सार आधार वर्ग
+संदेश सेट कार्यान्वयन से संबंधित वर्गों का सारभूत आधार वर्ग।
 
 ```csharp
 public abstract class AbstractMessageSetVersion
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | हो जाता है या सेट करता है[`MessageSetCore`](./messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | प्राप्त करता है या सेट करता है [`MessageSetCore`](./messagesetcore) को। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: BillerInfo.PaymentInstruments
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo संपत्त. क संग्रह प्रप्त य सेट करत हैPaymentInstrument .
+title: "PaymentInstruments"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument का संग्रह।"
 type: docs
 weight: 150
 url: /hi/net/aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/
 ---
 ## BillerInfo.PaymentInstruments property
 
-का संग्रह प्राप्त या सेट करता है[`PaymentInstrument`](../../paymentinstrument/) .
+प्राप्त करता है या सेट करता है [`PaymentInstrument`](../../paymentinstrument) का संग्रह।
 
 ```csharp
 public List<PaymentInstrument> PaymentInstruments { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentInstrument](../../paymentinstrument/)
-* class [BillerInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

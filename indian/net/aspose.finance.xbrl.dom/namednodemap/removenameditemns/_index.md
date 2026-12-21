@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.RemoveNamedItemNS
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap तरक. स्थनय नम और नम स्थन URI. द्वर नर्दष्ट वशेषत क हटत है
+title: "RemoveNamedItemNS"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्थानीय नाम और नेमस्पेस URI द्वारा निर्दिष्ट गुण को हटाता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl.dom/namednodemap/removenameditemns/
 ---
 ## NamedNodeMap.RemoveNamedItemNS method
 
-स्थानीय नाम और नाम स्थान URI. द्वारा निर्दिष्ट विशेषता को हटाता है
+स्थानीय नाम और नेमस्पेस URI द्वारा निर्दिष्ट गुण को हटाता है।
 
 ```csharp
 public Attr RemoveNamedItemNS(string namespaceUri, string localName)
@@ -16,18 +16,18 @@ public Attr RemoveNamedItemNS(string namespaceUri, string localName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| namespaceUri | String | विशेषता नाम स्थान URI। |
-| localName | String | विशेषता स्थानीय नाम। |
+| namespaceUri | String | गुण नेमस्पेस URI। |
+| localName | String | एट्रिब्यूट का स्थानीय नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-हटाई गई विशेषता।
+हटाया गया गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

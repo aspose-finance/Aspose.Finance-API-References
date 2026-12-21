@@ -1,37 +1,37 @@
 ---
-title: Class RecurringIntraResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.RecurringIntraResponse कक्ष. आवर्त इंट्रबैंक स्थनंतरण प्रतक्रय वर्ग.
+title: "RecurringIntraResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती इंट्राबैंक ट्रांसफर प्रतिक्रिया क्लास।"
 type: docs
 weight: 580
 url: /hi/net/aspose.finance.ofx.bank/recurringintraresponse/
 ---
 ## RecurringIntraResponse class
 
-आवर्ती इंट्राबैंक स्थानांतरण प्रतिक्रिया वर्ग.
+आवर्ती इंट्राबैंक ट्रांसफर प्रतिक्रिया क्लास।
 
 ```csharp
 public class RecurringIntraResponse : AbstractRecurringIntraResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringIntraResponse](recurringintraresponse/)() | का एक नया उदाहरण शुरू करता है`RecurringIntraResponse` वर्ग. |
+| [RecurringIntraResponse](recurringintraresponse)() | एक नया उदाहरण प्रारंभ करता है [`RecurringIntraResponse`](../recurringintraresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [IntraResponse](../../aspose.finance.ofx.bank/recurringintraresponse/intraresponse/) { get; set; } | हो जाता है या सेट करता है[`IntraResponse`](./intraresponse/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintraresponse/recurringinstructions/) { get; set; } | हो जाता है या सेट करता है[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintraresponse/recurringserverid/) { get; set; } | इस मॉडल के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है। |
+| [IntraResponse](../../aspose.finance.ofx.bank/recurringintraresponse/intraresponse) { get; set; } | प्राप्त करता है या सेट करता है [`IntraResponse`](./intraresponse) को। |
+| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintraresponse/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) को प्राप्त करता है या सेट करता है। |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintraresponse/recurringserverid) { get; set; } | इस मॉडल के लिए सर्वर द्वारा असाइन किया गया आईडी प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRecurringIntraResponse](../abstractrecurringintraresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRecurringIntraResponse](../abstractrecurringintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

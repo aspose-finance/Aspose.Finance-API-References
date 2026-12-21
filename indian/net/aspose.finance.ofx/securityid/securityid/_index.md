@@ -1,23 +1,23 @@
 ---
-title: SecurityId.SecurityId
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityId नर्मत. क एक नय उदहरण शुरू करत हैSecurityId वर्ग.
+title: "SecurityId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है SecurityIdaspose.finance.ofx/securityid क्लास का."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/securityid/securityid/
 ---
 ## SecurityId constructor
 
-का एक नया उदाहरण शुरू करता है[`SecurityId`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`SecurityId`](../../securityid) क्लास का.
 
 ```csharp
 public SecurityId()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityId](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../securityid/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

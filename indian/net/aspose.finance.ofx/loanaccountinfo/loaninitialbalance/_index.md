@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.LoanInitialBalance
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo संपत्त. प्ररंभक ऋण शेष प्रप्त य सेट करत है
+title: "LoanInitialBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है प्रारंभिक ऋण शेष।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/loanaccountinfo/loaninitialbalance/
 ---
 ## LoanAccountInfo.LoanInitialBalance property
 
-प्रारंभिक ऋण शेष प्राप्त या सेट करता है
+प्राप्त करता है या सेट करता है प्रारंभिक ऋण शेष।
 
 ```csharp
 public string LoanInitialBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

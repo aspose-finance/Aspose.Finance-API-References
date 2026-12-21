@@ -1,24 +1,24 @@
 ---
-title: ProfileResponse.MessageSetList
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. ह जत है य सेट करत हैMessageSetList .
+title: "MessageSetList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist."
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
 ---
 ## ProfileResponse.MessageSetList property
 
-हो जाता है या सेट करता है`MessageSetList` .
+प्राप्त करता है या सेट करता है `MessageSetList`.
 
 ```csharp
 public MessageSetList MessageSetList { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetList](../../messagesetlist/)
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

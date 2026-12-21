@@ -1,24 +1,24 @@
 ---
-title: SignonInfo.CharType
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo संपत्त. पसवर्ड में अनुमत वर्णं के प्रकर क प्रप्त य सेट करत है
+title: "CharType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पासवर्ड में अनुमत अक्षरों के प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/chartype/
 ---
 ## SignonInfo.CharType property
 
-पासवर्ड में अनुमत वर्णों के प्रकार को प्राप्त या सेट करता है।
+पासवर्ड में अनुमत अक्षरों के प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public CharTypeEnum CharType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [CharTypeEnum](../../chartypeenum/)
-* class [SignonInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* सभा [Aspose.Finance](../../../)
+* enum [CharTypeEnum](../../chartypeenum)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

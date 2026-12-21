@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyMutualFund.OpenOrderBuyMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderBuyMutualFund नर्मत. क एक नय उदहरण शुरू करत हैOpenOrderBuyMutualFund वर्ग.
+title: "OpenOrderBuyMutualFund"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण आरंभ करता है OpenOrderBuyMutualFundaspose.finance.ofx.investment/openorderbuymutualfund क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/openorderbuymutualfund/openorderbuymutualfund/
 ---
 ## OpenOrderBuyMutualFund constructor
 
-का एक नया उदाहरण शुरू करता है[`OpenOrderBuyMutualFund`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`OpenOrderBuyMutualFund`](../../openorderbuymutualfund) क्लास का।
 
 ```csharp
 public OpenOrderBuyMutualFund()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OpenOrderBuyMutualFund](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund/)
-* सभा [Aspose.Finance](../../../)
+* class [OpenOrderBuyMutualFund](../../openorderbuymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentListResponse.PresentmentListResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListResponse नर्मत. क एक नय उदहरण शुरू करत हैPresentmentListResponse वर्ग.
+title: "PresentmentListResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentListResponseaspose.finance.ofx.billerdelivery/presentmentlistresponse क्लास का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentlistresponse/
 ---
 ## PresentmentListResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentListResponse`](../) वर्ग.
+[`PresentmentListResponse`](../../presentmentlistresponse) क्लास का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public PresentmentListResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

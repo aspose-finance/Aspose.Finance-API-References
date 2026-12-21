@@ -1,24 +1,24 @@
 ---
-title: Balance.BalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: Balance संपत्त. बैलेंस प्रकर प्रप्त य सेट करत है
+title: "BalanceType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बैलेंस प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/balance/balancetype/
 ---
 ## Balance.BalanceType property
 
-बैलेंस प्रकार प्राप्त या सेट करता है।
+बैलेंस प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public BalanceEnum BalanceType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [BalanceEnum](../../balanceenum/)
-* class [Balance](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../balance/)
-* सभा [Aspose.Finance](../../../)
+* enum [BalanceEnum](../../balanceenum)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,29 +1,29 @@
 ---
-title: Enum InOutEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InOutEnum एनुम. स्थनंतरण क्रय प्रकर एनम.
+title: "InOutEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ट्रांसफ़र कार्रवाई प्रकार enum."
 type: docs
 weight: 2850
 url: /hi/net/aspose.finance.ofx.investment/inoutenum/
 ---
 ## InOutEnum enumeration
 
-स्थानांतरण क्रिया प्रकार एनम.
+ट्रांसफ़र कार्रवाई प्रकार enum.
 
 ```csharp
 public enum InOutEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| IN | `0` | में |
-| OUT | `1` | आउट |
+| IN | `0` | In |
+| OUT | `1` | Out |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

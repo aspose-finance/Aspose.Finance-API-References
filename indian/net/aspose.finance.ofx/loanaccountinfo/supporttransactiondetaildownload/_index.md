@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.SupportTransactionDetailDownload
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo संपत्त. यद खत लेनदेन ववरण डउनलड क समर्थन करत है हँ यद यह केवलबैलेंस है नहं.
+title: "SupportTransactionDetailDownload"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि खाता लेनदेन विवरण डाउनलोड का समर्थन करता है तो हाँ, यदि यह केवल शेष राशि है तो नहीं।"
 type: docs
 weight: 170
 url: /hi/net/aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload/
 ---
 ## LoanAccountInfo.SupportTransactionDetailDownload property
 
-यदि खाता लेन-देन विवरण डाउनलोड का समर्थन करता है, हाँ, यदि यह केवल-बैलेंस है, नहीं.
+यदि खाता लेनदेन विवरण डाउनलोड का समर्थन करता है, तो हाँ, यदि यह केवल शेष राशि है, तो नहीं।
 
 ```csharp
 public bool SupportTransactionDetailDownload { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

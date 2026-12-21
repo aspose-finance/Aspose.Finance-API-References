@@ -1,24 +1,24 @@
 ---
-title: InvestmentBankTransaction.StatementTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBankTransaction संपत्त. ह जत है य सेट करत हैStatementTransaction .
+title: "StatementTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है StatementTransactionaspose.finance.ofx.investment/investmentbanktransaction/statementtransaction।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction/
 ---
 ## InvestmentBankTransaction.StatementTransaction property
 
-हो जाता है या सेट करता है`StatementTransaction` .
+प्राप्त करता है या सेट करता है `StatementTransaction`।
 
 ```csharp
 public StatementTransaction StatementTransaction { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../../../aspose.finance.ofx/statementtransaction/)
-* class [InvestmentBankTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../../aspose.finance.ofx/statementtransaction)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: MutualFundInfo.MutualFundAssetClass
-second_title: Aspose.Finance for .NET API Reference
-description: MutualFundInfo संपत्त. म्यूचुअल फंड के लए एसेट क्लस ब्रेकडउन प्रप्त य सेट करत है
+title: "MutualFundAssetClass"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "म्यूचुअल फंड के लिए एसेट क्लास विभाजन को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundassetclass/
 ---
 ## MutualFundInfo.MutualFundAssetClass property
 
-म्यूचुअल फंड के लिए एसेट क्लास ब्रेकडाउन प्राप्त या सेट करता है।
+म्यूचुअल फंड के लिए एसेट क्लास विभाजन को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<Portion> MutualFundAssetClass { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Portion](../../portion/)
-* class [MutualFundInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [Portion](../../portion)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

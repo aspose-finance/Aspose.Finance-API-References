@@ -1,23 +1,23 @@
 ---
-title: PresentmentDeliveryId.BillId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryId संपत्त. दए गए बलर से बल प्रप्त य सेट करत है
+title: "BillId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "दिए गए बिलर से बिल को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/
 ---
 ## PresentmentDeliveryId.BillId property
 
-दिए गए बिलर से बिल प्राप्त या सेट करता है
+दिए गए बिलर से बिल को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BillId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDeliveryId](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

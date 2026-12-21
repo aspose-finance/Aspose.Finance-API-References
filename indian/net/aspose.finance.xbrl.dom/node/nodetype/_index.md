@@ -1,23 +1,23 @@
 ---
-title: Node.NodeType
-second_title: Aspose.Finance for .NET API Reference
-description: Node संपत्त. नड प्रकर प्रप्त करत है
+title: "NodeType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नोड का टाइप प्राप्त करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.xbrl.dom/node/nodetype/
 ---
 ## Node.NodeType property
 
-नोड प्रकार प्राप्त करता है।
+नोड का टाइप प्राप्त करता है।
 
 ```csharp
 public ushort NodeType { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

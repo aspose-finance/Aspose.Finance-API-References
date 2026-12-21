@@ -1,23 +1,23 @@
 ---
-title: WireTransferMessageSet.WireTransferMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferMessageSet नर्मत. क एक नय उदहरण शुरू करत हैWireTransferMessageSet वर्ग.
+title: "WireTransferMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireTransferMessageSetaspose.finance.ofx.profile/wiretransfermessageset क्लास का नया उदाहरण प्रारंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessageset/
 ---
 ## WireTransferMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`WireTransferMessageSet`](../) वर्ग.
+[`WireTransferMessageSet`](../../wiretransfermessageset) क्लास का नया उदाहरण प्रारंभ करता है.
 
 ```csharp
 public WireTransferMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferMessageSet](../../wiretransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

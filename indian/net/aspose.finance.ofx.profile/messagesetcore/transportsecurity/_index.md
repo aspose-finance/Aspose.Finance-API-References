@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.TransportSecurity
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. ह जत है य सेट करत है क परवहनस्तरय सुरक्ष क उपयग कय जन चहए
+title: "TransportSecurity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ट्रांसपोर्ट-लेवल सुरक्षा का उपयोग करना आवश्यक है या नहीं, प्राप्त या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/transportsecurity/
 ---
 ## MessageSetCore.TransportSecurity property
 
-हो जाता है या सेट करता है कि परिवहन-स्तरीय सुरक्षा का उपयोग किया जाना चाहिए।
+ट्रांसपोर्ट-लेवल सुरक्षा का उपयोग करना आवश्यक है या नहीं, प्राप्त या सेट करता है।
 
 ```csharp
 public bool TransportSecurity { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

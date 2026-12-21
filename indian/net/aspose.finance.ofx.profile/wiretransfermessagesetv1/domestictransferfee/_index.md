@@ -1,23 +1,23 @@
 ---
-title: WireTransferMessageSetV1.DomesticTransferFee
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferMessageSetV1 संपत्त. घरेलू वयर ट्रंसफर के लए मनक शुल्क प्रप्त य सेट करत है
+title: "DomesticTransferFee"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "घरेलू वायर ट्रांसफ़र के लिए मानक शुल्क प्राप्त या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/domestictransferfee/
 ---
 ## WireTransferMessageSetV1.DomesticTransferFee property
 
-घरेलू वायर ट्रांसफर के लिए मानक शुल्क प्राप्त या सेट करता है।
+घरेलू वायर ट्रांसफ़र के लिए मानक शुल्क प्राप्त या सेट करता है।
 
 ```csharp
 public string DomesticTransferFee { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

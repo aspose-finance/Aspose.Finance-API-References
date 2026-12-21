@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.GetFromLocs
-second_title: Aspose.Finance for .NET API Reference
-description: FootnoteArc तरक. से क संग्रह प्रप्त करत हैLoc मेंFootnoteArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Locaspose.finance.xbrl/loc से संग्रह प्राप्त करता है FootnoteArcaspose.finance.xbrl/footnotearc में।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/footnotearc/getfromlocs/
 ---
 ## FootnoteArc.GetFromLocs method
 
-से का संग्रह प्राप्त करता है[`Loc`](../../loc/) में[`FootnoteArc`](../) .
+[`Loc`](../../loc) से संग्रह प्राप्त करता है [`FootnoteArc`](../../footnotearc) में।
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-से का संग्रह[`Loc`](../../loc/).
+[`Loc`](../../loc) से संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Loc](../../loc/)
-* class [FootnoteArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../footnotearc/)
-* सभा [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

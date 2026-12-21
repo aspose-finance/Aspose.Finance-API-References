@@ -1,23 +1,23 @@
 ---
-title: WebEnroll.Url
-second_title: Aspose.Finance for .NET API Reference
-description: WebEnroll संपत्त. नमंकन प्रक्रय शुरू करने के लए यूआरएल प्रप्त करत है य सेट करत है
+title: "यूआरएल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है नामांकन प्रक्रिया शुरू करने के लिए URL।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/webenroll/url/
 ---
 ## WebEnroll.Url property
 
-नामांकन प्रक्रिया शुरू करने के लिए यूआरएल प्राप्त करता है या सेट करता है।
+प्राप्त करता है या सेट करता है नामांकन प्रक्रिया शुरू करने के लिए URL।
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WebEnroll](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../webenroll/)
-* सभा [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

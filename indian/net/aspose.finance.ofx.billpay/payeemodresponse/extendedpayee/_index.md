@@ -1,24 +1,24 @@
 ---
-title: PayeeModResponse.ExtendedPayee
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeModResponse संपत्त. ह जत है य सेट करत हैExtendedPayee .
+title: "ExtendedPayee"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ExtendedPayeeaspose.finance.ofx.billpay/payeemodresponse/extendedpayee।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billpay/payeemodresponse/extendedpayee/
 ---
 ## PayeeModResponse.ExtendedPayee property
 
-हो जाता है या सेट करता है`ExtendedPayee` .
+`ExtendedPayee` को प्राप्त या सेट करता है।
 
 ```csharp
 public ExtendedPayee ExtendedPayee { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtendedPayee](../../extendedpayee/)
-* class [PayeeModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

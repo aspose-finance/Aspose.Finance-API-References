@@ -1,23 +1,23 @@
 ---
-title: PaymentInquiryResponse.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInquiryResponse संपत्त. क्वेर कए ज रहे भुगतन के लए सर्वर द्वर नर्दष्ट आईड प्रप्त य सेट करत है
+title: "ServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर द्वारा क्वेरी किए जा रहे भुगतान को सौंपा गया आईडी प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/paymentinquiryresponse/serverid/
 ---
 ## PaymentInquiryResponse.ServerId property
 
-क्वेरी किए जा रहे भुगतान के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है।
+सर्वर द्वारा क्वेरी किए जा रहे भुगतान को सौंपा गया आईडी प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentInquiryResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentInquiryResponse](../../paymentinquiryresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

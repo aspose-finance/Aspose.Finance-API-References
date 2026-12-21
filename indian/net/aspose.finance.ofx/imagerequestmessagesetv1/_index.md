@@ -1,35 +1,35 @@
 ---
-title: Class ImageRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ImageRequestMessageSetV1 कक्ष. छव अनुरध संदेश सेट संस्करण 1 वर्ग.
+title: "ImageRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Image request messages सेट संस्करण 1 क्लास।"
 type: docs
 weight: 2330
 url: /hi/net/aspose.finance.ofx/imagerequestmessagesetv1/
 ---
 ## ImageRequestMessageSetV1 class
 
-छवि अनुरोध संदेश सेट संस्करण 1 वर्ग.
+Image request messages सेट संस्करण 1 क्लास।
 
 ```csharp
 public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ImageRequestMessageSetV1](imagerequestmessagesetv1/)() | का एक नया उदाहरण शुरू करता है`ImageRequestMessageSetV1` वर्ग. |
+| [ImageRequestMessageSetV1](imagerequestmessagesetv1)() | एक नया उदाहरण प्रारंभ करता है [`ImageRequestMessageSetV1`](../imagerequestmessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest/) . |
+| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests) { get; set; } | [`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

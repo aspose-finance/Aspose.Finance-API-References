@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentStatementMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.InvestmentStatementMessageSet कक्ष. नवेश ववरण संदेश सेट
+title: "InvestmentStatementMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश विवरण संदेश सेट।"
 type: docs
 weight: 4570
 url: /hi/net/aspose.finance.ofx.profile/investmentstatementmessageset/
@@ -14,22 +14,22 @@ url: /hi/net/aspose.finance.ofx.profile/investmentstatementmessageset/
 public class InvestmentStatementMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentStatementMessageSet](investmentstatementmessageset/)() | का एक नया उदाहरण शुरू करता है`InvestmentStatementMessageSet` वर्ग. |
+| [InvestmentStatementMessageSet](investmentstatementmessageset)() | `[`InvestmentStatementMessageSet`](../investmentstatementmessageset)` क्लास का नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentStatementMessageSetV1](../../aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1/) { get; set; } | हो जाता है या सेट करता है[`InvestmentStatementMessageSetV1`](./investmentstatementmessagesetv1/) . |
+| [InvestmentStatementMessageSetV1](../../aspose.finance.ofx.profile/investmentstatementmessageset/investmentstatementmessagesetv1) { get; set; } | `[`InvestmentStatementMessageSetV1`](./investmentstatementmessagesetv1)` को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

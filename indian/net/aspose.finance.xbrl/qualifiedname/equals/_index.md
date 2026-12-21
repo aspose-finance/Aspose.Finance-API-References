@@ -1,14 +1,14 @@
 ---
-title: QualifiedName.Equals
-second_title: Aspose.Finance for .NET API Reference
-description: QualifiedName तरक. जंचें क क्य यह यग्य नम वस्तु के बरबर है
+title: "Equals"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "जाँचें कि यह योग्यनाम वस्तु के बराबर है या नहीं।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl/qualifiedname/equals/
 ---
 ## QualifiedName.Equals method
 
-जांचें कि क्या यह योग्य नाम वस्तु के बराबर है।
+जाँचें कि यह योग्यनाम वस्तु के बराबर है या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| obj | Object | तुलना की गई वस्तु। |
+| obj | Object | तुलना किया गया ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यदि बराबर है, तो सही लौटें; अन्यथा झूठा।
+यदि समान है, तो true लौटाएँ; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [QualifiedName](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../qualifiedname/)
-* सभा [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

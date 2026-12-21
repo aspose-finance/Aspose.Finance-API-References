@@ -1,43 +1,43 @@
 ---
-title: Class BillPayResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPayResponseMessageSetV1 कक्ष. बल भुगतन प्रतक्रय संदेश सेट संस्करण 1 वर्ग.
+title: "BillPayResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Bill pay response messages सेट संस्करण 1 क्लास।"
 type: docs
 weight: 1390
 url: /hi/net/aspose.finance.ofx/billpayresponsemessagesetv1/
 ---
 ## BillPayResponseMessageSetV1 class
 
-बिल भुगतान प्रतिक्रिया संदेश सेट संस्करण 1 वर्ग.
+Bill pay response messages सेट संस्करण 1 क्लास।
 
 ```csharp
 public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1/)() | का एक नया उदाहरण शुरू करता है`BillPayResponseMessageSetV1` वर्ग. |
+| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | एक नया उदाहरण इनिशियलाइज़ करता है [`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse/) . |
-| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse/) . |
-| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/) . |
-| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/) . |
-| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse/) . |
-| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse/) . |
-| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse/) . |
-| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/) . |
-| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/) . |
+| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses) { get; set; } | [`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses) { get; set; } | [`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses) { get; set; } | [`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses) { get; set; } | [`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses) { get; set; } | [`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses) { get; set; } | [`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses) { get; set; } | [`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses) { get; set; } | [`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse) का संग्रह प्राप्त करता है या सेट करता है। |
+| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses) { get; set; } | [`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: LineItem.LineItem
-second_title: Aspose.Finance for .NET API Reference
-description: LineItem नर्मत. क एक नय उदहरण शुरू करत हैLineItem वर्ग.
+title: "LineItem"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LineItemaspose.finance.ofx/lineitem वर्ग की नई इंस्टेंस को आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/lineitem/lineitem/
 ---
 ## LineItem constructor
 
-का एक नया उदाहरण शुरू करता है[`LineItem`](../) वर्ग.
+[`LineItem`](../../lineitem) वर्ग की नई इंस्टेंस को आरंभ करता है।
 
 ```csharp
 public LineItem()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LineItem](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../lineitem/)
-* सभा [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

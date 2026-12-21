@@ -1,28 +1,28 @@
 ---
-title: Enum OfxExceptionType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxExceptionType एनुम. ऑफक्स अपवद प्रकर एनम.
+title: "OfxExceptionType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Ofx अपवाद प्रकार enum."
 type: docs
 weight: 4210
 url: /hi/net/aspose.finance.ofx/ofxexceptiontype/
 ---
 ## OfxExceptionType enumeration
 
-ऑफक्स अपवाद प्रकार एनम.
+Ofx अपवाद प्रकार enum.
 
 ```csharp
 public enum OfxExceptionType
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| FileFormat | `0` | फ़ाइल स्वरूप संबंधित अपवाद. |
+| FileFormat | `0` | फ़ाइल फ़ॉर्मेट से संबंधित अपवाद। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: SellMutualFund.SellMutualFund
-second_title: Aspose.Finance for .NET API Reference
-description: SellMutualFund नर्मत. क एक नय उदहरण शुरू करत हैSellMutualFund वर्ग.
+title: "SellMutualFund"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है SellMutualFundaspose.finance.ofx.investment/sellmutualfund class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/sellmutualfund/sellmutualfund/
 ---
 ## SellMutualFund constructor
 
-का एक नया उदाहरण शुरू करता है[`SellMutualFund`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`SellMutualFund`](../../sellmutualfund) class.
 
 ```csharp
 public SellMutualFund()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SellMutualFund](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* सभा [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

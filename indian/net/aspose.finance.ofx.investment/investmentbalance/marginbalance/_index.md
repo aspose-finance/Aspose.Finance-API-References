@@ -1,23 +1,23 @@
 ---
-title: InvestmentBalance.MarginBalance
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance संपत्त. मर्जन बैलेंस प्रप्त य सेट करत है धनत्मक शेष रश धनत्मक नकद शेष दर्शत है जबक a ऋणत्मक शेष रश दर्शत है क ग्रहक ने धन उधर लय है.
+title: "MarginBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "मार्जिन बैलेंस को प्राप्त करता है या सेट करता है। एक सकारात्मक बैलेंस दर्शाता है कि नकद बैलेंस सकारात्मक है जबकि एक नकारात्मक बैलेंस दर्शाता है कि ग्राहक ने धन उधार लिया है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/investmentbalance/marginbalance/
 ---
 ## InvestmentBalance.MarginBalance property
 
-मार्जिन बैलेंस प्राप्त या सेट करता है। धनात्मक शेष राशि धनात्मक नकदी शेष दर्शाती है, जबकि a ऋणात्मक शेष राशि दर्शाती है कि ग्राहक ने धन उधार लिया है.
+मार्जिन बैलेंस को प्राप्त करता है या सेट करता है। सकारात्मक बैलेंस एक सकारात्मक नकद बैलेंस दर्शाता है, जबकि नकारात्मक बैलेंस दर्शाता है कि ग्राहक ने धन उधार लिया है।
 
 ```csharp
 public string MarginBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBalance](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

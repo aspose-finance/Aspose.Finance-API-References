@@ -1,23 +1,23 @@
 ---
-title: LineItem.LineItemAmount
-second_title: Aspose.Finance for .NET API Reference
-description: LineItem संपत्त. लइन आइटम क मत्र प्रप्त य सेट करत है
+title: "LineItemAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है लाइन आइटम की राशि।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/lineitem/lineitemamount/
 ---
 ## LineItem.LineItemAmount property
 
-लाइन आइटम की मात्रा प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है लाइन आइटम की राशि।
 
 ```csharp
 public string LineItemAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LineItem](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../lineitem/)
-* सभा [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,29 +1,29 @@
 ---
-title: Enum OptionSellEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OptionSellEnum एनुम. ऑप्शन सेल एनम.
+title: "OptionSellEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "विकल्प बिक्री enum."
 type: docs
 weight: 3360
 url: /hi/net/aspose.finance.ofx.investment/optionsellenum/
 ---
 ## OptionSellEnum enumeration
 
-ऑप्शन सेल एनम.
+विकल्प बिक्री enum.
 
 ```csharp
 public enum OptionSellEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| SELLTOOPEN | `0` | Open को बेचें |
+| SELLTOOPEN | `0` | खोलने के लिए बेचें |
 | SELLTOCLOSE | `1` | बंद करने के लिए बेचें |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

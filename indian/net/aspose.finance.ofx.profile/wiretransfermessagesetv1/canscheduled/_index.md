@@ -1,23 +1,23 @@
 ---
-title: WireTransferMessageSetV1.CanScheduled
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferMessageSetV1 संपत्त. ह जत है य सेट करत है क शेड्यूल कए गए स्थनंतरण क समर्थन करत है य नहं
+title: "CanScheduled"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "शेड्यूल्ड ट्रांसफ़र का समर्थन करता है या नहीं, प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/canscheduled/
 ---
 ## WireTransferMessageSetV1.CanScheduled property
 
-हो जाता है या सेट करता है कि शेड्यूल किए गए स्थानांतरण का समर्थन करता है या नहीं।
+शेड्यूल्ड ट्रांसफ़र का समर्थन करता है या नहीं, प्राप्त या सेट करता है।
 
 ```csharp
 public bool CanScheduled { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

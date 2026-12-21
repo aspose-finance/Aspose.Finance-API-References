@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.Country
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerRequest संपत्त. बलर क देश कड प्रप्त य सेट करत है ISO/DIS3166 3अक्षर वल देश कड मनक.
+title: "देश"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बिलर का देश कोड प्राप्त करता है या सेट करता है। ISO/DIS-3166 3-अक्षर वाला देश कोड मानक।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
 ---
 ## FindBillerRequest.Country property
 
-बिलर का देश कोड प्राप्त या सेट करता है। ISO/DIS-3166 3-अक्षर वाला देश कोड मानक.
+बिलर का देश कोड प्राप्त करता है या सेट करता है। ISO/DIS-3166 3-अक्षरीय देश कोड मानक।
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FindBillerRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

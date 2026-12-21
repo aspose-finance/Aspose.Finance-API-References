@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.BillPubInfo
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentInfo संपत्त. ह जत है य सेट करत हैBillPubInfo .
+title: "BillPubInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है BillPubInfoaspose.finance.ofx.billpay/paymentinfo/billpubinfo."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/paymentinfo/billpubinfo/
 ---
 ## PaymentInfo.BillPubInfo property
 
-हो जाता है या सेट करता है`BillPubInfo` .
+प्राप्त करता है या सेट करता है `BillPubInfo`.
 
 ```csharp
 public BillPubInfo BillPubInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillPubInfo](../../billpubinfo/)
-* class [PaymentInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

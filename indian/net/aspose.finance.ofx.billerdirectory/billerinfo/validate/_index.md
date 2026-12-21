@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.Validate
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo संपत्त. सत्यपन के लए यूआरएल प्रप्त करत है य सेट करत है
+title: "मान्य करें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सत्यापन के लिए URL प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 210
 url: /hi/net/aspose.finance.ofx.billerdirectory/billerinfo/validate/
 ---
 ## BillerInfo.Validate property
 
-सत्यापन के लिए यूआरएल प्राप्त करता है या सेट करता है।
+सत्यापन के लिए URL प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Validate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillerInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

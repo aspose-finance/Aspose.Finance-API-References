@@ -1,24 +1,24 @@
 ---
-title: Concept.PeriodType
-second_title: Aspose.Finance for .NET API Reference
-description: Concept संपत्त. अवधरण क अवध प्रकर प्रप्त करें य सेट करें
+title: "PeriodType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "concept का period type प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.xbrl/concept/periodtype/
 ---
 ## Concept.PeriodType property
 
-अवधारणा की अवधि प्रकार प्राप्त करें या सेट करें।
+concept का period type प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ElementPeriodType PeriodType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ElementPeriodType](../../elementperiodtype/)
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* enum [ElementPeriodType](../../elementperiodtype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

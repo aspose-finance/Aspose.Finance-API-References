@@ -1,40 +1,40 @@
 ---
-title: Class CheckMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.CheckMailResponse कक्ष. मेल अधसूचन संदेश प्रतक्रय वर्ग क जँच करें सर्वर इस प्रतक्रय क लटत है जब एक चेक वपस कय गय ह अगर यह एक बैंकंग ईमेल संक्रनइज़ेशन संदेश प्रप्त करत है
+title: "CheckMailResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "चेक मेल सूचना संदेश प्रतिक्रिया क्लास। सर्वर इस प्रतिक्रिया को तब लौटाता है जब एक चेक वापस किया गया हो यदि उसे बैंकिंग ई-मेल समक्रमण संदेश प्राप्त होता है।"
 type: docs
 weight: 380
 url: /hi/net/aspose.finance.ofx.bank/checkmailresponse/
 ---
 ## CheckMailResponse class
 
-मेल अधिसूचना संदेश प्रतिक्रिया वर्ग की जाँच करें। सर्वर इस प्रतिक्रिया को लौटाता है (जब एक चेक वापस किया गया हो), अगर यह एक बैंकिंग ई-मेल सिंक्रनाइज़ेशन संदेश प्राप्त करता है।
+चेक मेल सूचना संदेश प्रतिक्रिया वर्ग। यदि सर्वर को बैंकिंग ईमेल समक्रमण संदेश प्राप्त होता है, तो वह इस प्रतिक्रिया को (जब चेक लौटाया गया हो) लौटाता है।
 
 ```csharp
 public class CheckMailResponse : AbstractMailResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [CheckMailResponse](checkmailresponse/)() | का एक नया उदाहरण शुरू करता है`CheckMailResponse` वर्ग. |
+| [CheckMailResponse](checkmailresponse)() | [`CheckMailResponse`](../checkmailresponse) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/checkmailresponse/bankaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [CheckNumber](../../aspose.finance.ofx.bank/checkmailresponse/checknumber/) { get; set; } | चेक नंबर प्राप्त या सेट करता है। |
-| [Fee](../../aspose.finance.ofx.bank/checkmailresponse/fee/) { get; set; } | NSF के लिए निर्धारित शुल्क प्राप्त या सेट करता है। |
-| [Mail](../../aspose.finance.ofx.bank/checkmailresponse/mail/) { get; set; } | हो जाता है या सेट करता है[`Mail`](./mail/) . |
-| [TransactionAmount](../../aspose.finance.ofx.bank/checkmailresponse/transactionamount/) { get; set; } | चेक की राशि प्राप्त या सेट करता है। |
-| [UserDate](../../aspose.finance.ofx.bank/checkmailresponse/userdate/) { get; set; } | चेक पर ग्राहक तिथि प्राप्त या सेट करता है। |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/checkmailresponse/bankaccountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का from प्राप्त करता है या सेट करता है। |
+| [CheckNumber](../../aspose.finance.ofx.bank/checkmailresponse/checknumber) { get; set; } | प्राप्त करता है या सेट करता है चेक नंबर। |
+| [Fee](../../aspose.finance.ofx.bank/checkmailresponse/fee) { get; set; } | NSF के लिए निर्धारित शुल्क प्राप्त करता है या सेट करता है। |
+| [Mail](../../aspose.finance.ofx.bank/checkmailresponse/mail) { get; set; } | [`Mail`](./mail) को प्राप्त करता है या सेट करता है। |
+| [TransactionAmount](../../aspose.finance.ofx.bank/checkmailresponse/transactionamount) { get; set; } | चेक की राशि प्राप्त करता है या सेट करता है। |
+| [UserDate](../../aspose.finance.ofx.bank/checkmailresponse/userdate) { get; set; } | चेक पर ग्राहक तिथि प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMailResponse](../abstractmailresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMailResponse](../abstractmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

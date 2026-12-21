@@ -1,24 +1,24 @@
 ---
-title: BillTableStructureResponse.ColumnDefinitions
-second_title: Aspose.Finance for .NET API Reference
-description: BillTableStructureResponse संपत्त. क संग्रह प्रप्त य सेट करत हैColumnDefinition .
+title: "ColumnDefinitions"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है ColumnDefinitionaspose.finance.ofx.billerdelivery/columndefinition."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions/
 ---
 ## BillTableStructureResponse.ColumnDefinitions property
 
-का संग्रह प्राप्त या सेट करता है[`ColumnDefinition`](../../columndefinition/) .
+संग्रह को प्राप्त करता है या सेट करता है [`ColumnDefinition`](../../columndefinition).
 
 ```csharp
 public List<ColumnDefinition> ColumnDefinitions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ColumnDefinition](../../columndefinition/)
-* class [BillTableStructureResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

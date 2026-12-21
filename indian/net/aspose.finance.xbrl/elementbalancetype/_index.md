@@ -1,30 +1,30 @@
 ---
-title: Enum ElementBalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ElementBalanceType एनुम. Concept बैलेंस टइप एनम.
+title: "ElementBalanceType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Concept./concept बैलेंस प्रकार एनम।"
 type: docs
 weight: 7620
 url: /hi/net/aspose.finance.xbrl/elementbalancetype/
 ---
 ## ElementBalanceType enumeration
 
-[`Concept`](../concept/) बैलेंस टाइप एनम.
+[`Concept`](../concept) balance type enum.
 
 ```csharp
 public enum ElementBalanceType
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| Unknown | `0` | एक अज्ञात शेष प्रकार. |
-| Debit | `1` | एक डेबिट शेष प्रकार. |
+| Unknown | `0` | एक अज्ञात बैलेंस प्रकार। |
+| Debit | `1` | एक डेबिट बैलेंस प्रकार। |
 | Credit | `2` | एक क्रेडिट बैलेंस प्रकार। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

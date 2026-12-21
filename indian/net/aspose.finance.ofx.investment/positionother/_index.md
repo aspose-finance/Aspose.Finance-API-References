@@ -1,35 +1,35 @@
 ---
-title: Class PositionOther
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionOther कक्ष. नवेश क स्थत अन्य वर्ग
+title: "PositionOther"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश स्थिति अन्य वर्ग।"
 type: docs
 weight: 3410
 url: /hi/net/aspose.finance.ofx.investment/positionother/
 ---
 ## PositionOther class
 
-निवेश की स्थिति अन्य वर्ग।
+निवेश स्थिति अन्य वर्ग।
 
 ```csharp
 public class PositionOther : AbstractPositionBase
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PositionOther](positionother/)() | का एक नया उदाहरण शुरू करता है`PositionOther` वर्ग. |
+| [PositionOther](positionother)() | एक नया उदाहरण प्रारंभ करता है [`PositionOther`](../positionother) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | हो जाता है या सेट करता है[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](../abstractpositionbase/investmentposition) प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

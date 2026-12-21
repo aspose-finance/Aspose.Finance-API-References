@@ -1,24 +1,24 @@
 ---
-title: ContributionAmt.Type
-second_title: Aspose.Finance for .NET API Reference
-description: ContributionAmt संपत्त. यगदन रश प्रकर प्रप्त य सेट करत है
+title: "प्रकार"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "योगदान राशि प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/contributionamt/type/
 ---
 ## ContributionAmt.Type property
 
-योगदान राशि प्रकार प्राप्त या सेट करता है।
+योगदान राशि प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ContributionAmtTypeEnum Type { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ContributionAmtTypeEnum](../../contributionamttypeenum/)
-* class [ContributionAmt](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* सभा [Aspose.Finance](../../../)
+* enum [ContributionAmtTypeEnum](../../contributionamttypeenum)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

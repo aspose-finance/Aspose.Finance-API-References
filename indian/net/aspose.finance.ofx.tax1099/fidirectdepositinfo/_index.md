@@ -1,37 +1,37 @@
 ---
-title: Class FIDirectDepositInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.FIDirectDepositInfo कक्ष. वैकल्पक प्रत्यक्ष जम वर्ग
+title: "FIDirectDepositInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वैकल्पिक डायरेक्ट डिपॉज़िट क्लास।"
 type: docs
 weight: 5930
 url: /hi/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/
 ---
 ## FIDirectDepositInfo class
 
-वैकल्पिक प्रत्यक्ष जमा वर्ग।
+वैकल्पिक डायरेक्ट डिपॉज़िट क्लास।
 
 ```csharp
 public class FIDirectDepositInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [FIDirectDepositInfo](fidirectdepositinfo/)() | का एक नया उदाहरण शुरू करता है`FIDirectDepositInfo` वर्ग. |
+| [FIDirectDepositInfo](fidirectdepositinfo)() | एक नया उदाहरण प्रारंभ करता है [`FIDirectDepositInfo`](../fidirectdepositinfo) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FIAccountNickname](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname/) { get; set; } | खाता उपनाम प्राप्त या सेट करता है। |
-| [FIAccountNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber/) { get; set; } | खाता संख्या प्राप्त या सेट करता है। |
-| [FINameDirectDeposit](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit/) { get; set; } | वित्तीय संस्थान का नाम प्राप्त या सेट करता है। |
-| [FIRoutingNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/) { get; set; } | रूटिंग नंबर प्राप्त या सेट करता है। |
+| [FIAccountNickname](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnickname) { get; set; } | खाते का उपनाम प्राप्त करता है या सेट करता है। |
+| [FIAccountNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/fiaccountnumber) { get; set; } | खाता संख्या प्राप्त करता है या सेट करता है। |
+| [FINameDirectDeposit](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit) { get; set; } | वित्तीय संस्थान का नाम प्राप्त करता है या सेट करता है। |
+| [FIRoutingNumber](../../aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber) { get; set; } | रूटिंग नंबर को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

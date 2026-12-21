@@ -1,36 +1,36 @@
 ---
-title: Class ContextEntity
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ContextEntity कक्ष. क इकईContext .
+title: "ContextEntity"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Context./context की इकाई।"
 type: docs
 weight: 6580
 url: /hi/net/aspose.finance.xbrl/contextentity/
 ---
 ## ContextEntity class
 
-की इकाई[`Context`](../context/) .
+[`Context`](../context) की इकाई।
 
 ```csharp
 public class ContextEntity
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ContextEntity](contextentity/)(string, string) | का एक नया उदाहरण शुरू करता है`ContextEntity` वर्ग. |
+| [ContextEntity](contextentity)(string, string) | [`ContextEntity`](../contextentity) क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextentity/dimensionmemberlist/) { get; } | सेगमेंट में परिभाषित आयाम सदस्य सूची प्राप्त करता है। |
-| [Identifier](../../aspose.finance.xbrl/contextentity/identifier/) { get; set; } | संदर्भ इकाई पहचानकर्ता प्राप्त या सेट करता है। |
-| [IdentifierScheme](../../aspose.finance.xbrl/contextentity/identifierscheme/) { get; set; } | संदर्भ इकाई पहचानकर्ता योजना प्राप्त या सेट करता है। |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextentity/dimensionmemberlist) { get; } | सेगमेंट में परिभाषित आयाम सदस्य सूची प्राप्त करता है। |
+| [Identifier](../../aspose.finance.xbrl/contextentity/identifier) { get; set; } | संदर्भ इकाई पहचानकर्ता प्राप्त करता है या सेट करता है। |
+| [IdentifierScheme](../../aspose.finance.xbrl/contextentity/identifierscheme) { get; set; } | संदर्भ इकाई पहचानकर्ता योजना प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,29 +1,29 @@
 ---
-title: Class AbstractInvestmentBuyTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentBuyTransaction कक्ष. नवेश क सर आधर वर्ग लेनदेन से संबंधत कक्षएं खरदें
+title: "AbstractInvestmentBuyTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश खरीद लेनदेन से संबंधित वर्गों की सारभूत आधार वर्ग।"
 type: docs
 weight: 2620
 url: /hi/net/aspose.finance.ofx.investment/abstractinvestmentbuytransaction/
 ---
 ## AbstractInvestmentBuyTransaction class
 
-निवेश का सार आधार वर्ग लेनदेन से संबंधित कक्षाएं खरीदें।
+निवेश खरीद लेनदेन से संबंधित वर्गों की सारभूत आधार वर्ग।
 
 ```csharp
 public abstract class AbstractInvestmentBuyTransaction : AbstractInvestmentTransactionBase
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | हो जाता है या सेट करता है[`InvestmentBuy`](./investmentbuy/) . |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | [`InvestmentBuy`](./investmentbuy) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: Adjustment.AdjustmentDate
-second_title: Aspose.Finance for .NET API Reference
-description: Adjustment संपत्त. समयजन क तथ प्रप्त य सेट करत है
+title: "AdjustmentDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है समायोजन की तिथि।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/adjustment/adjustmentdate/
 ---
 ## Adjustment.AdjustmentDate property
 
-समायोजन की तिथि प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है समायोजन की तिथि।
 
 ```csharp
 public string AdjustmentDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Adjustment](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../adjustment/)
-* सभा [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

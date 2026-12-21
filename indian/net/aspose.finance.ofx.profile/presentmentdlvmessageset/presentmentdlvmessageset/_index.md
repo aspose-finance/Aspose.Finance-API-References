@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvMessageSet.PresentmentDlvMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDlvMessageSet नर्मत. क एक नय उदहरण शुरू करत हैPresentmentDlvMessageSet वर्ग.
+title: "PresentmentDlvMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentDlvMessageSetaspose.finance.ofx.profile/presentmentdlvmessageset क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentDlvMessageSet`](../) वर्ग.
+[`PresentmentDlvMessageSet`](../../presentmentdlvmessageset) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PresentmentDlvMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDlvMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSet](../../presentmentdlvmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

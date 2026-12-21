@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.PostStartDate
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing संपत्त. इस कथन के लए लेनदेन डेट क प्ररंभ तथ प्रप्त य सेट करत है
+title: "PostStartDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस स्टेटमेंट के लिए लेनदेन डेटा की प्रारंभ तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 280
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardclosing/poststartdate/
 ---
 ## CreditCardClosing.PostStartDate property
 
-इस कथन के लिए लेन-देन डेटा की प्रारंभ तिथि प्राप्त या सेट करता है।
+इस स्टेटमेंट के लिए लेनदेन डेटा की प्रारंभ तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PostStartDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardClosing](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

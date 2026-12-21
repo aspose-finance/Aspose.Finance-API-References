@@ -1,23 +1,23 @@
 ---
-title: OptionInfo.ExpireDate
-second_title: Aspose.Finance for .NET API Reference
-description: OptionInfo संपत्त. समप्त तथ प्रप्त य सेट करत है
+title: "ExpireDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समाप्ति तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.securitieslist/optioninfo/expiredate/
 ---
 ## OptionInfo.ExpireDate property
 
-समाप्ति तिथि प्राप्त या सेट करता है।
+समाप्ति तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ExpireDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OptionInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [OptionInfo](../../optioninfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

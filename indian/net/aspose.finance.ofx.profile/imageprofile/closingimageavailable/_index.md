@@ -1,23 +1,23 @@
 ---
-title: ImageProfile.ClosingImageAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: ImageProfile संपत्त. ह जत है य सेट करत है क सर्वर क्लजंग स्टेटमेंट छवयं क समर्थन करत है य नहं
+title: "ClosingImageAvailable"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि सर्वर बंद करने वाले स्टेटमेंट छवियों का समर्थन करता है या नहीं।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
 ---
 ## ImageProfile.ClosingImageAvailable property
 
-हो जाता है या सेट करता है कि सर्वर क्लोजिंग स्टेटमेंट छवियों का समर्थन करता है या नहीं।
+प्राप्त करता है या सेट करता है कि सर्वर बंद करने वाले स्टेटमेंट छवियों का समर्थन करता है या नहीं।
 
 ```csharp
 public bool ClosingImageAvailable { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

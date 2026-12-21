@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.Address2
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. FI पत प्रप्त करत है य सेट करत है पंक्त 2.
+title: "पता2"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है FI पता पंक्ति 2."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/address2/
 ---
 ## ProfileResponse.Address2 property
 
-FI पता प्राप्त करता है या सेट करता है, पंक्ति 2.
+पाता है या सेट करता है FI पता, पंक्ति 2।
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

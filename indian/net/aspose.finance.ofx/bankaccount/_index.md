@@ -1,39 +1,39 @@
 ---
-title: Class BankAccount
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BankAccount कक्ष. OFX कस FI में खते क पहचन करने के लए बैंकंग खत समुच्चय क उपयग करत है स्टेटमेंट डउनलड बल भुगतन और धन हस्तंतरण के उद्देश्यं के लए कस खते क वशष्ट रूप से पहचन करने के लए समुच्चय में पर्यप्त जनकर हत है
+title: "BankAccount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "OFX वित्तीय संस्थान (FI) में किसी खाते की पहचान करने के लिए Banking Account एग्रीगेट्स का उपयोग करता है। एग्रीगेट्स में पर्याप्त जानकारी होती है जो विवरण डाउनलोड, बिल भुगतान और निधि हस्तांतरण के उद्देश्यों के लिए किसी खाते की विशिष्ट पहचान सुनिश्चित करती है।"
 type: docs
 weight: 780
 url: /hi/net/aspose.finance.ofx/bankaccount/
 ---
 ## BankAccount class
 
-OFX किसी FI में खाते की पहचान करने के लिए बैंकिंग खाता समुच्चय का उपयोग करता है। स्टेटमेंट डाउनलोड, बिल भुगतान, और धन हस्तांतरण के उद्देश्यों के लिए किसी खाते की विशिष्ट रूप से पहचान करने के लिए समुच्चय में पर्याप्त जानकारी होती है।
+OFX Banking Account aggregates का उपयोग करके FI पर एक खाते की पहचान करता है। ये aggregates पर्याप्त जानकारी रखते हैं जिससे विवरण डाउनलोड, बिल भुगतान और निधि स्थानांतरण के उद्देश्यों के लिए एक खाते की विशिष्ट पहचान की जा सके।
 
 ```csharp
 public class BankAccount : AbstractAccount
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccount](bankaccount/)() | का एक नया उदाहरण शुरू करता है`BankAccount` वर्ग. |
+| [BankAccount](bankaccount)() | एक नया उदाहरण आरंभ करता है [`BankAccount`](../bankaccount) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/bankaccount/accountid/) { get; set; } | खाता पहचानकर्ता प्राप्त या सेट करता है। |
-| [AccountKey](../../aspose.finance.ofx/bankaccount/accountkey/) { get; set; } | चेकसम प्राप्त या सेट करता है। |
-| [AccountType](../../aspose.finance.ofx/bankaccount/accounttype/) { get; set; } | खाता प्रकार प्राप्त या सेट करता है |
-| [BankId](../../aspose.finance.ofx/bankaccount/bankid/) { get; set; } | बैंक पहचानकर्ता प्राप्त या सेट करता है। |
-| [BranchId](../../aspose.finance.ofx/bankaccount/branchid/) { get; set; } | शाखा पहचानकर्ता प्राप्त या सेट करता है। कुछ गैर-अमेरिकी बैंकों के लिए आवश्यक हो सकता है. |
+| [AccountId](../../aspose.finance.ofx/bankaccount/accountid) { get; set; } | प्राप्त करता है या सेट करता है खाता पहचानकर्ता। |
+| [AccountKey](../../aspose.finance.ofx/bankaccount/accountkey) { get; set; } | चेकसम को प्राप्त करता है या सेट करता है। |
+| [AccountType](../../aspose.finance.ofx/bankaccount/accounttype) { get; set; } | खाता प्रकार को प्राप्त करता है या सेट करता है |
+| [BankId](../../aspose.finance.ofx/bankaccount/bankid) { get; set; } | बैंक पहचानकर्ता को प्राप्त करता है या सेट करता है। |
+| [BranchId](../../aspose.finance.ofx/bankaccount/branchid) { get; set; } | शाखा पहचानकर्ता को प्राप्त करता है या सेट करता है। कुछ गैर‑अमेरिकी बैंकों के लिए यह आवश्यक हो सकता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractAccount](../abstractaccount/)
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

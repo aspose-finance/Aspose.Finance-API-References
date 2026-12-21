@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentModResponse.InitialAmount
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentModResponse संपत्त. प्ररंभक भुगतन क रश प्रप्त य सेट करत है
+title: "InitialAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रारंभिक भुगतान की राशि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount/
 ---
 ## RecurringPaymentModResponse.InitialAmount property
 
-प्रारंभिक भुगतान की राशि प्राप्त या सेट करता है।
+प्रारंभिक भुगतान की राशि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string InitialAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringPaymentModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

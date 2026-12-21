@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.PostedDate
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. उस तरख क प्रप्त य सेट करत है जब लेनदेन खते में पस्ट कय गय थ
+title: "प्रकाशित तिथि"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है वह तिथि जब लेनदेन खाते में पोस्ट किया गया।"
 type: docs
 weight: 170
 url: /hi/net/aspose.finance.ofx/statementtransaction/posteddate/
 ---
 ## StatementTransaction.PostedDate property
 
-उस तारीख को प्राप्त या सेट करता है जब लेन-देन खाते में पोस्ट किया गया था।
+प्राप्त करता है या सेट करता है वह तिथि जब लेनदेन खाते में पोस्ट किया गया।
 
 ```csharp
 public string PostedDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

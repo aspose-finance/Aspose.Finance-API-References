@@ -1,23 +1,23 @@
 ---
-title: FilerAddress.CountryString
-second_title: Aspose.Finance for .NET API Reference
-description: FilerAddress संपत्त. फइलर पत देश प्रप्त य सेट करत है
+title: "CountryString"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "फ़ाइलर पता देश प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.tax1098/fileraddress/countrystring/
 ---
 ## FilerAddress.CountryString property
 
-फाइलर पता देश प्राप्त या सेट करता है।
+फ़ाइलर पता देश प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string CountryString { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FilerAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../fileraddress/)
-* सभा [Aspose.Finance](../../../)
+* class [FilerAddress](../../fileraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

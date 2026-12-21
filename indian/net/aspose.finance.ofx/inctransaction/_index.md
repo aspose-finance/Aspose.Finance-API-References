@@ -1,36 +1,36 @@
 ---
-title: Class IncTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.IncTransaction कक्ष. लेनदेन शमल करें class
+title: "IncTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Include transactions क्लास"
 type: docs
 weight: 2350
 url: /hi/net/aspose.finance.ofx/inctransaction/
 ---
 ## IncTransaction class
 
-लेन-देन शामिल करें class
+Include transactions क्लास
 
 ```csharp
 public class IncTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [IncTransaction](inctransaction/)() | का एक नया उदाहरण शुरू करता है`IncTransaction` वर्ग. |
+| [IncTransaction](inctransaction)() | एक नया उदाहरण प्रारंभ करता है [`IncTransaction`](../inctransaction) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/inctransaction/enddate/) { get; set; } | अनुरोधित स्टेटमेंट की अंतिम तिथि प्राप्त या सेट करता है |
-| [Include](../../aspose.finance.ofx/inctransaction/include/) { get; set; } | हो जाता है या सेट करता है कि लेन-देन शामिल हैं या नहीं फ़्लैग |
-| [StartDate](../../aspose.finance.ofx/inctransaction/startdate/) { get; set; } | अनुरोध कथन की प्रारंभ तिथि प्राप्त या सेट करता है |
+| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | अनुरोधित स्टेटमेंट की समाप्ति तिथि को प्राप्त करता है या सेट करता है |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | लेनदेन शामिल करने के फ़्लैग को प्राप्त करता है या सेट करता है |
+| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | अनुरोधित स्टेटमेंट की प्रारंभ तिथि को प्राप्त करता है या सेट करता है |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

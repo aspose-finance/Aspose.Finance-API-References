@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.UnitPrice
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBuy संपत्त. आमतर पर उद्धृत इकई के लए मूल्य प्रप्त य सेट करत है मर्कअप/मर्कडउन शमल नहं है स्टक म्युचुअल फंड और अन्य के लए शेयर क कमत बंड के लए बरबर क प्रतशत वकल्प के लए प्रत शेयर अनुबंध नहं
+title: "UnitPrice"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सामान्यतः उद्धृत इकाई प्रति मूल्य प्राप्त करता है या सेट करता है। मार्कअप/मार्कडाउन शामिल नहीं है। शेयर, म्यूचुअल फंड और अन्य के लिए शेयर मूल्य। बांड के लिए पैर प्रतिशत। विकल्पों के लिए अनुबंध नहीं, प्रति शेयर।"
 type: docs
 weight: 190
 url: /hi/net/aspose.finance.ofx.investment/investmentbuy/unitprice/
 ---
 ## InvestmentBuy.UnitPrice property
 
-आमतौर पर उद्धृत इकाई के लिए मूल्य प्राप्त या सेट करता है। मार्कअप/मार्कडाउन शामिल नहीं है। स्टॉक, म्युचुअल फंड और अन्य के लिए शेयर की कीमत। बांड के लिए बराबर का प्रतिशत। विकल्प के लिए प्रति शेयर (अनुबंध नहीं)।
+सामान्यतः उद्धृत इकाई प्रति मूल्य प्राप्त करता है या सेट करता है। इसमें मार्कअप/मार्कडाउन शामिल नहीं है। शेयरों, म्यूचुअल फंडों और अन्य के लिए शेयर मूल्य। बांडों के लिए पैर का प्रतिशत। विकल्पों के लिए प्रति शेयर (न कि अनुबंध)।
 
 ```csharp
 public string UnitPrice { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBuy](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,30 +1,30 @@
 ---
-title: OfxRequestDocument.OfxRequestDocument
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument नर्मत. क एक नय उदहरण शुरू करत हैOfxRequestDocument वर्ग.
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-का एक नया उदाहरण शुरू करता है[`OfxRequestDocument`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`OfxRequestDocument`](../../ofxrequestdocument) क्लास का।
 
 ```csharp
 public OfxRequestDocument()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string) {#constructor_3}
+## OfxRequestDocument(string) {#constructor_1}
 
-का एक नया उदाहरण शुरू करता है[`OfxRequestDocument`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`OfxRequestDocument`](../../ofxrequestdocument) क्लास का।
 
 ```csharp
 public OfxRequestDocument(string fileName)
@@ -32,39 +32,19 @@ public OfxRequestDocument(string fileName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | ओएक्स फ़ाइल नाम। |
+| fileName | String | ofx फ़ाइल नाम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
-
----
-
-## OfxRequestDocument(Stream) {#constructor_1}
-
-का एक नया उदाहरण शुरू करता है[`OfxRequestDocument`](../) वर्ग.
-
-```csharp
-public OfxRequestDocument(Stream stream)
-```
-
-| पैरामीटर | प्रकार | विवरण |
-| --- | --- | --- |
-| stream | Stream | ओएफएक्स फाइल स्ट्रीम। |
-
-### यह सभी देखें
-
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string, LoadOptions) {#constructor_4}
+## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-का एक नया उदाहरण शुरू करता है[`OfxRequestDocument`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`OfxRequestDocument`](../../ofxrequestdocument) क्लास का।
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
@@ -72,36 +52,14 @@ public OfxRequestDocument(string fileName, LoadOptions options)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | ओएक्स फ़ाइल नाम। |
-| options | LoadOptions | लोड विकल्प। |
+| fileName | String | ofx फ़ाइल नाम। |
+| options | लोड विकल्प | लोड विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxRequestDocument(Stream, LoadOptions) {#constructor_2}
-
-का एक नया उदाहरण शुरू करता है[`OfxRequestDocument`](../) वर्ग.
-
-```csharp
-public OfxRequestDocument(Stream stream, LoadOptions options)
-```
-
-| पैरामीटर | प्रकार | विवरण |
-| --- | --- | --- |
-| stream | Stream | फ़ाइल स्ट्रीम। |
-| options | LoadOptions | लोड विकल्प। |
-
-### यह सभी देखें
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
-
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

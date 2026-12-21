@@ -1,23 +1,23 @@
 ---
-title: InterSyncRequest.InterSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InterSyncRequest नर्मत. क एक नय उदहरण शुरू करत हैInterSyncRequest वर्ग.
+title: "InterSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/intersyncrequest/intersyncrequest/
 ---
 ## InterSyncRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`InterSyncRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`InterSyncRequest`](../../intersyncrequest) वर्ग का।
 
 ```csharp
 public InterSyncRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

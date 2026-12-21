@@ -1,23 +1,23 @@
 ---
-title: ChallengeRequest.ChallengeRequest
-second_title: Aspose.Finance for .NET API Reference
-description: ChallengeRequest नर्मत. क एक नय उदहरण शुरू करत हैChallengeRequest वर्ग.
+title: "ChallengeRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है ChallengeRequestaspose.finance.ofx.signon/challengerequest क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signon/challengerequest/challengerequest/
 ---
 ## ChallengeRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`ChallengeRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ChallengeRequest`](../../challengerequest) क्लास।
 
 ```csharp
 public ChallengeRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChallengeRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

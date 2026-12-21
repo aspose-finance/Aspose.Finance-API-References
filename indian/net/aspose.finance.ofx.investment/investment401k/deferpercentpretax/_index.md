@@ -1,23 +1,23 @@
 ---
-title: Investment401k.DeferPercentPreTax
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. टैक्स से पहले आस्थगत कर्मचर वेतन क प्रतशत प्रप्त य सेट करत है
+title: "DeferPercentPreTax"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कर से पहले कर्मचारी वेतन का स्थगित प्रतिशत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/investment401k/deferpercentpretax/
 ---
 ## Investment401k.DeferPercentPreTax property
 
-टैक्स से पहले आस्थगित कर्मचारी वेतन का प्रतिशत प्राप्त या सेट करता है।
+कर से पहले कर्मचारी वेतन का स्थगित प्रतिशत प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string DeferPercentPreTax { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

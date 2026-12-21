@@ -1,35 +1,35 @@
 ---
-title: Class InvestmentClosing
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentClosing कक्ष. यह वर्ग नवेश ववरण छवयं क ग्रहक पुनर्प्रप्त के लए छव जनकर प्रदन करत है
+title: "InvestmentClosing"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास निवेश विवरण छवियों की क्लाइंट पुनः प्राप्ति के लिए छवि जानकारी प्रदान करती है।"
 type: docs
 weight: 2960
 url: /hi/net/aspose.finance.ofx.investment/investmentclosing/
 ---
 ## InvestmentClosing class
 
-यह वर्ग निवेश विवरण छवियों की ग्राहक पुनर्प्राप्ति के लिए छवि जानकारी प्रदान करता है।
+यह क्लास निवेश विवरण छवियों की क्लाइंट पुनः प्राप्ति के लिए छवि जानकारी प्रदान करती है।
 
 ```csharp
 public class InvestmentClosing
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentClosing](investmentclosing/)() | का एक नया उदाहरण शुरू करता है`InvestmentClosing` वर्ग. |
+| [InvestmentClosing](investmentclosing)() | एक नया उदाहरण प्रारंभ करता है [`InvestmentClosing`](../investmentclosing) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid/) { get; set; } | इस कथन के लिए अद्वितीय पहचानकर्ता प्राप्त या सेट करता है। |
-| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata/) { get; set; } | हो जाता है या सेट करता है[`ImageData`](./imagedata/) . |
+| [FITransactionId](../../aspose.finance.ofx.investment/investmentclosing/fitransactionid) { get; set; } | इस स्टेटमेंट के लिए अद्वितीय पहचानकर्ता को प्राप्त करता है या सेट करता है। |
+| [ImageData](../../aspose.finance.ofx.investment/investmentclosing/imagedata) { get; set; } | [`ImageData`](./imagedata) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

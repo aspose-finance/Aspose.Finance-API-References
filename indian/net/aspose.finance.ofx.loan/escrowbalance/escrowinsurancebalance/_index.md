@@ -1,23 +1,23 @@
 ---
-title: EscrowBalance.EscrowInsuranceBalance
-second_title: Aspose.Finance for .NET API Reference
-description: EscrowBalance संपत्त. एस्क्र में आयजत बम क शेष रश प्रप्त य सेट करत है
+title: "EscrowInsuranceBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है एस्क्रो में रखे बीमा का बैलेंस."
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance/
 ---
 ## EscrowBalance.EscrowInsuranceBalance property
 
-एस्क्रो में आयोजित बीमा की शेष राशि प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है एस्क्रो में रखे बीमा का बैलेंस.
 
 ```csharp
 public string EscrowInsuranceBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EscrowBalance](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* सभा [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

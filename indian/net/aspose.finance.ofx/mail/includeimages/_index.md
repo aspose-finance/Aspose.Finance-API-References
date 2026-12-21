@@ -1,23 +1,23 @@
 ---
-title: Mail.IncludeImages
-second_title: Aspose.Finance for .NET API Reference
-description: Mail संपत्त. ह जत है य सेट करत है क क्य संदेश के मुख्य भग में छवयं शमल हैं
+title: "IncludeImages"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदेश बॉडी में चित्र शामिल करने का चयन प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/mail/includeimages/
 ---
 ## Mail.IncludeImages property
 
-हो जाता है या सेट करता है कि क्या संदेश के मुख्य भाग में छवियां शामिल हैं।
+संदेश बॉडी में चित्र शामिल करने का चयन प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool IncludeImages { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Mail](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../mail/)
-* सभा [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

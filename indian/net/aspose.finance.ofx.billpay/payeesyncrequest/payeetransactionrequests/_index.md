@@ -1,24 +1,24 @@
 ---
-title: PayeeSyncRequest.PayeeTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैPayeeTransactionRequest .
+title: "PayeeTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billpay/payeesyncrequest/payeetransactionrequests/
 ---
 ## PayeeSyncRequest.PayeeTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`PayeeTransactionRequest`](../../payeetransactionrequest/) .
+[`PayeeTransactionRequest`](../../payeetransactionrequest) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<PayeeTransactionRequest> PayeeTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PayeeTransactionRequest](../../payeetransactionrequest/)
-* class [PayeeSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeesyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* class [PayeeSyncRequest](../../payeesyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeesyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

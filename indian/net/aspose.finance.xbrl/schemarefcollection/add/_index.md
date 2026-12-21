@@ -1,14 +1,14 @@
 ---
-title: SchemaRefCollection.Add
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRefCollection तरक. एक जड़ेंSchemaRefसंग्रह के लए.
+title: "जोड़ें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SchemaRefaspose.finance.xbrl/schemaref को संग्रह में जोड़ें।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/schemarefcollection/add/
 ---
 ## Add(string, string, string) {#add_1}
 
-एक जोड़ें[`SchemaRef`](../../schemaref/)संग्रह के लिए.
+[`SchemaRef`](../../schemaref) को संग्रह में जोड़ें।
 
 ```csharp
 public int Add(string href, string namespacePrefix, string namspaceUri)
@@ -16,25 +16,25 @@ public int Add(string href, string namespacePrefix, string namspaceUri)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| href | String | स्कीमा संदर्भ href यूआरआई। |
-| namespacePrefix | String | स्कीमा संदर्भ नामस्थान उपसर्ग |
-| namspaceUri | String | स्कीमा संदर्भ नाम स्थान URI। |
+| href | String | स्कीमा रेफ़रेंस href URI। |
+| namespacePrefix | String | स्कीमा रेफ़रेंस नेमस्पेस प्रीफ़िक्स |
+| namspaceUri | String | स्कीमा रेफ़रेंस नेमस्पेस URI। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`SchemaRef`](../../schemaref/) ऑब्जेक्ट इंडेक्स।
+[`SchemaRef`](../../schemaref) object index.
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SchemaRefCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* सभा [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Add(string, string) {#add}
 
-एक जोड़ें[`SchemaRef`](../../schemaref/)संग्रह के लिए.
+[`SchemaRef`](../../schemaref) को संग्रह में जोड़ें।
 
 ```csharp
 public int Add(string href, string namespacePrefix)
@@ -42,17 +42,17 @@ public int Add(string href, string namespacePrefix)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| href | String | स्कीमा संदर्भ href यूआरआई। |
-| namespacePrefix | String | स्कीमा संदर्भ नामस्थान उपसर्ग |
+| href | String | स्कीमा रेफ़रेंस href URI। |
+| namespacePrefix | String | स्कीमा रेफ़रेंस नेमस्पेस प्रीफ़िक्स |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-[`SchemaRef`](../../schemaref/) ऑब्जेक्ट इंडेक्स।
+[`SchemaRef`](../../schemaref) object index.
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SchemaRefCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* सभा [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

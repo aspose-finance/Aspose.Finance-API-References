@@ -1,51 +1,51 @@
 ---
-title: Class SignonInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SignonInfo कक्ष. सइनऑन सूचन वर्ग
+title: "SignonInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Signon information class।"
 type: docs
 weight: 4790
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/
 ---
 ## SignonInfo class
 
-साइनऑन सूचना वर्ग।
+Signon information class।
 
 ```csharp
 public class SignonInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SignonInfo](signoninfo/)() | का एक नया उदाहरण शुरू करता है`SignonInfo` वर्ग. |
+| [SignonInfo](signoninfo)() | `[`SignonInfo`](../signoninfo)` क्लास का नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire/) { get; set; } | प्रोफाइल को छोड़कर सभी अनुरोधों के लिए सर्वर को ACCESSTOKEN की आवश्यकता है या नहीं, यह निर्धारित करता है या सेट करता है। |
-| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst/) { get; set; } | पहले साइनऑन के हिस्से के रूप में क्लाइंट को ऑथटोकन भेजने के लिए सर्वर की आवश्यकता है या नहीं यह सेट करता है या सेट करता है। |
-| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl/) { get; set; } | उस URL को प्राप्त या सेट करता है जहां OFX सर्वर संचालित करने वाली संस्था द्वारा अधिकृत जानकारी प्रदान की जाती है। |
-| [AuthTokenLabel](../../aspose.finance.ofx.profile/signoninfo/authtokenlabel/) { get; set; } | ऑथटोकन के लिए टेक्स्ट लेबल प्राप्त या सेट करता है। |
-| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive/) { get; set; } | हो जाता है या सेट करता है कि पासवर्ड केस-संवेदी है। |
-| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst/) { get; set; } | पहले साइनऑन के हिस्से के रूप में सर्वर को क्लाइंट को उपयोगकर्ता पासवर्ड बदलने की आवश्यकता है या नहीं यह सेट करता है या सेट करता है। |
-| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype/) { get; set; } | पासवर्ड में अनुमत वर्णों के प्रकार को प्राप्त या सेट करता है। |
-| [ClientuidRequire](../../aspose.finance.ofx.profile/signoninfo/clientuidrequire/) { get; set; } | प्राप्त करता है या सेट करता है कि CLIENTUID आवश्यक है या नहीं। |
-| [Max](../../aspose.finance.ofx.profile/signoninfo/max/) { get; set; } | पासवर्ड वर्णों की अधिकतम संख्या प्राप्त या सेट करता है |
-| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst/) { get; set; } | किसी अन्य अनुरोध को भेजने से पहले क्लाइंट को पहले साइनऑन के भाग के रूप में MFACHALLENGERQ भेजने की आवश्यकता है या नहीं यह सेट करता है या सेट करता है। |
-| [MFAChallengeSupport](../../aspose.finance.ofx.profile/signoninfo/mfachallengesupport/) { get; set; } | हो जाता है या सेट करता है कि सर्वर MFACHALLENGE कार्यक्षमता का समर्थन करता है या नहीं। |
-| [Min](../../aspose.finance.ofx.profile/signoninfo/min/) { get; set; } | पासवर्ड वर्णों की न्यूनतम संख्या प्राप्त या सेट करता है। |
-| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch/) { get; set; } | प्राप्त करता है या सेट करता है कि सर्वर पिन परिवर्तन अनुरोधों का समर्थन करता है या नहीं। |
-| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm/) { get; set; } | इस क्षेत्र की पहचान करता है या सेट करता है। |
-| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces/) { get; set; } | हो जाता है या सेट करता है कि उन वर्णों के ऊपर और ऊपर रिक्त स्थान की अनुमति है या नहीं। |
-| [Special](../../aspose.finance.ofx.profile/signoninfo/special/) { get; set; } | हो जाता है या सेट करता है कि उन वर्णों के ऊपर और ऊपर विशेष वर्णों की अनुमति है या नहीं। |
-| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label/) { get; set; } | उपयोगकर्ता क्रेडेंशियल के लिए टेक्स्ट प्रॉम्प्ट प्राप्त या सेट करता है। यदि यह मौजूद है, तो USERID और USERPASS. के अतिरिक्त एक तीसरा क्रेडेंशियल (USRCRED1) आवश्यक है |
-| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label/) { get; set; } | उपयोगकर्ता क्रेडेंशियल के लिए टेक्स्ट प्रॉम्प्ट प्राप्त या सेट करता है। यदि यह मौजूद है, तो USERID, USERPASS और USERRED1 के अतिरिक्त एक चौथा क्रेडेंशियल (USERRED2) आवश्यक है। अगर मौजूद है, तो UserCredential1Label भी मौजूद होना चाहिए. |
+| [AccessTokenRequire](../../aspose.finance.ofx.profile/signoninfo/accesstokenrequire) { get; set; } | सर्वर सभी अनुरोधों के लिए, प्रोफ़ाइल को छोड़कर, ACCESSTOKEN की आवश्यकता रखता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [AuthTokenFirst](../../aspose.finance.ofx.profile/signoninfo/authtokenfirst) { get; set; } | सर्वर क्लाइंट्स को पहले साइन‑ऑन के हिस्से के रूप में AUTHTOKEN भेजने की आवश्यकता रखता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [AuthTokenInfoUrl](../../aspose.finance.ofx.profile/signoninfo/authtokeninfourl) { get; set; } | ऑफ़एक्स सर्वर संचालित करने वाले संस्थान द्वारा AUTHTOKEN जानकारी प्रदान किए जाने वाले URL को प्राप्त करता है या सेट करता है। |
+| [AuthTokenLabel](../../aspose.finance.ofx.profile/signoninfo/authtokenlabel) { get; set; } | AUTHTOKEN के लिए टेक्स्ट लेबल को प्राप्त करता है या सेट करता है। |
+| [CaseSensitive](../../aspose.finance.ofx.profile/signoninfo/casesensitive) { get; set; } | पासवर्ड केस‑सेंसिटिव है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [ChangePinFirst](../../aspose.finance.ofx.profile/signoninfo/changepinfirst) { get; set; } | सर्वर क्लाइंट्स को पहले साइन‑ऑन के हिस्से के रूप में उपयोगकर्ता पासवर्ड बदलने की आवश्यकता रखता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [CharType](../../aspose.finance.ofx.profile/signoninfo/chartype) { get; set; } | पासवर्ड में अनुमत अक्षरों के प्रकार को प्राप्त करता है या सेट करता है। |
+| [ClientuidRequire](../../aspose.finance.ofx.profile/signoninfo/clientuidrequire) { get; set; } | CLIENTUID आवश्यक है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [Max](../../aspose.finance.ofx.profile/signoninfo/max) { get; set; } | पासवर्ड अक्षरों की अधिकतम संख्या को प्राप्त करता है या सेट करता है। |
+| [MFAChallengeFirst](../../aspose.finance.ofx.profile/signoninfo/mfachallengefirst) { get; set; } | क्लाइंट को पहले साइन‑ऑन के हिस्से के रूप में, अन्य किसी भी अनुरोध को भेजने से पहले, MFACHALLENGERQ भेजने की आवश्यकता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [MFAChallengeSupport](../../aspose.finance.ofx.profile/signoninfo/mfachallengesupport) { get; set; } | सर्वर MFACHALLENGE कार्यक्षमता का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [Min](../../aspose.finance.ofx.profile/signoninfo/min) { get; set; } | पासवर्ड अक्षरों की न्यूनतम संख्या को प्राप्त करता है या सेट करता है। |
+| [Pinch](../../aspose.finance.ofx.profile/signoninfo/pinch) { get; set; } | सर्वर PIN परिवर्तन अनुरोधों का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [SignonRealm](../../aspose.finance.ofx.profile/signoninfo/signonrealm) { get; set; } | इस क्षेत्र की पहचान को प्राप्त करता है या सेट करता है। |
+| [Spaces](../../aspose.finance.ofx.profile/signoninfo/spaces) { get; set; } | इन अक्षरों के अतिरिक्त स्पेसेस की अनुमति है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [Special](../../aspose.finance.ofx.profile/signoninfo/special) { get; set; } | इन अक्षरों के अतिरिक्त विशेष अक्षरों की अनुमति है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [UserCredential1Label](../../aspose.finance.ofx.profile/signoninfo/usercredential1label) { get; set; } | उपयोगकर्ता क्रेडेंशियल के लिए टेक्स्ट प्रॉम्प्ट को प्राप्त करता है या सेट करता है। यदि यह मौजूद है, तो USERID और USERPASS के अतिरिक्त एक तीसरा क्रेडेंशियल (USERCRED1) आवश्यक है। |
+| [UserCredential2Label](../../aspose.finance.ofx.profile/signoninfo/usercredential2label) { get; set; } | उपयोगकर्ता क्रेडेंशियल के लिए टेक्स्ट प्रॉम्प्ट को प्राप्त करता है या सेट करता है। यदि यह मौजूद है, तो USERID, USERPASS और USERCRED1 के अतिरिक्त एक चौथा क्रेडेंशियल (USERCRED2) आवश्यक है। यदि मौजूद है, तो UserCredential1Label भी मौजूद होना चाहिए। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

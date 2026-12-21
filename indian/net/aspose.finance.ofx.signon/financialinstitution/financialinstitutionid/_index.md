@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitution.FinancialInstitutionId
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitution संपत्त. वत्तय संस्थन आईड प्रप्त य सेट करत है संगठन के भतर अद्वतय
+title: "FinancialInstitutionId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Financial Institution ID को प्राप्त करता है या सेट करता है, जो Organization के भीतर अद्वितीय है"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/
 ---
 ## FinancialInstitution.FinancialInstitutionId property
 
-वित्तीय संस्थान आईडी प्राप्त या सेट करता है (संगठन के भीतर अद्वितीय)
+वित्तीय संस्थान ID (संगठन के भीतर अद्वितीय) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string FinancialInstitutionId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FinancialInstitution](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../financialinstitution/)
-* सभा [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

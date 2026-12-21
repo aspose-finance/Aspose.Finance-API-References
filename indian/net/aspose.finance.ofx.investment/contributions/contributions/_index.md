@@ -1,23 +1,23 @@
 ---
-title: Contributions.Contributions
-second_title: Aspose.Finance for .NET API Reference
-description: Contributions नर्मत. क एक नय उदहरण शुरू करत हैContributions वर्ग.
+title: "योगदान"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है Contributionsaspose.finance.ofx.investment/contributions class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/contributions/contributions/
 ---
 ## Contributions constructor
 
-का एक नया उदाहरण शुरू करता है[`Contributions`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Contributions`](../../contributions) class.
 
 ```csharp
 public Contributions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Contributions](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../contributions/)
-* सभा [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: ImageTransactionRequest.OfxExtension
-second_title: Aspose.Finance for .NET API Reference
-description: ImageTransactionRequest संपत्त. ह जत है य सेट करत हैOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.image/imagetransactionrequest/ofxextension/
 ---
 ## ImageTransactionRequest.OfxExtension property
 
-हो जाता है या सेट करता है[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+प्राप्त करता है या सेट करता है [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [ImageTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Image](../../imagetransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [ImageTransactionRequest](../../imagetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

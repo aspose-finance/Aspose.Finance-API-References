@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellOption.OpenOrderSellOption
-second_title: Aspose.Finance for .NET API Reference
-description: OpenOrderSellOption नर्मत. क एक नय उदहरण शुरू करत हैOpenOrderSellOption वर्ग.
+title: "OpenOrderSellOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "OpenOrderSellOptionaspose.finance.ofx.investment/openorderselloption क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/openorderselloption/openorderselloption/
 ---
 ## OpenOrderSellOption constructor
 
-का एक नया उदाहरण शुरू करता है[`OpenOrderSellOption`](../) वर्ग.
+[`OpenOrderSellOption`](../../openorderselloption) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public OpenOrderSellOption()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OpenOrderSellOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../openorderselloption/)
-* सभा [Aspose.Finance](../../../)
+* class [OpenOrderSellOption](../../openorderselloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

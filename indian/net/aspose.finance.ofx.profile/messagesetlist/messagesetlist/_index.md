@@ -1,23 +1,23 @@
 ---
-title: MessageSetList.MessageSetList
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetList नर्मत. क एक नय उदहरण शुरू करत हैMessageSetList वर्ग.
+title: "MessageSetList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MessageSetListaspose.finance.ofx.profile/messagesetlist क्लास का नया उदाहरण आरंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/messagesetlist/messagesetlist/
 ---
 ## MessageSetList constructor
 
-का एक नया उदाहरण शुरू करता है[`MessageSetList`](../) वर्ग.
+नया उदाहरण आरंभ करता है [`MessageSetList`](../../messagesetlist) क्लास का.
 
 ```csharp
 public MessageSetList()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetList](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetlist/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.EmailRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument संपत्त. ह जत है य सेट करत हैEmailRequestMessageSetV1 .
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है EmailRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1."
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1/
 ---
 ## OfxRequestDocument.EmailRequestMessageSetV1 property
 
-हो जाता है या सेट करता है`EmailRequestMessageSetV1` .
+प्राप्त करता है या सेट करता है `EmailRequestMessageSetV1`.
 
 ```csharp
 public EmailRequestMessageSetV1 EmailRequestMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

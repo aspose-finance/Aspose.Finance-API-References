@@ -1,31 +1,31 @@
 ---
-title: Enum SubAccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SubAccountEnum एनुम. उप खत प्रकर एनम.
+title: "SubAccountEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उप खाता प्रकार enum."
 type: docs
 weight: 3570
 url: /hi/net/aspose.finance.ofx.investment/subaccountenum/
 ---
 ## SubAccountEnum enumeration
 
-उप खाता प्रकार एनम.
+उप खाता प्रकार enum.
 
 ```csharp
 public enum SubAccountEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| CASH | `0` | कैश |
-| MARGIN | `1` | मार्जिन |
-| SHORT | `2` | छोटा |
+| CASH | `0` | Cash |
+| MARGIN | `1` | Margin |
+| SHORT | `2` | Short |
 | OTHER | `3` | अन्य |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

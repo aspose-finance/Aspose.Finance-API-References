@@ -1,24 +1,24 @@
 ---
-title: AccountTransactionRequest.AccountRequest
-second_title: Aspose.Finance for .NET API Reference
-description: AccountTransactionRequest संपत्त. ह जत है य सेट करत हैAccountRequest .
+title: "AccountRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AccountRequestaspose.finance.ofx.signup/accounttransactionrequest/accountrequest प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signup/accounttransactionrequest/accountrequest/
 ---
 ## AccountTransactionRequest.AccountRequest property
 
-हो जाता है या सेट करता है`AccountRequest` .
+`AccountRequest` प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AccountRequest AccountRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountRequest](../../accountrequest/)
-* class [AccountTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* class [AccountTransactionRequest](../../accounttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

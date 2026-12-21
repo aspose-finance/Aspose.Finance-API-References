@@ -1,23 +1,23 @@
 ---
-title: AmortizationTransaction.LoanInitBalance
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationTransaction संपत्त. भुगतन से पहले प्ररंभक शेष रश प्रप्त य सेट करत है
+title: "LoanInitBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भुगतान से पहले शुरुआती शेष राशि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.loan/amortizationtransaction/loaninitbalance/
 ---
 ## AmortizationTransaction.LoanInitBalance property
 
-भुगतान से पहले प्रारंभिक शेष राशि प्राप्त या सेट करता है।
+भुगतान से पहले शुरुआती शेष राशि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LoanInitBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AmortizationTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

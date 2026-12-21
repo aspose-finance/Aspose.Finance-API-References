@@ -1,36 +1,36 @@
 ---
-title: Class InterModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.InterModRequest कक्ष. इंटरबैंक ट्रंसफर संशधन अनुरध वर्ग
+title: "InterModRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंटरबैंक ट्रांसफ़र संशोधन अनुरोध क्लास."
 type: docs
 weight: 2420
 url: /hi/net/aspose.finance.ofx.intertransfer/intermodrequest/
 ---
 ## InterModRequest class
 
-इंटरबैंक ट्रांसफर संशोधन अनुरोध वर्ग।
+इंटरबैंक ट्रांसफ़र संशोधन अनुरोध क्लास.
 
 ```csharp
 public class InterModRequest : AbstractInterRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InterModRequest](intermodrequest/)() | का एक नया उदाहरण शुरू करता है`InterModRequest` वर्ग. |
+| [InterModRequest](intermodrequest)() | नया उदाहरण प्रारंभ करता है [`InterModRequest`](../intermodrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid/) { get; set; } | संशोधित किए जा रहे हस्तांतरण के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है। |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo/) { get; set; } | हो जाता है या सेट करता है[`TransferInfo`](./transferinfo/) . |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodrequest/serverid) { get; set; } | सर्वर द्वारा संशोधित ट्रांसफ़र को सौंपा गया ID प्राप्त करता है या सेट करता है। |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodrequest/transferinfo) { get; set; } | प्राप्त करता है या सेट करता है [`TransferInfo`](./transferinfo)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

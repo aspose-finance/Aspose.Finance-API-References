@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AccessKey
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest संपत्त. पछले सइनऑन प्रतक्रय में प्रप्त एक्सेस कुंज मूल्य क प्रप्त य सेट करत है अगर पहले लगन य FI द्वर कई नहं भेज गय त नहं भेज गय
+title: "AccessKey"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पहले लॉगिन पर या यदि FI द्वारा कोई कुंजी नहीं भेजी गई हो तो, पिछले साइनऑन प्रतिक्रिया में प्राप्त एक्सेस कुंजी मान को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/signonrequest/accesskey/
 ---
 ## SignonRequest.AccessKey property
 
-पिछले साइनऑन प्रतिक्रिया में प्राप्त एक्सेस कुंजी मूल्य को प्राप्त या सेट करता है, अगर पहले लॉगिन या FI द्वारा कोई नहीं भेजा गया तो नहीं भेजा गया।
+पहले साइनऑन प्रतिक्रिया में प्राप्त एक्सेस कुंजी मान को प्राप्त करता है या सेट करता है, यदि पहला लॉगिन है तो नहीं भेजा जाता या FI द्वारा कोई नहीं भेजा गया।
 
 ```csharp
 public string AccessKey { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

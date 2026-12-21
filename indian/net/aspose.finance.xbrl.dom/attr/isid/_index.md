@@ -1,23 +1,23 @@
 ---
-title: Attr.IsId
-second_title: Aspose.Finance for .NET API Reference
-description: Attr संपत्त. रटर्न करत है क क्य यह वशेषत टइप आईड के लए जन जत है अर्थत इसके मलक तत्व के लए एक पहचनकर्त शमल है य नहं
+title: "IsId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह लौटाता है कि क्या यह विशेषता ID प्रकार की ज्ञात है, अर्थात् यह अपने स्वामी तत्व के लिए पहचानकर्ता रखती है या नहीं।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.dom/attr/isid/
 ---
 ## Attr.IsId property
 
-रिटर्न करता है कि क्या यह विशेषता टाइप आईडी के लिए जानी जाती है (अर्थात इसके मालिक तत्व के लिए एक पहचानकर्ता शामिल है) या नहीं।
+यह लौटाता है कि यह विशेषता ID प्रकार की है (अर्थात् यह अपने मालिक तत्व के लिए पहचानकर्ता रखती है) या नहीं।
 
 ```csharp
 public bool IsId { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../attr/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

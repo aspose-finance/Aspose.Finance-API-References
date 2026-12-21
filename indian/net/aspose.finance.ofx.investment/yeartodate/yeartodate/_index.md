@@ -1,23 +1,23 @@
 ---
-title: YearToDate.YearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate नर्मत. क एक नय उदहरण शुरू करत हैYearToDate वर्ग.
+title: "YearToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "YearToDateaspose.finance.ofx.investment/yeartodate वर्ग का नया उदाहरण प्रारंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 ---
 ## YearToDate constructor
 
-का एक नया उदाहरण शुरू करता है[`YearToDate`](../) वर्ग.
+नया उदाहरण प्रारंभ करता है [`YearToDate`](../../yeartodate) वर्ग का.
 
 ```csharp
 public YearToDate()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [YearToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* सभा [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

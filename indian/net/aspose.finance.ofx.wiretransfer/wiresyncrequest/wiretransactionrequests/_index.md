@@ -1,24 +1,24 @@
 ---
-title: WireSyncRequest.WireTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: WireSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैWireTransactionRequest .
+title: "WireTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है WireTransactionRequestaspose.finance.ofx.wiretransfer/wiretransactionrequest का संग्रह."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests/
 ---
 ## WireSyncRequest.WireTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`WireTransactionRequest`](../../wiretransactionrequest/) .
+प्राप्त करता है या सेट करता है [`WireTransactionRequest`](../../wiretransactionrequest) का संग्रह.
 
 ```csharp
 public List<WireTransactionRequest> WireTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransactionRequest](../../wiretransactionrequest/)
-* class [WireSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransactionRequest](../../wiretransactionrequest)
+* class [WireSyncRequest](../../wiresyncrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

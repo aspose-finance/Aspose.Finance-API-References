@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.Country
-second_title: Aspose.Finance for .NET API Reference
-description: AccountHolderType संपत्त. देश क प्रप्त य सेट करत है ISO/DIS3166. से 3अक्षर क देश कड
+title: "देश"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "देश को प्राप्त करता है या सेट करता है। ISO/DIS-3166 से 3-अक्षर वाला देश कोड."
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx/accountholdertype/country/
 ---
 ## AccountHolderType.Country property
 
-देश को प्राप्त या सेट करता है। ISO/DIS-3166. से 3-अक्षर का देश कोड
+देश को प्राप्त करता है या सेट करता है। ISO/DIS-3166 से 3-अक्षर वाला देश कोड.
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountHolderType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../accountholdertype/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: LoanStatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementRequest संपत्त. प्रप्त करत है य सेट करत है क लेनदेन छवयं के लए डेट शमल है य नहं
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है कि लेनदेन छवियों के डेटा को शामिल किया जाए।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/
 ---
 ## LoanStatementRequest.IncludeTransactionImage property
 
-प्राप्त करता है या सेट करता है कि लेनदेन छवियों के लिए डेटा शामिल है या नहीं
+लेता है या सेट करता है कि लेनदेन छवियों के डेटा को शामिल किया जाए।
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

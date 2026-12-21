@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitutionPortion.FinancialInstitutionPortion
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitutionPortion नर्मत. क एक नय उदहरण शुरू करत हैFinancialInstitutionPortion वर्ग.
+title: "FinancialInstitutionPortion"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FinancialInstitutionPortionaspose.finance.ofx.securitieslist/financialinstitutionportion वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/financialinstitutionportion/
 ---
 ## FinancialInstitutionPortion constructor
 
-का एक नया उदाहरण शुरू करता है[`FinancialInstitutionPortion`](../) वर्ग.
+[`FinancialInstitutionPortion`](../../financialinstitutionportion) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public FinancialInstitutionPortion()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FinancialInstitutionPortion](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* सभा [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

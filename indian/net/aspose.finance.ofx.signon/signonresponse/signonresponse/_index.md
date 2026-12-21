@@ -1,23 +1,23 @@
 ---
-title: SignonResponse.SignonResponse
-second_title: Aspose.Finance for .NET API Reference
-description: SignonResponse नर्मत. क एक नय उदहरण शुरू करत हैSignonResponse वर्ग.
+title: "SignonResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SignonResponseaspose.finance.ofx.signon/signonresponse क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signon/signonresponse/signonresponse/
 ---
 ## SignonResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`SignonResponse`](../) वर्ग.
+[`SignonResponse`](../../signonresponse) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public SignonResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

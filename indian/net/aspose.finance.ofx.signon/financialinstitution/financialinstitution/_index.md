@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitution.FinancialInstitution
-second_title: Aspose.Finance for .NET API Reference
-description: FinancialInstitution नर्मत. क एक नय उदहरण शुरू करत हैFinancialInstitution वर्ग.
+title: "वित्तीय संस्थान"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है FinancialInstitutionaspose.finance.ofx.signon/financialinstitution क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.signon/financialinstitution/financialinstitution/
 ---
 ## FinancialInstitution constructor
 
-का एक नया उदाहरण शुरू करता है[`FinancialInstitution`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`FinancialInstitution`](../../financialinstitution) क्लास।
 
 ```csharp
 public FinancialInstitution()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FinancialInstitution](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../financialinstitution/)
-* सभा [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

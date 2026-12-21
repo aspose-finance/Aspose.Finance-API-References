@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.TransferDestination
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo संपत्त. यद खत कस इंट्रबैंक य इंटरबैंक हस्तंतरण के लए गंतव्य के रूप में सक्षम है हं अन्यथ नहं.
+title: "TransferDestination"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि खाता इंट्राबैंक या इंटरबैंक ट्रांसफ़र के लिए गंतव्य के रूप में सक्षम है तो हाँ, अन्यथा नहीं।"
 type: docs
 weight: 180
 url: /hi/net/aspose.finance.ofx/loanaccountinfo/transferdestination/
 ---
 ## LoanAccountInfo.TransferDestination property
 
-यदि खाता किसी इंट्राबैंक या इंटरबैंक हस्तांतरण के लिए गंतव्य के रूप में सक्षम है, हां, अन्यथा, नहीं.
+यदि खाता अंतःबैंक या अंतरबैंक हस्तांतरण के लिए गंतव्य के रूप में सक्षम है, तो हाँ, अन्यथा नहीं।
 
 ```csharp
 public bool TransferDestination { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

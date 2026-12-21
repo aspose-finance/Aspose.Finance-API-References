@@ -1,23 +1,23 @@
 ---
-title: RoleReference.RoleUri
-second_title: Aspose.Finance for .NET API Reference
-description: RoleReference संपत्त. भूमक URI प्रप्त य सेट करत है.
+title: "RoleUri"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है भूमिका URI को।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/rolereference/roleuri/
 ---
 ## RoleReference.RoleUri property
 
-भूमिका URI प्राप्त या सेट करता है.
+प्राप्त करता है या सेट करता है भूमिका URI को।
 
 ```csharp
 public Uri RoleUri { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleReference](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../rolereference/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

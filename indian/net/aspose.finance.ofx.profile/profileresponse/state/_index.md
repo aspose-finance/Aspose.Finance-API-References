@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.State
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. FI पत स्थत प्रप्त य सेट करत है
+title: "State"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FI पता राज्य को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 150
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/state/
 ---
 ## ProfileResponse.State property
 
-FI पता स्थिति प्राप्त या सेट करता है।
+FI पता राज्य को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string State { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

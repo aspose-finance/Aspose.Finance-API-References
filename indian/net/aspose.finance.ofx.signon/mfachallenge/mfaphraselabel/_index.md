@@ -1,23 +1,23 @@
 ---
-title: MFAChallenge.MFAPhraseLabel
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallenge संपत्त. शब्दक चुनत प्रश्न प्रप्त य सेट करत है यह उपयगकर्त क प्रदर्शत करने के लए यथसंभव उपयुक्त हन चहए
+title: "MFAPhraseLabel"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पाठ्यात्मक चुनौती प्रश्न को प्राप्त या सेट करता है। यह उपयोगकर्ता को प्रदर्शित करने के लिए यथासंभव उपयुक्त होना चाहिए।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
 ---
 ## MFAChallenge.MFAPhraseLabel property
 
-शाब्दिक चुनौती प्रश्न प्राप्त या सेट करता है। यह उपयोगकर्ता को प्रदर्शित करने के लिए यथासंभव उपयुक्त होना चाहिए।
+पाठ्यात्मक चुनौती प्रश्न को प्राप्त या सेट करता है। यह उपयोगकर्ता को प्रदर्शित करने के लिए यथासंभव उपयुक्त होना चाहिए।
 
 ```csharp
 public string MFAPhraseLabel { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MFAChallenge](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* सभा [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

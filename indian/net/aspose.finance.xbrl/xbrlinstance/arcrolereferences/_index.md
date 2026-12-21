@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.ArcroleReferences
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. क संग्रह प्रप्त य सेट करत हैArcroleReference XBRL उदहरण में ऑब्जेक्ट.
+title: "ArcroleReferences"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL इंस्टेंस में ArcroleReferenceaspose.finance.xbrl/arcrolereference ऑब्जेक्ट्स के संग्रह को प्राप्त या सेट करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/arcrolereferences/
 ---
 ## XbrlInstance.ArcroleReferences property
 
-का संग्रह प्राप्त या सेट करता है[`ArcroleReference`](../../arcrolereference/) XBRL उदाहरण में ऑब्जेक्ट.
+XBRL इंस्टेंस में [`ArcroleReference`](../../arcrolereference) ऑब्जेक्ट्स के संग्रह को प्राप्त या सेट करता है।
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleReference](../../arcrolereference/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

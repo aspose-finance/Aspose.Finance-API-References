@@ -1,24 +1,24 @@
 ---
-title: WireTransferResponseMessageSetV1.WireTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैWireTransactionResponse .
+title: "WireTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireTransactionResponseaspose.finance.ofx.wiretransfer/wiretransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses/
 ---
 ## WireTransferResponseMessageSetV1.WireTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`WireTransactionResponse`](../../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/) .
+संग्रह को प्राप्त करता है या सेट करता है [`WireTransactionResponse`](../../../aspose.finance.ofx.wiretransfer/wiretransactionresponse).
 
 ```csharp
 public List<WireTransactionResponse> WireTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransactionResponse](../../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/)
-* class [WireTransferResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransactionResponse](../../../aspose.finance.ofx.wiretransfer/wiretransactionresponse)
+* class [WireTransferResponseMessageSetV1](../../wiretransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

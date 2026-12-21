@@ -1,24 +1,24 @@
 ---
-title: PayeeModResponse.BankAccountTo
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeModResponse संपत्त. गंतव्य प्रप्त य सेट करत हैBankAccount उन देशं के लए ज स्थनन्तरण क उपयग कर बलं क भुगतन करते हैं
+title: "BankAccountTo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है गंतव्य BankAccountaspose.finance.ofx/bankaccount उन देशों के लिए जो ट्रांसफ़र के माध्यम से बिल भुगतान करते हैं।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billpay/payeemodresponse/bankaccountto/
 ---
 ## PayeeModResponse.BankAccountTo property
 
-गंतव्य प्राप्त या सेट करता है[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) उन देशों के लिए जो स्थानान्तरण का उपयोग कर बिलों का भुगतान करते हैं।
+प्राप्त करता है या सेट करता है गंतव्य [`BankAccount`](../../../aspose.finance.ofx/bankaccount) उन देशों के लिए जो ट्रांसफ़र के माध्यम से बिल भुगतान करते हैं।
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PayeeModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

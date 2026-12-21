@@ -1,30 +1,30 @@
 ---
-title: Enum ImageTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ImageTypeEnum एनुम. इमेज टइप एनम.
+title: "ImageTypeEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Image type एनम।"
 type: docs
 weight: 2340
 url: /hi/net/aspose.finance.ofx/imagetypeenum/
 ---
 ## ImageTypeEnum enumeration
 
-इमेज टाइप एनम.
+Image type एनम।
 
 ```csharp
 public enum ImageTypeEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| STATEMENT | `0` | इमेज एक स्टेटमेंट इमेज है |
-| TRANSACTION | `1` | छवि एक लेन-देन छवि है (उदाहरण के लिए एक चेक छवि)। |
-| TAX | `2` | इमेज एक टैक्स इमेज है. |
+| STATEMENT | `0` | छवि एक स्टेटमेंट छवि है |
+| TRANSACTION | `1` | छवि एक लेनदेन छवि है (जैसे चेक छवि)। |
+| TAX | `2` | छवि एक टैक्स छवि है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

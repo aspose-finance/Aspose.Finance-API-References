@@ -1,22 +1,22 @@
 ---
-title: Class AbstractCheckInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.AbstractCheckInfo कक्ष. सभ चेक सूचन संबंधत वर्गं के लए सर आधर वर्ग
+title: "AbstractCheckInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी चेक जानकारी से संबंधित क्लासों के लिए सारभूत बेस क्लास."
 type: docs
 weight: 250
 url: /hi/net/aspose.finance.ofx.bank/abstractcheckinfo/
 ---
 ## AbstractCheckInfo class
 
-सभी चेक सूचना संबंधित वर्गों के लिए सार आधार वर्ग।
+सभी चेक जानकारी से संबंधित क्लासों के लिए सारभूत बेस क्लास.
 
 ```csharp
 public abstract class AbstractCheckInfo
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

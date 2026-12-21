@@ -1,38 +1,38 @@
 ---
-title: Enum UsProductEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.UsProductEnum एनुम. खतं क उनके खत प्रकर के अनुसर वर्गकृत करें
+title: "UsProductEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खाते को उनके खाते प्रकार के अनुसार वर्गीकृत करें।"
 type: docs
 weight: 6330
 url: /hi/net/aspose.finance.ofx/usproductenum/
 ---
 ## UsProductEnum enumeration
 
-खातों को उनके खाता प्रकार के अनुसार वर्गीकृत करें।
+खाते को उनके खाते प्रकार के अनुसार वर्गीकृत करें।
 
 ```csharp
 public enum UsProductEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| Item401K | `0` | एक 401(के) खाता |
-| Item403B | `1` | ए 403 (बी) खाता |
-| IRA | `2` | एक आईआरए खाता |
-| KEOGH | `3` | केओघ (पैसे की खरीद / लाभ साझा करना) |
+| Item401K | `0` | एक 401(K) खाता |
+| Item403B | `1` | एक 403(B) खाता |
+| IRA | `2` | एक IRA खाता |
+| KEOGH | `3` | Keogh (धन खरीद/लाभ साझाकरण) |
 | OTHER | `4` | अन्य खाता प्रकार |
-| SARSEP | `5` | वेतन कटौती सरलीकृत नियोक्ता पेंशन योजना |
+| SARSEP | `5` | वेतन कटौती सरलित नियोक्ता पेंशन योजना |
 | SIMPLE | `6` | कर्मचारियों के लिए बचत प्रोत्साहन मिलान योजना |
-| NORMAL | `7` | नियमित खाता |
-| TDA | `8` | कर आस्थगित वार्षिकी |
+| NORMAL | `7` | सामान्य खाता |
+| TDA | `8` | कर स्थगित वार्षिकी |
 | TRUST | `9` | ट्रस्ट (UTMA सहित) |
-| UGMA | `10` | कस्टोडियल खाता |
+| UGMA | `10` | संरक्षक खाता |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

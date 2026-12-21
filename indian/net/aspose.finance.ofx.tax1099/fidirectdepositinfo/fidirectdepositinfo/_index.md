@@ -1,23 +1,23 @@
 ---
-title: FIDirectDepositInfo.FIDirectDepositInfo
-second_title: Aspose.Finance for .NET API Reference
-description: FIDirectDepositInfo नर्मत. क एक नय उदहरण शुरू करत हैFIDirectDepositInfo वर्ग.
+title: "FIDirectDepositInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है FIDirectDepositInfoaspose.finance.ofx.tax1099/fidirectdepositinfo क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/fidirectdepositinfo/
 ---
 ## FIDirectDepositInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`FIDirectDepositInfo`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`FIDirectDepositInfo`](../../fidirectdepositinfo) क्लास।
 
 ```csharp
 public FIDirectDepositInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FIDirectDepositInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

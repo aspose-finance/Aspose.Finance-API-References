@@ -1,24 +1,24 @@
 ---
-title: Tax1099MessageSet.Tax1099MessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099MessageSet संपत्त. ह जत है य सेट करत हैTax1099MessageSetV1 .
+title: "Tax1099MessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है Tax1099MessageSetV1aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1/
 ---
 ## Tax1099MessageSet.Tax1099MessageSetV1 property
 
-हो जाता है या सेट करता है`Tax1099MessageSetV1` .
+प्राप्त करता है या सेट करता है `Tax1099MessageSetV1`।
 
 ```csharp
 public Tax1099MessageSetV1 Tax1099MessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099MessageSetV1](../../tax1099messagesetv1/)
-* class [Tax1099MessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../tax1099messageset/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099MessageSetV1](../../tax1099messagesetv1)
+* class [Tax1099MessageSet](../../tax1099messageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../tax1099messageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

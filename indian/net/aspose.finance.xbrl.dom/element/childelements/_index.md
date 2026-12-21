@@ -1,24 +1,24 @@
 ---
-title: Element.ChildElements
-second_title: Aspose.Finance for .NET API Reference
-description: Element संपत्त. तत्व के बल तत्व प्रप्त करत है
+title: "ChildElements"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एलिमेंट के चाइल्ड एलिमेंट्स प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl.dom/element/childelements/
 ---
 ## Element.ChildElements property
 
-तत्व के बाल तत्व प्राप्त करता है।
+एलिमेंट के चाइल्ड एलिमेंट्स प्राप्त करता है।
 
 ```csharp
 public ElementList ChildElements { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ElementList](../../elementlist/)
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [ElementList](../../elementlist)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: LinkbaseRefCollection.Count
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection संपत्त. इस संग्रह में लंकबेस संदर्भ क संख्य
+title: "गणना"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस संग्रह में लिंकबेस रेफ़रेंस की संख्या।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/linkbaserefcollection/count/
 ---
 ## LinkbaseRefCollection.Count property
 
-इस संग्रह में लिंकबेस संदर्भ की संख्या।
+इस संग्रह में लिंकबेस रेफ़रेंस की संख्या।
 
 ```csharp
 public int Count { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LinkbaseRefCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* सभा [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PeriodToDate.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: PeriodToDate संपत्त. समयसमय पर जनकर के लए समप्त तथ प्रप्त य सेट करत है
+title: "EndDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अवधि-से-आज की जानकारी के लिए समाप्ति तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/periodtodate/enddate/
 ---
 ## PeriodToDate.EndDate property
 
-समय-समय पर जानकारी के लिए समाप्ति तिथि प्राप्त या सेट करता है।
+अवधि-से-आज की जानकारी के लिए समाप्ति तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PeriodToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* सभा [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

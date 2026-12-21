@@ -1,38 +1,38 @@
 ---
-title: Class SecHtmlReportSaveOption
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.SecHtmlReportSaveOption कक्ष. सेकेंड एचटएमएल रपर्ट क सहेजने के वकल्पं क प्रतनधत्व करत है
+title: "SecHtmlReportSaveOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SEC HTML रिपोर्ट को सहेजने के विकल्प को दर्शाता है।"
 type: docs
 weight: 8080
 url: /hi/net/aspose.finance.xbrl/sechtmlreportsaveoption/
 ---
 ## SecHtmlReportSaveOption class
 
-सेकेंड एचटीएमएल रिपोर्ट को सहेजने के विकल्पों का प्रतिनिधित्व करता है।
+SEC HTML रिपोर्ट को सहेजने के विकल्प को दर्शाता है।
 
 ```csharp
 public class SecHtmlReportSaveOption : SaveOptions
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SecHtmlReportSaveOption](sechtmlreportsaveoption/)() | सेकेंड एचटीएमएल रिपोर्ट के लिए विकल्प बनाता है। |
+| [SecHtmlReportSaveOption](sechtmlreportsaveoption)() | sec html रिपोर्ट के लिए विकल्प बनाता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AttachedFilesDirectory](../../aspose.finance.xbrl/sechtmlreportsaveoption/attachedfilesdirectory/) { get; set; } | वह निर्देशिका जिसमें अटैच की गई फ़ाइलें सहेजी जाएंगी. केवल html स्ट्रीम में सहेजने के लिए. |
-| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat/) { get; set; } | सेव फाइल फॉर्मेट प्राप्त करता है और सेट करता है। |
-| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/) { get; set; } | फ़ोल्डर को सहेजने के लिए स्थानीय लिंकबेस फ़ाइलों की प्रतिलिपि बनाता है या सेट करता है। |
-| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/) { get; set; } | फ़ोल्डर को सहेजने के लिए स्थानीय स्कीमा फ़ाइलों की प्रतिलिपि बनाता है या सेट करता है। |
+| [AttachedFilesDirectory](../../aspose.finance.xbrl/sechtmlreportsaveoption/attachedfilesdirectory) { get; set; } | डायरेक्टरी जहाँ संलग्न फ़ाइलें सहेजी जाएँगी। केवल html स्ट्रीम में सहेजने के लिए। |
+| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat) { get; set; } | सेव फ़ाइल प्रारूप को प्राप्त और सेट करता है। |
+| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder) { get; set; } | स्थानीय लिंकबेस फ़ाइलों को सहेजने वाले फ़ोल्डर में कॉपी करना है या नहीं, प्राप्त करता है या सेट करता है। |
+| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder) { get; set; } | स्थानीय स्कीमा फ़ाइलों को सहेजने वाले फ़ोल्डर में कॉपी करना है या नहीं, प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../saveoptions/)
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* class [SaveOptions](../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

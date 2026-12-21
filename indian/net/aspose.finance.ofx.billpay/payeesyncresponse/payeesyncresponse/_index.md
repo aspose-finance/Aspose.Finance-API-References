@@ -1,23 +1,23 @@
 ---
-title: PayeeSyncResponse.PayeeSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeSyncResponse नर्मत. क एक नय उदहरण शुरू करत हैPayeeSyncResponse वर्ग.
+title: "PayeeSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PayeeSyncResponseaspose.finance.ofx.billpay/payeesyncresponse क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/payeesyncresponse/payeesyncresponse/
 ---
 ## PayeeSyncResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`PayeeSyncResponse`](../) वर्ग.
+[`PayeeSyncResponse`](../../payeesyncresponse) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PayeeSyncResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PayeeSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PayeeSyncResponse](../../payeesyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

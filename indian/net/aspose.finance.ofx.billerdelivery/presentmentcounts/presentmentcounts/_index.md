@@ -1,23 +1,23 @@
 ---
-title: PresentmentCounts.PresentmentCounts
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentCounts नर्मत. क एक नय उदहरण शुरू करत हैPresentmentCounts वर्ग.
+title: "PresentmentCounts"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentcounts क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentcounts/presentmentcounts/
 ---
 ## PresentmentCounts constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentCounts`](../) वर्ग.
+[`PresentmentCounts`](../../presentmentcounts) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PresentmentCounts()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentCounts](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

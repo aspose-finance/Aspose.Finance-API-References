@@ -1,30 +1,30 @@
 ---
-title: Enum ArcUse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ArcUse एनुम. चप एनम क उपयग करत है
+title: "ArcUse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आर्क उपयोग एन्नुम।"
 type: docs
 weight: 6500
 url: /hi/net/aspose.finance.xbrl/arcuse/
 ---
 ## ArcUse enumeration
 
-चाप एनम का उपयोग करता है।
+आर्क उपयोग एन्नुम।
 
 ```csharp
 public enum ArcUse
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| Unspecified | `0` | इस चाप का उपयोग निर्दिष्ट नहीं किया गया है। |
-| Optional | `1` | इस चाप का उपयोग वैकल्पिक है। |
-| Prohibited | `2` | इस चाप का उपयोग प्रतिबंधित है। |
+| Unspecified | `0` | इस आर्क के उपयोग को निर्दिष्ट नहीं किया गया है। |
+| Optional | `1` | इस आर्क का उपयोग वैकल्पिक है। |
+| Prohibited | `2` | इस आर्क का उपयोग प्रतिबंधित है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

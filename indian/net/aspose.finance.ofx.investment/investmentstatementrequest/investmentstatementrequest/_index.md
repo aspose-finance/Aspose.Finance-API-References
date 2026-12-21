@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementRequest.InvestmentStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest नर्मत. क एक नय उदहरण शुरू करत हैInvestmentStatementRequest वर्ग.
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InvestmentStatementRequestaspose.finance.ofx.investment/investmentstatementrequest क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementrequest/investmentstatementrequest/
 ---
 ## InvestmentStatementRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`InvestmentStatementRequest`](../) वर्ग.
+[`InvestmentStatementRequest`](../../investmentstatementrequest) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public InvestmentStatementRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

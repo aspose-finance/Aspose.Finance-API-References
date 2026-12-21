@@ -1,23 +1,23 @@
 ---
-title: VestInfo.VestPercent
-second_title: Aspose.Finance for .NET API Reference
-description: VestInfo संपत्त. संबंधत तथ के अनुसर अनुमनत नहत प्रतशत प्रप्त य सेट करत है
+title: "VestPercent"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संबंधित तिथि के अनुसार अनुमानित वेस्टेड प्रतिशत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/vestinfo/vestpercent/
 ---
 ## VestInfo.VestPercent property
 
-संबंधित तिथि के अनुसार अनुमानित निहित प्रतिशत प्राप्त या सेट करता है।
+संबंधित तिथि के अनुसार अनुमानित वेस्टेड प्रतिशत प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string VestPercent { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [VestInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

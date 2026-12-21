@@ -1,23 +1,23 @@
 ---
-title: LoanTransactionList.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanTransactionList संपत्त. लेनदेन डेट के लए अंतम तथ प्रप्त य सेट करत है
+title: "EndDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/loantransactionlist/enddate/
 ---
 ## LoanTransactionList.EndDate property
 
-लेनदेन डेटा के लिए अंतिम तिथि प्राप्त या सेट करता है।
+लेता है या सेट करता है लेनदेन डेटा की समाप्ति तिथि।
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

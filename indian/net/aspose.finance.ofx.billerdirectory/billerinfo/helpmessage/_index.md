@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.HelpMessage
-second_title: Aspose.Finance for .NET API Reference
-description: BillerInfo संपत्त. मनवपठनय संदेश प्रप्त करत है य सेट करत है जसे ग्रहक ग्रहक क उसक खत संख्य दर्ज करने में सहयत करने के लए प्रदर्शत कर सकत है
+title: "HelpMessage"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ग्राहक को उसका खाता संख्या दर्ज करने में सहायता के लिए क्लाइंट द्वारा प्रदर्शित किया जा सकने वाला मानव‑पठनीय संदेश प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx.billerdirectory/billerinfo/helpmessage/
 ---
 ## BillerInfo.HelpMessage property
 
-मानव-पठनीय संदेश प्राप्त करता है या सेट करता है जिसे ग्राहक ग्राहक को उसकी खाता संख्या दर्ज करने में सहायता करने के लिए प्रदर्शित कर सकता है।
+ग्राहक को उसका खाता संख्या दर्ज करने में सहायता के लिए क्लाइंट द्वारा प्रदर्शित किया जा सकने वाला मानव‑पठनीय संदेश प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string HelpMessage { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillerInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

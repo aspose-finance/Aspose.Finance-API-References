@@ -1,24 +1,24 @@
 ---
-title: DefinitionLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API Reference
-description: DefinitionLinkbaseRef संपत्त. क संग्रह प्रप्त करत हैDefinitionLink .
+title: "लिंक्स"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "DefinitionLinkaspose.finance.xbrl/definitionlink का संग्रह प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/definitionlinkbaseref/links/
 ---
 ## DefinitionLinkbaseRef.Links property
 
-का संग्रह प्राप्त करता है[`DefinitionLink`](../../definitionlink/) .
+[`DefinitionLink`](../../definitionlink) का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<DefinitionLink> Links { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DefinitionLink](../../definitionlink/)
-* class [DefinitionLinkbaseRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../definitionlinkbaseref/)
-* सभा [Aspose.Finance](../../../)
+* class [DefinitionLink](../../definitionlink)
+* class [DefinitionLinkbaseRef](../../definitionlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../definitionlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

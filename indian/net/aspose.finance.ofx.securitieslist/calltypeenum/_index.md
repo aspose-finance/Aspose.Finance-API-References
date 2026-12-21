@@ -1,31 +1,31 @@
 ---
-title: Enum CallTypeEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.CallTypeEnum एनुम. कल प्रकर एनम.
+title: "CallTypeEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कॉल प्रकार enum।"
 type: docs
 weight: 5030
 url: /hi/net/aspose.finance.ofx.securitieslist/calltypeenum/
 ---
 ## CallTypeEnum enumeration
 
-कॉल प्रकार एनम.
+कॉल प्रकार enum।
 
 ```csharp
 public enum CallTypeEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| CALL | `0` | कॉल |
-| PUT | `1` | पुट |
-| PREFUND | `2` | प्रीफ़ंड |
+| CALL | `0` | Call |
+| PUT | `1` | Put |
+| PREFUND | `2` | Prefund |
 | MATURITY | `3` | परिपक्वता |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

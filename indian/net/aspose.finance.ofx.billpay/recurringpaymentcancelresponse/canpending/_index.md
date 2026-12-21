@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentCancelResponse.CanPending
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentCancelResponse संपत्त. कैंसल पेंडंग फ्लैग क प्रप्त य सेट करत है सह है अगर क्लइंट ने अनुरध कय है क सर्वर सभ लंबत और अप्रकशत भुगतनं क रद्द कर दे झूठ अगर ग्रहक अनुरध करत है क सर्वर केवल अप्रकशत भुगतनं क रद्द करत है
+title: "CanPending"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रद्द करने के लटके हुए फ़्लैग को प्राप्त करता है या सेट करता है। सत्य यदि क्लाइंट ने सर्वर को सभी लटके और अनस्पॉन किए गए भुगतान रद्द करने का अनुरोध किया हो। असत्य यदि क्लाइंट ने सर्वर को केवल अनस्पॉन किए गए भुगतान रद्द करने का अनुरोध किया हो।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentcancelresponse/canpending/
 ---
 ## RecurringPaymentCancelResponse.CanPending property
 
-कैंसिल पेंडिंग फ्लैग को प्राप्त या सेट करता है। सही है अगर क्लाइंट ने अनुरोध किया है कि सर्वर सभी लंबित और अप्रकाशित भुगतानों को रद्द कर दे। झूठा अगर ग्राहक अनुरोध करता है कि सर्वर केवल अप्रकाशित भुगतानों को रद्द करता है।
+रद्द करने के लटके हुए फ़्लैग को प्राप्त करता है या सेट करता है। सत्य यदि क्लाइंट ने सर्वर को सभी लटके और अनस्पॉन किए गए भुगतान रद्द करने का अनुरोध किया हो। असत्य यदि क्लाइंट ने सर्वर को केवल अनस्पॉन किए गए भुगतान रद्द करने का अनुरोध किया हो।
 
 ```csharp
 public bool CanPending { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringPaymentCancelResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringPaymentCancelResponse](../../recurringpaymentcancelresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

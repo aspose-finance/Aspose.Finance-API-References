@@ -1,37 +1,37 @@
 ---
-title: Class SellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.SellDebt कक्ष. नवेश ऋण वर्ग बेचते हैं
+title: "SellDebt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश बेचें ऋण वर्ग।"
 type: docs
 weight: 3490
 url: /hi/net/aspose.finance.ofx.investment/selldebt/
 ---
 ## SellDebt class
 
-निवेश ऋण वर्ग बेचते हैं।
+निवेश बेचें ऋण वर्ग।
 
 ```csharp
 public class SellDebt : AbstractInvestmentSellTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SellDebt](selldebt/)() | का एक नया उदाहरण शुरू करता है`SellDebt` वर्ग. |
+| [SellDebt](selldebt)() | एक नई इंस्टेंस को प्रारंभ करता है [`SellDebt`](../selldebt) क्लास की। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest/) { get; set; } | अर्जित ब्याज प्राप्त या सेट करता है। |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | हो जाता है या सेट करता है[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/) . |
-| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason/) { get; set; } | ऋण सुरक्षा की बिक्री उत्पन्न होने का कारण प्राप्त या सेट करता है। |
+| [AccruedInterest](../../aspose.finance.ofx.investment/selldebt/accruedinterest) { get; set; } | संचित ब्याज को प्राप्त करता है या सेट करता है। |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell) को प्राप्त करता है या सेट करता है। |
+| [SellReason](../../aspose.finance.ofx.investment/selldebt/sellreason) { get; set; } | ऋण सुरक्षा की बिक्री के उत्पन्न होने का कारण प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

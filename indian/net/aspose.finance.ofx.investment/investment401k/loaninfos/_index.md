@@ -1,24 +1,24 @@
 ---
-title: Investment401k.LoanInfos
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. क संग्रह प्रप्त य सेट करत हैLoanInfo .
+title: "LoanInfos"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है संग्रह LoanInfoaspose.finance.ofx.investment/loaninfo."
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx.investment/investment401k/loaninfos/
 ---
 ## Investment401k.LoanInfos property
 
-का संग्रह प्राप्त या सेट करता है[`LoanInfo`](../../loaninfo/) .
+प्राप्त करता है या सेट करता है संग्रह [`LoanInfo`](../../loaninfo).
 
 ```csharp
 public List<LoanInfo> LoanInfos { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanInfo](../../loaninfo/)
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

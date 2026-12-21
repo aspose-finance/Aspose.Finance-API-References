@@ -1,24 +1,24 @@
 ---
-title: CreditCardClosing.OriginCurrency
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardClosing संपत्त. मूल क प्रप्त य सेट करत हैCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Origin Currencyaspose.finance.ofx.creditcard/creditcardclosing/currency को प्राप्त या सेट करता है।"
 type: docs
 weight: 230
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardclosing/origincurrency/
 ---
 ## CreditCardClosing.OriginCurrency property
 
-मूल को प्राप्त या सेट करता है[`Currency`](../currency/) .
+Origin [`Currency`](../currency) को प्राप्त या सेट करता है।
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [CreditCardClosing](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* सभा [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

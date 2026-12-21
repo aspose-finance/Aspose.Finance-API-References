@@ -1,23 +1,23 @@
 ---
-title: PositionOther.PositionOther
-second_title: Aspose.Finance for .NET API Reference
-description: PositionOther नर्मत. क एक नय उदहरण शुरू करत हैPositionOther वर्ग.
+title: "PositionOther"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण आरंभ करता है PositionOtheraspose.finance.ofx.investment/positionother क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/positionother/positionother/
 ---
 ## PositionOther constructor
 
-का एक नया उदाहरण शुरू करता है[`PositionOther`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`PositionOther`](../../positionother) क्लास।
 
 ```csharp
 public PositionOther()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PositionOther](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../positionother/)
-* सभा [Aspose.Finance](../../../)
+* class [PositionOther](../../positionother)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: SellOption.Secured
-second_title: Aspose.Finance for .NET API Reference
-description: SellOption संपत्त. ह जत है य सेट करत है क एक वकल्प कैसे सुरक्षत है
+title: "सुरक्षित"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऑप्शन कैसे सुरक्षित है इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/selloption/secured/
 ---
 ## SellOption.Secured property
 
-हो जाता है या सेट करता है कि एक विकल्प कैसे सुरक्षित है।
+ऑप्शन कैसे सुरक्षित है इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public SecuredEnum Secured { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SecuredEnum](../../securedenum/)
-* class [SellOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../selloption/)
-* सभा [Aspose.Finance](../../../)
+* enum [SecuredEnum](../../securedenum)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

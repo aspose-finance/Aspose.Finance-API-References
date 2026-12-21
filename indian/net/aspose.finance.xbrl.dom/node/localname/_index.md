@@ -1,7 +1,7 @@
 ---
-title: Node.LocalName
-second_title: Aspose.Finance for .NET API Reference
-description: Node संपत्त. इस नड के यग्य नम क स्थनय भग प्रप्त करत है
+title: "स्थानीयनाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस नोड के योग्य नाम का स्थानीय भाग प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.xbrl.dom/node/localname/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.xbrl.dom/node/localname/
 public virtual string LocalName { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

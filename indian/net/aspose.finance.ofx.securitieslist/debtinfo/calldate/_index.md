@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.CallDate
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo संपत्त. अगल कल तथ प्रप्त य सेट करत है
+title: "CallDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अगली कॉल तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.securitieslist/debtinfo/calldate/
 ---
 ## DebtInfo.CallDate property
 
-अगली कॉल तिथि प्राप्त या सेट करता है।
+अगली कॉल तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string CallDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [DebtInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

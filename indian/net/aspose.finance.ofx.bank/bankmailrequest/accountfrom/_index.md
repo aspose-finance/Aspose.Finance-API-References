@@ -1,24 +1,24 @@
 ---
-title: BankMailRequest.AccountFrom
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailRequest संपत्त. से प्रप्त य सेट करत हैBankAccount यCreditCardAccount .
+title: "खाता स्रोत"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BankAccountaspose.finance.ofx/bankaccount या CreditCardAccountaspose.finance.ofx/creditcardaccount का स्रोत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/bankmailrequest/accountfrom/
 ---
 ## BankMailRequest.AccountFrom property
 
-से प्राप्त या सेट करता है[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) या[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) .
+[`BankAccount`](../../../aspose.finance.ofx/bankaccount) या [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) का स्रोत प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [BankMailRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../bankmailrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [BankMailRequest](../../bankmailrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

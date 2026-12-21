@@ -1,23 +1,23 @@
 ---
-title: ClosureOption.ClosureOption
-second_title: Aspose.Finance for .NET API Reference
-description: ClosureOption नर्मत. क एक नय उदहरण शुरू करत हैClosureOption वर्ग.
+title: "ClosureOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है ClosureOptionaspose.finance.ofx.investment/closureoption class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/closureoption/closureoption/
 ---
 ## ClosureOption constructor
 
-का एक नया उदाहरण शुरू करता है[`ClosureOption`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`ClosureOption`](../../closureoption) class.
 
 ```csharp
 public ClosureOption()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ClosureOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* सभा [Aspose.Finance](../../../)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

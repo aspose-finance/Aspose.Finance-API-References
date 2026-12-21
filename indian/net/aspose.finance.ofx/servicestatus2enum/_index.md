@@ -1,31 +1,31 @@
 ---
-title: Enum ServiceStatus2Enum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.ServiceStatus2Enum एनुम. बल प्रस्तुत सेव क स्थत एनम.
+title: "ServiceStatus2Enum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बिल प्रस्तुतिकरण सेवा की स्थिति enum."
 type: docs
 weight: 5260
 url: /hi/net/aspose.finance.ofx/servicestatus2enum/
 ---
 ## ServiceStatus2Enum enumeration
 
-बिल प्रस्तुति सेवा की स्थिति एनम.
+बिल प्रस्तुतिकरण सेवा की स्थिति enum.
 
 ```csharp
 public enum ServiceStatus2Enum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | AVAIL | `0` | उपलब्ध |
 | PEND | `1` | लंबित |
 | ACTIVE | `2` | सक्रिय |
 | REJECTED | `3` | अस्वीकृत |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

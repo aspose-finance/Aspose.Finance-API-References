@@ -1,34 +1,34 @@
 ---
-title: Class WebEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.WebEnroll कक्ष. वेब आधरत नमंकन समर्थत.
+title: "WebEnroll"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वेब-आधारित नामांकन समर्थित है।"
 type: docs
 weight: 4930
 url: /hi/net/aspose.finance.ofx.profile/webenroll/
 ---
 ## WebEnroll class
 
-वेब आधारित नामांकन समर्थित.
+वेब-आधारित नामांकन समर्थित है।
 
 ```csharp
 public class WebEnroll
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [WebEnroll](webenroll/)() | का एक नया उदाहरण शुरू करता है`WebEnroll` वर्ग. |
+| [WebEnroll](webenroll)() | एक नया उदाहरण प्रारंभ करता है [`WebEnroll`](../webenroll) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.profile/webenroll/url/) { get; set; } | नामांकन प्रक्रिया शुरू करने के लिए यूआरएल प्राप्त करता है या सेट करता है। |
+| [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | प्राप्त करता है या सेट करता है नामांकन प्रक्रिया शुरू करने के लिए URL। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

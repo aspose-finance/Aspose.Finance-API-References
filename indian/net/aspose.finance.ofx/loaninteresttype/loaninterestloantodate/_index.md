@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.LoanInterestLoanToDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInterestType संपत्त. भुगतन कए गए ऋण पर कुल ब्यज दनंक प्रप्त करत है य सेट करत है
+title: "LoanInterestLoanToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अब तक भुगतान किए गए कुल ब्याज ऋण प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/loaninteresttype/loaninterestloantodate/
 ---
 ## LoanInterestType.LoanInterestLoanToDate property
 
-भुगतान किए गए ऋण पर कुल ब्याज दिनांक प्राप्त करता है या सेट करता है
+अब तक भुगतान किए गए कुल ब्याज ऋण प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string LoanInterestLoanToDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanInterestType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loaninteresttype/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.Memo
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentTransaction संपत्त. लेनदेन के बरे में अन्य जनकर प्रप्त य सेट करत है
+title: "Memo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन के बारे में अन्य जानकारी को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/investmenttransaction/memo/
 ---
 ## InvestmentTransaction.Memo property
 
-लेनदेन के बारे में अन्य जानकारी प्राप्त या सेट करता है।
+लेनदेन के बारे में अन्य जानकारी को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

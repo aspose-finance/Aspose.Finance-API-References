@@ -1,24 +1,24 @@
 ---
-title: InterModResponse.TransferProcessingStatus
-second_title: Aspose.Finance for .NET API Reference
-description: InterModResponse संपत्त. ह जत है य सेट करत हैTransferProcessingStatus .
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "TransferProcessingStatusaspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus/
 ---
 ## InterModResponse.TransferProcessingStatus property
 
-हो जाता है या सेट करता है`TransferProcessingStatus` .
+`TransferProcessingStatus` का प्राप्त करता है या सेट करता है।
 
 ```csharp
 public TransferProcessingStatus TransferProcessingStatus { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus/)
-* class [InterModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../../aspose.finance.ofx/transferprocessingstatus)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

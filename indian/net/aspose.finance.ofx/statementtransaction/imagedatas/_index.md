@@ -1,24 +1,24 @@
 ---
-title: StatementTransaction.ImageDatas
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. क संग्रह प्रप्त य सेट करत हैImageData .
+title: "ImageDatas"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ImageDataaspose.finance.ofx/imagedata का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.ofx/statementtransaction/imagedatas/
 ---
 ## StatementTransaction.ImageDatas property
 
-का संग्रह प्राप्त या सेट करता है[`ImageData`](../../imagedata/) .
+[`ImageData`](../../imagedata) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<ImageData> ImageDatas { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageData](../../imagedata/)
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

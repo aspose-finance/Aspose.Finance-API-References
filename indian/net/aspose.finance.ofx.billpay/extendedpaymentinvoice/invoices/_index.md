@@ -1,24 +1,24 @@
 ---
-title: ExtendedPaymentInvoice.Invoices
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPaymentInvoice संपत्त. क संग्रह प्रप्त य सेट करत हैInvoice .
+title: "इनवॉइस"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Invoiceaspose.finance.ofx/invoice का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/
 ---
 ## ExtendedPaymentInvoice.Invoices property
 
-का संग्रह प्राप्त या सेट करता है[`Invoice`](../../../aspose.finance.ofx/invoice/) .
+[`Invoice`](../../../aspose.finance.ofx/invoice) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<Invoice> Invoices { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Invoice](../../../aspose.finance.ofx/invoice/)
-* class [ExtendedPaymentInvoice](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../extendedpaymentinvoice/)
-* सभा [Aspose.Finance](../../../)
+* class [Invoice](../../../aspose.finance.ofx/invoice)
+* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpaymentinvoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

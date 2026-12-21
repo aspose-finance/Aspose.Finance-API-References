@@ -1,24 +1,24 @@
 ---
-title: PendingTransactionList.PendingTransactions
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransactionList संपत्त. क संग्रह प्रप्त य सेट करत हैPendingTransaction .
+title: "PendingTransactions"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PendingTransactionaspose.finance.ofx/pendingtransaction का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactions/
 ---
 ## PendingTransactionList.PendingTransactions property
 
-का संग्रह प्राप्त या सेट करता है[`PendingTransaction`](../../pendingtransaction/) .
+[`PendingTransaction`](../../pendingtransaction) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<PendingTransaction> PendingTransactions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PendingTransaction](../../pendingtransaction/)
-* class [PendingTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementEndTransactionResponse.CreditCardStatementEndResponse
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementEndTransactionResponse संपत्त. ह जत है य सेट करत हैCreditCardStatementEndResponse .
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CreditCardStatementEndResponseaspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/creditcardstatementendresponse को प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionresponse/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndTransactionResponse.CreditCardStatementEndResponse property
 
-हो जाता है या सेट करता है`CreditCardStatementEndResponse` .
+`CreditCardStatementEndResponse` को प्राप्त या सेट करता है।
 
 ```csharp
 public CreditCardStatementEndResponse CreditCardStatementEndResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse/)
-* class [CreditCardStatementEndTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse)
+* class [CreditCardStatementEndTransactionResponse](../../creditcardstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayment.ExtendedPayment
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayment नर्मत. क एक नय उदहरण शुरू करत हैExtendedPayment वर्ग.
+title: "ExtendedPayment"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/extendedpayment/extendedpayment/
 ---
 ## ExtendedPayment constructor
 
-का एक नया उदाहरण शुरू करता है[`ExtendedPayment`](../) वर्ग.
+[`ExtendedPayment`](../../extendedpayment) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public ExtendedPayment()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtendedPayment](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../extendedpayment/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtendedPayment](../../extendedpayment)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

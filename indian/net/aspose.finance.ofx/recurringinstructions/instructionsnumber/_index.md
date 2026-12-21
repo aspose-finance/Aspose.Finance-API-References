@@ -1,23 +1,23 @@
 ---
-title: RecurringInstructions.InstructionsNumber
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInstructions संपत्त. नर्देशं क संख्य प्रप्त य सेट करत है
+title: "निर्देशसंख्या"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है निर्देशों की संख्या।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/recurringinstructions/instructionsnumber/
 ---
 ## RecurringInstructions.InstructionsNumber property
 
-निर्देशों की संख्या प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है निर्देशों की संख्या।
 
 ```csharp
 public string InstructionsNumber { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringInstructions](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../recurringinstructions/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../recurringinstructions)
+* namespace [Aspose.Finance.Ofx](../../recurringinstructions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

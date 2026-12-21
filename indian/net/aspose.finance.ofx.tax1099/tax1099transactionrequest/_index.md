@@ -1,38 +1,38 @@
 ---
-title: Class Tax1099TransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.Tax1099TransactionRequest कक्ष. टैक्स 1099 लेनदेन अनुरध वर्ग
+title: "Tax1099TransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "टैक्स 1099 लेनदेन अनुरोध क्लास।"
 type: docs
 weight: 6100
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/
 ---
 ## Tax1099TransactionRequest class
 
-टैक्स 1099 लेनदेन अनुरोध वर्ग।
+टैक्स 1099 लेनदेन अनुरोध क्लास।
 
 ```csharp
 public class Tax1099TransactionRequest : AbstractTransactionRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Tax1099TransactionRequest](tax1099transactionrequest/)() | का एक नया उदाहरण शुरू करता है`Tax1099TransactionRequest` वर्ग. |
+| [Tax1099TransactionRequest](tax1099transactionrequest)() | एक नया उदाहरण प्रारंभ करता है [`Tax1099TransactionRequest`](../tax1099transactionrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | लेन-देन प्रतिक्रिया में प्रतिध्वनित होने के लिए डेटा प्राप्त या सेट करता है |
-| [Tax1099Request](../../aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099request/) { get; set; } | हो जाता है या सेट करता है[`Tax1099Request`](./tax1099request/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | लेन-देन प्राधिकरण संख्या प्राप्त या सेट करता है। |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | इस लेन-देन के लिए वैश्विक रूप से अद्वितीय आईडी क्लाइंट द्वारा असाइन किया गया या सेट करता है |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है |
+| [Tax1099Request](../../aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099request) { get; set; } | प्राप्त करता है या सेट करता है [`Tax1099Request`](./tax1099request). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | लेन‑देन प्राधिकरण संख्या प्राप्त करता है या सेट करता है। |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

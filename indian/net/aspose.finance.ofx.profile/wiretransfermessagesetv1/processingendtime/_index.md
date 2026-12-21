@@ -1,23 +1,23 @@
 ---
-title: WireTransferMessageSetV1.ProcessingEndTime
-second_title: Aspose.Finance for .NET API Reference
-description: WireTransferMessageSetV1 संपत्त. उस दन क समय प्रप्त य सेट करत है जब दन क प्रसेसंग समप्त ह जत है
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "दिन के प्रसंस्करण के समाप्त होने के समय को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/processingendtime/
 ---
 ## WireTransferMessageSetV1.ProcessingEndTime property
 
-उस दिन का समय प्राप्त या सेट करता है जब दिन की प्रोसेसिंग समाप्त हो जाती है।
+उस दिन की प्रोसेसिंग समाप्त होने के समय को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ProcessingEndTime { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireTransferMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PaymentTransactionRequest.PaymentTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैPaymentTransactionRequest वर्ग.
+title: "PaymentTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PaymentTransactionRequestaspose.finance.ofx.billpay/paymenttransactionrequest वर्ग का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/paymenttransactionrequest/paymenttransactionrequest/
 ---
 ## PaymentTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`PaymentTransactionRequest`](../) वर्ग.
+[`PaymentTransactionRequest`](../../paymenttransactionrequest) वर्ग का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PaymentTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymenttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentTransactionRequest](../../paymenttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymenttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

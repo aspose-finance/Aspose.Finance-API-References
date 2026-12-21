@@ -1,7 +1,7 @@
 ---
-title: Class LoanStatementResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementResponse कक्ष. ऋण डउनलड अनुरध वर्ग
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऋण डाउनलोड अनुरोध वर्ग।"
 type: docs
 weight: 3970
 url: /hi/net/aspose.finance.ofx.loan/loanstatementresponse/
@@ -14,26 +14,26 @@ url: /hi/net/aspose.finance.ofx.loan/loanstatementresponse/
 public class LoanStatementResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LoanStatementResponse](loanstatementresponse/)() | का एक नया उदाहरण शुरू करता है`LoanStatementResponse` वर्ग. |
+| [LoanStatementResponse](loanstatementresponse)() | एक नया उदाहरण प्रारंभ करता है [`LoanStatementResponse`](../loanstatementresponse) क्लास का. |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AvailableBalance](../../aspose.finance.ofx.loan/loanstatementresponse/availablebalance/) { get; set; } | हो जाता है या सेट करता है[`AvailableBalance`](./availablebalance/) . |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementresponse/currency/) { get; set; } | कथन के लिए डिफ़ॉल्ट मुद्रा प्राप्त या सेट करता है। |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanTransactionList](../../aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist/) { get; set; } | हो जाता है या सेट करता है[`LoanTransactionList`](./loantransactionlist/) . |
-| [MarketingInformation](../../aspose.finance.ofx.loan/loanstatementresponse/marketinginformation/) { get; set; } | मार्केटिंग जानकारी प्राप्त या सेट करता है। |
-| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance/) { get; set; } | हो जाता है या सेट करता है[`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype/) . |
+| [AvailableBalance](../../aspose.finance.ofx.loan/loanstatementresponse/availablebalance) { get; set; } | प्राप्त करता है या सेट करता है [`AvailableBalance`](./availablebalance). |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementresponse/currency) { get; set; } | प्राप्त करता है या सेट करता है विवरण के लिए डिफ़ॉल्ट मुद्रा। |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom) { get; set; } | प्राप्त करता है या सेट करता है [`LoanAccount`](../../aspose.finance.ofx/loanaccount) का प्रेषक। |
+| [LoanTransactionList](../../aspose.finance.ofx.loan/loanstatementresponse/loantransactionlist) { get; set; } | प्राप्त करता है या सेट करता है [`LoanTransactionList`](./loantransactionlist). |
+| [MarketingInformation](../../aspose.finance.ofx.loan/loanstatementresponse/marketinginformation) { get; set; } | प्राप्त करता है या सेट करता है विपणन जानकारी। |
+| [PrincipalBalance](../../aspose.finance.ofx.loan/loanstatementresponse/principalbalance) { get; set; } | [`PrincipalBalanceType`](../../aspose.finance.ofx/principalbalancetype) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

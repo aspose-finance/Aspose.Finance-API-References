@@ -1,31 +1,31 @@
 ---
-title: Enum ServiceEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.ServiceEnum एनुम. सेव प्रकर एनम.
+title: "ServiceEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सेवा प्रकार एन्यूम।"
 type: docs
 weight: 5700
 url: /hi/net/aspose.finance.ofx.signup/serviceenum/
 ---
 ## ServiceEnum enumeration
 
-सेवा प्रकार एनम.
+सेवा प्रकार एन्यूम।
 
 ```csharp
 public enum ServiceEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| BANKSVC | `0` | बैंकिंग सेवा. |
+| BANKSVC | `0` | बैंकिंग सेवा। |
 | BPSVC | `1` | भुगतान सेवा। |
 | INVSVC | `2` | निवेश सेवा। |
 | PRESSVC | `3` | बिल प्रस्तुति सेवा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

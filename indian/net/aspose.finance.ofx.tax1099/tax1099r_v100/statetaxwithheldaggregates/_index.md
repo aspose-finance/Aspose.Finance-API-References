@@ -1,24 +1,24 @@
 ---
-title: Tax1099R_V100.StateTaxWithheldAggregates
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099R_V100 संपत्त. क संग्रह प्रप्त य सेट करत हैStateTaxWithheldAggregate .
+title: "StateTaxWithheldAggregates"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate का संग्रह।"
 type: docs
 weight: 200
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099r_v100/statetaxwithheldaggregates/
 ---
 ## Tax1099R_V100.StateTaxWithheldAggregates property
 
-का संग्रह प्राप्त या सेट करता है[`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate/) .
+प्राप्त करता है या सेट करता है [`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) का संग्रह।
 
 ```csharp
 public List<StateTaxWithheldAggregate> StateTaxWithheldAggregates { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate/)
-* class [Tax1099R_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

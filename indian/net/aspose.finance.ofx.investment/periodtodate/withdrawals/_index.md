@@ -1,7 +1,7 @@
 ---
-title: PeriodToDate.Withdrawals
-second_title: Aspose.Finance for .NET API Reference
-description: PeriodToDate संपत्त. 
+title: "Withdrawals"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: 
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
@@ -12,11 +12,11 @@ url: /hi/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Withdrawals](../../withdrawals/)
-* class [PeriodToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* सभा [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

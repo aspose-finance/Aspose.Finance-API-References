@@ -1,23 +1,23 @@
 ---
-title: PresentmentDeliveryRequestMessageSetV1.PresentmentDeliveryRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryRequestMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैPresentmentDeliveryRequestMessageSetV1 वर्ग.
+title: "PresentmentDeliveryRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentDeliveryRequestMessageSetV1aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1 वर्ग का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentdeliveryrequestmessagesetv1/
 ---
 ## PresentmentDeliveryRequestMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentDeliveryRequestMessageSetV1`](../) वर्ग.
+[`PresentmentDeliveryRequestMessageSetV1`](../../presentmentdeliveryrequestmessagesetv1) वर्ग का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PresentmentDeliveryRequestMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDeliveryRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDeliveryRequestMessageSetV1](../../presentmentdeliveryrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

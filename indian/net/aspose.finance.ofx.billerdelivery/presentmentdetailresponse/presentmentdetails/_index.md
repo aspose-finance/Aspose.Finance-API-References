@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetailResponse.PresentmentDetails
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDetailResponse संपत्त. क संग्रह प्रप्त य सेट करत हैPresentmentDetail .
+title: "PresentmentDetails"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/
 ---
 ## PresentmentDetailResponse.PresentmentDetails property
 
-का संग्रह प्राप्त या सेट करता है[`PresentmentDetail`](../../presentmentdetail/) .
+[`PresentmentDetail`](../../presentmentdetail) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<PresentmentDetail> PresentmentDetails { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDetail](../../presentmentdetail/)
-* class [PresentmentDetailResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDetail](../../presentmentdetail)
+* class [PresentmentDetailResponse](../../presentmentdetailresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

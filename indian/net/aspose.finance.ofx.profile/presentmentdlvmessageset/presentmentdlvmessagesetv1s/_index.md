@@ -1,24 +1,24 @@
 ---
-title: PresentmentDlvMessageSet.PresentmentDlvMessageSetV1s
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDlvMessageSet संपत्त. क संग्रह प्रप्त य सेट करत हैPresentmentDlvMessageSetV1 .
+title: "PresentmentDlvMessageSetV1s"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1 का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s/
 ---
 ## PresentmentDlvMessageSet.PresentmentDlvMessageSetV1s property
 
-का संग्रह प्राप्त या सेट करता है[`PresentmentDlvMessageSetV1`](../../presentmentdlvmessagesetv1/) .
+[`PresentmentDlvMessageSetV1`](../../presentmentdlvmessagesetv1) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<PresentmentDlvMessageSetV1> PresentmentDlvMessageSetV1s { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1/)
-* class [PresentmentDlvMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)
+* class [PresentmentDlvMessageSet](../../presentmentdlvmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

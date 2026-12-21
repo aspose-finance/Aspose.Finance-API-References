@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.AddDefinitionLinkbaseRef
-second_title: Aspose.Finance for .NET API Reference
-description: LinkbaseRefCollection तरक. एक जड़ेंDefinitionLinkbaseRefसंग्रह के लए.
+title: "AddDefinitionLinkbaseRef"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह में एक DefinitionLinkbaseRefaspose.finance.xbrl/definitionlinkbaseref जोड़ें।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/linkbaserefcollection/adddefinitionlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddDefinitionLinkbaseRef method
 
-एक जोड़ें[`DefinitionLinkbaseRef`](../../definitionlinkbaseref/)संग्रह के लिए.
+संग्रह में एक [`DefinitionLinkbaseRef`](../../definitionlinkbaseref) जोड़ें।
 
 ```csharp
 public void AddDefinitionLinkbaseRef(string href)
@@ -16,12 +16,12 @@ public void AddDefinitionLinkbaseRef(string href)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| href | String | परिभाषा लिंकबेस href. |
+| href | String | डिफिनिशन लिंकबेस href। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LinkbaseRefCollection](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* सभा [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

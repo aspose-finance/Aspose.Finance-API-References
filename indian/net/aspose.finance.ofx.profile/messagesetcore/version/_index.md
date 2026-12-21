@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.Version
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. संदेश सेट क संस्करण संख्य प्रप्त य सेट करत है
+title: "Version"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदेश सेट का संस्करण संख्या प्राप्त या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/version/
 ---
 ## MessageSetCore.Version property
 
-संदेश सेट की संस्करण संख्या प्राप्त या सेट करता है।
+संदेश सेट का संस्करण संख्या प्राप्त या सेट करता है।
 
 ```csharp
 public string Version { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,29 +1,29 @@
 ---
-title: Class ReferencePart
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ReferencePart कक्ष. क चइल्ड सदस्यReference .
+title: "ReferencePart"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Reference./reference का चाइल्ड सदस्य।"
 type: docs
 weight: 7990
 url: /hi/net/aspose.finance.xbrl/referencepart/
 ---
 ## ReferencePart class
 
-का चाइल्ड सदस्य[`Reference`](../reference/) .
+[`Reference`](../reference) का चाइल्ड सदस्य।
 
 ```csharp
 public class ReferencePart
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Name](../../aspose.finance.xbrl/referencepart/name/) { get; set; } | नाम प्राप्त या सेट करता है। |
-| [Value](../../aspose.finance.xbrl/referencepart/value/) { get; set; } | मान प्राप्त करता है या सेट करता है। |
+| [Name](../../aspose.finance.xbrl/referencepart/name) { get; set; } | नाम प्राप्त करता है या सेट करता है। |
+| [Value](../../aspose.finance.xbrl/referencepart/value) { get; set; } | मान को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

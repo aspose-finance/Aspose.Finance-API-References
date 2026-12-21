@@ -1,24 +1,24 @@
 ---
-title: InvestmentBankTransaction.SubAccountFund
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBankTransaction संपत्त. लेनदेन के लए धन से जुड़े उपखते क प्रप्त य सेट करत है
+title: "उपखाता निधि."
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है लेनदेन के लिए फंडों से जुड़ा उप-खाता।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund/
 ---
 ## InvestmentBankTransaction.SubAccountFund property
 
-लेन-देन के लिए धन से जुड़े उप-खाते को प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है लेनदेन के लिए फंडों से जुड़ा उप-खाता।
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [InvestmentBankTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* सभा [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PayeeRequest.PayeeAccounts
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeRequest संपत्त. प्रप्तकर्त के सथ संग्रह उपयगकर्त क खत नंबर प्रप्त य सेट करत है
+title: "PayeeAccounts"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पेयी के साथ उपयोगकर्ताओं के खाता नंबर का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/payeerequest/payeeaccounts/
 ---
 ## PayeeRequest.PayeeAccounts property
 
-प्राप्तकर्ता के साथ संग्रह उपयोगकर्ता का खाता नंबर प्राप्त या सेट करता है।
+संग्रह उपयोगकर्ता का खाता नंबर प्राप्त करता है या सेट करता है पेयी के साथ।
 
 ```csharp
 public List<string> PayeeAccounts { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PayeeRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

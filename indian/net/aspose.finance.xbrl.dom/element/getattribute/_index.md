@@ -1,14 +1,14 @@
 ---
-title: Element.GetAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. नम से वशेषत मन प्रप्त करत है
+title: "GetAttribute"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नाम द्वारा एक विशेषता मान को प्राप्त करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.xbrl.dom/element/getattribute/
 ---
 ## Element.GetAttribute method
 
-नाम से विशेषता मान प्राप्त करता है।
+नाम द्वारा एक विशेषता मान को प्राप्त करता है।
 
 ```csharp
 public string GetAttribute(string name)
@@ -16,16 +16,16 @@ public string GetAttribute(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| name | String | गुण का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-गुण मान।
+एट्रिब्यूट का मान।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

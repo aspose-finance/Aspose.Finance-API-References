@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.RecoverFileError
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. ह जत है य सेट करत है क सर्वर फ़इलआधरत त्रुट पुनर्प्रप्त क समर्थन करत है य नहं
+title: "RecoverFileError"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर फ़ाइल-आधारित त्रुटि पुनर्प्राप्ति का समर्थन करता है या नहीं, प्राप्त या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/recoverfileerror/
 ---
 ## MessageSetCore.RecoverFileError property
 
-हो जाता है या सेट करता है कि सर्वर फ़ाइल-आधारित त्रुटि पुनर्प्राप्ति का समर्थन करता है या नहीं।
+सर्वर फ़ाइल-आधारित त्रुटि पुनर्प्राप्ति का समर्थन करता है या नहीं, प्राप्त या सेट करता है।
 
 ```csharp
 public bool RecoverFileError { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

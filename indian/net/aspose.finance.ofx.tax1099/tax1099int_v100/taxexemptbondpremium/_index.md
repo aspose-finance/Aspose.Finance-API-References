@@ -1,23 +1,23 @@
 ---
-title: Tax1099INT_V100.TaxExemptBondPremium
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099INT_V100 संपत्त. करछूट बंड पर बन्ड प्रमयम प्रप्त य सेट करत है
+title: "TaxExemptBondPremium"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "टैक्स-एक्सेम्प्ट बॉन्ड्स पर बॉन्ड प्रीमियम को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 240
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099int_v100/taxexemptbondpremium/
 ---
 ## Tax1099INT_V100.TaxExemptBondPremium property
 
-कर-छूट बांड पर बॉन्ड प्रीमियम प्राप्त या सेट करता है।
+टैक्स-एक्सेम्प्ट बॉन्ड्स पर बॉन्ड प्रीमियम को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string TaxExemptBondPremium { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099INT_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099INT_V100](../../tax1099int_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

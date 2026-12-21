@@ -1,37 +1,37 @@
 ---
-title: Class InterModResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.InterTransfer.InterModResponse कक्ष. इंटरबैंक ट्रंसफर संशधन प्रतक्रय वर्ग
+title: "InterModResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंटरबैंक ट्रांसफ़र संशोधन प्रतिक्रिया क्लास."
 type: docs
 weight: 2430
 url: /hi/net/aspose.finance.ofx.intertransfer/intermodresponse/
 ---
 ## InterModResponse class
 
-इंटरबैंक ट्रांसफर संशोधन प्रतिक्रिया वर्ग।
+इंटरबैंक ट्रांसफ़र संशोधन प्रतिक्रिया क्लास.
 
 ```csharp
 public class InterModResponse : AbstractInterResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InterModResponse](intermodresponse/)() | का एक नया उदाहरण शुरू करता है`InterModResponse` वर्ग. |
+| [InterModResponse](intermodresponse)() | एक नया उदाहरण आरंभ करता है [`InterModResponse`](../intermodresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid/) { get; set; } | संशोधित किए जा रहे हस्तांतरण के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है। |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo/) { get; set; } | हो जाता है या सेट करता है[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus/) { get; set; } | हो जाता है या सेट करता है[`TransferProcessingStatus`](./transferprocessingstatus/) . |
+| [ServerId](../../aspose.finance.ofx.intertransfer/intermodresponse/serverid) { get; set; } | सर्वर द्वारा संशोधित ट्रांसफ़र को सौंपा गया ID प्राप्त करता है या सेट करता है। |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/intermodresponse/transferinfo) { get; set; } | प्राप्त करता है या सेट करता है [`TransferInfo`](./transferinfo)। |
+| [TransferProcessingStatus](../../aspose.finance.ofx.intertransfer/intermodresponse/transferprocessingstatus) { get; set; } | प्राप्त करता है या सेट करता है [`TransferProcessingStatus`](./transferprocessingstatus)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInterResponse](../abstractinterresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInterResponse](../abstractinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

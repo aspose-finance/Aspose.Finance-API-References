@@ -1,35 +1,35 @@
 ---
-title: Class ImageProfile
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ImageProfile कक्ष. छव प्रफ़इल वर्ग.
+title: "ImageProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "छवि प्रोफ़ाइल वर्ग।"
 type: docs
 weight: 4540
 url: /hi/net/aspose.finance.ofx.profile/imageprofile/
 ---
 ## ImageProfile class
 
-छवि प्रोफ़ाइल वर्ग.
+छवि प्रोफ़ाइल वर्ग।
 
 ```csharp
 public class ImageProfile
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ImageProfile](imageprofile/)() | का एक नया उदाहरण शुरू करता है`ImageProfile` वर्ग. |
+| [ImageProfile](imageprofile)() | एक नया उदाहरण बनाता है [`ImageProfile`](../imageprofile) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable/) { get; set; } | हो जाता है या सेट करता है कि सर्वर क्लोजिंग स्टेटमेंट छवियों का समर्थन करता है या नहीं। |
-| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable/) { get; set; } | हो जाता है या सेट करता है कि सर्वर लेनदेन छवियों का समर्थन करता है या नहीं। |
+| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | प्राप्त करता है या सेट करता है कि सर्वर बंद करने वाले स्टेटमेंट छवियों का समर्थन करता है या नहीं। |
+| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | प्राप्त करता है या सेट करता है कि सर्वर लेनदेन छवियों का समर्थन करता है या नहीं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

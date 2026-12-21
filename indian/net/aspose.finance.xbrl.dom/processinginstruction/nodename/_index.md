@@ -1,23 +1,23 @@
 ---
-title: ProcessingInstruction.NodeName
-second_title: Aspose.Finance for .NET API Reference
-description: ProcessingInstruction संपत्त. इस प्रसंस्करण नर्देश क नम प्रप्त करत है
+title: "NodeName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस प्रोसेसिंग इंस्ट्रक्शन का नाम प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.dom/processinginstruction/nodename/
 ---
 ## ProcessingInstruction.NodeName property
 
-इस प्रसंस्करण निर्देश का नाम प्राप्त करता है।
+इस प्रोसेसिंग इंस्ट्रक्शन का नाम प्राप्त करता है।
 
 ```csharp
 public override string NodeName { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProcessingInstruction](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../processinginstruction/)
-* सभा [Aspose.Finance](../../../)
+* class [ProcessingInstruction](../../processinginstruction)
+* namespace [Aspose.Finance.Xbrl.Dom](../../processinginstruction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

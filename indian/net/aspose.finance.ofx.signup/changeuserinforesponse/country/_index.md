@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoResponse.Country
-second_title: Aspose.Finance for .NET API Reference
-description: ChangeUserInfoResponse संपत्त. देश कड प्रप्त य सेट करत है ISO/DIS3166. से 3अक्षर क देश कड
+title: "देश"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "देश कोड को प्राप्त करता है या सेट करता है। ISO/DIS-3166 से 3-अक्षर वाला देश कोड।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.signup/changeuserinforesponse/country/
 ---
 ## ChangeUserInfoResponse.Country property
 
-देश कोड प्राप्त या सेट करता है। ISO/DIS-3166. से 3-अक्षर का देश कोड
+देश कोड को प्राप्त करता है या सेट करता है। ISO/DIS-3166 से 3-अक्षर वाला देश कोड।
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ChangeUserInfoResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

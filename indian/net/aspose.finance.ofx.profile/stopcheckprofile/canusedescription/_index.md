@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.CanUseDescription
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckProfile संपत्त. ह जत है य सेट करत है क ववरण द्वर रक ज सकत है य नहं
+title: "CanUseDescription"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि क्या विवरण द्वारा रोकना संभव है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/stopcheckprofile/canusedescription/
 ---
 ## StopCheckProfile.CanUseDescription property
 
-हो जाता है या सेट करता है कि विवरण द्वारा रोका जा सकता है या नहीं।
+प्राप्त करता है या सेट करता है कि क्या विवरण द्वारा रोकना संभव है।
 
 ```csharp
 public bool CanUseDescription { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StopCheckProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

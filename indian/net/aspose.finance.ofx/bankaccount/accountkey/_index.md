@@ -1,23 +1,23 @@
 ---
-title: BankAccount.AccountKey
-second_title: Aspose.Finance for .NET API Reference
-description: BankAccount संपत्त. चेकसम प्रप्त य सेट करत है
+title: "AccountKey"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "चेकसम को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/bankaccount/accountkey/
 ---
 ## BankAccount.AccountKey property
 
-चेकसम प्राप्त या सेट करता है।
+चेकसम को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string AccountKey { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankAccount](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../bankaccount/)
-* सभा [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

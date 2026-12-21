@@ -1,34 +1,34 @@
 ---
-title: Class ExtendedPaymentInvoice
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentInvoice कक्ष. वस्तरत भुगतन चलन वर्ग.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "विस्तारित payment इनवॉइस क्लास।"
 type: docs
 weight: 930
 url: /hi/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/
 ---
 ## ExtendedPaymentInvoice class
 
-विस्तारित भुगतान चालान वर्ग.
+विस्तारित payment इनवॉइस क्लास।
 
 ```csharp
 public class ExtendedPaymentInvoice
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice/)() | का एक नया उदाहरण शुरू करता है`ExtendedPaymentInvoice` वर्ग. |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | एक नया उदाहरण प्रारंभ करता है [`ExtendedPaymentInvoice`](../extendedpaymentinvoice) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`Invoice`](../../aspose.finance.ofx/invoice/) . |
+| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | `[`Invoice`](../../aspose.finance.ofx/invoice)` का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

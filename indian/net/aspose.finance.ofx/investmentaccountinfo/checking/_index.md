@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.Checking
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentAccountInfo संपत्त. ह जत है य सेट करत है क खते में चेक लेखन वशेषधकर हैं य नहं
+title: "Checking"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खाता के पास चेक लिखने की विशेषाधिकार हैं या नहीं, प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/investmentaccountinfo/checking/
 ---
 ## InvestmentAccountInfo.Checking property
 
-हो जाता है या सेट करता है कि खाते में चेक लेखन विशेषाधिकार हैं या नहीं।
+खाता के पास चेक लिखने की विशेषाधिकार हैं या नहीं, प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool Checking { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

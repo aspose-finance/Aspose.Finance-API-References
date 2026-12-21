@@ -1,23 +1,23 @@
 ---
-title: FilerAddress.Address3
-second_title: Aspose.Finance for .NET API Reference
-description: FilerAddress संपत्त. फ़इलर पत प्रप्त करत है य सेट करत है पंक्त 3.
+title: "पता3"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है फाइलर पता पंक्ति 3."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.tax1098/fileraddress/address3/
 ---
 ## FilerAddress.Address3 property
 
-फ़ाइलर पता प्राप्त करता है या सेट करता है, पंक्ति 3.
+फ़ाइलर पता, पंक्ति 3 प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FilerAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../fileraddress/)
-* सभा [Aspose.Finance](../../../)
+* class [FilerAddress](../../fileraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../fileraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

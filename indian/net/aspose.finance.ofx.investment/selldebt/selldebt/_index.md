@@ -1,23 +1,23 @@
 ---
-title: SellDebt.SellDebt
-second_title: Aspose.Finance for .NET API Reference
-description: SellDebt नर्मत. क एक नय उदहरण शुरू करत हैSellDebt वर्ग.
+title: "SellDebt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SellDebtaspose.finance.ofx.investment/selldebt क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/selldebt/selldebt/
 ---
 ## SellDebt constructor
 
-का एक नया उदाहरण शुरू करता है[`SellDebt`](../) वर्ग.
+[`SellDebt`](../../selldebt) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public SellDebt()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SellDebt](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* सभा [Aspose.Finance](../../../)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

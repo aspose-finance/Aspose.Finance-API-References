@@ -1,23 +1,23 @@
 ---
-title: Arc.To
-second_title: Aspose.Finance for .NET API Reference
-description: Arc संपत्त. आर्क के लेबल क प्रप्त य सेट करत है
+title: "To"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Arc के to लेबल को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.xbrl/arc/to/
 ---
 ## Arc.To property
 
-आर्क के लेबल को प्राप्त या सेट करता है।
+Arc के to लेबल को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string To { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Arc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arc/)
-* सभा [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

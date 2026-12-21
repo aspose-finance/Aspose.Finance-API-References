@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementMessageSetV1.ClosingAvailable
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSetV1 संपत्त. ह जत है य सेट करत है क क्लजंग स्टेटमेंट जनकर उपलब्ध है य नहं
+title: "ClosingAvailable"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समापन विवरण जानकारी उपलब्ध है या नहीं, प्राप्त या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/closingavailable/
 ---
 ## InvestmentStatementMessageSetV1.ClosingAvailable property
 
-हो जाता है या सेट करता है कि क्लोजिंग स्टेटमेंट जानकारी उपलब्ध है या नहीं।
+समापन विवरण जानकारी उपलब्ध है या नहीं, प्राप्त या सेट करता है।
 
 ```csharp
 public bool ClosingAvailable { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

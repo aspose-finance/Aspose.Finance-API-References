@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.CanUpdatePresentmentNameAddress
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDlvProfile संपत्त. ह जत है य सेट करत है क क्य अद्यतन क समर्थन करत हैPresentmentNameAddress कस वशेष बल से संबद्ध
+title: "CanUpdatePresentmentNameAddress"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "किसी विशिष्ट बिल से जुड़े PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress के अद्यतन का समर्थन करता है या नहीं, इसे प्राप्त या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/
 ---
 ## PresentmentDlvProfile.CanUpdatePresentmentNameAddress property
 
-हो जाता है या सेट करता है कि क्या अद्यतन का समर्थन करता है[`PresentmentNameAddress`](../../../aspose.finance.ofx/presentmentnameaddress/) किसी विशेष बिल से संबद्ध,
+किसी विशिष्ट बिल से जुड़े [`PresentmentNameAddress`](../../../aspose.finance.ofx/presentmentnameaddress) के अद्यतन का समर्थन करता है या नहीं, इसे प्राप्त या सेट करता है।
 
 ```csharp
 public bool CanUpdatePresentmentNameAddress { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDlvProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

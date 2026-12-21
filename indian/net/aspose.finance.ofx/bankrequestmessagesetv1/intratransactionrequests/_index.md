@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.IntraTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: BankRequestMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैIntraTransactionRequest .
+title: "IntraTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest का संग्रह प्राप्त करता है या सेट करता है."
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx/bankrequestmessagesetv1/intratransactionrequests/
 ---
 ## BankRequestMessageSetV1.IntraTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`IntraTransactionRequest`](../../../aspose.finance.ofx.bank/intratransactionrequest/) .
+[`IntraTransactionRequest`](../../../aspose.finance.ofx.bank/intratransactionrequest) का संग्रह प्राप्त करता है या सेट करता है.
 
 ```csharp
 public List<IntraTransactionRequest> IntraTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraTransactionRequest](../../../aspose.finance.ofx.bank/intratransactionrequest/)
-* class [BankRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraTransactionRequest](../../../aspose.finance.ofx.bank/intratransactionrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

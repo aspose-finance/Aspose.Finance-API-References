@@ -1,23 +1,23 @@
 ---
-title: BankTransactionList.BankTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: BankTransactionList नर्मत. क एक नय उदहरण शुरू करत हैBankTransactionList वर्ग.
+title: "BankTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नया उदाहरण आरंभ करता है BankTransactionListaspose.finance.ofx/banktransactionlist क्लास."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/banktransactionlist/banktransactionlist/
 ---
 ## BankTransactionList constructor
 
-का एक नया उदाहरण शुरू करता है[`BankTransactionList`](../) वर्ग.
+नया उदाहरण आरंभ करता है [`BankTransactionList`](../../banktransactionlist) क्लास.
 
 ```csharp
 public BankTransactionList()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../banktransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [BankTransactionList](../../banktransactionlist)
+* namespace [Aspose.Finance.Ofx](../../banktransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

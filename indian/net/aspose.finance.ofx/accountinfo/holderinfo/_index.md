@@ -1,24 +1,24 @@
 ---
-title: AccountInfo.HolderInfo
-second_title: Aspose.Finance for .NET API Reference
-description: AccountInfo संपत्त. ह जत है य सेट करत हैHolderInfoType .
+title: "HolderInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "HolderInfoTypeaspose.finance.ofx/holderinfotype को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/accountinfo/holderinfo/
 ---
 ## AccountInfo.HolderInfo property
 
-हो जाता है या सेट करता है[`HolderInfoType`](../../holderinfotype/) .
+[`HolderInfoType`](../../holderinfotype) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public HolderInfoType HolderInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [HolderInfoType](../../holderinfotype/)
-* class [AccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../accountinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* class [AccountInfo](../../accountinfo)
+* namespace [Aspose.Finance.Ofx](../../accountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

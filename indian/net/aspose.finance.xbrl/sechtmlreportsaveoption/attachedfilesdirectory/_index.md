@@ -1,23 +1,23 @@
 ---
-title: SecHtmlReportSaveOption.AttachedFilesDirectory
-second_title: Aspose.Finance for .NET API Reference
-description: SecHtmlReportSaveOption संपत्त. वह नर्देशक जसमें अटैच क गई फ़इलें सहेज जएंग. केवल html स्ट्रम में सहेजने के लए.
+title: "AttachedFilesDirectory"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "डायरेक्टरी जहाँ संलग्न फ़ाइलें सहेजी जाएँगी। केवल html स्ट्रीम में सहेजने के लिए।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/sechtmlreportsaveoption/attachedfilesdirectory/
 ---
 ## SecHtmlReportSaveOption.AttachedFilesDirectory property
 
-वह निर्देशिका जिसमें अटैच की गई फ़ाइलें सहेजी जाएंगी. केवल html स्ट्रीम में सहेजने के लिए.
+डायरेक्टरी जहाँ संलग्न फ़ाइलें सहेजी जाएँगी। केवल html स्ट्रीम में सहेजने के लिए।
 
 ```csharp
 public string AttachedFilesDirectory { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecHtmlReportSaveOption](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption/)
-* सभा [Aspose.Finance](../../../)
+* class [SecHtmlReportSaveOption](../../sechtmlreportsaveoption)
+* namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

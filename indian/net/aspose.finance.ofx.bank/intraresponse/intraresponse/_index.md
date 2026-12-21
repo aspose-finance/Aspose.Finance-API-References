@@ -1,23 +1,23 @@
 ---
-title: IntraResponse.IntraResponse
-second_title: Aspose.Finance for .NET API Reference
-description: IntraResponse नर्मत. क एक नय उदहरण शुरू करत हैIntraResponse वर्ग.
+title: "IntraResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है IntraResponseaspose.finance.ofx.bank/intraresponse class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/intraresponse/intraresponse/
 ---
 ## IntraResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`IntraResponse`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`IntraResponse`](../../intraresponse) class.
 
 ```csharp
 public IntraResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

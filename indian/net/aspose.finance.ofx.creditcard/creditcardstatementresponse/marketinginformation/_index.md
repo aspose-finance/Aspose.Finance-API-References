@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API Reference
-description: CreditCardStatementResponse संपत्त. मर्केटंग जनकर प्रप्त य सेट करत है
+title: "MarketingInformation"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है विपणन जानकारी।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/marketinginformation/
 ---
 ## CreditCardStatementResponse.MarketingInformation property
 
-मार्केटिंग जानकारी प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है विपणन जानकारी।
 
 ```csharp
 public string MarketingInformation { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditCardStatementResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

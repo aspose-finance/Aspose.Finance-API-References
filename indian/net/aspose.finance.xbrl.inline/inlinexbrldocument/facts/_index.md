@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Facts
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument संपत्त. क संग्रह प्रप्त करत हैInlineFact इनलइन XBRL दस्तवेज़ में.
+title: "तथ्य"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इनलाइन XBRL दस्तावेज़ में InlineFactaspose.finance.xbrl.inline/inlinefact का संग्रह प्राप्त करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/facts/
 ---
 ## InlineXbrlDocument.Facts property
 
-का संग्रह प्राप्त करता है[`InlineFact`](../../inlinefact/) इनलाइन XBRL दस्तावेज़ में.
+इनलाइन XBRL दस्तावेज़ में [`InlineFact`](../../inlinefact) का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineFact](../../inlinefact/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

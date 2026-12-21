@@ -1,23 +1,23 @@
 ---
-title: InvestmentBalance.ShortBalance
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentBalance संपत्त. सभ शर्ट पजशन क बजर मूल्य प्रप्त य सेट करत है यह एक धनत्मक संतुलन है.
+title: "ShortBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी शॉर्ट पोजीशन्स के बाजार मूल्य को प्राप्त करता है या सेट करता है। यह एक सकारात्मक बैलेंस है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.investment/investmentbalance/shortbalance/
 ---
 ## InvestmentBalance.ShortBalance property
 
-सभी शॉर्ट पोजीशन का बाजार मूल्य प्राप्त या सेट करता है। यह एक धनात्मक संतुलन है.
+सभी शॉर्ट पोजीशन्स के बाजार मूल्य को प्राप्त करता है या सेट करता है। यह एक सकारात्मक बैलेंस है।
 
 ```csharp
 public string ShortBalance { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBalance](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

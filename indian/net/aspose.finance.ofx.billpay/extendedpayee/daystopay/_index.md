@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayee.DaysToPay
-second_title: Aspose.Finance for .NET API Reference
-description: ExtendedPayee संपत्त. संसधत करने के लए आवश्यक व्यवसयक दनं क न्यूनतम संख्य प्रप्त य सेट करत है
+title: "DaysToPay"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्रसंस्करण के लिए आवश्यक न्यूनतम व्यावसायिक दिनों की संख्या प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billpay/extendedpayee/daystopay/
 ---
 ## ExtendedPayee.DaysToPay property
 
-संसाधित करने के लिए आवश्यक व्यावसायिक दिनों की न्यूनतम संख्या प्राप्त या सेट करता है।
+प्रसंस्करण के लिए आवश्यक न्यूनतम व्यावसायिक दिनों की संख्या प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string DaysToPay { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ExtendedPayee](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* सभा [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

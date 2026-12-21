@@ -1,24 +1,24 @@
 ---
-title: Arc.Use
-second_title: Aspose.Finance for .NET API Reference
-description: Arc संपत्त. चप क चप उपयग प्रप्त य सेट करत है
+title: "Use"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Arc के arc use को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.finance.xbrl/arc/use/
 ---
 ## Arc.Use property
 
-चाप का चाप उपयोग प्राप्त या सेट करता है।
+Arc के arc use को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ArcUse Use { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ArcUse](../../arcuse/)
-* class [Arc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arc/)
-* सभा [Aspose.Finance](../../../)
+* enum [ArcUse](../../arcuse)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

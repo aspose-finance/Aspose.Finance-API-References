@@ -1,24 +1,24 @@
 ---
-title: ProfileRequest.ClientRouting
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileRequest संपत्त. क्लइंट रूटंग क्षमतओं क पहचन करत है य सेट करत है
+title: "ClientRouting"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्लाइंट रूटिंग क्षमताओं की पहचान को प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/profilerequest/clientrouting/
 ---
 ## ProfileRequest.ClientRouting property
 
-क्लाइंट रूटिंग क्षमताओं की पहचान करता है या सेट करता है।
+क्लाइंट रूटिंग क्षमताओं की पहचान को प्राप्त या सेट करता है।
 
 ```csharp
 public ClientRoutingEnum ClientRouting { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ClientRoutingEnum](../../clientroutingenum/)
-* class [ProfileRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* सभा [Aspose.Finance](../../../)
+* enum [ClientRoutingEnum](../../clientroutingenum)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

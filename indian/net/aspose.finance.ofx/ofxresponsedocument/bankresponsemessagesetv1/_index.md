@@ -1,24 +1,24 @@
 ---
-title: OfxResponseDocument.BankResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxResponseDocument संपत्त. ह जत है य सेट करत हैBankResponseMessageSetV1 .
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है BankResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/bankresponsemessagesetv1।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/ofxresponsedocument/bankresponsemessagesetv1/
 ---
 ## OfxResponseDocument.BankResponseMessageSetV1 property
 
-हो जाता है या सेट करता है`BankResponseMessageSetV1` .
+प्राप्त करता है या सेट करता है `BankResponseMessageSetV1`।
 
 ```csharp
 public BankResponseMessageSetV1 BankResponseMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* सभा [Aspose.Finance](../../../)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

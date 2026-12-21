@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptById
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. उस संदर्भ क प्रप्त करत है जसमें नर्दष्ट आईड है
+title: "GetConceptById"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट id वाला संदर्भ (context) प्राप्त करता है।"
 type: docs
 weight: 180
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
 ---
 ## InlineXbrlDocument.GetConceptById method
 
-उस संदर्भ को प्राप्त करता है जिसमें निर्दिष्ट आईडी है।
+निर्दिष्ट id वाला संदर्भ (context) प्राप्त करता है।
 
 ```csharp
 public Concept GetConceptById(string conceptId)
@@ -16,17 +16,17 @@ public Concept GetConceptById(string conceptId)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| conceptId | String | प्रसंग आईडी |
+| conceptId | String | Context id |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-प्रसंग।
+संदर्भ।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

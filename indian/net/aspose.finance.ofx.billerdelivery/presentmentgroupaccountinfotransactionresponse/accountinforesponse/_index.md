@@ -1,24 +1,24 @@
 ---
-title: PresentmentGroupAccountInfoTransactionResponse.AccountInfoResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentGroupAccountInfoTransactionResponse संपत्त. ह जत है य सेट करत हैAccountInfoResponse .
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AccountInfoResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/accountinforesponse को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/accountinforesponse/
 ---
 ## PresentmentGroupAccountInfoTransactionResponse.AccountInfoResponse property
 
-हो जाता है या सेट करता है`AccountInfoResponse` .
+प्राप्त करता है या सेट करता है `AccountInfoResponse`.
 
 ```csharp
 public AccountInfoResponse AccountInfoResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse/)
-* class [PresentmentGroupAccountInfoTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse)
+* class [PresentmentGroupAccountInfoTransactionResponse](../../presentmentgroupaccountinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

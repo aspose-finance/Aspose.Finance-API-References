@@ -1,36 +1,36 @@
 ---
-title: Class PresentmentDirMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.PresentmentDirMessageSetV1 कक्ष. बलर नर्देशक संदेश सेट क संस्करण 1.
+title: "PresentmentDirMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संस्करण 1 का biller directory message set।"
 type: docs
 weight: 4650
 url: /hi/net/aspose.finance.ofx.profile/presentmentdirmessagesetv1/
 ---
 ## PresentmentDirMessageSetV1 class
 
-बिलर निर्देशिका संदेश सेट का संस्करण 1.
+संस्करण 1 का biller directory message set।
 
 ```csharp
 public class PresentmentDirMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1/)() | का एक नया उदाहरण शुरू करता है`PresentmentDirMessageSetV1` वर्ग. |
+| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1)() | एक नया उदाहरण आरंभ करता है [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | हो जाता है या सेट करता है[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile/) { get; set; } | हो जाता है या सेट करता है[`PresentmentDirProfile`](./presentmentdirprofile/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | प्राप्त करता है या सेट करता है [`MessageSetCore`](../abstractmessagesetversion/messagesetcore)। |
+| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile) { get; set; } | प्राप्त करता है या सेट करता है [`PresentmentDirProfile`](./presentmentdirprofile) को। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

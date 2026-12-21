@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetConceptByUriAndName
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. उस अवधरण क प्रप्त करत है जसमें नर्दष्ट यूर और नम है
+title: "GetConceptByUriAndName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट uri और नाम वाला कॉन्सेप्ट प्राप्त करता है।"
 type: docs
 weight: 190
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname/
 ---
 ## XbrlInstance.GetConceptByUriAndName method
 
-उस अवधारणा को प्राप्त करता है जिसमें निर्दिष्ट यूरी और नाम है।
+निर्दिष्ट uri और नाम वाला कॉन्सेप्ट प्राप्त करता है।
 
 ```csharp
 public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
@@ -16,18 +16,18 @@ public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| conceptUri | String | अवधारणा उरी। |
-| conceptName | String | अवधारणा का नाम। |
+| conceptUri | String | Concept Uri। |
+| conceptName | String | संकल्पना नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 संकल्पना।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

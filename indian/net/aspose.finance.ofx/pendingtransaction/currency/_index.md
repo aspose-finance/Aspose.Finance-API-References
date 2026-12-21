@@ -1,24 +1,24 @@
 ---
-title: PendingTransaction.Currency
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction संपत्त. ह जत है य सेट करत हैCurrency .
+title: "मुद्रा"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Currencyaspose.finance.ofx/pendingtransaction/currency को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/pendingtransaction/currency/
 ---
 ## PendingTransaction.Currency property
 
-हो जाता है या सेट करता है`Currency` .
+प्राप्त करता है या सेट करता है `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Currency](../../currency/)
-* class [PendingTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

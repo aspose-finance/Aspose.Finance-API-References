@@ -1,29 +1,29 @@
 ---
-title: Enum CorrectiveActionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.CorrectiveActionEnum एनुम. सुधरत्मक कर्रवई एनम.
+title: "CorrectiveActionEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Corrective action एनम।"
 type: docs
 weight: 1940
 url: /hi/net/aspose.finance.ofx/correctiveactionenum/
 ---
 ## CorrectiveActionEnum enumeration
 
-सुधारात्मक कार्रवाई एनम.
+Corrective action एनम।
 
 ```csharp
 public enum CorrectiveActionEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | REPLACE | `0` | बदलें |
-| DELETE | `1` | हटाएं |
+| DELETE | `1` | हटाएँ |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

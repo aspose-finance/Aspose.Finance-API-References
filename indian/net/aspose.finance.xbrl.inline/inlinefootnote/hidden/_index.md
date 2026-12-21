@@ -1,23 +1,23 @@
 ---
-title: InlineFootnote.Hidden
-second_title: Aspose.Finance for .NET API Reference
-description: InlineFootnote संपत्त. ह जत है य सेट करत है क यह फुटनट छप हुआ है य नहं
+title: "छिपा हुआ"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि यह पादटिप्पणी छिपी हुई है या नहीं।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl.inline/inlinefootnote/hidden/
 ---
 ## InlineFootnote.Hidden property
 
-हो जाता है या सेट करता है कि यह फुटनोट छिपा हुआ है या नहीं।
+प्राप्त करता है या सेट करता है कि यह पादटिप्पणी छिपी हुई है या नहीं।
 
 ```csharp
 public bool Hidden { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineFootnote](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

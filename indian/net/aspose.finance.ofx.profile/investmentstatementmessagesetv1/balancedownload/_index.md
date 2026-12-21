@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementMessageSetV1.BalanceDownload
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementMessageSetV1 संपत्त. प्रप्त करत है य सेट करत है क FI सर्वर नवेश शेष रश डउनलड करत है य नहं
+title: "BalanceDownload"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FI सर्वर निवेश बैलेंस डाउनलोड करता है या नहीं, प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/balancedownload/
 ---
 ## InvestmentStatementMessageSetV1.BalanceDownload property
 
-प्राप्त करता है या सेट करता है कि FI सर्वर निवेश शेष राशि डाउनलोड करता है या नहीं।
+FI सर्वर निवेश बैलेंस डाउनलोड करता है या नहीं, प्राप्त या सेट करता है।
 
 ```csharp
 public bool BalanceDownload { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

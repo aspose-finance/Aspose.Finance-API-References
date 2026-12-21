@@ -1,24 +1,24 @@
 ---
-title: XbrlException.Code
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlException संपत्त. कस्टम अपवद कड क फर से सेट करत है.
+title: "Code"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कस्टम अपवाद कोड का प्रतिनिधित्व करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/xbrlexception/code/
 ---
 ## XbrlException.Code property
 
-कस्टम अपवाद कोड को फिर से सेट करता है.
+कस्टम अपवाद कोड का प्रतिनिधित्व करता है।
 
 ```csharp
 public XbrlExceptionType Code { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [XbrlExceptionType](../../xbrlexceptiontype/)
-* class [XbrlException](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlexception/)
-* सभा [Aspose.Finance](../../../)
+* enum [XbrlExceptionType](../../xbrlexceptiontype)
+* class [XbrlException](../../xbrlexception)
+* namespace [Aspose.Finance.Xbrl](../../xbrlexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

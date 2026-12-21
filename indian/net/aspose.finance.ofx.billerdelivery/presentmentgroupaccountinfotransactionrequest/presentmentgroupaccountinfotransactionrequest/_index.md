@@ -1,23 +1,23 @@
 ---
-title: PresentmentGroupAccountInfoTransactionRequest.PresentmentGroupAccountInfoTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentGroupAccountInfoTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैPresentmentGroupAccountInfoTransactionRequest वर्ग.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/presentmentgroupaccountinfotransactionrequest/
 ---
 ## PresentmentGroupAccountInfoTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentGroupAccountInfoTransactionRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`PresentmentGroupAccountInfoTransactionRequest`](../../presentmentgroupaccountinfotransactionrequest) क्लास।
 
 ```csharp
 public PresentmentGroupAccountInfoTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentGroupAccountInfoTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionRequest](../../presentmentgroupaccountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentgroupaccountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

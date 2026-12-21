@@ -1,24 +1,24 @@
 ---
-title: DebtInfo.DebtType
-second_title: Aspose.Finance for .NET API Reference
-description: DebtInfo संपत्त. ऋण प्रकर प्रप्त य सेट करत है
+title: "DebtType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऋण प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.securitieslist/debtinfo/debttype/
 ---
 ## DebtInfo.DebtType property
 
-ऋण प्रकार प्राप्त या सेट करता है।
+ऋण प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public DebtEnum DebtType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [DebtEnum](../../debtenum/)
-* class [DebtInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* सभा [Aspose.Finance](../../../)
+* enum [DebtEnum](../../debtenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

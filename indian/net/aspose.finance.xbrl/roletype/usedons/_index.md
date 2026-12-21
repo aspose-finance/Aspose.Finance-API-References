@@ -1,23 +1,23 @@
 ---
-title: RoleType.UsedOns
-second_title: Aspose.Finance for .NET API Reference
-description: RoleType संपत्त. में संदर्भ पर प्रयुक्त से क संग्रह प्रप्त करत हैRoleType .
+title: "UsedOns"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह प्राप्त करता है उपयोग किए गए संदर्भ से RoleTypeaspose.finance.xbrl/roletype में।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.xbrl/roletype/usedons/
 ---
 ## RoleType.UsedOns property
 
-में संदर्भ पर प्रयुक्त से का संग्रह प्राप्त करता है[`RoleType`](../) .
+संग्रह प्राप्त करता है उपयोग किए गए संदर्भ से [`RoleType`](../../roletype) में।
 
 ```csharp
 public List<string> UsedOns { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../roletype/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

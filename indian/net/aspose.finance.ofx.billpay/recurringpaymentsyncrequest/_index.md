@@ -1,41 +1,41 @@
 ---
-title: Class RecurringPaymentSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentSyncRequest कक्ष. आवर्त भुगतन तुल्यकलन अनुरध वर्ग.
+title: "RecurringPaymentSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "आवर्ती भुगतान समक्रमण अनुरोध वर्ग।"
 type: docs
 weight: 1340
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/
 ---
 ## RecurringPaymentSyncRequest class
 
-आवर्ती भुगतान तुल्यकालन अनुरोध वर्ग.
+आवर्ती भुगतान समक्रमण अनुरोध वर्ग।
 
 ```csharp
 public class RecurringPaymentSyncRequest : AbstractSyncRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RecurringPaymentSyncRequest](recurringpaymentsyncrequest/)() | का एक नया उदाहरण शुरू करता है`RecurringPaymentSyncRequest` वर्ग. |
+| [RecurringPaymentSyncRequest](recurringpaymentsyncrequest)() | `[`RecurringPaymentSyncRequest`](../recurringpaymentsyncrequest)` क्लास का नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/bankaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymenttransactionrequests/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`RecurringPaymentTransactionRequest`](../recurringpaymenttransactionrequest/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | हो जाता है या सेट करता है कि क्या वर्तमान स्थिति के रिफ्रेश के लिए अनुरोध किया गया है। |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | यदि हां, तो क्लाइंट टोकन पुराना होने पर अनुरोधों को संसाधित न करें। |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | टोकन प्राप्त करता है या सेट करता है। |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | इतिहास के बिना केवल वर्तमान टोकन के लिए अनुरोध करता है या सेट करता है। |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/bankaccountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का from प्राप्त करता है या सेट करता है। |
+| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymenttransactionrequests) { get; set; } | `[`RecurringPaymentTransactionRequest`](../recurringpaymenttransactionrequest)` का संग्रह प्राप्त करता है या सेट करता है। |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | वर्तमान स्थिति को रीफ़्रेश करने के अनुरोध के बारे में प्राप्त करता है या सेट करता है। |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | यदि हाँ, तो क्लाइंट टोकन यदि पुराना हो तो अनुरोधों को प्रोसेस न करें। |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | टोकन प्राप्त करता है या सेट करता है। |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | इतिहास के बिना केवल वर्तमान टोकन के अनुरोध के बारे में प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

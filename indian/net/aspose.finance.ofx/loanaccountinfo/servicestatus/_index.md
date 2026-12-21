@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.ServiceStatus
-second_title: Aspose.Finance for .NET API Reference
-description: LoanAccountInfo संपत्त. खते क स्थत प्रप्त य सेट करत है
+title: "ServiceStatus"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है खाते की स्थिति।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx/loanaccountinfo/servicestatus/
 ---
 ## LoanAccountInfo.ServiceStatus property
 
-खाते की स्थिति प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है खाते की स्थिति।
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [LoanAccountInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* सभा [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: Node.ReplaceChild
-second_title: Aspose.Finance for .NET API Reference
-description: Node तरक. चल्ड्रन क सूच में चइल्ड नड ओल्ड चइल्ड क नए चइल्ड से बदलत है और पुरन चइल्ड नड लटत है
+title: "ReplaceChild"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बच्चे नोड old child को नई बच्ची नोड new child से बच्चों की सूची में बदलता है और पुराने बच्चे नोड को लौटाता है।"
 type: docs
 weight: 190
 url: /hi/net/aspose.finance.xbrl.dom/node/replacechild/
 ---
 ## Node.ReplaceChild method
 
-चिल्ड्रन की सूची में चाइल्ड नोड ओल्ड चाइल्ड को नए चाइल्ड से बदलता है, और पुराना चाइल्ड नोड लौटाता है।
+बच्चों की सूची में चाइल्ड नोड old child को new child से बदलता है, और पुराने चाइल्ड नोड को लौटाता है।
 
 ```csharp
 public Node ReplaceChild(Node node, Node child)
@@ -16,13 +16,13 @@ public Node ReplaceChild(Node node, Node child)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| node | Node | नया नोड। |
-| child | Node | बूढ़ा बच्चा। |
+| नोड | Node | नया नोड। |
+| बच्चा | Node | पुराना बच्चा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

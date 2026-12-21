@@ -1,36 +1,36 @@
 ---
-title: Class BuyDebt
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.BuyDebt कक्ष. नवेश ऋण लेनदेन वर्ग खरदें
+title: "BuyDebt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश खरीद ऋण लेनदेन वर्ग।"
 type: docs
 weight: 2680
 url: /hi/net/aspose.finance.ofx.investment/buydebt/
 ---
 ## BuyDebt class
 
-निवेश ऋण लेनदेन वर्ग खरीदें।
+निवेश खरीद ऋण लेनदेन वर्ग।
 
 ```csharp
 public class BuyDebt : AbstractInvestmentBuyTransaction
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BuyDebt](buydebt/)() | का एक नया उदाहरण शुरू करता है`BuyDebt` वर्ग. |
+| [BuyDebt](buydebt)() | [`BuyDebt`](../buydebt) क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest/) { get; set; } | अर्जित ब्याज प्राप्त या सेट करता है। |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | हो जाता है या सेट करता है[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
+| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | संचित ब्याज को प्राप्त करता है या सेट करता है। |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

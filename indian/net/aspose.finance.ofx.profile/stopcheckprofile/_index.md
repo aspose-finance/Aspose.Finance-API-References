@@ -1,38 +1,38 @@
 ---
-title: Class StopCheckProfile
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.StopCheckProfile कक्ष. प्रफइल क्लस चेक करन बंद करें
+title: "StopCheckProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Stop check profile class।"
 type: docs
 weight: 4840
 url: /hi/net/aspose.finance.ofx.profile/stopcheckprofile/
 ---
 ## StopCheckProfile class
 
-प्रोफाइल क्लास चेक करना बंद करें।
+Stop check profile class।
 
 ```csharp
 public class StopCheckProfile
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [StopCheckProfile](stopcheckprofile/)() | का एक नया उदाहरण शुरू करता है`StopCheckProfile` वर्ग. |
+| [StopCheckProfile](stopcheckprofile)() | एक नया उदाहरण बनाता है [`StopCheckProfile`](../stopcheckprofile) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [CanUseDescription](../../aspose.finance.ofx.profile/stopcheckprofile/canusedescription/) { get; set; } | हो जाता है या सेट करता है कि विवरण द्वारा रोका जा सकता है या नहीं। |
-| [CanUseRange](../../aspose.finance.ofx.profile/stopcheckprofile/canuserange/) { get; set; } | हो जाता है या सेट करता है कि चेक की एक श्रृंखला को रोका जा सकता है या नहीं। |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/stopcheckprofile/processingdaysoffs/) { get; set; } | सप्ताह के उन दिनों को प्राप्त या सेट करता है जब कोई प्रसंस्करण नहीं होता है। |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/stopcheckprofile/processingendtime/) { get; set; } | उस दिन का समय प्राप्त या सेट करता है जब दिन की प्रोसेसिंग समाप्त हो जाती है। |
-| [StopCheckFee](../../aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee/) { get; set; } | डिफ़ॉल्ट स्टॉप चेक शुल्क प्राप्त या सेट करता है |
+| [CanUseDescription](../../aspose.finance.ofx.profile/stopcheckprofile/canusedescription) { get; set; } | प्राप्त करता है या सेट करता है कि क्या विवरण द्वारा रोकना संभव है। |
+| [CanUseRange](../../aspose.finance.ofx.profile/stopcheckprofile/canuserange) { get; set; } | प्राप्त करता है या सेट करता है कि क्या चेकों की एक श्रृंखला को रोकना संभव है। |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/stopcheckprofile/processingdaysoffs) { get; set; } | सप्ताह के उन दिनों को प्राप्त करता है या सेट करता है जिनमें कोई प्रोसेसिंग नहीं होती। |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/stopcheckprofile/processingendtime) { get; set; } | उस दिन की प्रोसेसिंग समाप्त होने के समय को प्राप्त करता है या सेट करता है। |
+| [StopCheckFee](../../aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee) { get; set; } | प्राप्त करता है या सेट करता है डिफ़ॉल्ट रोक चेक शुल्क। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

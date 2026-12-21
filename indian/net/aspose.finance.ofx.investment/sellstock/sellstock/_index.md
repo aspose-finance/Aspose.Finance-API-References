@@ -1,23 +1,23 @@
 ---
-title: SellStock.SellStock
-second_title: Aspose.Finance for .NET API Reference
-description: SellStock नर्मत. क एक नय उदहरण शुरू करत हैSellStock वर्ग.
+title: "SellStock"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है SellStockaspose.finance.ofx.investment/sellstock क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/sellstock/sellstock/
 ---
 ## SellStock constructor
 
-का एक नया उदाहरण शुरू करता है[`SellStock`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`SellStock`](../../sellstock) क्लास।
 
 ```csharp
 public SellStock()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SellStock](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../sellstock/)
-* सभा [Aspose.Finance](../../../)
+* class [SellStock](../../sellstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

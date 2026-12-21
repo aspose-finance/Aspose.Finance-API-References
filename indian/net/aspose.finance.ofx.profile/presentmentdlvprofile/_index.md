@@ -1,38 +1,38 @@
 ---
-title: Class PresentmentDlvProfile
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.PresentmentDlvProfile कक्ष. बलर डलवर प्रफ़इल क्लस.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "biller delivery profile class।"
 type: docs
 weight: 4690
 url: /hi/net/aspose.finance.ofx.profile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile class
 
-बिलर डिलीवरी प्रोफ़ाइल क्लास.
+biller delivery profile class।
 
 ```csharp
 public class PresentmentDlvProfile
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PresentmentDlvProfile](presentmentdlvprofile/)() | का एक नया उदाहरण शुरू करता है`PresentmentDlvProfile` वर्ग. |
+| [PresentmentDlvProfile](presentmentdlvprofile)() | एक नया उदाहरण प्रारंभ करता है [`PresentmentDlvProfile`](../presentmentdlvprofile) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid/) { get; set; } | उपयोगकर्ताओं के समूह के लिए खाता जानकारी अनुरोधों का समर्थन करता है या नहीं, इसे सेट करता है या सेट करता है। |
-| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages/) { get; set; } | मल्टीपार्ट MIME के रूप में छवियों के वितरण का समर्थन करता है या नहीं, इसे सेट करता है या सेट करता है। |
-| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress/) { get; set; } | हो जाता है या सेट करता है कि क्या अद्यतन का समर्थन करता है[`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress/) किसी विशेष बिल से संबद्ध, |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs/) { get; set; } | सप्ताह के उन दिनों को प्राप्त या सेट करता है जब कोई प्रसंस्करण नहीं होता है। |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime/) { get; set; } | उस दिन का समय प्राप्त या सेट करता है जब दिन की प्रोसेसिंग समाप्त हो जाती है। |
+| [CanSupportGroupId](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportgroupid) { get; set; } | प्राप्त करता है या सेट करता है कि क्या उपयोगकर्ताओं के समूह के लिए खाता जानकारी अनुरोधों का समर्थन करता है। |
+| [CanSupportImages](../../aspose.finance.ofx.profile/presentmentdlvprofile/cansupportimages) { get; set; } | बहु-भाग MIME के रूप में छवियों की डिलीवरी का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [CanUpdatePresentmentNameAddress](../../aspose.finance.ofx.profile/presentmentdlvprofile/canupdatepresentmentnameaddress) { get; set; } | प्राप्त करता है या सेट करता है कि क्या किसी विशेष बिल से जुड़े [`PresentmentNameAddress`](../../aspose.finance.ofx/presentmentnameaddress) के अद्यतन का समर्थन करता है, |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs) { get; set; } | सप्ताह के उन दिनों को प्राप्त करता है या सेट करता है जिनमें कोई प्रोसेसिंग नहीं होती। |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/presentmentdlvprofile/processingendtime) { get; set; } | उस दिन की प्रोसेसिंग समाप्त होने के समय को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

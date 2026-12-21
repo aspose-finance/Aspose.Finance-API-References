@@ -1,34 +1,34 @@
 ---
-title: Class SecurityList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityList कक्ष. सुरक्ष सूच अनुरध वर्ग.
+title: "SecurityList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सुरक्षा सूची अनुरोध वर्ग।"
 type: docs
 weight: 5160
 url: /hi/net/aspose.finance.ofx.securitieslist/securitylist/
 ---
 ## SecurityList class
 
-सुरक्षा सूची अनुरोध वर्ग.
+सुरक्षा सूची अनुरोध वर्ग।
 
 ```csharp
 public class SecurityList
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SecurityList](securitylist/)() | का एक नया उदाहरण शुरू करता है`SecurityList` वर्ग. |
+| [SecurityList](securitylist)() | एक नया उदाहरण प्रारम्भ करता है [`SecurityList`](../securitylist) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`MutualFundInfo`](../mutualfundinfo/) या[`StockInfo`](../stockinfo/) या[`OptionInfo`](../optioninfo/) या[`DebtInfo`](../debtinfo/) या[`OtherInfo`](../otherinfo/) . |
+| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos) { get; set; } | प्राप्त करता है या सेट करता है [`MutualFundInfo`](../mutualfundinfo) या [`StockInfo`](../stockinfo) या [`OptionInfo`](../optioninfo) या [`DebtInfo`](../debtinfo) या [`OtherInfo`](../otherinfo) का संग्रह। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

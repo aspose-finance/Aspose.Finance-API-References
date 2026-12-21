@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Signup
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.Signup"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
 description: 
 type: docs
 weight: 160
@@ -8,36 +8,36 @@ url: /hi/net/aspose.finance.ofx.signup/
 ---
 
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [AbstractServiceAction](./abstractserviceaction/) | सेवा क्रिया संबंधित कक्षाओं के लिए सार आधार वर्ग। |
-| [AccountInfoTransactionRequest](./accountinfotransactionrequest/) | खाता जानकारी लेनदेन अनुरोध वर्ग. |
-| [AccountInfoTransactionResponse](./accountinfotransactionresponse/) | खाता जानकारी लेनदेन प्रतिक्रिया वर्ग. |
-| [AccountRequest](./accountrequest/) | खाता सेवा अनुरोध वर्ग. |
-| [AccountResponse](./accountresponse/) | खाता सेवा प्रतिक्रिया वर्ग. |
-| [AccountSyncRequest](./accountsyncrequest/) | सेवा सक्रियण तुल्यकालन अनुरोध वर्ग. |
-| [AccountSyncResponse](./accountsyncresponse/) | सेवा सक्रियण तुल्यकालन प्रतिसाद वर्ग. |
-| [AccountTransactionRequest](./accounttransactionrequest/) | खाता सेवा लेनदेन अनुरोध वर्ग. |
-| [AccountTransactionResponse](./accounttransactionresponse/) | खाता सेवा लेनदेन प्रतिक्रिया वर्ग. |
-| [ChangeUserInfoRequest](./changeuserinforequest/) | उपयोगकर्ता सूचना अनुरोध वर्ग बदलें। |
-| [ChangeUserInfoResponse](./changeuserinforesponse/) | उपयोगकर्ता सूचना प्रतिसाद वर्ग बदलें. |
-| [ChangeUserInfoSyncRequest](./changeuserinfosyncrequest/) | उपयोगकर्ता जानकारी सिंक्रनाइज़ेशन अनुरोध वर्ग बदलें। |
-| [ChangeUserInfoSyncResponse](./changeuserinfosyncresponse/) | उपयोगकर्ता जानकारी सिंक्रनाइज़ेशन प्रतिक्रिया वर्ग बदलें। |
-| [ChangeUserInfoTransactionRequest](./changeuserinfotransactionrequest/) | उपयोगकर्ता जानकारी लेनदेन अनुरोध वर्ग बदलें। |
-| [ChangeUserInfoTransactionResponse](./changeuserinfotransactionresponse/) | उपयोगकर्ता जानकारी लेनदेन प्रतिक्रिया वर्ग बदलें। |
-| [EnrollRequest](./enrollrequest/) | नामांकन अनुरोध वर्ग. |
-| [EnrollResponse](./enrollresponse/) | नामांकन प्रतिक्रिया वर्ग. |
-| [EnrollTransactionRequest](./enrolltransactionrequest/) | नामांकन लेनदेन अनुरोध वर्ग. |
-| [EnrollTransactionResponse](./enrolltransactionresponse/) | नामांकन लेनदेन प्रतिक्रिया वर्ग. |
-| [ServiceAdd](./serviceadd/) | सर्विस एडिशन क्लास. |
-| [ServiceChange](./servicechange/) | सेवा परिवर्तन वर्ग। |
-| [ServiceDelete](./servicedelete/) | सेवा विलोपन वर्ग. |
-## गणना
+| [AbstractServiceAction](./abstractserviceaction) | सेवा क्रिया संबंधित क्लासों के लिए एब्स्ट्रैक्ट बेस क्लास। |
+| [AccountInfoTransactionRequest](./accountinfotransactionrequest) | अकाउंट जानकारी लेनदेन अनुरोध क्लास। |
+| [AccountInfoTransactionResponse](./accountinfotransactionresponse) | अकाउंट जानकारी लेनदेन प्रतिक्रिया क्लास। |
+| [AccountRequest](./accountrequest) | अकाउंट सेवा अनुरोध क्लास। |
+| [AccountResponse](./accountresponse) | अकाउंट सेवा प्रतिक्रिया क्लास। |
+| [AccountSyncRequest](./accountsyncrequest) | सेवा सक्रियण समन्वयन अनुरोध क्लास। |
+| [AccountSyncResponse](./accountsyncresponse) | सेवा सक्रियण समन्वयन प्रतिक्रिया क्लास। |
+| [AccountTransactionRequest](./accounttransactionrequest) | अकाउंट सेवा लेनदेन अनुरोध क्लास। |
+| [AccountTransactionResponse](./accounttransactionresponse) | अकाउंट सेवा लेनदेन प्रतिक्रिया क्लास। |
+| [ChangeUserInfoRequest](./changeuserinforequest) | उपयोगकर्ता जानकारी परिवर्तन अनुरोध क्लास। |
+| [ChangeUserInfoResponse](./changeuserinforesponse) | उपयोगकर्ता जानकारी परिवर्तन प्रतिक्रिया क्लास। |
+| [ChangeUserInfoSyncRequest](./changeuserinfosyncrequest) | उपयोगकर्ता जानकारी परिवर्तन समन्वयन अनुरोध क्लास। |
+| [ChangeUserInfoSyncResponse](./changeuserinfosyncresponse) | उपयोगकर्ता जानकारी परिवर्तन समन्वयन प्रतिक्रिया क्लास। |
+| [ChangeUserInfoTransactionRequest](./changeuserinfotransactionrequest) | उपयोगकर्ता जानकारी परिवर्तन लेनदेन अनुरोध क्लास। |
+| [ChangeUserInfoTransactionResponse](./changeuserinfotransactionresponse) | उपयोगकर्ता जानकारी परिवर्तन लेनदेन प्रतिक्रिया क्लास। |
+| [EnrollRequest](./enrollrequest) | नामांकन अनुरोध क्लास। |
+| [EnrollResponse](./enrollresponse) | नामांकन प्रतिक्रिया क्लास। |
+| [EnrollTransactionRequest](./enrolltransactionrequest) | नामांकन लेनदेन अनुरोध क्लास। |
+| [EnrollTransactionResponse](./enrolltransactionresponse) | नामांकन लेनदेन प्रतिक्रिया क्लास। |
+| [ServiceAdd](./serviceadd) | सेवा जोड़ क्लास। |
+| [ServiceChange](./servicechange) | सेवा परिवर्तन क्लास। |
+| [ServiceDelete](./servicedelete) | सेवा विलोपन क्लास। |
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [ServiceEnum](./serviceenum/) | सेवा प्रकार एनम. |
+| [ServiceEnum](./serviceenum) | सेवा प्रकार एन्यूम। |
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

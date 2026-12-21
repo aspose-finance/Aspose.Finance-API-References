@@ -1,38 +1,38 @@
 ---
-title: Class Unit
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Unit कक्ष. इस वर्ग क उपयग उन इकइयं क नर्दष्ट करने के लए कय जत है जनमें एक संख्यत्मक वस्तु क मप गय है
+title: "Unit"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास उन इकाइयों को निर्दिष्ट करने के लिए उपयोग की जाती है जिनमें एक न्यूमेरिक आइटम मापा गया है।"
 type: docs
 weight: 8110
 url: /hi/net/aspose.finance.xbrl/unit/
 ---
 ## Unit class
 
-इस वर्ग का उपयोग उन इकाइयों को निर्दिष्ट करने के लिए किया जाता है जिनमें एक संख्यात्मक वस्तु को मापा गया है।
+यह क्लास उन इकाइयों को निर्दिष्ट करने के लिए उपयोग की जाती है जिनमें एक न्यूमेरिक आइटम मापा गया है।
 
 ```csharp
 public class Unit
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Unit](unit/)(UnitType) | का एक नया उदाहरण प्रारंभ करता है`Unit` वर्ग. |
+| [Unit](unit)(UnitType) | [`Unit`](../unit) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/unit/id/) { get; set; } | यूनिट आईडी प्राप्त या सेट करता है। |
-| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames/) { get; } | माप योग्य नाम का संग्रह प्राप्त करता है, इसका उपयोग तब किया जाता है जब इकाई प्रकार माप होता है। |
-| [Type](../../aspose.finance.xbrl/unit/type/) { get; set; } | यूनिट प्रकार प्राप्त या सेट करता है। |
-| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames/) { get; set; } | भाजक योग्य नाम का संग्रह प्राप्त करता है, इसका उपयोग तब किया जाता है जब इकाई प्रकार डिवाइड होता है। |
-| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames/) { get; } | अंश योग्य नाम का संग्रह प्राप्त करता है, इसका उपयोग तब किया जाता है जब इकाई प्रकार डिवाइड होता है। |
+| [Id](../../aspose.finance.xbrl/unit/id) { get; set; } | यूनिट आईडी प्राप्त करता है या सेट करता है। |
+| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames) { get; } | जब यूनिट प्रकार Measure हो, तो माप योग्य नाम का संग्रह प्राप्त करता है। |
+| [Type](../../aspose.finance.xbrl/unit/type) { get; set; } | यूनिट प्रकार प्राप्त करता है या सेट करता है। |
+| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames) { get; set; } | जब यूनिट प्रकार Divide हो, तो हर (denominator) योग्य नाम का संग्रह प्राप्त करता है। |
+| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames) { get; } | जब यूनिट प्रकार Divide हो, तो अंश (numerator) योग्य नाम का संग्रह प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.Item
-second_title: Aspose.Finance for .NET API Reference
-description: NamedNodeMap संपत्त. नर्दष्ट नम के सथ वशेषत प्रप्त करत है
+title: "आइटम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट नाम वाले गुण को प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl.dom/namednodemap/item/
 ---
 ## NamedNodeMap indexer (1 of 2)
 
-निर्दिष्ट नाम के साथ विशेषता प्राप्त करता है।
+निर्दिष्ट नाम वाले गुण को प्राप्त करता है।
 
 ```csharp
 public Attr this[string name] { get; }
@@ -16,24 +16,24 @@ public Attr this[string name] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| name | विशेषता का नाम। |
+| name | गुण का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-नाम के साथ विशेषता।
+नाम वाला गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## NamedNodeMap indexer (2 of 2)
 
-निर्दिष्ट सूचकांक पर विशेषता प्राप्त करता है। यदि सूचकांक इस मानचित्र में विशेषताओं की संख्या से अधिक या उसके बराबर है, तो यह शून्य हो जाता है।
+निर्दिष्ट अनुक्रमांक पर स्थित गुण को प्राप्त करता है। यदि अनुक्रमांक इस मानचित्र में गुणों की संख्या से बड़ा या बराबर है, तो यह null लौटाता है।
 
 ```csharp
 public Attr this[int index] { get; }
@@ -41,17 +41,17 @@ public Attr this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | विशेषता का शून्य आधारित सूचकांक। |
+| index | गुण का शून्य-आधारित अनुक्रमांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-निर्दिष्ट सूचकांक पर विशेषता।
+निर्दिष्ट अनुक्रमांक पर स्थित गुण।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* सभा [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

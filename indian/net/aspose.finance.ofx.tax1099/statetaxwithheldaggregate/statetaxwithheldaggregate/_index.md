@@ -1,23 +1,23 @@
 ---
-title: StateTaxWithheldAggregate.StateTaxWithheldAggregate
-second_title: Aspose.Finance for .NET API Reference
-description: StateTaxWithheldAggregate नर्मत. क एक नय उदहरण शुरू करत हैStateTaxWithheldAggregate वर्ग.
+title: "StateTaxWithheldAggregate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StateTaxWithheldAggregateaspose.finance.ofx.tax1099/statetaxwithheldaggregate क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statetaxwithheldaggregate/
 ---
 ## StateTaxWithheldAggregate constructor
 
-का एक नया उदाहरण शुरू करता है[`StateTaxWithheldAggregate`](../) वर्ग.
+[`StateTaxWithheldAggregate`](../../statetaxwithheldaggregate) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public StateTaxWithheldAggregate()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StateTaxWithheldAggregate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* सभा [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

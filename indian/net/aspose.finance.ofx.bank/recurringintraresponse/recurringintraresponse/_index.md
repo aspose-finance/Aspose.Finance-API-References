@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraResponse.RecurringIntraResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringIntraResponse नर्मत. क एक नय उदहरण शुरू करत हैRecurringIntraResponse वर्ग.
+title: "RecurringIntraResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/recurringintraresponse/recurringintraresponse/
 ---
 ## RecurringIntraResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`RecurringIntraResponse`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`RecurringIntraResponse`](../../recurringintraresponse) class.
 
 ```csharp
 public RecurringIntraResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringIntraResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../recurringintraresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringIntraResponse](../../recurringintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

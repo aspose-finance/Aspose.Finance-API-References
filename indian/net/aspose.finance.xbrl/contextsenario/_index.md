@@ -1,34 +1,34 @@
 ---
-title: Class ContextSenario
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.ContextSenario कक्ष. सेनरयContext .
+title: "ContextSenario"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Context./context का परिदृश्य।"
 type: docs
 weight: 6610
 url: /hi/net/aspose.finance.xbrl/contextsenario/
 ---
 ## ContextSenario class
 
-सेनारियो[`Context`](../context/) .
+[`Context`](../context) का परिदृश्य।
 
 ```csharp
 public class ContextSenario
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ContextSenario](contextsenario/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [ContextSenario](contextsenario)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist/) { get; } | सेनारियो में परिभाषित आयाम सदस्य सूची प्राप्त करता है। |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | परिदृश्य में परिभाषित आयाम सदस्य सूची प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

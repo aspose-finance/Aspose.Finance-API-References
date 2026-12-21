@@ -1,14 +1,14 @@
 ---
-title: XbrlDocument.Save
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlDocument तरक. XBRL फ़इल बनत है और डस्क पर सहेजत है
+title: "सहेजें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL फ़ाइल को डिस्क पर बनाता है और सहेजता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/xbrldocument/save/
 ---
 ## Save(string) {#save_1}
 
-XBRL फ़ाइल बनाता है और डिस्क पर सहेजता है।
+XBRL फ़ाइल को डिस्क पर बनाता है और सहेजता है।
 
 ```csharp
 public void Save(string fileName)
@@ -18,17 +18,17 @@ public void Save(string fileName)
 | --- | --- | --- |
 | fileName | String | बनाई गई फ़ाइल का नाम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Save(string, SaveOptions) {#save_2}
 
-XbrlDocument को डिस्क में सहेजें.
+XbrlDocument को डिस्क में सहेजें।
 
 ```csharp
 public void Save(string fileName, SaveOptions saveOptions)
@@ -37,20 +37,20 @@ public void Save(string fileName, SaveOptions saveOptions)
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
 | fileName | String | फ़ाइल का नाम। |
-| saveOptions | SaveOptions | सेव विकल्प। |
+| saveOptions | SaveOptions | सहेजने के विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Save(Stream, SaveOptions) {#save}
 
-XbrlDocument को स्ट्रीम में सहेजें.
+XbrlDocument को स्ट्रीम में सहेजें।
 
 ```csharp
 public void Save(Stream stream, SaveOptions saveOptions)
@@ -58,14 +58,14 @@ public void Save(Stream stream, SaveOptions saveOptions)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | फ़ाइल स्ट्रीम। |
-| saveOptions | SaveOptions | सेव विकल्प। |
+| स्ट्रीम | स्ट्रीम | फ़ाइल स्ट्रीम। |
+| saveOptions | SaveOptions | सहेजने के विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

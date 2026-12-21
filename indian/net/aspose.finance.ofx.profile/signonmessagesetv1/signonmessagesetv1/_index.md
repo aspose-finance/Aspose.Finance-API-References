@@ -1,23 +1,23 @@
 ---
-title: SignonMessageSetV1.SignonMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: SignonMessageSetV1 नर्मत. क एक नय उदहरण शुरू करत हैSignonMessageSetV1 वर्ग.
+title: "SignonMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "SignonMessageSetV1aspose.finance.ofx.profile/signonmessagesetv1 क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/signonmessagesetv1/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 constructor
 
-का एक नया उदाहरण शुरू करता है[`SignonMessageSetV1`](../) वर्ग.
+[`SignonMessageSetV1`](../../signonmessagesetv1) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public SignonMessageSetV1()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signonmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonMessageSetV1](../../signonmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signonmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

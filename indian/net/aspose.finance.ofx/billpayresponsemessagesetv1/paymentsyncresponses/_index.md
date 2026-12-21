@@ -1,24 +1,24 @@
 ---
-title: BillPayResponseMessageSetV1.PaymentSyncResponses
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैPaymentSyncResponse .
+title: "PaymentSyncResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है PaymentSyncResponseaspose.finance.ofx.billpay/paymentsyncresponse."
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses/
 ---
 ## BillPayResponseMessageSetV1.PaymentSyncResponses property
 
-का संग्रह प्राप्त या सेट करता है[`PaymentSyncResponse`](../../../aspose.finance.ofx.billpay/paymentsyncresponse/) .
+संग्रह को प्राप्त करता है या सेट करता है [`PaymentSyncResponse`](../../../aspose.finance.ofx.billpay/paymentsyncresponse).
 
 ```csharp
 public List<PaymentSyncResponse> PaymentSyncResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentSyncResponse](../../../aspose.finance.ofx.billpay/paymentsyncresponse/)
-* class [BillPayResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentSyncResponse](../../../aspose.finance.ofx.billpay/paymentsyncresponse)
+* class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

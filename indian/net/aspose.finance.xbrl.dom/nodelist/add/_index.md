@@ -1,7 +1,7 @@
 ---
-title: NodeList.Add
-second_title: Aspose.Finance for .NET API Reference
-description: NodeList तरक. नड क सूच के अंत में जड़त है
+title: "जोड़ें"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नोड को सूची के अंत में जोड़ता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl.dom/nodelist/add/
@@ -16,13 +16,13 @@ public void Add(Node node)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| node | Node |  |
+| नोड | Node |  |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../../node/)
-* class [NodeList](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

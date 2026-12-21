@@ -1,23 +1,23 @@
 ---
-title: Node.ParentNode
-second_title: Aspose.Finance for .NET API Reference
-description: Node संपत्त. मूल नड प्रप्त करत है
+title: "ParentNode"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पैरेंट नोड प्राप्त करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.xbrl.dom/node/parentnode/
 ---
 ## Node.ParentNode property
 
-मूल नोड प्राप्त करता है।
+पैरेंट नोड प्राप्त करता है।
 
 ```csharp
 public Node ParentNode { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Node](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../node/)
-* सभा [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

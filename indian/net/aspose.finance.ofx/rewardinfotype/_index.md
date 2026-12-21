@@ -1,36 +1,36 @@
 ---
-title: Class RewardInfoType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.RewardInfoType कक्ष. इनम/अंक कर्यक्रम क वर्तमन जनकर के लए आरंभक यग
+title: "RewardInfoType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "रिवॉर्ड/पॉइंट्स कार्यक्रम की वर्तमान जानकारी के लिए ओपनिंग एग्रीगेट।"
 type: docs
 weight: 4990
 url: /hi/net/aspose.finance.ofx/rewardinfotype/
 ---
 ## RewardInfoType class
 
-इनाम/अंक कार्यक्रम की वर्तमान जानकारी के लिए आरंभिक योग।
+रिवॉर्ड/पॉइंट्स कार्यक्रम की वर्तमान जानकारी के लिए ओपनिंग एग्रीगेट।
 
 ```csharp
 public class RewardInfoType
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [RewardInfoType](rewardinfotype/)() | का एक नया उदाहरण शुरू करता है`RewardInfoType` वर्ग. |
+| [RewardInfoType](rewardinfotype)() | नया उदाहरण प्रारंभ करता है [`RewardInfoType`](../rewardinfotype) वर्ग का. |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/rewardinfotype/name/) { get; set; } | पुरस्कार कार्यक्रम का नाम प्राप्त या सेट करता है। |
-| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance/) { get; set; } | डाउनलोड के समय तक वर्तमान पुरस्कार शेष राशि प्राप्त या सेट करता है। |
-| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned/) { get; set; } | डाउनलोड के समय YTD अर्जित पुरस्कार राशि प्राप्त या सेट करता है। |
+| [Name](../../aspose.finance.ofx/rewardinfotype/name) { get; set; } | रिवॉर्ड प्रोग्राम का नाम प्राप्त करता है या सेट करता है. |
+| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance) { get; set; } | डाउनलोड के समय के अनुसार वर्तमान रिवॉर्ड बैलेंस को प्राप्त करता है या सेट करता है. |
+| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | डाउनलोड के समय के अनुसार YTD अर्जित रिवॉर्ड राशि को प्राप्त करता है या सेट करता है. |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

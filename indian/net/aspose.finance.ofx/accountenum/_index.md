@@ -1,32 +1,32 @@
 ---
-title: Enum AccountEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.AccountEnum एनुम. खत प्रकर एनम.
+title: "AccountEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "account type एनम।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx/accountenum/
 ---
 ## AccountEnum enumeration
 
-खाता प्रकार एनम.
+account type एनम।
 
 ```csharp
 public enum AccountEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| CHECKING | `0` | जांच प्रकार |
+| CHECKING | `0` | चेकिंग प्रकार |
 | SAVINGS | `1` | बचत प्रकार |
 | MONEYMRKT | `2` | मनी मार्केट प्रकार |
-| CREDITLINE | `3` | लाइन ऑफ क्रेडिट टाइप |
-| CD | `4` | जमा प्रमाणपत्र का प्रकार |
+| CREDITLINE | `3` | क्रेडिट लाइन प्रकार |
+| CD | `4` | डिपॉज़िट प्रमाणपत्र प्रकार |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

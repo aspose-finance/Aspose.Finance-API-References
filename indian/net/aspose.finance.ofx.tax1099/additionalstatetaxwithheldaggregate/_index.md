@@ -1,37 +1,37 @@
 ---
-title: Class AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.AdditionalStateTaxWithheldAggregate कक्ष. जब एक से अधक रज्यं क रपर्ट कय जन चहए त रज्य कर रक दय जत है
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "जब एक से अधिक राज्य रिपोर्ट करने आवश्यक हों तो राज्य कर रोका गया।"
 type: docs
 weight: 5900
 url: /hi/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/
 ---
 ## AdditionalStateTaxWithheldAggregate class
 
-जब एक से अधिक राज्यों को रिपोर्ट किया जाना चाहिए तो राज्य कर रोक दिया जाता है
+जब एक से अधिक राज्य रिपोर्ट करने आवश्यक हों तो राज्य कर रोका गया।
 
 ```csharp
 public class AdditionalStateTaxWithheldAggregate
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate/)() | का एक नया उदाहरण शुरू करता है`AdditionalStateTaxWithheldAggregate` वर्ग. |
+| [AdditionalStateTaxWithheldAggregate](additionalstatetaxwithheldaggregate)() | एक नया उदाहरण प्रारंभ करता है [`AdditionalStateTaxWithheldAggregate`](../additionalstatetaxwithheldaggregate) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [PayerState](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstate/) { get; set; } | भुगतानकर्ता का राज्य कोड प्राप्त या सेट करता है। |
-| [PayerStateId](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstateid/) { get; set; } | भुगतानकर्ता की राज्य आईडी संख्या प्राप्त या सेट करता है। |
-| [StateIncome](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome/) { get; set; } | राज्य की आय राशि प्राप्त या सेट करता है। |
-| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld/) { get; set; } | रोके गए राज्य कर को प्राप्त या सेट करता है। |
+| [PayerState](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstate) { get; set; } | भुगतानकर्ता का राज्य कोड प्राप्त करता है या सेट करता है। |
+| [PayerStateId](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstateid) { get; set; } | भुगतानकर्ता का राज्य आईडी नंबर प्राप्त या सेट करता है। |
+| [StateIncome](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/stateincome) { get; set; } | राज्य आय राशि को प्राप्त करता है या सेट करता है। |
+| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/statetaxwithheld) { get; set; } | राज्य कर रोका गया राशि को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,36 +1,36 @@
 ---
-title: Class AccountResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.AccountResponse कक्ष. खत सेव प्रतक्रय वर्ग.
+title: "AccountResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अकाउंट सेवा प्रतिक्रिया क्लास।"
 type: docs
 weight: 5520
 url: /hi/net/aspose.finance.ofx.signup/accountresponse/
 ---
 ## AccountResponse class
 
-खाता सेवा प्रतिक्रिया वर्ग.
+अकाउंट सेवा प्रतिक्रिया क्लास।
 
 ```csharp
 public class AccountResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [AccountResponse](accountresponse/)() | का एक नया उदाहरण शुरू करता है`AccountResponse` वर्ग. |
+| [AccountResponse](accountresponse)() | एक नया उदाहरण बनाता है [`AccountResponse`](../accountresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Service](../../aspose.finance.ofx.signup/accountresponse/service/) { get; set; } | सेवा को जोड़ा/बदला/हटाया जाता है या सेट करता है। |
-| [ServiceAction](../../aspose.finance.ofx.signup/accountresponse/serviceaction/) { get; set; } | हो जाता है या सेट करता है[`ServiceAdd`](../serviceadd/) या[`ServiceChange`](../servicechange/) या[`ServiceDelete`](../servicedelete/) . |
-| [ServiceStatus](../../aspose.finance.ofx.signup/accountresponse/servicestatus/) { get; set; } | सेवा स्थिति प्राप्त या सेट करता है। |
+| [Service](../../aspose.finance.ofx.signup/accountresponse/service) { get; set; } | जोड़ने/बदलने/हटाने के लिए सेवा को प्राप्त करता है या सेट करता है। |
+| [ServiceAction](../../aspose.finance.ofx.signup/accountresponse/serviceaction) { get; set; } | प्राप्त करता है या सेट करता है [`ServiceAdd`](../serviceadd) या [`ServiceChange`](../servicechange) या [`ServiceDelete`](../servicedelete)। |
+| [ServiceStatus](../../aspose.finance.ofx.signup/accountresponse/servicestatus) { get; set; } | सेवा की स्थिति को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

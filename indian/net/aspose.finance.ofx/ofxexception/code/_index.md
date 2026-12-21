@@ -1,24 +1,24 @@
 ---
-title: OfxException.Code
-second_title: Aspose.Finance for .NET API Reference
-description: OfxException संपत्त. कस्टम अपवद कड क फर से सेट करत है.
+title: "Code"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कस्टम अपवाद कोड का प्रतिनिधित्व करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/ofxexception/code/
 ---
 ## OfxException.Code property
 
-कस्टम अपवाद कोड को फिर से सेट करता है.
+कस्टम अपवाद कोड का प्रतिनिधित्व करता है।
 
 ```csharp
 public OfxExceptionType Code { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [OfxExceptionType](../../ofxexceptiontype/)
-* class [OfxException](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxexception/)
-* सभा [Aspose.Finance](../../../)
+* enum [OfxExceptionType](../../ofxexceptiontype)
+* class [OfxException](../../ofxexception)
+* namespace [Aspose.Finance.Ofx](../../ofxexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

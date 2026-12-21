@@ -1,23 +1,23 @@
 ---
-title: Status.Code
-second_title: Aspose.Finance for .NET API Reference
-description: Status संपत्त. त्रुट कड प्रप्त य सेट करत है
+title: "Code"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "त्रुटि कोड को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/status/code/
 ---
 ## Status.Code property
 
-त्रुटि कोड प्राप्त या सेट करता है।
+त्रुटि कोड को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Code { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Status](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../status/)
-* सभा [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

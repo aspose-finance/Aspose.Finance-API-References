@@ -1,29 +1,29 @@
 ---
-title: Enum DebtEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.SecuritiesList.DebtEnum एनुम. ऋण प्रकर एनम.
+title: "DebtEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऋण प्रकार enum।"
 type: docs
 weight: 5060
 url: /hi/net/aspose.finance.ofx.securitieslist/debtenum/
 ---
 ## DebtEnum enumeration
 
-ऋण प्रकार एनम.
+ऋण प्रकार enum।
 
 ```csharp
 public enum DebtEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | COUPON | `0` | कूपन |
-| ZERO | `1` | जीरो कूपन |
+| ZERO | `1` | ज़ीरो कूपन |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.PrincipalBalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: PrincipalBalanceType नर्मत. क एक नय उदहरण शुरू करत हैPrincipalBalanceType वर्ग.
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण इनिशियलाइज़ करता है PrincipalBalanceTypeaspose.finance.ofx/principalbalancetype क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/principalbalancetype/principalbalancetype/
 ---
 ## PrincipalBalanceType constructor
 
-का एक नया उदाहरण शुरू करता है[`PrincipalBalanceType`](../) वर्ग.
+एक नया उदाहरण इनिशियलाइज़ करता है [`PrincipalBalanceType`](../../principalbalancetype) क्लास का।
 
 ```csharp
 public PrincipalBalanceType()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PrincipalBalanceType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../principalbalancetype/)
-* सभा [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

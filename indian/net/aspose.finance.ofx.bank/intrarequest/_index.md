@@ -1,7 +1,7 @@
 ---
-title: Class IntraRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraRequest कक्ष. इंट्रबैंक ट्रंसफर अनुरध वर्ग
+title: "IntraRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंट्राबैंक ट्रांसफर अनुरोध वर्ग।"
 type: docs
 weight: 470
 url: /hi/net/aspose.finance.ofx.bank/intrarequest/
@@ -14,22 +14,22 @@ url: /hi/net/aspose.finance.ofx.bank/intrarequest/
 public class IntraRequest : AbstractIntraRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [IntraRequest](intrarequest/)() | का एक नया उदाहरण शुरू करता है`IntraRequest` वर्ग. |
+| [IntraRequest](intrarequest)() | [`IntraRequest`](../intrarequest) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo/) { get; set; } | हो जाता है या सेट करता है[`TransferInfo`](./transferinfo/) . |
+| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo) { get; set; } | प्राप्त करता है या सेट करता है [`TransferInfo`](./transferinfo)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

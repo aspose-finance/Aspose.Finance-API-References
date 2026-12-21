@@ -1,23 +1,23 @@
 ---
-title: Employee.SSN
-second_title: Aspose.Finance for .NET API Reference
-description: Employee संपत्त. e कर्मचर समजक सुरक्ष संख्य प्रप्त य सेट करत है
+title: "SSN"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "e कर्मचारी का सामाजिक सुरक्षा नंबर प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.taxw2/employee/ssn/
 ---
 ## Employee.SSN property
 
-e कर्मचारी सामाजिक सुरक्षा संख्या प्राप्त या सेट करता है।
+e कर्मचारी का सामाजिक सुरक्षा नंबर प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string SSN { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Employee](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* सभा [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,36 +1,36 @@
 ---
-title: Class BillTableStructureResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureResponse कक्ष. तलक संरचन प्रतक्रय वर्ग
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Table structure response क्लास।"
 type: docs
 weight: 1540
 url: /hi/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/
 ---
 ## BillTableStructureResponse class
 
-तालिका संरचना प्रतिक्रिया वर्ग।
+Table structure response क्लास।
 
 ```csharp
 public class BillTableStructureResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [BillTableStructureResponse](billtablestructureresponse/)() | का एक नया उदाहरण शुरू करता है`BillTableStructureResponse` वर्ग. |
+| [BillTableStructureResponse](billtablestructureresponse)() | एक नया उदाहरण प्रारंभ करता है [`BillTableStructureResponse`](../billtablestructureresponse) क्लास का. |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype/) { get; set; } | तालिका प्रकार प्राप्त या सेट करता है। |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid/) { get; set; } | स्टेटमेंट आइडेंटिफ़ायर प्राप्त या सेट करता है। |
-| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`ColumnDefinition`](../columndefinition/) . |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype) { get; set; } | टेबल प्रकार को प्राप्त करता है या सेट करता है. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid) { get; set; } | विवरण पहचानकर्ता को प्राप्त करता है या सेट करता है। |
+| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions) { get; set; } | प्राप्त करता है या सेट करता है [`ColumnDefinition`](../columndefinition) का संग्रह. |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

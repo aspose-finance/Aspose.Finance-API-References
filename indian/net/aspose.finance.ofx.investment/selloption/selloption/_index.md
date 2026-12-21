@@ -1,23 +1,23 @@
 ---
-title: SellOption.SellOption
-second_title: Aspose.Finance for .NET API Reference
-description: SellOption नर्मत. क एक नय उदहरण शुरू करत हैSellOption वर्ग.
+title: "SellOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण आरंभ करता है SellOptionaspose.finance.ofx.investment/selloption क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/selloption/selloption/
 ---
 ## SellOption constructor
 
-का एक नया उदाहरण शुरू करता है[`SellOption`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`SellOption`](../../selloption) क्लास।
 
 ```csharp
 public SellOption()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SellOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../selloption/)
-* सभा [Aspose.Finance](../../../)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

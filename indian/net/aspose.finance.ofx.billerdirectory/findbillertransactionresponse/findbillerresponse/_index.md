@@ -1,24 +1,24 @@
 ---
-title: FindBillerTransactionResponse.FindBillerResponse
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerTransactionResponse संपत्त. ह जत है य सेट करत हैFindBillerResponse .
+title: "FindBillerResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "FindBillerResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse/findbillerresponse प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdirectory/findbillertransactionresponse/findbillerresponse/
 ---
 ## FindBillerTransactionResponse.FindBillerResponse property
 
-हो जाता है या सेट करता है`FindBillerResponse` .
+`FindBillerResponse` प्राप्त करता है या सेट करता है।
 
 ```csharp
 public FindBillerResponse FindBillerResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FindBillerResponse](../../findbillerresponse/)
-* class [FindBillerTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [FindBillerResponse](../../findbillerresponse)
+* class [FindBillerTransactionResponse](../../findbillertransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

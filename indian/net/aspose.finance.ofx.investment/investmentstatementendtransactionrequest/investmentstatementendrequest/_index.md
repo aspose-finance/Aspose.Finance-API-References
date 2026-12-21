@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndTransactionRequest.InvestmentStatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementEndTransactionRequest संपत्त. ह जत है य सेट करत हैInvestmentStatementEndRequest .
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest."
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndTransactionRequest.InvestmentStatementEndRequest property
 
-हो जाता है या सेट करता है`InvestmentStatementEndRequest` .
+प्राप्त करता है या सेट करता है `InvestmentStatementEndRequest`.
 
 ```csharp
 public InvestmentStatementEndRequest InvestmentStatementEndRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementEndRequest](../../investmentstatementendrequest/)
-* class [InvestmentStatementEndTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementEndRequest](../../investmentstatementendrequest)
+* class [InvestmentStatementEndTransactionRequest](../../investmentstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

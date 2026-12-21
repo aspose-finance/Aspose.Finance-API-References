@@ -1,28 +1,28 @@
 ---
-title: XbrlInstance.GetAllLinkbaseRefCollections
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. सभ लंकबेस संदर्भ संग्रह xbrl उदहरण और स्कम संदर्भं में प्रप्त करें
+title: "GetAllLinkbaseRefCollections"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "xbrl instance और स्कीमा रेफ़रेंसेज़ में सभी linkbase रेफ़रेंस संग्रह प्राप्त करें।"
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
 ---
 ## XbrlInstance.GetAllLinkbaseRefCollections method
 
-सभी लिंकबेस संदर्भ संग्रह xbrl उदाहरण और स्कीमा संदर्भों में प्राप्त करें।
+xbrl instance और स्कीमा रेफ़रेंसेज़ में सभी linkbase रेफ़रेंस संग्रह प्राप्त करें।
 
 ```csharp
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-xbrl उदाहरण और स्कीमा संदर्भों में सभी लिंकबेस संदर्भ संग्रह।
+xbrl इंस्टेंस और स्कीमा रेफ़रेंसेज़ में सभी लिंकबेस रेफ़रेंस संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

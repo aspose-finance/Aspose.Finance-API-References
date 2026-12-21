@@ -1,32 +1,32 @@
 ---
-title: Class InlineRelationship
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Inline.InlineRelationship कक्ष. यह वर्ग इनलइन XBRL दस्तवेज़ में संबंधं के लए है
+title: "InlineRelationship"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास इनलाइन XBRL दस्तावेज़ में रिलेशनशिप्स के लिए है।"
 type: docs
 weight: 7770
 url: /hi/net/aspose.finance.xbrl.inline/inlinerelationship/
 ---
 ## InlineRelationship class
 
-यह वर्ग इनलाइन XBRL दस्तावेज़ में संबंधों के लिए है।
+यह क्लास इनलाइन XBRL दस्तावेज़ में रिलेशनशिप्स के लिए है।
 
 ```csharp
 public class InlineRelationship
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole/) { get; set; } | का तीर प्राप्त या सेट करता है`InlineRelationship` . |
-| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid/) { get; set; } | के संदर्भ आईडी से प्राप्त या सेट करता है`InlineRelationship` . |
-| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole/) { get; set; } | की लिंक भूमिका प्राप्त या सेट करता है`InlineRelationship` . |
-| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order/) { get; set; } | का क्रम प्राप्त या सेट करता है`InlineRelationship` . |
-| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid/) { get; set; } | के संदर्भ आईडी को प्राप्त या सेट करता है`InlineRelationship` . |
+| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | प्राप्त करता है या सेट करता है [`InlineRelationship`](../inlinerelationship) का आर्करोल। |
+| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | प्राप्त करता है या सेट करता है [`InlineRelationship`](../inlinerelationship) के फ़्रॉम रेफ़रेंस आईडी। |
+| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | प्राप्त करता है या सेट करता है [`InlineRelationship`](../inlinerelationship) का लिंक रोल। |
+| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | प्राप्त करता है या सेट करता है [`InlineRelationship`](../inlinerelationship) का क्रम। |
+| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | प्राप्त करता है या सेट करता है [`InlineRelationship`](../inlinerelationship) के टु रेफ़रेंस आईडी। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

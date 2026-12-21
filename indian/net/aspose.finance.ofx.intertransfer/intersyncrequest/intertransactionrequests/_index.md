@@ -1,24 +1,24 @@
 ---
-title: InterSyncRequest.InterTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: InterSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैInterTransactionRequest .
+title: "InterTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InterTransactionRequestaspose.finance.ofx.intertransfer/intertransactionrequest का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.intertransfer/intersyncrequest/intertransactionrequests/
 ---
 ## InterSyncRequest.InterTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`InterTransactionRequest`](../../intertransactionrequest/) .
+`[`InterTransactionRequest`](../../intertransactionrequest)` का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<InterTransactionRequest> InterTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InterTransactionRequest](../../intertransactionrequest/)
-* class [InterSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InterTransactionRequest](../../intertransactionrequest)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

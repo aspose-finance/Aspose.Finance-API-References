@@ -1,14 +1,14 @@
 ---
-title: ArcroleReference.ArcroleReference
-second_title: Aspose.Finance for .NET API Reference
-description: ArcroleReference नर्मत. क एक नय उदहरण शुरू करत हैArcroleReference वर्ग.
+title: "ArcroleReference"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ArcroleReferenceaspose.finance.xbrl/arcrolereference क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/arcrolereference/arcrolereference/
 ---
 ## ArcroleReference constructor
 
-का एक नया उदाहरण शुरू करता है[`ArcroleReference`](../) वर्ग.
+[`ArcroleReference`](../../arcrolereference) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public ArcroleReference(ArcroleType arcroleType)
@@ -16,13 +16,13 @@ public ArcroleReference(ArcroleType arcroleType)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| arcroleType | ArcroleType | द एरोले टाइप। |
+| arcroleType | ArcroleType | यह ArcroleType। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ArcroleType](../../arcroletype/)
-* class [ArcroleReference](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../arcrolereference/)
-* सभा [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

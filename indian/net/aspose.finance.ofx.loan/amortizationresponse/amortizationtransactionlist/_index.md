@@ -1,24 +1,24 @@
 ---
-title: AmortizationResponse.AmortizationTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationResponse संपत्त. ह जत है य सेट करत हैAmortizationTransactionList .
+title: "AmortizationTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AmortizationTransactionListaspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist/
 ---
 ## AmortizationResponse.AmortizationTransactionList property
 
-हो जाता है या सेट करता है`AmortizationTransactionList` .
+`AmortizationTransactionList` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AmortizationTransactionList AmortizationTransactionList { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AmortizationTransactionList](../../amortizationtransactionlist/)
-* class [AmortizationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AmortizationTransactionList](../../amortizationtransactionlist)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

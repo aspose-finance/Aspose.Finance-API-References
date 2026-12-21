@@ -1,24 +1,24 @@
 ---
-title: SchemaRef.RoleTypes
-second_title: Aspose.Finance for .NET API Reference
-description: SchemaRef संपत्त. क संग्रह प्रप्त करत हैRoleType स्कम में वस्तुएं
+title: "RoleTypes"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्कीमा में RoleTypeaspose.finance.xbrl/roletype वस्तुओं का संग्रह प्राप्त करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.xbrl/schemaref/roletypes/
 ---
 ## SchemaRef.RoleTypes property
 
-का संग्रह प्राप्त करता है[`RoleType`](../../roletype/) स्कीमा में वस्तुएं।
+स्कीमा में [`RoleType`](../../roletype) वस्तुओं का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<RoleType> RoleTypes { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../../roletype/)
-* class [SchemaRef](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../schemaref/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,7 +1,7 @@
 ---
-title: Class PositionStock
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.PositionStock कक्ष. नवेश स्थत स्टक वर्ग
+title: "PositionStock"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश स्थिति स्टॉक वर्ग।"
 type: docs
 weight: 3420
 url: /hi/net/aspose.finance.ofx.investment/positionstock/
@@ -14,25 +14,25 @@ url: /hi/net/aspose.finance.ofx.investment/positionstock/
 public class PositionStock : AbstractPositionBase
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [PositionStock](positionstock/)() | का एक नया उदाहरण शुरू करता है`PositionStock` वर्ग. |
+| [PositionStock](positionstock)() | [`PositionStock`](../positionstock) वर्ग का एक नया उदाहरण आरंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | हो जाता है या सेट करता है[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [ReinvestDividend](../../aspose.finance.ofx.investment/positionstock/reinvestdividend/) { get; set; } | प्राप्त करता है या सेट करता है कि लाभांश पुनर्निवेश करें या नहीं। |
-| [UnitsStreet](../../aspose.finance.ofx.investment/positionstock/unitsstreet/) { get; set; } | FI के स्ट्रीट नाम में इकाइयां प्राप्त करता है या सेट करता है. |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser/) { get; set; } | इकाइयों को सीधे उपयोगकर्ता के नाम पर प्राप्त या सेट करता है। |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](../abstractpositionbase/investmentposition) प्राप्त करता है या सेट करता है। |
+| [ReinvestDividend](../../aspose.finance.ofx.investment/positionstock/reinvestdividend) { get; set; } | डिविडेंड को पुनर्निवेश किया जाए या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [UnitsStreet](../../aspose.finance.ofx.investment/positionstock/unitsstreet) { get; set; } | FI's के स्ट्रीट नाम में इकाइयों को प्राप्त करता है या सेट करता है। |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser) { get; set; } | उपयोगकर्ता के नाम में सीधे इकाइयों को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

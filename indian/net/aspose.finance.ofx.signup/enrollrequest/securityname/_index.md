@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.SecurityName
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest संपत्त. मत क ववहपूर्व नम य समकक्ष प्रप्त य सेट करत है
+title: "SecurityName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है माँ का कुमारी नाम या समकक्ष"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx.signup/enrollrequest/securityname/
 ---
 ## EnrollRequest.SecurityName property
 
-माता का विवाहपूर्व नाम या समकक्ष प्राप्त या सेट करता है।
+माँ का मूल उपनाम या उसके समतुल्य को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string SecurityName { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

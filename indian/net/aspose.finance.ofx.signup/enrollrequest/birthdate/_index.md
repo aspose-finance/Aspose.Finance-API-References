@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.BirthDate
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollRequest संपत्त. जन्म तथ प्रप्त य सेट करत है
+title: "BirthDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "जन्म तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.signup/enrollrequest/birthdate/
 ---
 ## EnrollRequest.BirthDate property
 
-जन्म तिथि प्राप्त या सेट करता है।
+जन्म तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BirthDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

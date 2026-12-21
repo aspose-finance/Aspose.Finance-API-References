@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Fees
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentSell संपत्त. व्यपर के लए लगू शुल्क प्रप्त य सेट करत है
+title: "शुल्क"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "व्यापार पर लागू शुल्क प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/investmentsell/fees/
 ---
 ## InvestmentSell.Fees property
 
-व्यापार के लिए लागू शुल्क प्राप्त या सेट करता है।
+व्यापार पर लागू शुल्क प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Fees { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentSell](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

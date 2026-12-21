@@ -1,23 +1,23 @@
 ---
-title: StocksBonds.StockBondAmount
-second_title: Aspose.Finance for .NET API Reference
-description: StocksBonds संपत्त. स्टक बन्ड आद क रश प्रप्त य सेट करत है.
+title: "StockBondAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है स्टॉक्स, बॉन्ड्स आदि की राशि।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/
 ---
 ## StocksBonds.StockBondAmount property
 
-स्टॉक, बॉन्ड आदि की राशि प्राप्त या सेट करता है.
+स्टॉक्स, बॉन्ड्स आदि की मात्रा प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string StockBondAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StocksBonds](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../stocksbonds/)
-* सभा [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

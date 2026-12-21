@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetRoleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. रलटइप प्रप्त करत है जसमें नर्दष्ट यूर है
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट URI वाली RoleType प्राप्त करता है।"
 type: docs
 weight: 220
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/getroletypebyuri/
 ---
 ## XbrlInstance.GetRoleTypeByURI method
 
-रोलटाइप प्राप्त करता है जिसमें निर्दिष्ट यूरी है।
+निर्दिष्ट URI वाली RoleType प्राप्त करता है।
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
@@ -16,17 +16,17 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| roleTypeUri | String | भूमिका प्रकार uri. |
+| roleTypeUri | String | भूमिका प्रकार URI। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-भूमिका प्रकार।
+यह RoleType।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../../roletype/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

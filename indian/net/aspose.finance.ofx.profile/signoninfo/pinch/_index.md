@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.Pinch
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo संपत्त. प्रप्त करत है य सेट करत है क सर्वर पन परवर्तन अनुरधं क समर्थन करत है य नहं
+title: "पिंच"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर PIN परिवर्तन अनुरोधों का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 140
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/pinch/
 ---
 ## SignonInfo.Pinch property
 
-प्राप्त करता है या सेट करता है कि सर्वर पिन परिवर्तन अनुरोधों का समर्थन करता है या नहीं।
+सर्वर PIN परिवर्तन अनुरोधों का समर्थन करता है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool Pinch { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirMessageSet.PresentmentDirMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDirMessageSet नर्मत. क एक नय उदहरण शुरू करत हैPresentmentDirMessageSet वर्ग.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset वर्ग की नई इंस्टेंस को प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentDirMessageSet`](../) वर्ग.
+[`PresentmentDirMessageSet`](../../presentmentdirmessageset) वर्ग की नई इंस्टेंस को प्रारंभ करता है।
 
 ```csharp
 public PresentmentDirMessageSet()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDirMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDirMessageSet](../../presentmentdirmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

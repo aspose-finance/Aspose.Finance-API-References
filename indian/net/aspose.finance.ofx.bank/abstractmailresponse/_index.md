@@ -1,22 +1,22 @@
 ---
-title: Class AbstractMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.AbstractMailResponse कक्ष. सभ बैंक मेल प्रतक्रय संबंधत वर्गं के लए सर आधर वर्ग
+title: "AbstractMailResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सभी बैंक मेल प्रतिक्रिया से संबंधित क्लासों के लिए सारभूत बेस क्लास."
 type: docs
 weight: 280
 url: /hi/net/aspose.finance.ofx.bank/abstractmailresponse/
 ---
 ## AbstractMailResponse class
 
-सभी बैंक मेल प्रतिक्रिया संबंधित वर्गों के लिए सार आधार वर्ग।
+सभी बैंक मेल प्रतिक्रिया से संबंधित क्लासों के लिए सारभूत बेस क्लास.
 
 ```csharp
 public abstract class AbstractMailResponse
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

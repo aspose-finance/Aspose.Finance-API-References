@@ -1,24 +1,24 @@
 ---
-title: BillPayMessageSet.BillPayMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: BillPayMessageSet संपत्त. ह जत है य सेट करत हैBillPayMessageSetV1 .
+title: "BillPayMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BillPayMessageSetV1aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1 को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/billpaymessageset/billpaymessagesetv1/
 ---
 ## BillPayMessageSet.BillPayMessageSetV1 property
 
-हो जाता है या सेट करता है`BillPayMessageSetV1` .
+`BillPayMessageSetV1` को प्राप्त या सेट करता है।
 
 ```csharp
 public BillPayMessageSetV1 BillPayMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillPayMessageSetV1](../../billpaymessagesetv1/)
-* class [BillPayMessageSet](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../billpaymessageset/)
-* सभा [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* class [BillPayMessageSet](../../billpaymessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

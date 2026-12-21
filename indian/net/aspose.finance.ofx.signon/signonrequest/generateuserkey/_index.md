@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.GenerateUserKey
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest संपत्त. ह जत है य सेट करत है क क्य अनुरध सर्वर भवष्य में उपयग के लए USERKEY वपस करने के लए
+title: "GenerateUserKey"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "भविष्य में उपयोग के लिए सर्वर को USERKEY लौटाने के अनुरोध को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.signon/signonrequest/generateuserkey/
 ---
 ## SignonRequest.GenerateUserKey property
 
-हो जाता है या सेट करता है कि क्या अनुरोध सर्वर भविष्य में उपयोग के लिए USERKEY वापस करने के लिए,
+भविष्य में उपयोग के लिए अनुरोध सर्वर को USERKEY लौटाने के बारे में प्राप्त या सेट करता है,
 
 ```csharp
 public bool GenerateUserKey { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

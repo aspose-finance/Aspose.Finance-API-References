@@ -1,7 +1,7 @@
 ---
-title: ValidationError.Message
-second_title: Aspose.Finance for .NET API Reference
-description: ValidationError संपत्त. त्रुट संदेश प्रप्त करत है
+title: "Message"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "त्रुटि संदेश प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl.validator/validationerror/message/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.finance.xbrl.validator/validationerror/message/
 public string Message { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ValidationError](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Validator](../../validationerror/)
-* सभा [Aspose.Finance](../../../)
+* class [ValidationError](../../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

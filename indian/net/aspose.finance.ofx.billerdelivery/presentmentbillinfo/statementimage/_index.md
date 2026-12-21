@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.StatementImage
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentBillInfo संपत्त. ह जत है य सेट करत हैStatementImage .
+title: "StatementImage"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है StatementImageaspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage."
 type: docs
 weight: 220
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage/
 ---
 ## PresentmentBillInfo.StatementImage property
 
-हो जाता है या सेट करता है`StatementImage` .
+संग्रह को प्राप्त करता है या सेट करता है `StatementImage`.
 
 ```csharp
 public StatementImage StatementImage { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementImage](../../statementimage/)
-* class [PresentmentBillInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

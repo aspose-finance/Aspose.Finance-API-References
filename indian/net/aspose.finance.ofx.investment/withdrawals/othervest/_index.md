@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.OtherVest
-second_title: Aspose.Finance for .NET API Reference
-description: Withdrawals संपत्त. अन्य नहत नकस क प्रप्त य सेट करत है
+title: "OtherVest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अन्य वेस्टिंग निकासी को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.ofx.investment/withdrawals/othervest/
 ---
 ## Withdrawals.OtherVest property
 
-अन्य निहित निकासी को प्राप्त या सेट करता है।
+अन्य वेस्टिंग निकासी को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string OtherVest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Withdrawals](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* सभा [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

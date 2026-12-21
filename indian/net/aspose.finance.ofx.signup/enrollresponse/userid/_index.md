@@ -1,23 +1,23 @@
 ---
-title: EnrollResponse.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: EnrollResponse संपत्त. उपयगकर्त आईड प्रप्त य सेट करत है
+title: "UserId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता आईडी को सेट करता है या प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.signup/enrollresponse/userid/
 ---
 ## EnrollResponse.UserId property
 
-उपयोगकर्ता आईडी प्राप्त या सेट करता है।
+उपयोगकर्ता आईडी को सेट करता है या प्राप्त करता है।
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [EnrollResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

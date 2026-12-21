@@ -1,24 +1,24 @@
 ---
-title: PaymentMailTransactionResponse.PaymentMailResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentMailTransactionResponse संपत्त. ह जत है य सेट करत हैPaymentMailResponse .
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है PaymentMailResponseaspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse/
 ---
 ## PaymentMailTransactionResponse.PaymentMailResponse property
 
-हो जाता है या सेट करता है`PaymentMailResponse` .
+प्राप्त करता है या सेट करता है `PaymentMailResponse`।
 
 ```csharp
 public PaymentMailResponse PaymentMailResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentMailResponse](../../paymentmailresponse/)
-* class [PaymentMailTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentMailResponse](../../paymentmailresponse)
+* class [PaymentMailTransactionResponse](../../paymentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

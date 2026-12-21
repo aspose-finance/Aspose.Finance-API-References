@@ -1,23 +1,23 @@
 ---
-title: PaymentMailSyncRequest.PaymentMailSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: PaymentMailSyncRequest नर्मत. क एक नय उदहरण शुरू करत हैPaymentMailSyncRequest वर्ग.
+title: "PaymentMailSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PaymentMailSyncRequestaspose.finance.ofx.billpay/paymentmailsyncrequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/paymentmailsyncrequest/
 ---
 ## PaymentMailSyncRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`PaymentMailSyncRequest`](../) वर्ग.
+[`PaymentMailSyncRequest`](../../paymentmailsyncrequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PaymentMailSyncRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PaymentMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetail.PresentmentDetail
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDetail नर्मत. क एक नय उदहरण शुरू करत हैPresentmentDetail वर्ग.
+title: "PresentmentDetail"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentdetail/
 ---
 ## PresentmentDetail constructor
 
-का एक नया उदाहरण शुरू करता है[`PresentmentDetail`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`PresentmentDetail`](../../presentmentdetail) क्लास।
 
 ```csharp
 public PresentmentDetail()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentDetail](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

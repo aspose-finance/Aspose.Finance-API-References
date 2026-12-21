@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.TransactionUniqueId
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractTransactionRequest संपत्त. इस लेनदेन के लए वैश्वक रूप से अद्वतय आईड क्लइंट द्वर असइन कय गय य सेट करत है
+title: "TransactionUniqueId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/
 ---
 ## AbstractTransactionRequest.TransactionUniqueId property
 
-इस लेन-देन के लिए वैश्विक रूप से अद्वितीय आईडी क्लाइंट द्वारा असाइन किया गया या सेट करता है
+इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है
 
 ```csharp
 public string TransactionUniqueId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

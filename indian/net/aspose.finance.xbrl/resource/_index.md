@@ -1,39 +1,39 @@
 ---
-title: Class Resource
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Resource कक्ष. संसधन प्रकर के सथ एक्सलंक क मूल सर वर्ग
+title: "Resource"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Xlink के रिसोर्स प्रकार के साथ बेस एब्स्ट्रैक्ट क्लास।"
 type: docs
 weight: 8010
 url: /hi/net/aspose.finance.xbrl/resource/
 ---
 ## Resource class
 
-संसाधन प्रकार के साथ एक्सलिंक का मूल सार वर्ग।
+Xlink के रिसोर्स प्रकार के साथ बेस एब्स्ट्रैक्ट क्लास।
 
 ```csharp
 public abstract class Resource : Xlink
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Resource](resource/)() | का एक नया उदाहरण शुरू करता है`Resource` वर्ग. |
+| [Resource](resource)() | एक नया उदाहरण प्रारंभ करता है [`Resource`](../resource) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/resource/id/) { get; set; } | संसाधन की आईडी प्राप्त या सेट करता है। |
-| [Label](../../aspose.finance.xbrl/resource/label/) { get; set; } | संसाधन का लेबल प्राप्त या सेट करता है। |
-| [Role](../../aspose.finance.xbrl/resource/role/) { get; set; } | संसाधन की भूमिका प्राप्त या सेट करता है। |
-| [Title](../../aspose.finance.xbrl/resource/title/) { get; set; } | संसाधन का शीर्षक प्राप्त या सेट करता है। |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | लिंक प्रकार प्राप्त करता है। |
+| [Id](../../aspose.finance.xbrl/resource/id) { get; set; } | संसाधन की आईडी प्राप्त करता है या सेट करता है। |
+| [Label](../../aspose.finance.xbrl/resource/label) { get; set; } | संसाधन का लेबल प्राप्त करता है या सेट करता है। |
+| [Role](../../aspose.finance.xbrl/resource/role) { get; set; } | संसाधन की भूमिका प्राप्त करता है या सेट करता है। |
+| [Title](../../aspose.finance.xbrl/resource/title) { get; set; } | संसाधन का शीर्षक प्राप्त करता है या सेट करता है। |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | प्राप्त करता है लिंक प्रकार। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Xlink](../xlink/)
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* class [Xlink](../xlink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: Investment401k.Investment401kSummary
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. ह जत है य सेट करत हैInvestment401kSummary .
+title: "Investment401kSummary"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Investment401kSummaryaspose.finance.ofx.investment/investment401k/investment401ksummary को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.investment/investment401k/investment401ksummary/
 ---
 ## Investment401k.Investment401kSummary property
 
-हो जाता है या सेट करता है`Investment401kSummary` .
+`Investment401kSummary` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Investment401kSummary Investment401kSummary { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Investment401kSummary](../../investment401ksummary/)
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [Investment401kSummary](../../investment401ksummary)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

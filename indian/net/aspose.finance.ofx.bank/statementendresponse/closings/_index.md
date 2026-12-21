@@ -1,24 +1,24 @@
 ---
-title: StatementEndResponse.Closings
-second_title: Aspose.Finance for .NET API Reference
-description: StatementEndResponse संपत्त. क संग्रह प्रप्त य सेट करत हैClosing .
+title: "समापन"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है संग्रह Closingaspose.finance.ofx.bank/closing."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/statementendresponse/closings/
 ---
 ## StatementEndResponse.Closings property
 
-का संग्रह प्राप्त या सेट करता है[`Closing`](../../closing/) .
+प्राप्त करता है या सेट करता है संग्रह [`Closing`](../../closing).
 
 ```csharp
 public List<Closing> Closings { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Closing](../../closing/)
-* class [StatementEndResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementendresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* class [StatementEndResponse](../../statementendresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

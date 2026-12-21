@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.Facts
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance संपत्त. क संग्रह प्रप्त करत हैFact XBRL उदहरण में ऑब्जेक्ट.
+title: "तथ्य"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "XBRL instance में Factaspose.finance.xbrl/fact ऑब्जेक्ट्स का संग्रह प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/facts/
 ---
 ## XbrlInstance.Facts property
 
-का संग्रह प्राप्त करता है[`Fact`](../../fact/) XBRL उदाहरण में ऑब्जेक्ट.
+XBRL instance में [`Fact`](../../fact) ऑब्जेक्ट्स का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<Fact> Facts { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Fact](../../fact/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

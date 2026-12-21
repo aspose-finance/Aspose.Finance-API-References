@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.DateAsOf
-second_title: Aspose.Finance for .NET API Reference
-description: LoanInterestType संपत्त. रुच जनकर क तथ और समय प्रप्त य सेट करत है
+title: "DateAsOf"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ब्याज जानकारी की तिथि और समय प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/loaninteresttype/dateasof/
 ---
 ## LoanInterestType.DateAsOf property
 
-रुचि जानकारी की तिथि और समय प्राप्त या सेट करता है।
+ब्याज जानकारी की तिथि और समय प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanInterestType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../loaninteresttype/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

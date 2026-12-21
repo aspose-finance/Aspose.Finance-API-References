@@ -1,23 +1,23 @@
 ---
-title: Tax1098T_V100.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098T_V100 संपत्त. हस्ट सर्वर द्वर फर्म क संप गई आईड प्रप्त य सेट करत है
+title: "ServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "फ़ॉर्म को होस्ट सर्वर द्वारा सौंपा गया आईडी प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 150
 url: /hi/net/aspose.finance.ofx.tax1098/tax1098t_v100/serverid/
 ---
 ## Tax1098T_V100.ServerId property
 
-होस्ट सर्वर द्वारा फॉर्म को सौंपी गई आईडी प्राप्त या सेट करता है।
+फ़ॉर्म को होस्ट सर्वर द्वारा सौंपा गया आईडी प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1098T_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

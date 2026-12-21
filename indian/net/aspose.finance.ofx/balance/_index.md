@@ -1,39 +1,39 @@
 ---
-title: Class Balance
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Balance कक्ष. कई प्रतक्रयएं वत्तय संस्थओं क प्रतक्रय के हस्से के रूप में शेष जनकर क मनमन सेट भेजने क अनुमत देत हैं उदहरण के लए एक बैंक स्टेटमेंट डउनलड वत्तय संस्थएं बकय रश भुगतन क तरखं ब्यज दरं आद पर जनकर भेजन चह सकत हैं
+title: "बैलेंस"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कई प्रतिक्रियाएँ वित्तीय संस्थाओं (FIs) को प्रतिक्रिया के हिस्से के रूप में बैलेंस जानकारी का एक मनमाना सेट भेजने की अनुमति देती हैं, उदाहरण के लिए बैंक स्टेटमेंट डाउनलोड। वित्तीय संस्थाएँ बकाया बैलेंस, भुगतान तिथियों, ब्याज दरों आदि की जानकारी भेजना चाह सकती हैं।"
 type: docs
 weight: 230
 url: /hi/net/aspose.finance.ofx/balance/
 ---
 ## Balance class
 
-कई प्रतिक्रियाएं वित्तीय संस्थाओं को प्रतिक्रिया के हिस्से के रूप में शेष जानकारी का मनमाना सेट भेजने की अनुमति देती हैं, उदाहरण के लिए एक बैंक स्टेटमेंट डाउनलोड। वित्तीय संस्थाएं बकाया राशि, भुगतान की तारीखों, ब्याज दरों आदि पर जानकारी भेजना चाह सकती हैं।
+कई प्रतिक्रियाएँ वित्तीय संस्थानों को प्रतिक्रिया के भाग के रूप में बैलेंस जानकारी का मनमाना सेट भेजने की अनुमति देती हैं, उदाहरण के लिए बैंक स्टेटमेंट डाउनलोड। वित्तीय संस्थान बकाया शेष, भुगतान तिथियों, ब्याज दरों आदि की जानकारी भेजना चाह सकते हैं।
 
 ```csharp
 public class Balance
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Balance](balance/)() | का एक नया उदाहरण शुरू करता है`Balance` वर्ग. |
+| [Balance](balance)() | एक नया उदाहरण प्रारंभ करता है [`Balance`](../balance) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BalanceType](../../aspose.finance.ofx/balance/balancetype/) { get; set; } | बैलेंस प्रकार प्राप्त या सेट करता है। |
-| [Currency](../../aspose.finance.ofx/balance/currency/) { get; set; } | मुद्रा प्राप्त या सेट करता है। |
-| [DateAsOf](../../aspose.finance.ofx/balance/dateasof/) { get; set; } | दी गई शेष राशि की प्रभावी तिथि प्राप्त या सेट करता है। |
-| [Description](../../aspose.finance.ofx/balance/description/) { get; set; } | बैलेंस विवरण प्राप्त या सेट करता है। |
-| [Name](../../aspose.finance.ofx/balance/name/) { get; set; } | बैलेंस नाम प्राप्त या सेट करता है |
-| [Value](../../aspose.finance.ofx/balance/value/) { get; set; } | बैलेंस वैल्यू प्राप्त या सेट करता है। |
+| [BalanceType](../../aspose.finance.ofx/balance/balancetype) { get; set; } | बैलेंस प्रकार को प्राप्त करता है या सेट करता है। |
+| [Currency](../../aspose.finance.ofx/balance/currency) { get; set; } | मुद्रा को प्राप्त करता है या सेट करता है। |
+| [DateAsOf](../../aspose.finance.ofx/balance/dateasof) { get; set; } | दिए गए बैलेंस की प्रभावी तिथि को प्राप्त करता है या सेट करता है। |
+| [Description](../../aspose.finance.ofx/balance/description) { get; set; } | बैलेंस विवरण को प्राप्त करता है या सेट करता है। |
+| [Name](../../aspose.finance.ofx/balance/name) { get; set; } | बैलेंस नाम को प्राप्त करता है या सेट करता है |
+| [Value](../../aspose.finance.ofx/balance/value) { get; set; } | बैलेंस मान को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

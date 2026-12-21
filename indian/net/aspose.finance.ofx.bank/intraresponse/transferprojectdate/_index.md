@@ -1,23 +1,23 @@
 ---
-title: IntraResponse.TransferProjectDate
-second_title: Aspose.Finance for .NET API Reference
-description: IntraResponse संपत्त. स्थनंतरण क अनुमनत तथ प्रप्त य सेट करत है
+title: "स्थानांतरण परियोजना तिथि"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ट्रांसफ़र की अनुमानित तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.bank/intraresponse/transferprojectdate/
 ---
 ## IntraResponse.TransferProjectDate property
 
-स्थानांतरण की अनुमानित तिथि प्राप्त या सेट करता है।
+ट्रांसफ़र की अनुमानित तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string TransferProjectDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

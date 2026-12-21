@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.Url
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileResponse संपत्त. FI डेट भेजने के लए नहं के बरे में समन्य जनकर के लए URL प्रप्त य सेट करत है
+title: "यूआरएल"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है FI के बारे में सामान्य जानकारी के लिए URL, डेटा भेजने के लिए नहीं."
 type: docs
 weight: 170
 url: /hi/net/aspose.finance.ofx.profile/profileresponse/url/
 ---
 ## ProfileResponse.Url property
 
-FI (डेटा भेजने के लिए नहीं) के बारे में सामान्य जानकारी के लिए URL प्राप्त या सेट करता है।
+FI के बारे में सामान्य जानकारी के लिए URL को प्राप्त करता है या सेट करता है (डेटा भेजने के लिए नहीं)।
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

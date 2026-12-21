@@ -1,31 +1,31 @@
 ---
-title: Enum CheckStatusEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.CheckStatusEnum एनुम. स्थत क जँच करें
+title: "CheckStatusEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "चेक स्टेटस enum।"
 type: docs
 weight: 400
 url: /hi/net/aspose.finance.ofx.bank/checkstatusenum/
 ---
 ## CheckStatusEnum enumeration
 
-स्थिति की जाँच करें।
+चेक स्टेटस enum।
 
 ```csharp
 public enum CheckStatusEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| Status0 | `0` | ठीक |
+| Status0 | `0` | OK |
 | Status1 | `1` | अस्वीकृत |
 | Status100 | `2` | चेक नहीं मिला |
-| Status101 | `3` | चेक पहले ही पोस्ट किया जा चुका है |
+| Status101 | `3` | चेक पहले ही पोस्ट किया गया |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

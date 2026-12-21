@@ -1,23 +1,23 @@
 ---
-title: Tax1099TransactionRequest.Tax1099TransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099TransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैTax1099TransactionRequest वर्ग.
+title: "Tax1099TransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest क्लास का नया उदाहरण आरंभ करता है."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099transactionrequest/
 ---
 ## Tax1099TransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`Tax1099TransactionRequest`](../) वर्ग.
+[`Tax1099TransactionRequest`](../../tax1099transactionrequest) क्लास का नया उदाहरण आरंभ करता है.
 
 ```csharp
 public Tax1099TransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099TransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099transactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099TransactionRequest](../../tax1099transactionrequest)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099transactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

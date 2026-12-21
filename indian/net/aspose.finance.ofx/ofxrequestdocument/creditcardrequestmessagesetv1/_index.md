@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.CreditcardRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Reference
-description: OfxRequestDocument संपत्त. ह जत है य सेट करत हैCreditcardRequestMessageSetV1 .
+title: "CreditcardRequestMessageSetV1"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है CreditcardRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1/
 ---
 ## OfxRequestDocument.CreditcardRequestMessageSetV1 property
 
-हो जाता है या सेट करता है`CreditcardRequestMessageSetV1` .
+प्राप्त करता है या सेट करता है `CreditcardRequestMessageSetV1`।
 
 ```csharp
 public CreditcardRequestMessageSetV1 CreditcardRequestMessageSetV1 { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* सभा [Aspose.Finance](../../../)
+* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

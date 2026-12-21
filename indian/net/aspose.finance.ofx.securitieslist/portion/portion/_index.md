@@ -1,23 +1,23 @@
 ---
-title: Portion.Portion
-second_title: Aspose.Finance for .NET API Reference
-description: Portion नर्मत. क एक नय उदहरण शुरू करत हैPortion वर्ग.
+title: "हिस्सा"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Portionaspose.finance.ofx.securitieslist/portion क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.securitieslist/portion/portion/
 ---
 ## Portion constructor
 
-का एक नया उदाहरण शुरू करता है[`Portion`](../) वर्ग.
+[`Portion`](../../portion) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Portion()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Portion](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../portion/)
-* सभा [Aspose.Finance](../../../)
+* class [Portion](../../portion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../portion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

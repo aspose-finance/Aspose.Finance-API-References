@@ -1,35 +1,35 @@
 ---
-title: Class VestInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.VestInfo कक्ष. वेस्ट परवर्तन दनंक कस वशेष अतत वर्तमन य भवष्य क तरख के रूप में नहत प्रतशत प्रदन करत है
+title: "VestInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "वेस्ट परिवर्तन तिथियां। किसी भी विशेष पिछले, वर्तमान या भविष्य की तिथि के अनुसार वेस्टिंग प्रतिशत प्रदान करता है।"
 type: docs
 weight: 3600
 url: /hi/net/aspose.finance.ofx.investment/vestinfo/
 ---
 ## VestInfo class
 
-वेस्ट परिवर्तन दिनांक। किसी विशेष अतीत, वर्तमान, या भविष्य की तारीख के रूप में निहित प्रतिशत प्रदान करता है।
+Vest परिवर्तन तिथियाँ। किसी भी विशेष पिछले, वर्तमान, या भविष्य की तिथि के अनुसार vesting प्रतिशत प्रदान करता है।
 
 ```csharp
 public class VestInfo
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [VestInfo](vestinfo/)() | का एक नया उदाहरण शुरू करता है`VestInfo` वर्ग. |
+| [VestInfo](vestinfo)() | एक नया उदाहरण प्रारंभ करता है [`VestInfo`](../vestinfo) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate/) { get; set; } | उस तिथि को प्राप्त या सेट करता है जिस पर निहित प्रतिशत में परिवर्तन होता है। डिफ़ॉल्ट यह है कि निहित प्रतिशत वर्तमान तिथि पर लागू होता है। |
-| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent/) { get; set; } | संबंधित तिथि के अनुसार अनुमानित निहित प्रतिशत प्राप्त या सेट करता है। |
+| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate) { get; set; } | वेस्टिंग प्रतिशत बदलने की तिथि प्राप्त करता है या सेट करता है। डिफ़ॉल्ट रूप में वेस्टेड प्रतिशत वर्तमान तिथि पर लागू होता है। |
+| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent) { get; set; } | संबंधित तिथि के अनुसार अनुमानित वेस्टेड प्रतिशत प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

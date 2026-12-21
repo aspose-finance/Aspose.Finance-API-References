@@ -1,24 +1,24 @@
 ---
-title: StopCheckRequest.CheckInfo
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckRequest संपत्त. चेक जनकर प्रप्त य सेट करत हैCheckRange यCheckDescription .
+title: "CheckInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "CheckRangeaspose.finance.ofx.bank/checkrange या CheckDescriptionaspose.finance.ofx.bank/checkdescription की चेक जानकारी सेट या प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/stopcheckrequest/checkinfo/
 ---
 ## StopCheckRequest.CheckInfo property
 
-चेक जानकारी प्राप्त या सेट करता है,[`CheckRange`](../../checkrange/) या[`CheckDescription`](../../checkdescription/) .
+चेक जानकारी, [`CheckRange`](../../checkrange) या [`CheckDescription`](../../checkdescription) को सेट या प्राप्त करता है।
 
 ```csharp
 public AbstractCheckInfo CheckInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractCheckInfo](../../abstractcheckinfo/)
-* class [StopCheckRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractCheckInfo](../../abstractcheckinfo)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: AbstractPositionBase.InvestmentPosition
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractPositionBase संपत्त. ह जत है य सेट करत हैInvestmentPosition .
+title: "InvestmentPosition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/abstractpositionbase/investmentposition/
 ---
 ## AbstractPositionBase.InvestmentPosition property
 
-हो जाता है या सेट करता है`InvestmentPosition` .
+प्राप्त करता है या सेट करता है `InvestmentPosition`.
 
 ```csharp
 public InvestmentPosition InvestmentPosition { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentPosition](../../investmentposition/)
-* class [AbstractPositionBase](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../abstractpositionbase/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* class [AbstractPositionBase](../../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractpositionbase)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

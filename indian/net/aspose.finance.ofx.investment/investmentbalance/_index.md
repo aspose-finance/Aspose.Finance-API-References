@@ -1,38 +1,38 @@
 ---
-title: Class InvestmentBalance
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentBalance कक्ष. नवेश शेष वर्ग
+title: "InvestmentBalance"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश बैलेंस क्लास।"
 type: docs
 weight: 2930
 url: /hi/net/aspose.finance.ofx.investment/investmentbalance/
 ---
 ## InvestmentBalance class
 
-निवेश शेष वर्ग।
+निवेश बैलेंस क्लास।
 
 ```csharp
 public class InvestmentBalance
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentBalance](investmentbalance/)() | का एक नया उदाहरण शुरू करता है`InvestmentBalance` वर्ग. |
+| [InvestmentBalance](investmentbalance)() | एक नया उदाहरण आरंभ करता है [`InvestmentBalance`](../investmentbalance) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [AvailableCash](../../aspose.finance.ofx.investment/investmentbalance/availablecash/) { get; set; } | सभी उप-खातों में नकद शेष राशि प्राप्त या सेट करता है। स्वीप फंड शामिल होना चाहिए। |
-| [BalanceList](../../aspose.finance.ofx.investment/investmentbalance/balancelist/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`Balance`](../../aspose.finance.ofx/balance/) . |
-| [BuyPower](../../aspose.finance.ofx.investment/investmentbalance/buypower/) { get; set; } | क्रय शक्ति प्राप्त या सेट करता है। |
-| [MarginBalance](../../aspose.finance.ofx.investment/investmentbalance/marginbalance/) { get; set; } | मार्जिन बैलेंस प्राप्त या सेट करता है। धनात्मक शेष राशि धनात्मक नकदी शेष दर्शाती है, जबकि a ऋणात्मक शेष राशि दर्शाती है कि ग्राहक ने धन उधार लिया है. |
-| [ShortBalance](../../aspose.finance.ofx.investment/investmentbalance/shortbalance/) { get; set; } | सभी शॉर्ट पोजीशन का बाजार मूल्य प्राप्त या सेट करता है। यह एक धनात्मक संतुलन है. |
+| [AvailableCash](../../aspose.finance.ofx.investment/investmentbalance/availablecash) { get; set; } | सभी सब-एकाउंट्स में नकद शेष को प्राप्त करता है या सेट करता है। इसमें स्वीप फंड्स शामिल होने चाहिए। |
+| [BalanceList](../../aspose.finance.ofx.investment/investmentbalance/balancelist) { get; set; } | प्राप्त करता है या सेट करता है [`Balance`](../../aspose.finance.ofx/balance) का संग्रह। |
+| [BuyPower](../../aspose.finance.ofx.investment/investmentbalance/buypower) { get; set; } | खरीद शक्ति को प्राप्त करता है या सेट करता है। |
+| [MarginBalance](../../aspose.finance.ofx.investment/investmentbalance/marginbalance) { get; set; } | मार्जिन बैलेंस को प्राप्त करता है या सेट करता है। सकारात्मक बैलेंस एक सकारात्मक नकद बैलेंस दर्शाता है, जबकि नकारात्मक बैलेंस दर्शाता है कि ग्राहक ने धन उधार लिया है। |
+| [ShortBalance](../../aspose.finance.ofx.investment/investmentbalance/shortbalance) { get; set; } | सभी शॉर्ट पोजीशन्स के बाजार मूल्य को प्राप्त करता है या सेट करता है। यह एक सकारात्मक बैलेंस है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

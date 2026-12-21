@@ -1,23 +1,23 @@
 ---
-title: Transfer.Transfer
-second_title: Aspose.Finance for .NET API Reference
-description: Transfer नर्मत. क एक नय उदहरण शुरू करत हैTransfer वर्ग.
+title: "स्थानांतरण"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है Transferaspose.finance.ofx.investment/transfer क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/transfer/transfer/
 ---
 ## Transfer constructor
 
-का एक नया उदाहरण शुरू करता है[`Transfer`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Transfer`](../../transfer) क्लास।
 
 ```csharp
 public Transfer()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Transfer](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../transfer/)
-* सभा [Aspose.Finance](../../../)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

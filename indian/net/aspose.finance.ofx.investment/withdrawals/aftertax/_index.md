@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.AfterTax
-second_title: Aspose.Finance for .NET API Reference
-description: Withdrawals संपत्त. कर नकस के बद ह जत है य सेट करत है
+title: "AfterTax"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कर के बाद निकासी को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/withdrawals/aftertax/
 ---
 ## Withdrawals.AfterTax property
 
-कर निकासी के बाद हो जाता है या सेट करता है।
+कर के बाद निकासी को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Withdrawals](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* सभा [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

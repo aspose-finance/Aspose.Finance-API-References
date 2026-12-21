@@ -1,35 +1,35 @@
 ---
-title: Class IntraCancellationRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraCancellationRequest कक्ष. इंट्रबैंक स्थनंतरण रद्दकरण अनुरध वर्ग.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंट्राबैंक ट्रांसफर रद्दीकरण अनुरोध वर्ग।"
 type: docs
 weight: 430
 url: /hi/net/aspose.finance.ofx.bank/intracancellationrequest/
 ---
 ## IntraCancellationRequest class
 
-इंट्राबैंक स्थानांतरण रद्दीकरण अनुरोध वर्ग.
+इंट्राबैंक ट्रांसफर रद्दीकरण अनुरोध वर्ग।
 
 ```csharp
 public class IntraCancellationRequest : AbstractIntraRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [IntraCancellationRequest](intracancellationrequest/)() | का एक नया उदाहरण शुरू करता है`IntraCancellationRequest` वर्ग. |
+| [IntraCancellationRequest](intracancellationrequest)() | एक नया उदाहरण प्रारंभ करता है [`IntraCancellationRequest`](../intracancellationrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intracancellationrequest/serverid/) { get; set; } | उस स्थानांतरण की आईडी प्राप्त या सेट करता है जिसे उपयोगकर्ता रद्द करना चाहता है। |
+| [ServerId](../../aspose.finance.ofx.bank/intracancellationrequest/serverid) { get; set; } | उपयोगकर्ता द्वारा रद्द करने के लिए इच्छित ट्रांसफ़र की ID सेट या प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

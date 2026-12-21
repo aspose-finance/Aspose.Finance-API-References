@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.CreditCard
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.CreditCard"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
 description: 
 type: docs
 weight: 70
@@ -8,18 +8,18 @@ url: /hi/net/aspose.finance.ofx.creditcard/
 ---
 
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [CreditCardClosing](./creditcardclosing/) | क्रेडिट कार्ड खाता स्टेटमेंट क्लोजिंग जानकारी का वर्णन करने के लिए क्रेडिट कार्ड क्लोजिंग क्लास का उपयोग करता है। |
-| [CreditCardStatementEndRequest](./creditcardstatementendrequest/) | क्रेडिट कार्ड क्लोजिंग स्टेटमेंट अनुरोध क्लास. |
-| [CreditCardStatementEndResponse](./creditcardstatementendresponse/) | क्रेडिट कार्ड क्लोजिंग स्टेटमेंट रिस्पांस क्लास। |
-| [CreditCardStatementEndTransactionRequest](./creditcardstatementendtransactionrequest/) | क्रेडिट कार्ड समापन विवरण लेनदेन अनुरोध वर्ग. |
-| [CreditCardStatementEndTransactionResponse](./creditcardstatementendtransactionresponse/) | क्रेडिट कार्ड क्लोजिंग स्टेटमेंट ट्रांजैक्शन रिस्पांस क्लास. |
-| [CreditCardStatementRequest](./creditcardstatementrequest/) | क्रेडिट कार्ड डाउनलोड अनुरोध शब्दार्थ रूप से बैंक स्टेटमेंट डाउनलोड अनुरोध के समान है। |
-| [CreditCardStatementResponse](./creditcardstatementresponse/) | क्रेडिट कार्ड डाउनलोड प्रतिक्रिया वर्ग. |
-| [CreditCardStatementTransactionRequest](./creditcardstatementtransactionrequest/) | क्रेडिट कार्ड डाउनलोड लेनदेन अनुरोध वर्ग. |
-| [CreditCardStatementTransactionResponse](./creditcardstatementtransactionresponse/) | क्रेडिट कार्ड डाउनलोड लेनदेन प्रतिक्रिया वर्ग. |
+| [CreditCardClosing](./creditcardclosing) | एक क्रेडिट कार्ड खाता CreditCardClosing क्लास का उपयोग करके स्टेटमेंट क्लोजिंग जानकारी का वर्णन करता है। |
+| [CreditCardStatementEndRequest](./creditcardstatementendrequest) | क्रेडिट कार्ड क्लोज़िंग स्टेटमेंट अनुरोध वर्ग. |
+| [CreditCardStatementEndResponse](./creditcardstatementendresponse) | क्रेडिट कार्ड क्लोज़िंग स्टेटमेंट प्रतिक्रिया वर्ग. |
+| [CreditCardStatementEndTransactionRequest](./creditcardstatementendtransactionrequest) | क्रेडिट कार्ड क्लोज़िंग स्टेटमेंट लेनदेन अनुरोध वर्ग. |
+| [CreditCardStatementEndTransactionResponse](./creditcardstatementendtransactionresponse) | क्रेडिट कार्ड क्लोज़िंग स्टेटमेंट लेनदेन प्रतिक्रिया वर्ग. |
+| [CreditCardStatementRequest](./creditcardstatementrequest) | क्रेडिट कार्ड डाउनलोड अनुरोध का अर्थात्मक रूप से बैंक स्टेटमेंट डाउनलोड अनुरोध के समान है. |
+| [CreditCardStatementResponse](./creditcardstatementresponse) | क्रेडिट कार्ड डाउनलोड प्रतिक्रिया वर्ग. |
+| [CreditCardStatementTransactionRequest](./creditcardstatementtransactionrequest) | क्रेडिट कार्ड डाउनलोड लेनदेन अनुरोध वर्ग. |
+| [CreditCardStatementTransactionResponse](./creditcardstatementtransactionresponse) | क्रेडिट कार्ड डाउनलोड लेनदेन प्रतिक्रिया वर्ग. |
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

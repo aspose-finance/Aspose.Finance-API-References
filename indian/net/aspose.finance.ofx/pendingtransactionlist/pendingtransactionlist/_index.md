@@ -1,23 +1,23 @@
 ---
-title: PendingTransactionList.PendingTransactionList
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransactionList नर्मत. क एक नय उदहरण शुरू करत हैPendingTransactionList वर्ग.
+title: "PendingTransactionList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PendingTransactionListaspose.finance.ofx/pendingtransactionlist क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactionlist/
 ---
 ## PendingTransactionList constructor
 
-का एक नया उदाहरण शुरू करता है[`PendingTransactionList`](../) वर्ग.
+[`PendingTransactionList`](../../pendingtransactionlist) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public PendingTransactionList()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PendingTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

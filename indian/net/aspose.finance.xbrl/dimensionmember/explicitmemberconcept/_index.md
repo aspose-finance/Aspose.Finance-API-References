@@ -1,24 +1,24 @@
 ---
-title: DimensionMember.ExplicitMemberConcept
-second_title: Aspose.Finance for .NET API Reference
-description: DimensionMember संपत्त. सदस्य अवधरण प्रप्त करत है यद यह एक स्पष्ट आयम सदस्य है
+title: "ExplicitMemberConcept"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि यह एक स्पष्ट आयाम सदस्य है तो सदस्य अवधारणा प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/dimensionmember/explicitmemberconcept/
 ---
 ## DimensionMember.ExplicitMemberConcept property
 
-सदस्य अवधारणा प्राप्त करता है यदि यह एक स्पष्ट आयाम सदस्य है।
+यदि यह एक स्पष्ट डायमेंशन सदस्य है तो सदस्य कॉन्सेप्ट प्राप्त करता है।
 
 ```csharp
 public Concept ExplicitMemberConcept { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../dimensionmember/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

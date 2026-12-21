@@ -1,23 +1,23 @@
 ---
-title: StocksBonds.StockBondGrossLess
-second_title: Aspose.Finance for .NET API Reference
-description: StocksBonds संपत्त. कमशन और ऑप्शन प्रमयम घटकर सकल आय प्रप्त य सेट करत है
+title: "StockBondGrossLess"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सकल आय प्राप्त करता है या सेट करता है, जिसमें कमीशन और विकल्प प्रीमियम घटाए गए हैं।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/
 ---
 ## StocksBonds.StockBondGrossLess property
 
-कमीशन और ऑप्शन प्रीमियम घटाकर सकल आय प्राप्त या सेट करता है।
+सकल आय प्राप्त करता है या सेट करता है, जिसमें कमीशन और विकल्प प्रीमियम घटाए गए हैं।
 
 ```csharp
 public bool StockBondGrossLess { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StocksBonds](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../stocksbonds/)
-* सभा [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

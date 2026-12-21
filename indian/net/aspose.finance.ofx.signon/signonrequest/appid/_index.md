@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AppId
-second_title: Aspose.Finance for .NET API Reference
-description: SignonRequest संपत्त. क्लइंट एप्लकेशन क आईड प्रप्त य सेट करत है
+title: "AppId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्लाइंट एप्लिकेशन की ID को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.signon/signonrequest/appid/
 ---
 ## SignonRequest.AppId property
 
-क्लाइंट एप्लिकेशन की आईडी प्राप्त या सेट करता है
+क्लाइंट एप्लिकेशन की ID को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string AppId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.ExportToXbrl
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. xbrl फ़इल में नर्यत करें
+title: "ExportToXbrl"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "xbrl फ़ाइल में निर्यात करता है।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
 ---
 ## ExportToXbrl(string) {#exporttoxbrl_2}
 
-xbrl फ़ाइल में निर्यात करें।
+xbrl फ़ाइल में निर्यात करता है।
 
 ```csharp
 public void ExportToXbrl(string fileName)
@@ -16,19 +16,19 @@ public void ExportToXbrl(string fileName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | String | xbrl दस्तावेज़ फ़ाइल नाम। |
+| fileName | String | xbrl दस्तावेज़ फ़ाइल का नाम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ExportToXbrl(Stream) {#exporttoxbrl_1}
 
-xbrl स्ट्रीम में निर्यात करें।
+xbrl स्ट्रीम में निर्यात करता है।
 
 ```csharp
 public void ExportToXbrl(Stream stream)
@@ -36,33 +36,33 @@ public void ExportToXbrl(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| fileName | Stream | Xbrl दस्तावेज़ फ़ाइल स्ट्रीम। |
+| fileName | स्ट्रीम | xbrl दस्तावेज़ फ़ाइल स्ट्रीम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ExportToXbrl() {#exporttoxbrl}
 
-XbrlDocument ऑब्जेक्ट में निर्यात करें।
+XbrlDocument ऑब्जेक्ट में निर्यात करता है।
 
 ```csharp
 public XbrlDocument ExportToXbrl()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-XbrlDocument वस्तु।
+XbrlDocument ऑब्जेक्ट।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

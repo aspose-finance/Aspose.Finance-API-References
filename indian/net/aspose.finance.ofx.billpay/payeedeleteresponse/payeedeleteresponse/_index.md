@@ -1,23 +1,23 @@
 ---
-title: PayeeDeleteResponse.PayeeDeleteResponse
-second_title: Aspose.Finance for .NET API Reference
-description: PayeeDeleteResponse नर्मत. क एक नय उदहरण शुरू करत हैPayeeDeleteResponse वर्ग.
+title: "PayeeDeleteResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/payeedeleteresponse/payeedeleteresponse/
 ---
 ## PayeeDeleteResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`PayeeDeleteResponse`](../) वर्ग.
+[`PayeeDeleteResponse`](../../payeedeleteresponse) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public PayeeDeleteResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PayeeDeleteResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../payeedeleteresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PayeeDeleteResponse](../../payeedeleteresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleteresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

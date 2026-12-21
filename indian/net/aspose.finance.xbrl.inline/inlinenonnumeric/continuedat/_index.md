@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.ContinuedAt
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonnumeric संपत्त. क नरंतरत संदर्भ आईड प्रप्त य सेट करत हैInlineNonnumeric .
+title: "ContinuedAt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric का निरंतरता रेफ़रेंस आईडी प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl.inline/inlinenonnumeric/continuedat/
 ---
 ## InlineNonnumeric.ContinuedAt property
 
-की निरंतरता संदर्भ आईडी प्राप्त या सेट करता है[`InlineNonnumeric`](../) .
+`[`InlineNonnumeric`](../../inlinenonnumeric)` का निरंतरता रेफ़रेंस आईडी प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ContinuedAt { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineNonnumeric](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

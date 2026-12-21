@@ -1,23 +1,23 @@
 ---
-title: YearToDate.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: YearToDate संपत्त. इस वर्षदरतरख क जनकर के लए अंतम तथ प्रप्त य सेट करत है
+title: "EndDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेता है या सेट करता है इस वर्ष‑तक जानकारी की समाप्ति तिथि को।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.investment/yeartodate/enddate/
 ---
 ## YearToDate.EndDate property
 
-इस वर्ष-दर-तारीख की जानकारी के लिए अंतिम तिथि प्राप्त या सेट करता है।
+लेता है या सेट करता है इस वर्ष‑तक जानकारी की समाप्ति तिथि को।
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [YearToDate](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* सभा [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

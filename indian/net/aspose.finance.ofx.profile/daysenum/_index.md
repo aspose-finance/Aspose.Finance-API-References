@@ -1,22 +1,22 @@
 ---
-title: Enum DaysEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.DaysEnum एनुम. सप्तह क दन एनम
+title: "DaysEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सप्ताह के दिन का एनीम।"
 type: docs
 weight: 4480
 url: /hi/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-सप्ताह का दिन एनम।
+सप्ताह के दिन का एनीम।
 
 ```csharp
 public enum DaysEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
 | MONDAY | `0` | सोमवार |
 | TUESDAY | `1` | मंगलवार |
@@ -26,9 +26,9 @@ public enum DaysEnum
 | SATURDAY | `5` | शनिवार |
 | SUNDAY | `6` | रविवार |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

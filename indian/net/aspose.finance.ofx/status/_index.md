@@ -1,36 +1,36 @@
 ---
-title: Class Status
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Status कक्ष. वर्ग रपर्ट करने में त्रुट.
+title: "स्थिति"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "त्रुटि रिपोर्टिंग वर्ग।"
 type: docs
 weight: 5740
 url: /hi/net/aspose.finance.ofx/status/
 ---
 ## Status class
 
-वर्ग रिपोर्ट करने में त्रुटि.
+त्रुटि रिपोर्टिंग वर्ग।
 
 ```csharp
 public class Status
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [Status](status/)() | का एक नया उदाहरण शुरू करता है`Status` वर्ग. |
+| [Status](status)() | एक नया उदाहरण प्रारंभ करता है [`Status`](../status) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code/) { get; set; } | त्रुटि कोड प्राप्त या सेट करता है। |
-| [Message](../../aspose.finance.ofx/status/message/) { get; set; } | FI से शाब्दिक विवरण प्राप्त या सेट करता है। |
-| [Severity](../../aspose.finance.ofx/status/severity/) { get; set; } | त्रुटि की गंभीरता को प्राप्त या सेट करता है। |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | त्रुटि कोड को प्राप्त करता है या सेट करता है। |
+| [Message](../../aspose.finance.ofx/status/message) { get; set; } | FI से पाठ्य स्पष्टीकरण को प्राप्त करता है या सेट करता है। |
+| [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | त्रुटि की गंभीरता को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

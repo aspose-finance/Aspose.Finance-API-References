@@ -1,37 +1,37 @@
 ---
-title: Class ExtendedPayment
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.BillPay.ExtendedPayment कक्ष. वर्ग कई चलनं में भुगतन लगू करने के लए प्रप्तकर्त क जनकर प्रदन करत है यह चलन डेट के इलेक्ट्रनक प्रसंस्करण क अनुमत देने के लए संरचत है और कई चलनं के सथसथ प्रत चलन कई पंक्त वस्तुओं क नर्दष्ट करने क अनुमत देत है
+title: "ExtendedPayment"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह क्लास प्राप्तकर्ता को कई चालानों में भुगतान लागू करने की जानकारी प्रदान करती है। यह चालान डेटा की इलेक्ट्रॉनिक प्रोसेसिंग की अनुमति देने के लिए संरचित है और कई चालानों तथा प्रत्येक चालान में कई लाइन आइटम निर्दिष्ट करने की सुविधा देती है।"
 type: docs
 weight: 910
 url: /hi/net/aspose.finance.ofx.billpay/extendedpayment/
 ---
 ## ExtendedPayment class
 
-वर्ग कई चालानों में भुगतान लागू करने के लिए प्राप्तकर्ता को जानकारी प्रदान करता है। यह चालान डेटा के इलेक्ट्रॉनिक प्रसंस्करण की अनुमति देने के लिए संरचित है, और कई चालानों के साथ-साथ प्रति चालान कई पंक्ति वस्तुओं को निर्दिष्ट करने की अनुमति देता है।
+यह क्लास payee को कई इनवॉइस पर भुगतान लागू करने की जानकारी प्रदान करती है। यह इनवॉइस डेटा के इलेक्ट्रॉनिक प्रोसेसिंग की अनुमति देने के लिए संरचित है, और कई इनवॉइस तथा प्रत्येक इनवॉइस में कई लाइन आइटम निर्दिष्ट करने की सुविधा देती है।
 
 ```csharp
 public class ExtendedPayment
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ExtendedPayment](extendedpayment/)() | का एक नया उदाहरण शुरू करता है`ExtendedPayment` वर्ग. |
+| [ExtendedPayment](extendedpayment)() | एक नया उदाहरण प्रारंभ करता है [`ExtendedPayment`](../extendedpayment) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ExtendedPaymentCheck](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentcheck/) { get; set; } | इस भुगतान के लिए उपयोग करने के लिए चेक नंबर प्राप्त या सेट करता है। |
-| [ExtendedPaymentDescription](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentdescription/) { get; set; } | भुगतान के साथ संवाद करने के लिए निःशुल्क टेक्स्ट प्राप्त या सेट करता है। |
-| [ExtendedPaymentFor](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentfor/) { get; set; } | प्राप्त या सेट करता है कि भुगतान किसी व्यक्ति या व्यवसाय खाते के लिए है या नहीं। यह भुगतान प्रोसेसर को उपभोक्ताओं या व्यवसायों के लिए उपयुक्त पते पर भुगतान भेजने की अनुमति देता है। |
-| [ExtendedPaymentInvoice](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice/) { get; set; } | हो जाता है या सेट करता है[`ExtendedPaymentInvoice`](./extendedpaymentinvoice/) . |
+| [ExtendedPaymentCheck](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentcheck) { get; set; } | इस भुगतान के लिए उपयोग किए जाने वाले चेक नंबर को प्राप्त करता है या सेट करता है। |
+| [ExtendedPaymentDescription](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentdescription) { get; set; } | भुगतान के साथ संवाद करने के लिए मुक्त पाठ को प्राप्त करता है या सेट करता है। |
+| [ExtendedPaymentFor](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentfor) { get; set; } | भुगतान व्यक्तिगत या व्यावसायिक खाते के लिए है या नहीं, इसे प्राप्त करता है या सेट करता है। यह भुगतान प्रोसेसर को उपभोक्ताओं या व्यवसायों के लिए उपयुक्त पते पर भुगतान भेजने की अनुमति देता है। |
+| [ExtendedPaymentInvoice](../../aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice) { get; set; } | [`ExtendedPaymentInvoice`](./extendedpaymentinvoice) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

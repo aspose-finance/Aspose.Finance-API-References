@@ -1,23 +1,23 @@
 ---
-title: Payee.Payee
-second_title: Aspose.Finance for .NET API Reference
-description: Payee नर्मत. क एक नय उदहरण शुरू करत हैPayee वर्ग.
+title: "प्राप्तकर्ता"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Payeeaspose.finance.ofx/payee क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/payee/payee/
 ---
 ## Payee constructor
 
-का एक नया उदाहरण शुरू करता है[`Payee`](../) वर्ग.
+[`Payee`](../../payee) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public Payee()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Payee](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../payee/)
-* सभा [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

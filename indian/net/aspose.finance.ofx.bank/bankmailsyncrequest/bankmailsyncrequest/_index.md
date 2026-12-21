@@ -1,23 +1,23 @@
 ---
-title: BankMailSyncRequest.BankMailSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: BankMailSyncRequest नर्मत. क एक नय उदहरण शुरू करत हैBankMailSyncRequest वर्ग.
+title: "BankMailSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है BankMailSyncRequestaspose.finance.ofx.bank/bankmailsyncrequest class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/bankmailsyncrequest/bankmailsyncrequest/
 ---
 ## BankMailSyncRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`BankMailSyncRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`BankMailSyncRequest`](../../bankmailsyncrequest) class.
 
 ```csharp
 public BankMailSyncRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BankMailSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

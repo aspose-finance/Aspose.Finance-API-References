@@ -1,7 +1,7 @@
 ---
-title: Class LoanStatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Loan.LoanStatementRequest कक्ष. ऋण डउनलड अनुरध वर्ग
+title: "LoanStatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऋण डाउनलोड अनुरोध वर्ग।"
 type: docs
 weight: 3960
 url: /hi/net/aspose.finance.ofx.loan/loanstatementrequest/
@@ -14,23 +14,23 @@ url: /hi/net/aspose.finance.ofx.loan/loanstatementrequest/
 public class LoanStatementRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [LoanStatementRequest](loanstatementrequest/)() | का एक नया उदाहरण शुरू करता है`LoanStatementRequest` वर्ग. |
+| [LoanStatementRequest](loanstatementrequest)() | एक नया उदाहरण प्रारंभ करता है [`LoanStatementRequest`](../loanstatementrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/) { get; set; } | प्राप्त करता है या सेट करता है कि लेनदेन छवियों के लिए डेटा शामिल है या नहीं |
-| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction/) { get; set; } | हो जाता है या सेट करता है[`IncTransaction`](./inctransaction/) . |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
+| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | लेता है या सेट करता है कि लेनदेन छवियों के डेटा को शामिल किया जाए। |
+| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) को प्राप्त करता है या सेट करता है। |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom) { get; set; } | प्राप्त करता है या सेट करता है [`LoanAccount`](../../aspose.finance.ofx/loanaccount) का प्रेषक। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

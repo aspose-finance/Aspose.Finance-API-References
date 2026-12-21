@@ -1,38 +1,38 @@
 ---
-title: Class ChangeUserInfoSyncResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Signup.ChangeUserInfoSyncResponse कक्ष. उपयगकर्त जनकर संक्रनइज़ेशन प्रतक्रय वर्ग बदलें
+title: "ChangeUserInfoSyncResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता जानकारी परिवर्तन समन्वयन प्रतिक्रिया क्लास।"
 type: docs
 weight: 5600
 url: /hi/net/aspose.finance.ofx.signup/changeuserinfosyncresponse/
 ---
 ## ChangeUserInfoSyncResponse class
 
-उपयोगकर्ता जानकारी सिंक्रनाइज़ेशन प्रतिक्रिया वर्ग बदलें।
+उपयोगकर्ता जानकारी परिवर्तन समन्वयन प्रतिक्रिया क्लास।
 
 ```csharp
 public class ChangeUserInfoSyncResponse : AbstractSyncResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ChangeUserInfoSyncResponse](changeuserinfosyncresponse/)() | का एक नया उदाहरण शुरू करता है`ChangeUserInfoSyncResponse` वर्ग. |
+| [ChangeUserInfoSyncResponse](changeuserinfosyncresponse)() | नए उदाहरण को आरंभ करता है [`ChangeUserInfoSyncResponse`](../changeuserinfosyncresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ChangeUserInfoTransactionResponses](../../aspose.finance.ofx.signup/changeuserinfosyncresponse/changeuserinfotransactionresponses/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`ChangeUserInfoTransactionResponse`](../changeuserinfotransactionresponse/) . |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | हां, यदि तुल्यकालन अनुरोध में टोकन सर्वर की इतिहास तालिका में सबसे पुरानी प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएं खो गई हैं। नहीं यदि तुल्यकालन अनुरोध में टोकन सर्वर के टोकन से नया है या मेल खाता है इतिहास तालिका. |
-| [OfxExtension](../../aspose.finance.ofx.signup/changeuserinfosyncresponse/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | नया तुल्यकालन टोकन प्राप्त या सेट करता है। |
+| [ChangeUserInfoTransactionResponses](../../aspose.finance.ofx.signup/changeuserinfosyncresponse/changeuserinfotransactionresponses) { get; set; } | संग्रह प्राप्त करता है या सेट करता है [`ChangeUserInfoTransactionResponse`](../changeuserinfotransactionresponse)। |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | हाँ यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में सबसे पहले प्रविष्टि से पुराना है। इस मामले में, कुछ प्रतिक्रियाएँ खो गई हैं। नहीं यदि सिंक्रनाइज़ेशन अनुरोध में टोकन सर्वर के इतिहास तालिका में टोकन से नया या मेल खाता है। |
+| [OfxExtension](../../aspose.finance.ofx.signup/changeuserinfosyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | नया सिंक्रनाइज़ेशन टोकन प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: AbstractInvestmentBuyTransaction.InvestmentBuy
-second_title: Aspose.Finance for .NET API Reference
-description: AbstractInvestmentBuyTransaction संपत्त. ह जत है य सेट करत हैInvestmentBuy .
+title: "InvestmentBuy"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InvestmentBuyaspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/
 ---
 ## AbstractInvestmentBuyTransaction.InvestmentBuy property
 
-हो जाता है या सेट करता है`InvestmentBuy` .
+`InvestmentBuy` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public InvestmentBuy InvestmentBuy { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentBuy](../../investmentbuy/)
-* class [AbstractInvestmentBuyTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../abstractinvestmentbuytransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* class [AbstractInvestmentBuyTransaction](../../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmentbuytransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

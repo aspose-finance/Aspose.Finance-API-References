@@ -1,23 +1,23 @@
 ---
-title: BuyDebt.BuyDebt
-second_title: Aspose.Finance for .NET API Reference
-description: BuyDebt नर्मत. क एक नय उदहरण शुरू करत हैBuyDebt वर्ग.
+title: "BuyDebt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नया उदाहरण प्रारंभ करता है BuyDebtaspose.finance.ofx.investment/buydebt class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/buydebt/buydebt/
 ---
 ## BuyDebt constructor
 
-का एक नया उदाहरण शुरू करता है[`BuyDebt`](../) वर्ग.
+नया उदाहरण प्रारंभ करता है [`BuyDebt`](../../buydebt) class.
 
 ```csharp
 public BuyDebt()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BuyDebt](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../buydebt/)
-* सभा [Aspose.Finance](../../../)
+* class [BuyDebt](../../buydebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../buydebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,36 +1,36 @@
 ---
-title: Class StocksBonds
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Tax1099.StocksBonds कक्ष. स्टक बंड आद.
+title: "StocksBonds"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टॉक्स बॉन्ड्स आदि।"
 type: docs
 weight: 6010
 url: /hi/net/aspose.finance.ofx.tax1099/stocksbonds/
 ---
 ## StocksBonds class
 
-स्टॉक, बांड, आदि.
+स्टॉक्स, बॉन्ड, आदि।
 
 ```csharp
 public class StocksBonds
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [StocksBonds](stocksbonds/)() | का एक नया उदाहरण शुरू करता है`StocksBonds` वर्ग. |
+| [StocksBonds](stocksbonds)() | एक नया उदाहरण प्रारंभ करता है [`StocksBonds`](../stocksbonds) क्लास। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/) { get; set; } | स्टॉक, बॉन्ड आदि की राशि प्राप्त या सेट करता है. |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross/) { get; set; } | सकल आय प्राप्त करता है या सेट करता है। |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/) { get; set; } | कमीशन और ऑप्शन प्रीमियम घटाकर सकल आय प्राप्त या सेट करता है। |
+| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | स्टॉक्स, बॉन्ड्स आदि की मात्रा प्राप्त करता है या सेट करता है। |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | सकल आय प्राप्त करता है या सेट करता है। |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | सकल आय प्राप्त करता है या सेट करता है, जिसमें कमीशन और विकल्प प्रीमियम घटाए गए हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

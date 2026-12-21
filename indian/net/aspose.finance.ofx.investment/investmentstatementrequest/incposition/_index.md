@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementRequest.IncPosition
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest संपत्त. ह जत है य सेट करत हैIncPosition .
+title: "IncPosition"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "IncPositionaspose.finance.ofx.investment/investmentstatementrequest/incposition को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementrequest/incposition/
 ---
 ## InvestmentStatementRequest.IncPosition property
 
-हो जाता है या सेट करता है`IncPosition` .
+`IncPosition` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public IncPosition IncPosition { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IncPosition](../../incposition/)
-* class [InvestmentStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

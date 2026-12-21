@@ -1,37 +1,37 @@
 ---
-title: Class ElementList
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.Dom.ElementList कक्ष. तत्व क सूच
+title: "ElementList"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "तत्वों की सूची।"
 type: docs
 weight: 6710
 url: /hi/net/aspose.finance.xbrl.dom/elementlist/
 ---
 ## ElementList class
 
-तत्व की सूची।
+तत्वों की सूची।
 
 ```csharp
 public class ElementList : IEnumerable<Element>
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Item](../../aspose.finance.xbrl.dom/elementlist/item/) { get; } | सूची में निर्दिष्ट सूचकांक पर तत्व प्राप्त करता है। |
-| [Length](../../aspose.finance.xbrl.dom/elementlist/length/) { get; } | सूची में तत्वों की संख्या प्राप्त करता है। |
+| [Item](../../aspose.finance.xbrl.dom/elementlist/item) { get; } | सूची में निर्दिष्ट अनुक्रमणिका पर तत्व प्राप्त करता है। |
+| [Length](../../aspose.finance.xbrl.dom/elementlist/length) { get; } | सूची में तत्वों की संख्या प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/elementlist/add/)(Element) | तत्व को सूची के अंत में जोड़ता है। |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator/)() | एक एन्यूमरेटर लौटाता है जो सूची के माध्यम से पुनरावृति करता है। |
+| [Add](../../aspose.finance.xbrl.dom/elementlist/add)(Element) | तत्व को सूची के अंत में जोड़ता है। |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/elementlist/getenumerator)() | सूची के माध्यम से इटररेट करने वाला एनेमरेटर लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../element/)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom/)
-* सभा [Aspose.Finance](../../)
+* class [Element](../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

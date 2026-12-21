@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.PostalCode
-second_title: Aspose.Finance for .NET API Reference
-description: StudentAddress संपत्त. वद्यर्थ क पत डक कड प्रप्त य सेट करत है
+title: "डाक कोड"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "छात्र के पते का पोस्टल कोड प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.tax1098/studentaddress/postalcode/
 ---
 ## StudentAddress.PostalCode property
 
-विद्यार्थी का पता डाक कोड प्राप्त या सेट करता है।
+छात्र के पते का पोस्टल कोड प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StudentAddress](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* सभा [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

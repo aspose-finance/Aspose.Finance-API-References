@@ -1,23 +1,23 @@
 ---
-title: StatementEndRequest.StatementEndRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StatementEndRequest नर्मत. क एक नय उदहरण शुरू करत हैStatementEndRequest वर्ग.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है StatementEndRequestaspose.finance.ofx.bank/statementendrequest class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/statementendrequest/statementendrequest/
 ---
 ## StatementEndRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`StatementEndRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`StatementEndRequest`](../../statementendrequest) class.
 
 ```csharp
 public StatementEndRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementEndRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

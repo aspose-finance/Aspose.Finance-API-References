@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentSyncRequest.RecurringPaymentTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentSyncRequest संपत्त. क संग्रह प्रप्त य सेट करत हैRecurringPaymentTransactionRequest .
+title: "RecurringPaymentTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त करता है या सेट करता है RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest."
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymenttransactionrequests/
 ---
 ## RecurringPaymentSyncRequest.RecurringPaymentTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest/) .
+`[`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest)` के संग्रह को प्राप्त या सेट करता है।
 
 ```csharp
 public List<RecurringPaymentTransactionRequest> RecurringPaymentTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest/)
-* class [RecurringPaymentSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest)
+* class [RecurringPaymentSyncRequest](../../recurringpaymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

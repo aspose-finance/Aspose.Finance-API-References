@@ -1,7 +1,7 @@
 ---
-title: Class OtherEnroll
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.OtherEnroll कक्ष. कुछ अन्य नमंकन प्रक्रय
+title: "OtherEnroll"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कुछ अन्य नामांकन प्रक्रिया"
 type: docs
 weight: 4630
 url: /hi/net/aspose.finance.ofx.profile/otherenroll/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.finance.ofx.profile/otherenroll/
 public class OtherEnroll
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [OtherEnroll](otherenroll/)() | का एक नया उदाहरण शुरू करता है`OtherEnroll` वर्ग. |
+| [OtherEnroll](otherenroll)() | [`OtherEnroll`](../otherenroll) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message/) { get; set; } | उपभोक्ता को संदेश देता है या सेट करता है कि आगे क्या करना है। |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | उपभोक्ता को अगले कदम के बारे में क्या करना है, इसका संदेश प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

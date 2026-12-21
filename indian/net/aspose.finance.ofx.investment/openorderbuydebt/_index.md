@@ -1,37 +1,37 @@
 ---
-title: Class OpenOrderBuyDebt
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyDebt कक्ष. ओपन ऑर्डर डेट क्लस खरदें
+title: "OpenOrderBuyDebt"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खुला आदेश खरीद ऋण वर्ग।"
 type: docs
 weight: 3230
 url: /hi/net/aspose.finance.ofx.investment/openorderbuydebt/
 ---
 ## OpenOrderBuyDebt class
 
-ओपन ऑर्डर डेट क्लास खरीदें।
+खुला आदेश खरीद ऋण वर्ग।
 
 ```csharp
 public class OpenOrderBuyDebt : AbstractOpenOrder
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [OpenOrderBuyDebt](openorderbuydebt/)() | का एक नया उदाहरण शुरू करता है`OpenOrderBuyDebt` वर्ग. |
+| [OpenOrderBuyDebt](openorderbuydebt)() | एक नया उदाहरण प्रारंभ करता है [`OpenOrderBuyDebt`](../openorderbuydebt) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction/) { get; set; } | हो जाता है या सेट करता है कि ऋण नीलामी में खरीदा जाना चाहिए या नहीं। |
-| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate/) { get; set; } | नीलामी की तिथि प्राप्त या सेट करता है। |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | हो जाता है या सेट करता है[`GeneralOpenOrder`](../generalopenorder/) . |
+| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction) { get; set; } | प्राप्त करता है या सेट करता है कि ऋण को निलामी में खरीदा जाना चाहिए या नहीं। |
+| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate) { get; set; } | प्राप्त करता है या सेट करता है निलामी की तिथि। |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | [`GeneralOpenOrder`](../generalopenorder) प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

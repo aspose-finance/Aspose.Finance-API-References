@@ -1,23 +1,23 @@
 ---
-title: PresentmentListResponse.UserId
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListResponse संपत्त. उस उपयगकर्त क प्रप्त य सेट करत है जसक बल डेट लटय ज रह है
+title: "UserId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उस उपयोगकर्ता को प्राप्त करता है या सेट करता है जिसका बिल डेटा वापस किया जा रहा है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/
 ---
 ## PresentmentListResponse.UserId property
 
-उस उपयोगकर्ता को प्राप्त या सेट करता है जिसका बिल डेटा लौटाया जा रहा है।
+उस उपयोगकर्ता को प्राप्त करता है या सेट करता है जिसका बिल डेटा वापस किया जा रहा है।
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

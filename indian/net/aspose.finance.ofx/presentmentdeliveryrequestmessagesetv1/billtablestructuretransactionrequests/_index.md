@@ -1,25 +1,25 @@
 ---
-title: PresentmentDeliveryRequestMessageSetV1.BillTableStructureTransactionRequests
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentDeliveryRequestMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैBillTableStructureTransactionRequest .
+title: "BillTableStructureTransactionRequests"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संग्रह को प्राप्त या सेट करता है BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest."
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billtablestructuretransactionrequests/
 ---
 ## PresentmentDeliveryRequestMessageSetV1.BillTableStructureTransactionRequests property
 
-का संग्रह प्राप्त या सेट करता है[`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/) .
+संग्रह को प्राप्त या सेट करता है [`BillTableStructureTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest).
 
 ```csharp
 public List<BillTableStructureTransactionRequest> 
     BillTableStructureTransactionRequests { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BillTableStructureTransactionRequest](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/)
-* class [PresentmentDeliveryRequestMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionRequest](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest)
+* class [PresentmentDeliveryRequestMessageSetV1](../../presentmentdeliveryrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: StopCheckTransactionResponse.StopCheckTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैStopCheckTransactionResponse वर्ग.
+title: "StopCheckTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse वर्ग का एक नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopchecktransactionresponse/
 ---
 ## StopCheckTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`StopCheckTransactionResponse`](../) वर्ग.
+[`StopCheckTransactionResponse`](../../stopchecktransactionresponse) वर्ग का एक नया उदाहरण आरंभ करता है।
 
 ```csharp
 public StopCheckTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StopCheckTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

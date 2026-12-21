@@ -1,24 +1,24 @@
 ---
-title: WireResponse.WireDestinationBank
-second_title: Aspose.Finance for .NET API Reference
-description: WireResponse संपत्त. ह जत है य सेट करत हैWireDestinationBank .
+title: "WireDestinationBank"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireDestinationBankaspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.ofx.wiretransfer/wireresponse/wiredestinationbank/
 ---
 ## WireResponse.WireDestinationBank property
 
-हो जाता है या सेट करता है`WireDestinationBank` .
+प्राप्त करता है या सेट करता है `WireDestinationBank`.
 
 ```csharp
 public WireDestinationBank WireDestinationBank { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireDestinationBank](../../wiredestinationbank/)
-* class [WireResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [WireDestinationBank](../../wiredestinationbank)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

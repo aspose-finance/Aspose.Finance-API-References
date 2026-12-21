@@ -1,23 +1,23 @@
 ---
-title: RecurringInterSyncRequest.RecurringInterSyncRequest
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringInterSyncRequest नर्मत. क एक नय उदहरण शुरू करत हैRecurringInterSyncRequest वर्ग.
+title: "RecurringInterSyncRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है RecurringInterSyncRequestaspose.finance.ofx.intertransfer/recurringintersyncrequest क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.intertransfer/recurringintersyncrequest/recurringintersyncrequest/
 ---
 ## RecurringInterSyncRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`RecurringInterSyncRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`RecurringInterSyncRequest`](../../recurringintersyncrequest) क्लास।
 
 ```csharp
 public RecurringInterSyncRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringInterSyncRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringInterSyncRequest](../../recurringintersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

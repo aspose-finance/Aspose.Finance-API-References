@@ -1,23 +1,23 @@
 ---
-title: Concept.IsAbstract
-second_title: Aspose.Finance for .NET API Reference
-description: Concept संपत्त. प्रप्त करें य सेट करें क क्य यह अवधरण अमूर्त है
+title: "IsAbstract"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यह concept अमूर्त है या नहीं, प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl/concept/isabstract/
 ---
 ## Concept.IsAbstract property
 
-प्राप्त करें या सेट करें कि क्या यह अवधारणा अमूर्त है।
+यह concept अमूर्त है या नहीं, प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool IsAbstract { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

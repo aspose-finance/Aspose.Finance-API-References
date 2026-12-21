@@ -1,24 +1,24 @@
 ---
-title: Concept.BalanceType
-second_title: Aspose.Finance for .NET API Reference
-description: Concept संपत्त. अवधरण क संतुलन प्रकर प्रप्त करें य सेट करें
+title: "BalanceType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "concept का बैलेंस प्रकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/concept/balancetype/
 ---
 ## Concept.BalanceType property
 
-अवधारणा का संतुलन प्रकार प्राप्त करें या सेट करें।
+concept का बैलेंस प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ElementBalanceType BalanceType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [ElementBalanceType](../../elementbalancetype/)
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* enum [ElementBalanceType](../../elementbalancetype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

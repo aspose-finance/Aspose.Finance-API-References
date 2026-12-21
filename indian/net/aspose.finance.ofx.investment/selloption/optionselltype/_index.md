@@ -1,24 +1,24 @@
 ---
-title: SellOption.OptionSellType
-second_title: Aspose.Finance for .NET API Reference
-description: SellOption संपत्त. वकल्प बेचने के प्रकर क प्रप्त य सेट करत है
+title: "OptionSellType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऑप्शन बेचने के प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/selloption/optionselltype/
 ---
 ## SellOption.OptionSellType property
 
-विकल्प बेचने के प्रकार को प्राप्त या सेट करता है।
+ऑप्शन बेचने के प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public OptionSellEnum OptionSellType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [OptionSellEnum](../../optionsellenum/)
-* class [SellOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../selloption/)
-* सभा [Aspose.Finance](../../../)
+* enum [OptionSellEnum](../../optionsellenum)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

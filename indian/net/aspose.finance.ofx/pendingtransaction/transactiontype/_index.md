@@ -1,24 +1,24 @@
 ---
-title: PendingTransaction.TransactionType
-second_title: Aspose.Finance for .NET API Reference
-description: PendingTransaction संपत्त. लेनदेन प्रकर प्रप्त य सेट करत है
+title: "TransactionType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन प्रकार को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.finance.ofx/pendingtransaction/transactiontype/
 ---
 ## PendingTransaction.TransactionType property
 
-लेन-देन प्रकार प्राप्त या सेट करता है।
+लेनदेन प्रकार को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public TransactionEnum TransactionType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [TransactionEnum](../../transactionenum/)
-* class [PendingTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../pendingtransaction/)
-* सभा [Aspose.Finance](../../../)
+* enum [TransactionEnum](../../transactionenum)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

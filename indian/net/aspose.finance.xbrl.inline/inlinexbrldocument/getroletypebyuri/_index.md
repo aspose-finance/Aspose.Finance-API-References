@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetRoleTypeByURI
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. रलटइप प्रप्त करत है जसमें नर्दष्ट यूर है
+title: "GetRoleTypeByURI"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट URI वाली RoleType प्राप्त करता है।"
 type: docs
 weight: 230
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/getroletypebyuri/
 ---
 ## InlineXbrlDocument.GetRoleTypeByURI method
 
-रोलटाइप प्राप्त करता है जिसमें निर्दिष्ट यूरी है।
+निर्दिष्ट URI वाली RoleType प्राप्त करता है।
 
 ```csharp
 public RoleType GetRoleTypeByURI(string roleTypeUri)
@@ -16,17 +16,17 @@ public RoleType GetRoleTypeByURI(string roleTypeUri)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| roleTypeUri | String | भूमिका प्रकार uri. |
+| roleTypeUri | String | भूमिका प्रकार URI। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-भूमिका प्रकार।
+यह RoleType।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleType](../../../aspose.finance.xbrl/roletype/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleType](../../../aspose.finance.xbrl/roletype)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

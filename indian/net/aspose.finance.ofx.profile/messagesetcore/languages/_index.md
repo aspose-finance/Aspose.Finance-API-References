@@ -1,24 +1,24 @@
 ---
-title: MessageSetCore.Languages
-second_title: Aspose.Finance for .NET API Reference
-description: MessageSetCore संपत्त. समर्थत भषओं क प्रप्त य सेट करत है
+title: "Languages"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "समर्थित भाषाएँ प्राप्त या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/messagesetcore/languages/
 ---
 ## MessageSetCore.Languages property
 
-समर्थित भाषाओं को प्राप्त या सेट करता है।
+समर्थित भाषाएँ प्राप्त या सेट करता है।
 
 ```csharp
 public List<LanguageEnum> Languages { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum/)
-* class [MessageSetCore](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* सभा [Aspose.Finance](../../../)
+* enum [LanguageEnum](../../../aspose.finance.ofx/languageenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

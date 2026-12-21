@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Contexts
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument संपत्त. क संग्रह प्रप्त करत हैContext इनलइन XBRL दस्तवेज़ में.
+title: "Contexts"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इनलाइन XBRL दस्तावेज़ में Contextaspose.finance.xbrl/context का संग्रह प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/contexts/
 ---
 ## InlineXbrlDocument.Contexts property
 
-का संग्रह प्राप्त करता है[`Context`](../../../aspose.finance.xbrl/context/) इनलाइन XBRL दस्तावेज़ में.
+इनलाइन XBRL दस्तावेज़ में [`Context`](../../../aspose.finance.xbrl/context) का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<Context> Contexts { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: IntraModResponse.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: IntraModResponse संपत्त. संशधत कए ज रहे हस्तंतरण के लए सर्वर द्वर नर्दष्ट आईड प्रप्त य सेट करत है
+title: "ServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर द्वारा संशोधित ट्रांसफ़र को सौंपा गया ID प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/intramodresponse/serverid/
 ---
 ## IntraModResponse.ServerId property
 
-संशोधित किए जा रहे हस्तांतरण के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है।
+सर्वर द्वारा संशोधित ट्रांसफ़र को सौंपा गया ID प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraModResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intramodresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraModResponse](../../intramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

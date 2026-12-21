@@ -1,30 +1,30 @@
 ---
-title: Enum OptionActionEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.OptionActionEnum एनुम. वकल्प क्रय प्रकर एनम.
+title: "OptionActionEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "विकल्प कार्रवाई प्रकार enum."
 type: docs
 weight: 3340
 url: /hi/net/aspose.finance.ofx.investment/optionactionenum/
 ---
 ## OptionActionEnum enumeration
 
-विकल्प क्रिया प्रकार एनम.
+विकल्प कार्रवाई प्रकार enum.
 
 ```csharp
 public enum OptionActionEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| EXERCISE | `0` | व्यायाम |
-| ASSIGN | `1` | असाइन |
-| EXPIRE | `2` | समाप्त |
+| EXERCISE | `0` | Exercise |
+| ASSIGN | `1` | Assign |
+| EXPIRE | `2` | Expire |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

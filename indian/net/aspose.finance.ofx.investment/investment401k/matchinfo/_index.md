@@ -1,24 +1,24 @@
 ---
-title: Investment401k.MatchInfo
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. ह जत है य सेट करत हैMatchInfo .
+title: "MatchInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MatchInfoaspose.finance.ofx.investment/investment401k/matchinfo को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.ofx.investment/investment401k/matchinfo/
 ---
 ## Investment401k.MatchInfo property
 
-हो जाता है या सेट करता है`MatchInfo` .
+`MatchInfo` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public MatchInfo MatchInfo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MatchInfo](../../matchinfo/)
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

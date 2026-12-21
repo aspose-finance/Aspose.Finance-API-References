@@ -1,23 +1,23 @@
 ---
-title: StatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance for .NET API Reference
-description: StatementRequest संपत्त. प्रप्त करत है य सेट करत है क लेनदेन छव जनकर शमल है य नहं
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "लेनदेन छवि जानकारी को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.bank/statementrequest/includetransactionimage/
 ---
 ## StatementRequest.IncludeTransactionImage property
 
-प्राप्त करता है या सेट करता है कि लेन-देन छवि जानकारी शामिल है या नहीं।
+लेनदेन छवि जानकारी को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../statementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

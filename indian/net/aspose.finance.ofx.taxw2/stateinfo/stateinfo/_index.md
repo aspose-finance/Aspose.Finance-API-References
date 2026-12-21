@@ -1,23 +1,23 @@
 ---
-title: StateInfo.StateInfo
-second_title: Aspose.Finance for .NET API Reference
-description: StateInfo नर्मत. क एक नय उदहरण शुरू करत हैStateInfo वर्ग.
+title: "StateInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StateInfoaspose.finance.ofx.taxw2/stateinfo का एक नया उदाहरण आरंभ करता है क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.taxw2/stateinfo/stateinfo/
 ---
 ## StateInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`StateInfo`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`StateInfo`](../../stateinfo) क्लास।
 
 ```csharp
 public StateInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StateInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

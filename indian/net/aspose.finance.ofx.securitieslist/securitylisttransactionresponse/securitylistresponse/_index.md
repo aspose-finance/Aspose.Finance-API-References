@@ -1,23 +1,23 @@
 ---
-title: SecurityListTransactionResponse.SecurityListResponse
-second_title: Aspose.Finance for .NET API Reference
-description: SecurityListTransactionResponse संपत्त. सुरक्ष सूच प्रतक्रय प्रप्त य सेट करत है
+title: "SecurityListResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सिक्योरिटी सूची प्रतिक्रिया को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylistresponse/
 ---
 ## SecurityListTransactionResponse.SecurityListResponse property
 
-सुरक्षा सूची प्रतिक्रिया प्राप्त या सेट करता है।
+सिक्योरिटी सूची प्रतिक्रिया को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string SecurityListResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SecurityListTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [SecurityListTransactionResponse](../../securitylisttransactionresponse)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

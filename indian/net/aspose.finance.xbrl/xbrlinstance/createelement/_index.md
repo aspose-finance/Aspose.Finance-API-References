@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.CreateElement
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. एक नय तत्व बनएँ
+title: "CreateElement"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया तत्व बनाएं।"
 type: docs
 weight: 130
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/createelement/
 ---
 ## XbrlInstance.CreateElement method
 
-एक नया तत्व बनाएँ।
+एक नया तत्व बनाएं।
 
 ```csharp
 public Element CreateElement(string namespaceUri, string name, string prefix = null)
@@ -16,19 +16,19 @@ public Element CreateElement(string namespaceUri, string name, string prefix = n
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| namespaceUri | String | नाम स्थान URI. |
+| namespaceUri | String | नामस्थान URI। |
 | name | String | स्थानीय नाम। |
-| prefix | String | नामस्थान उपसर्ग। |
+| prefix | String | नेमस्पेस उपसर्ग। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-तत्व।
+एलिमेंट।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

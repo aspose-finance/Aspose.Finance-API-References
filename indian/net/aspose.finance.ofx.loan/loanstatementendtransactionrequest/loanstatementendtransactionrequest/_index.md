@@ -1,23 +1,23 @@
 ---
-title: LoanStatementEndTransactionRequest.LoanStatementEndTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementEndTransactionRequest नर्मत. क एक नय उदहरण शुरू करत हैLoanStatementEndTransactionRequest वर्ग.
+title: "LoanStatementEndTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanStatementEndTransactionRequestaspose.finance.ofx.loan/loanstatementendtransactionrequest क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.loan/loanstatementendtransactionrequest/loanstatementendtransactionrequest/
 ---
 ## LoanStatementEndTransactionRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`LoanStatementEndTransactionRequest`](../) वर्ग.
+[`LoanStatementEndTransactionRequest`](../../loanstatementendtransactionrequest) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public LoanStatementEndTransactionRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementEndTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementEndTransactionRequest](../../loanstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

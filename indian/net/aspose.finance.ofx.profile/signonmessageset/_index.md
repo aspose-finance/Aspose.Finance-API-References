@@ -1,35 +1,35 @@
 ---
-title: Class SignonMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.SignonMessageSet कक्ष. सइनऑन संदेश सेट
+title: "SignonMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Signon message set।"
 type: docs
 weight: 4800
 url: /hi/net/aspose.finance.ofx.profile/signonmessageset/
 ---
 ## SignonMessageSet class
 
-साइनऑन संदेश सेट।
+Signon message set।
 
 ```csharp
 public class SignonMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [SignonMessageSet](signonmessageset/)() | का एक नया उदाहरण शुरू करता है`SignonMessageSet` वर्ग. |
+| [SignonMessageSet](signonmessageset)() | [`SignonMessageSet`](../signonmessageset) क्लास का नया उदाहरण प्रारंभ करता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1/) { get; set; } | हो जाता है या सेट करता है[`SignonMessageSetV1`](./signonmessagesetv1/) . |
+| [SignonMessageSetV1](../../aspose.finance.ofx.profile/signonmessageset/signonmessagesetv1) { get; set; } | [`SignonMessageSetV1`](./signonmessagesetv1) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

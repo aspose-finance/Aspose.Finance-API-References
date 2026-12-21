@@ -1,23 +1,23 @@
 ---
-title: WireCancellationResponse.WireCancellationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: WireCancellationResponse नर्मत. क एक नय उदहरण शुरू करत हैWireCancellationResponse वर्ग.
+title: "WireCancellationResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "WireCancellationResponseaspose.finance.ofx.wiretransfer/wirecancellationresponse क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/wirecancellationresponse/
 ---
 ## WireCancellationResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`WireCancellationResponse`](../) वर्ग.
+[`WireCancellationResponse`](../../wirecancellationresponse) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public WireCancellationResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [WireCancellationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [WireCancellationResponse](../../wirecancellationresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

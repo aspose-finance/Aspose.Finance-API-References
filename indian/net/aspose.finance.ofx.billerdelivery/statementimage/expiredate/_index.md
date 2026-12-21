@@ -1,23 +1,23 @@
 ---
-title: StatementImage.ExpireDate
-second_title: Aspose.Finance for .NET API Reference
-description: StatementImage संपत्त. उस तथ क प्रप्त य सेट करत है जसके बद एम्बेडेड प्रमणकरण टकन समप्त ह जत है
+title: "ExpireDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एंबेडेड ऑथेंटिकेशन टोकन के समाप्त होने के बाद की तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.billerdelivery/statementimage/expiredate/
 ---
 ## StatementImage.ExpireDate property
 
-उस तिथि को प्राप्त या सेट करता है जिसके बाद एम्बेडेड प्रमाणीकरण टोकन समाप्त हो जाता है।
+एंबेडेड ऑथेंटिकेशन टोकन के समाप्त होने के बाद की तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ExpireDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StatementImage](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* सभा [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

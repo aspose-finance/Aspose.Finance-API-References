@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentTransactionResponse.RecurringPaymentTransactionResponse
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentTransactionResponse नर्मत. क एक नय उदहरण शुरू करत हैRecurringPaymentTransactionResponse वर्ग.
+title: "RecurringPaymentTransactionResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "RecurringPaymentTransactionResponseaspose.finance.ofx.billpay/recurringpaymenttransactionresponse क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/recurringpaymenttransactionresponse/
 ---
 ## RecurringPaymentTransactionResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`RecurringPaymentTransactionResponse`](../) वर्ग.
+[`RecurringPaymentTransactionResponse`](../../recurringpaymenttransactionresponse) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public RecurringPaymentTransactionResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringPaymentTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

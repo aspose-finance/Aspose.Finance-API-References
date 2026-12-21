@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.Escape
-second_title: Aspose.Finance for .NET API Reference
-description: InlineNonnumeric संपत्त. ह जत है य सेट करत है क यह बच गय है य नहं
+title: "एस्केप"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता या सेट करता है कि यह एस्केप किया गया है या नहीं।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.xbrl.inline/inlinenonnumeric/escape/
 ---
 ## InlineNonnumeric.Escape property
 
-हो जाता है या सेट करता है कि यह बच गया है या नहीं।
+प्राप्त करता या सेट करता है कि यह एस्केप किया गया है या नहीं।
 
 ```csharp
 public bool Escape { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InlineNonnumeric](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* सभा [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

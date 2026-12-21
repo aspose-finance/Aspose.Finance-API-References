@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationTransaction संपत्त. परशधन प्रकर प्रप्त य सेट करत है.
+title: "AmortizationType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अमॉर्टाइज़ेशन प्रकार प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
 ---
 ## AmortizationTransaction.AmortizationType property
 
-परिशोधन प्रकार प्राप्त या सेट करता है.
+अमॉर्टाइज़ेशन प्रकार प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AmortizationType AmortizationType { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* सभा [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

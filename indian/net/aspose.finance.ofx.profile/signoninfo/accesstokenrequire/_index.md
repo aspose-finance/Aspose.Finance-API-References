@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.AccessTokenRequire
-second_title: Aspose.Finance for .NET API Reference
-description: SignonInfo संपत्त. प्रफइल क छड़कर सभ अनुरधं के लए सर्वर क ACCESSTOKEN क आवश्यकत है य नहं यह नर्धरत करत है य सेट करत है
+title: "एक्सेस टोकन आवश्यक"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सर्वर सभी अनुरोधों के लिए, प्रोफ़ाइल को छोड़कर, ACCESSTOKEN की आवश्यकता रखता है या नहीं, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.profile/signoninfo/accesstokenrequire/
 ---
 ## SignonInfo.AccessTokenRequire property
 
-प्रोफाइल को छोड़कर सभी अनुरोधों के लिए सर्वर को ACCESSTOKEN की आवश्यकता है या नहीं, यह निर्धारित करता है या सेट करता है।
+सर्वर सभी अनुरोधों के लिए, प्रोफ़ाइल को छोड़कर, ACCESSTOKEN की आवश्यकता रखता है या नहीं, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public bool AccessTokenRequire { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [SignonInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

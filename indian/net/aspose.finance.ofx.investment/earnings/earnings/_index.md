@@ -1,23 +1,23 @@
 ---
-title: Earnings.Earnings
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings नर्मत. क एक नय उदहरण शुरू करत हैEarnings वर्ग.
+title: "Earnings"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है Earningsaspose.finance.ofx.investment/earnings क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/earnings/earnings/
 ---
 ## Earnings constructor
 
-का एक नया उदाहरण शुरू करता है[`Earnings`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`Earnings`](../../earnings) क्लास का।
 
 ```csharp
 public Earnings()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Earnings](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../earnings/)
-* सभा [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,24 +1,24 @@
 ---
-title: Fact.Name
-second_title: Aspose.Finance for .NET API Reference
-description: Fact संपत्त. तथ्य क यग्य नम प्रप्त य सेट करत है
+title: "नाम"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "तथ्य के योग्य नाम को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/fact/name/
 ---
 ## Fact.Name property
 
-तथ्य का योग्य नाम प्राप्त या सेट करता है।
+तथ्य के योग्य नाम को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public QualifiedName Name { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [QualifiedName](../../qualifiedname/)
-* class [Fact](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../fact/)
-* सभा [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* class [Fact](../../fact)
+* namespace [Aspose.Finance.Xbrl](../../fact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

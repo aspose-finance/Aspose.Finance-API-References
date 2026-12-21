@@ -1,23 +1,23 @@
 ---
-title: Concept.Id
-second_title: Aspose.Finance for .NET API Reference
-description: Concept संपत्त. अवधरण क आईड प्रप्त करें य सेट करें
+title: "Id"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "concept का id प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/concept/id/
 ---
 ## Concept.Id property
 
-अवधारणा की आईडी प्राप्त करें या सेट करें।
+concept का id प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../concept/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

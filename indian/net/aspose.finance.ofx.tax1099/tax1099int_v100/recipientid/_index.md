@@ -1,23 +1,23 @@
 ---
-title: Tax1099INT_V100.RecipientId
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099INT_V100 संपत्त. प्रप्तकर्त क पहचन संख्य प्रप्त य सेट करत है
+title: "RecipientId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्तकर्ता की पहचान संख्या को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 190
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099int_v100/recipientid/
 ---
 ## Tax1099INT_V100.RecipientId property
 
-प्राप्तकर्ता की पहचान संख्या प्राप्त या सेट करता है।
+प्राप्तकर्ता का पहचान संख्या प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string RecipientId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099INT_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099INT_V100](../../tax1099int_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

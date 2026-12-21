@@ -1,24 +1,24 @@
 ---
-title: LoanTransactionList.LoanStatementTransactions
-second_title: Aspose.Finance for .NET API Reference
-description: LoanTransactionList संपत्त. क संग्रह प्रप्त य सेट करत हैLoanStatementTransaction .
+title: "LoanStatementTransactions"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions/
 ---
 ## LoanTransactionList.LoanStatementTransactions property
 
-का संग्रह प्राप्त या सेट करता है[`LoanStatementTransaction`](../../loanstatementtransaction/) .
+[`LoanStatementTransaction`](../../loanstatementtransaction) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<LoanStatementTransaction> LoanStatementTransactions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementTransaction](../../loanstatementtransaction/)
-* class [LoanTransactionList](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

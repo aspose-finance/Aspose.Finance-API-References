@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetConceptByName
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument तरक. उस अवधरण क प्रप्त करत है जसक नर्दष्ट नम है
+title: "GetConceptByName"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निर्दिष्ट नाम वाली अवधारणा प्राप्त करता है।"
 type: docs
 weight: 200
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyname/
 ---
 ## InlineXbrlDocument.GetConceptByName method
 
-उस अवधारणा को प्राप्त करता है जिसका निर्दिष्ट नाम है।
+निर्दिष्ट नाम वाली अवधारणा प्राप्त करता है।
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
@@ -16,17 +16,17 @@ public Concept GetConceptByName(string conceptName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| conceptName | String | अवधारणा का नाम। |
+| conceptName | String | संकल्पना नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
 संकल्पना।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

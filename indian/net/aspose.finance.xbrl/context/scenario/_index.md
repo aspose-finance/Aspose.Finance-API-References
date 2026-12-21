@@ -1,24 +1,24 @@
 ---
-title: Context.Scenario
-second_title: Aspose.Finance for .NET API Reference
-description: Context संपत्त. संदर्भ क परदृश्य प्रप्त य सेट करत है
+title: "परिदृश्य"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "संदर्भ का परिदृश्य प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.finance.xbrl/context/scenario/
 ---
 ## Context.Scenario property
 
-संदर्भ का परिदृश्य प्राप्त या सेट करता है।
+संदर्भ का परिदृश्य प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ContextSenario Scenario { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ContextSenario](../../contextsenario/)
-* class [Context](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../context/)
-* सभा [Aspose.Finance](../../../)
+* class [ContextSenario](../../contextsenario)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

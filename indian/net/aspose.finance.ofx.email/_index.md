@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Email
-second_title: Aspose.Finance for .NET API Reference
+title: "Aspose.Finance.Ofx.Email"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
 description: 
 type: docs
 weight: 80
@@ -8,19 +8,19 @@ url: /hi/net/aspose.finance.ofx.email/
 ---
 
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [GetMimeRequest](./getmimerequest/) | MIME को अनुरोध वर्ग मिलता है। |
-| [GetMimeResponse](./getmimeresponse/) | MIME प्रतिक्रिया वर्ग मिलता है। |
-| [GetMimeTransactionRequest](./getmimetransactionrequest/) | MIME को लेन-देन अनुरोध वर्ग मिलता है। |
-| [GetMimeTransactionResponse](./getmimetransactionresponse/) | MIME को लेन-देन प्रतिक्रिया वर्ग मिलता है। |
-| [MailRequest](./mailrequest/) | ईमेल संदेश अनुरोध वर्ग. |
-| [MailResponse](./mailresponse/) | ईमेल संदेश प्रतिक्रिया वर्ग। |
-| [MailSyncRequest](./mailsyncrequest/) | ईमेल तुल्यकालन अनुरोध वर्ग. |
-| [MailSyncResponse](./mailsyncresponse/) | ईमेल तुल्यकालन प्रतिसाद वर्ग. |
-| [MailTransactionRequest](./mailtransactionrequest/) | ईमेल संदेश लेनदेन अनुरोध वर्ग. |
-| [MailTransactionResponse](./mailtransactionresponse/) | ईमेल संदेश लेनदेन प्रतिक्रिया वर्ग. |
+| [GetMimeRequest](./getmimerequest) | MIME get अनुरोध क्लास। |
+| [GetMimeResponse](./getmimeresponse) | MIME get प्रतिक्रिया क्लास। |
+| [GetMimeTransactionRequest](./getmimetransactionrequest) | MIME get transaction अनुरोध क्लास। |
+| [GetMimeTransactionResponse](./getmimetransactionresponse) | MIME get transaction प्रतिक्रिया क्लास। |
+| [MailRequest](./mailrequest) | ईमेल संदेश अनुरोध क्लास। |
+| [MailResponse](./mailresponse) | ईमेल संदेश प्रतिक्रिया क्लास। |
+| [MailSyncRequest](./mailsyncrequest) | ईमेल समक्रमण अनुरोध क्लास। |
+| [MailSyncResponse](./mailsyncresponse) | ईमेल समक्रमण प्रतिक्रिया क्लास। |
+| [MailTransactionRequest](./mailtransactionrequest) | ईमेल संदेश transaction अनुरोध क्लास। |
+| [MailTransactionResponse](./mailtransactionresponse) | ईमेल संदेश transaction प्रतिक्रिया क्लास। |
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

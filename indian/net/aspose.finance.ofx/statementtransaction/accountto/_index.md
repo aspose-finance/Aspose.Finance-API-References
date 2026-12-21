@@ -1,24 +1,24 @@
 ---
-title: StatementTransaction.AccountTo
-second_title: Aspose.Finance for .NET API Reference
-description: StatementTransaction संपत्त. खत प्रप्त करत है य सेट करत हैBankAccount यCreditCardAccount .
+title: "खाता को"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "to account BankAccountaspose.finance.ofx/bankaccount या CreditCardAccountaspose.finance.ofx/creditcardaccount को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx/statementtransaction/accountto/
 ---
 ## StatementTransaction.AccountTo property
 
-खाता प्राप्त करता है या सेट करता है,[`BankAccount`](../../bankaccount/) या[`CreditCardAccount`](../../creditcardaccount/) .
+to account, [`BankAccount`](../../bankaccount) या [`CreditCardAccount`](../../creditcardaccount) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractAccount](../../abstractaccount/)
-* class [StatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../statementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [AbstractAccount](../../abstractaccount)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

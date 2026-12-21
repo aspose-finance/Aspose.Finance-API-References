@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementResponseMessageSetV1.InvestmentStatementEndTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementResponseMessageSetV1 संपत्त. क संग्रह प्रप्त य सेट करत हैInvestmentStatementEndTransactionResponse .
+title: "निवेशविवरणसमाप्तिलेनदेनप्रतिक्रियाएँ"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "InvestmentStatementEndTransactionResponseaspose.finance.ofx.investment/investmentstatementendtransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementendtransactionresponses/
 ---
 ## InvestmentStatementResponseMessageSetV1.InvestmentStatementEndTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`InvestmentStatementEndTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse/) .
+[`InvestmentStatementEndTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<InvestmentStatementEndTransactionResponse> 
     InvestmentStatementEndTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementEndTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse/)
-* class [InvestmentStatementResponseMessageSetV1](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse)
+* class [InvestmentStatementResponseMessageSetV1](../../investmentstatementresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

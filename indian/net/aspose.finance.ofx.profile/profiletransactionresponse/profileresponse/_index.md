@@ -1,24 +1,24 @@
 ---
-title: ProfileTransactionResponse.ProfileResponse
-second_title: Aspose.Finance for .NET API Reference
-description: ProfileTransactionResponse संपत्त. ह जत है य सेट करत हैProfileResponse .
+title: "ProfileResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ProfileResponseaspose.finance.ofx.profile/profiletransactionresponse/profileresponse को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.profile/profiletransactionresponse/profileresponse/
 ---
 ## ProfileTransactionResponse.ProfileResponse property
 
-हो जाता है या सेट करता है`ProfileResponse` .
+`ProfileResponse` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public ProfileResponse ProfileResponse { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ProfileResponse](../../profileresponse/)
-* class [ProfileTransactionResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../profiletransactionresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* class [ProfileTransactionResponse](../../profiletransactionresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

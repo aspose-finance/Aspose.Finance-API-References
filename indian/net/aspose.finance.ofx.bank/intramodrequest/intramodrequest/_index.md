@@ -1,23 +1,23 @@
 ---
-title: IntraModRequest.IntraModRequest
-second_title: Aspose.Finance for .NET API Reference
-description: IntraModRequest नर्मत. क एक नय उदहरण शुरू करत हैIntraModRequest वर्ग.
+title: "IntraModRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है IntraModRequestaspose.finance.ofx.bank/intramodrequest class."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/intramodrequest/intramodrequest/
 ---
 ## IntraModRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`IntraModRequest`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`IntraModRequest`](../../intramodrequest) class.
 
 ```csharp
 public IntraModRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraModRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intramodrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraModRequest](../../intramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: LastPmtInfoType.LastPaymentDate
-second_title: Aspose.Finance for .NET API Reference
-description: LastPmtInfoType संपत्त. खते के लए प्रप्त अंतम भुगतन क तथ प्रप्त य सेट करत है
+title: "LastPaymentDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है खाते के लिए प्राप्त अंतिम भुगतान की तिथि।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/
 ---
 ## LastPmtInfoType.LastPaymentDate property
 
-खाते के लिए प्राप्त अंतिम भुगतान की तिथि प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है खाते के लिए प्राप्त अंतिम भुगतान की तिथि।
 
 ```csharp
 public string LastPaymentDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LastPmtInfoType](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* सभा [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

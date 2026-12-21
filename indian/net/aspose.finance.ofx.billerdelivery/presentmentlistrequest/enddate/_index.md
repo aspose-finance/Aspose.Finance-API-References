@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.EndDate
-second_title: Aspose.Finance for .NET API Reference
-description: PresentmentListRequest संपत्त. नवनतम तथ प्रप्त करत है य सेट करत है जसके लए बल शमल करन है
+title: "EndDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "बिलों को शामिल करने के लिए नवीनतम तिथि प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/enddate/
 ---
 ## PresentmentListRequest.EndDate property
 
-नवीनतम तिथि प्राप्त करता है या सेट करता है जिसके लिए बिल शामिल करना है।
+बिलों को शामिल करने के लिए नवीनतम तिथि प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentmentListRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,23 +1,23 @@
 ---
-title: ImageProfile.ImageProfile
-second_title: Aspose.Finance for .NET API Reference
-description: ImageProfile नर्मत. क एक नय उदहरण शुरू करत हैImageProfile वर्ग.
+title: "ImageProfile"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ImageProfileaspose.finance.ofx.profile/imageprofile क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.profile/imageprofile/imageprofile/
 ---
 ## ImageProfile constructor
 
-का एक नया उदाहरण शुरू करता है[`ImageProfile`](../) वर्ग.
+[`ImageProfile`](../../imageprofile) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public ImageProfile()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageProfile](../)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,27 +1,27 @@
 ---
-title: XbrlInstance.IsValid
-second_title: Aspose.Finance for .NET API Reference
-description: XbrlInstance तरक. जँचत है क क्य यह XBRL उदहरण मन्य है.
+title: "IsValid"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "जाँचता है कि यह XBRL instance वैध है या नहीं।"
 type: docs
 weight: 240
 url: /hi/net/aspose.finance.xbrl/xbrlinstance/isvalid/
 ---
 ## XbrlInstance.IsValid method
 
-जाँचता है कि क्या यह XBRL उदाहरण मान्य है.
+जाँचता है कि यह XBRL instance वैध है या नहीं।
 
 ```csharp
 public bool IsValid()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-यदि मान्य है, तो सही लौटाएँ, अन्यथा गलत।
+यदि मान्य है, तो true लौटाएँ, अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [XbrlInstance](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* सभा [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

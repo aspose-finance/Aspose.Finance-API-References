@@ -1,23 +1,23 @@
 ---
-title: PositionStock.PositionStock
-second_title: Aspose.Finance for .NET API Reference
-description: PositionStock नर्मत. क एक नय उदहरण शुरू करत हैPositionStock वर्ग.
+title: "PositionStock"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण आरंभ करता है PositionStockaspose.finance.ofx.investment/positionstock क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/positionstock/positionstock/
 ---
 ## PositionStock constructor
 
-का एक नया उदाहरण शुरू करता है[`PositionStock`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`PositionStock`](../../positionstock) क्लास।
 
 ```csharp
 public PositionStock()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PositionStock](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* सभा [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

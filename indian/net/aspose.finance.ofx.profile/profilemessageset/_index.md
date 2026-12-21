@@ -1,35 +1,35 @@
 ---
-title: Class ProfileMessageSet
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSet कक्ष. प्रफ़इल संदेश सेट.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "Profile message set।"
 type: docs
 weight: 4700
 url: /hi/net/aspose.finance.ofx.profile/profilemessageset/
 ---
 ## ProfileMessageSet class
 
-प्रोफ़ाइल संदेश सेट.
+Profile message set।
 
 ```csharp
 public class ProfileMessageSet : AbstractMessageSet
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [ProfileMessageSet](profilemessageset/)() | का एक नया उदाहरण शुरू करता है`ProfileMessageSet` वर्ग. |
+| [ProfileMessageSet](profilemessageset)() | एक नया उदाहरण प्रारंभ करता है [`ProfileMessageSet`](../profilemessageset) वर्ग का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`ProfileMessageSetV1`](./profilemessagesetv1/) . |
+| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | `[`ProfileMessageSetV1`](./profilemessagesetv1)` का संग्रह प्राप्त या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* नाम स्थान [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

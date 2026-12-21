@@ -1,23 +1,23 @@
 ---
-title: Investment401k.BrokerContactInformation
-second_title: Aspose.Finance for .NET API Reference
-description: Investment401k संपत्त. ब्रकर पर संपर्क व्यक्त क नम प्रप्त करत है य सेट करत है सथ ह कई भ उपलब्ध संपर्क जनकर जैसे फन नंबर
+title: "BrokerContactInformation"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है ब्रोकर पर संपर्क व्यक्ति का नाम तथा उपलब्ध संपर्क जानकारी जैसे फोन नंबर।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investment401k/brokercontactinformation/
 ---
 ## Investment401k.BrokerContactInformation property
 
-ब्रोकर पर संपर्क व्यक्ति का नाम प्राप्त करता है या सेट करता है, साथ ही कोई भी उपलब्ध संपर्क जानकारी, जैसे फोन नंबर।
+ब्रोकर पर संपर्क व्यक्ति का नाम, साथ ही उपलब्ध संपर्क जानकारी जैसे फ़ोन नंबर को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string BrokerContactInformation { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Investment401k](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* सभा [Aspose.Finance](../../../)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

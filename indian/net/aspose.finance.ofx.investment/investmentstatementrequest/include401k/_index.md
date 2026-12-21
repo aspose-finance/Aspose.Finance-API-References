@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementRequest.Include401K
-second_title: Aspose.Finance for .NET API Reference
-description: InvestmentStatementRequest संपत्त. ह जत है य सेट करत है क प्रतक्रय में 401 के जनकर शमल है य नहं
+title: "Include401K"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है कि क्या प्रतिक्रिया में 401k जानकारी शामिल की जाए।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.investment/investmentstatementrequest/include401k/
 ---
 ## InvestmentStatementRequest.Include401K property
 
-हो जाता है या सेट करता है कि प्रतिक्रिया में 401 (के) जानकारी शामिल है या नहीं।
+प्रतिक्रिया में 401(k) जानकारी शामिल करने के लिए प्राप्त या सेट करता है।
 
 ```csharp
 public bool Include401K { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [InvestmentStatementRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

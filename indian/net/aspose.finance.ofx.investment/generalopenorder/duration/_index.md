@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.Duration
-second_title: Aspose.Finance for .NET API Reference
-description: GeneralOpenOrder संपत्त. ह जत है य सेट करत है क ऑर्डर कतने समय के लए अच्छ है.
+title: "Duration"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "ऑर्डर कितनी अवधि तक वैध है, इसे प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.investment/generalopenorder/duration/
 ---
 ## GeneralOpenOrder.Duration property
 
-हो जाता है या सेट करता है कि ऑर्डर कितने समय के लिए अच्छा है.
+ऑर्डर कितनी अवधि तक वैध है, इसे प्राप्त करता है या सेट करता है।
 
 ```csharp
 public DurationEnum Duration { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* enum [DurationEnum](../../durationenum/)
-* class [GeneralOpenOrder](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* सभा [Aspose.Finance](../../../)
+* enum [DurationEnum](../../durationenum)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

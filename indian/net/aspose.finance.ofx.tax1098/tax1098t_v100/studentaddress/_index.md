@@ -1,24 +1,24 @@
 ---
-title: Tax1098T_V100.StudentAddress
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1098T_V100 संपत्त. ह जत है य सेट करत हैStudentAddress .
+title: "StudentAddress"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है the StudentAddressaspose.finance.ofx.tax1098/tax1098t_v100/studentaddress."
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress/
 ---
 ## Tax1098T_V100.StudentAddress property
 
-हो जाता है या सेट करता है`StudentAddress` .
+प्राप्त करता है या सेट करता है the `StudentAddress`.
 
 ```csharp
 public StudentAddress StudentAddress { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StudentAddress](../../studentaddress/)
-* class [Tax1098T_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

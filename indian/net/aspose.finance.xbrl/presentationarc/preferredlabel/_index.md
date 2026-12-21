@@ -1,23 +1,23 @@
 ---
-title: PresentationArc.PreferredLabel
-second_title: Aspose.Finance for .NET API Reference
-description: PresentationArc संपत्त. पसंदद लेबल URI प्रप्त य सेट करत है.
+title: "PreferredLabel"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "पसंदीदा लेबल URI प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.xbrl/presentationarc/preferredlabel/
 ---
 ## PresentationArc.PreferredLabel property
 
-पसंदीदा लेबल URI प्राप्त या सेट करता है.
+पसंदीदा लेबल URI प्राप्त करता है या सेट करता है।
 
 ```csharp
 public Uri PreferredLabel { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [PresentationArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../presentationarc/)
-* सभा [Aspose.Finance](../../../)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

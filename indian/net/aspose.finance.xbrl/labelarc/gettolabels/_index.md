@@ -1,28 +1,28 @@
 ---
-title: LabelArc.GetToLabels
-second_title: Aspose.Finance for .NET API Reference
-description: LabelArc तरक. क संग्रह प्रप्त करत हैLabel मेंLabelArc .
+title: "GetToLabels"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है संग्रह को to Labelaspose.finance.xbrl/label में LabelArcaspose.finance.xbrl/labelarc।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.xbrl/labelarc/gettolabels/
 ---
 ## LabelArc.GetToLabels method
 
-का संग्रह प्राप्त करता है[`Label`](../../label/) में[`LabelArc`](../) .
+प्राप्त करता है संग्रह को to [`Label`](../../label) में [`LabelArc`](../../labelarc)।
 
 ```csharp
 public List<Label> GetToLabels()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-तक का संग्रह[`Label`](../../label/).
+to [`Label`](../../label) का संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Label](../../label/)
-* class [LabelArc](../)
-* नाम स्थान [Aspose.Finance.Xbrl](../../labelarc/)
-* सभा [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelArc](../../labelarc)
+* namespace [Aspose.Finance.Xbrl](../../labelarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

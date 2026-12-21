@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.FinalAmount
-second_title: Aspose.Finance for .NET API Reference
-description: RecurringPaymentResponse संपत्त. अंतम भुगतन क रश प्रप्त य सेट करत है
+title: "FinalAmount"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "अंतिम भुगतान की राशि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.billpay/recurringpaymentresponse/finalamount/
 ---
 ## RecurringPaymentResponse.FinalAmount property
 
-अंतिम भुगतान की राशि प्राप्त या सेट करता है।
+अंतिम भुगतान की राशि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string FinalAmount { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RecurringPaymentResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

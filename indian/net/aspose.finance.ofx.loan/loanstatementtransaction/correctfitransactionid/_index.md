@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.CorrectFITransactionId
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementTransaction संपत्त. संशधत लेनदेन आईड प्रप्त य सेट करत है यद मजूद है त पहले भेजे गए लेनदेन क FITransactionId ज इस रकर्ड द्वर ठक कय गय है
+title: "CorrectFITransactionId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "सुधारित लेनदेन ID को प्राप्त करता है या सेट करता है। यदि मौजूद है, तो इस रिकॉर्ड द्वारा सुधारा गया पहले भेजे गए लेनदेन का FITransactionId।"
 type: docs
 weight: 40
 url: /hi/net/aspose.finance.ofx.loan/loanstatementtransaction/correctfitransactionid/
 ---
 ## LoanStatementTransaction.CorrectFITransactionId property
 
-संशोधित लेन-देन आईडी प्राप्त या सेट करता है। यदि मौजूद है, तो पहले भेजे गए लेन-देन का FITransactionId जो इस रिकॉर्ड द्वारा ठीक किया गया है।
+प्राप्त करता है या सेट करता है सुधारा गया लेनदेन ID। यदि मौजूद है, तो यह रिकॉर्ड द्वारा सुधारे गए पहले भेजे गए लेनदेन का FITransactionId है।
 
 ```csharp
 public string CorrectFITransactionId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

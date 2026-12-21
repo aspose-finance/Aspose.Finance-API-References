@@ -1,14 +1,14 @@
 ---
-title: Element.HasAttribute
-second_title: Aspose.Finance for .NET API Reference
-description: Element तरक. सह रटर्न देत है जब कस दए गए नम के सथ एक वशेषत इस तत्व पर नर्दष्ट हत है य एक डफ़ल्ट मन हत है अन्यथ झूठ हत है
+title: "HasAttribute"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "यदि इस तत्व पर दिया गया नाम वाला एट्रिब्यूट निर्दिष्ट किया गया हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false।"
 type: docs
 weight: 110
 url: /hi/net/aspose.finance.xbrl.dom/element/hasattribute/
 ---
 ## Element.HasAttribute method
 
-सही रिटर्न देता है जब किसी दिए गए नाम के साथ एक विशेषता इस तत्व पर निर्दिष्ट होती है या एक डिफ़ॉल्ट मान होता है, अन्यथा झूठा होता है।
+जब इस तत्व पर दिए गए नाम की विशेषता निर्दिष्ट हो या उसका डिफ़ॉल्ट मान हो तो true लौटाता है, अन्यथा false।
 
 ```csharp
 public bool HasAttribute(string name)
@@ -16,16 +16,16 @@ public bool HasAttribute(string name)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| name | String | गुण का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न मान
 
-सच अगर नाम के साथ विशेषता है; अन्यथा झूठा।
+यदि नाम वाला एट्रिब्यूट मौजूद है तो true, अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Element](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Dom](../../element/)
-* सभा [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

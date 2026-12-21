@@ -1,23 +1,23 @@
 ---
-title: IntraCancellationResponse.ServerId
-second_title: Aspose.Finance for .NET API Reference
-description: IntraCancellationResponse संपत्त. उस स्थनंतरण क आईड प्रप्त य सेट करत है जसे उपयगकर्त रद्द करन चहत है
+title: "ServerId"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "उपयोगकर्ता द्वारा रद्द करने के लिए इच्छित ट्रांसफ़र की ID सेट या प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/intracancellationresponse/serverid/
 ---
 ## IntraCancellationResponse.ServerId property
 
-उस स्थानांतरण की आईडी प्राप्त या सेट करता है जिसे उपयोगकर्ता रद्द करना चाहता है।
+उपयोगकर्ता द्वारा रद्द करने के लिए इच्छित ट्रांसफ़र की ID सेट या प्राप्त करता है।
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraCancellationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intracancellationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraCancellationResponse](../../intracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

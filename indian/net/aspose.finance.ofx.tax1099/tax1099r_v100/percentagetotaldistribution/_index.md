@@ -1,23 +1,23 @@
 ---
-title: Tax1099R_V100.PercentageTotalDistribution
-second_title: Aspose.Finance for .NET API Reference
-description: Tax1099R_V100 संपत्त. आपके कुल वतरण क प्रतशत प्रप्त य सेट करत है
+title: "PercentageTotalDistribution"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कुल वितरण में आपका प्रतिशत प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 160
 url: /hi/net/aspose.finance.ofx.tax1099/tax1099r_v100/percentagetotaldistribution/
 ---
 ## Tax1099R_V100.PercentageTotalDistribution property
 
-आपके कुल वितरण का प्रतिशत प्राप्त या सेट करता है।
+कुल वितरण में आपका प्रतिशत प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string PercentageTotalDistribution { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Tax1099R_V100](../)
-* नाम स्थान [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* सभा [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

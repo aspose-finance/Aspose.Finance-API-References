@@ -1,23 +1,23 @@
 ---
-title: OptionInfo.StrikePrice
-second_title: Aspose.Finance for .NET API Reference
-description: OptionInfo संपत्त. स्ट्रइक मूल्य प्रप्त य सेट करत है
+title: "StrikePrice"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्ट्राइक प्राइस को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.finance.ofx.securitieslist/optioninfo/strikeprice/
 ---
 ## OptionInfo.StrikePrice property
 
-स्ट्राइक मूल्य प्राप्त या सेट करता है।
+स्ट्राइक प्राइस को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string StrikePrice { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [OptionInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo/)
-* सभा [Aspose.Finance](../../../)
+* class [OptionInfo](../../optioninfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,28 +1,28 @@
 ---
-title: Enum XbrlExceptionType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Xbrl.XbrlExceptionType एनुम. कस्टम अपवद प्रकर कड क प्रतनधत्व करत है
+title: "XbrlExceptionType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "कस्टम एक्सेप्शन टाइप कोड को दर्शाता है।"
 type: docs
 weight: 8240
 url: /hi/net/aspose.finance.xbrl/xbrlexceptiontype/
 ---
 ## XbrlExceptionType enumeration
 
-कस्टम अपवाद प्रकार कोड का प्रतिनिधित्व करता है।
+कस्टम एक्सेप्शन टाइप कोड को दर्शाता है।
 
 ```csharp
 public enum XbrlExceptionType
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| InvalidData | `0` | अमान्य डेटा. |
+| InvalidData | `0` | अमान्य डेटा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

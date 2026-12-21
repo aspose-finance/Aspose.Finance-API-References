@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.LoanStatementTransaction
-second_title: Aspose.Finance for .NET API Reference
-description: LoanStatementTransaction नर्मत. क एक नय उदहरण शुरू करत हैLoanStatementTransaction वर्ग.
+title: "LoanStatementTransaction"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction क्लास का नया उदाहरण आरंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.loan/loanstatementtransaction/loanstatementtransaction/
 ---
 ## LoanStatementTransaction constructor
 
-का एक नया उदाहरण शुरू करता है[`LoanStatementTransaction`](../) वर्ग.
+[`LoanStatementTransaction`](../../loanstatementtransaction) क्लास का नया उदाहरण आरंभ करता है।
 
 ```csharp
 public LoanStatementTransaction()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanStatementTransaction](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

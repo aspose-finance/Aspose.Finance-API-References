@@ -1,23 +1,23 @@
 ---
-title: CheckDescription.CheckNumber
-second_title: Aspose.Finance for .NET API Reference
-description: CheckDescription संपत्त. चेक नंबर प्रप्त य सेट करत है
+title: "CheckNumber"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है चेक नंबर।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.bank/checkdescription/checknumber/
 ---
 ## CheckDescription.CheckNumber property
 
-चेक नंबर प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है चेक नंबर।
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [CheckDescription](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* सभा [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

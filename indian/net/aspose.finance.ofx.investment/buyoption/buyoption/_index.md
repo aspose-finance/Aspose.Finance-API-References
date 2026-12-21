@@ -1,23 +1,23 @@
 ---
-title: BuyOption.BuyOption
-second_title: Aspose.Finance for .NET API Reference
-description: BuyOption नर्मत. क एक नय उदहरण शुरू करत हैBuyOption वर्ग.
+title: "BuyOption"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "BuyOptionaspose.finance.ofx.investment/buyoption क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/buyoption/buyoption/
 ---
 ## BuyOption constructor
 
-का एक नया उदाहरण शुरू करता है[`BuyOption`](../) वर्ग.
+[`BuyOption`](../../buyoption) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public BuyOption()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [BuyOption](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../buyoption/)
-* सभा [Aspose.Finance](../../../)
+* class [BuyOption](../../buyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

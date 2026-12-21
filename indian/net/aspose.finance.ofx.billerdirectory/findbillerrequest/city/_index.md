@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.City
-second_title: Aspose.Finance for .NET API Reference
-description: FindBillerRequest संपत्त. बलर के शहर क प्रप्त य सेट करत है
+title: "शहर"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है बिलर का शहर।"
 type: docs
 weight: 60
 url: /hi/net/aspose.finance.ofx.billerdirectory/findbillerrequest/city/
 ---
 ## FindBillerRequest.City property
 
-बिलर के शहर को प्राप्त या सेट करता है।
+बिलर का शहर प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string City { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [FindBillerRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

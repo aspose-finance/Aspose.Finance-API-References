@@ -1,23 +1,23 @@
 ---
-title: AmortizationResponse.AmortizationResponse
-second_title: Aspose.Finance for .NET API Reference
-description: AmortizationResponse नर्मत. क एक नय उदहरण शुरू करत हैAmortizationResponse वर्ग.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "AmortizationResponseaspose.finance.ofx.loan/amortizationresponse क्लास का एक नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.loan/amortizationresponse/amortizationresponse/
 ---
 ## AmortizationResponse constructor
 
-का एक नया उदाहरण शुरू करता है[`AmortizationResponse`](../) वर्ग.
+[`AmortizationResponse`](../../amortizationresponse) क्लास का एक नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public AmortizationResponse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AmortizationResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

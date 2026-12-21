@@ -1,23 +1,23 @@
 ---
-title: Invoice.Invoice
-second_title: Aspose.Finance for .NET API Reference
-description: Invoice नर्मत. क एक नय उदहरण शुरू करत हैInvoice वर्ग.
+title: "Invoice"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण इनिशियलाइज़ करता है Invoiceaspose.finance.ofx/invoice क्लास का।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/invoice/invoice/
 ---
 ## Invoice constructor
 
-का एक नया उदाहरण शुरू करता है[`Invoice`](../) वर्ग.
+एक नया उदाहरण इनिशियलाइज़ करता है [`Invoice`](../../invoice) क्लास।
 
 ```csharp
 public Invoice()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Invoice](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../invoice/)
-* सभा [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

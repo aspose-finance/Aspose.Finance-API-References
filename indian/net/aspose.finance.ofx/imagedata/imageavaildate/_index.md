@@ -1,23 +1,23 @@
 ---
-title: ImageData.ImageAvailDate
-second_title: Aspose.Finance for .NET API Reference
-description: ImageData संपत्त. छव उपलब्धत तथ प्रप्त य सेट करत है
+title: "ImageAvailDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "छवि उपलब्धता तिथि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx/imagedata/imageavaildate/
 ---
 ## ImageData.ImageAvailDate property
 
-छवि उपलब्धता तिथि प्राप्त या सेट करता है।
+छवि उपलब्धता तिथि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ImageAvailDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [ImageData](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../imagedata/)
-* सभा [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,39 +1,39 @@
 ---
-title: Class InvestmentMailTransactionRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.InvestmentMailTransactionRequest कक्ष. नवेश ईमेल लेनदेन अनुरध वर्ग.
+title: "InvestmentMailTransactionRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "निवेश ईमेल लेनदेन अनुरोध क्लास।"
 type: docs
 weight: 3020
 url: /hi/net/aspose.finance.ofx.investment/investmentmailtransactionrequest/
 ---
 ## InvestmentMailTransactionRequest class
 
-निवेश ईमेल लेनदेन अनुरोध वर्ग.
+निवेश ईमेल लेनदेन अनुरोध क्लास।
 
 ```csharp
 public class InvestmentMailTransactionRequest : AbstractTransactionRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [InvestmentMailTransactionRequest](investmentmailtransactionrequest/)() | का एक नया उदाहरण शुरू करता है`InvestmentMailTransactionRequest` वर्ग. |
+| [InvestmentMailTransactionRequest](investmentmailtransactionrequest)() | एक नया उदाहरण प्रारंभ करता है [`InvestmentMailTransactionRequest`](../investmentmailtransactionrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | लेन-देन प्रतिक्रिया में प्रतिध्वनित होने के लिए डेटा प्राप्त या सेट करता है |
-| [InvestmentMailRequest](../../aspose.finance.ofx.investment/investmentmailtransactionrequest/investmentmailrequest/) { get; set; } | हो जाता है या सेट करता है[`InvestmentMailRequest`](./investmentmailrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailtransactionrequest/ofxextension/) { get; set; } | हो जाता है या सेट करता है[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | लेन-देन प्राधिकरण संख्या प्राप्त या सेट करता है। |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | इस लेन-देन के लिए वैश्विक रूप से अद्वितीय आईडी क्लाइंट द्वारा असाइन किया गया या सेट करता है |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | लेन‑देन प्रतिक्रिया में दोहराए जाने वाले डेटा को प्राप्त करता है या सेट करता है |
+| [InvestmentMailRequest](../../aspose.finance.ofx.investment/investmentmailtransactionrequest/investmentmailrequest) { get; set; } | [`InvestmentMailRequest`](./investmentmailrequest) को प्राप्त करता है या सेट करता है। |
+| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailtransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) प्राप्त करता है या सेट करता है। |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | लेन‑देन प्राधिकरण संख्या प्राप्त करता है या सेट करता है। |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | इस लेन‑देन के लिए क्लाइंट‑द्वारा असाइन किया गया वैश्विक रूप से अद्वितीय ID प्राप्त करता है या सेट करता है |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

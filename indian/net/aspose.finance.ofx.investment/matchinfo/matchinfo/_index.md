@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MatchInfo
-second_title: Aspose.Finance for .NET API Reference
-description: MatchInfo नर्मत. क एक नय उदहरण शुरू करत हैMatchInfo वर्ग.
+title: "MatchInfo"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "एक नया उदाहरण प्रारंभ करता है MatchInfoaspose.finance.ofx.investment/matchinfo क्लास।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.investment/matchinfo/matchinfo/
 ---
 ## MatchInfo constructor
 
-का एक नया उदाहरण शुरू करता है[`MatchInfo`](../) वर्ग.
+एक नया उदाहरण प्रारंभ करता है [`MatchInfo`](../../matchinfo) क्लास।
 
 ```csharp
 public MatchInfo()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MatchInfo](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* सभा [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

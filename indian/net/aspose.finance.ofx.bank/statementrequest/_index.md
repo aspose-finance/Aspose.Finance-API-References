@@ -1,37 +1,37 @@
 ---
-title: Class StatementRequest
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.StatementRequest कक्ष. कथन अनुरध वर्ग
+title: "StatementRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "स्टेटमेंट अनुरोध क्लास"
 type: docs
 weight: 670
 url: /hi/net/aspose.finance.ofx.bank/statementrequest/
 ---
 ## StatementRequest class
 
-कथन अनुरोध वर्ग
+स्टेटमेंट अनुरोध क्लास
 
 ```csharp
 public class StatementRequest
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [StatementRequest](statementrequest/)() | का एक नया उदाहरण शुरू करता है`StatementRequest` वर्ग. |
+| [StatementRequest](statementrequest)() | नया उदाहरण प्रारंभ करता है [`StatementRequest`](../statementrequest) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom/) { get; set; } | से प्राप्त या सेट करता है[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending/) { get; set; } | हो जाता है या सेट करता है कि लंबित लेन-देन ध्वज शामिल है या नहीं; |
-| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage/) { get; set; } | प्राप्त करता है या सेट करता है कि लेन-देन छवि जानकारी शामिल है या नहीं। |
-| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction/) { get; set; } | हो जाता है या सेट करता है[`IncTransaction`](./inctransaction/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementrequest/bankaccountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) का from प्राप्त करता है या सेट करता है। |
+| [IncludePending](../../aspose.finance.ofx.bank/statementrequest/includepending) { get; set; } | पेंडिंग लेनदेन फ़्लैग को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है; |
+| [IncludeTransactionImage](../../aspose.finance.ofx.bank/statementrequest/includetransactionimage) { get; set; } | लेनदेन छवि जानकारी को शामिल करना है या नहीं, इसे प्राप्त करता है या सेट करता है। |
+| [IncTransaction](../../aspose.finance.ofx.bank/statementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

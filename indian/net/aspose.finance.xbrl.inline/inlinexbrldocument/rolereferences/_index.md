@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.RoleReferences
-second_title: Aspose.Finance for .NET API Reference
-description: InlineXbrlDocument संपत्त. क संग्रह प्रप्त करत हैRoleReference इनलइन XBRL दस्तवेज़ में.
+title: "RoleReferences"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इनलाइन XBRL दस्तावेज़ में RoleReferenceaspose.finance.xbrl/rolereference का संग्रह प्राप्त करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences/
 ---
 ## InlineXbrlDocument.RoleReferences property
 
-का संग्रह प्राप्त करता है[`RoleReference`](../../../aspose.finance.xbrl/rolereference/) इनलाइन XBRL दस्तावेज़ में.
+इनलाइन XBRL दस्तावेज़ में [`RoleReference`](../../../aspose.finance.xbrl/rolereference) का संग्रह प्राप्त करता है।
 
 ```csharp
 public List<RoleReference> RoleReferences { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [RoleReference](../../../aspose.finance.xbrl/rolereference/)
-* class [InlineXbrlDocument](../)
-* नाम स्थान [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* सभा [Aspose.Finance](../../../)
+* class [RoleReference](../../../aspose.finance.xbrl/rolereference)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

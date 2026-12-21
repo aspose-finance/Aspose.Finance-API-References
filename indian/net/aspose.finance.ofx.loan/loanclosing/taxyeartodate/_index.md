@@ -1,23 +1,23 @@
 ---
-title: LoanClosing.TaxYearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: LoanClosing संपत्त. इस खते में भुगतन कए गए कुल करं क वर्षदरवर्ष कुल ह जत है य सेट करत है
+title: "TaxYearToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस खाते में अब तक भुगतान किए गए करों की कुल राशि को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 240
 url: /hi/net/aspose.finance.ofx.loan/loanclosing/taxyeartodate/
 ---
 ## LoanClosing.TaxYearToDate property
 
-इस खाते में भुगतान किए गए कुल करों का वर्ष-दर-वर्ष कुल हो जाता है या सेट करता है
+इस खाते में अब तक भुगतान किए गए करों की कुल राशि को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string TaxYearToDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [LoanClosing](../)
-* नाम स्थान [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* सभा [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

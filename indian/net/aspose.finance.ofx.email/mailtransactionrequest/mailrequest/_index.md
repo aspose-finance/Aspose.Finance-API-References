@@ -1,24 +1,24 @@
 ---
-title: MailTransactionRequest.MailRequest
-second_title: Aspose.Finance for .NET API Reference
-description: MailTransactionRequest संपत्त. ह जत है य सेट करत हैMailRequest .
+title: "MailRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "MailRequestaspose.finance.ofx.email/mailtransactionrequest/mailrequest को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.email/mailtransactionrequest/mailrequest/
 ---
 ## MailTransactionRequest.MailRequest property
 
-हो जाता है या सेट करता है`MailRequest` .
+`MailRequest` को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public MailRequest MailRequest { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MailRequest](../../mailrequest/)
-* class [MailTransactionRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Email](../../mailtransactionrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* class [MailTransactionRequest](../../mailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,29 +1,29 @@
 ---
-title: Enum BuyEnum
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.BuyEnum एनुम. खरदें प्रकर एनम.
+title: "BuyEnum"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "खरीद प्रकार enum."
 type: docs
 weight: 2690
 url: /hi/net/aspose.finance.ofx.investment/buyenum/
 ---
 ## BuyEnum enumeration
 
-खरीदें प्रकार एनम.
+खरीद प्रकार enum.
 
 ```csharp
 public enum BuyEnum
 ```
 
-### मान
+### Values
 
-| नाम | कीमत | विवरण |
+| नाम | Value | विवरण |
 | --- | --- | --- |
-| BUY | `0` | खरीदें |
-| BUYTOCOVER | `1` | कवर करने के लिए खरीदें |
+| BUY | `0` | Buy |
+| BUYTOCOVER | `1` | Buy To Cover |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

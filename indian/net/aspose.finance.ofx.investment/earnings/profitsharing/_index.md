@@ -1,23 +1,23 @@
 ---
-title: Earnings.ProfitSharing
-second_title: Aspose.Finance for .NET API Reference
-description: Earnings संपत्त. प्रफट शेयरंग अर्नंग प्रप्त य सेट करत है
+title: "ProfitSharing"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "प्राप्त करता है या सेट करता है लाभ साझाकरण कमाई को।"
 type: docs
 weight: 70
 url: /hi/net/aspose.finance.ofx.investment/earnings/profitsharing/
 ---
 ## Earnings.ProfitSharing property
 
-प्रॉफिट शेयरिंग अर्निंग प्राप्त या सेट करता है।
+प्राप्त करता है या सेट करता है लाभ साझाकरण कमाई को।
 
 ```csharp
 public string ProfitSharing { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Earnings](../)
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../earnings/)
-* सभा [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

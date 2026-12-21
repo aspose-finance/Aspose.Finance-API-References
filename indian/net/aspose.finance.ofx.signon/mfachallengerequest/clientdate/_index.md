@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeRequest.ClientDate
-second_title: Aspose.Finance for .NET API Reference
-description: MFAChallengeRequest संपत्त. क्लइंट कंप्यूटर से अनुरध क तथ और समय प्रप्त य सेट करत है
+title: "ClientDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "क्लाइंट कंप्यूटर से अनुरोध की तिथि और समय को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.finance.ofx.signon/mfachallengerequest/clientdate/
 ---
 ## MFAChallengeRequest.ClientDate property
 
-क्लाइंट कंप्यूटर से अनुरोध की तिथि और समय प्राप्त या सेट करता है।
+क्लाइंट कंप्यूटर से अनुरोध की तिथि और समय को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public string ClientDate { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [MFAChallengeRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Signon](../../mfachallengerequest/)
-* सभा [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

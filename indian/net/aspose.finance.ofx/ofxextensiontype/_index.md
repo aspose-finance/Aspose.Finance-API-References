@@ -1,34 +1,34 @@
 ---
-title: Class OfxExtensionType
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.OfxExtensionType कक्ष. OFX एक्सटेंशन क्लस.
+title: "OfxExtensionType"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "OFX एक्सटेंशन क्लास।"
 type: docs
 weight: 4220
 url: /hi/net/aspose.finance.ofx/ofxextensiontype/
 ---
 ## OfxExtensionType class
 
-OFX एक्सटेंशन क्लास.
+OFX एक्सटेंशन क्लास।
 
 ```csharp
 public class OfxExtensionType
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [OfxExtensionType](ofxextensiontype/)() | का एक नया उदाहरण शुरू करता है`OfxExtensionType` वर्ग. |
+| [OfxExtensionType](ofxextensiontype)() | एक नया उदाहरण इनिशियलाइज़ करता है [`OfxExtensionType`](../ofxextensiontype) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements/) { get; set; } | का संग्रह प्राप्त या सेट करता है[`OfxElementType`](../ofxelementtype/) . |
+| [OfxElements](../../aspose.finance.ofx/ofxextensiontype/ofxelements) { get; set; } | [`OfxElementType`](../ofxelementtype) का संग्रह प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

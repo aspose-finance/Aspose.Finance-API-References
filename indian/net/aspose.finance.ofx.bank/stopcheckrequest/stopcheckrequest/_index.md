@@ -1,23 +1,23 @@
 ---
-title: StopCheckRequest.StopCheckRequest
-second_title: Aspose.Finance for .NET API Reference
-description: StopCheckRequest नर्मत. क एक नय उदहरण शुरू करत हैStopCheckRequest वर्ग.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "StopCheckRequestaspose.finance.ofx.bank/stopcheckrequest क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx.bank/stopcheckrequest/stopcheckrequest/
 ---
 ## StopCheckRequest constructor
 
-का एक नया उदाहरण शुरू करता है[`StopCheckRequest`](../) वर्ग.
+[`StopCheckRequest`](../../stopcheckrequest) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public StopCheckRequest()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [StopCheckRequest](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* सभा [Aspose.Finance](../../../)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

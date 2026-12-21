@@ -1,24 +1,24 @@
 ---
-title: IntraSyncResponse.IntraTransactionResponses
-second_title: Aspose.Finance for .NET API Reference
-description: IntraSyncResponse संपत्त. क संग्रह प्रप्त य सेट करत हैIntraTransactionResponse .
+title: "IntraTransactionResponses"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse का संग्रह प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.finance.ofx.bank/intrasyncresponse/intratransactionresponses/
 ---
 ## IntraSyncResponse.IntraTransactionResponses property
 
-का संग्रह प्राप्त या सेट करता है[`IntraTransactionResponse`](../../intratransactionresponse/) .
+[`IntraTransactionResponse`](../../intratransactionresponse) का संग्रह प्राप्त करता है या सेट करता है।
 
 ```csharp
 public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [IntraTransactionResponse](../../intratransactionresponse/)
-* class [IntraSyncResponse](../)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../intrasyncresponse/)
-* सभा [Aspose.Finance](../../../)
+* class [IntraTransactionResponse](../../intratransactionresponse)
+* class [IntraSyncResponse](../../intrasyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

@@ -1,38 +1,38 @@
 ---
-title: Class YearToDate
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Investment.YearToDate कक्ष. इस कैलेंडर वर्ष के लए आज तक क यगदन.
+title: "YearToDate"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इस कैलेंडर वर्ष के लिए अब तक के योगदान।"
 type: docs
 weight: 3620
 url: /hi/net/aspose.finance.ofx.investment/yeartodate/
 ---
 ## YearToDate class
 
-इस कैलेंडर वर्ष के लिए आज तक का योगदान.
+इस कैलेंडर वर्ष के लिए अब तक के योगदान।
 
 ```csharp
 public class YearToDate
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [YearToDate](yeartodate/)() | का एक नया उदाहरण शुरू करता है`YearToDate` वर्ग. |
+| [YearToDate](yeartodate)() | एक नया उदाहरण प्रारंभ करता है [`YearToDate`](../yeartodate) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions/) { get; set; } | हो जाता है या सेट करता है[`Contributions`](./contributions/) . |
-| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings/) { get; set; } | हो जाता है या सेट करता है[`Earnings`](./earnings/) . |
-| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate/) { get; set; } | इस वर्ष-दर-तारीख की जानकारी के लिए अंतिम तिथि प्राप्त या सेट करता है। |
-| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate/) { get; set; } | इस कैलेंडर वर्ष के लिए आरंभ तिथि प्राप्त या सेट करता है। |
-| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals/) { get; set; } | हो जाता है या सेट करता है[`Withdrawals`](./withdrawals/) . |
+| [Contributions](../../aspose.finance.ofx.investment/yeartodate/contributions) { get; set; } | लेता है या सेट करता है [`Contributions`](./contributions) को। |
+| [Earnings](../../aspose.finance.ofx.investment/yeartodate/earnings) { get; set; } | लेता है या सेट करता है [`Earnings`](./earnings) को। |
+| [EndDate](../../aspose.finance.ofx.investment/yeartodate/enddate) { get; set; } | लेता है या सेट करता है इस वर्ष‑तक जानकारी की समाप्ति तिथि को। |
+| [StartDate](../../aspose.finance.ofx.investment/yeartodate/startdate) { get; set; } | लेता है या सेट करता है इस कैलेंडर वर्ष की प्रारंभ तिथि को। |
+| [Withdrawals](../../aspose.finance.ofx.investment/yeartodate/withdrawals) { get; set; } | लेता है या सेट करता है [`Withdrawals`](./withdrawals) को। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* सभा [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

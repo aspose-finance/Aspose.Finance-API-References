@@ -1,23 +1,23 @@
 ---
-title: Balance.Balance
-second_title: Aspose.Finance for .NET API Reference
-description: Balance नर्मत. क एक नय उदहरण शुरू करत हैBalance वर्ग.
+title: "बैलेंस"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "नया उदाहरण आरंभ करता है Balanceaspose.finance.ofx/balance क्लास."
 type: docs
 weight: 10
 url: /hi/net/aspose.finance.ofx/balance/balance/
 ---
 ## Balance constructor
 
-का एक नया उदाहरण शुरू करता है[`Balance`](../) वर्ग.
+नया उदाहरण आरंभ करता है [`Balance`](../../balance) क्लास.
 
 ```csharp
 public Balance()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [Balance](../)
-* नाम स्थान [Aspose.Finance.Ofx](../../balance/)
-* सभा [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->

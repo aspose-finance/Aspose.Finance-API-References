@@ -1,7 +1,7 @@
 ---
-title: Class IntraModResponse
-second_title: Aspose.Finance for .NET API Reference
-description: Aspose.Finance.Ofx.Bank.IntraModResponse कक्ष. इंट्रबैंक ट्रंसफर संशधन प्रतक्रय वर्ग
+title: "IntraModResponse"
+second_title: "Aspose.Finance .NET के लिए API संदर्भ"
+description: "इंट्राबैंक ट्रांसफर संशोधन प्रतिक्रिया वर्ग।"
 type: docs
 weight: 460
 url: /hi/net/aspose.finance.ofx.bank/intramodresponse/
@@ -14,24 +14,24 @@ url: /hi/net/aspose.finance.ofx.bank/intramodresponse/
 public class IntraModResponse : AbstractIntraResponse
 ```
 
-## कंस्ट्रक्टर्स
+## कन्स्ट्रक्टर्स
 
 | नाम | विवरण |
 | --- | --- |
-| [IntraModResponse](intramodresponse/)() | का एक नया उदाहरण शुरू करता है`IntraModResponse` वर्ग. |
+| [IntraModResponse](intramodresponse)() | एक नया उदाहरण इनिशियलाइज़ करता है [`IntraModResponse`](../intramodresponse) क्लास का। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid/) { get; set; } | संशोधित किए जा रहे हस्तांतरण के लिए सर्वर द्वारा निर्दिष्ट आईडी प्राप्त या सेट करता है। |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo/) { get; set; } | हो जाता है या सेट करता है[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus/) { get; set; } | हो जाता है या सेट करता है[`TransferProcessingStatus`](./transferprocessingstatus/) . |
+| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid) { get; set; } | सर्वर द्वारा संशोधित ट्रांसफ़र को सौंपा गया ID प्राप्त करता है या सेट करता है। |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo) { get; set; } | प्राप्त करता है या सेट करता है [`TransferInfo`](./transferinfo)। |
+| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus) { get; set; } | प्राप्त करता है या सेट करता है [`TransferProcessingStatus`](./transferprocessingstatus)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* नाम स्थान [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* सभा [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- संपादित न करें: xmldocmd द्वारा उत्पन्न Aspose.Finance.dll के लिए -->
