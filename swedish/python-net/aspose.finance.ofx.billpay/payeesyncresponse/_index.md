@@ -32,8 +32,7 @@ The PayeeSyncResponse type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [token](/finance/python-net/aspose.finance.ofx.billpay/payeesyncresponse/token) | Gets or sets the new synchronization token. |
-| [lost_synchronization](/finance/python-net/aspose.finance.ofx.billpay/payeesyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.
-<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
+| [lost_synchronization](/finance/python-net/aspose.finance.ofx.billpay/payeesyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
 | [ofx_extension](/finance/python-net/aspose.finance.ofx.billpay/payeesyncresponse/ofx_extension) | Gets or sets the [OfxExtensionType](/finance/python-net/aspose.finance.ofx/ofxextensiontype). |
 | [payee_transaction_responses](/finance/python-net/aspose.finance.ofx.billpay/payeesyncresponse/payee_transaction_responses) | Gets or sets the collection of [PayeeTransactionResponse](/finance/python-net/aspose.finance.ofx.billpay/payeetransactionresponse). |
 

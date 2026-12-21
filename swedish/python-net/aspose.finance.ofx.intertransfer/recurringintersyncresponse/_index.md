@@ -32,8 +32,7 @@ The RecurringInterSyncResponse type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [token](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/token) | Gets or sets the new synchronization token. |
-| [lost_synchronization](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.
-<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
+| [lost_synchronization](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
 | [account_from](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/account_from) | Gets or sets the from of [BankAccount](/finance/python-net/aspose.finance.ofx/bankaccount) or [CreditCardAccount](/finance/python-net/aspose.finance.ofx/creditcardaccount) or [LoanAccount](/finance/python-net/aspose.finance.ofx/loanaccount). |
 | [ofx_extension](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/ofx_extension) | Gets or sets the [OfxExtensionType](/finance/python-net/aspose.finance.ofx/ofxextensiontype). |
 | [recurring_inter_transaction_responses](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurring_inter_transaction_responses) | Gets or sets the collection of [RecurringInterTransactionResponse](/finance/python-net/aspose.finance.ofx.intertransfer/recurringintertransactionresponse). |
