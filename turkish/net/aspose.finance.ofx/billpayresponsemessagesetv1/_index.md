@@ -1,43 +1,43 @@
 ---
-title: BillPayResponseMessageSetV1
-second_title: Aspose.Finance for .NET API Referansı
-description: Fatura ödeme yanıt mesajları sürüm 1 sınıfını belirledi.
+title: "BillPayResponseMessageSetV1"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bill pay response messages set version 1 sınıfı."
 type: docs
 weight: 1390
 url: /tr/net/aspose.finance.ofx/billpayresponsemessagesetv1/
 ---
 ## BillPayResponseMessageSetV1 class
 
-Fatura ödeme yanıt mesajları, sürüm 1 sınıfını belirledi.
+Bill pay response messages set version 1 sınıfı.
 
 ```csharp
 public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | Yeni bir örneğini başlatır[`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1) sınıf. |
+| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | Yeni bir [`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1) sınıfı örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse) . |
-| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse) . |
-| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse) . |
-| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse) . |
-| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse) . |
-| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse) . |
-| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse) . |
-| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse) . |
-| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse) . |
+| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses) { get; set; } | `[`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse)` koleksiyonunu alır veya ayarlar. |
+| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses) { get; set; } | `[`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse)` koleksiyonunu alır veya ayarlar. |
+| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses) { get; set; } | `[`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse)` koleksiyonunu alır veya ayarlar. |
+| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses) { get; set; } | `[`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse)` koleksiyonunu alır veya ayarlar. |
+| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses) { get; set; } | `[`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse)` koleksiyonunu alır veya ayarlar. |
+| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses) { get; set; } | `[`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse)` koleksiyonunu alır veya ayarlar. |
+| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses) { get; set; } | `[`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse)` koleksiyonunu alır veya ayarlar. |
+| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses) { get; set; } | `[`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse)` koleksiyonunu alır veya ayarlar. |
+| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses) { get; set; } | `[`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse)` koleksiyonunu alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractResponseMessageSet](../abstractresponsemessageset)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

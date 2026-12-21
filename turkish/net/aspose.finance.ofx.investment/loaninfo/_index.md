@@ -1,48 +1,48 @@
 ---
-title: LoanInfo
-second_title: Aspose.Finance for .NET API Referansı
-description: Hesaba karşı ödenmemiş krediler
+title: "LoanInfo"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Hesaba karşı mevcut olan krediler"
 type: docs
-weight: 3190
+weight: 3200
 url: /tr/net/aspose.finance.ofx.investment/loaninfo/
 ---
 ## LoanInfo class
 
-Hesaba karşı ödenmemiş krediler
+Hesaba karşı mevcut olan krediler
 
 ```csharp
 public class LoanInfo
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [LoanInfo](loaninfo)() | Yeni bir örneğini başlatır[`LoanInfo`](../loaninfo) sınıf. |
+| [LoanInfo](loaninfo)() | Yeni bir [`LoanInfo`](../loaninfo) sınıfı örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [CurrentLoanBalance](../../aspose.finance.ofx.investment/loaninfo/currentloanbalance) { get; set; } | Geçerli kredi anapara bakiyesini alır veya ayarlar. |
-| [DateAsOf](../../aspose.finance.ofx.investment/loaninfo/dateasof) { get; set; } | Geçerli kredi bakiyesinin tarih ve saatini alır veya ayarlar. |
-| [InitialLoanBalance](../../aspose.finance.ofx.investment/loaninfo/initialloanbalance) { get; set; } | Başlangıç kredi bakiyesini alır veya ayarlar. |
-| [LoanDescription](../../aspose.finance.ofx.investment/loaninfo/loandescription) { get; set; } | Ödünç açıklamasını alır veya ayarlar |
+| [CurrentLoanBalance](../../aspose.finance.ofx.investment/loaninfo/currentloanbalance) { get; set; } | Mevcut kredi ana para bakiyesini alır veya ayarlar. |
+| [DateAsOf](../../aspose.finance.ofx.investment/loaninfo/dateasof) { get; set; } | Mevcut kredi bakiyesinin tarih ve saatini alır veya ayarlar. |
+| [InitialLoanBalance](../../aspose.finance.ofx.investment/loaninfo/initialloanbalance) { get; set; } | İlk kredi bakiyesini alır veya ayarlar. |
+| [LoanDescription](../../aspose.finance.ofx.investment/loaninfo/loandescription) { get; set; } | Kredi açıklamasını alır veya ayarlar |
 | [LoanId](../../aspose.finance.ofx.investment/loaninfo/loanid) { get; set; } | Bu kredinin tanımlayıcısını alır veya ayarlar. |
-| [LoanInterestToDate](../../aspose.finance.ofx.investment/loaninfo/loaninteresttodate) { get; set; } | Bu kredide bugüne kadar ödenen toplam ilgili tutarı alır veya ayarlar. |
+| [LoanInterestToDate](../../aspose.finance.ofx.investment/loaninfo/loaninteresttodate) { get; set; } | Bu kredi için bugüne kadar ödenen toplam faiz tutarını alır veya ayarlar. |
 | [LoanMaturityDate](../../aspose.finance.ofx.investment/loaninfo/loanmaturitydate) { get; set; } | Beklenen kredi bitiş tarihini alır veya ayarlar. |
-| [LoanNextPaymentDate](../../aspose.finance.ofx.investment/loaninfo/loannextpaymentdate) { get; set; } | Bir sonraki ödeme son tarihini alır veya belirler. |
+| [LoanNextPaymentDate](../../aspose.finance.ofx.investment/loaninfo/loannextpaymentdate) { get; set; } | Sonraki ödeme vadesi tarihini alır veya ayarlar. |
 | [LoanPaymentAmount](../../aspose.finance.ofx.investment/loaninfo/loanpaymentamount) { get; set; } | Kredi ödeme tutarını alır veya ayarlar. |
 | [LoanPaymentFrequency](../../aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency) { get; set; } | Kredi geri ödemelerinin sıklığını alır veya ayarlar. |
-| [LoanPaymentsInitial](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial) { get; set; } | İlk kredi ödemesi sayısını alır veya ayarlar. |
-| [LoanPaymentsRemaining](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining) { get; set; } | Kalan kredi ödemesi sayısını alır veya ayarlar. |
-| [LoanRate](../../aspose.finance.ofx.investment/loaninfo/loanrate) { get; set; } | Kredinin yıllık faiz oranını alır veya ayarlar. |
+| [LoanPaymentsInitial](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsinitial) { get; set; } | İlk kredi ödeme sayısını alır veya ayarlar. |
+| [LoanPaymentsRemaining](../../aspose.finance.ofx.investment/loaninfo/loanpaymentsremaining) { get; set; } | Kalan kredi taksit sayısını alır veya ayarlar. |
+| [LoanRate](../../aspose.finance.ofx.investment/loaninfo/loanrate) { get; set; } | Kredi yıllık faiz oranını alır veya ayarlar. |
 | [LoanStartDate](../../aspose.finance.ofx.investment/loaninfo/loanstartdate) { get; set; } | Kredinin başlangıç tarihini alır veya ayarlar. |
-| [LoanTotalProjectInterest](../../aspose.finance.ofx.investment/loaninfo/loantotalprojectinterest) { get; set; } | Bu kredi için ödenecek tahmini toplam faizi alır veya belirler. |
+| [LoanTotalProjectInterest](../../aspose.finance.ofx.investment/loaninfo/loantotalprojectinterest) { get; set; } | Bu kredi için ödenecek toplam öngörülen faizi alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

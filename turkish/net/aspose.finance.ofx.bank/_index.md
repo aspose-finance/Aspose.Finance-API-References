@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Bank
-second_title: Aspose.Finance for .NET API Referansı
+title: "Aspose.Finance.Ofx.Bank"
+second_title: "Aspose.Finance .NET için API Referansı"
 description: 
 type: docs
 weight: 30
@@ -8,66 +8,66 @@ url: /tr/net/aspose.finance.ofx.bank/
 ---
 
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [AbstractCheckInfo](./abstractcheckinfo) | Tüm kontrol bilgileriyle ilgili sınıflar için soyut temel sınıf. |
-| [AbstractIntraRequest](./abstractintrarequest) | Banka içi transfer talebiyle ilgili tüm sınıflar için soyut temel sınıf. |
-| [AbstractIntraResponse](./abstractintraresponse) | Banka içi transfer yanıtıyla ilgili tüm sınıflar için soyut temel sınıf. |
-| [AbstractMailResponse](./abstractmailresponse) | Banka posta yanıtıyla ilgili tüm sınıflar için soyut temel sınıf. |
-| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Tüm yinelenen banka içi transfer isteğiyle ilgili sınıflar için soyut temel sınıf. |
-| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Tüm yinelenen banka içi transfer yanıtıyla ilgili sınıflar için soyut temel sınıf. |
-| [BankMailRequest](./bankmailrequest) | Banka e-posta isteği sınıfı. |
-| [BankMailResponse](./bankmailresponse) | Banka e-posta yanıt sınıfı. |
-| [BankMailSyncRequest](./bankmailsyncrequest) | Banka postası senkronizasyon isteği sınıfı. |
-| [BankMailSyncResponse](./bankmailsyncresponse) | Banka postası senkronizasyon yanıt sınıfı. |
-| [BankMailTransactionRequest](./bankmailtransactionrequest) | Banka postası işlem isteği sınıfı. |
-| [BankMailTransactionResponse](./bankmailtransactionresponse) | Banka postası işlem yanıt sınıfı. |
-| [CheckDescription](./checkdescription) | Bir çek açıklaması alacaklı adını veya açıklamasını içermelidir. Ayrıca bir çek numarası, kullanıcının çeki yazdığı tarih ve bir işlem tutarı da içerebilir. |
-| [CheckMailResponse](./checkmailresponse) | Posta bildirim mesajı yanıt sınıfını kontrol edin. Sunucu bir bankacılık e-postası eşitleme mesajı alırsa (bir çek iade edildiğinde) bu yanıtı verir. |
-| [CheckRange](./checkrange) | Aralık sınıfını kontrol edin. |
-| [Closing](./closing) | Bir çek, tasarruf, para piyasası, CD veya kredi limiti hesabı, ekstre kapanış bilgilerini açıklamak için sınıfı kullanır. |
-| [DepositMailResponse](./depositmailresponse) | Posta bildirim mesajı yanıt sınıfı yatırın. Sunucu, bir bankacılık e-postası eşitleme mesajı alırsa (depozito iade edildiğinde) bu yanıtı verir. |
-| [IntraCancellationRequest](./intracancellationrequest) | Banka içi transfer iptal talebi sınıfı. |
-| [IntraCancellationResponse](./intracancellationresponse) | Banka içi transfer iptali yanıt sınıfı. |
-| [IntraModRequest](./intramodrequest) | Banka içi transfer değişiklik isteği sınıfı. |
-| [IntraModResponse](./intramodresponse) | Banka içi transfer değişiklik yanıt sınıfı. |
-| [IntraRequest](./intrarequest) | Banka içi transfer talebi sınıfı. |
-| [IntraResponse](./intraresponse) | Banka içi transfer yanıt sınıfı. |
-| [IntraSyncRequest](./intrasyncrequest) | Banka içi işlem senkronizasyon isteği sınıfı. |
-| [IntraSyncResponse](./intrasyncresponse) | Banka içi işlem senkronizasyonu yanıt sınıfı. |
-| [IntraTransactionRequest](./intratransactionrequest) | Banka içi transfer işlem talebi sınıfı. |
-| [IntraTransactionResponse](./intratransactionresponse) | Banka içi transfer işlemi yanıt sınıfı. |
-| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Yinelenen banka içi transfer iptal isteği sınıfı. |
-| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Yinelenen banka içi transfer iptali yanıt sınıfı. |
-| [RecurringIntraModRequest](./recurringintramodrequest) | Yinelenen banka içi değişiklik isteği sınıfı. |
-| [RecurringIntraModResponse](./recurringintramodresponse) | Yinelenen banka içi değişiklik yanıt sınıfı. |
-| [RecurringIntraRequest](./recurringintrarequest) | Yinelenen banka içi transfer isteği sınıfı. |
-| [RecurringIntraResponse](./recurringintraresponse) | Yinelenen banka içi transfer yanıt sınıfı. |
-| [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Yinelenen banka içi işlem senkronizasyon isteği sınıfı. |
-| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Yinelenen banka içi işlem senkronizasyonu yanıt sınıfı. |
-| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Yinelenen banka içi işlem isteği sınıfı. |
-| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Yinelenen banka içi işlem yanıt sınıfı. |
-| [StatementEndRequest](./statementendrequest) | Kapanış ifadesi istek sınıfı. |
-| [StatementEndResponse](./statementendresponse) | Kapanış ifadesi yanıt sınıfı. |
-| [StatementEndTransactionRequest](./statementendtransactionrequest) | Kapanış ifadesi işlem isteği sınıfı. |
-| [StatementEndTransactionResponse](./statementendtransactionresponse) | Kapanış ifadesi işlem yanıt sınıfı. |
-| [StatementRequest](./statementrequest) | İfade isteği class |
-| [StatementResponse](./statementresponse) | Bildirim yanıt sınıfı. |
-| [StatementTransactionRequest](./statementtransactionrequest) | Ekstre işlemi istek sınıfı. |
-| [StatementTransactionResponse](./statementtransactionresponse) | Bildirim işlemi yanıt sınıfı. |
-| [StopCheckNumber](./stopchecknumber) | Öğe sınıfını kontrol etmeyi durdurun. |
-| [StopCheckRequest](./stopcheckrequest) | Kontrol isteği sınıfını durdurun. |
-| [StopCheckResponse](./stopcheckresponse) | Yanıt sınıfını kontrol etmeyi durdur. |
-| [StopCheckSyncRequest](./stopchecksyncrequest) | Senkronizasyon istek sınıfını kontrol etmeyi durdur. |
-| [StopCheckSyncResponse](./stopchecksyncresponse) | Durdur Senkronizasyon yanıt sınıfını kontrol edin. |
-| [StopCheckTransactionRequest](./stopchecktransactionrequest) | İşlem talebi sınıfını kontrol etmeyi durdurun. |
-| [StopCheckTransactionResponse](./stopchecktransactionresponse) | İşlem yanıt sınıfını kontrol etmeyi durdurun. |
-## numaralandırma
+| [AbstractCheckInfo](./abstractcheckinfo) | Tüm çek bilgisiyle ilgili sınıflar için soyut temel sınıf. |
+| [AbstractIntraRequest](./abstractintrarequest) | Tüm banka içi transfer isteğiyle ilgili sınıflar için soyut temel sınıf. |
+| [AbstractIntraResponse](./abstractintraresponse) | Tüm banka içi transfer yanıtıyla ilgili sınıflar için soyut temel sınıf. |
+| [AbstractMailResponse](./abstractmailresponse) | Tüm banka posta yanıtıyla ilgili sınıflar için soyut temel sınıf. |
+| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Tüm tekrarlayan banka içi transfer isteğiyle ilgili sınıflar için soyut temel sınıf. |
+| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Tüm tekrarlayan banka içi transfer yanıtıyla ilgili sınıflar için soyut temel sınıf. |
+| [BankMailRequest](./bankmailrequest) | Bank e-posta istek sınıfı. |
+| [BankMailResponse](./bankmailresponse) | Bank e-posta yanıt sınıfı. |
+| [BankMailSyncRequest](./bankmailsyncrequest) | Bank posta senkronizasyon istek sınıfı. |
+| [BankMailSyncResponse](./bankmailsyncresponse) | Bank posta senkronizasyon yanıt sınıfı. |
+| [BankMailTransactionRequest](./bankmailtransactionrequest) | Bank posta işlem istek sınıfı. |
+| [BankMailTransactionResponse](./bankmailtransactionresponse) | Bank posta işlem yanıt sınıfı. |
+| [CheckDescription](./checkdescription) | Bir çek açıklaması, lehtar adı veya açıklaması içermelidir. Ayrıca çek numarası, kullanıcının çeki yazdığı tarih ve bir işlem tutarı da içerebilir. |
+| [CheckMailResponse](./checkmailresponse) | Çek posta bildirim mesajı yanıt sınıfı. Sunucu, (bir çek iade edildiğinde) bu yanıtı, bankacılık e-posta senkronizasyon mesajı alırsa döndürür. |
+| [CheckRange](./checkrange) | Çek aralık sınıfı. |
+| [Closing](./closing) | Bir çek hesabı, tasarruf hesabı, para piyasası hesabı, vadeli mevduat (CD) veya kredi limiti hesabı, ekstre kapanış bilgilerini tanımlamak için bu sınıfı kullanır. |
+| [DepositMailResponse](./depositmailresponse) | Mevduat posta bildirim mesajı yanıt sınıfı. Sunucu, (bir mevduat iade edildiğinde) bu yanıtı, bankacılık e-posta senkronizasyon mesajı alırsa döndürür. |
+| [IntraCancellationRequest](./intracancellationrequest) | Bankalar arası transfer iptal isteği sınıfı. |
+| [IntraCancellationResponse](./intracancellationresponse) | Bankalar arası transfer iptal yanıt sınıfı. |
+| [IntraModRequest](./intramodrequest) | Bankalar arası transfer değişiklik isteği sınıfı. |
+| [IntraModResponse](./intramodresponse) | Bankalar arası transfer değişiklik yanıt sınıfı. |
+| [IntraRequest](./intrarequest) | Bankalar arası transfer isteği sınıfı. |
+| [IntraResponse](./intraresponse) | Bankalar arası transfer yanıt sınıfı. |
+| [IntraSyncRequest](./intrasyncrequest) | Bankalar arası işlem senkronizasyon istek sınıfı. |
+| [IntraSyncResponse](./intrasyncresponse) | Bankalar arası işlem senkronizasyon yanıt sınıfı. |
+| [IntraTransactionRequest](./intratransactionrequest) | Bankalar arası transfer işlemi istek sınıfı. |
+| [IntraTransactionResponse](./intratransactionresponse) | Bankalar arası transfer işlemi yanıt sınıfı. |
+| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Tekrarlayan bankalar arası transfer iptal isteği sınıfı. |
+| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Tekrarlayan bankalar arası transfer iptal yanıt sınıfı. |
+| [RecurringIntraModRequest](./recurringintramodrequest) | Tekrarlayan bankalar arası değişiklik isteği sınıfı. |
+| [RecurringIntraModResponse](./recurringintramodresponse) | Tekrarlayan bankalar arası değişiklik yanıt sınıfı. |
+| [RecurringIntraRequest](./recurringintrarequest) | Tekrarlayan banka içi transfer isteği sınıfı. |
+| [RecurringIntraResponse](./recurringintraresponse) | Tekrarlayan banka içi transfer yanıtı sınıfı. |
+| [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Tekrarlayan banka içi işlem senkronizasyon isteği sınıfı. |
+| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Tekrarlayan banka içi işlem senkronizasyon yanıtı sınıfı. |
+| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Tekrarlayan banka içi işlem isteği sınıfı. |
+| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Tekrarlayan banka içi işlem yanıtı sınıfı. |
+| [StatementEndRequest](./statementendrequest) | Kapanış beyanı isteği sınıfı. |
+| [StatementEndResponse](./statementendresponse) | Kapanış beyanı yanıtı sınıfı. |
+| [StatementEndTransactionRequest](./statementendtransactionrequest) | Kapanış beyanı işlem isteği sınıfı. |
+| [StatementEndTransactionResponse](./statementendtransactionresponse) | Kapanış beyanı işlem yanıtı sınıfı. |
+| [StatementRequest](./statementrequest) | Beyan isteği sınıfı |
+| [StatementResponse](./statementresponse) | Beyan yanıtı sınıfı. |
+| [StatementTransactionRequest](./statementtransactionrequest) | Beyan işlem isteği sınıfı. |
+| [StatementTransactionResponse](./statementtransactionresponse) | Beyan işlem yanıtı sınıfı. |
+| [StopCheckNumber](./stopchecknumber) | Duraklatma kontrol öğesi sınıfı. |
+| [StopCheckRequest](./stopcheckrequest) | Duraklatma kontrol isteği sınıfı. |
+| [StopCheckResponse](./stopcheckresponse) | Duraklatma kontrol yanıtı sınıfı. |
+| [StopCheckSyncRequest](./stopchecksyncrequest) | Duraklatma kontrol senkronizasyon isteği sınıfı. |
+| [StopCheckSyncResponse](./stopchecksyncresponse) | Duraklatma Kontrol senkronizasyon yanıtı sınıfı. |
+| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Duraklatma kontrol işlem isteği sınıfı. |
+| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Duraklatma kontrol işlem yanıtı sınıfı. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [CheckStatusEnum](./checkstatusenum) | Enum durumunu kontrol edin. |
+| [CheckStatusEnum](./checkstatusenum) | Kontrol durumu enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

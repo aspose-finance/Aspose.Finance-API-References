@@ -1,43 +1,43 @@
 ---
-title: BillPayRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Referansı
-description: Fatura ödeme isteği mesajları sürüm 1 sınıfını belirledi.
+title: "BillPayRequestMessageSetV1"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bill pay request messages set version 1 sınıfı."
 type: docs
 weight: 1380
 url: /tr/net/aspose.finance.ofx/billpayrequestmessagesetv1/
 ---
 ## BillPayRequestMessageSetV1 class
 
-Fatura ödeme isteği mesajları, sürüm 1 sınıfını belirledi.
+Bill pay request messages set version 1 sınıfı.
 
 ```csharp
 public class BillPayRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BillPayRequestMessageSetV1](billpayrequestmessagesetv1)() | Yeni bir örneğini başlatır[`BillPayRequestMessageSetV1`](../billpayrequestmessagesetv1) sınıf. |
+| [BillPayRequestMessageSetV1](billpayrequestmessagesetv1)() | [`BillPayRequestMessageSetV1`](../billpayrequestmessagesetv1) sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PayeeSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeesyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PayeeSyncRequest`](../../aspose.finance.ofx.billpay/payeesyncrequest) . |
-| [PayeeTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeetransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PayeeTransactionRequest`](../../aspose.finance.ofx.billpay/payeetransactionrequest) . |
-| [PaymentInquiryTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentinquirytransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentInquiryTransactionRequest`](../../aspose.finance.ofx.billpay/paymentinquirytransactionrequest) . |
-| [PaymentMailSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailsyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentMailSyncRequest`](../../aspose.finance.ofx.billpay/paymentmailsyncrequest) . |
-| [PaymentMailTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentMailTransactionRequest`](../../aspose.finance.ofx.billpay/paymentmailtransactionrequest) . |
-| [PaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentSyncRequest`](../../aspose.finance.ofx.billpay/paymentsyncrequest) . |
-| [PaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymenttransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PaymentTransactionRequest`](../../aspose.finance.ofx.billpay/paymenttransactionrequest) . |
-| [RecurringPaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringPaymentSyncRequest`](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest) . |
-| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymenttransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`RecurringPaymentTransactionRequest`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest) . |
+| [PayeeSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeesyncrequests) { get; set; } | [`PayeeSyncRequest`](../../aspose.finance.ofx.billpay/payeesyncrequest) koleksiyonunu alır veya ayarlar. |
+| [PayeeTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/payeetransactionrequests) { get; set; } | [`PayeeTransactionRequest`](../../aspose.finance.ofx.billpay/payeetransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PaymentInquiryTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentinquirytransactionrequests) { get; set; } | [`PaymentInquiryTransactionRequest`](../../aspose.finance.ofx.billpay/paymentinquirytransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PaymentMailSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailsyncrequests) { get; set; } | [`PaymentMailSyncRequest`](../../aspose.finance.ofx.billpay/paymentmailsyncrequest) koleksiyonunu alır veya ayarlar. |
+| [PaymentMailTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailtransactionrequests) { get; set; } | `[PaymentMailTransactionRequest`](../../aspose.finance.ofx.billpay/paymentmailtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymentsyncrequests) { get; set; } | `[PaymentSyncRequest`](../../aspose.finance.ofx.billpay/paymentsyncrequest) koleksiyonunu alır veya ayarlar. |
+| [PaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/paymenttransactionrequests) { get; set; } | `[PaymentTransactionRequest`](../../aspose.finance.ofx.billpay/paymenttransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [RecurringPaymentSyncRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymentsyncrequests) { get; set; } | `[RecurringPaymentSyncRequest`](../../aspose.finance.ofx.billpay/recurringpaymentsyncrequest) koleksiyonunu alır veya ayarlar. |
+| [RecurringPaymentTransactionRequests](../../aspose.finance.ofx/billpayrequestmessagesetv1/recurringpaymenttransactionrequests) { get; set; } | `[RecurringPaymentTransactionRequest`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionrequest) koleksiyonunu alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

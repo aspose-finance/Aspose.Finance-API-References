@@ -1,55 +1,55 @@
 ---
-title: TaxW2_V100
-second_title: Aspose.Finance for .NET API Referansı
-description: Vergi W2 v100 form sınıfı.
+title: "TaxW2_V100"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Tax W2 v100 form sınıfı."
 type: docs
-weight: 6220
+weight: 6250
 url: /tr/net/aspose.finance.ofx.taxw2/taxw2_v100/
 ---
 ## TaxW2_V100 class
 
-Vergi W2 v100 form sınıfı.
+Tax W2 v100 form sınıfı.
 
 ```csharp
 public class TaxW2_V100 : AbstractTaxW2
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [TaxW2_V100](taxw2_v100)() | Yeni bir örneğini başlatır[`TaxW2_V100`](../taxw2_v100) sınıf. |
+| [TaxW2_V100](taxw2_v100)() | `[`TaxW2_V100`](../taxw2_v100)` sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | Avans EIC ödemesini alır veya ayarlar. |
-| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Ayrılan ipuçlarını alır veya ayarlar. |
-| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | Koleksiyonunu alır veya ayarlar[`Codes`](../codes) . |
+| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | İleri EIC ödemesini alır veya ayarlar. |
+| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Tahsis edilen bahşişleri alır veya ayarlar. |
+| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | `[`Codes`](../codes)` koleksiyonunu alır veya ayarlar. |
 | [ControlNumber](../../aspose.finance.ofx.taxw2/abstracttaxw2/controlnumber) { get; set; } | Kontrol numarasını alır veya ayarlar. |
-| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Bağımlı bakım avantajlarını alır veya ayarlar. |
-| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | Alır veya ayarlar[`Employee`](./employee) . |
-| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | Alır veya ayarlar[`Employer`](./employer) . |
-| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Alıkonulan federal vergiyi alır veya ayarlar. |
-| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | Koleksiyonunu alır veya ayarlar[`LocalInfo`](../localinfo) . |
-| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Alıkonulan medicare vergisini alır veya ayarlar. |
-| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Medicare ücretlerini ve bahşişlerini alır veya ayarlar. |
-| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Nitelikli olmayan planı alır veya ayarlar. |
-| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | Koleksiyonunu alır veya ayarlar[`Other`](../other) . |
+| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Bağımlı bakım faydalarını alır veya ayarlar. |
+| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | `[`Employee`](./employee)` alır veya ayarlar. |
+| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | `[`Employer`](./employer)` alır veya ayarlar. |
+| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Kesilen federal vergiyi alır veya ayarlar. |
+| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | `[`LocalInfo`](../localinfo)` koleksiyonunu alır veya ayarlar. |
+| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Kesilen Medicare vergisini alır veya ayarlar. |
+| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Medicare ücretlerini ve bahşişleri alır veya ayarlar. |
+| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Niteliksiz planı alır veya ayarlar. |
+| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | `[`Other`](../other)` koleksiyonunu alır veya ayarlar. |
 | [SocialSecurityTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytaxwithheld) { get; set; } | Kesilen sosyal güvenlik vergisini alır veya ayarlar. |
-| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Sosyal güvenlik ipuçlarını alır veya ayarlar. |
+| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Sosyal güvenlik bahşişlerini alır veya ayarlar. |
 | [SocialSecurityWages](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritywages) { get; set; } | Sosyal güvenlik ücretlerini alır veya ayarlar. |
-| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | Koleksiyonunu alır veya ayarlar[`StateInfo`](../stateinfo) . |
+| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | `[`StateInfo`](../stateinfo)` koleksiyonunu alır veya ayarlar. |
 | [Statutory](../../aspose.finance.ofx.taxw2/taxw2_v100/statutory) { get; set; } | Yasal çalışanı alır veya ayarlar. |
-| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Bu formun vergi yılını “YYYY” biçiminde alır veya ayarlar. |
-| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Bu W2'nin geçersiz olup olmadığını ve yeni bir W2'nin sağlanıp sağlanmayacağını alır veya ayarlar. |
+| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Bu formun vergi yılını alır veya ayarlar, “YYYY” biçiminde. |
+| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Bu W2'nin geçersiz olup olmadığını alır veya ayarlar ve yeni bir W2 sağlanacaktır. |
 | [Wages](../../aspose.finance.ofx.taxw2/taxw2_v100/wages) { get; set; } | Ücretleri, bahşişleri ve diğer tazminatları alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractTaxW2](../abstracttaxw2)
-* ad alanı [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

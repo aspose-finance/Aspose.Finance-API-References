@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl
-second_title: Aspose.Finance for .NET API Referansı
+title: "Aspose.Finance.Xbrl"
+second_title: "Aspose.Finance .NET için API Referansı"
 description: 
 type: docs
 weight: 210
@@ -8,76 +8,78 @@ url: /tr/net/aspose.finance.xbrl/
 ---
 
 
-## sınıflar
+## Sınıflar
 
-| Sınıf | Tanım |
+| Sınıf | Açıklama |
 | --- | --- |
-| [Arc](./arc) | Arc türü ile Xlink'in temel soyut sınıfı. |
-| [ArcroleReference](./arcrolereference) | Bu sınıf, bir Linkbase veya bir XBRL Eşgörünümünde kullanılan özel arkrole değerlerini çözümlemek için kullanılır. |
-| [ArcroleType](./arcroletype) | Bu sınıf, özel ark rolü türünü tanımlamak için kullanılır. |
-| [CalculationArc](./calculationarc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink)Arc type ile. Hesaplama amaçları için Kavramların birbirleriyle nasıl ilişkili olduğunu tanımlar. |
-| [CalculationLink](./calculationlink) | Bu sınıf, sınıflandırmalardaki Kavramlar arasındaki hesaplama ilişkilerini açıklar. |
+| [Arc](./arc) | Arc tipiyle Xlink'in temel soyut sınıfı. |
+| [ArcroleReference](./arcrolereference) | Bu sınıf, bir Linkbase veya XBRL Örneğinde kullanılan özel arcrole değerlerini çözmek için kullanılır. |
+| [ArcroleType](./arcroletype) | Bu sınıf, özel arc rol tipi tanımlamak için kullanılır. |
+| [CalculationArc](./calculationarc) | Bu sınıf, Arc tipiyle bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Hesaplama amaçları için Kavramların birbirleriyle nasıl ilişkili olduğunu tanımlar. |
+| [CalculationLink](./calculationlink) | Bu sınıf, taksonomilerde Kavramlar arasındaki hesaplama ilişkilerini açıklar. |
 | [CalculationLinkbaseRef](./calculationlinkbaseref) | Bu sınıf, linkbase referansını hesaplamak için kullanılır. |
-| [Concept](./concept) | Kavramlar iki eşdeğer şekilde tanımlanır. Sözdizimsel anlamda, bir kavram bir XML Şeması öğesi tanımıdır, öğeyi öğe öğesi ikame grubunda veya demet öğesi ikame grubunda olacak şekilde tanımlar. Anlamsal düzeyde, kavram, faaliyetler veya bir ticari faaliyetin doğası hakkında rapor edilebilecek bir tür gerçeğin tanımıdır. |
-| [Context](./context) | Bu sınıf, öğelerin değerlerini anlamak için toplu olarak uygun bağlamı veren varlığı, dönemi ve senaryoyu içerir. |
-| [ContextEntity](./contextentity) | [`Context`](../aspose.finance.xbrl/context) . |
-| [ContextPeriod](./contextperiod) | [`Context`](../aspose.finance.xbrl/context) . |
-| [ContextSenario](./contextsenario) | [`Context`](../aspose.finance.xbrl/context) . |
-| [DefinitionArc](./definitionarc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Arc type. ile Concepts. arasındaki çeşitli ilişkileri tanımlar. |
-| [DefinitionLink](./definitionlink) | Bu sınıfın, sınıflandırmalardaki Kavramlar arasında çeşitli çeşitli ilişkileri içermesi amaçlanmıştır. |
-| [DefinitionLinkbaseRef](./definitionlinkbaseref) | Bu sınıf, linkbase referansını tanımlamak için kullanılır. |
-| [DimensionMember](./dimensionmember) | Sınıf, boyut üyesini temsil eder. https://www.xbrl.org/specation/dimensions/rec-2012-01-25/dimensions-rec-2006-09-18+corrected-errata-2012-01-25-clean.html adresinde tanımlanmıştır. |
-| [Fact](./fact) | Olgu basit olabilir, bu durumda değerleri basit içerik olarak ifade edilmelidir, ve olgular bileşik olabilir, bu durumda değerleri diğer basit ve/veya bileşik olgulardan oluşur. Basit gerçekler kullanılarak ifade edilir[`Item`](../aspose.finance.xbrl/item) . Bileşik gerçekler kullanılarak ifade edilir[`Tuple`](../aspose.finance.xbrl/tuple) tuple. |
-| [Footnote](./footnote) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Kaynak türü ile. İzin verilen tek kaynaktır.[`FootnoteLink`](../aspose.finance.xbrl/footnotelink) . |
-| [FootnoteArc](./footnotearc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Arc type. ileFootnoteLink . |
-| [FootnoteLink](./footnotelink) | Bu sınıf, bir XBRL Eşgörünümündeki gerçekler arasındaki düzensiz ilişkileri tanımlayan Konumlandırıcılar, kaynaklar ve yaylar içerir. |
-| [Item](./item) | Bir öğe, XBRL öğe öğesinin ikame grubundaki bir öğedir. Basit gerçeğin değerini ve bu gerçeği doğru bir şekilde yorumlamak için gereken bağlama (ve sayısal öğeler için birim) bir referans içerir. |
-| [Label](./label) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Kaynak türü ile. Her sınıflandırma, bir dizi iş raporlama Kavramını temsil eden tek bir öğe kümesi tanımlasa da, etiketler (her kavram için insan tarafından okunabilen adlar olarak kullanılan dizeler) ve diğer açıklayıcılar dahil olmak üzere bu kavramlar için insan tarafından okunabilen XBRL belgeleri belgeler, Linkbase etiketindeki bir kaynak öğesinde bulunur. |
-| [LabelArc](./labelarc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Arc type. ile Kavramları birbirine bağlar.[`Label`](../aspose.finance.xbrl/label) kaynaklar. |
-| [LabelLink](./labellink) | Bu sınıfın, Kavramlar ile metin belgeleri ve bu kavramlar için etiketler arasındaki ilişkileri içermesi amaçlanmıştır. |
-| [LabelLinkbaseRef](./labellinkbaseref) | Bu sınıf, linkbase referansını etiketlemek için kullanılır. |
-| [LinkbaseRef](./linkbaseref) | Bu sınıf, temel referansı bağlamak için kullanılır. |
-| [LinkbaseRefCollection](./linkbaserefcollection) | Şema bağlantı tabanı başvurularının toplanması. |
-| [Loc](./loc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Konumlandırıcı türü ile. |
-| [LocalCacheService](./localcacheservice) | Bu sınıf, şema ve linkbase harici dosyaları için yerel bir önbellek hizmetidir. |
-| [Locator](./locator) | Konumlandırıcı türüyle Xlink'in temel soyut sınıfı. |
-| [PresentationArc](./presentationarc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Arc type ile. Sunum için Kavramların birbiriyle nasıl ilişkili olduğunu tanımlar. |
-| [PresentationLink](./presentationlink) | Bu sınıf, sınıflandırmalardaki Kavramlar arasındaki sunumsal ilişkileri tanımlamayı amaçlamaktadır. |
-| [PresentationLinkbaseRef](./presentationlinkbaseref) | Bu sınıf, linkbase referansını sunmak için kullanılır. |
-| [QualifiedName](./qualifiedname) | http://www.w3.org/2001/XMLSchema ad alanında tanımlandığı gibi XML şema türü "QName". |
-| [Reference](./reference) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Kaynak türü. ile XBRL taksonomilerinin, yayınlanan işletme, finans ve muhasebe literatüründeki yetkili beyanlardaki Kavram tanımlarını temellendirmesini sağlar. |
-| [ReferenceArc](./referencearc) | Bu sınıf bir[`Xlink`](../aspose.finance.xbrl/xlink) Arc type ile. Kavramları referans kaynaklarla birleştirir. |
-| [ReferenceLink](./referencelink) | Bu sınıfın, Kavramlar arasındaki ilişkileri ve yayınlanmış işletme, finans ve muhasebe literatüründe kavramlara anlam veren yetkili ifadelere yapılan referansları içermesi amaçlanmıştır. |
-| [ReferenceLinkbaseRef](./referencelinkbaseref) | Bu sınıf, linkbase referansına referans vermek için kullanılır. |
-| [ReferencePart](./referencepart) | öğesinin alt üyesi[`Reference`](../aspose.finance.xbrl/reference) . |
-| [Resource](./resource) | Kaynak türü ile Xlink'in temel soyut sınıfı. |
-| [RoleReference](./rolereference) | Bu sınıf, XBRL örneğinde dipnot bağlantılarında kullanılan herhangi bir özel rol özniteliği değerinin tanımlarına başvurmak için XBRL örneğinde kullanılır. |
+| [Concept](./concept) | Kavramlar iki eşdeğer şekilde tanımlanır. Sözdizimsel açıdan, bir kavram, öğe öğesi ikame grubu içinde veya tuple öğesi ikame grubu içinde olması tanımlanan bir XML Şema öğe tanımıdır. Anlamsal düzeyde, bir kavram, bir işletme faaliyetinin aktiviteleri veya doğası hakkında raporlanabilecek bir gerçek türünün tanımıdır. |
+| [Context](./context) | Bu sınıf, öğelerin değerlerini anlamak için uygun bağlamı sağlayan varlık, dönem ve senaryoyu içerir. |
+| [ContextEntity](./contextentity) | [`Context`](../aspose.finance.xbrl/context) varlığı. |
+| [ContextPeriod](./contextperiod) | [`Context`](../aspose.finance.xbrl/context) dönemi. |
+| [ContextSenario](./contextsenario) | [`Context`](../aspose.finance.xbrl/context) senaryosu. |
+| [DefinitionArc](./definitionarc) | Bu sınıf, Arc tipiyle bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Kavramlar arasındaki çeşitli ilişki türlerini tanımlar. |
+| [DefinitionLink](./definitionlink) | Bu sınıf, taksonomilerdeki Kavramlar arasındaki çeşitli dağınık ilişkileri içermek üzere tasarlanmıştır. |
+| [DefinitionLinkbaseRef](./definitionlinkbaseref) | Bu sınıf, tanım linkbase referansı için kullanılır. |
+| [DimensionMember](./dimensionmember) | Sınıf, boyut üyesini temsil eder. https://www.xbrl.org/specification/dimensions/rec-2012-01-25/dimensions-rec-2006-09-18+corrected-errata-2012-01-25-clean.html adresinde tanımlanmıştır. |
+| [Fact](./fact) | Gerçek basit olabilir, bu durumda değerleri basit içerik olarak ifade edilmelidir ve gerçekler bileşik olabilir, bu durumda değerleri diğer basit ve/veya bileşik gerçeklerden oluşur. Basit gerçekler, [`Item`](../aspose.finance.xbrl/item) kullanılarak ifade edilir. Bileşik gerçekler, [`Tuple`](../aspose.finance.xbrl/tuple)tuple kullanılarak ifade edilir. |
+| [Footnote](./footnote) | Bu sınıf, Resource türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. [`FootnoteLink`](../aspose.finance.xbrl/footnotelink) içinde izin verilen tek kaynaktır. |
+| [FootnoteArc](./footnotearc) | Bu sınıf, Arc türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. FootnoteLink içinde bulunur. |
+| [FootnoteLink](./footnotelink) | Bu sınıf, bir XBRL Örneğinde gerçekler arasındaki düzensiz ilişkileri tanımlayan Konumlayıcılar, kaynaklar ve yayları içerir. |
+| [IOConfig](./ioconfig) |  |
+| [Item](./item) | Bir öğe, XBRL öğe öğesinin yerine koyma grubundaki bir elemandır. Basit gerçeğin değerini ve o gerçeği doğru yorumlamak için gerekli bağlam (ve sayısal öğeler için birim) referansını içerir. |
+| [Label](./label) | Bu sınıf, Resource türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Her taksonominin iş raporlama Kavramlarını temsil eden tek bir öğe kümesi tanımlamasına rağmen, bu kavramlar için insan tarafından okunabilir XBRL belgeleri, etiketler (her kavram için insan tarafından okunabilir adlar olarak kullanılan dizgeler) ve diğer açıklayıcı belgeler dahil, etiket Linkbase’inde bir kaynak öğesinde bulunur. |
+| [LabelArc](./labelarc) | Bu sınıf, Arc türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Kavramları [`Label`](../aspose.finance.xbrl/label) kaynaklarıyla bağlar. |
+| [LabelLink](./labellink) | Bu sınıf, Kavramlar ile metinsel belgeler ve bu kavramlar için etiketler arasındaki ilişkileri içermek üzere tasarlanmıştır. |
+| [LabelLinkbaseRef](./labellinkbaseref) | Bu sınıf, etiket linkbase referansı için kullanılır. |
+| [LinkbaseRef](./linkbaseref) | Bu sınıf, linkbase referansı için kullanılır. |
+| [LinkbaseRefCollection](./linkbaserefcollection) | Şema linkbase referanslarının koleksiyonu. |
+| [LoadOptions](./loadoptions) | Farklı tipler için dosya yüklemede seçenekleri yapılandıran temel sınıf |
+| [Loc](./loc) | Bu sınıf, Locator türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. |
+| [LocalCacheService](./localcacheservice) | Bu sınıf, şema ve linkbase dış dosyaları için yerel önbellek hizmetidir. |
+| [Locator](./locator) | Locator türünde Xlink'in temel soyut sınıfı. |
+| [PresentationArc](./presentationarc) | Bu sınıf, Arc türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Kavramların sunum için birbirleriyle nasıl ilişkili olduğunu tanımlar. |
+| [PresentationLink](./presentationlink) | Bu sınıf, taksonomilerdeki Kavramlar arasındaki sunumsal ilişkileri tanımlamak üzere tasarlanmıştır. |
+| [PresentationLinkbaseRef](./presentationlinkbaseref) | Bu sınıf, sunum linkbase referansı için kullanılır. |
+| [QualifiedName](./qualifiedname) | http://www.w3.org/2001/XMLSchema ad alanında tanımlanan XML şema türü "QName". |
+| [Reference](./reference) | Bu sınıf, Resource türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. XBRL taksonomilerinin Kavram tanımlarını yayınlanmış iş, finans ve muhasebe literatüründeki otoriter açıklamalara dayandırmasını sağlar. |
+| [ReferenceArc](./referencearc) | Bu sınıf, Arc türünde bir [`Xlink`](../aspose.finance.xbrl/xlink) dir. Kavramları referans kaynaklarıyla bağlar. |
+| [ReferenceLink](./referencelink) | Bu sınıf, kavramlara anlam kazandıran, yayınlanmış iş, finans ve muhasebe literatüründeki otoriter açıklamalara referanslar ve Kavramlar arasındaki ilişkileri içermek üzere tasarlanmıştır. |
+| [ReferenceLinkbaseRef](./referencelinkbaseref) | Bu sınıf, referans linkbase referansı için kullanılır. |
+| [ReferencePart](./referencepart) | Çocuk üyesi [`Reference`](../aspose.finance.xbrl/reference). |
+| [Resource](./resource) | Resource türüyle Xlink'in temel soyut sınıfı. |
+| [RoleReference](./rolereference) | Bu sınıf, XBRL örneğinde dipnot bağlantılarında kullanılan herhangi bir özel rol özniteliği değerinin tanımlarına referans vermek için kullanılır. |
 | [RoleType](./roletype) | Bu sınıf, özel rol türünü tanımlamak için kullanılır. |
 | [SaveOptions](./saveoptions) | Kaydetme seçeneklerini temsil eder. |
-| [SchemaRef](./schemaref) | Bu sınıf, XBRL örneğini destekleyen DTS'nin parçası haline gelen Taksonomi Şemasına başvurudur. |
-| [SchemaRefCollection](./schemarefcollection) | Şema başvurularının toplanması. |
-| [SecHtmlReportSaveOption](./sechtmlreportsaveoption) | Saniye html raporunu kaydetme seçeneklerini temsil eder. |
-| [SimpleLink](./simplelink) | Basit tür Xlink. |
-| [Tuple](./tuple) | Tanımlama grubu, XBRL tanımlama grubu öğesinin ikame grubundaki bir öğedir. Tanımlama grupları, bir bileşik gerçeğin parçalarını birbirine bağlamak için kullanılır. Bu kurucu parçalar kendileridir, gerçeklerdir, ancak birbirlerinin ışığında yorumlanmaları gerekir. Örneğin, bir şirketin yöneticisinin adı, yaşı ve maaşının doğru anlaşılması için birlikte gruplandırılması gerekir. |
-| [Unit](./unit) | Bu sınıf, bir Sayısal Öğenin ölçüldüğü birimleri belirtmek için kullanılır. |
+| [SchemaRef](./schemaref) | Bu sınıf, XBRL örneğini destekleyen DTS'nin bir parçası olan bir Taksonomi Şeması'na referanstır. |
+| [SchemaRefCollection](./schemarefcollection) | Şema referanslarının koleksiyonu. |
+| [SecHtmlReportSaveOption](./sechtmlreportsaveoption) | SEC HTML raporunu kaydetme seçeneklerini temsil eder. |
+| [SimpleLink](./simplelink) | Basit tip Xlink. |
+| [Tuple](./tuple) | Bir tuple, XBRL tuple öğesinin ikame grubundaki bir öğedir. Tuple'lar, birleşik bir gerçeğin parçalarını bir arada bağlamak için kullanılır. Bu bileşen parçalar kendileri de gerçektir ancak birbirleri ışığında yorumlanmalıdır. Örneğin, bir şirket yöneticisinin adı, yaşı ve tazminatı doğru anlaşılması için birlikte gruplanmalıdır. |
+| [Unit](./unit) | Bu sınıf, Sayısal Öğenin ölçüldüğü birimleri belirtmek için kullanılır. |
 | [XbrlDocument](./xbrldocument) | Bir veya daha fazla XBRL örneği içeren bir XBRL belgesi. |
-| [XbrlException](./xbrlexception) | Aspose.Finance.Xbrl belirtilen hata oluştuğunda oluşan istisna. |
-| [XbrlInstance](./xbrlinstance) | XBRL örneği, bir xbrl etiketine sahip kök öğeye sahip XML parçasıdır. XBRL örneği, her bir olgunun bir[`Concept`](../aspose.finance.xbrl/concept) destekleyici DTS'lerinde tanımlanmıştır. XBRL örneği, örnekteki gerçekleri yorumlamak için gereken ek bilgileri sağlayan bağlamları ve birimleri de içerir. |
-| [XbrlInstanceCollection](./xbrlinstancecollection) | XBRL örnekleri koleksiyonu. |
-| [Xlink](./xlink) | XBRL'deki basit bağlantı, uzatma bağlantısı vb. gibi her türlü bağlantı için soyut sınıf. |
-## numaralandırma
+| [XbrlException](./xbrlexception) | Aspose.Finance.Xbrl belirtilen hata oluştuğunda atılan istisna. |
+| [XbrlInstance](./xbrlinstance) | XBRL örneği, kök öğesi xbrl etiketi olan bir XML parçacığıdır. XBRL örneği, iş raporu gerçeklerini içerir; her gerçek, destekleyici DTS'lerinde tanımlı bir [`Concept`](../aspose.finance.xbrl/concept) öğesine karşılık gelir. XBRL örneği ayrıca, örnekteki gerçekleri yorumlamak için gereken ek bilgileri sağlayan bağlamları ve birimleri de içerir. |
+| [XbrlInstanceCollection](./xbrlinstancecollection) | XBRL örneklerinin koleksiyonu. |
+| [Xlink](./xlink) | XBRL'deki tüm bağlantı türleri için soyut sınıf, örneğin basit bağlantı, genişletilmiş bağlantı vb. |
+## Numaralandırma
 
-| numaralandırma | Tanım |
+| Numaralandırma | Açıklama |
 | --- | --- |
-| [ArcUse](./arcuse) | Yay enum kullanır. |
-| [ContextPeriodType](./contextperiodtype) | [`ContextPeriod`](../aspose.finance.xbrl/contextperiod) enum. yazın |
-| [ElementBalanceType](./elementbalancetype) | [`Concept`](../aspose.finance.xbrl/concept) bakiye türü enum. |
-| [ElementPeriodType](./elementperiodtype) | [`Concept`](../aspose.finance.xbrl/concept) nokta türü enum. |
-| [ElementSubstitutionGroup](./elementsubstitutiongroup) | [`Concept`](../aspose.finance.xbrl/concept) ikame türü enum. |
-| [ReferenceRole](./referencerole) | Referans rolü enum. |
+| [ArcUse](./arcuse) | Arc kullanım enum'ı. |
+| [ContextPeriodType](./contextperiodtype) | [`ContextPeriod`](../aspose.finance.xbrl/contextperiod) tip enum'ı. |
+| [ElementBalanceType](./elementbalancetype) | [`Concept`](../aspose.finance.xbrl/concept) denge tipi enum'ı. |
+| [ElementPeriodType](./elementperiodtype) | [`Concept`](../aspose.finance.xbrl/concept) dönem tipi enum'ı. |
+| [ElementSubstitutionGroup](./elementsubstitutiongroup) | [`Concept`](../aspose.finance.xbrl/concept) ikame tipi enum'ı. |
+| [ReferenceRole](./referencerole) | Referans rolü enum'ı. |
 | [SaveFormat](./saveformat) |  |
-| [UnitType](./unittype) | Birim türü enum. |
+| [UnitType](./unittype) | Birim tipi enum'ı. |
 | [XbrlExceptionType](./xbrlexceptiontype) | Özel istisna türü kodunu temsil eder. |
-| [XlinkType](./xlinktype) | Xlink türü numaralandırma. |
+| [XlinkType](./xlinktype) | Xlink tipi enum'ı. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

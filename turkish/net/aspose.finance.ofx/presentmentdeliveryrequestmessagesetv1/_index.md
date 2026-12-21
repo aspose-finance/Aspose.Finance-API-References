@@ -1,42 +1,42 @@
 ---
-title: PresentmentDeliveryRequestMessageSetV1
-second_title: Aspose.Finance for .NET API Referansı
-description: Biller teslimat isteği mesajları sürüm 1 sınıfını belirledi.
+title: "PresentmentDeliveryRequestMessageSetV1"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Fatura sağlayıcı teslimat isteği mesajları seti sürüm 1 sınıfı."
 type: docs
-weight: 4290
+weight: 4310
 url: /tr/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/
 ---
 ## PresentmentDeliveryRequestMessageSetV1 class
 
-Biller teslimat isteği mesajları, sürüm 1 sınıfını belirledi.
+Fatura sağlayıcı teslimat isteği mesajları seti sürüm 1 sınıfı.
 
 ```csharp
 public class PresentmentDeliveryRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PresentmentDeliveryRequestMessageSetV1](presentmentdeliveryrequestmessagesetv1)() | Yeni bir örneğini başlatır[`PresentmentDeliveryRequestMessageSetV1`](../presentmentdeliveryrequestmessagesetv1) sınıf. |
+| [PresentmentDeliveryRequestMessageSetV1](presentmentdeliveryrequestmessagesetv1)() | [`PresentmentDeliveryRequestMessageSetV1`](../presentmentdeliveryrequestmessagesetv1) sınıfının yeni bir örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BillStatusModTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billstatusmodtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`BillStatusModTransactionRequest`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest) . |
-| [BillTableStructureTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billtablestructuretransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`BillTableStructureTransactionRequest`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest) . |
-| [PresentmentDetailTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentdetailtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentDetailTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest) . |
-| [PresentmentGroupAccountInfoTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentgroupaccountinfotransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentGroupAccountInfoTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest) . |
-| [PresentmentListTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentlisttransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentListTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest) . |
-| [PresentmentMailSyncRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailsyncrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentMailSyncRequest`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest) . |
-| [PresentmentMailTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailtransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentMailTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest) . |
-| [PresentmentNotifyTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentnotifytransactionrequests) { get; set; } | Koleksiyonunu alır veya ayarlar[`PresentmentNotifyTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest) . |
+| [BillStatusModTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billstatusmodtransactionrequests) { get; set; } | [`BillStatusModTransactionRequest`](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [BillTableStructureTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/billtablestructuretransactionrequests) { get; set; } | [`BillTableStructureTransactionRequest`](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentDetailTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentdetailtransactionrequests) { get; set; } | [`PresentmentDetailTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentGroupAccountInfoTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentgroupaccountinfotransactionrequests) { get; set; } | [`PresentmentGroupAccountInfoTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentListTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentlisttransactionrequests) { get; set; } | [`PresentmentListTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentMailSyncRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailsyncrequests) { get; set; } | [`PresentmentMailSyncRequest`](../../aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentMailTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentmailtransactionrequests) { get; set; } | [`PresentmentMailTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest) koleksiyonunu alır veya ayarlar. |
+| [PresentmentNotifyTransactionRequests](../../aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentnotifytransactionrequests) { get; set; } | `[`PresentmentNotifyTransactionRequest`](../../aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest) koleksiyonunu alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [AbstractRequestMessageSet](../abstractrequestmessageset)
-* ad alanı [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

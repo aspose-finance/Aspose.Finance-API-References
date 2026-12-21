@@ -1,45 +1,45 @@
 ---
-title: TransferProfile
-second_title: Aspose.Finance for .NET API Referansı
-description: Banka içi transfer profili sınıfı.
+title: "TransferProfile"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Bankalararası transfer profil sınıfı."
 type: docs
-weight: 4900
+weight: 4920
 url: /tr/net/aspose.finance.ofx.profile/transferprofile/
 ---
 ## TransferProfile class
 
-Banka içi transfer profili sınıfı.
+Bankalararası transfer profil sınıfı.
 
 ```csharp
 public class TransferProfile
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [TransferProfile](transferprofile)() | Yeni bir örneğini başlatır[`TransferProfile`](../transferprofile) sınıf. |
+| [TransferProfile](transferprofile)() | Yeni bir [`TransferProfile`](../transferprofile) sınıfı örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [CanLoan](../../aspose.finance.ofx.profile/transferprofile/canloan) { get; set; } | Kredi transferlerini destekleyip desteklemediğini alır veya ayarlar. |
-| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Modellerde değişikliklere izin verilip verilmeyeceğini alır veya ayarlar. |
-| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Aktarımlarda değişikliklere izin verilip verilmeyeceğini alır veya ayarlar. |
-| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Yinelenen aktarımları destekleyip desteklemediğini alır veya ayarlar. |
-| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Yinelenen kredi transferlerini destekleyip desteklemediğini alır veya ayarlar. |
-| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Planlanmış aktarımları destekleyip desteklemediğini alır veya ayarlar. |
-| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Kredilerin planlı transferlerini destekleyip desteklemediğini alır veya ayarlar. |
-| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Paranın çekildiği işlem tarihinden önceki gün sayısını alır veya ayarlar, |
-| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Ödenecek varsayılan gün sayısını alır veya ayarlar. |
-| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Model penceresini alır veya ayarlar, sistem üzerinde somutlaştırılan bir yinelenen işlemin işlenmek üzere programlanmasından önceki gün sayısı |
+| [CanModificationModels](../../aspose.finance.ofx.profile/transferprofile/canmodificationmodels) { get; set; } | Modellerde değişiklik yapılmasına izin verilip verilmediğini alır veya ayarlar. |
+| [CanModificationTransfers](../../aspose.finance.ofx.profile/transferprofile/canmodificationtransfers) { get; set; } | Transferlerde değişiklik yapılmasına izin verilip verilmediğini alır veya ayarlar. |
+| [CanRecurring](../../aspose.finance.ofx.profile/transferprofile/canrecurring) { get; set; } | Tekrarlayan transferleri destekleyip desteklemediğini alır veya ayarlar. |
+| [CanRecurringLoan](../../aspose.finance.ofx.profile/transferprofile/canrecurringloan) { get; set; } | Kredi tekrarlayan transferlerini destekleyip desteklemediğini alır veya ayarlar. |
+| [CanScheduled](../../aspose.finance.ofx.profile/transferprofile/canscheduled) { get; set; } | Planlanmış transferleri destekleyip desteklemediğini alır veya ayarlar. |
+| [CanScheduledLoan](../../aspose.finance.ofx.profile/transferprofile/canscheduledloan) { get; set; } | Kredi planlanmış transferlerini destekleyip desteklemediğini alır veya ayarlar. |
+| [DaysWith](../../aspose.finance.ofx.profile/transferprofile/dayswith) { get; set; } | Fonların çekileceği işlem tarihinden önceki gün sayısını alır veya ayarlar, |
+| [DefaultDaysToPay](../../aspose.finance.ofx.profile/transferprofile/defaultdaystopay) { get; set; } | Ödeme için varsayılan gün sayısını alır veya ayarlar. |
+| [ModelWindow](../../aspose.finance.ofx.profile/transferprofile/modelwindow) { get; set; } | Model penceresini alır veya ayarlar; tekrarlayan bir işlemin işlenmek üzere planlanmasından önce sistemde oluşturulacağı gün sayısı. |
 | [ProcessingDaysOffs](../../aspose.finance.ofx.profile/transferprofile/processingdaysoffs) { get; set; } | İşlem yapılmayan haftanın günlerini alır veya ayarlar. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | İşlemin bittiği günün saatini alır veya ayarlar. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/transferprofile/processingendtime) { get; set; } | Günün işlem süresinin sona erdiği zamanı alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

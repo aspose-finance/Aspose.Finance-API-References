@@ -1,52 +1,52 @@
 ---
-title: SignonRequest
-second_title: Aspose.Finance for .NET API Referansı
-description: Oturum açma isteği sınıfı.
+title: "SignonRequest"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Signon request sınıfı."
 type: docs
-weight: 5410
+weight: 5440
 url: /tr/net/aspose.finance.ofx.signon/signonrequest/
 ---
 ## SignonRequest class
 
-Oturum açma isteği sınıfı.
+Signon request sınıfı.
 
 ```csharp
 public class SignonRequest
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SignonRequest](signonrequest)() | Yeni bir örneğini başlatır[`SignonRequest`](../signonrequest) sınıf. |
+| [SignonRequest](signonrequest)() | Yeni bir [`SignonRequest`](../signonrequest) sınıfının örneğini başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AccessKey](../../aspose.finance.ofx.signon/signonrequest/accesskey) { get; set; } | Önceki oturum açma yanıtında alınan erişim anahtarı değerini alır veya ayarlar, ilk oturum açma durumunda gönderilmez veya FI tarafından gönderilmezse gönderilmez. |
-| [AccessToken](../../aspose.finance.ofx.signon/signonrequest/accesstoken) { get; set; } | Kimlik doğrulama için kullanılacak bant dışı düzenlenmiş belirteci alır veya ayarlar. |
-| [AppId](../../aspose.finance.ofx.signon/signonrequest/appid) { get; set; } | İstemci application kimliğini alır veya ayarlar |
-| [AppKey](../../aspose.finance.ofx.signon/signonrequest/appkey) { get; set; } | Uygulama anahtarını/tanımlayıcısını alır veya ayarlar; sunucu ve istemci arasında bant dışında düzenlenmiştir. |
-| [AppVersion](../../aspose.finance.ofx.signon/signonrequest/appversion) { get; set; } | İstemci uygulamasının sürümünü alır veya ayarlar. |
-| [AuthToken](../../aspose.finance.ofx.signon/signonrequest/authtoken) { get; set; } | Yalnızca bu oturum açma oturumu için gereken kimlik doğrulama belirtecini alır veya ayarlar. Kullanıcıya bant dışında kimlik bilgisi sağlandı. |
-| [ClientDate](../../aspose.finance.ofx.signon/signonrequest/clientdate) { get; set; } | İstemci bilgisayardan isteğin tarih ve saatini alır veya ayarlar. |
+| [AccessKey](../../aspose.finance.ofx.signon/signonrequest/accesskey) { get; set; } | Önceki oturum açma yanıtında alınan erişim anahtarı değerini alır veya ayarlar; ilk oturum açmada veya FI tarafından gönderilmediyse gönderilmez. |
+| [AccessToken](../../aspose.finance.ofx.signon/signonrequest/accesstoken) { get; set; } | Kimlik doğrulama için kullanılacak, band dışı düzenlenen tokeni alır veya ayarlar. |
+| [AppId](../../aspose.finance.ofx.signon/signonrequest/appid) { get; set; } | İstemci uygulamanın kimliğini alır veya ayarlar. |
+| [AppKey](../../aspose.finance.ofx.signon/signonrequest/appkey) { get; set; } | Uygulama anahtarını/kimliğini alır veya ayarlar; sunucu ve istemci arasında band dışı düzenlenir. |
+| [AppVersion](../../aspose.finance.ofx.signon/signonrequest/appversion) { get; set; } | İstemci uygulamanın sürümünü alır veya ayarlar. |
+| [AuthToken](../../aspose.finance.ofx.signon/signonrequest/authtoken) { get; set; } | Yalnızca bu oturum açma oturumu için gereken kimlik doğrulama tokenini alır veya ayarlar. Kimlik bilgisi kullanıcıya band dışı sağlanır. |
+| [ClientDate](../../aspose.finance.ofx.signon/signonrequest/clientdate) { get; set; } | İstemci bilgisayarından gelen isteğin tarih ve saatini alır veya ayarlar. |
 | [ClientUserId](../../aspose.finance.ofx.signon/signonrequest/clientuserid) { get; set; } | OFX kullanıcısını tanımlayan benzersiz kimliği alır veya ayarlar. |
-| [FinancialInstitution](../../aspose.finance.ofx.signon/signonrequest/financialinstitution) { get; set; } | Alır veya ayarlar[`FinancialInstitution`](./financialinstitution) . |
-| [GenerateUserKey](../../aspose.finance.ofx.signon/signonrequest/generateuserkey) { get; set; } | İstek sunucusunun ileride kullanmak üzere bir USERKEY döndürüp döndürmeyeceğini alır veya ayarlar, |
+| [FinancialInstitution](../../aspose.finance.ofx.signon/signonrequest/financialinstitution) { get; set; } | [`FinancialInstitution`](./financialinstitution) öğesini alır veya ayarlar. |
+| [GenerateUserKey](../../aspose.finance.ofx.signon/signonrequest/generateuserkey) { get; set; } | İstek sunucusunun gelecekte kullanım için bir USERKEY döndürüp döndürmeyeceğini alır veya ayarlar, |
 | [Language](../../aspose.finance.ofx.signon/signonrequest/language) { get; set; } | Metin yanıtları için istenen dili alır veya ayarlar. |
-| [MFAChallengeAnswers](../../aspose.finance.ofx.signon/signonrequest/mfachallengeanswers) { get; set; } | Koleksiyonunu alır veya ayarlar[`MFAChallengeAnswer`](../mfachallengeanswer) . |
-| [OfxExtension](../../aspose.finance.ofx.signon/signonrequest/ofxextension) { get; set; } | Alır veya ayarlar[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) . |
-| [SessionCookie](../../aspose.finance.ofx.signon/signonrequest/sessioncookie) { get; set; } | Önceki oturum açma yanıtında alınan oturum tanımlama bilgisi değerini alır veya ayarlar, ilk oturum açma durumunda gönderilmez veya FI tarafından gönderilmezse |
+| [MFAChallengeAnswers](../../aspose.finance.ofx.signon/signonrequest/mfachallengeanswers) { get; set; } | `[`MFAChallengeAnswer`](../mfachallengeanswer)` koleksiyonunu alır veya ayarlar. |
+| [OfxExtension](../../aspose.finance.ofx.signon/signonrequest/ofxextension) { get; set; } | `[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)` değerini alır veya ayarlar. |
+| [SessionCookie](../../aspose.finance.ofx.signon/signonrequest/sessioncookie) { get; set; } | Önceki oturum açma yanıtında alınan oturum çerezi değerini alır veya ayarlar, ilk oturum açma ise veya FI tarafından gönderilmediyse gönderilmez. |
 | [UserCredential1](../../aspose.finance.ofx.signon/signonrequest/usercredential1) { get; set; } | Sunucu tarafından gereken ek kullanıcı kimlik bilgilerini alır veya ayarlar. |
 | [UserCredential2](../../aspose.finance.ofx.signon/signonrequest/usercredential2) { get; set; } | Sunucu tarafından gereken ek kullanıcı kimlik bilgilerini alır veya ayarlar. |
-| [UserId](../../aspose.finance.ofx.signon/signonrequest/userid) { get; set; } | Kullanıcı tanımlama dizesini alır veya ayarlar. |
-| [UserKey](../../aspose.finance.ofx.signon/signonrequest/userkey) { get; set; } | Önceden kimliği doğrulanmış bağlamı alır veya ayarlar. |
-| [UserPassword](../../aspose.finance.ofx.signon/signonrequest/userpassword) { get; set; } | Sunucudaki kullanıcı parolasını alır veya ayarlar. |
+| [UserId](../../aspose.finance.ofx.signon/signonrequest/userid) { get; set; } | Kullanıcı kimlik dizesini alır veya ayarlar. |
+| [UserKey](../../aspose.finance.ofx.signon/signonrequest/userkey) { get; set; } | Daha önce kimliği doğrulanmış bağlamı alır veya ayarlar. |
+| [UserPassword](../../aspose.finance.ofx.signon/signonrequest/userpassword) { get; set; } | Sunucudaki kullanıcı şifresini alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->

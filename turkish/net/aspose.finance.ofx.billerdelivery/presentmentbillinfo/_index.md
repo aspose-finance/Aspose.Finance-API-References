@@ -1,54 +1,54 @@
 ---
-title: PresentmentBillInfo
-second_title: Aspose.Finance for .NET API Referansı
-description: Fatura Bilgileri sınıfı.
+title: "PresentmentBillInfo"
+second_title: "Aspose.Finance .NET için API Referansı"
+description: "Fatura Bilgisi sınıfı."
 type: docs
 weight: 1590
 url: /tr/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/
 ---
 ## PresentmentBillInfo class
 
-Fatura Bilgileri sınıfı.
+Fatura Bilgisi sınıfı.
 
 ```csharp
 public class PresentmentBillInfo
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [PresentmentBillInfo](presentmentbillinfo)() | Yeni bir örneğini başlatır[`PresentmentBillInfo`](../presentmentbillinfo) sınıf. |
+| [PresentmentBillInfo](presentmentbillinfo)() | Yeni bir [`PresentmentBillInfo`](../presentmentbillinfo) sınıfı örneği başlatır. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AccountBalance](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/accountbalance) { get; set; } | Cari dönemin sonunda hesabın bakiyesini alır veya ayarlar. |
-| [Activity](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/activity) { get; set; } | Son dönemden bu yana hesap için net giriş ve çıkışları alır veya ayarlar. |
-| [AmountDue](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue) { get; set; } | Vadesi gelen ödeme tutarının tamamını alır veya ayarlar. |
+| [AccountBalance](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/accountbalance) { get; set; } | Mevcut dönemin sonunda hesabın bakiyesini alır veya ayarlar. |
+| [Activity](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/activity) { get; set; } | Hesabın son dönemden bu yana net giriş ve çıkışlarını alır veya ayarlar. |
+| [AmountDue](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue) { get; set; } | Ödenecek tam ödeme tutarını alır veya ayarlar. |
 | [BillDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate) { get; set; } | Fatura tarihini alır veya ayarlar. |
-| [BillDetailTable](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable) { get; set; } | Alır veya ayarlar[`BillDetailTable`](./billdetailtable) . |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billid) { get; set; } | Bu faturanın tanımlayıcısını fatura yayıncısı içinde alır veya ayarlar. |
-| [BillPaymentStatuses](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentstatuses) { get; set; } | Koleksiyonunu alır veya ayarlar[`BillPaymentStatus`](../billpaymentstatus) . |
-| [BillRefInfo](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billrefinfo) { get; set; } | Faturayı ödeyenin Alacak Hesapları mutabakatı için ödemeye dahil edilecek faturacı tanımlı metni alır veya ayarlar. |
-| [BillStatuses](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billstatuses) { get; set; } | Koleksiyonunu alır veya ayarlar[`BillStatus`](../billstatus) . |
-| [BillType](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype) { get; set; } | Fatura Türünü alır veya ayarlar. |
-| [CloseDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/closedate) { get; set; } | Kapanış hesap özeti tarihini alır veya ayarlar. |
-| [DetailAvailable](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable) { get; set; } | Yapılandırılmış ayrıntının kullanılabilir olup olmadığını alır veya ayarlar. |
-| [Invoice](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/invoice) { get; set; } | Alır veya ayarlar[`Invoice`](./invoice) . |
-| [MinAmountDue](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/minamountdue) { get; set; } | Vadesi gelen minimum ödeme tutarını alır veya ayarlar. |
-| [NotifyDesired](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/notifydesired) { get; set; } | Bir teslimat bildiriminin istenip istenmediğini alır veya ayarlar. |
-| [OpenDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/opendate) { get; set; } | Açılış beyanı tarihini alır veya ayarlar. |
-| [PayeeId](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/payeeid) { get; set; } | Alacaklı tanımlayıcısını alır veya ayarlar. |
-| [PaymentDueDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/paymentduedate) { get; set; } | Ödeme son tarihini alır veya ayarlar. |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentaccountfrom) { get; set; } | Kimden alır veya ayarlar[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) . |
-| [PrevBalance](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/prevbalance) { get; set; } | Önceki dönem itibariyle hesabın bakiyesini alır veya ayarlar. |
-| [StatementImage](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage) { get; set; } | Alır veya ayarlar[`StatementImage`](./statementimage) . |
+| [BillDetailTable](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdetailtable) { get; set; } | [`BillDetailTable`](./billdetailtable) öğesini alır veya ayarlar. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billid) { get; set; } | Bu faturanın fatura yayıncısı içindeki tanımlayıcısını alır veya ayarlar. |
+| [BillPaymentStatuses](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentstatuses) { get; set; } | [`BillPaymentStatus`](../billpaymentstatus) koleksiyonunu alır veya ayarlar. |
+| [BillRefInfo](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billrefinfo) { get; set; } | Faturacı tarafından tanımlanan ve ödemeyle birlikte eklenecek metni, faturacının alacak hesapları mutabakatı için alır veya ayarlar. |
+| [BillStatuses](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billstatuses) { get; set; } | [`BillStatus`](../billstatus) koleksiyonunu alır veya ayarlar. |
+| [BillType](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype) { get; set; } | Fatura tipini alır veya ayarlar. |
+| [CloseDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/closedate) { get; set; } | Kapanış dönemi tarihini alır veya ayarlar. |
+| [DetailAvailable](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/detailavailable) { get; set; } | Yapısal detayın mevcut olup olmadığını alır veya ayarlar. |
+| [Invoice](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/invoice) { get; set; } | [`Invoice`](./invoice) öğesini alır veya ayarlar. |
+| [MinAmountDue](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/minamountdue) { get; set; } | Ödenecek minimum ödeme tutarını alır veya ayarlar. |
+| [NotifyDesired](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/notifydesired) { get; set; } | Teslimat bildiriminin istenip istenmediğini alır veya ayarlar. |
+| [OpenDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/opendate) { get; set; } | Açılış beyan tarihini alır veya ayarlar. |
+| [PayeeId](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/payeeid) { get; set; } | Alıcı tanımlayıcısını alır veya ayarlar. |
+| [PaymentDueDate](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/paymentduedate) { get; set; } | Ödeme vade tarihini alır veya ayarlar. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentaccountfrom) { get; set; } | [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) öğesinin kaynağını alır veya ayarlar. |
+| [PrevBalance](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/prevbalance) { get; set; } | Hesabın önceki dönem itibarıyla bakiyesini alır veya ayarlar. |
+| [StatementImage](../../aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage) { get; set; } | [`StatementImage`](./statementimage) öğesini alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
-* toplantı [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- DÜZENLEMEYİN: xmldocmd tarafından oluşturuldu Aspose.Finance.dll için -->
