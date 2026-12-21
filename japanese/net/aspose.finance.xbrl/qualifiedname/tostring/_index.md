@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.ToString
-second_title: Aspose.Finance for .NET API リファレンス
-description: QualifiedName 方法. オブジェクトを文字列として取得します
+title: "ToString"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オブジェクトを文字列として取得します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl/qualifiedname/tostring/
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### 戻り値
 
-名前空間:ローカル名としての文字列。
+文字列は namespace:localname として表されます。
 
-### 関連項目
+### 参照
 
-* class [QualifiedName](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../qualifiedname/)
-* 組み立て [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

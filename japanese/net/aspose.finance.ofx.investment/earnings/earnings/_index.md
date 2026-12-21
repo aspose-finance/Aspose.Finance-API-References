@@ -1,23 +1,23 @@
 ---
-title: Earnings.Earnings
-second_title: Aspose.Finance for .NET API リファレンス
-description: Earnings コンストラクタ. の新しいインスタンスを初期化しますEarningsclass.
+title: "Earnings"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します Earningsaspose.finance.ofx.investment/earnings クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/earnings/earnings/
 ---
 ## Earnings constructor
 
-の新しいインスタンスを初期化します[`Earnings`](../)class.
+新しいインスタンスを初期化します [`Earnings`](../../earnings) クラス。
 
 ```csharp
 public Earnings()
 ```
 
-### 関連項目
+### 参照
 
-* class [Earnings](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../earnings/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

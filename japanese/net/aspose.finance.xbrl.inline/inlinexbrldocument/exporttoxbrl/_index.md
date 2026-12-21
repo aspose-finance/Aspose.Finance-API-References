@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.ExportToXbrl
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 方法. xbrl ファイルにエクスポートします
+title: "ExportToXbrl"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "xbrl ファイルにエクスポートします。"
 type: docs
 weight: 160
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/exporttoxbrl/
@@ -14,15 +14,15 @@ xbrl ファイルにエクスポートします。
 public void ExportToXbrl(string fileName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | fileName | String | xbrl ドキュメント ファイル名。 |
 
-### 関連項目
+### 参照
 
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -34,15 +34,15 @@ xbrl ストリームにエクスポートします。
 public void ExportToXbrl(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | Stream | xbrl ドキュメント ファイル ストリーム。 |
+| fileName | ストリーム | xbrl ドキュメント ファイル ストリーム。 |
 
-### 関連項目
+### 参照
 
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -58,11 +58,11 @@ public XbrlDocument ExportToXbrl()
 
 XbrlDocument オブジェクト。
 
-### 関連項目
+### 参照
 
-* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlDocument](../../../aspose.finance.xbrl/xbrldocument)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

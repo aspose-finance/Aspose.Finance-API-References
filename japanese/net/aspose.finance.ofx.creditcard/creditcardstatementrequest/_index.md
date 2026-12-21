@@ -1,37 +1,37 @@
 ---
-title: Class CreditCardStatementRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementRequest クラス. クレジット カードのダウンロード リクエストは銀行取引明細書のダウンロード リクエストと意味的に同じです
+title: "CreditCardStatementRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クレジットカードのダウンロードリクエストは、銀行明細のダウンロードリクエストと意味的に同一です。"
 type: docs
 weight: 2000
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/
 ---
 ## CreditCardStatementRequest class
 
-クレジット カードのダウンロード リクエストは、銀行取引明細書のダウンロード リクエストと意味的に同じです。
+クレジットカードのダウンロードリクエストは、銀行明細のダウンロードリクエストと意味的に同一です。
 
 ```csharp
 public class CreditCardStatementRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardStatementRequest](creditcardstatementrequest/)() | の新しいインスタンスを初期化します`CreditCardStatementRequest`class. |
+| [CreditCardStatementRequest](creditcardstatementrequest)() | [`CreditCardStatementRequest`](../creditcardstatementrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom/) { get; set; } | の from を取得または設定します[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/). |
-| [IncludePending](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending/) { get; set; } | 保留中のトランザクション フラグを含めるかどうかを取得または設定します; |
-| [IncludeTransactionImage](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage/) { get; set; } | トランザクションの画像情報を含めるかどうかを取得または設定します. |
-| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction/) { get; set; } | を取得または設定します[`IncTransaction`](./inctransaction/). |
+| [CreditCardAccountFrom](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/creditcardaccountfrom) { get; set; } | `[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount)` の from を取得または設定します。 |
+| [IncludePending](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending) { get; set; } | 保留中の取引フラグを含めるかどうかを取得または設定します; |
+| [IncludeTransactionImage](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage) { get; set; } | 取引画像情報を含めるかどうかを取得または設定します。 |
+| [IncTransaction](../../aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

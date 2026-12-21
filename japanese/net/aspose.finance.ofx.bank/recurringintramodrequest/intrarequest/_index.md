@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraModRequest.IntraRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraModRequest 財産. を取得または設定しますIntraRequest.
+title: "IntraRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraRequestaspose.finance.ofx.bank/recurringintramodrequest/intrarequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.bank/recurringintramodrequest/intrarequest/
 ---
 ## RecurringIntraModRequest.IntraRequest property
 
-を取得または設定します`IntraRequest`.
+`IntraRequest` を取得または設定します。
 
 ```csharp
 public IntraRequest IntraRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraRequest](../../intrarequest/)
-* class [RecurringIntraModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraRequest](../../intrarequest)
+* class [RecurringIntraModRequest](../../recurringintramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

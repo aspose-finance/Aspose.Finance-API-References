@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.SettleDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentTransaction 財産. 決済日を取得または設定します株式分割の場合実行日.
+title: "SettleDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "株式分割の決済日（実行日）を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.investment/investmenttransaction/settledate/
 ---
 ## InvestmentTransaction.SettleDate property
 
-決済日を取得または設定します。株式分割の場合、実行日.
+取得または設定する、決済日；株式分割の場合は実行日。
 
 ```csharp
 public string SettleDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

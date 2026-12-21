@@ -1,36 +1,36 @@
 ---
-title: Class BillStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatus クラス. 請求ステータス クラス.
+title: "BillStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求ステータスクラス。"
 type: docs
 weight: 1460
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatus/
 ---
 ## BillStatus class
 
-請求ステータス クラス.
+請求ステータスクラス。
 
 ```csharp
 public class BillStatus
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillStatus](billstatus/)() | の新しいインスタンスを初期化します`BillStatus`class. |
+| [BillStatus](billstatus)() | 新しいインスタンスの [`BillStatus`](../billstatus) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode/) { get; set; } | 請求ステータス コードを取得または設定します。 |
-| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate/) { get; set; } | ステータスが有効になった日時を取得または設定します。 |
-| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby/) { get; set; } | によって変更されたステータスを取得または設定します。サーバーはこの情報を保存する必要はありません. |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatus/billstatuscode) { get; set; } | 請求ステータスコードを取得または設定します。 |
+| [EffectiveDate](../../aspose.finance.ofx.billerdelivery/billstatus/effectivedate) { get; set; } | ステータスが有効になった日時を取得または設定します。 |
+| [StatusModifiedBy](../../aspose.finance.ofx.billerdelivery/billstatus/statusmodifiedby) { get; set; } | ステータスを変更した者を取得または設定します。サーバーはこの情報を保存する必要はありません。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

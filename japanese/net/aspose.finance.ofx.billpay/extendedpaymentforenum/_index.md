@@ -1,14 +1,14 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum 列挙. 型 enum. の支払い
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払い対象タイプ列挙型。"
 type: docs
 weight: 920
 url: /ja/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-型 enum. の支払い
+支払い対象タイプ列挙型。
 
 ```csharp
 public enum ExtendedPaymentForEnum
@@ -16,14 +16,14 @@ public enum ExtendedPaymentForEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | 個人 |
-| BUSINESS | `1` | ビジネス |
+| BUSINESS | `1` | 法人 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: InterResponse.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterResponse 財産. 送金に使用される通貨を取得または設定します
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "送金に使用される通貨を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.intertransfer/interresponse/currency/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.intertransfer/interresponse/currency/
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [InterResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

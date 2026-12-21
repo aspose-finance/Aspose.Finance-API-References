@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.LinkbaseRefCollection
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 財産. を取得しますLinkbaseRefCollectionの中にXbrlInstance.
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XbrlInstanceaspose.finance.xbrl/xbrlinstance 内の LinkbaseRefCollectionaspose.finance.xbrl/xbrlinstance/linkbaserefcollection を取得します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/linkbaserefcollection/
 ---
 ## XbrlInstance.LinkbaseRefCollection property
 
-を取得します`LinkbaseRefCollection`の中に[`XbrlInstance`](../).
+`LinkbaseRefCollection` を [`XbrlInstance`](../../xbrlinstance) 内で取得します。
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

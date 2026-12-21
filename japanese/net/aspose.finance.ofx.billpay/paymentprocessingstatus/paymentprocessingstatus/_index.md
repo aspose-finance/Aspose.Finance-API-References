@@ -1,23 +1,23 @@
 ---
-title: PaymentProcessingStatus.PaymentProcessingStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentProcessingStatus コンストラクタ. の新しいインスタンスを初期化しますPaymentProcessingStatusclass.
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PaymentProcessingStatusaspose.finance.ofx.billpay/paymentprocessingstatus クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessingstatus/
 ---
 ## PaymentProcessingStatus constructor
 
-の新しいインスタンスを初期化します[`PaymentProcessingStatus`](../)class.
+[`PaymentProcessingStatus`](../../paymentprocessingstatus) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PaymentProcessingStatus()
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentProcessingStatus](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: MutualFundInfo.MutualFundInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: MutualFundInfo コンストラクタ. の新しいインスタンスを初期化しますMutualFundInfoclass.
+title: "MutualFundInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MutualFundInfoaspose.finance.ofx.securitieslist/mutualfundinfo クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.securitieslist/mutualfundinfo/mutualfundinfo/
 ---
 ## MutualFundInfo constructor
 
-の新しいインスタンスを初期化します[`MutualFundInfo`](../)class.
+[`MutualFundInfo`](../../mutualfundinfo) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MutualFundInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [MutualFundInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

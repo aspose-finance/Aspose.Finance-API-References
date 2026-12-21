@@ -1,23 +1,23 @@
 ---
-title: LastPmtInfoType.LastPmtInfoType
-second_title: Aspose.Finance for .NET API リファレンス
-description: LastPmtInfoType コンストラクタ. の新しいインスタンスを初期化しますLastPmtInfoTypeclass.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/lastpmtinfotype/lastpmtinfotype/
 ---
 ## LastPmtInfoType constructor
 
-の新しいインスタンスを初期化します[`LastPmtInfoType`](../)class.
+[`LastPmtInfoType`](../../lastpmtinfotype) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LastPmtInfoType()
 ```
 
-### 関連項目
+### 参照
 
-* class [LastPmtInfoType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

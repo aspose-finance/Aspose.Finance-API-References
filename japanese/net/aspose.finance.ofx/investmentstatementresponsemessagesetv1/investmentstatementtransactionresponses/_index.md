@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementResponseMessageSetV1.InvestmentStatementTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementResponseMessageSetV1 財産. のコレクションを取得または設定しますInvestmentStatementTransactionResponse.
+title: "投資ステートメント取引応答"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentStatementTransactionResponseaspose.finance.ofx.investment/investmentstatementtransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementtransactionresponses/
 ---
 ## InvestmentStatementResponseMessageSetV1.InvestmentStatementTransactionResponses property
 
-のコレクションを取得または設定します[`InvestmentStatementTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse/).
+[`InvestmentStatementTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<InvestmentStatementTransactionResponse> 
     InvestmentStatementTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse/)
-* class [InvestmentStatementResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementtransactionresponse)
+* class [InvestmentStatementResponseMessageSetV1](../../investmentstatementresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

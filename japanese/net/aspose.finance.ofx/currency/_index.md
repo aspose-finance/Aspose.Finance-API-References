@@ -1,35 +1,35 @@
 ---
-title: Class Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Currency クラス. 通貨クラス.
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Currency クラス。"
 type: docs
 weight: 2090
 url: /ja/net/aspose.finance.ofx/currency/
 ---
 ## Currency class
 
-通貨クラス.
+Currency クラス。
 
 ```csharp
 public class Currency
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Currency](currency/)() | の新しいインスタンスを初期化します`Currency`class. |
+| [Currency](currency)() | 新しい [`Currency`](../currency) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate/) { get; set; } | 比率を 10 進数で取得または設定します。 |
-| [CurSym](../../aspose.finance.ofx/currency/cursym/) { get; set; } | 通貨識別子を取得または設定します。 |
+| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | 取得または設定する比率（10進表記）。 |
+| [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | 取得または設定する通貨識別子。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

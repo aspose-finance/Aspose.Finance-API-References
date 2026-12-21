@@ -1,14 +1,14 @@
 ---
-title: Enum SellReasonEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.SellReasonEnum 列挙. 売却理由 enum.
+title: "SellReasonEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "売却理由列挙型。"
 type: docs
 weight: 3530
 url: /ja/net/aspose.finance.ofx.investment/sellreasonenum/
 ---
 ## SellReasonEnum enumeration
 
-売却理由 enum.
+売却理由列挙型。
 
 ```csharp
 public enum SellReasonEnum
@@ -16,15 +16,15 @@ public enum SellReasonEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| CALL | `0` | 借金が呼び出されました. |
-| MATURITY | `1` | 債務が満期に達した. |
-| SELL | `2` | 借金は売却されました. |
+| CALL | `0` | 債務が償還されました。 |
+| MATURITY | `1` | 債務が満期に達しました。 |
+| SELL | `2` | 債務が売却されました。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

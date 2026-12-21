@@ -1,14 +1,14 @@
 ---
-title: Enum LoanTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.LoanTypeEnum 列挙. ローンの種類 enum.
+title: "LoanTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローンタイプ列挙型。"
 type: docs
 weight: 4160
 url: /ja/net/aspose.finance.ofx/loantypeenum/
 ---
 ## LoanTypeEnum enumeration
 
-ローンの種類 enum.
+ローンタイプ列挙型。
 
 ```csharp
 public enum LoanTypeEnum
@@ -16,16 +16,16 @@ public enum LoanTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| FIXED | `0` | 「分割払い」とも呼ばれる一定の間隔で行われる支払い |
-| REVOLVE | `1` | リボルビングターム |
-| OPEN | `2` | 与信枠、ホーム エクイティの与信枠などのオープン エンド ローン。 |
+| FIXED | `0` | 一定間隔で行われる支払いで、"installment"（分割払い）とも呼ばれます。 |
+| REVOLVE | `1` | リボルビング期間 |
+| OPEN | `2` | クレジットラインや住宅エクイティラインオブクレジットなどのオープンエンドローン。 |
 | COMBO | `3` | 上記の組み合わせ |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

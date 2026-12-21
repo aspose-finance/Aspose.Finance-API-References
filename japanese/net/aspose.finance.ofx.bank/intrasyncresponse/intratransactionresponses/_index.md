@@ -1,24 +1,24 @@
 ---
-title: IntraSyncResponse.IntraTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraSyncResponse 財産. のコレクションを取得または設定しますIntraTransactionResponse.
+title: "IntraTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse のコレクション。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/intrasyncresponse/intratransactionresponses/
 ---
 ## IntraSyncResponse.IntraTransactionResponses property
 
-のコレクションを取得または設定します[`IntraTransactionResponse`](../../intratransactionresponse/).
+[`IntraTransactionResponse`](../../intratransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraTransactionResponse](../../intratransactionresponse/)
-* class [IntraSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intrasyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraTransactionResponse](../../intratransactionresponse)
+* class [IntraSyncResponse](../../intrasyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

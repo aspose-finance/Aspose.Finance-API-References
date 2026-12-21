@@ -1,23 +1,23 @@
 ---
-title: InvestmentClosing.InvestmentClosing
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentClosing コンストラクタ. の新しいインスタンスを初期化しますInvestmentClosingclass.
+title: "InvestmentClosing"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します InvestmentClosingaspose.finance.ofx.investment/investmentclosing クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentclosing/investmentclosing/
 ---
 ## InvestmentClosing constructor
 
-の新しいインスタンスを初期化します[`InvestmentClosing`](../)class.
+新しいインスタンスを初期化します [`InvestmentClosing`](../../investmentclosing) クラス。
 
 ```csharp
 public InvestmentClosing()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentClosing](../../investmentclosing)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

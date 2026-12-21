@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddLabelLinkbaseRef
-second_title: Aspose.Finance for .NET API リファレンス
-description: LinkbaseRefCollection 方法. 追加LabelLinkbaseRefコレクションへ.
+title: "AddLabelLinkbaseRef"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクションに LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref を追加します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl/linkbaserefcollection/addlabellinkbaseref/
 ---
 ## LinkbaseRefCollection.AddLabelLinkbaseRef method
 
-追加[`LabelLinkbaseRef`](../../labellinkbaseref/)コレクションへ.
+コレクションに [`LabelLinkbaseRef`](../../labellinkbaseref) を追加します。
 
 ```csharp
 public void AddLabelLinkbaseRef(string href)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| href | String | ラベル リンクベース href。 |
+| href | String | ラベルリンクベースの href。 |
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRefCollection](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

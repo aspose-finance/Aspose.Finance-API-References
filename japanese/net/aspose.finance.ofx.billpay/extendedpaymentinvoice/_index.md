@@ -1,34 +1,34 @@
 ---
-title: Class ExtendedPaymentInvoice
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentInvoice クラス. 拡張支払請求書クラス.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "拡張支払い請求書クラスです。"
 type: docs
 weight: 930
 url: /ja/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/
 ---
 ## ExtendedPaymentInvoice class
 
-拡張支払請求書クラス.
+拡張支払い請求書クラスです。
 
 ```csharp
 public class ExtendedPaymentInvoice
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice/)() | の新しいインスタンスを初期化します`ExtendedPaymentInvoice`class. |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | [`ExtendedPaymentInvoice`](../extendedpaymentinvoice) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/) { get; set; } | のコレクションを取得または設定します[`Invoice`](../../aspose.finance.ofx/invoice/). |
+| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | [`Invoice`](../../aspose.finance.ofx/invoice) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

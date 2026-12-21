@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.PayrollDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBuy 財産. このトランザクションの資金が 401k アカウントの給与天引きによって取得された日付を取得または設定します
+title: "PayrollDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この取引の資金が給与控除により取得された日付を取得または設定します（401k アカウント用）。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx.investment/investmentbuy/payrolldate/
 ---
 ## InvestmentBuy.PayrollDate property
 
-このトランザクションの資金が 401(k) アカウントの給与天引きによって取得された日付を取得または設定します。
+この取引の資金が給与控除によって取得された日付を取得または設定します（401(k) アカウント用）。
 
 ```csharp
 public string PayrollDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBuy](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

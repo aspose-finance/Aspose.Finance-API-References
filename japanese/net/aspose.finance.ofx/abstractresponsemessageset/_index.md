@@ -1,29 +1,29 @@
 ---
-title: Class AbstractResponseMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractResponseMessageSet クラス. すべての応答メッセージ セット クラスの抽象基本クラス
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべてのレスポンスメッセージセットクラスの抽象基底クラス。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx/abstractresponsemessageset/
 ---
 ## AbstractResponseMessageSet class
 
-すべての応答メッセージ セット クラスの抽象基本クラス。
+すべてのレスポンスメッセージセットクラスの抽象基底クラス。
 
 ```csharp
 public class AbstractResponseMessageSet : AbstractTopLevelMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AbstractResponseMessageSet](abstractresponsemessageset/)() | デフォルトのコンストラクター。 |
+| [AbstractResponseMessageSet](abstractresponsemessageset)() | デフォルトコンストラクタです。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTopLevelMessageSet](../abstracttoplevelmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

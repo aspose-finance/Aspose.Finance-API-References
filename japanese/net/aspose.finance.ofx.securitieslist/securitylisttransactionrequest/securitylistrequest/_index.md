@@ -1,24 +1,24 @@
 ---
-title: SecurityListTransactionRequest.SecurityListRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: SecurityListTransactionRequest 財産. を取得または設定しますSecurityListRequest.
+title: "SecurityListRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityListRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest/
 ---
 ## SecurityListTransactionRequest.SecurityListRequest property
 
-を取得または設定します`SecurityListRequest`.
+`SecurityListRequest` を取得または設定します。
 
 ```csharp
 public SecurityListRequest SecurityListRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityListRequest](../../securitylistrequest/)
-* class [SecurityListTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* class [SecurityListTransactionRequest](../../securitylisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

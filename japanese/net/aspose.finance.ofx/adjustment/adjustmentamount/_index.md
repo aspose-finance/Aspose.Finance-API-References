@@ -1,23 +1,23 @@
 ---
-title: Adjustment.AdjustmentAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Adjustment 財産. 調整量を取得または設定します
+title: "AdjustmentAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定する調整の金額。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/adjustment/adjustmentamount/
 ---
 ## Adjustment.AdjustmentAmount property
 
-調整量を取得または設定します。
+取得または設定する調整の金額。
 
 ```csharp
 public string AdjustmentAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Adjustment](../)
-* 名前空間 [Aspose.Finance.Ofx](../../adjustment/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

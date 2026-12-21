@@ -1,14 +1,14 @@
 ---
-title: Enum SecuredEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.SecuredEnum 列挙. セキュア型列挙型.
+title: "SecuredEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "担保タイプ列挙型。"
 type: docs
 weight: 3480
 url: /ja/net/aspose.finance.ofx.investment/securedenum/
 ---
 ## SecuredEnum enumeration
 
-セキュア型列挙型.
+担保タイプ列挙型。
 
 ```csharp
 public enum SecuredEnum
@@ -16,14 +16,14 @@ public enum SecuredEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| NAKED | `0` | ネイキッド |
-| COVERED | `1` | 対象 |
+| NAKED | `0` | 裸 |
+| COVERED | `1` | カバー |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

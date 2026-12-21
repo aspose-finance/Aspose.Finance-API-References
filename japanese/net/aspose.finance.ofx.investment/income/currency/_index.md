@@ -1,24 +1,24 @@
 ---
-title: Income.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: Income 財産. を取得または設定しますCurrency.
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Currency を取得または設定しますaspose.finance.ofx.investment/income/currency."
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/income/currency/
 ---
 ## Income.Currency property
 
-を取得または設定します`Currency`.
+`Currency` を取得または設定します。
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Income](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../income/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

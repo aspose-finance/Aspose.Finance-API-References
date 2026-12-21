@@ -1,24 +1,24 @@
 ---
-title: WireTransactionRequest.Request
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireTransactionRequest 財産. を取得または設定しますWireRequestまたWireCancellationRequest.
+title: "リクエスト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します WireRequestaspose.finance.ofx.wiretransfer/wirerequest または WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.wiretransfer/wiretransactionrequest/request/
 ---
 ## WireTransactionRequest.Request property
 
-を取得または設定します[`WireRequest`](../../wirerequest/)また[`WireCancellationRequest`](../../wirecancellationrequest/).
+取得または設定します [`WireRequest`](../../wirerequest) または [`WireCancellationRequest`](../../wirecancellationrequest)。
 
 ```csharp
 public AbstractWireRequest Request { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractWireRequest](../../abstractwirerequest/)
-* class [WireTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractWireRequest](../../abstractwirerequest)
+* class [WireTransactionRequest](../../wiretransactionrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum ElementBalanceType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.ElementBalanceType 列挙. Concept残高タイプ enum.
+title: "ElementBalanceType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Concept./concept のバランスタイプ列挙体です。"
 type: docs
 weight: 7620
 url: /ja/net/aspose.finance.xbrl/elementbalancetype/
 ---
 ## ElementBalanceType enumeration
 
-[`Concept`](../concept/)残高タイプ enum.
+[`Concept`](../concept) balance type enum.
 
 ```csharp
 public enum ElementBalanceType
@@ -16,15 +16,15 @@ public enum ElementBalanceType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Unknown | `0` | 不明な残高タイプ. |
-| Debit | `1` | 借方残高タイプ. |
-| Credit | `2` | クレジット残高タイプ. |
+| Unknown | `0` | 不明なバランスタイプです。 |
+| Debit | `1` | デビットバランスタイプです。 |
+| Credit | `2` | クレジットバランスタイプです。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

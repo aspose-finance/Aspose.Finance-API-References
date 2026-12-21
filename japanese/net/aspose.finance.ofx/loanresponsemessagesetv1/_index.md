@@ -1,39 +1,39 @@
 ---
-title: Class LoanResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.LoanResponseMessageSetV1 クラス. ローン応答メッセージ セット バージョン 1 クラス.
+title: "LoanResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローン応答メッセージセット バージョン1 クラス。"
 type: docs
 weight: 4140
 url: /ja/net/aspose.finance.ofx/loanresponsemessagesetv1/
 ---
 ## LoanResponseMessageSetV1 class
 
-ローン応答メッセージ セット バージョン 1 クラス.
+ローン応答メッセージセット バージョン1 クラス。
 
 ```csharp
 public class LoanResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LoanResponseMessageSetV1](loanresponsemessagesetv1/)() | の新しいインスタンスを初期化します`LoanResponseMessageSetV1`class. |
+| [LoanResponseMessageSetV1](loanresponsemessagesetv1)() | [`LoanResponseMessageSetV1`](../loanresponsemessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AmortizationTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`AmortizationTransactionResponse`](../../aspose.finance.ofx.loan/amortizationtransactionresponse/). |
-| [LoanMailSyncResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses/) { get; set; } | のコレクションを取得または設定します[`LoanMailSyncResponse`](../../aspose.finance.ofx.loan/loanmailsyncresponse/). |
-| [LoanMailTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`LoanMailTransactionResponse`](../../aspose.finance.ofx.loan/loanmailtransactionresponse/). |
-| [LoanStatementEndTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`LoanStatementEndTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/). |
-| [LoanStatementTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`LoanStatementTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/). |
+| [AmortizationTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses) { get; set; } | `[`AmortizationTransactionResponse`](../../aspose.finance.ofx.loan/amortizationtransactionresponse) のコレクションを取得または設定します。` |
+| [LoanMailSyncResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses) { get; set; } | `[`LoanMailSyncResponse`](../../aspose.finance.ofx.loan/loanmailsyncresponse) のコレクションを取得または設定します。` |
+| [LoanMailTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailtransactionresponses) { get; set; } | `[`LoanMailTransactionResponse`](../../aspose.finance.ofx.loan/loanmailtransactionresponse) のコレクションを取得または設定します。` |
+| [LoanStatementEndTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses) { get; set; } | `[`LoanStatementEndTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementendtransactionresponse) のコレクションを取得または設定します。` |
+| [LoanStatementTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementtransactionresponses) { get; set; } | `[`LoanStatementTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementtransactionresponse) のコレクションを取得または設定します。` |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

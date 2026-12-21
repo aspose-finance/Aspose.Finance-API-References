@@ -1,23 +1,23 @@
 ---
-title: InterSyncResponse.InterSyncResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterSyncResponse コンストラクタ. の新しいインスタンスを初期化しますInterSyncResponseclass.
+title: "InterSyncResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します InterSyncResponseaspose.finance.ofx.intertransfer/intersyncresponse クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/intersyncresponse/intersyncresponse/
 ---
 ## InterSyncResponse constructor
 
-の新しいインスタンスを初期化します[`InterSyncResponse`](../)class.
+新しいインスタンスを初期化します [`InterSyncResponse`](../../intersyncresponse) クラス。
 
 ```csharp
 public InterSyncResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterSyncResponse](../../intersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

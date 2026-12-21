@@ -1,14 +1,14 @@
 ---
-title: ReferenceArc.GetToRefereces
-second_title: Aspose.Finance for .NET API リファレンス
-description: ReferenceArc 方法. のコレクションを取得しますReferenceの中にReferenceArc.
+title: "GetToRefereces"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ReferenceArcaspose.finance.xbrl/referencearc の中の Referenceaspose.finance.xbrl/reference へのコレクションを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/referencearc/gettorefereces/
 ---
 ## ReferenceArc.GetToRefereces method
 
-のコレクションを取得します[`Reference`](../../reference/)の中に[`ReferenceArc`](../).
+[`ReferenceArc`](../../referencearc) の中の [`Reference`](../../reference) へのコレクションを取得します。
 
 ```csharp
 public List<Reference> GetToRefereces()
@@ -16,13 +16,13 @@ public List<Reference> GetToRefereces()
 
 ### 戻り値
 
-のコレクション[`Reference`](../../reference/).
+コレクションは [`Reference`](../../reference) へです。
 
-### 関連項目
+### 参照
 
-* class [Reference](../../reference/)
-* class [ReferenceArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../referencearc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Reference](../../reference)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

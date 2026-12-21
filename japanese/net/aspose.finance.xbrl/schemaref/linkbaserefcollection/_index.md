@@ -1,24 +1,24 @@
 ---
-title: SchemaRef.LinkbaseRefCollection
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 財産. を取得しますLinkbaseRefCollectionスキーマで.
+title: "LinkbaseRefCollection"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "スキーマ内の LinkbaseRefCollectionaspose.finance.xbrl/schemaref/linkbaserefcollection を取得します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/schemaref/linkbaserefcollection/
 ---
 ## SchemaRef.LinkbaseRefCollection property
 
-を取得します`LinkbaseRefCollection`スキーマで.
+スキーマ内の `LinkbaseRefCollection` を取得します。
 
 ```csharp
 public LinkbaseRefCollection LinkbaseRefCollection { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

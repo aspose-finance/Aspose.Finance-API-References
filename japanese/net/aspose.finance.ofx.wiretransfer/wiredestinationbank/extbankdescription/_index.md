@@ -1,24 +1,24 @@
 ---
-title: WireDestinationBank.ExtBankDescription
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireDestinationBank 財産. を取得または設定しますExtBankDescription.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します ExtBankDescriptionaspose.finance.ofx.wiretransfer/wiredestinationbank/extbankdescription。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.wiretransfer/wiredestinationbank/extbankdescription/
 ---
 ## WireDestinationBank.ExtBankDescription property
 
-を取得または設定します`ExtBankDescription`.
+取得または設定します `ExtBankDescription`。
 
 ```csharp
 public ExtBankDescription ExtBankDescription { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtBankDescription](../../extbankdescription/)
-* class [WireDestinationBank](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* class [WireDestinationBank](../../wiredestinationbank)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiredestinationbank)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

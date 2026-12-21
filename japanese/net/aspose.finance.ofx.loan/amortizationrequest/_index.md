@@ -1,36 +1,36 @@
 ---
-title: Class AmortizationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Loan.AmortizationRequest クラス. 償却計算書要求クラス.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "償却明細リクエストクラス。"
 type: docs
 weight: 3760
 url: /ja/net/aspose.finance.ofx.loan/amortizationrequest/
 ---
 ## AmortizationRequest class
 
-償却計算書要求クラス.
+償却明細リクエストクラス。
 
 ```csharp
 public class AmortizationRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest/)() | の新しいインスタンスを初期化します`AmortizationRequest`class. |
+| [AmortizationRequest](amortizationrequest)() | 新しいインスタンスの[`AmortizationRequest`](../amortizationrequest)クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate/) { get; set; } | トランザクション データの終了日を取得または設定します。 |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom/) { get; set; } | の from を取得または設定します[`LoanAccount`](../../aspose.finance.ofx/loanaccount/). |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate/) { get; set; } | トランザクション データの開始日を取得または設定します。 |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | 取引データの終了日を取得または設定します。 |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | [`LoanAccount`](../../aspose.finance.ofx/loanaccount) の送信元を取得または設定します。 |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | 取引データの開始日を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

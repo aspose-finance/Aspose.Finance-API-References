@@ -1,14 +1,14 @@
 ---
-title: Class AbstractSyncResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractSyncResponse クラス. 同期応答関連の抽象基底クラス classes
+title: "AbstractSyncResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "同期レスポンス関連クラスの抽象基底クラス"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx/abstractsyncresponse/
 ---
 ## AbstractSyncResponse class
 
-同期応答関連の抽象基底クラス classes
+同期レスポンス関連クラスの抽象基底クラス
 
 ```csharp
 public class AbstractSyncResponse : AbstractResponse
@@ -18,13 +18,13 @@ public class AbstractSyncResponse : AbstractResponse
 
 | 名前 | 説明 |
 | --- | --- |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | 同期要求のトークンがサーバーの履歴テーブルの最初のエントリよりも古い場合ははい。この場合、いくつかの応答が失われています。 同期要求のトークンがサーバーの履歴テーブル. |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | 新しい同期トークンを取得または設定します。 |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | 同期リクエストのトークンがサーバーの履歴テーブルの最も古いエントリより古い場合は Yes。この場合、いくつかのレスポンスが失われています。同期リクエストのトークンがサーバーの履歴テーブルのトークンと同じか新しい場合は No。 |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | 新しい同期トークンを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponse](../abstractresponse/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponse](../abstractresponse)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,40 +1,40 @@
 ---
-title: Class WireRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.WireTransfer.WireRequest クラス. 電信送金リクエストクラス.
+title: "WireRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ワイヤー送金リクエストクラス。"
 type: docs
 weight: 6410
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirerequest/
 ---
 ## WireRequest class
 
-電信送金リクエストクラス.
+ワイヤー送金リクエストクラス。
 
 ```csharp
 public class WireRequest : AbstractWireRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [WireRequest](wirerequest/)() | の新しいインスタンスを初期化します`WireRequest`class. |
+| [WireRequest](wirerequest)() | 新しいインスタンスを初期化します [`WireRequest`](../wirerequest) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wirerequest/bankaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/). |
-| [DueDate](../../aspose.finance.ofx.wiretransfer/wirerequest/duedate/) { get; set; } | 発生する日付を取得または設定します。 |
-| [PaymentInstruction](../../aspose.finance.ofx.wiretransfer/wirerequest/paymentinstruction/) { get; set; } | 支払い指示を取得または設定します。 |
-| [TransferAmount](../../aspose.finance.ofx.wiretransfer/wirerequest/transferamount/) { get; set; } | 送金金額を取得または設定します。 |
-| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wirerequest/wirebeneficiary/) { get; set; } | を取得または設定します[`WireBeneficiary`](./wirebeneficiary/). |
-| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wirerequest/wiredestinationbank/) { get; set; } | を取得または設定します[`WireDestinationBank`](./wiredestinationbank/). |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wirerequest/bankaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) の送信元。 |
+| [DueDate](../../aspose.finance.ofx.wiretransfer/wirerequest/duedate) { get; set; } | 取得または設定します 発生日付。 |
+| [PaymentInstruction](../../aspose.finance.ofx.wiretransfer/wirerequest/paymentinstruction) { get; set; } | 取得または設定します 支払指示。 |
+| [TransferAmount](../../aspose.finance.ofx.wiretransfer/wirerequest/transferamount) { get; set; } | 取得または設定します 振込金額。 |
+| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wirerequest/wirebeneficiary) { get; set; } | 取得または設定します [`WireBeneficiary`](./wirebeneficiary)。 |
+| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wirerequest/wiredestinationbank) { get; set; } | 取得または設定します [`WireDestinationBank`](./wiredestinationbank)。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractWireRequest](../abstractwirerequest/)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractWireRequest](../abstractwirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Class InlineFootnote
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Inline.InlineFootnote クラス. このクラスはインライン XBRL ドキュメントの脚注用です
+title: "InlineFootnote"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスはインライン XBRL ドキュメントの脚注用です。"
 type: docs
 weight: 7720
 url: /ja/net/aspose.finance.xbrl.inline/inlinefootnote/
 ---
 ## InlineFootnote class
 
-このクラスは、インライン XBRL ドキュメントの脚注用です。
+このクラスはインライン XBRL ドキュメントの脚注用です。
 
 ```csharp
 public class InlineFootnote
@@ -18,17 +18,17 @@ public class InlineFootnote
 
 | 名前 | 説明 |
 | --- | --- |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat/) { get; set; } | の継続参照 ID を取得または設定します`InlineFootnote`. |
-| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole/) { get; set; } | の脚注の役割を取得または設定します`InlineFootnote`. |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden/) { get; set; } | この脚注が非表示かどうかを取得または設定します。 |
-| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id/) { get; set; } | の ID を取得または設定します`InlineFootnote`. |
-| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language/) { get; set; } | の言語を取得または設定します`InlineFootnote`. |
-| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text/) { get; set; } | のテキストを取得または設定します`InlineFootnote`. |
-| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title/) { get; set; } | のタイトルを取得または設定します`InlineFootnote`. |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat) { get; set; } | [`InlineFootnote`](../inlinefootnote) の継続参照 ID を取得または設定します。 |
+| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole) { get; set; } | [`InlineFootnote`](../inlinefootnote) の脚注ロールを取得または設定します。 |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden) { get; set; } | この脚注が非表示かどうかを取得または設定します。 |
+| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id) { get; set; } | [`InlineFootnote`](../inlinefootnote) の ID を取得または設定します。 |
+| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language) { get; set; } | [`InlineFootnote`](../inlinefootnote) の言語を取得または設定します。 |
+| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text) { get; set; } | [`InlineFootnote`](../inlinefootnote) のテキストを取得または設定します。 |
+| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title) { get; set; } | [`InlineFootnote`](../inlinefootnote) のタイトルを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

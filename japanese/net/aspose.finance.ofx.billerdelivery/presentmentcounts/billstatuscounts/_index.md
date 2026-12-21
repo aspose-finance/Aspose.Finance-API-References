@@ -1,24 +1,24 @@
 ---
-title: PresentmentCounts.BillStatusCounts
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentCounts 財産. のコレクションを取得または設定しますBillStatusCounts.
+title: "BillStatusCounts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します BillStatusCountsaspose.finance.ofx.billerdelivery/billstatuscounts のコレクション。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts/
 ---
 ## PresentmentCounts.BillStatusCounts property
 
-のコレクションを取得または設定します[`BillStatusCounts`](../../billstatuscounts/).
+取得または設定します [`BillStatusCounts`](../../billstatuscounts) のコレクション。
 
 ```csharp
 public List<BillStatusCounts> BillStatusCounts { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillStatusCounts](../../billstatuscounts/)
-* class [PresentmentCounts](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillStatusCounts](../../billstatuscounts)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

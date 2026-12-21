@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.BusinessNameAccountHeld
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentNameAddress 財産. このアカウントに関連付けられているオプションのDoes Business As名を取得または設定します
+title: "BusinessNameAccountHeld"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このアカウントに関連付けられたオプションの Does Business As 名を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/presentmentnameaddress/businessnameaccountheld/
 ---
 ## PresentmentNameAddress.BusinessNameAccountHeld property
 
-このアカウントに関連付けられているオプションの「Does Business As」名を取得または設定します。
+この口座に関連付けられたオプションの「Does Business As」名を取得または設定します。
 
 ```csharp
 public string BusinessNameAccountHeld { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentNameAddress](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

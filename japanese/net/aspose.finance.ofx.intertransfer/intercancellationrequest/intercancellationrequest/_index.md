@@ -1,23 +1,23 @@
 ---
-title: InterCancellationRequest.InterCancellationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterCancellationRequest コンストラクタ. の新しいインスタンスを初期化しますInterCancellationRequestclass.
+title: "InterCancellationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterCancellationRequestaspose.finance.ofx.intertransfer/intercancellationrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/intercancellationrequest/intercancellationrequest/
 ---
 ## InterCancellationRequest constructor
 
-の新しいインスタンスを初期化します[`InterCancellationRequest`](../)class.
+[`InterCancellationRequest`](../../intercancellationrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InterCancellationRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterCancellationRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterCancellationRequest](../../intercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

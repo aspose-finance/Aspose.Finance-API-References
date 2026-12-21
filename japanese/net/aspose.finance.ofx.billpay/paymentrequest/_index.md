@@ -1,35 +1,35 @@
 ---
-title: Class PaymentRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentRequest クラス. 支払い要求クラス.
+title: "PaymentRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払いリクエストクラス。"
 type: docs
 weight: 1220
 url: /ja/net/aspose.finance.ofx.billpay/paymentrequest/
 ---
 ## PaymentRequest class
 
-支払い要求クラス.
+支払いリクエストクラス。
 
 ```csharp
 public class PaymentRequest : AbstractPaymentRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentRequest](paymentrequest/)() | の新しいインスタンスを初期化します`PaymentRequest`class. |
+| [PaymentRequest](paymentrequest)() | [`PaymentRequest`](../paymentrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo/) { get; set; } | を取得または設定します[`PaymentInfo`](./paymentinfo/). |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractPaymentRequest](../abstractpaymentrequest/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractPaymentRequest](../abstractpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.ServerTransactionId
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementTransaction 財産. サーバーが割り当てたトランザクション ID を取得または設定します
+title: "ServerTransactionId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが割り当てた取引 ID を取得または設定します。"
 type: docs
 weight: 190
 url: /ja/net/aspose.finance.ofx/statementtransaction/servertransactionid/
 ---
 ## StatementTransaction.ServerTransactionId property
 
-サーバーが割り当てたトランザクション ID を取得または設定します。
+サーバーが割り当てた取引 ID を取得または設定します。
 
 ```csharp
 public string ServerTransactionId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../statementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

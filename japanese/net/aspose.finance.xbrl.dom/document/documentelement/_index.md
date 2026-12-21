@@ -1,24 +1,24 @@
 ---
-title: Document.DocumentElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: Document 財産. これはドキュメントのドキュメント要素である子ノードに直接アクセスできる便利な属性です
+title: "ドキュメント要素"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "これは、ドキュメントのドキュメント要素である子ノードへ直接アクセスできる便利な属性です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl.dom/document/documentelement/
 ---
 ## Document.DocumentElement property
 
-これは、ドキュメントのドキュメント要素である子ノードに直接アクセスできる便利な属性です。
+これは、ドキュメントのドキュメント要素である子ノードへ直接アクセスできる便利な属性です。
 
 ```csharp
 public Element DocumentElement { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Element](../../element/)
-* class [Document](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

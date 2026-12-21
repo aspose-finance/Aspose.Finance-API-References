@@ -1,7 +1,7 @@
 ---
-title: BorrowerAddress.PostalCode
-second_title: Aspose.Finance for .NET API リファレンス
-description: BorrowerAddress 財産. 借り手の住所の郵便番号を取得または設定します
+title: "郵便番号"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "借り手の住所の郵便番号を取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.tax1098/borroweraddress/postalcode/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.tax1098/borroweraddress/postalcode/
 public string PostalCode { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BorrowerAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../borroweraddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BorrowerAddress](../../borroweraddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../borroweraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PresentmentMailTransactionResponse.PresentmentMailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentMailTransactionResponse 財産. を取得または設定しますPresentmentMailResponse.
+title: "PresentmentMailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PresentmentMailResponseaspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse/presentmentmailresponse。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionresponse/presentmentmailresponse/
 ---
 ## PresentmentMailTransactionResponse.PresentmentMailResponse property
 
-を取得または設定します`PresentmentMailResponse`.
+取得または設定します `PresentmentMailResponse`。
 
 ```csharp
 public PresentmentMailResponse PresentmentMailResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentMailResponse](../../presentmentmailresponse/)
-* class [PresentmentMailTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentMailResponse](../../presentmentmailresponse)
+* class [PresentmentMailTransactionResponse](../../presentmentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

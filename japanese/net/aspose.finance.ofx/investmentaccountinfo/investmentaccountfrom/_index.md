@@ -1,24 +1,24 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentAccountInfo 財産. の from を取得または設定しますInvestmentAccount.
+title: "InvestmentAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentAccountaspose.finance.ofx/investmentaccount の from を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom/
 ---
 ## InvestmentAccountInfo.InvestmentAccountFrom property
 
-の from を取得または設定します[`InvestmentAccount`](../../investmentaccount/).
+[`InvestmentAccount`](../../investmentaccount) の from を取得または設定します。
 
 ```csharp
 public InvestmentAccount InvestmentAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentAccount](../../investmentaccount/)
-* class [InvestmentAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../investmentaccount)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

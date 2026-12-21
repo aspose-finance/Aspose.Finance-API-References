@@ -1,24 +1,24 @@
 ---
-title: InterTransferResponseMessageSetV1.RecurringInterSyncResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterTransferResponseMessageSetV1 財産. のコレクションを取得または設定しますRecurringInterSyncResponse.
+title: "RecurringInterSyncResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringInterSyncResponseaspose.finance.ofx.intertransfer/recurringintersyncresponse のコレクションを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/intertransferresponsemessagesetv1/recurringintersyncresponses/
 ---
 ## InterTransferResponseMessageSetV1.RecurringInterSyncResponses property
 
-のコレクションを取得または設定します[`RecurringInterSyncResponse`](../../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/).
+`[`RecurringInterSyncResponse`](../../../aspose.finance.ofx.intertransfer/recurringintersyncresponse)` のコレクションを取得または設定します。
 
 ```csharp
 public List<RecurringInterSyncResponse> RecurringInterSyncResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInterSyncResponse](../../../aspose.finance.ofx.intertransfer/recurringintersyncresponse/)
-* class [InterTransferResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInterSyncResponse](../../../aspose.finance.ofx.intertransfer/recurringintersyncresponse)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

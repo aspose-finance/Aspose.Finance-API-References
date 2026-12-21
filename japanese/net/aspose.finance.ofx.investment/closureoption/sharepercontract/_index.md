@@ -1,23 +1,23 @@
 ---
-title: ClosureOption.SharePerContract
-second_title: Aspose.Finance for .NET API リファレンス
-description: ClosureOption 財産. 契約ごとの株式数を取得または設定します
+title: "SharePerContract"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "契約あたりの株式数を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.investment/closureoption/sharepercontract/
 ---
 ## ClosureOption.SharePerContract property
 
-契約ごとの株式数を取得または設定します。
+契約あたりの株式数を取得または設定します。
 
 ```csharp
 public string SharePerContract { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ClosureOption](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

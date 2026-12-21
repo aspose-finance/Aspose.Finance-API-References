@@ -1,36 +1,36 @@
 ---
-title: Class Investment401kSummary
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.Investment401kSummary クラス. 401k アカウントへの寄付のリスト.
+title: "Investment401kSummary"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "401k アカウントへの拠出のリスト。"
 type: docs
 weight: 2920
 url: /ja/net/aspose.finance.ofx.investment/investment401ksummary/
 ---
 ## Investment401kSummary class
 
-401(k) アカウントへの寄付のリスト.
+401(k)口座への拠出リスト。
 
 ```csharp
 public class Investment401kSummary
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Investment401kSummary](investment401ksummary/)() | の新しいインスタンスを初期化します`Investment401kSummary`class. |
+| [Investment401kSummary](investment401ksummary)() | [`Investment401kSummary`](../investment401ksummary) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InceptToDate](../../aspose.finance.ofx.investment/investment401ksummary/incepttodate/) { get; set; } | 現在までの総貢献を取得または設定します (開始以降) |
-| [PeriodToDate](../../aspose.finance.ofx.investment/investment401ksummary/periodtodate/) { get; set; } | 期間の現在までの貢献度を取得または設定します。 |
-| [YearToDate](../../aspose.finance.ofx.investment/investment401ksummary/yeartodate/) { get; set; } | この暦年の現在までの貢献を取得または設定します。 |
+| [InceptToDate](../../aspose.finance.ofx.investment/investment401ksummary/incepttodate) { get; set; } | （開始以来）現在までの総拠出額を取得または設定します。 |
+| [PeriodToDate](../../aspose.finance.ofx.investment/investment401ksummary/periodtodate) { get; set; } | 期間の現在までの拠出額を取得または設定します。 |
+| [YearToDate](../../aspose.finance.ofx.investment/investment401ksummary/yeartodate) { get; set; } | 本暦年の現在までの拠出額を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

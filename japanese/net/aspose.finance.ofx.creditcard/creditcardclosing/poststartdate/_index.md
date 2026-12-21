@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.PostStartDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing 財産. このステートメントのトランザクション データの開始日を取得または設定します
+title: "PostStartDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このステートメントの取引データの開始日を取得または設定します。"
 type: docs
 weight: 280
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/poststartdate/
 ---
 ## CreditCardClosing.PostStartDate property
 
-このステートメントのトランザクション データの開始日を取得または設定します。
+このステートメントの取引データの開始日を取得または設定します。
 
 ```csharp
 public string PostStartDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

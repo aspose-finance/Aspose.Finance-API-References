@@ -1,23 +1,23 @@
 ---
-title: Locator.Role
-second_title: Aspose.Finance for .NET API リファレンス
-description: Locator 財産. ロケータの役割を取得または設定します
+title: "ロール"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロケーターのロールを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/locator/role/
 ---
 ## Locator.Role property
 
-ロケータの役割を取得または設定します。
+ロケーターのロールを取得または設定します。
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Locator](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../locator/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

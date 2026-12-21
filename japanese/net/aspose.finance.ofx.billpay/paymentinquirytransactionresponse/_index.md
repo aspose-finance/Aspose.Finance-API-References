@@ -1,39 +1,39 @@
 ---
-title: Class PaymentInquiryTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryTransactionResponse クラス. 支払状況照会トランザクション応答クラス.
+title: "PaymentInquiryTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払いステータス照会トランザクションレスポンスクラス。"
 type: docs
 weight: 1110
 url: /ja/net/aspose.finance.ofx.billpay/paymentinquirytransactionresponse/
 ---
 ## PaymentInquiryTransactionResponse class
 
-支払状況照会トランザクション応答クラス.
+支払いステータス照会トランザクションレスポンスクラス。
 
 ```csharp
 public class PaymentInquiryTransactionResponse : AbstractTransactionResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentInquiryTransactionResponse](paymentinquirytransactionresponse/)() | の新しいインスタンスを初期化します`PaymentInquiryTransactionResponse`class. |
+| [PaymentInquiryTransactionResponse](paymentinquirytransactionresponse)() | [`PaymentInquiryTransactionResponse`](../paymentinquirytransactionresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [OfxExtension](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [PaymentInquiryResponse](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse/) { get; set; } | を取得または設定します[`PaymentInquiryResponse`](./paymentinquiryresponse/). |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | を取得または設定します[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します。 |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [PaymentInquiryResponse](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/paymentinquiryresponse) { get; set; } | [`PaymentInquiryResponse`](./paymentinquiryresponse) を取得または設定します。 |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status) を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: ChallengeRequest.UserId
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChallengeRequest 財産. ユーザー識別文字列を取得または設定します
+title: "UserId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー識別文字列を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.signon/challengerequest/userid/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.signon/challengerequest/userid/
 public string UserId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChallengeRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../challengerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

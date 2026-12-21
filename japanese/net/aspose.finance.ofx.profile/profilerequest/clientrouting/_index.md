@@ -1,24 +1,24 @@
 ---
-title: ProfileRequest.ClientRouting
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileRequest 財産. クライアントのルーティング機能を取得または設定します
+title: "ClientRouting"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クライアントのルーティング機能を識別するプロパティを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/profilerequest/clientrouting/
 ---
 ## ProfileRequest.ClientRouting property
 
-クライアントのルーティング機能を取得または設定します。
+クライアントのルーティング機能を識別するプロパティを取得または設定します。
 
 ```csharp
 public ClientRoutingEnum ClientRouting { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ClientRoutingEnum](../../clientroutingenum/)
-* class [ProfileRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profilerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ClientRoutingEnum](../../clientroutingenum)
+* class [ProfileRequest](../../profilerequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

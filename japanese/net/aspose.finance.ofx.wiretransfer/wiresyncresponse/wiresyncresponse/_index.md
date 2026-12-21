@@ -1,23 +1,23 @@
 ---
-title: WireSyncResponse.WireSyncResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireSyncResponse コンストラクタ. の新しいインスタンスを初期化しますWireSyncResponseclass.
+title: "WireSyncResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "WireSyncResponseaspose.finance.ofx.wiretransfer/wiresyncresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.wiretransfer/wiresyncresponse/wiresyncresponse/
 ---
 ## WireSyncResponse constructor
 
-の新しいインスタンスを初期化します[`WireSyncResponse`](../)class.
+[`WireSyncResponse`](../../wiresyncresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public WireSyncResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [WireSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wiresyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireSyncResponse](../../wiresyncresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wiresyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

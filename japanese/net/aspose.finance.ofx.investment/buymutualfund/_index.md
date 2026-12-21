@@ -1,37 +1,37 @@
 ---
-title: Class BuyMutualFund
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.BuyMutualFund クラス. 投資購入ミューチュアル ファンド トランザクション クラス.
+title: "BuyMutualFund"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資買い投資信託取引クラス。"
 type: docs
 weight: 2700
 url: /ja/net/aspose.finance.ofx.investment/buymutualfund/
 ---
 ## BuyMutualFund class
 
-投資購入ミューチュアル ファンド トランザクション クラス.
+投資買い投資信託取引クラス。
 
 ```csharp
 public class BuyMutualFund : AbstractInvestmentBuyTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BuyMutualFund](buymutualfund/)() | の新しいインスタンスを初期化します`BuyMutualFund`class. |
+| [BuyMutualFund](buymutualfund)() | 新しいインスタンスを初期化します [`BuyMutualFund`](../buymutualfund) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/buymutualfund/buytype/) { get; set; } | 購入の種類を取得または設定します。 |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | を取得または設定します[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/). |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/buymutualfund/relatefitransactionid/) { get; set; } | 投資信託取引所に関連付けられた関連トランザクションを取得または設定します。 |
+| [BuyType](../../aspose.finance.ofx.investment/buymutualfund/buytype) { get; set; } | 購入タイプを取得または設定します。 |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 取得または設定します [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy) 。 |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/buymutualfund/relatefitransactionid) { get; set; } | 相互ファンド取引に関連する取引を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

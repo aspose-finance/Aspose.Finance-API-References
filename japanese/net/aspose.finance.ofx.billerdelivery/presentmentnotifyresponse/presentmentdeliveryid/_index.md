@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyResponse.PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentNotifyResponse 財産. を取得または設定しますPresentmentDeliveryId.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PresentmentDeliveryIdaspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentnotifyresponse/presentmentdeliveryid/
 ---
 ## PresentmentNotifyResponse.PresentmentDeliveryId property
 
-を取得または設定します`PresentmentDeliveryId`.
+取得または設定します `PresentmentDeliveryId`。
 
 ```csharp
 public PresentmentDeliveryId PresentmentDeliveryId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDeliveryId](../../presentmentdeliveryid/)
-* class [PresentmentNotifyResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* class [PresentmentNotifyResponse](../../presentmentnotifyresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifyresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

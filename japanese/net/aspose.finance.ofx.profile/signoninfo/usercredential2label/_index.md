@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.UserCredential2Label
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonInfo 財産. ユーザー資格情報のテキスト プロンプトを取得または設定します存在する場合USERIDUSERPASSおよび USERCRED1 に加えて4 番目の資格情報 USERCRED2 が必要です存在する場合UserCredential1Label も存在する必要があります
+title: "ユーザー認証情報2ラベル"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー認証情報のテキストプロンプトを取得または設定します。これが存在する場合、USERID、USERPASS、USERCRED1に加えて、4番目の認証情報 USERCRED2 が必要です。存在する場合は UserCredential1Label も必要です。"
 type: docs
 weight: 190
 url: /ja/net/aspose.finance.ofx.profile/signoninfo/usercredential2label/
 ---
 ## SignonInfo.UserCredential2Label property
 
-ユーザー資格情報のテキスト プロンプトを取得または設定します。存在する場合、USERID、USERPASS、および USERCRED1 に加えて、4 番目の資格情報 (USERCRED2) が必要です。存在する場合、UserCredential1Label も存在する必要があります。
+ユーザー認証情報のテキストプロンプトを取得または設定します。これが存在する場合、USERID、USERPASS、USERCRED1 に加えて 4 番目の認証情報 (USERCRED2) が必要です。存在する場合は、UserCredential1Label も存在しなければなりません。
 
 ```csharp
 public string UserCredential2Label { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

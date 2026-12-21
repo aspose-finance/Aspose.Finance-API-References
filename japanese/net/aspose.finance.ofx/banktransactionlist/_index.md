@@ -1,36 +1,36 @@
 ---
-title: Class BankTransactionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BankTransactionList クラス. ステートメント トランザクション データ コレクション クラス.
+title: "BankTransactionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Statement transaction data collection クラス。"
 type: docs
 weight: 820
 url: /ja/net/aspose.finance.ofx/banktransactionlist/
 ---
 ## BankTransactionList class
 
-ステートメント トランザクション データ コレクション クラス.
+Statement transaction data collection クラス。
 
 ```csharp
 public class BankTransactionList
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankTransactionList](banktransactionlist/)() | の新しいインスタンスを初期化します`BankTransactionList`class. |
+| [BankTransactionList](banktransactionlist)() | 新しい [`BankTransactionList`](../banktransactionlist) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/banktransactionlist/enddate/) { get; set; } | トランザクション データの終了日を取得または設定します。 |
-| [StartDate](../../aspose.finance.ofx/banktransactionlist/startdate/) { get; set; } | トランザクション データの開始日を取得または設定します。 |
-| [StatementTransactions](../../aspose.finance.ofx/banktransactionlist/statementtransactions/) { get; set; } | のコレクションを取得または設定します[`StatementTransaction`](../statementtransaction/). |
+| [EndDate](../../aspose.finance.ofx/banktransactionlist/enddate) { get; set; } | 取引データの終了日を取得または設定します。 |
+| [StartDate](../../aspose.finance.ofx/banktransactionlist/startdate) { get; set; } | 取引データの開始日を取得または設定します。 |
+| [StatementTransactions](../../aspose.finance.ofx/banktransactionlist/statementtransactions) { get; set; } | [`StatementTransaction`](../statementtransaction) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

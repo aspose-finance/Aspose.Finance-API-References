@@ -1,23 +1,23 @@
 ---
-title: PositionStock.UnitsUser
-second_title: Aspose.Finance for .NET API リファレンス
-description: PositionStock 財産. ユーザー名の単位を直接取得または設定します
+title: "UnitsUser"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー名の単位を直接取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.investment/positionstock/unitsuser/
 ---
 ## PositionStock.UnitsUser property
 
-ユーザー名の単位を直接取得または設定します。
+ユーザーの名前で直接単位数を取得または設定します。
 
 ```csharp
 public string UnitsUser { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PositionStock](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

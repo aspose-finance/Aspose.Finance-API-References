@@ -1,24 +1,24 @@
 ---
-title: CreditLineInfoType.LastPmtInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditLineInfoType 財産. を取得または設定しますLastPmtInfoType.
+title: "LastPmtInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/creditlineinfotype/lastpmtinfo/
 ---
 ## CreditLineInfoType.LastPmtInfo property
 
-を取得または設定します[`LastPmtInfoType`](../../lastpmtinfotype/).
+取得または設定します [`LastPmtInfoType`](../../lastpmtinfotype).
 
 ```csharp
 public LastPmtInfoType LastPmtInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LastPmtInfoType](../../lastpmtinfotype/)
-* class [CreditLineInfoType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

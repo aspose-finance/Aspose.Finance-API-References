@@ -1,24 +1,24 @@
 ---
-title: SignonRequestMessageSetV1.PinChangeTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequestMessageSetV1 財産. を取得または設定しますPinChangeTransactionRequest.
+title: "PinChangeTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/signonrequestmessagesetv1/pinchangetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.PinChangeTransactionRequest property
 
-を取得または設定します[`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/).
+取得または設定します [`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest)。
 
 ```csharp
 public PinChangeTransactionRequest PinChangeTransactionRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/)
-* class [SignonRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

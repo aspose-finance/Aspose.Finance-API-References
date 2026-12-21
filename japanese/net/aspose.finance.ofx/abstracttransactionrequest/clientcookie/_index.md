@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.ClientCookie
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractTransactionRequest 財産. トランザクションでエコーされるデータを取得または設定する
+title: "ClientCookie"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "トランザクションレスポンスでエコーされるデータを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/abstracttransactionrequest/clientcookie/
 ---
 ## AbstractTransactionRequest.ClientCookie property
 
-トランザクションでエコーされるデータを取得または設定する
+トランザクションレスポンスでエコーされるデータを取得または設定します。
 
 ```csharp
 public string ClientCookie { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

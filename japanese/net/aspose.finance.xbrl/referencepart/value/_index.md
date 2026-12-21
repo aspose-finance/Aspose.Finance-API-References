@@ -1,7 +1,7 @@
 ---
-title: ReferencePart.Value
-second_title: Aspose.Finance for .NET API リファレンス
-description: ReferencePart 財産. 値を取得または設定します
+title: "値"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "値を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/referencepart/value/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/referencepart/value/
 public string Value { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ReferencePart](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../referencepart/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* namespace [Aspose.Finance.Xbrl](../../referencepart)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

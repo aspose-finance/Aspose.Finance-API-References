@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.UserPassword
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequest 財産. サーバー上のユーザー パスワードを取得または設定します
+title: "UserPassword"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定: サーバー上のユーザーパスワード。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.ofx.signon/signonrequest/userpassword/
 ---
 ## SignonRequest.UserPassword property
 
-サーバー上のユーザー パスワードを取得または設定します。
+取得または設定: サーバー上のユーザーパスワード。
 
 ```csharp
 public string UserPassword { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

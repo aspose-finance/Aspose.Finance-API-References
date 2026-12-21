@@ -1,24 +1,24 @@
 ---
-title: InvestmentMailSyncResponse.InvestmentMailTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentMailSyncResponse 財産. のコレクションを取得または設定しますInvestmentMailTransactionResponse.
+title: "投資メール取引応答"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentMailTransactionResponseaspose.finance.ofx.investment/investmentmailtransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/investmentmailsyncresponse/investmentmailtransactionresponses/
 ---
 ## InvestmentMailSyncResponse.InvestmentMailTransactionResponses property
 
-のコレクションを取得または設定します[`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse/).
+取得または設定するコレクション [`InvestmentMailTransactionResponse`](../../investmentmailtransactionresponse)です。
 
 ```csharp
 public List<InvestmentMailTransactionResponse> InvestmentMailTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse/)
-* class [InvestmentMailSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse)
+* class [InvestmentMailSyncResponse](../../investmentmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

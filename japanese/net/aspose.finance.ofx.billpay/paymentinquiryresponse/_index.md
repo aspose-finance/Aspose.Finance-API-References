@@ -1,36 +1,36 @@
 ---
-title: Class PaymentInquiryResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryResponse クラス. 支払状況照会応答クラス.
+title: "PaymentInquiryResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払いステータス照会レスポンスクラス。"
 type: docs
 weight: 1090
 url: /ja/net/aspose.finance.ofx.billpay/paymentinquiryresponse/
 ---
 ## PaymentInquiryResponse class
 
-支払状況照会応答クラス.
+支払いステータス照会レスポンスクラス。
 
 ```csharp
 public class PaymentInquiryResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentInquiryResponse](paymentinquiryresponse/)() | の新しいインスタンスを初期化します`PaymentInquiryResponse`class. |
+| [PaymentInquiryResponse](paymentinquiryresponse)() | 新しい [`PaymentInquiryResponse`](../paymentinquiryresponse) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber/) { get; set; } | サーバーによってこの支払いに割り当てられた小切手番号を取得または設定します。 |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus/) { get; set; } | を取得または設定します[`PaymentProcessingStatus`](./paymentprocessingstatus/). |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid/) { get; set; } | 照会されている支払いにサーバーによって割り当てられた ID を取得または設定します。 |
+| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber) { get; set; } | サーバーがこの支払いに割り当てたチェック番号を取得または設定します。 |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | [`PaymentProcessingStatus`](./paymentprocessingstatus) を取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | 照会対象の支払いにサーバーが割り当てた ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

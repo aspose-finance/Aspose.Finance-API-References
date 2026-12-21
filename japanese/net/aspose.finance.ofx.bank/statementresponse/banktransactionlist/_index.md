@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BankTransactionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse 財産. の from を取得または設定しますBankTransactionList.
+title: "BankTransactionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankTransactionListaspose.finance.ofx.bank/statementresponse/banktransactionlist の from を取得または設定します."
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/banktransactionlist/
 ---
 ## StatementResponse.BankTransactionList property
 
-の from を取得または設定します`BankTransactionList`.
+取得または設定します `BankTransactionList` の from。
 
 ```csharp
 public BankTransactionList BankTransactionList { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist/)
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

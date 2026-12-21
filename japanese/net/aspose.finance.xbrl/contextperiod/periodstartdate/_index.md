@@ -1,23 +1,23 @@
 ---
-title: ContextPeriod.PeriodStartDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContextPeriod 財産. 期間開始日を取得または設定します
+title: "PeriodStartDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "期間の開始日を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/contextperiod/periodstartdate/
 ---
 ## ContextPeriod.PeriodStartDate property
 
-期間開始日を取得または設定します。
+期間の開始日を取得または設定します。
 
 ```csharp
 public DateTime PeriodStartDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContextPeriod](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

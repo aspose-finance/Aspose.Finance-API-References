@@ -1,7 +1,7 @@
 ---
-title: IncTransaction.StartDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: IncTransaction 財産. 要求されたステートメントの開始日を取得または設定します
+title: "StartDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "要求されたステートメントの開始日を取得または設定します"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/inctransaction/startdate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx/inctransaction/startdate/
 public string StartDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IncTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../inctransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

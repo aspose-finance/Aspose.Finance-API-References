@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.InvestmentBuy
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBuy コンストラクタ. の新しいインスタンスを初期化しますInvestmentBuyclass.
+title: "InvestmentBuy"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentBuyaspose.finance.ofx.investment/investmentbuy クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentbuy/investmentbuy/
 ---
 ## InvestmentBuy constructor
 
-の新しいインスタンスを初期化します[`InvestmentBuy`](../)class.
+[`InvestmentBuy`](../../investmentbuy) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentBuy()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBuy](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

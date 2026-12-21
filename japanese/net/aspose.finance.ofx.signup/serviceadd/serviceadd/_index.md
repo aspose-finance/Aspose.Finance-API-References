@@ -1,23 +1,23 @@
 ---
-title: ServiceAdd.ServiceAdd
-second_title: Aspose.Finance for .NET API リファレンス
-description: ServiceAdd コンストラクタ. の新しいインスタンスを初期化しますServiceAddclass.
+title: "ServiceAdd"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ServiceAddaspose.finance.ofx.signup/serviceadd クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signup/serviceadd/serviceadd/
 ---
 ## ServiceAdd constructor
 
-の新しいインスタンスを初期化します[`ServiceAdd`](../)class.
+[`ServiceAdd`](../../serviceadd) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ServiceAdd()
 ```
 
-### 関連項目
+### 参照
 
-* class [ServiceAdd](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../serviceadd/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ServiceAdd](../../serviceadd)
+* namespace [Aspose.Finance.Ofx.Signup](../../serviceadd)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

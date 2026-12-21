@@ -1,24 +1,24 @@
 ---
-title: OpenOrderBuyStock.BuyType
-second_title: Aspose.Finance for .NET API リファレンス
-description: OpenOrderBuyStock 財産. 購入の種類を取得または設定します
+title: "BuyType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "購入タイプを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/openorderbuystock/buytype/
 ---
 ## OpenOrderBuyStock.BuyType property
 
-購入の種類を取得または設定します。
+購入タイプを取得または設定します。
 
 ```csharp
 public BuyEnum BuyType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [BuyEnum](../../buyenum/)
-* class [OpenOrderBuyStock](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../openorderbuystock/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [BuyEnum](../../buyenum)
+* class [OpenOrderBuyStock](../../openorderbuystock)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuystock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

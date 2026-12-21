@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentCancelResponse.CanPending
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentCancelResponse 財産. Cancel pending フラグを取得または設定しますクライアントが保留中および未発生の支払いをすべてキャンセルするようサーバーに要求した場合は trueクライアントがサーバーが生成されていない支払いのみをキャンセルするように要求した場合は False.
+title: "CanPending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "キャンセル保留フラグを取得または設定します。クライアントがサーバーに対して、保留中および未生成の支払いをすべてキャンセルするよう要求した場合は true。クライアントがサーバーに対して、未生成の支払いのみをキャンセルするよう要求した場合は false。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentcancelresponse/canpending/
 ---
 ## RecurringPaymentCancelResponse.CanPending property
 
-Cancel pending フラグを取得または設定します。クライアントが、保留中および未発生の支払いをすべてキャンセルするようサーバーに要求した場合は true。クライアントが、サーバーが生成されていない支払いのみをキャンセルするように要求した場合は False.
+キャンセル保留フラグを取得または設定します。クライアントがサーバーに対して、保留中および未生成の支払いをすべてキャンセルするよう要求した場合は true。クライアントがサーバーに対して、未生成の支払いのみをキャンセルするよう要求した場合は false。
 
 ```csharp
 public bool CanPending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentCancelResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentCancelResponse](../../recurringpaymentcancelresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: OptionInfo.StrikePrice
-second_title: Aspose.Finance for .NET API リファレンス
-description: OptionInfo 財産. 行使価格を取得または設定します
+title: "StrikePrice"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "行使価格を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.securitieslist/optioninfo/strikeprice/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.securitieslist/optioninfo/strikeprice/
 public string StrikePrice { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [OptionInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OptionInfo](../../optioninfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

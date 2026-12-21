@@ -1,24 +1,24 @@
 ---
-title: PaymentMailTransactionRequest.PaymentMailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentMailTransactionRequest 財産. を取得または設定しますPaymentMailRequest.
+title: "PaymentMailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PaymentMailRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmailrequest。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billpay/paymentmailtransactionrequest/paymentmailrequest/
 ---
 ## PaymentMailTransactionRequest.PaymentMailRequest property
 
-を取得または設定します`PaymentMailRequest`.
+取得または設定します `PaymentMailRequest`。
 
 ```csharp
 public PaymentMailRequest PaymentMailRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentMailRequest](../../paymentmailrequest/)
-* class [PaymentMailTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentMailRequest](../../paymentmailrequest)
+* class [PaymentMailTransactionRequest](../../paymentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

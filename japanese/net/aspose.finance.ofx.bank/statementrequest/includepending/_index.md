@@ -1,23 +1,23 @@
 ---
-title: StatementRequest.IncludePending
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementRequest 財産. 保留中のトランザクション フラグを含めるかどうかを取得または設定します
+title: "IncludePending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "保留中の取引フラグを含めるかどうかを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/statementrequest/includepending/
 ---
 ## StatementRequest.IncludePending property
 
-保留中のトランザクション フラグを含めるかどうかを取得または設定します;
+保留中の取引フラグを含めるかどうかを取得または設定します;
 
 ```csharp
 public bool IncludePending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

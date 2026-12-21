@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.ImageRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxRequestDocument 財産. を取得または設定しますImageRequestMessageSetV1.
+title: "ImageRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ImageRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1 を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1/
 ---
 ## OfxRequestDocument.ImageRequestMessageSetV1 property
 
-を取得または設定します`ImageRequestMessageSetV1`.
+`ImageRequestMessageSetV1` を取得または設定します。
 
 ```csharp
 public ImageRequestMessageSetV1 ImageRequestMessageSetV1 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageRequestMessageSetV1](../../imagerequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageRequestMessageSetV1](../../imagerequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

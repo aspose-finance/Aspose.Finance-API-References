@@ -1,14 +1,14 @@
 ---
-title: Enum CheckStatusEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.CheckStatusEnum 列挙. チェックステータス enum.
+title: "CheckStatusEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "チェックステータス列挙型。"
 type: docs
 weight: 400
 url: /ja/net/aspose.finance.ofx.bank/checkstatusenum/
 ---
 ## CheckStatusEnum enumeration
 
-チェックステータス enum.
+チェックステータス列挙型。
 
 ```csharp
 public enum CheckStatusEnum
@@ -16,16 +16,16 @@ public enum CheckStatusEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | Status0 | `0` | OK |
-| Status1 | `1` | 拒否された |
+| Status1 | `1` | 拒否 |
 | Status100 | `2` | チェックが見つかりません |
-| Status101 | `3` | チェック済み投稿済み |
+| Status101 | `3` | チェックはすでに投稿されています |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.Units
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 財産. のコレクションを取得または設定しますUnit XBRL インスタンス内のオブジェクト.
+title: "Units"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL インスタンス内の Unitaspose.finance.xbrl/unit オブジェクトのコレクションを取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/units/
 ---
 ## XbrlInstance.Units property
 
-のコレクションを取得または設定します[`Unit`](../../unit/) XBRL インスタンス内のオブジェクト.
+XBRL インスタンス内の [`Unit`](../../unit) オブジェクトのコレクションを取得または設定します。
 
 ```csharp
 public List<Unit> Units { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Unit](../../unit/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

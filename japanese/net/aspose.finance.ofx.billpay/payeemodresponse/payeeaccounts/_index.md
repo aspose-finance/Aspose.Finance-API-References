@@ -1,23 +1,23 @@
 ---
-title: PayeeModResponse.PayeeAccounts
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeModResponse 財産. 受取人でコレクション ユーザーの口座番号を取得または設定します
+title: "PayeeAccounts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "受取人に対するユーザー口座番号のコレクションを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.billpay/payeemodresponse/payeeaccounts/
 ---
 ## PayeeModResponse.PayeeAccounts property
 
-受取人でコレクション ユーザーの口座番号を取得または設定します。
+支払先とのユーザーの口座番号コレクションを取得または設定します。
 
 ```csharp
 public List<string> PayeeAccounts { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PayeeModResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

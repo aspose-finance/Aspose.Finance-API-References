@@ -1,23 +1,23 @@
 ---
-title: ProfileMessageSet.ProfileMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileMessageSet コンストラクタ. の新しいインスタンスを初期化しますProfileMessageSetclass.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ProfileMessageSetaspose.finance.ofx.profile/profilemessageset クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/profilemessageset/profilemessageset/
 ---
 ## ProfileMessageSet constructor
 
-の新しいインスタンスを初期化します[`ProfileMessageSet`](../)class.
+[`ProfileMessageSet`](../../profilemessageset) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ProfileMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profilemessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileMessageSet](../../profilemessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

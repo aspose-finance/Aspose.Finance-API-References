@@ -1,36 +1,36 @@
 ---
-title: Class PresentmentDeliveryId
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDeliveryId クラス. このクラスは請求書の配信インスタンスを識別し請求書がいつ表示されたかを示します
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは請求配信インスタンスを識別し、請求が確認された時期を示唆します。"
 type: docs
 weight: 1610
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId class
 
-このクラスは、請求書の配信インスタンスを識別し、請求書がいつ表示されたかを示します。
+このクラスは請求配信インスタンスを識別し、請求が確認された時期を示唆します。
 
 ```csharp
 public class PresentmentDeliveryId
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDeliveryId](presentmentdeliveryid/)() | の新しいインスタンスを初期化します`PresentmentDeliveryId`class. |
+| [PresentmentDeliveryId](presentmentdeliveryid)() | 新しいインスタンスを初期化します [`PresentmentDeliveryId`](../presentmentdeliveryid) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/) { get; set; } | 指定された請求元から請求書を取得または設定します |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom/) { get; set; } | の from を取得または設定します[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/). |
-| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/) { get; set; } | 依頼者のクライアントが請求書を利用できるようになった日時を取得または設定します。 |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid) { get; set; } | 取得または設定します 指定された請求者からの請求書。 |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom) { get; set; } | [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) の from を取得または設定します。 |
+| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate) { get; set; } | 取得または設定します 請求書が要求者のクライアントに提供された日時。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

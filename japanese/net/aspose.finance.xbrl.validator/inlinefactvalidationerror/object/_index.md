@@ -1,24 +1,24 @@
 ---
-title: InlineFactValidationError.Object
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineFactValidationError 財産. を取得しますFact検証エラーのあるオブジェクト.
+title: "オブジェクト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "検証エラーがある Factaspose.finance.xbrl/fact オブジェクトを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.validator/inlinefactvalidationerror/object/
 ---
 ## InlineFactValidationError.Object property
 
-を取得します[`Fact`](../../../aspose.finance.xbrl/fact/)検証エラーのあるオブジェクト.
+検証エラーがある[`Fact`](../../../aspose.finance.xbrl/fact)オブジェクトを取得します。
 
 ```csharp
 public InlineFact Object { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact/)
-* class [InlineFactValidationError](../)
-* 名前空間 [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact)
+* class [InlineFactValidationError](../../inlinefactvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: BillStatusCounts.BillStatusCounts
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillStatusCounts コンストラクタ. の新しいインスタンスを初期化しますBillStatusCountsclass.
+title: "BillStatusCounts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillStatusCountsaspose.finance.ofx.billerdelivery/billstatuscounts クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscounts/
 ---
 ## BillStatusCounts constructor
 
-の新しいインスタンスを初期化します[`BillStatusCounts`](../)class.
+[`BillStatusCounts`](../../billstatuscounts) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public BillStatusCounts()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillStatusCounts](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillStatusCounts](../../billstatuscounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatuscounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

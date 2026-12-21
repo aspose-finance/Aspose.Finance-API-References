@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.LoanInterestRate
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanAccountInfo 財産. ローンの利率を取得または設定します
+title: "LoanInterestRate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するローン利率。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx/loanaccountinfo/loaninterestrate/
 ---
 ## LoanAccountInfo.LoanInterestRate property
 
-ローンの利率を取得または設定します。
+取得または設定するローン利率。
 
 ```csharp
 public LoanRateType LoanInterestRate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanRateType](../../loanratetype/)
-* class [LoanAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanRateType](../../loanratetype)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

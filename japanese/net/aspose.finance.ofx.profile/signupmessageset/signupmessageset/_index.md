@@ -1,23 +1,23 @@
 ---
-title: SignupMessageSet.SignupMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignupMessageSet コンストラクタ. の新しいインスタンスを初期化しますSignupMessageSetclass.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SignupMessageSetaspose.finance.ofx.profile/signupmessageset クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/signupmessageset/signupmessageset/
 ---
 ## SignupMessageSet constructor
 
-の新しいインスタンスを初期化します[`SignupMessageSet`](../)class.
+[`SignupMessageSet`](../../signupmessageset) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SignupMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [SignupMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signupmessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignupMessageSet](../../signupmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: SimpleLink.Actuate
-second_title: Aspose.Finance for .NET API リファレンス
-description: SimpleLink 財産. 単純なリンク作動属性を取得または設定します.
+title: "Actuate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "シンプルリンクの actuate 属性を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/simplelink/actuate/
 ---
 ## SimpleLink.Actuate property
 
-単純なリンク作動属性を取得または設定します.
+シンプルリンクの actuate 属性を取得または設定します。
 
 ```csharp
 public string Actuate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SimpleLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../simplelink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum ReferenceRole
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.ReferenceRole 列挙. 参照ロール enum.
+title: "ReferenceRole"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "参照ロール列挙型です。"
 type: docs
 weight: 8000
 url: /ja/net/aspose.finance.xbrl/referencerole/
 ---
 ## ReferenceRole enumeration
 
-参照ロール enum.
+参照ロール列挙型です。
 
 ```csharp
 public enum ReferenceRole
@@ -16,22 +16,22 @@ public enum ReferenceRole
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Standard | `0` | http://www.xbrl.org/2003/role/reference. のロール URI を持つ参照 |
-| Definition | `1` | http://www.xbrl.org/2003/role/definitionRef. のロール URI を持つ参照 |
-| Disclosure | `2` | http://www.xbrl.org/2003/role/disclosureRef. のロール URI を持つ参照 |
-| MandatoryDisclosure | `3` | http://www.xbrl.org/2003/role/mandatoryDisclosureRef. のロール URI を持つ参照 |
-| RecommendedDisclosure | `4` | http://www.xbrl.org/2003/role/recommendedDisclosureRef. のロール URI を持つ参照 |
-| UnspecifiedDisclosure | `5` | http://www.xbrl.org/2003/role/unspecifiedDisclosureRef. のロール URI を持つ参照 |
-| Presentation | `6` | http://www.xbrl.org/2003/role/presentationRef. のロール URI を持つ参照 |
-| Measurement | `7` | http://www.xbrl.org/2003/role/measurementRef. のロール URI を持つ参照 |
-| Commentary | `8` | http://www.xbrl.org/2003/role/commentaryRef. のロール URI を持つ参照 |
-| Example | `9` | http://www.xbrl.org/2003/role/exampleRef. のロール URI を持つ参照 |
+| Standard | `0` | ロール URI が http://www.xbrl.org/2003/role/reference の参照です。 |
+| Definition | `1` | ロール URI が http://www.xbrl.org/2003/role/definitionRef の参照です。 |
+| Disclosure | `2` | ロール URI が http://www.xbrl.org/2003/role/disclosureRef の参照です。 |
+| MandatoryDisclosure | `3` | ロール URI が http://www.xbrl.org/2003/role/mandatoryDisclosureRef の参照です。 |
+| RecommendedDisclosure | `4` | ロール URI が http://www.xbrl.org/2003/role/recommendedDisclosureRef の参照です。 |
+| UnspecifiedDisclosure | `5` | ロール URI が http://www.xbrl.org/2003/role/unspecifiedDisclosureRef の参照です。 |
+| Presentation | `6` | ロール URI が http://www.xbrl.org/2003/role/presentationRef の参照です。 |
+| Measurement | `7` | ロール URI が http://www.xbrl.org/2003/role/measurementRef の参照です。 |
+| Commentary | `8` | ロール URI が http://www.xbrl.org/2003/role/commentaryRef の参照です。 |
+| Example | `9` | ロール URI が http://www.xbrl.org/2003/role/exampleRef の参照です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

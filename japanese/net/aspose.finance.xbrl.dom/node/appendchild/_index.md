@@ -1,27 +1,27 @@
 ---
-title: Node.AppendChild
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 方法. ノード newChild をこのノードの子リストの最後に追加します
+title: "AppendChild"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このノードの子ノードリストの末尾にノード newChild を追加します。"
 type: docs
 weight: 170
 url: /ja/net/aspose.finance.xbrl.dom/node/appendchild/
 ---
 ## Node.AppendChild method
 
-ノード newChild をこのノードの子リストの最後に追加します。
+このノードの子ノードリストの末尾にノード newChild を追加します。
 
 ```csharp
 public Node AppendChild(Node node)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| node | Node |  |
+| ノード | Node |  |
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

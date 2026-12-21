@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.InterTransferRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxRequestDocument 財産. を取得または設定しますInterTransferRequestMessageSetV1.
+title: "InterTransferRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterTransferRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1 を取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1/
 ---
 ## OfxRequestDocument.InterTransferRequestMessageSetV1 property
 
-を取得または設定します`InterTransferRequestMessageSetV1`.
+`InterTransferRequestMessageSetV1` を取得または設定します。
 
 ```csharp
 public InterTransferRequestMessageSetV1 InterTransferRequestMessageSetV1 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

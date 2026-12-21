@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.SignonRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequest コンストラクタ. の新しいインスタンスを初期化しますSignonRequestclass.
+title: "SignonRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスの SignonRequestaspose.finance.ofx.signon/signonrequest クラスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signon/signonrequest/signonrequest/
 ---
 ## SignonRequest constructor
 
-の新しいインスタンスを初期化します[`SignonRequest`](../)class.
+新しいインスタンスの [`SignonRequest`](../../signonrequest) クラスを初期化します。
 
 ```csharp
 public SignonRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

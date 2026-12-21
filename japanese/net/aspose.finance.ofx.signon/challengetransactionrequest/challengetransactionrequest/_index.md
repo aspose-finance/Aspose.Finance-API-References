@@ -1,23 +1,23 @@
 ---
-title: ChallengeTransactionRequest.ChallengeTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChallengeTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますChallengeTransactionRequestclass.
+title: "ChallengeTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signon/challengetransactionrequest/challengetransactionrequest/
 ---
 ## ChallengeTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`ChallengeTransactionRequest`](../)class.
+[`ChallengeTransactionRequest`](../../challengetransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ChallengeTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [ChallengeTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

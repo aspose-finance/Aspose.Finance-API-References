@@ -1,25 +1,25 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentGroupAccountInfoTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDeliveryResponseMessageSetV1 財産. のコレクションを取得または設定しますPresentmentGroupAccountInfoTransactionResponse.
+title: "PresentmentGroupAccountInfoTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentGroupAccountInfoTransactionResponses property
 
-のコレクションを取得または設定します[`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/).
+[`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<PresentmentGroupAccountInfoTransactionResponse> 
     PresentmentGroupAccountInfoTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentGroupAccountInfoTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

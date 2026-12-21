@@ -1,23 +1,23 @@
 ---
-title: ImageMessageSetV1.DefaultImageDelay
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageMessageSetV1 財産. ServerDate ステートメント イメージの場合 または PostedDate トランザクション イメージの場合 からイメージが利用可能になる既定のカレンダー日数を取得または設定します
+title: "DefaultImageDelay"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ステートメント画像の場合は ServerDate、トランザクション画像の場合は PostedDate からのデフォルトのカレンダー日数を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/
 ---
 ## ImageMessageSetV1.DefaultImageDelay property
 
-ServerDate (ステートメント イメージの場合) または PostedDate (トランザクション イメージの場合) から、イメージが利用可能になる既定のカレンダー日数を取得または設定します。
+画像が利用可能になるまでの、ServerDate（ステートメント画像用）または PostedDate（取引画像用）からのデフォルトの日数を取得または設定します。
 
 ```csharp
 public string DefaultImageDelay { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageMessageSetV1](../../imagemessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Continuations
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 財産. のコレクションを取得しますInlineContinuationインライン XBRL ドキュメント内
+title: "Continuations"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL ドキュメント内の InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation のコレクションを取得します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/continuations/
 ---
 ## InlineXbrlDocument.Continuations property
 
-のコレクションを取得します[`InlineContinuation`](../../inlinecontinuation/)インライン XBRL ドキュメント内。
+インライン XBRL ドキュメント内の [`InlineContinuation`](../../inlinecontinuation) のコレクションを取得します。
 
 ```csharp
 public List<InlineContinuation> Continuations { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineContinuation](../../inlinecontinuation/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

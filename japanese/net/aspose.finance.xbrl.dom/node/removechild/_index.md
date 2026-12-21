@@ -1,27 +1,27 @@
 ---
-title: Node.RemoveChild
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 方法. old child で示された子ノードを子のリストから削除します
+title: "RemoveChild"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "old child で示された子ノードを子ノードリストから削除します。"
 type: docs
 weight: 180
 url: /ja/net/aspose.finance.xbrl.dom/node/removechild/
 ---
 ## Node.RemoveChild method
 
-old child で示された子ノードを子のリストから削除します。
+old child で示された子ノードを子ノードリストから削除します。
 
 ```csharp
 public void RemoveChild(Node node)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| node | Node | 年老いた子供。 |
+| ノード | Node | 古い子。 |
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

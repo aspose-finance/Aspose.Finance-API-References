@@ -1,24 +1,24 @@
 ---
-title: BankMailTransactionResponse.MailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankMailTransactionResponse 財産. を取得または設定しますBankMailResponseまたCheckMailResponseまたDepositMailResponse.
+title: "MailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankMailResponseaspose.finance.ofx.bank/bankmailresponse または CheckMailResponseaspose.finance.ofx.bank/checkmailresponse または DepositMailResponseaspose.finance.ofx.bank/depositmailresponse を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.bank/bankmailtransactionresponse/mailresponse/
 ---
 ## BankMailTransactionResponse.MailResponse property
 
-を取得または設定します[`BankMailResponse`](../../bankmailresponse/)また[`CheckMailResponse`](../../checkmailresponse/)また[`DepositMailResponse`](../../depositmailresponse/).
+[`BankMailResponse`](../../bankmailresponse) または [`CheckMailResponse`](../../checkmailresponse) または [`DepositMailResponse`](../../depositmailresponse) を取得または設定します。
 
 ```csharp
 public AbstractMailResponse MailResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractMailResponse](../../abstractmailresponse/)
-* class [BankMailTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../bankmailtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractMailResponse](../../abstractmailresponse)
+* class [BankMailTransactionResponse](../../bankmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

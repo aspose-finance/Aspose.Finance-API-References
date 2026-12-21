@@ -1,35 +1,35 @@
 ---
-title: Class SignupMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.SignupMessageSet クラス. サインアップ メッセージ セット.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サインアップメッセージセット。"
 type: docs
 weight: 4820
 url: /ja/net/aspose.finance.ofx.profile/signupmessageset/
 ---
 ## SignupMessageSet class
 
-サインアップ メッセージ セット.
+サインアップメッセージセット。
 
 ```csharp
 public class SignupMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SignupMessageSet](signupmessageset/)() | の新しいインスタンスを初期化します`SignupMessageSet`class. |
+| [SignupMessageSet](signupmessageset)() | [`SignupMessageSet`](../signupmessageset) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1/) { get; set; } | を取得または設定します[`SignupMessageSetV1`](./signupmessagesetv1/). |
+| [SignupMessageSetV1](../../aspose.finance.ofx.profile/signupmessageset/signupmessagesetv1) { get; set; } | [`SignupMessageSetV1`](./signupmessagesetv1) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

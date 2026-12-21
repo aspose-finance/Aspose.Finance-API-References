@@ -1,35 +1,35 @@
 ---
-title: Class InvestmentBankTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.InvestmentBankTransaction クラス. このクラスは投資明細書のダウンロードで銀行取引をダウンロードするために使用されます
+title: "InvestmentBankTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは、投資ステートメントのダウンロード時に銀行取引を取得するために使用されます。"
 type: docs
 weight: 2940
 url: /ja/net/aspose.finance.ofx.investment/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction class
 
-このクラスは、投資明細書のダウンロードで銀行取引をダウンロードするために使用されます。
+このクラスは、投資ステートメントのダウンロード時に銀行取引を取得するために使用されます。
 
 ```csharp
 public class InvestmentBankTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentBankTransaction](investmentbanktransaction/)() | の新しいインスタンスを初期化します`InvestmentBankTransaction`class. |
+| [InvestmentBankTransaction](investmentbanktransaction)() | 新しい [`InvestmentBankTransaction`](../investmentbanktransaction) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction/) { get; set; } | を取得または設定します[`StatementTransaction`](./statementtransaction/). |
-| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund/) { get; set; } | トランザクションの資金に関連付けられたサブアカウントを取得または設定します. |
+| [StatementTransaction](../../aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction) { get; set; } | [`StatementTransaction`](./statementtransaction) を取得または設定します。 |
+| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbanktransaction/subaccountfund) { get; set; } | 取引の資金に関連付けられたサブアカウントを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

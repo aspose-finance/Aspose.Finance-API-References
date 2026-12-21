@@ -1,7 +1,7 @@
 ---
-title: MutualFundInfo.YieldAsOfDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: MutualFundInfo 財産. 利回り値の基準日を取得または設定します
+title: "YieldAsOfDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "利回り値の基準日を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.securitieslist/mutualfundinfo/yieldasofdate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.securitieslist/mutualfundinfo/yieldasofdate/
 public string YieldAsOfDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MutualFundInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

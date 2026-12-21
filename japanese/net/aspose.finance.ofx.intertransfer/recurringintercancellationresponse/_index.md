@@ -1,36 +1,36 @@
 ---
-title: Class RecurringInterCancellationResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterCancellationResponse クラス. 定期的な銀行間振替キャンセル応答クラス.
+title: "RecurringInterCancellationResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期インターバンク転送キャンセルレスポンスクラス。"
 type: docs
 weight: 2510
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/
 ---
 ## RecurringInterCancellationResponse class
 
-定期的な銀行間振替キャンセル応答クラス.
+定期インターバンク転送キャンセルレスポンスクラス。
 
 ```csharp
 public class RecurringInterCancellationResponse : AbstractRecurringInterResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringInterCancellationResponse](recurringintercancellationresponse/)() | の新しいインスタンスを初期化します`RecurringInterCancellationResponse`class. |
+| [RecurringInterCancellationResponse](recurringintercancellationresponse)() | [`RecurringInterCancellationResponse`](../recurringintercancellationresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending/) { get; set; } | キャンセル保留フラグを取得または設定します。クライアントが、保留中および生成されていないすべての転送をサーバーがキャンセルするように要求した場合は、はい。クライアントが、サーバーが未生成の転送のみをキャンセルするように要求した場合は、いいえ. |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | このモデルのサーバー割り当て ID を取得または設定します。 |
+| [CancelPending](../../aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending) { get; set; } | cancel pending フラグを取得または設定します。クライアントがサーバーに保留中および未生成のすべての転送をキャンセルするよう要求した場合は Yes、未生成の転送のみをキャンセルするよう要求した場合は No です。 |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | このモデルのサーバー割り当てIDを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse/)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringInterResponse](../abstractrecurringinterresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

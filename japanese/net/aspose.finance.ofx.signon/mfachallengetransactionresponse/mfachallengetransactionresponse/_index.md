@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeTransactionResponse.MFAChallengeTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: MFAChallengeTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますMFAChallengeTransactionResponseclass.
+title: "MFAChallengeTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスの MFAChallengeTransactionResponseaspose.finance.ofx.signon/mfachallengetransactionresponse クラスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signon/mfachallengetransactionresponse/mfachallengetransactionresponse/
 ---
 ## MFAChallengeTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`MFAChallengeTransactionResponse`](../)class.
+新しいインスタンスの [`MFAChallengeTransactionResponse`](../../mfachallengetransactionresponse) クラスを初期化します。
 
 ```csharp
 public MFAChallengeTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [MFAChallengeTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MFAChallengeTransactionResponse](../../mfachallengetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

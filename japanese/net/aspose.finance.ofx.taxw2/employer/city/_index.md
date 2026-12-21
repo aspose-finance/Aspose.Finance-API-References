@@ -1,23 +1,23 @@
 ---
-title: Employer.City
-second_title: Aspose.Finance for .NET API リファレンス
-description: Employer 財産. 雇用主の都市を取得または設定します
+title: "市"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "雇用主の市区町村を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.taxw2/employer/city/
 ---
 ## Employer.City property
 
-雇用主の都市を取得または設定します。
+雇用主の市区町村を取得または設定します。
 
 ```csharp
 public string City { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Employer](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../employer/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

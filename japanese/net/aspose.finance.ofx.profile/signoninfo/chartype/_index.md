@@ -1,24 +1,24 @@
 ---
-title: SignonInfo.CharType
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonInfo 財産. パスワードで許可される文字の種類を取得または設定します
+title: "CharType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "パスワードで許可される文字種を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.profile/signoninfo/chartype/
 ---
 ## SignonInfo.CharType property
 
-パスワードで許可される文字の種類を取得または設定します。
+パスワードで許可される文字種を取得または設定します。
 
 ```csharp
 public CharTypeEnum CharType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [CharTypeEnum](../../chartypeenum/)
-* class [SignonInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [CharTypeEnum](../../chartypeenum)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

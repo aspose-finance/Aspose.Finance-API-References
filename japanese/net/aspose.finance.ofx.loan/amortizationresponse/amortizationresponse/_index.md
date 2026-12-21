@@ -1,23 +1,23 @@
 ---
-title: AmortizationResponse.AmortizationResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationResponse コンストラクタ. の新しいインスタンスを初期化しますAmortizationResponseclass.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AmortizationResponseaspose.finance.ofx.loan/amortizationresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.loan/amortizationresponse/amortizationresponse/
 ---
 ## AmortizationResponse constructor
 
-の新しいインスタンスを初期化します[`AmortizationResponse`](../)class.
+[`AmortizationResponse`](../../amortizationresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public AmortizationResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [AmortizationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

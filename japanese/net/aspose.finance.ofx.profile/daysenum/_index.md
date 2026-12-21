@@ -1,14 +1,14 @@
 ---
-title: Enum DaysEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.DaysEnum 列挙. 曜日 enum.
+title: "DaysEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "曜日列挙型。"
 type: docs
 weight: 4480
 url: /ja/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-曜日 enum.
+曜日列挙型。
 
 ```csharp
 public enum DaysEnum
@@ -16,7 +16,7 @@ public enum DaysEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | MONDAY | `0` | 月曜日 |
 | TUESDAY | `1` | 火曜日 |
@@ -26,9 +26,9 @@ public enum DaysEnum
 | SATURDAY | `5` | 土曜日 |
 | SUNDAY | `6` | 日曜日 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

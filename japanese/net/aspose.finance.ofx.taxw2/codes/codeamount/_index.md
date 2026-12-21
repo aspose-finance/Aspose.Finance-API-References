@@ -1,23 +1,23 @@
 ---
-title: Codes.CodeAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Codes 財産. ボックス 12 エントリの金額を取得または設定します
+title: "CodeAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ボックス12のエントリ金額（ドル）を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.taxw2/codes/codeamount/
 ---
 ## Codes.CodeAmount property
 
-ボックス 12 エントリの金額を取得または設定します。
+ボックス12のエントリ金額（ドル）を取得または設定します。
 
 ```csharp
 public string CodeAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Codes](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

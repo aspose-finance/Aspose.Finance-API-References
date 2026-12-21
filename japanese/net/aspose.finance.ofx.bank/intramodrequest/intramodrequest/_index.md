@@ -1,23 +1,23 @@
 ---
-title: IntraModRequest.IntraModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraModRequest コンストラクタ. の新しいインスタンスを初期化しますIntraModRequestclass.
+title: "IntraModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraModRequestaspose.finance.ofx.bank/intramodrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/intramodrequest/intramodrequest/
 ---
 ## IntraModRequest constructor
 
-の新しいインスタンスを初期化します[`IntraModRequest`](../)class.
+[`IntraModRequest`](../../intramodrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public IntraModRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intramodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraModRequest](../../intramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BalanceList
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse 財産. のコレクションを取得または設定しますBalance.
+title: "BalanceList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します Balanceaspose.finance.ofx/balance のコレクション。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/balancelist/
 ---
 ## StatementResponse.BalanceList property
 
-のコレクションを取得または設定します[`Balance`](../../../aspose.finance.ofx/balance/).
+取得または設定します [`Balance`](../../../aspose.finance.ofx/balance) のコレクション。
 
 ```csharp
 public List<Balance> BalanceList { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Balance](../../../aspose.finance.ofx/balance/)
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Balance](../../../aspose.finance.ofx/balance)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

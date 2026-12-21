@@ -1,34 +1,34 @@
 ---
-title: Class AccountInfoRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AccountInfoRequest クラス. クライアントはこのクラスを使用して前回のリクエスト以降にステータスが変更されたアカウントに関する情報をリクエストしますこのリクエストは通常ステータスが PEND から ACTIVE に変更されたアカウントのリストを取得するために使用されます
+title: "AccountInfoRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クライアントはこのクラスを使用して、前回のリクエスト以降にステータスが変更された口座の情報を要求します。このリクエストは、ステータスが PEND から ACTIVE に変更された口座のリストを取得するために通常使用されます。"
 type: docs
 weight: 190
 url: /ja/net/aspose.finance.ofx/accountinforequest/
 ---
 ## AccountInfoRequest class
 
-クライアントは、このクラスを使用して、前回のリクエスト以降にステータスが変更されたアカウントに関する情報をリクエストします。このリクエストは通常、ステータスが PEND から ACTIVE に変更されたアカウントのリストを取得するために使用されます。
+クライアントはこのクラスを使用して、前回のリクエスト以降にステータスが変更された口座の情報を要求します。このリクエストは、ステータスが PEND から ACTIVE に変更された口座のリストを取得するために通常使用されます。
 
 ```csharp
 public class AccountInfoRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountInfoRequest](accountinforequest/)() | の新しいインスタンスを初期化します`AccountInfoRequest`class. |
+| [AccountInfoRequest](accountinforequest)() | 新しい [`AccountInfoRequest`](../accountinforequest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate/) { get; set; } | サーバー上のアカウント情報を最後に更新した日時を取得または設定します。 |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate) { get; set; } | サーバー上のアカウント情報の最終更新日時を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

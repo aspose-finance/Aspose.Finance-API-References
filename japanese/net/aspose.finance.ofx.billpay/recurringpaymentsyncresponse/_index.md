@@ -1,39 +1,39 @@
 ---
-title: Class RecurringPaymentSyncResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentSyncResponse クラス. 定期支払い同期応答クラス.
+title: "RecurringPaymentSyncResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期支払い同期レスポンスクラス。"
 type: docs
 weight: 1350
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/
 ---
 ## RecurringPaymentSyncResponse class
 
-定期支払い同期応答クラス.
+定期支払い同期レスポンスクラス。
 
 ```csharp
 public class RecurringPaymentSyncResponse : AbstractSyncResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringPaymentSyncResponse](recurringpaymentsyncresponse/)() | の新しいインスタンスを初期化します`RecurringPaymentSyncResponse`class. |
+| [RecurringPaymentSyncResponse](recurringpaymentsyncresponse)() | [`RecurringPaymentSyncResponse`](../recurringpaymentsyncresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/bankaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/). |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | 同期要求のトークンがサーバーの履歴テーブルの最初のエントリよりも古い場合ははい。この場合、いくつかの応答が失われています。 同期要求のトークンがサーバーの履歴テーブル. |
-| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/recurringpaymenttransactionresponses/) { get; set; } | のコレクションを取得または設定します[`RecurringPaymentTransactionResponse`](../recurringpaymenttransactionresponse/). |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | 新しい同期トークンを取得または設定します。 |
+| [BankAccountFrom](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/bankaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) の送信元。 |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | 同期リクエストのトークンがサーバーの履歴テーブルの最も古いエントリより古い場合は Yes。この場合、いくつかのレスポンスが失われています。同期リクエストのトークンがサーバーの履歴テーブルのトークンと同じか新しい場合は No。 |
+| [OfxExtension](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/recurringpaymenttransactionresponses) { get; set; } | [`RecurringPaymentTransactionResponse`](../recurringpaymenttransactionresponse) のコレクションを取得または設定します。 |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | 新しい同期トークンを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

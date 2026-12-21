@@ -1,7 +1,7 @@
 ---
-title: Tax1098Response.SSN
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098Response 財産. 借り手の社会保障番号を取得または設定します
+title: "SSN"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "借り手の社会保障番号を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098response/ssn/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.tax1098/tax1098response/ssn/
 public string SSN { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098Response](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098response/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098Response](../../tax1098response)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

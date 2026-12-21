@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentCancelRequest.ReferenceServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentCancelRequest 財産. キャンセルされる支払いにサーバーによって割り当てられた ID を取得または設定します
+title: "ReferenceServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "キャンセル対象の支払いにサーバーが割り当てた ID を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/
 ---
 ## RecurringPaymentCancelRequest.ReferenceServerId property
 
-キャンセルされる支払いにサーバーによって割り当てられた ID を取得または設定します。
+キャンセル対象の支払いにサーバーが割り当てた ID を取得または設定します。
 
 ```csharp
 public string ReferenceServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentCancelRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentCancelRequest](../../recurringpaymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: ImageData.ImageAvailDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageData 財産. イメージの利用可能日を取得または設定します
+title: "ImageAvailDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "画像の利用可能日付を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/imagedata/imageavaildate/
 ---
 ## ImageData.ImageAvailDate property
 
-イメージの利用可能日を取得または設定します。
+画像の利用可能日付を取得または設定します。
 
 ```csharp
 public string ImageAvailDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageData](../)
-* 名前空間 [Aspose.Finance.Ofx](../../imagedata/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,91 +1,49 @@
 ---
-title: InlineXbrlDocument.InlineXbrlDocument
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument コンストラクタ. の新しいインスタンスを初期化しますInlineXbrlDocumentクラスを開きファイルを開きます.
+title: "InlineXbrlDocument"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化し、InlineXbrlDocumentaspose.finance.xbrl.inline/inlinexbrldocument クラスのファイルを開きます。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/inlinexbrldocument/
 ---
-## InlineXbrlDocument(string) {#constructor_2}
+## InlineXbrlDocument(string) {#constructor}
 
-の新しいインスタンスを初期化します[`InlineXbrlDocument`](../)クラスを開き、ファイルを開きます.
+新しいインスタンスを初期化し、[`InlineXbrlDocument`](../../inlinexbrldocument) クラスのファイルを開きます。
 
 ```csharp
 public InlineXbrlDocument(string fileName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | ファイル名。 |
+| fileName | String | ファイル名です。 |
 
-### 関連項目
+### 参照
 
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## InlineXbrlDocument(Stream) {#constructor}
+## InlineXbrlDocument(string, LoadOptions) {#constructor_1}
 
-の新しいインスタンスを初期化します[`InlineXbrlDocument`](../)クラスで開き、stream.. で開きます
-
-```csharp
-public InlineXbrlDocument(Stream stream)
-```
-
-| パラメータ | タイプ | 説明 |
-| --- | --- | --- |
-| stream | Stream | ファイル ストリーム。 |
-
-### 関連項目
-
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
-
----
-
-## InlineXbrlDocument(string, LoadOptions) {#constructor_3}
-
-の新しいインスタンスを初期化します[`InlineXbrlDocument`](../)クラスを開き、ファイルを開きます.
+新しいインスタンスを初期化し、[`InlineXbrlDocument`](../../inlinexbrldocument) クラスのファイルを開きます。
 
 ```csharp
 public InlineXbrlDocument(string fileName, LoadOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | ファイル名。 |
-| options | LoadOptions | 読み込みオプション。 |
+| fileName | String | ファイル名です。 |
+| options | LoadOptions | ロード オプションです。 |
 
-### 関連項目
+### 参照
 
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## InlineXbrlDocument(Stream, LoadOptions) {#constructor_1}
-
-の新しいインスタンスを初期化します[`InlineXbrlDocument`](../)クラスで開き、stream. で開きます
-
-```csharp
-public InlineXbrlDocument(Stream stream, LoadOptions options)
-```
-
-| パラメータ | タイプ | 説明 |
-| --- | --- | --- |
-| stream | Stream | ファイル名。 |
-| options | LoadOptions | 読み込みオプション。 |
-
-### 関連項目
-
-* class [LoadOptions](../../../aspose.finance.xbrl/loadoptions/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
-
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

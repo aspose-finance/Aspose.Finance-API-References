@@ -1,33 +1,33 @@
 ---
-title: InlineXbrlDocument.CreateInlineXbrlElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 方法. インライン xbrl 要素を作成します
+title: "CreateInlineXbrlElement"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL 要素を作成します。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/createinlinexbrlelement/
 ---
 ## InlineXbrlDocument.CreateInlineXbrlElement method
 
-インライン xbrl 要素を作成します。
+インライン XBRL 要素を作成します。
 
 ```csharp
 public InlineXbrlElement CreateInlineXbrlElement(string name, string prefix = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | インライン xbrl 要素のローカル名。 |
-| prefix | String | インライン xbrl 要素のプレフィックス。 |
+| name | String | インライン XBRL 要素のローカル名です。 |
+| プレフィックス | String | インライン XBRL 要素のプレフィックスです。 |
 
 ### 戻り値
 
-作成されたインライン xbrl 要素。
+作成されたインライン XBRL 要素です。
 
-### 関連項目
+### 参照
 
-* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineXbrlElement](../../../aspose.finance.xbrl.dom.inline/inlinexbrlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: StockInfo.AssetClass
-second_title: Aspose.Finance for .NET API リファレンス
-description: StockInfo 財産. 資産クラスを取得または設定します
+title: "AssetClass"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "資産クラスを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.securitieslist/stockinfo/assetclass/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.securitieslist/stockinfo/assetclass/
 public AssetClassEnum AssetClass { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [AssetClassEnum](../../assetclassenum/)
-* class [StockInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [AssetClassEnum](../../assetclassenum)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

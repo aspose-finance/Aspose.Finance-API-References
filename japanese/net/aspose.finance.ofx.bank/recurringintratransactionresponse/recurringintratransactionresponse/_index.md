@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraTransactionResponse.RecurringIntraTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますRecurringIntraTransactionResponseclass.
+title: "RecurringIntraTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringIntraTransactionResponseaspose.finance.ofx.bank/recurringintratransactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/recurringintratransactionresponse/recurringintratransactionresponse/
 ---
 ## RecurringIntraTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`RecurringIntraTransactionResponse`](../)class.
+[`RecurringIntraTransactionResponse`](../../recurringintratransactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RecurringIntraTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringIntraTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionResponse](../../recurringintratransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

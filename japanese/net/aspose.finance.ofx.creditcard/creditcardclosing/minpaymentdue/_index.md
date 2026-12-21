@@ -1,7 +1,7 @@
 ---
-title: CreditCardClosing.MinPaymentDue
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing 財産. 最低支払額を取得または設定します
+title: "MinPaymentDue"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "最低支払額を取得または設定します。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/minpaymentdue/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/minpaymentdue/
 public string MinPaymentDue { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

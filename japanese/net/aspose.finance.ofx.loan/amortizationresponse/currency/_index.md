@@ -1,24 +1,24 @@
 ---
-title: AmortizationResponse.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationResponse 財産. statement のデフォルトの通貨を取得または設定します
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定しますステートメントのデフォルト通貨を"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.loan/amortizationresponse/currency/
 ---
 ## AmortizationResponse.Currency property
 
-statement のデフォルトの通貨を取得または設定します
+取得または設定しますステートメントのデフォルト通貨を
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [AmortizationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum RestrictionEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.RestrictionEnum 列挙. 制限 enum.
+title: "RestrictionEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "制限列挙型。"
 type: docs
 weight: 3460
 url: /ja/net/aspose.finance.ofx.investment/restrictionenum/
 ---
 ## RestrictionEnum enumeration
 
-制限 enum.
+制限列挙型。
 
 ```csharp
 public enum RestrictionEnum
@@ -16,15 +16,15 @@ public enum RestrictionEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| ALLORNONE | `0` | すべてまたはなし |
+| ALLORNONE | `0` | 全てまたはなし |
 | MINUNITS | `1` | 最小単位 |
-| NONE | `2` | なし |
+| NONE | `2` | None |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

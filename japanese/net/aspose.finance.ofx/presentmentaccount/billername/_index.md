@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.BillerName
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentAccount 財産. ビラーの名前を取得または設定します
+title: "BillerName"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者の名前を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/presentmentaccount/billername/
 ---
 ## PresentmentAccount.BillerName property
 
-ビラーの名前を取得または設定します。
+請求者の名前を取得または設定します。
 
 ```csharp
 public string BillerName { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

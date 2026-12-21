@@ -1,24 +1,24 @@
 ---
-title: PaymentResponse.ExtendedPayee
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentResponse 財産. を取得または設定しますExtendedPayee.
+title: "ExtendedPayee"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ExtendedPayeeaspose.finance.ofx.billpay/paymentresponse/extendedpayee を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/paymentresponse/extendedpayee/
 ---
 ## PaymentResponse.ExtendedPayee property
 
-を取得または設定します`ExtendedPayee`.
+`ExtendedPayee` を取得または設定します。
 
 ```csharp
 public ExtendedPayee ExtendedPayee { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtendedPayee](../../extendedpayee/)
-* class [PaymentResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

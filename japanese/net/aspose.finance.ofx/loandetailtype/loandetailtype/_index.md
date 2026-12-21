@@ -1,23 +1,23 @@
 ---
-title: LoanDetailType.LoanDetailType
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanDetailType コンストラクタ. の新しいインスタンスを初期化しますLoanDetailTypeclass.
+title: "LoanDetailType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します LoanDetailTypeaspose.finance.ofx/loandetailtype クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/loandetailtype/loandetailtype/
 ---
 ## LoanDetailType constructor
 
-の新しいインスタンスを初期化します[`LoanDetailType`](../)class.
+新しいインスタンスを初期化します [`LoanDetailType`](../../loandetailtype) クラス。
 
 ```csharp
 public LoanDetailType()
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanDetailType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loandetailtype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,34 +1,34 @@
 ---
-title: Class InvestmentOpenOrderList
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.InvestmentOpenOrderList クラス. 投資オープン注文リスト クラス.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資オープンオーダーリストクラス。"
 type: docs
 weight: 3040
 url: /ja/net/aspose.finance.ofx.investment/investmentopenorderlist/
 ---
 ## InvestmentOpenOrderList class
 
-投資オープン注文リスト クラス.
+投資オープンオーダーリストクラス。
 
 ```csharp
 public class InvestmentOpenOrderList
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentOpenOrderList](investmentopenorderlist/)() | の新しいインスタンスを初期化します`InvestmentOpenOrderList`class. |
+| [InvestmentOpenOrderList](investmentopenorderlist)() | 新しい [`InvestmentOpenOrderList`](../investmentopenorderlist) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders/) { get; set; } | のコレクションを取得または設定します[`OpenOrderBuyDebt`](../openorderbuydebt/)また[`OpenOrderBuyMutualFund`](../openorderbuymutualfund/)また[`OpenOrderBuyOption`](../openorderbuyoption/) または[`OpenOrderBuyOther`](../openorderbuyother/)また[`OpenOrderBuyStock`](../openorderbuystock/)また[`OpenOrderSellDebt`](../openorderselldebt/) または[`OpenOrderSellMutualFund`](../openordersellmutualfund/)また[`OpenOrderSellOption`](../openorderselloption/)また[`OpenOrderSellOther`](../openordersellother/) または[`OpenOrderSellStock`](../openordersellstock/)また[`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund/). |
+| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders) { get; set; } | [`OpenOrderBuyDebt`](../openorderbuydebt) や [`OpenOrderBuyMutualFund`](../openorderbuymutualfund) や [`OpenOrderBuyOption`](../openorderbuyoption) や [`OpenOrderBuyOther`](../openorderbuyother) や [`OpenOrderBuyStock`](../openorderbuystock) や [`OpenOrderSellDebt`](../openorderselldebt) や [`OpenOrderSellMutualFund`](../openordersellmutualfund) や [`OpenOrderSellOption`](../openorderselloption) や [`OpenOrderSellOther`](../openordersellother) や [`OpenOrderSellStock`](../openordersellstock) や [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

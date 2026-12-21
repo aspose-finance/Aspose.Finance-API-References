@@ -1,14 +1,14 @@
 ---
-title: Enum IdScopeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.IdScopeEnum 列挙. 受取人 ID スコープ タイプ enum.
+title: "IdScopeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "受取人IDスコープタイプ列挙型。"
 type: docs
 weight: 940
 url: /ja/net/aspose.finance.ofx.billpay/idscopeenum/
 ---
 ## IdScopeEnum enumeration
 
-受取人 ID スコープ タイプ enum.
+受取人IDスコープタイプ列挙型。
 
 ```csharp
 public enum IdScopeEnum
@@ -16,14 +16,14 @@ public enum IdScopeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| GLOBAL | `0` | 支払いシステム全体で有効な受取人 ID. |
-| USER | `1` | ユーザーの支払いアカウント用に設定されたすべての FI アカウントで有効な受取人 ID. |
+| GLOBAL | `0` | 支払受取人 ID は支払いシステム全体で有効です。 |
+| USER | `1` | 支払受取人 ID は、ユーザーの支払いアカウントに設定されたすべての FI アカウントで有効です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

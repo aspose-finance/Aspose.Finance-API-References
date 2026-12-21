@@ -1,36 +1,36 @@
 ---
-title: Class WireTransferResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.WireTransferResponseMessageSetV1 クラス. 電信送金応答メッセージ セット バージョン 1 クラス.
+title: "WireTransferResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Wire transfer レスポンスメッセージセット バージョン 1 クラスです。"
 type: docs
 weight: 6480
 url: /ja/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/
 ---
 ## WireTransferResponseMessageSetV1 class
 
-電信送金応答メッセージ セット バージョン 1 クラス.
+Wire transfer レスポンスメッセージセット バージョン 1 クラスです。
 
 ```csharp
 public class WireTransferResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [WireTransferResponseMessageSetV1](wiretransferresponsemessagesetv1/)() | の新しいインスタンスを初期化します`WireTransferResponseMessageSetV1`class. |
+| [WireTransferResponseMessageSetV1](wiretransferresponsemessagesetv1)() | 新しい [`WireTransferResponseMessageSetV1`](../wiretransferresponsemessagesetv1) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [WireSyncResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses/) { get; set; } | のコレクションを取得または設定します[`WireSyncResponse`](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/). |
-| [WireTransactionResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses/) { get; set; } | のコレクションを取得または設定します[`WireTransactionResponse`](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/). |
+| [WireSyncResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses) { get; set; } | [`WireSyncResponse`](../../aspose.finance.ofx.wiretransfer/wiresyncresponse) のコレクションを取得または設定します。 |
+| [WireTransactionResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses) { get; set; } | [`WireTransactionResponse`](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

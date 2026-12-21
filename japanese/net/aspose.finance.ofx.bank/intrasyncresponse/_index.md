@@ -1,39 +1,39 @@
 ---
-title: Class IntraSyncResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.IntraSyncResponse クラス. 銀行内トランザクション同期応答クラス.
+title: "IntraSyncResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行内部取引同期レスポンスクラス。"
 type: docs
 weight: 500
 url: /ja/net/aspose.finance.ofx.bank/intrasyncresponse/
 ---
 ## IntraSyncResponse class
 
-銀行内トランザクション同期応答クラス.
+銀行内部取引同期レスポンスクラス。
 
 ```csharp
 public class IntraSyncResponse : AbstractSyncResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IntraSyncResponse](intrasyncresponse/)() | の新しいインスタンスを初期化します`IntraSyncResponse`class. |
+| [IntraSyncResponse](intrasyncresponse)() | [`IntraSyncResponse`](../intrasyncresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/intrasyncresponse/accountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/)また[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/)また[`LoanAccount`](../../aspose.finance.ofx/loanaccount/). |
-| [IntraTransactionResponses](../../aspose.finance.ofx.bank/intrasyncresponse/intratransactionresponses/) { get; set; } | のコレクションを取得または設定します[`IntraTransactionResponse`](../intratransactionresponse/). |
-| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization/) { get; set; } | 同期要求のトークンがサーバーの履歴テーブルの最初のエントリよりも古い場合ははい。この場合、いくつかの応答が失われています。 同期要求のトークンがサーバーの履歴テーブル. |
-| [OfxExtension](../../aspose.finance.ofx.bank/intrasyncresponse/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [Token](../../aspose.finance.ofx/abstractsyncresponse/token/) { get; set; } | 新しい同期トークンを取得または設定します。 |
+| [AccountFrom](../../aspose.finance.ofx.bank/intrasyncresponse/accountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) または [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) または [`LoanAccount`](../../aspose.finance.ofx/loanaccount) の送信元。 |
+| [IntraTransactionResponses](../../aspose.finance.ofx.bank/intrasyncresponse/intratransactionresponses) { get; set; } | [`IntraTransactionResponse`](../intratransactionresponse) のコレクションを取得または設定します。 |
+| [LostSynchronization](../../aspose.finance.ofx/abstractsyncresponse/lostsynchronization) { get; set; } | 同期リクエストのトークンがサーバーの履歴テーブルの最も古いエントリより古い場合は Yes。この場合、いくつかのレスポンスが失われています。同期リクエストのトークンがサーバーの履歴テーブルのトークンと同じか新しい場合は No。 |
+| [OfxExtension](../../aspose.finance.ofx.bank/intrasyncresponse/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [Token](../../aspose.finance.ofx/abstractsyncresponse/token) { get; set; } | 新しい同期トークンを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractSyncResponse](../../aspose.finance.ofx/abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

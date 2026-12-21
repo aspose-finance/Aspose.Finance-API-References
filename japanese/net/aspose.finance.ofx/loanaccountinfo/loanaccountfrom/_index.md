@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.LoanAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanAccountInfo 財産. の from を取得または設定しますLoanAccount.
+title: "LoanAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanAccountaspose.finance.ofx/loanaccount の from を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/loanaccountinfo/loanaccountfrom/
 ---
 ## LoanAccountInfo.LoanAccountFrom property
 
-の from を取得または設定します[`LoanAccount`](../../loanaccount/).
+取得または設定する対象: [`LoanAccount`](../../loanaccount)。
 
 ```csharp
 public LoanAccount LoanAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanAccount](../../loanaccount/)
-* class [LoanAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanAccount](../../loanaccount)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

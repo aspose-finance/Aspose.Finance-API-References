@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.IncludeImages
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerRequest 財産. クライアントがイメージ ロゴ を返したい場合は true
+title: "IncludeImages"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クライアントが画像ロゴの返却を希望する場合は true です。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillerrequest/includeimages/
 ---
 ## FindBillerRequest.IncludeImages property
 
-クライアントがイメージ (ロゴ) を返したい場合は true。
+クライアントが画像（ロゴ）の返却を希望する場合は true です。
 
 ```csharp
 public bool IncludeImages { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

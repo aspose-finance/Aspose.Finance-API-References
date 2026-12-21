@@ -1,24 +1,24 @@
 ---
-title: ChallengeTransactionRequest.ChallengeRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChallengeTransactionRequest 財産. を取得または設定しますChallengeRequest.
+title: "ChallengeRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ChallengeRequestaspose.finance.ofx.signon/challengetransactionrequest/challengerequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signon/challengetransactionrequest/challengerequest/
 ---
 ## ChallengeTransactionRequest.ChallengeRequest property
 
-を取得または設定します`ChallengeRequest`.
+`ChallengeRequest` を取得または設定します。
 
 ```csharp
 public ChallengeRequest ChallengeRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChallengeRequest](../../challengerequest/)
-* class [ChallengeTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChallengeRequest](../../challengerequest)
+* class [ChallengeTransactionRequest](../../challengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentMailSyncRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementRequestMessageSetV1 財産. のコレクションを取得または設定しますInvestmentMailSyncRequest.
+title: "InvestmentMailSyncRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するコレクション: InvestmentMailSyncRequestaspose.finance.ofx.investment/investmentmailsyncrequest."
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailsyncrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentMailSyncRequests property
 
-のコレクションを取得または設定します[`InvestmentMailSyncRequest`](../../../aspose.finance.ofx.investment/investmentmailsyncrequest/).
+取得または設定するコレクション: [`InvestmentMailSyncRequest`](../../../aspose.finance.ofx.investment/investmentmailsyncrequest).
 
 ```csharp
 public List<InvestmentMailSyncRequest> InvestmentMailSyncRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentMailSyncRequest](../../../aspose.finance.ofx.investment/investmentmailsyncrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentMailSyncRequest](../../../aspose.finance.ofx.investment/investmentmailsyncrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: InlineFootnote.Title
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineFootnote 財産. のタイトルを取得または設定しますInlineFootnote.
+title: "タイトル"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote のタイトル。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl.inline/inlinefootnote/title/
 ---
 ## InlineFootnote.Title property
 
-のタイトルを取得または設定します[`InlineFootnote`](../).
+取得または設定します。[`InlineFootnote`](../../inlinefootnote) のタイトル。
 
 ```csharp
 public string Title { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineFootnote](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementRequest 財産. トランザクションの画像情報を含めるかどうかを取得または設定します.
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引画像情報を含めるかどうかを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includetransactionimage/
 ---
 ## CreditCardStatementRequest.IncludeTransactionImage property
 
-トランザクションの画像情報を含めるかどうかを取得または設定します.
+取引画像情報を含めるかどうかを取得または設定します。
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardStatementRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

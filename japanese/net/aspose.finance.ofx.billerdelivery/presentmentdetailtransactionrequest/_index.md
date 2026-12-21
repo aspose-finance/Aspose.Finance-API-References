@@ -1,39 +1,39 @@
 ---
-title: Class PresentmentDetailTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailTransactionRequest クラス. 請求詳細トランザクション要求クラス.
+title: "PresentmentDetailTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求明細トランザクションリクエストクラス。"
 type: docs
 weight: 1650
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/
 ---
 ## PresentmentDetailTransactionRequest class
 
-請求詳細トランザクション要求クラス.
+請求明細トランザクションリクエストクラス。
 
 ```csharp
 public class PresentmentDetailTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDetailTransactionRequest](presentmentdetailtransactionrequest/)() | の新しいインスタンスを初期化します`PresentmentDetailTransactionRequest`class. |
+| [PresentmentDetailTransactionRequest](presentmentdetailtransactionrequest)() | [`PresentmentDetailTransactionRequest`](../presentmentdetailtransactionrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [PresentmentDetailRequest](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest/) { get; set; } | を取得または設定します[`PresentmentDetailRequest`](./presentmentdetailrequest/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [PresentmentDetailRequest](../../aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest) { get; set; } | [`PresentmentDetailRequest`](./presentmentdetailrequest) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

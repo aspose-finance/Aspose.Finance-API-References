@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl.Dom
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Xbrl.Dom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 220
@@ -12,16 +12,16 @@ url: /ja/net/aspose.finance.xbrl.dom/
 
 | クラス | 説明 |
 | --- | --- |
-| [Attr](./attr/) | Attr インターフェイスは、Element オブジェクトの属性を表します。通常、属性の許容値は、ドキュメントに関連付けられたスキーマで定義されます. |
-| [CharacterData](./characterdata/) | CharacterData は、DOM 内の文字データにアクセスするための一連の属性とメソッドで Node を拡張します。 |
-| [Comment](./comment/) | CharacterData から継承し、コメントの内容を表します。 |
-| [Document](./document/) | Document は、インライン xbrl ドキュメント全体を表します。概念的には、ドキュメント ツリーのルートであり、ドキュメントのデータへの主要なアクセスを提供します。 |
-| [Element](./element/) | Element インターフェイスは、インライン xbrl ドキュメント内の要素を表します。 |
-| [ElementList](./elementlist/) | 要素のリスト. |
-| [NamedNodeMap](./namednodemap/) | 名前でアクセスできる属性のコレクションを表します。 |
-| [Node](./node/) | Node クラスは、Document オブジェクト モデル全体の主要なデータ型です。これは、ドキュメント ツリー内の単一のノードを表します。 |
-| [NodeList](./nodelist/) | ノードのリスト. |
-| [ProcessingInstruction](./processinginstruction/) | クラスは「処理命令」を表し、ドキュメントのテキストにプロセッサ固有の情報を保持する方法として XML で使用されます。 |
-| [Text](./text/) | クラスはテキスト コンテンツを表します。 |
+| [Attr](./attr) | Attr インターフェイスは Element オブジェクト内の属性を表します。通常、属性の許容値はドキュメントに関連付けられたスキーマで定義されます。 |
+| [CharacterData](./characterdata) | CharacterData は Node を拡張し、DOM 内の文字データにアクセスするための属性とメソッドのセットを提供します。 |
+| [Comment](./comment) | CharacterData から継承し、コメントの内容を表します。 |
+| [Document](./document) | Document はインライン xbrl ドキュメント全体を表します。概念的にはドキュメントツリーのルートであり、ドキュメントのデータへの主要なアクセス手段を提供します。 |
+| [Element](./element) | Element インターフェイスはインライン xbrl ドキュメント内の要素を表します。 |
+| [ElementList](./elementlist) | 要素の一覧。 |
+| [NamedNodeMap](./namednodemap) | 名前でアクセス可能な属性のコレクションを表します。 |
+| [Node](./node) | Node クラスはドキュメントオブジェクトモデル全体の主要なデータ型です。ドキュメントツリー内の単一ノードを表します。 |
+| [NodeList](./nodelist) | ノードの一覧。 |
+| [ProcessingInstruction](./processinginstruction) | このクラスは「処理指示」を表します。XML では、ドキュメントのテキスト内にプロセッサ固有の情報を保持するために使用されます。 |
+| [Text](./text) | このクラスはテキストコンテンツを表します。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

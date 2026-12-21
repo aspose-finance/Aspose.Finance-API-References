@@ -1,23 +1,23 @@
 ---
-title: BankAccountInfo.MaturityAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankAccountInfo 財産. CD の満期時の金額を取得または設定しますCD アカウントにのみ適用されます
+title: "MaturityAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CD の満期時金額を取得または設定します（CD アカウントにのみ適用されます）。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/bankaccountinfo/maturityamount/
 ---
 ## BankAccountInfo.MaturityAmount property
 
-CD の満期時の金額を取得または設定します。CD アカウントにのみ適用されます。
+CDの満期時金額を取得または設定します。CD口座にのみ適用されます。
 
 ```csharp
 public string MaturityAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

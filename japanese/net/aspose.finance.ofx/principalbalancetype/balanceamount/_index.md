@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.BalanceAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: PrincipalBalanceType 財産. 現在のローン元本の残高を取得または設定します
+title: "BalanceAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "現在のローン元本残高を取得または設定します"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/principalbalancetype/balanceamount/
 ---
 ## PrincipalBalanceType.BalanceAmount property
 
-現在のローン元本の残高を取得または設定します
+現在のローン元本残高を取得または設定します
 
 ```csharp
 public string BalanceAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PrincipalBalanceType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../principalbalancetype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

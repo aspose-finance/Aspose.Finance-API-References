@@ -1,23 +1,23 @@
 ---
-title: AbstractSyncRequest.RejectIfMisssing
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractSyncRequest 財産. はいの場合クライアント トークンが期限切れの場合は要求を処理しないでください
+title: "RejectIfMisssing"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "はいの場合、クライアントトークンが期限切れの場合はリクエストを処理しません。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/
 ---
 ## AbstractSyncRequest.RejectIfMisssing property
 
-はいの場合、クライアント トークンが期限切れの場合は要求を処理しないでください。
+はいの場合、クライアントトークンが期限切れの場合はリクエストを処理しません。
 
 ```csharp
 public bool RejectIfMisssing { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

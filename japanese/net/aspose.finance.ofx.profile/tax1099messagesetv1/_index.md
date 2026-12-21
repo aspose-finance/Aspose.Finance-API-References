@@ -1,38 +1,38 @@
 ---
-title: Class Tax1099MessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.Tax1099MessageSetV1 クラス. Tax 1099 メッセージ セットのバージョン 1.
+title: "Tax1099MessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税1099メッセージセットのバージョン1。"
 type: docs
 weight: 4890
 url: /ja/net/aspose.finance.ofx.profile/tax1099messagesetv1/
 ---
 ## Tax1099MessageSetV1 class
 
-Tax 1099 メッセージ セットのバージョン 1.
+税1099メッセージセットのバージョン1。
 
 ```csharp
 public class Tax1099MessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Tax1099MessageSetV1](tax1099messagesetv1/)() | の新しいインスタンスを初期化します`Tax1099MessageSetV1`class. |
+| [Tax1099MessageSetV1](tax1099messagesetv1)() | 新しいインスタンスを初期化します [`Tax1099MessageSetV1`](../tax1099messagesetv1) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Extended1099B](../../aspose.finance.ofx.profile/tax1099messagesetv1/extended1099b/) { get; set; } | スケジュール D の有価証券売却の詳細情報を提供することにより、サーバーが拡張 1099B フォームをサポートするかどうかを取得または設定します。 |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
-| [Tax1099Download](../../aspose.finance.ofx.profile/tax1099messagesetv1/tax1099download/) { get; set; } | サーバーが 1099 納税申告書のダウンロードをサポートしているかどうかを取得または設定します。 |
-| [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1099messagesetv1/taxyearsupporteds/) { get; set; } | このサーバーの 1099 ダウンロードがサポートされている年数を取得または設定します。 |
+| [Extended1099B](../../aspose.finance.ofx.profile/tax1099messagesetv1/extended1099b) { get; set; } | サーバーが証券売却のための Schedule D の収益詳細情報を提供する拡張 1099B フォームをサポートするかどうかを取得または設定します。 |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
+| [Tax1099Download](../../aspose.finance.ofx.profile/tax1099messagesetv1/tax1099download) { get; set; } | サーバーが 1099 税務フォームのダウンロードをサポートするかどうかを取得または設定します。 |
+| [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1099messagesetv1/taxyearsupporteds) { get; set; } | このサーバーでサポートされている 1099 ダウンロードの対象年を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

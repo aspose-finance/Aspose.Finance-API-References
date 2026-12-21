@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentDirMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.PresentmentDirMessageSet クラス. ビラー ディレクトリ メッセージ セット.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者ディレクトリメッセージセットです。"
 type: docs
 weight: 4640
 url: /ja/net/aspose.finance.ofx.profile/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet class
 
-ビラー ディレクトリ メッセージ セット.
+請求者ディレクトリメッセージセットです。
 
 ```csharp
 public class PresentmentDirMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDirMessageSet](presentmentdirmessageset/)() | の新しいインスタンスを初期化します`PresentmentDirMessageSet`class. |
+| [PresentmentDirMessageSet](presentmentdirmessageset)() | 新しいインスタンスの [`PresentmentDirMessageSet`](../presentmentdirmessageset) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s/) { get; set; } | のコレクションを取得または設定します[`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1/). |
+| [PresentmentDirMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s) { get; set; } | [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

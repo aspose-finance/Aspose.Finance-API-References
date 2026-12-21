@@ -1,7 +1,7 @@
 ---
-title: Withdrawals.ProfitSharing
-second_title: Aspose.Finance for .NET API リファレンス
-description: Withdrawals 財産. 利益分配の引き出しを取得または設定します
+title: "ProfitSharing"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "利益分配の引き出しを取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.investment/withdrawals/profitsharing/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/withdrawals/profitsharing/
 public string ProfitSharing { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Withdrawals](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

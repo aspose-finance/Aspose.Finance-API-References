@@ -1,23 +1,23 @@
 ---
-title: Adjustment.Adjustment
-second_title: Aspose.Finance for .NET API リファレンス
-description: Adjustment コンストラクタ. の新しいインスタンスを初期化しますAdjustmentclass.
+title: "調整"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Adjustmentaspose.finance.ofx/adjustment クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/adjustment/adjustment/
 ---
 ## Adjustment constructor
 
-の新しいインスタンスを初期化します[`Adjustment`](../)class.
+[`Adjustment`](../../adjustment) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Adjustment()
 ```
 
-### 関連項目
+### 参照
 
-* class [Adjustment](../)
-* 名前空間 [Aspose.Finance.Ofx](../../adjustment/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

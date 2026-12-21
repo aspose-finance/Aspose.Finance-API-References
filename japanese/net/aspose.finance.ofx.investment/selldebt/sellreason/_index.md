@@ -1,7 +1,7 @@
 ---
-title: SellDebt.SellReason
-second_title: Aspose.Finance for .NET API リファレンス
-description: SellDebt 財産. 債務証券の売却が生成された理由を取得または設定します
+title: "SellReason"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "債務証券の売却が生成された理由を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/selldebt/sellreason/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.investment/selldebt/sellreason/
 public SellReasonEnum SellReason { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [SellReasonEnum](../../sellreasonenum/)
-* class [SellDebt](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [SellReasonEnum](../../sellreasonenum)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

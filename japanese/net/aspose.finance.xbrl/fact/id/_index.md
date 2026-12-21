@@ -1,23 +1,23 @@
 ---
-title: Fact.Id
-second_title: Aspose.Finance for .NET API リファレンス
-description: Fact 財産. ファクトの ID を取得または設定します
+title: "Id"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Fact の id を取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/fact/id/
 ---
 ## Fact.Id property
 
-ファクトの ID を取得または設定します。
+Fact の id を取得または設定します。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Fact](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../fact/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* namespace [Aspose.Finance.Xbrl](../../fact)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: TaxW2_V200.Others
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2_V200 財産. のコレクションを取得または設定しますOther.
+title: "Others"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクションを取得または設定します Otheraspose.finance.ofx.taxw2/other."
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2_v200/others/
 ---
 ## TaxW2_V200.Others property
 
-のコレクションを取得または設定します[`Other`](../../other/).
+コレクションを取得または設定します [`Other`](../../other).
 
 ```csharp
 public List<Other> Others { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Other](../../other/)
-* class [TaxW2_V200](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Other](../../other)
+* class [TaxW2_V200](../../taxw2_v200)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

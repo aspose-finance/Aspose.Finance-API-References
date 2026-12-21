@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.LoanInterest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBuy 財産. ローンの返済のうち利息がいくらだったかを取得または設定します 401k アカウント専用.
+title: "ローン金利"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "返済されたローンの利息部分の金額を取得または設定します。401k アカウント専用です。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.investment/investmentbuy/loaninterest/
 ---
 ## InvestmentBuy.LoanInterest property
 
-ローンの返済のうち利息がいくらだったかを取得または設定します。 401(k) アカウント専用.
+ローン返済のうち利息の金額を取得または設定します。401(k) アカウントのみ対象です。
 
 ```csharp
 public string LoanInterest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBuy](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: LabelLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API リファレンス
-description: LabelLinkbaseRef 財産. のコレクションを取得しますLabelLink.
+title: "リンク"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LabelLinkaspose.finance.xbrl/labellink のコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/labellinkbaseref/links/
 ---
 ## LabelLinkbaseRef.Links property
 
-のコレクションを取得します[`LabelLink`](../../labellink/).
+[`LabelLink`](../../labellink) のコレクションを取得します。
 
 ```csharp
 public List<LabelLink> Links { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LabelLink](../../labellink/)
-* class [LabelLinkbaseRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../labellinkbaseref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LabelLink](../../labellink)
+* class [LabelLinkbaseRef](../../labellinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../labellinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

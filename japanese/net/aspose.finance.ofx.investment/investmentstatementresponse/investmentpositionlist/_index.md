@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementResponse.InvestmentPositionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementResponse 財産. を取得または設定しますInvestmentPositionList.
+title: "InvestmentPositionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentPositionListaspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist/
 ---
 ## InvestmentStatementResponse.InvestmentPositionList property
 
-を取得または設定します`InvestmentPositionList`.
+`InvestmentPositionList` を取得または設定します。
 
 ```csharp
 public InvestmentPositionList InvestmentPositionList { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentPositionList](../../investmentpositionlist/)
-* class [InvestmentStatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentPositionList](../../investmentpositionlist)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

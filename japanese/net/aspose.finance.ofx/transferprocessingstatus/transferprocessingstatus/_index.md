@@ -1,23 +1,23 @@
 ---
-title: TransferProcessingStatus.TransferProcessingStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: TransferProcessingStatus コンストラクタ. の新しいインスタンスを初期化しますTransferProcessingStatusclass.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TransferProcessingStatusaspose.finance.ofx/transferprocessingstatus クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingstatus/
 ---
 ## TransferProcessingStatus constructor
 
-の新しいインスタンスを初期化します[`TransferProcessingStatus`](../)class.
+[`TransferProcessingStatus`](../../transferprocessingstatus) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public TransferProcessingStatus()
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProcessingStatus](../)
-* 名前空間 [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

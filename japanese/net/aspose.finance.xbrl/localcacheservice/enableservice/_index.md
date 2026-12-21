@@ -1,7 +1,7 @@
 ---
-title: LocalCacheService.EnableService
-second_title: Aspose.Finance for .NET API リファレンス
-description: LocalCacheService 方法. サービスを有効にします
+title: "EnableService"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サービスを有効にします。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/localcacheservice/enableservice/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.finance.xbrl/localcacheservice/enableservice/
 public static void EnableService(string cacheDir)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| cacheDir | String | キャッシュ ディレクトリ パス。 |
+| cacheDir | String | キャッシュディレクトリのパスです。 |
 
-### 関連項目
+### 参照
 
-* class [LocalCacheService](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../localcacheservice/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

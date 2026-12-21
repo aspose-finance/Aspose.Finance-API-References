@@ -1,24 +1,24 @@
 ---
-title: WireResponse.WireBeneficiary
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireResponse 財産. を取得または設定しますWireBeneficiary.
+title: "WireBeneficiary"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します WireBeneficiaryaspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary/
 ---
 ## WireResponse.WireBeneficiary property
 
-を取得または設定します`WireBeneficiary`.
+取得または設定します `WireBeneficiary`。
 
 ```csharp
 public WireBeneficiary WireBeneficiary { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [WireBeneficiary](../../wirebeneficiary/)
-* class [WireResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireBeneficiary](../../wirebeneficiary)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

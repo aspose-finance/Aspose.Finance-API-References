@@ -1,14 +1,14 @@
 ---
-title: Enum LongShortEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Tax1099.LongShortEnum 列挙. long short enum.
+title: "LongShortEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロング・ショート列挙型。"
 type: docs
 weight: 5950
 url: /ja/net/aspose.finance.ofx.tax1099/longshortenum/
 ---
 ## LongShortEnum enumeration
 
-long short enum.
+ロング・ショート列挙型。
 
 ```csharp
 public enum LongShortEnum
@@ -16,15 +16,15 @@ public enum LongShortEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| LONG | `0` | ロング |
-| SHORT | `1` | ショート |
+| LONG | `0` | Long |
+| SHORT | `1` | Short |
 | QUAL5YEAR | `2` | Qual5Year |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

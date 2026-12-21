@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentModResponse.ModifyPending
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentModResponse 財産. サーバーが保留中および将来の支払いを変更するようにクライアントが要求した場合は trueサーバーが保留中および将来の支払いを変更することをクライアントが要求しなかった場合は False.
+title: "ModifyPending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クライアントがサーバーに保留中および将来の支払いの変更を要求した場合は True。クライアントがサーバーに保留中および将来の支払いの変更を要求しなかった場合は False。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/
 ---
 ## RecurringPaymentModResponse.ModifyPending property
 
-サーバーが保留中および将来の支払いを変更するようにクライアントが要求した場合は true。サーバーが保留中および将来の支払いを変更することをクライアントが要求しなかった場合は False.
+クライアントがサーバーに保留中および将来の支払いの変更を要求した場合は True。クライアントがサーバーに保留中および将来の支払いの変更を要求しなかった場合は False。
 
 ```csharp
 public bool ModifyPending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentModResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

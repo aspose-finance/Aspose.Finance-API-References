@@ -1,23 +1,23 @@
 ---
-title: InterTransferMessageSet.InterTransferMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterTransferMessageSet コンストラクタ. の新しいインスタンスを初期化しますInterTransferMessageSetclass.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessageset/
 ---
 ## InterTransferMessageSet constructor
 
-の新しいインスタンスを初期化します[`InterTransferMessageSet`](../)class.
+[`InterTransferMessageSet`](../../intertransfermessageset) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InterTransferMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterTransferMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../intertransfermessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterTransferMessageSet](../../intertransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

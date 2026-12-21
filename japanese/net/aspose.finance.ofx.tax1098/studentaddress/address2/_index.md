@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.Address2
-second_title: Aspose.Finance for .NET API リファレンス
-description: StudentAddress 財産. 生徒の住所を取得または設定します行 2.
+title: "住所2"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "学生の住所行 2 を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.tax1098/studentaddress/address2/
 ---
 ## StudentAddress.Address2 property
 
-生徒の住所を取得または設定します、行 2.
+学生の住所、行 2 を取得または設定します。
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StudentAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

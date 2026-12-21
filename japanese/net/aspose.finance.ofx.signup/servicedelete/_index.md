@@ -1,35 +1,35 @@
 ---
-title: Class ServiceDelete
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signup.ServiceDelete クラス. サービス削除クラス.
+title: "ServiceDelete"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サービス削除クラス。"
 type: docs
 weight: 5690
 url: /ja/net/aspose.finance.ofx.signup/servicedelete/
 ---
 ## ServiceDelete class
 
-サービス削除クラス.
+サービス削除クラス。
 
 ```csharp
 public class ServiceDelete : AbstractServiceAction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ServiceDelete](servicedelete/)() | の新しいインスタンスを初期化します`ServiceDelete`class. |
+| [ServiceDelete](servicedelete)() | [`ServiceDelete`](../servicedelete) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.signup/servicedelete/accountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/)また[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/)また[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/)また[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/). |
+| [AccountFrom](../../aspose.finance.ofx.signup/servicedelete/accountfrom) { get; set; } | [`BankAccount`](../../aspose.finance.ofx/bankaccount) や [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) や [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) や [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) の送信元を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractServiceAction](../abstractserviceaction/)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractServiceAction](../abstractserviceaction)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

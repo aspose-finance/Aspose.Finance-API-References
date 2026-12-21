@@ -1,24 +1,24 @@
 ---
-title: InlineNonfraction.ContextRef
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonfraction 財産. への参照を取得または設定しますContextのInlineNonfraction.
+title: "ContextRef"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction の Contextaspose.finance.xbrl/context への参照。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonfraction/contextref/
 ---
 ## InlineNonfraction.ContextRef property
 
-への参照を取得または設定します[`Context`](../../../aspose.finance.xbrl/context/)の[`InlineNonfraction`](../).
+取得または設定します [`Context`](../../../aspose.finance.xbrl/context) の参照を [`InlineNonfraction`](../../inlinenonfraction) の。
 
 ```csharp
 public Context ContextRef { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineNonfraction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

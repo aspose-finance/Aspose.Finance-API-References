@@ -1,23 +1,23 @@
 ---
-title: TaxW2Response.TaxW2Response
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2Response コンストラクタ. の新しいインスタンスを初期化しますTaxW2Responseclass.
+title: "TaxW2Response"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TaxW2Responseaspose.finance.ofx.taxw2/taxw2response クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2response/taxw2response/
 ---
 ## TaxW2Response constructor
 
-の新しいインスタンスを初期化します[`TaxW2Response`](../)class.
+[`TaxW2Response`](../../taxw2response) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public TaxW2Response()
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2Response](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2response/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2Response](../../taxw2response)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

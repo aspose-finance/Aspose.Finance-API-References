@@ -1,34 +1,34 @@
 ---
-title: Class WebEnroll
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.WebEnroll クラス. Web ベースの登録がサポートされています
+title: "WebEnroll"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Webベースの登録がサポートされています。"
 type: docs
 weight: 4930
 url: /ja/net/aspose.finance.ofx.profile/webenroll/
 ---
 ## WebEnroll class
 
-Web ベースの登録がサポートされています。
+Webベースの登録がサポートされています。
 
 ```csharp
 public class WebEnroll
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [WebEnroll](webenroll/)() | の新しいインスタンスを初期化します`WebEnroll`class. |
+| [WebEnroll](webenroll)() | 新しいインスタンスを初期化します [`WebEnroll`](../webenroll) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.profile/webenroll/url/) { get; set; } | 登録プロセスを開始するための URL を取得または設定します。 |
+| [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | 取得または設定します 登録プロセスを開始するための URL を。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

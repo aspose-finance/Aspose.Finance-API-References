@@ -1,23 +1,23 @@
 ---
-title: SecurityListRequestMessageSetV1.SecurityListRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: SecurityListRequestMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますSecurityListRequestMessageSetV1class.
+title: "SecurityListRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityListRequestMessageSetV1aspose.finance.ofx/securitylistrequestmessagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/securitylistrequestmessagesetv1/securitylistrequestmessagesetv1/
 ---
 ## SecurityListRequestMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`SecurityListRequestMessageSetV1`](../)class.
+[`SecurityListRequestMessageSetV1`](../../securitylistrequestmessagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SecurityListRequestMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityListRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../securitylistrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityListRequestMessageSetV1](../../securitylistrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

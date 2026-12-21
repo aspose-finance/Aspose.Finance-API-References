@@ -1,23 +1,23 @@
 ---
-title: SaveOptions.SaveOptions
-second_title: Aspose.Finance for .NET API リファレンス
-description: SaveOptions コンストラクタ. デフォルトのコンストラクター
+title: "SaveOptions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "デフォルトコンストラクタです。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/saveoptions/saveoptions/
 ---
 ## SaveOptions constructor
 
-デフォルトのコンストラクター。
+デフォルトコンストラクタです。
 
 ```csharp
 public SaveOptions()
 ```
 
-### 関連項目
+### 参照
 
-* class [SaveOptions](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../saveoptions/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

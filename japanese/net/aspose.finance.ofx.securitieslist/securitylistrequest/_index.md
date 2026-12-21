@@ -1,34 +1,34 @@
 ---
-title: Class SecurityListRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityListRequest クラス. セキュリティ リスト要求 class
+title: "SecurityListRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券リスト要求クラス"
 type: docs
 weight: 5170
 url: /ja/net/aspose.finance.ofx.securitieslist/securitylistrequest/
 ---
 ## SecurityListRequest class
 
-セキュリティ リスト要求 class
+証券リスト要求クラス
 
 ```csharp
 public class SecurityListRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityListRequest](securitylistrequest/)() | の新しいインスタンスを初期化します`SecurityListRequest`class. |
+| [SecurityListRequest](securitylistrequest)() | 新しい[`SecurityListRequest`](../securitylistrequest)クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests/) { get; set; } | のコレクションを取得または設定します[`SecurityRequest`](../securityrequest/). |
+| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests) { get; set; } | `[`SecurityRequest`](../securityrequest)` のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

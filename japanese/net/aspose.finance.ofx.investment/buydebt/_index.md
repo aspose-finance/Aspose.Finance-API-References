@@ -1,36 +1,36 @@
 ---
-title: Class BuyDebt
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.BuyDebt クラス. インベストメント バイ デット トランザクション クラス.
+title: "BuyDebt"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資買い債務取引クラス。"
 type: docs
 weight: 2680
 url: /ja/net/aspose.finance.ofx.investment/buydebt/
 ---
 ## BuyDebt class
 
-インベストメント バイ デット トランザクション クラス.
+投資買い債務取引クラス。
 
 ```csharp
 public class BuyDebt : AbstractInvestmentBuyTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BuyDebt](buydebt/)() | の新しいインスタンスを初期化します`BuyDebt`class. |
+| [BuyDebt](buydebt)() | [`BuyDebt`](../buydebt) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest/) { get; set; } | 経過利息を取得または設定します。 |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | を取得または設定します[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/). |
+| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | 発生した利息を取得または設定します。 |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 取得または設定します [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy) 。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

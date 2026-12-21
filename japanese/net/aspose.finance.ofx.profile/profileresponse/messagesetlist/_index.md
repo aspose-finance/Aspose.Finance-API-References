@@ -1,24 +1,24 @@
 ---
-title: ProfileResponse.MessageSetList
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileResponse 財産. を取得または設定しますMessageSetList.
+title: "MessageSetList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist のコレクション。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
 ---
 ## ProfileResponse.MessageSetList property
 
-を取得または設定します`MessageSetList`.
+取得または設定します `MessageSetList`。
 
 ```csharp
 public MessageSetList MessageSetList { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MessageSetList](../../messagesetlist/)
-* class [ProfileResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

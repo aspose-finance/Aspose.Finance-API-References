@@ -1,28 +1,28 @@
 ---
-title: ArcroleReference.ArcroleReference
-second_title: Aspose.Finance for .NET API リファレンス
-description: ArcroleReference コンストラクタ. の新しいインスタンスを初期化しますArcroleReferenceclass.
+title: "ArcroleReference"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ArcroleReferenceaspose.finance.xbrl/arcrolereference クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/arcrolereference/arcrolereference/
 ---
 ## ArcroleReference constructor
 
-の新しいインスタンスを初期化します[`ArcroleReference`](../)class.
+[`ArcroleReference`](../../arcrolereference) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ArcroleReference(ArcroleType arcroleType)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | arcroleType | ArcroleType | ArcroleType。 |
 
-### 関連項目
+### 参照
 
-* class [ArcroleType](../../arcroletype/)
-* class [ArcroleReference](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../arcrolereference/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

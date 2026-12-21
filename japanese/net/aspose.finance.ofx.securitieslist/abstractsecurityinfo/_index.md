@@ -1,14 +1,14 @@
 ---
-title: Class AbstractSecurityInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.AbstractSecurityInfo クラス. セキュリティ情報関連のクラスの抽象基本クラス.
+title: "AbstractSecurityInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券情報関連クラスの抽象基底クラスです。"
 type: docs
 weight: 5010
 url: /ja/net/aspose.finance.ofx.securitieslist/abstractsecurityinfo/
 ---
 ## AbstractSecurityInfo class
 
-セキュリティ情報関連のクラスの抽象基本クラス.
+証券情報関連クラスの抽象基底クラスです。
 
 ```csharp
 public abstract class AbstractSecurityInfo
@@ -18,11 +18,11 @@ public abstract class AbstractSecurityInfo
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/) { get; set; } | を取得または設定します[`GeneralSecurityInfo`](../generalsecurityinfo/). |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | [`GeneralSecurityInfo`](../generalsecurityinfo) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

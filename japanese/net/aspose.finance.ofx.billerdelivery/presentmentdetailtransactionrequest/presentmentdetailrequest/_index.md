@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetailTransactionRequest.PresentmentDetailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDetailTransactionRequest 財産. を取得または設定しますPresentmentDetailRequest.
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDetailRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest/
 ---
 ## PresentmentDetailTransactionRequest.PresentmentDetailRequest property
 
-を取得または設定します`PresentmentDetailRequest`.
+`PresentmentDetailRequest` を取得または設定します。
 
 ```csharp
 public PresentmentDetailRequest PresentmentDetailRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDetailRequest](../../presentmentdetailrequest/)
-* class [PresentmentDetailTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* class [PresentmentDetailTransactionRequest](../../presentmentdetailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

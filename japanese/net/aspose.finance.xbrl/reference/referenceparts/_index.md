@@ -1,24 +1,24 @@
 ---
-title: Reference.ReferenceParts
-second_title: Aspose.Finance for .NET API リファレンス
-description: Reference 財産. のコレクションを取得しますReferencePart.
+title: "ReferenceParts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ReferencePartaspose.finance.xbrl/referencepart のコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/reference/referenceparts/
 ---
 ## Reference.ReferenceParts property
 
-のコレクションを取得します[`ReferencePart`](../../referencepart/).
+[`ReferencePart`](../../referencepart) のコレクションを取得します。
 
 ```csharp
 public List<ReferencePart> ReferenceParts { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ReferencePart](../../referencepart/)
-* class [Reference](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../reference/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ReferencePart](../../referencepart)
+* class [Reference](../../reference)
+* namespace [Aspose.Finance.Xbrl](../../reference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

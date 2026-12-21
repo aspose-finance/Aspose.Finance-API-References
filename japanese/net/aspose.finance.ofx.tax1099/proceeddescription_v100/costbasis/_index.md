@@ -1,23 +1,23 @@
 ---
-title: ProceedDescription_V100.CostBasis
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProceedDescription_V100 財産. コスト基準を取得または設定します証券が別の FI から譲渡された場合これは FI によって常に認識されるとは限りません
+title: "CostBasis"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コストベースを取得または設定します。証券が別の金融機関から移管された場合、金融機関が常に把握しているとは限りません。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.tax1099/proceeddescription_v100/costbasis/
 ---
 ## ProceedDescription_V100.CostBasis property
 
-コスト基準を取得または設定します。証券が別の FI から譲渡された場合、これは FI によって常に認識されるとは限りません。
+コストベースを取得または設定します。証券が別の金融機関から移管された場合、金融機関が常に把握しているとは限りません。
 
 ```csharp
 public string CostBasis { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProceedDescription_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

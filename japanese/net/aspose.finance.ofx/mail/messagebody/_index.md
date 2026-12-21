@@ -1,23 +1,23 @@
 ---
-title: Mail.MessageBody
-second_title: Aspose.Finance for .NET API リファレンス
-description: Mail 財産. メッセージの本文HTML エンコードまたはプレーン テキストを取得または設定します
+title: "MessageBody"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "メッセージ本文を HTML エンコードまたはプレーンテキストで取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/mail/messagebody/
 ---
 ## Mail.MessageBody property
 
-メッセージの本文、HTML エンコードまたはプレーン テキストを取得または設定します。
+メッセージ本文（HTMLエンコードまたはプレーンテキスト）を取得または設定します。
 
 ```csharp
 public string MessageBody { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Mail](../)
-* 名前空間 [Aspose.Finance.Ofx](../../mail/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

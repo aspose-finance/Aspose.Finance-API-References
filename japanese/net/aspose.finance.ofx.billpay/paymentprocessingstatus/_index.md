@@ -1,35 +1,35 @@
 ---
-title: Class PaymentProcessingStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentProcessingStatus クラス. クラスには支払いの現在の処理ステータスが含まれますこのクラスは作成後の関連する支払いへのステータス変更を記述することを目的としています.
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは、支払いの現在の処理ステータスを含みます。このクラスは、作成後の関連支払いのステータス変更を記述することを目的としています。"
 type: docs
 weight: 1210
 url: /ja/net/aspose.finance.ofx.billpay/paymentprocessingstatus/
 ---
 ## PaymentProcessingStatus class
 
-クラスには、支払いの現在の処理ステータスが含まれます。このクラスは、作成後の関連する支払いへのステータス変更を記述することを目的としています.
+このクラスは、支払いの現在の処理ステータスを含みます。このクラスは、作成後の関連支払いのステータス変更を記述することを目的としています。
 
 ```csharp
 public class PaymentProcessingStatus
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentProcessingStatus](paymentprocessingstatus/)() | の新しいインスタンスを初期化します`PaymentProcessingStatus`class. |
+| [PaymentProcessingStatus](paymentprocessingstatus)() | [`PaymentProcessingStatus`](../paymentprocessingstatus) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate/) { get; set; } | 支払い処理日を取得または設定します。 |
-| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode/) { get; set; } | 支払い処理ステータス コードを取得または設定します。 |
+| [PaymentProcessDate](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessdate) { get; set; } | 支払処理日を取得または設定します。 |
+| [PaymentProcessStatusCode](../../aspose.finance.ofx.billpay/paymentprocessingstatus/paymentprocessstatuscode) { get; set; } | 支払処理ステータスコードを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

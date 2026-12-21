@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureTransactionRequest.BillTableStructureTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillTableStructureTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますBillTableStructureTransactionRequestclass.
+title: "BillTableStructureTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructuretransactionrequest/
 ---
 ## BillTableStructureTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`BillTableStructureTransactionRequest`](../)class.
+[`BillTableStructureTransactionRequest`](../../billtablestructuretransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public BillTableStructureTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillTableStructureTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionRequest](../../billtablestructuretransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

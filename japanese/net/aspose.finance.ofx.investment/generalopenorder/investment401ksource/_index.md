@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.Investment401kSource
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralOpenOrder 財産. 401k アカウントのこの注文の資金源を取得または設定します
+title: "Investment401kSource"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "401k アカウント用のこの注文の資金源を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.investment/generalopenorder/investment401ksource/
 ---
 ## GeneralOpenOrder.Investment401kSource property
 
-401(k) アカウントのこの注文の資金源を取得または設定します。
+取得または設定します 401(k)口座のこの注文の資金源。
 
 ```csharp
 public Investment401kSourceEnum Investment401kSource { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum/)
-* class [GeneralOpenOrder](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

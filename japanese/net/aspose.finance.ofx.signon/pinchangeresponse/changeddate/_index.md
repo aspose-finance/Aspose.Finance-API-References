@@ -1,23 +1,23 @@
 ---
-title: PinChangeResponse.ChangedDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: PinChangeResponse 財産. パスワードが変更された日時を取得または設定します
+title: "ChangedDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定: パスワードが変更された日時。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signon/pinchangeresponse/changeddate/
 ---
 ## PinChangeResponse.ChangedDate property
 
-パスワードが変更された日時を取得または設定します。
+取得または設定: パスワードが変更された日時。
 
 ```csharp
 public string ChangedDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PinChangeResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../pinchangeresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PinChangeResponse](../../pinchangeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

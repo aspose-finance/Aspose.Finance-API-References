@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentDetailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailRequest クラス. 請求明細要求クラス.
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求明細リクエストクラス。"
 type: docs
 weight: 1630
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/
 ---
 ## PresentmentDetailRequest class
 
-請求明細要求クラス.
+請求明細リクエストクラス。
 
 ```csharp
 public class PresentmentDetailRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDetailRequest](presentmentdetailrequest/)() | の新しいインスタンスを初期化します`PresentmentDetailRequest`class. |
+| [PresentmentDetailRequest](presentmentdetailrequest)() | `[PresentmentDetailRequest](../presentmentdetailrequest)` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype/) { get; set; } | 請求詳細テーブルのタイプを取得または設定します。 |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid/) { get; set; } | ステートメント識別子を取得または設定します。 |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype) { get; set; } | 請求詳細テーブルのタイプを取得または設定します。 |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid) { get; set; } | ステートメント識別子を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

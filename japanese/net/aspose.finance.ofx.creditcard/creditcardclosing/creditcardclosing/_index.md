@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.CreditCardClosing
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing コンストラクタ. の新しいインスタンスを初期化しますCreditCardClosingclass.
+title: "CreditCardClosing"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CreditCardClosingaspose.finance.ofx.creditcard/creditcardclosing クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/creditcardclosing/
 ---
 ## CreditCardClosing constructor
 
-の新しいインスタンスを初期化します[`CreditCardClosing`](../)class.
+[`CreditCardClosing`](../../creditcardclosing) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CreditCardClosing()
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: LoanMailRequest.LoanMailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanMailRequest コンストラクタ. の新しいインスタンスを初期化しますLoanMailRequestclass.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanMailRequestaspose.finance.ofx.loan/loanmailrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.loan/loanmailrequest/loanmailrequest/
 ---
 ## LoanMailRequest constructor
 
-の新しいインスタンスを初期化します[`LoanMailRequest`](../)class.
+[`LoanMailRequest`](../../loanmailrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LoanMailRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanMailRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanmailrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanMailRequest](../../loanmailrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

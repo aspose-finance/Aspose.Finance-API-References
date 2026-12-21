@@ -1,37 +1,37 @@
 ---
-title: Class Tax1098MessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.Tax1098MessageSetV1 クラス. Tax 1098 メッセージ セットのバージョン 1..
+title: "Tax1098MessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税1098メッセージセットのバージョン1.."
 type: docs
 weight: 4870
 url: /ja/net/aspose.finance.ofx.profile/tax1098messagesetv1/
 ---
 ## Tax1098MessageSetV1 class
 
-Tax 1098 メッセージ セットのバージョン 1..
+税1098メッセージセットのバージョン1..
 
 ```csharp
 public class Tax1098MessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Tax1098MessageSetV1](tax1098messagesetv1/)() | の新しいインスタンスを初期化します`Tax1098MessageSetV1`class. |
+| [Tax1098MessageSetV1](tax1098messagesetv1)() | [`Tax1098MessageSetV1`](../tax1098messagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
-| [Tax1098Download](../../aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download/) { get; set; } | サーバーが 1098 納税申告書のダウンロードをサポートしているかどうかを取得または設定します。 |
-| [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds/) { get; set; } | このサーバーの 1098 ダウンロードがサポートされている年数を取得または設定します。 |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
+| [Tax1098Download](../../aspose.finance.ofx.profile/tax1098messagesetv1/tax1098download) { get; set; } | サーバーが 1098 税務フォームのダウンロードをサポートしているかどうかを取得または設定します。 |
+| [TaxYearSupporteds](../../aspose.finance.ofx.profile/tax1098messagesetv1/taxyearsupporteds) { get; set; } | このサーバーでサポートされている 1098 ダウンロードの対象年を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

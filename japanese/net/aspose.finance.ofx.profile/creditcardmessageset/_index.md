@@ -1,35 +1,35 @@
 ---
-title: Class CreditcardMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.CreditcardMessageSet クラス. クレジット カード メッセージ セット クラス.
+title: "CreditcardMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クレジットカードメッセージセットクラスです。"
 type: docs
 weight: 4460
 url: /ja/net/aspose.finance.ofx.profile/creditcardmessageset/
 ---
 ## CreditcardMessageSet class
 
-クレジット カード メッセージ セット クラス.
+クレジットカードメッセージセットクラスです。
 
 ```csharp
 public class CreditcardMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditcardMessageSet](creditcardmessageset/)() | の新しいインスタンスを初期化します`CreditcardMessageSet`class. |
+| [CreditcardMessageSet](creditcardmessageset)() | [`CreditcardMessageSet`](../creditcardmessageset) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditcardMessageSetV1](../../aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1/) { get; set; } | を取得または設定します[`CreditcardMessageSetV1`](./creditcardmessagesetv1/). |
+| [CreditcardMessageSetV1](../../aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1) { get; set; } | [`CreditcardMessageSetV1`](./creditcardmessagesetv1) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

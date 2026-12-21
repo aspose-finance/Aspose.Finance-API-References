@@ -1,24 +1,24 @@
 ---
-title: InvestmentTransactionList.InvestmentTransactions
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentTransactionList 財産. のコレクションを取得または設定しますBuyDebtまたBuyMutualFundまたBuyOptionまたBuyOtherまたBuyStock またはClosureOptionまたIncomeまたInvestmentExpenseまたJournalFundまたJournalSecurity またはMarginInterestまたReinvestまたReturnOfCapitalまたSellDebtまたSellMutualFund またはSellOptionまたSellOtherまたSellStockまたSplitまたTransfer.
+title: "InvestmentTransactions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクションを取得または設定します。BuyDebtaspose.finance.ofx.investment/buydebt または BuyMutualFundaspose.finance.ofx.investment/buymutualfund または BuyOptionaspose.finance.ofx.investment/buyoption または BuyOtheraspose.finance.ofx.investment/buyother または BuyStockaspose.finance.ofx.investment/buystock または ClosureOptionaspose.finance.ofx.investment/closureoption または Incomeaspose.finance.ofx.investment/income または InvestmentExpenseaspose.finance.ofx.investment/investmentexpense または JournalFundaspose.finance.ofx.investment/journalfund または JournalSecurityaspose.finance.ofx.investment/journalsecurity または MarginInterestaspose.finance.ofx.investment/margininterest または Reinvestaspose.finance.ofx.investment/reinvest または ReturnOfCapitalaspose.finance.ofx.investment/returnofcapital または SellDebtaspose.finance.ofx.investment/selldebt または SellMutualFundaspose.finance.ofx.investment/sellmutualfund または SellOptionaspose.finance.ofx.investment/selloption または SellOtheraspose.finance.ofx.investment/sellother または SellStockaspose.finance.ofx.investment/sellstock as Splitaspose.finance.ofx.investment/split または Transferaspose.finance.ofx.investment/transfer."
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.investment/investmenttransactionlist/investmenttransactions/
 ---
 ## InvestmentTransactionList.InvestmentTransactions property
 
-のコレクションを取得または設定します[`BuyDebt`](../../buydebt/)また[`BuyMutualFund`](../../buymutualfund/)また[`BuyOption`](../../buyoption/)また[`BuyOther`](../../buyother/)また[`BuyStock`](../../buystock/) または[`ClosureOption`](../../closureoption/)また[`Income`](../../income/)また[`InvestmentExpense`](../../investmentexpense/)また[`JournalFund`](../../journalfund/)また[`JournalSecurity`](../../journalsecurity/) または[`MarginInterest`](../../margininterest/)また[`Reinvest`](../../reinvest/)また[`ReturnOfCapital`](../../returnofcapital/)また[`SellDebt`](../../selldebt/)また[`SellMutualFund`](../../sellmutualfund/) または[`SellOption`](../../selloption/)また[`SellOther`](../../sellother/)また[`SellStock`](../../sellstock/)また[`Split`](../../split/)また[`Transfer`](../../transfer/).
+コレクションを取得または設定します。[`BuyDebt`](../../buydebt) または [`BuyMutualFund`](../../buymutualfund) または [`BuyOption`](../../buyoption) または [`BuyOther`](../../buyother) または [`BuyStock`](../../buystock) または [`ClosureOption`](../../closureoption) または [`Income`](../../income) または [`InvestmentExpense`](../../investmentexpense) または [`JournalFund`](../../journalfund) または [`JournalSecurity`](../../journalsecurity) または [`MarginInterest`](../../margininterest) または [`Reinvest`](../../reinvest) または [`ReturnOfCapital`](../../returnofcapital) または [`SellDebt`](../../selldebt) または [`SellMutualFund`](../../sellmutualfund) または [`SellOption`](../../selloption) または [`SellOther`](../../sellother) または [`SellStock`](../../sellstock) または [`Split`](../../split) または [`Transfer`](../../transfer)。
 
 ```csharp
 public List<AbstractInvestmentTransactionBase> InvestmentTransactions { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentTransactionBase](../../abstractinvestmenttransactionbase/)
-* class [InvestmentTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractInvestmentTransactionBase](../../abstractinvestmenttransactionbase)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

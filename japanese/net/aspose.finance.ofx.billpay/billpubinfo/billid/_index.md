@@ -1,23 +1,23 @@
 ---
-title: BillPubInfo.BillId
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPubInfo 財産. この支払いが適用されている請求書提示サービス プロバイダーによって割り当てられた請求書の ID を取得または設定します
+title: "BillId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この支払いが適用される請求書に、請求書提示サービスプロバイダーが割り当てた ID を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billpay/billpubinfo/billid/
 ---
 ## BillPubInfo.BillId property
 
-この支払いが適用されている請求書提示サービス プロバイダーによって割り当てられた請求書の ID を取得または設定します。
+この支払いが適用される請求書に、請求書提示サービスプロバイダーが割り当てた ID を取得または設定します。
 
 ```csharp
 public string BillId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPubInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../billpubinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../billpubinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

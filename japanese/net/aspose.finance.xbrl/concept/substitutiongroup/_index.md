@@ -1,7 +1,7 @@
 ---
-title: Concept.SubstitutionGroup
-second_title: Aspose.Finance for .NET API リファレンス
-description: Concept 財産. 概念の置換グループを取得または設定します
+title: "SubstitutionGroup"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "概念の置換グループを取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.xbrl/concept/substitutiongroup/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.xbrl/concept/substitutiongroup/
 public ElementSubstitutionGroup SubstitutionGroup { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ElementSubstitutionGroup](../../elementsubstitutiongroup/)
-* class [Concept](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../concept/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ElementSubstitutionGroup](../../elementsubstitutiongroup)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class BankMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.BankMessageSet クラス. バンキング用メッセージセット.
+title: "BankMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行向けメッセージセットです。"
 type: docs
 weight: 4390
 url: /ja/net/aspose.finance.ofx.profile/bankmessageset/
 ---
 ## BankMessageSet class
 
-バンキング用メッセージセット.
+銀行向けメッセージセットです。
 
 ```csharp
 public class BankMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankMessageSet](bankmessageset/)() | の新しいインスタンスを初期化します`BankMessageSet`class. |
+| [BankMessageSet](bankmessageset)() | [`BankMessageSet`](../bankmessageset) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1/) { get; set; } | を取得または設定します[`BankMessageSetV1`](./bankmessagesetv1/). |
+| [BankMessageSetV1](../../aspose.finance.ofx.profile/bankmessageset/bankmessagesetv1) { get; set; } | [`BankMessageSetV1`](./bankmessagesetv1) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

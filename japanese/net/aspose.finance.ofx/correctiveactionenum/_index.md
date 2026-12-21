@@ -1,14 +1,14 @@
 ---
-title: Enum CorrectiveActionEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.CorrectiveActionEnum 列挙. 是正処置 enum.
+title: "CorrectiveActionEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "是正措置列挙体です。"
 type: docs
 weight: 1940
 url: /ja/net/aspose.finance.ofx/correctiveactionenum/
 ---
 ## CorrectiveActionEnum enumeration
 
-是正処置 enum.
+是正措置列挙体です。
 
 ```csharp
 public enum CorrectiveActionEnum
@@ -16,14 +16,14 @@ public enum CorrectiveActionEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| REPLACE | `0` | 置換 |
-| DELETE | `1` | 削除 |
+| REPLACE | `0` | Replace |
+| DELETE | `1` | Delete |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

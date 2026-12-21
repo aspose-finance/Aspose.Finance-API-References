@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.SecurityId
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralOpenOrder 財産. を取得または設定しますSecurityId.
+title: "SecurityId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityIdaspose.finance.ofx.investment/generalopenorder/securityid を取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.investment/generalopenorder/securityid/
 ---
 ## GeneralOpenOrder.SecurityId property
 
-を取得または設定します`SecurityId`.
+`SecurityId` を取得または設定します。
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [GeneralOpenOrder](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

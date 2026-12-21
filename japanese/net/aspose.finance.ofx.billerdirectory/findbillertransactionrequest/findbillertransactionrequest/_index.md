@@ -1,23 +1,23 @@
 ---
-title: FindBillerTransactionRequest.FindBillerTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますFindBillerTransactionRequestclass.
+title: "FindBillerTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FindBillerTransactionRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`FindBillerTransactionRequest`](../)class.
+新しいインスタンスを初期化します [`FindBillerTransactionRequest`](../../findbillertransactionrequest) クラス。
 
 ```csharp
 public FindBillerTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerTransactionRequest](../../findbillertransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

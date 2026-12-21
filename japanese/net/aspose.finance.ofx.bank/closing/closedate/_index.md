@@ -1,23 +1,23 @@
 ---
-title: Closing.CloseDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. 決算報告書の日付を取得または設定します
+title: "CloseDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "締めステートメントの日付を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.bank/closing/closedate/
 ---
 ## Closing.CloseDate property
 
-決算報告書の日付を取得または設定します。
+締めステートメントの日付を取得または設定します。
 
 ```csharp
 public string CloseDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

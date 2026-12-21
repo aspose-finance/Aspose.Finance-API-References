@@ -1,23 +1,23 @@
 ---
-title: StopCheckResponse.StopCheckResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckResponse コンストラクタ. の新しいインスタンスを初期化しますStopCheckResponseclass.
+title: "StopCheckResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StopCheckResponseaspose.finance.ofx.bank/stopcheckresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/stopcheckresponse/stopcheckresponse/
 ---
 ## StopCheckResponse constructor
 
-の新しいインスタンスを初期化します[`StopCheckResponse`](../)class.
+[`StopCheckResponse`](../../stopcheckresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StopCheckResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../stopcheckresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckResponse](../../stopcheckresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

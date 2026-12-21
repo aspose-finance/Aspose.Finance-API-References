@@ -1,24 +1,24 @@
 ---
-title: LoanRequestMessageSetV1.LoanMailSyncRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanRequestMessageSetV1 財産. のコレクションを取得または設定しますLoanMailSyncRequest.
+title: "LoanMailSyncRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanMailSyncRequestaspose.finance.ofx.loan/loanmailsyncrequest のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/loanrequestmessagesetv1/loanmailsyncrequests/
 ---
 ## LoanRequestMessageSetV1.LoanMailSyncRequests property
 
-のコレクションを取得または設定します[`LoanMailSyncRequest`](../../../aspose.finance.ofx.loan/loanmailsyncrequest/).
+[`LoanMailSyncRequest`](../../../aspose.finance.ofx.loan/loanmailsyncrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<LoanMailSyncRequest> LoanMailSyncRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanMailSyncRequest](../../../aspose.finance.ofx.loan/loanmailsyncrequest/)
-* class [LoanRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanMailSyncRequest](../../../aspose.finance.ofx.loan/loanmailsyncrequest)
+* class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class IntraRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.IntraRequest クラス. 銀行振込依頼クラス.
+title: "IntraRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行内部振替リクエストクラス。"
 type: docs
 weight: 470
 url: /ja/net/aspose.finance.ofx.bank/intrarequest/
 ---
 ## IntraRequest class
 
-銀行振込依頼クラス.
+銀行内部振替リクエストクラス。
 
 ```csharp
 public class IntraRequest : AbstractIntraRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IntraRequest](intrarequest/)() | の新しいインスタンスを初期化します`IntraRequest`class. |
+| [IntraRequest](intrarequest)() | 新しい [`IntraRequest`](../intrarequest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo/) { get; set; } | を取得または設定します[`TransferInfo`](./transferinfo/). |
+| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo) { get; set; } | [`TransferInfo`](./transferinfo) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

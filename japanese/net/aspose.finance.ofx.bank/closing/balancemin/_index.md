@@ -1,23 +1,23 @@
 ---
-title: Closing.BalanceMin
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. ステートメント期間の最小残高を取得または設定します
+title: "BalanceMin"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定しますステートメント期間の最低残高。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/closing/balancemin/
 ---
 ## Closing.BalanceMin property
 
-ステートメント期間の最小残高を取得または設定します。
+取得または設定しますステートメント期間の最低残高。
 
 ```csharp
 public string BalanceMin { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

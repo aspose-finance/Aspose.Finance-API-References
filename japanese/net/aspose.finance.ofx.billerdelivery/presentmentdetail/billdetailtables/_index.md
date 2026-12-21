@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetail.BillDetailTables
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDetail 財産. のコレクションを取得または設定しますBillDetailTable.
+title: "BillDetailTables"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables/
 ---
 ## PresentmentDetail.BillDetailTables property
 
-のコレクションを取得または設定します[`BillDetailTable`](../../billdetailtable/).
+[`BillDetailTable`](../../billdetailtable) のコレクションを取得または設定します。
 
 ```csharp
 public List<BillDetailTable> BillDetailTables { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillDetailTable](../../billdetailtable/)
-* class [PresentmentDetail](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class ImageProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.ImageProfile クラス. イメージ プロファイル クラス.
+title: "ImageProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "画像プロファイルクラスです。"
 type: docs
 weight: 4540
 url: /ja/net/aspose.finance.ofx.profile/imageprofile/
 ---
 ## ImageProfile class
 
-イメージ プロファイル クラス.
+画像プロファイルクラスです。
 
 ```csharp
 public class ImageProfile
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ImageProfile](imageprofile/)() | の新しいインスタンスを初期化します`ImageProfile`class. |
+| [ImageProfile](imageprofile)() | 新しいインスタンスを初期化します [`ImageProfile`](../imageprofile) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable/) { get; set; } | サーバーがクロージング ステートメント イメージをサポートするかどうかを取得または設定します。 |
-| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable/) { get; set; } | サーバーがトランザクション イメージをサポートするかどうかを取得または設定します。 |
+| [ClosingImageAvailable](../../aspose.finance.ofx.profile/imageprofile/closingimageavailable) { get; set; } | 取得または設定できるかどうか、サーバーが決算書画像をサポートしているか。 |
+| [TransactionImageAvailable](../../aspose.finance.ofx.profile/imageprofile/transactionimageavailable) { get; set; } | 取得または設定できるかどうか、サーバーが取引画像をサポートしているか。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

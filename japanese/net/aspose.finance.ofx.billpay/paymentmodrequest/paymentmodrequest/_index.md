@@ -1,23 +1,23 @@
 ---
-title: PaymentModRequest.PaymentModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentModRequest コンストラクタ. の新しいインスタンスを初期化しますPaymentModRequestclass.
+title: "PaymentModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します PaymentModRequestaspose.finance.ofx.billpay/paymentmodrequest クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/paymentmodrequest/paymentmodrequest/
 ---
 ## PaymentModRequest constructor
 
-の新しいインスタンスを初期化します[`PaymentModRequest`](../)class.
+新しいインスタンスを初期化します [`PaymentModRequest`](../../paymentmodrequest) クラス。
 
 ```csharp
 public PaymentModRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentModRequest](../../paymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

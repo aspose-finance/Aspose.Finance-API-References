@@ -1,23 +1,23 @@
 ---
-title: Investment401kSummary.Investment401kSummary
-second_title: Aspose.Finance for .NET API リファレンス
-description: Investment401kSummary コンストラクタ. の新しいインスタンスを初期化しますInvestment401kSummaryclass.
+title: "Investment401kSummary"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します Investment401kSummaryaspose.finance.ofx.investment/investment401ksummary クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investment401ksummary/investment401ksummary/
 ---
 ## Investment401kSummary constructor
 
-の新しいインスタンスを初期化します[`Investment401kSummary`](../)class.
+新しいインスタンスを初期化します [`Investment401kSummary`](../../investment401ksummary) クラス。
 
 ```csharp
 public Investment401kSummary()
 ```
 
-### 関連項目
+### 参照
 
-* class [Investment401kSummary](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investment401ksummary/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Investment401kSummary](../../investment401ksummary)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401ksummary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

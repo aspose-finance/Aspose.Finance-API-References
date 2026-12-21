@@ -1,38 +1,38 @@
 ---
-title: Class Tax1099TransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Tax1099.Tax1099TransactionResponse クラス. Tax 1099 トランザクション応答クラス
+title: "Tax1099TransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税務 1099 取引レスポンスクラスです。"
 type: docs
 weight: 6110
 url: /ja/net/aspose.finance.ofx.tax1099/tax1099transactionresponse/
 ---
 ## Tax1099TransactionResponse class
 
-Tax 1099 トランザクション応答クラス。
+税務 1099 取引レスポンスクラスです。
 
 ```csharp
 public class Tax1099TransactionResponse : AbstractTransactionResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Tax1099TransactionResponse](tax1099transactionresponse/)() | の新しいインスタンスを初期化します`Tax1099TransactionResponse`class. |
+| [Tax1099TransactionResponse](tax1099transactionresponse)() | 新しいインスタンスを初期化します [`Tax1099TransactionResponse`](../tax1099transactionresponse) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | を取得または設定します[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/). |
-| [Tax1099Response](../../aspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response/) { get; set; } | を取得または設定します[`Tax1099Response`](./tax1099response/). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します。 |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status) を取得または設定します。 |
+| [Tax1099Response](../../aspose.finance.ofx.tax1099/tax1099transactionresponse/tax1099response) { get; set; } | 取得または設定します [`Tax1099Response`](./tax1099response)。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: WebEnroll.Url
-second_title: Aspose.Finance for .NET API リファレンス
-description: WebEnroll 財産. 登録プロセスを開始するための URL を取得または設定します
+title: "URL"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 登録プロセスを開始するための URL を。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/webenroll/url/
 ---
 ## WebEnroll.Url property
 
-登録プロセスを開始するための URL を取得または設定します。
+取得または設定します 登録プロセスを開始するための URL を。
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [WebEnroll](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../webenroll/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

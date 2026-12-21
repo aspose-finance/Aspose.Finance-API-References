@@ -1,23 +1,23 @@
 ---
-title: TaxW2_V200.MedicareWages
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2_V200 財産. 医療保険の賃金とチップを取得または設定します
+title: "MedicareWages"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "メディケアの賃金とチップを取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2_v200/medicarewages/
 ---
 ## TaxW2_V200.MedicareWages property
 
-医療保険の賃金とチップを取得または設定します。
+メディケアの賃金とチップを取得または設定します。
 
 ```csharp
 public string MedicareWages { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2_V200](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2_V200](../../taxw2_v200)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

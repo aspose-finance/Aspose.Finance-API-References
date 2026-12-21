@@ -1,35 +1,35 @@
 ---
-title: Class IntraCancellationResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.IntraCancellationResponse クラス. 銀行振込キャンセル応答クラス.
+title: "IntraCancellationResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行内部振替キャンセルレスポンスクラス。"
 type: docs
 weight: 440
 url: /ja/net/aspose.finance.ofx.bank/intracancellationresponse/
 ---
 ## IntraCancellationResponse class
 
-銀行振込キャンセル応答クラス.
+銀行内部振替キャンセルレスポンスクラス。
 
 ```csharp
 public class IntraCancellationResponse : AbstractIntraResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IntraCancellationResponse](intracancellationresponse/)() | の新しいインスタンスを初期化します`IntraCancellationResponse`class. |
+| [IntraCancellationResponse](intracancellationresponse)() | [`IntraCancellationResponse`](../intracancellationresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid/) { get; set; } | ユーザーがキャンセルしたい転送の ID を取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.bank/intracancellationresponse/serverid) { get; set; } | ユーザーがキャンセルしたい転送の ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

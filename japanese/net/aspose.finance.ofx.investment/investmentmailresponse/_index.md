@@ -1,35 +1,35 @@
 ---
-title: Class InvestmentMailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.InvestmentMailResponse クラス. 投資メール応答クラス.
+title: "InvestmentMailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資メールレスポンスクラス。"
 type: docs
 weight: 2990
 url: /ja/net/aspose.finance.ofx.investment/investmentmailresponse/
 ---
 ## InvestmentMailResponse class
 
-投資メール応答クラス.
+投資メールレスポンスクラス。
 
 ```csharp
 public class InvestmentMailResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentMailResponse](investmentmailresponse/)() | の新しいインスタンスを初期化します`InvestmentMailResponse`class. |
+| [InvestmentMailResponse](investmentmailresponse)() | [`InvestmentMailResponse`](../investmentmailresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailresponse/investmentaccountfrom/) { get; set; } | の from を取得または設定します[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/). |
-| [Mail](../../aspose.finance.ofx.investment/investmentmailresponse/mail/) { get; set; } | を取得または設定します[`Mail`](./mail/). |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentmailresponse/investmentaccountfrom) { get; set; } | [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) の送信元を取得または設定します。 |
+| [Mail](../../aspose.finance.ofx.investment/investmentmailresponse/mail) { get; set; } | [`Mail`](./mail) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

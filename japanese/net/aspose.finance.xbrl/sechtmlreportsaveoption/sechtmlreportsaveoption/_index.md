@@ -1,23 +1,23 @@
 ---
-title: SecHtmlReportSaveOption.SecHtmlReportSaveOption
-second_title: Aspose.Finance for .NET API リファレンス
-description: SecHtmlReportSaveOption コンストラクタ. 秒 HTML レポートのオプションを作成します
+title: "SecHtmlReportSaveOption"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "sec html report のオプションを作成します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/sechtmlreportsaveoption/sechtmlreportsaveoption/
 ---
 ## SecHtmlReportSaveOption constructor
 
-秒 HTML レポートのオプションを作成します。
+sec html report のオプションを作成します。
 
 ```csharp
 public SecHtmlReportSaveOption()
 ```
 
-### 関連項目
+### 参照
 
-* class [SecHtmlReportSaveOption](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecHtmlReportSaveOption](../../sechtmlreportsaveoption)
+* namespace [Aspose.Finance.Xbrl](../../sechtmlreportsaveoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

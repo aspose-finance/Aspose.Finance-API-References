@@ -1,36 +1,36 @@
 ---
-title: Class PositionOption
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.PositionOption クラス. 投資ポジション オプション クラス.
+title: "PositionOption"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資ポジションオプションクラス。"
 type: docs
 weight: 3400
 url: /ja/net/aspose.finance.ofx.investment/positionoption/
 ---
 ## PositionOption class
 
-投資ポジション オプション クラス.
+投資ポジションオプションクラス。
 
 ```csharp
 public class PositionOption : AbstractPositionBase
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PositionOption](positionoption/)() | の新しいインスタンスを初期化します`PositionOption`class. |
+| [PositionOption](positionoption)() | 新しい [`PositionOption`](../positionoption) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | を取得または設定します[`InvestmentPosition`](../abstractpositionbase/investmentposition/). |
-| [Secured](../../aspose.finance.ofx.investment/positionoption/secured/) { get; set; } | オプションを保護する方法を取得または設定します。 |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](../abstractpositionbase/investmentposition) を取得または設定します。 |
+| [Secured](../../aspose.finance.ofx.investment/positionoption/secured) { get; set; } | オプションの担保方法を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PaymentModRequest.PaymentInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentModRequest 財産. を取得または設定しますPaymentInfo.
+title: "PaymentInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PaymentInfoaspose.finance.ofx.billpay/paymentmodrequest/paymentinfo。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo/
 ---
 ## PaymentModRequest.PaymentInfo property
 
-を取得または設定します`PaymentInfo`.
+`PaymentInfo` を取得または設定します。
 
 ```csharp
 public PaymentInfo PaymentInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentInfo](../../paymentinfo/)
-* class [PaymentModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* class [PaymentModRequest](../../paymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

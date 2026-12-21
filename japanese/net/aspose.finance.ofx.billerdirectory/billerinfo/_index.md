@@ -1,53 +1,53 @@
 ---
-title: Class BillerInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDirectory.BillerInfo クラス. このクラスには単一のビラーに関する情報が含まれます
+title: "BillerInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは単一の請求者に関する情報を含みます。"
 type: docs
 weight: 1850
 url: /ja/net/aspose.finance.ofx.billerdirectory/billerinfo/
 ---
 ## BillerInfo class
 
-このクラスには、単一のビラーに関する情報が含まれます。
+このクラスは単一の請求者に関する情報を含みます。
 
 ```csharp
 public class BillerInfo
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillerInfo](billerinfo/)() | の新しいインスタンスを初期化します`BillerInfo`class. |
+| [BillerInfo](billerinfo)() | 新しい [`BillerInfo`](../billerinfo) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountEditMask](../../aspose.finance.ofx.billerdirectory/billerinfo/accounteditmask/) { get; set; } | 口座番号の形式を説明する代替文字列を取得または設定します。 |
-| [AccountFormat](../../aspose.finance.ofx.billerdirectory/billerinfo/accountformat/) { get; set; } | 口座番号の形式を表す正規表現を取得または設定します。 |
-| [Address1](../../aspose.finance.ofx.billerdirectory/billerinfo/address1/) { get; set; } | 請求元の住所行 1 を取得または設定します。 |
-| [Address2](../../aspose.finance.ofx.billerdirectory/billerinfo/address2/) { get; set; } | 請求元の住所行を取得または設定します 2. |
-| [Address3](../../aspose.finance.ofx.billerdirectory/billerinfo/address3/) { get; set; } | 請求元の住所行を取得または設定します 3. |
-| [BillerId](../../aspose.finance.ofx.billerdirectory/billerinfo/billerid/) { get; set; } | この請求発行者でこの請求者の ID を取得または設定します。 |
-| [BillerInfoUrl](../../aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl/) { get; set; } | サインアップに関して請求者が顧客に求めている追加情報の、人間が判読できる説明の URL を取得または設定します。 |
-| [BillPublisher](../../aspose.finance.ofx.billerdirectory/billerinfo/billpublisher/) { get; set; } | 請求書発行者の正式な標準名を取得または設定します。 |
-| [City](../../aspose.finance.ofx.billerdirectory/billerinfo/city/) { get; set; } | 請求元の都市を取得または設定します。 |
-| [Country](../../aspose.finance.ofx.billerdirectory/billerinfo/country/) { get; set; } | 請求元の国を取得または設定します。 ISO/DIS-3166. の 3 文字の国コード |
-| [HelpMessage](../../aspose.finance.ofx.billerdirectory/billerinfo/helpmessage/) { get; set; } | 顧客がアカウント番号を入力するのを支援するためにクライアントが表示できる人間が判読できるメッセージを取得または設定します。 |
-| [Logo](../../aspose.finance.ofx.billerdirectory/billerinfo/logo/) { get; set; } | ビラーのロゴの URL を取得または設定します。 |
-| [Name](../../aspose.finance.ofx.billerdirectory/billerinfo/name/) { get; set; } | ビラーの名前を取得または設定します。 |
-| [PaymentInstruments](../../aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/) { get; set; } | のコレクションを取得または設定します[`PaymentInstrument`](../paymentinstrument/). |
-| [Phone](../../aspose.finance.ofx.billerdirectory/billerinfo/phone/) { get; set; } | 顧客情報用の請求元の電話番号を取得または設定します (電子請求情報用の特別な番号が存在する場合は、その番号を使用します)。 |
-| [PostalCode](../../aspose.finance.ofx.billerdirectory/billerinfo/postalcode/) { get; set; } | 請求元の郵便番号を取得または設定します。 |
-| [Restrict](../../aspose.finance.ofx.billerdirectory/billerinfo/restrict/) { get; set; } | このビラーに誰がサインアップできるかについての制限について、人間が判読できる説明を取得または設定します。 |
-| [StandardIndustrialClassification](../../aspose.finance.ofx.billerdirectory/billerinfo/standardindustrialclassification/) { get; set; } | 請求元の標準産業分類コードを取得または設定します。 |
-| [State](../../aspose.finance.ofx.billerdirectory/billerinfo/state/) { get; set; } | ビラーの状態を取得または設定します。 |
-| [Validate](../../aspose.finance.ofx.billerdirectory/billerinfo/validate/) { get; set; } | 検証用の URL を取得または設定します。 |
+| [AccountEditMask](../../aspose.finance.ofx.billerdirectory/billerinfo/accounteditmask) { get; set; } | 口座番号形式を説明する代替文字列を取得または設定します。 |
+| [AccountFormat](../../aspose.finance.ofx.billerdirectory/billerinfo/accountformat) { get; set; } | 口座番号形式を説明する正規表現を取得または設定します。 |
+| [Address1](../../aspose.finance.ofx.billerdirectory/billerinfo/address1) { get; set; } | 請求者の住所行 1 を取得または設定します。 |
+| [Address2](../../aspose.finance.ofx.billerdirectory/billerinfo/address2) { get; set; } | 請求者の住所行 2 を取得または設定します。 |
+| [Address3](../../aspose.finance.ofx.billerdirectory/billerinfo/address3) { get; set; } | 請求者の住所行 3 を取得または設定します。 |
+| [BillerId](../../aspose.finance.ofx.billerdirectory/billerinfo/billerid) { get; set; } | この請求書発行者におけるこの請求者のIDを取得または設定します。 |
+| [BillerInfoUrl](../../aspose.finance.ofx.billerdirectory/billerinfo/billerinfourl) { get; set; } | 請求者がサインアップに関して顧客に提供したい追加情報の人間が読める説明の URL を取得または設定します。 |
+| [BillPublisher](../../aspose.finance.ofx.billerdirectory/billerinfo/billpublisher) { get; set; } | 請求書発行者の公式標準名を取得または設定します。 |
+| [City](../../aspose.finance.ofx.billerdirectory/billerinfo/city) { get; set; } | 請求者の市を取得または設定します。 |
+| [Country](../../aspose.finance.ofx.billerdirectory/billerinfo/country) { get; set; } | 請求者の国を取得または設定します。ISO/DIS-3166 の3文字国コードです。 |
+| [HelpMessage](../../aspose.finance.ofx.billerdirectory/billerinfo/helpmessage) { get; set; } | クライアントが顧客の口座番号入力を支援するために表示できる人間が読めるメッセージを取得または設定します。 |
+| [Logo](../../aspose.finance.ofx.billerdirectory/billerinfo/logo) { get; set; } | 請求者のロゴの URL を取得または設定します。 |
+| [Name](../../aspose.finance.ofx.billerdirectory/billerinfo/name) { get; set; } | 請求者の名前を取得または設定します。 |
+| [PaymentInstruments](../../aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments) { get; set; } | [`PaymentInstrument`](../paymentinstrument) のコレクションを取得または設定します。 |
+| [Phone](../../aspose.finance.ofx.billerdirectory/billerinfo/phone) { get; set; } | 顧客情報用の請求者の電話番号を取得または設定します（電子請求情報用の特別な番号がある場合はその番号を使用してください）。 |
+| [PostalCode](../../aspose.finance.ofx.billerdirectory/billerinfo/postalcode) { get; set; } | 請求者の郵便番号を取得または設定します。 |
+| [Restrict](../../aspose.finance.ofx.billerdirectory/billerinfo/restrict) { get; set; } | この請求者にサインアップできる対象者に関する制限の人間が読める説明を取得または設定します。 |
+| [StandardIndustrialClassification](../../aspose.finance.ofx.billerdirectory/billerinfo/standardindustrialclassification) { get; set; } | 請求者の標準産業分類コードを取得または設定します。 |
+| [State](../../aspose.finance.ofx.billerdirectory/billerinfo/state) { get; set; } | 請求者の州を取得または設定します。 |
+| [Validate](../../aspose.finance.ofx.billerdirectory/billerinfo/validate) { get; set; } | 検証用の URL を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

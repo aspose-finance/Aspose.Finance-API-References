@@ -1,23 +1,23 @@
 ---
-title: StopCheckSyncRequest.StopCheckSyncRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckSyncRequest コンストラクタ. の新しいインスタンスを初期化しますStopCheckSyncRequestclass.
+title: "StopCheckSyncRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StopCheckSyncRequestaspose.finance.ofx.bank/stopchecksyncrequest クラスの新しいインスタンスを初期化します."
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/stopchecksyncrequest/stopchecksyncrequest/
 ---
 ## StopCheckSyncRequest constructor
 
-の新しいインスタンスを初期化します[`StopCheckSyncRequest`](../)class.
+[`StopCheckSyncRequest`](../../stopchecksyncrequest) クラスの新しいインスタンスを初期化します.
 
 ```csharp
 public StopCheckSyncRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../stopchecksyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckSyncRequest](../../stopchecksyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecksyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

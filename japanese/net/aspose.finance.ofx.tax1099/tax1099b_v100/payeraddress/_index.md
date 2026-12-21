@@ -1,24 +1,24 @@
 ---
-title: Tax1099B_V100.PayerAddress
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1099B_V100 財産. を取得または設定しますPayerAddress.
+title: "PayerAddress"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PayerAddressaspose.finance.ofx.tax1099/tax1099b_v100/payeraddress を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.tax1099/tax1099b_v100/payeraddress/
 ---
 ## Tax1099B_V100.PayerAddress property
 
-を取得または設定します`PayerAddress`.
+`PayerAddress` を取得または設定します。
 
 ```csharp
 public PayerAddress PayerAddress { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PayerAddress](../../payeraddress/)
-* class [Tax1099B_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

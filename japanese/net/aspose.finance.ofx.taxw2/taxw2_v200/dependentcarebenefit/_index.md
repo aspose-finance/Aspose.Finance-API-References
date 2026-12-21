@@ -1,23 +1,23 @@
 ---
-title: TaxW2_V200.DependentCareBenefit
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2_V200 財産. 扶養手当を取得または設定します
+title: "DependentCareBenefit"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "扶養者ケア福利厚生を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2_v200/dependentcarebenefit/
 ---
 ## TaxW2_V200.DependentCareBenefit property
 
-扶養手当を取得または設定します。
+扶養者ケア福利厚生を取得または設定します。
 
 ```csharp
 public string DependentCareBenefit { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2_V200](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2_V200](../../taxw2_v200)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v200)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

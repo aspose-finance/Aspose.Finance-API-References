@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.EmailRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxRequestDocument 財産. を取得または設定しますEmailRequestMessageSetV1.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "EmailRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1 を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1/
 ---
 ## OfxRequestDocument.EmailRequestMessageSetV1 property
 
-を取得または設定します`EmailRequestMessageSetV1`.
+`EmailRequestMessageSetV1` を取得または設定します。
 
 ```csharp
 public EmailRequestMessageSetV1 EmailRequestMessageSetV1 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

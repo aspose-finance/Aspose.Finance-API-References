@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Facts
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 財産. のコレクションを取得しますInlineFactインライン XBRL ドキュメント内
+title: "Facts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL ドキュメント内の InlineFactaspose.finance.xbrl.inline/inlinefact のコレクションを取得します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/facts/
 ---
 ## InlineXbrlDocument.Facts property
 
-のコレクションを取得します[`InlineFact`](../../inlinefact/)インライン XBRL ドキュメント内。
+インライン XBRL ドキュメント内の [`InlineFact`](../../inlinefact) のコレクションを取得します。
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineFact](../../inlinefact/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

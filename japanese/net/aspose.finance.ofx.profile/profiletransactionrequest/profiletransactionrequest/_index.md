@@ -1,23 +1,23 @@
 ---
-title: ProfileTransactionRequest.ProfileTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますProfileTransactionRequestclass.
+title: "ProfileTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ProfileTransactionRequestaspose.finance.ofx.profile/profiletransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/profiletransactionrequest/profiletransactionrequest/
 ---
 ## ProfileTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`ProfileTransactionRequest`](../)class.
+[`ProfileTransactionRequest`](../../profiletransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ProfileTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileTransactionRequest](../../profiletransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

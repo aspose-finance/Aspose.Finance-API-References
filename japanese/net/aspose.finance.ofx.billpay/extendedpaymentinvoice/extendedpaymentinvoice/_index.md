@@ -1,23 +1,23 @@
 ---
-title: ExtendedPaymentInvoice.ExtendedPaymentInvoice
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtendedPaymentInvoice コンストラクタ. の新しいインスタンスを初期化しますExtendedPaymentInvoiceclass.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスの ExtendedPaymentInvoiceaspose.finance.ofx.billpay/extendedpaymentinvoice クラスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/extendedpaymentinvoice/
 ---
 ## ExtendedPaymentInvoice constructor
 
-の新しいインスタンスを初期化します[`ExtendedPaymentInvoice`](../)class.
+新しいインスタンスの [`ExtendedPaymentInvoice`](../../extendedpaymentinvoice) クラスを初期化します。
 
 ```csharp
 public ExtendedPaymentInvoice()
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtendedPaymentInvoice](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../extendedpaymentinvoice/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpaymentinvoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

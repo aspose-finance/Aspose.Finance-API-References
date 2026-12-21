@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.UpdateDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerRequest 財産. 前回のクエリでサーバーから報告されたビラー エントリの最終変更日時を取得または設定します
+title: "UpdateDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが前回のクエリで報告した、任意の請求者エントリの最終変更日時を取得または設定します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillerrequest/updatedate/
 ---
 ## FindBillerRequest.UpdateDate property
 
-前回のクエリでサーバーから報告されたビラー エントリの最終変更日時を取得または設定します。
+サーバーが前回のクエリで報告した、任意の請求者エントリの最終変更日時を取得または設定します。
 
 ```csharp
 public string UpdateDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

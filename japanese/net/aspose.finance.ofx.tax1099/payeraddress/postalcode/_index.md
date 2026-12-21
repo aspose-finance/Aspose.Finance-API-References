@@ -1,7 +1,7 @@
 ---
-title: PayerAddress.PostalCode
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayerAddress 財産. 支払人の郵便番号を取得または設定します
+title: "郵便番号"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払人の郵便番号を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.tax1099/payeraddress/postalcode/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.tax1099/payeraddress/postalcode/
 public string PostalCode { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PayerAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

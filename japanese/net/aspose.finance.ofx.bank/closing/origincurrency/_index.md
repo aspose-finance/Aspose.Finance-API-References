@@ -1,24 +1,24 @@
 ---
-title: Closing.OriginCurrency
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. Origin を取得または設定しますCurrency.
+title: "OriginCurrency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Origin Currencyaspose.finance.ofx.bank/closing/currency を取得または設定します。"
 type: docs
 weight: 170
 url: /ja/net/aspose.finance.ofx.bank/closing/origincurrency/
 ---
 ## Closing.OriginCurrency property
 
-Origin を取得または設定します[`Currency`](../currency/).
+取得または設定します 元 [`Currency`](../currency)。
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

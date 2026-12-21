@@ -1,7 +1,7 @@
 ---
-title: ElementList.Item
-second_title: Aspose.Finance for .NET API リファレンス
-description: ElementList 財産. リスト内の指定されたインデックスにある要素を取得します
+title: "Item"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "リスト内の指定されたインデックスにある要素を取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.dom/elementlist/item/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.finance.xbrl.dom/elementlist/item/
 public Element this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | 要素のゼロから始まるインデックス。 |
+| index | 要素のゼロベースインデックスです。 |
 
 ### 戻り値
 
-指定されたインデックスの要素。
+指定されたインデックスの要素です。
 
-### 関連項目
+### 参照
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

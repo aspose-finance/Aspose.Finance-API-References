@@ -1,7 +1,7 @@
 ---
-title: MessageSetCore.RecoverFileError
-second_title: Aspose.Finance for .NET API リファレンス
-description: MessageSetCore 財産. サーバーがファイルベースのエラー回復をサポートするかどうかを取得または設定します
+title: "RecoverFileError"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーがファイルベースのエラー回復をサポートするかどうかを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.profile/messagesetcore/recoverfileerror/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.profile/messagesetcore/recoverfileerror/
 public bool RecoverFileError { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MessageSetCore](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

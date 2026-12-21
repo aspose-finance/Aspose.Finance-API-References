@@ -1,7 +1,7 @@
 ---
-title: CharacterData.AppendData
-second_title: Aspose.Finance for .NET API リファレンス
-description: CharacterData 方法. ノードの文字データの末尾に文字列を追加します
+title: "AppendData"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ノードの文字データの末尾に文字列を追加します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl.dom/characterdata/appenddata/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.finance.xbrl.dom/characterdata/appenddata/
 public virtual void AppendData(string data)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| value | String | コンテンツデータ。 |
+| value | String | コンテンツ データ。 |
 
-### 関連項目
+### 参照
 
-* class [CharacterData](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum ServiceStatusEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.ServiceStatusEnum 列挙. サービスステータス enum
+title: "ServiceStatusEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サービスステータス列挙型"
 type: docs
 weight: 5270
 url: /ja/net/aspose.finance.ofx/servicestatusenum/
 ---
 ## ServiceStatusEnum enumeration
 
-サービスステータス enum
+サービスステータス列挙型
 
 ```csharp
 public enum ServiceStatusEnum
@@ -16,15 +16,15 @@ public enum ServiceStatusEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| AVAIL | `0` | 利用可能ですが、まだリクエストされていません |
-| PEND | `1` | リクエストされましたが、まだ利用できません |
+| AVAIL | `0` | 利用可能だが、まだ要求されていません |
+| PEND | `1` | 要求済みだが、まだ利用できません |
 | ACTIVE | `2` | 使用中 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

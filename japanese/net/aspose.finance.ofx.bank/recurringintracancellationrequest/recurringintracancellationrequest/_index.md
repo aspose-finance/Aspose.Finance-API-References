@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraCancellationRequest.RecurringIntraCancellationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraCancellationRequest コンストラクタ. の新しいインスタンスを初期化しますRecurringIntraCancellationRequestclass.
+title: "RecurringIntraCancellationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringIntraCancellationRequestaspose.finance.ofx.bank/recurringintracancellationrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/recurringintracancellationrequest/recurringintracancellationrequest/
 ---
 ## RecurringIntraCancellationRequest constructor
 
-の新しいインスタンスを初期化します[`RecurringIntraCancellationRequest`](../)class.
+`[`RecurringIntraCancellationRequest`](../../recurringintracancellationrequest)` クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RecurringIntraCancellationRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringIntraCancellationRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintracancellationrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationRequest](../../recurringintracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

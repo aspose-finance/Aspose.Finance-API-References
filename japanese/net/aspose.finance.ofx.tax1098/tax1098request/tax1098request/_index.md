@@ -1,23 +1,23 @@
 ---
-title: Tax1098Request.Tax1098Request
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098Request コンストラクタ. の新しいインスタンスを初期化しますTax1098Requestclass.
+title: "Tax1098Request"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Tax1098Requestaspose.finance.ofx.tax1098/tax1098request クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098request/tax1098request/
 ---
 ## Tax1098Request constructor
 
-の新しいインスタンスを初期化します[`Tax1098Request`](../)class.
+[`Tax1098Request`](../../tax1098request) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Tax1098Request()
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098Request](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098request/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098Request](../../tax1098request)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098request)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,31 +1,31 @@
 ---
-title: Concept.GetLabel
-second_title: Aspose.Finance for .NET API リファレンス
-description: Concept 方法. ラベル リンクからコンセプトのラベルを取得します
+title: "GetLabel"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ラベルリンクから概念のラベルを取得します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.xbrl/concept/getlabel/
 ---
 ## Concept.GetLabel method
 
-ラベル リンクからコンセプトのラベルを取得します。
+ラベルリンクから概念のラベルを取得します。
 
 ```csharp
 public string GetLabel(string preferredLabel)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | preferredLabel | String | 優先ラベル。 |
 
 ### 戻り値
 
-コンセプトレーベル。
+概念ラベル。
 
-### 関連項目
+### 参照
 
-* class [Concept](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../concept/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

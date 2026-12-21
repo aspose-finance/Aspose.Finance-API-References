@@ -1,14 +1,14 @@
 ---
-title: Enum SubAccountEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.SubAccountEnum 列挙. サブアカウントの種類 enum.
+title: "SubAccountEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サブアカウントタイプ列挙型。"
 type: docs
 weight: 3570
 url: /ja/net/aspose.finance.ofx.investment/subaccountenum/
 ---
 ## SubAccountEnum enumeration
 
-サブアカウントの種類 enum.
+サブアカウントタイプ列挙型。
 
 ```csharp
 public enum SubAccountEnum
@@ -16,16 +16,16 @@ public enum SubAccountEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| CASH | `0` | キャッシュ |
-| MARGIN | `1` | マージン |
-| SHORT | `2` | ショート |
+| CASH | `0` | 現金 |
+| MARGIN | `1` | 証拠金 |
+| SHORT | `2` | Short |
 | OTHER | `3` | その他 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

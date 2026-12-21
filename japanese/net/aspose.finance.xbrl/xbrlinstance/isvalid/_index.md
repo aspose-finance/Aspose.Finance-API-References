@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.IsValid
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 方法. この XBRL インスタンスが有効かどうかをチェックします
+title: "IsValid"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この XBRL インスタンスが有効かどうかをチェックします。"
 type: docs
 weight: 240
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/isvalid/
@@ -16,12 +16,12 @@ public bool IsValid()
 
 ### 戻り値
 
-有効な場合は true、そうでない場合は false を返します。
+有効な場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

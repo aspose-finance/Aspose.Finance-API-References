@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.City
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtBankDescription 財産. 銀行の都市を取得または設定します
+title: "市"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行の市を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.wiretransfer/extbankdescription/city/
 ---
 ## ExtBankDescription.City property
 
-銀行の都市を取得または設定します。
+取得または設定します 銀行の市区町村。
 
 ```csharp
 public string City { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtBankDescription](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

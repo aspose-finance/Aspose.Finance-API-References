@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.PresentmentDlvProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDlvProfile コンストラクタ. の新しいインスタンスを初期化しますPresentmentDlvProfileclass.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvprofile クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/presentmentdlvprofile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile constructor
 
-の新しいインスタンスを初期化します[`PresentmentDlvProfile`](../)class.
+[`PresentmentDlvProfile`](../../presentmentdlvprofile) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PresentmentDlvProfile()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDlvProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

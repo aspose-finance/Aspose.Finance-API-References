@@ -1,23 +1,23 @@
 ---
-title: EscrowAmount.EscrowPmi
-second_title: Aspose.Finance for .NET API リファレンス
-description: EscrowAmount 財産. エスクローに確保されている PMI の量を取得または設定します
+title: "EscrowPmi"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Escrow に確保された PMI の金額を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/escrowamount/escrowpmi/
 ---
 ## EscrowAmount.EscrowPmi property
 
-エスクローに確保されている PMI の量を取得または設定します。
+Escrow に確保された PMI の金額を取得または設定します。
 
 ```csharp
 public string EscrowPmi { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EscrowAmount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../escrowamount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

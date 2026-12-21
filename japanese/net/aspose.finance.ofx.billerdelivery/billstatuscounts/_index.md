@@ -1,35 +1,35 @@
 ---
-title: Class BillStatusCounts
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusCounts クラス. 請求ステータス カウント class.
+title: "BillStatusCounts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求ステータスカウントクラス。"
 type: docs
 weight: 1480
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatuscounts/
 ---
 ## BillStatusCounts class
 
-請求ステータス カウント class.
+請求ステータスカウントクラス。
 
 ```csharp
 public class BillStatusCounts
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillStatusCounts](billstatuscounts/)() | の新しいインスタンスを初期化します`BillStatusCounts`class. |
+| [BillStatusCounts](billstatuscounts)() | [`BillStatusCounts`](../billstatuscounts) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/) { get; set; } | 請求ステータス コードを取得または設定します。 |
-| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count/) { get; set; } | 指定された請求書ステータス コードを持つ請求書の数を取得または設定します。 |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode) { get; set; } | 請求ステータスコードを取得または設定します。 |
+| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count) { get; set; } | 指定された請求ステータスコードの請求書の数を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

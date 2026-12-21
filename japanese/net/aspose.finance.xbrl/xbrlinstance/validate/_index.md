@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.Validate
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 方法. この XBRL インスタンスを検証します
+title: "検証"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この XBRL インスタンスを検証します。"
 type: docs
 weight: 250
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/validate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/xbrlinstance/validate/
 public void Validate()
 ```
 
-### 関連項目
+### 参照
 
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

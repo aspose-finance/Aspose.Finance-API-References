@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.CreateHtmlElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 方法. Html 要素を作成します
+title: "CreateHtmlElement"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Html 要素を作成します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/createhtmlelement/
@@ -14,20 +14,20 @@ Html 要素を作成します。
 public HTMLElement CreateHtmlElement(string name, string prefix = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | name | String | Html 要素のローカル名。 |
-| prefix | String | Html 要素のプレフィックス。 |
+| プレフィックス | String | Html 要素のプレフィックス。 |
 
 ### 戻り値
 
 作成された Html 要素。
 
-### 関連項目
+### 参照
 
-* class [HTMLElement](../../../aspose.finance.xbrl.dom.html/htmlelement/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [HTMLElement](../../../aspose.finance.xbrl.dom.html/htmlelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

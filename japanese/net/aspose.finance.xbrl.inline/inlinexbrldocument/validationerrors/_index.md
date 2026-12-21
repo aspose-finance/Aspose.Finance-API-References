@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.ValidationErrors
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 財産. のコレクションを取得しますValidationErrorインライン XBRL ドキュメント内
+title: "検証エラー"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL ドキュメント内の ValidationErroraspose.finance.xbrl.validator/validationerror のコレクションを取得します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/validationerrors/
 ---
 ## InlineXbrlDocument.ValidationErrors property
 
-のコレクションを取得します[`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror/)インライン XBRL ドキュメント内。
+インライン XBRL ドキュメント内の [`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror) のコレクションを取得します。
 
 ```csharp
 public List<ValidationError> ValidationErrors { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class BuyOther
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.BuyOther クラス. 投資購入その他のトランザクション クラス.
+title: "BuyOther"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資買いその他取引クラス。"
 type: docs
 weight: 2720
 url: /ja/net/aspose.finance.ofx.investment/buyother/
 ---
 ## BuyOther class
 
-投資購入その他のトランザクション クラス.
+投資買いその他取引クラス。
 
 ```csharp
 public class BuyOther : AbstractInvestmentBuyTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BuyOther](buyother/)() | の新しいインスタンスを初期化します`BuyOther`class. |
+| [BuyOther](buyother)() | [`BuyOther`](../buyother) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | を取得または設定します[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/). |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | 取得または設定します [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy) 。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,36 +1,36 @@
 ---
-title: Class PaymentMailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentMailResponse クラス. 支払いメール応答クラス.
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払いメールレスポンスクラス。"
 type: docs
 weight: 1130
 url: /ja/net/aspose.finance.ofx.billpay/paymentmailresponse/
 ---
 ## PaymentMailResponse class
 
-支払いメール応答クラス.
+支払いメールレスポンスクラス。
 
 ```csharp
 public class PaymentMailResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentMailResponse](paymentmailresponse/)() | の新しいインスタンスを初期化します`PaymentMailResponse`class. |
+| [PaymentMailResponse](paymentmailresponse)() | [`PaymentMailResponse`](../paymentmailresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail/) { get; set; } | を取得または設定します[`Mail`](./mail/). |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo/) { get; set; } | を取得または設定します[`PaymentInfo`](./paymentinfo/). |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid/) { get; set; } | 通信の対象となる支払いのトランザクション ID を取得または設定します。 |
+| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail) { get; set; } | [`Mail`](./mail) を取得または設定します。 |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo) を取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid) { get; set; } | 通信の対象となる支払いの取引 ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

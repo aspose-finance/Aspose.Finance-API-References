@@ -1,23 +1,23 @@
 ---
-title: InterCancellationResponse.InterCancellationResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterCancellationResponse コンストラクタ. の新しいインスタンスを初期化しますInterCancellationResponseclass.
+title: "InterCancellationResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterCancellationResponseaspose.finance.ofx.intertransfer/intercancellationresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/intercancellationresponse/intercancellationresponse/
 ---
 ## InterCancellationResponse constructor
 
-の新しいインスタンスを初期化します[`InterCancellationResponse`](../)class.
+[`InterCancellationResponse`](../../intercancellationresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InterCancellationResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterCancellationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterCancellationResponse](../../intercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

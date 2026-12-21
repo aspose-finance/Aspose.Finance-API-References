@@ -1,24 +1,24 @@
 ---
-title: InlineNonfraction.SchemaConcept
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonfraction 財産. の概念を取得しますInlineNonfraction.
+title: "SchemaConcept"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得します InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction の概念を。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept/
 ---
 ## InlineNonfraction.SchemaConcept property
 
-の概念を取得します[`InlineNonfraction`](../).
+取得します [`InlineNonfraction`](../../inlinenonfraction) の概念を。
 
 ```csharp
 public Concept SchemaConcept { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineNonfraction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

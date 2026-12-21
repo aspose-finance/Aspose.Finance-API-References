@@ -1,23 +1,23 @@
 ---
-title: AccountInfoTransactionRequest.AccountInfoTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountInfoTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますAccountInfoTransactionRequestclass.
+title: "AccountInfoTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AccountInfoTransactionRequestaspose.finance.ofx.signup/accountinfotransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinfotransactionrequest/
 ---
 ## AccountInfoTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`AccountInfoTransactionRequest`](../)class.
+[`AccountInfoTransactionRequest`](../../accountinfotransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public AccountInfoTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountInfoTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountInfoTransactionRequest](../../accountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

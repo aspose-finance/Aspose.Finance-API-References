@@ -1,7 +1,7 @@
 ---
-title: XbrlDocument.Save
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlDocument 方法. XBRL ファイルを作成しディスクに保存します
+title: "保存"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL ファイルを作成し、ディスクに保存します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl/xbrldocument/save/
@@ -14,15 +14,15 @@ XBRL ファイルを作成し、ディスクに保存します。
 public void Save(string fileName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | 作成されたファイルの名前。 |
+| fileName | String | 作成されたファイルの名前です。 |
 
-### 関連項目
+### 参照
 
-* class [XbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -34,17 +34,17 @@ XbrlDocument をディスクに保存します。
 public void Save(string fileName, SaveOptions saveOptions)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | ファイル名。 |
-| saveOptions | SaveOptions | 保存オプション。 |
+| fileName | String | ファイル名です。 |
+| saveOptions | SaveOptions | 保存オプションです。 |
 
-### 関連項目
+### 参照
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
@@ -56,16 +56,16 @@ XbrlDocument をストリームに保存します。
 public void Save(Stream stream, SaveOptions saveOptions)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | ファイル ストリーム。 |
-| saveOptions | SaveOptions | 保存オプション。 |
+| ストリーム | ストリーム | ファイルストリームです。 |
+| saveOptions | SaveOptions | 保存オプションです。 |
 
-### 関連項目
+### 参照
 
-* class [SaveOptions](../../saveoptions/)
-* class [XbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

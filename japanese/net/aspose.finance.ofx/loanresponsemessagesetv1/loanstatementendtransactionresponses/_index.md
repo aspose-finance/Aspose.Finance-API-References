@@ -1,24 +1,24 @@
 ---
-title: LoanResponseMessageSetV1.LoanStatementEndTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanResponseMessageSetV1 財産. のコレクションを取得または設定しますLoanStatementEndTransactionResponse.
+title: "LoanStatementEndTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanStatementEndTransactionResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses/
 ---
 ## LoanResponseMessageSetV1.LoanStatementEndTransactionResponses property
 
-のコレクションを取得または設定します[`LoanStatementEndTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/).
+[`LoanStatementEndTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<LoanStatementEndTransactionResponse> LoanStatementEndTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanStatementEndTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/)
-* class [LoanResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanStatementEndTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementendtransactionresponse)
+* class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: Class SaveOptions
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.SaveOptions クラス. 保存オプションを表します
+title: "SaveOptions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "保存オプションを表します。"
 type: docs
 weight: 8050
 url: /ja/net/aspose.finance.xbrl/saveoptions/
@@ -14,24 +14,24 @@ url: /ja/net/aspose.finance.xbrl/saveoptions/
 public class SaveOptions : IOConfig
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SaveOptions](saveoptions/)() | デフォルトのコンストラクター。 |
+| [SaveOptions](saveoptions)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat/) { get; set; } | 保存ファイル形式を取得および設定します。 |
-| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/) { get; set; } | ローカル リンクベース ファイルを保存フォルダーにコピーするかどうかを取得または設定します。 |
-| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/) { get; set; } | ローカル スキーマ ファイルを保存フォルダーにコピーするかどうかを取得または設定します。 |
+| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat) { get; set; } | 取得および設定します 保存ファイル形式。 |
+| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder) { get; set; } | ローカルのリンクベースファイルを保存フォルダーにコピーするかどうかを取得または設定します。 |
+| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder) { get; set; } | ローカルのスキーマファイルを保存フォルダーにコピーするかどうかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [IOConfig](../ioconfig/)
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* class [IOConfig](../ioconfig)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

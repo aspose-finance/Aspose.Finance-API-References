@@ -1,24 +1,24 @@
 ---
-title: PayeeModResponse.Payee
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeModResponse 財産. を取得または設定しますPayee変更された情報.
+title: "受取人"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します、変更された Payeeaspose.finance.ofx.billpay/payeemodresponse/payee 情報を。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/payeemodresponse/payee/
 ---
 ## PayeeModResponse.Payee property
 
-を取得または設定します`Payee`変更された情報.
+取得または設定します、変更された `Payee` 情報を。
 
 ```csharp
 public Payee Payee { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Payee](../../../aspose.finance.ofx/payee/)
-* class [PayeeModResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Payee](../../../aspose.finance.ofx/payee)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.MiddleName
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollRequest 財産. ユーザーのミドル ネームを取得または設定します
+title: "ミドルネーム"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザーのミドルネームを取得または設定します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.ofx.signup/enrollrequest/middlename/
 ---
 ## EnrollRequest.MiddleName property
 
-ユーザーのミドル ネームを取得または設定します。
+ユーザーのミドルネームを取得または設定します。
 
 ```csharp
 public string MiddleName { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EnrollRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: AbstractPositionBase.InvestmentPosition
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractPositionBase 財産. を取得または設定しますInvestmentPosition.
+title: "InvestmentPosition"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition."
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/abstractpositionbase/investmentposition/
 ---
 ## AbstractPositionBase.InvestmentPosition property
 
-を取得または設定します`InvestmentPosition`.
+取得または設定します `InvestmentPosition`.
 
 ```csharp
 public InvestmentPosition InvestmentPosition { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentPosition](../../investmentposition/)
-* class [AbstractPositionBase](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../abstractpositionbase/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* class [AbstractPositionBase](../../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractpositionbase)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

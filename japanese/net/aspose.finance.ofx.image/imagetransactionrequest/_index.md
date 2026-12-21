@@ -1,39 +1,39 @@
 ---
-title: Class ImageTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Image.ImageTransactionRequest クラス. 画像トランザクションリクエストクラス.
+title: "ImageTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "画像取引リクエストクラス。"
 type: docs
 weight: 2300
 url: /ja/net/aspose.finance.ofx.image/imagetransactionrequest/
 ---
 ## ImageTransactionRequest class
 
-画像トランザクションリクエストクラス.
+画像取引リクエストクラス。
 
 ```csharp
 public class ImageTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ImageTransactionRequest](imagetransactionrequest/)() | の新しいインスタンスを初期化します`ImageTransactionRequest`class. |
+| [ImageTransactionRequest](imagetransactionrequest)() | [`ImageTransactionRequest`](../imagetransactionrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest/) { get; set; } | を取得または設定します[`ImageRequest`](./imagerequest/). |
-| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [ImageRequest](../../aspose.finance.ofx.image/imagetransactionrequest/imagerequest) { get; set; } | 取得または設定します [`ImageRequest`](./imagerequest) を。 |
+| [OfxExtension](../../aspose.finance.ofx.image/imagetransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PresentationLinkbaseRef.Links
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentationLinkbaseRef 財産. のコレクションを取得しますPresentationLink.
+title: "リンク"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentationLinkaspose.finance.xbrl/presentationlink のコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/presentationlinkbaseref/links/
 ---
 ## PresentationLinkbaseRef.Links property
 
-のコレクションを取得します[`PresentationLink`](../../presentationlink/).
+[`PresentationLink`](../../presentationlink) のコレクションを取得します。
 
 ```csharp
 public List<PresentationLink> Links { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentationLink](../../presentationlink/)
-* class [PresentationLinkbaseRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../presentationlinkbaseref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* class [PresentationLinkbaseRef](../../presentationlinkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../presentationlinkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

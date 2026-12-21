@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndResponse.InvestmentAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementEndResponse 財産. の from を取得または設定しますInvestmentAccount.
+title: "InvestmentAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentAccountaspose.finance.ofx/investmentaccount の from を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/investmentstatementendresponse/investmentaccountfrom/
 ---
 ## InvestmentStatementEndResponse.InvestmentAccountFrom property
 
-の from を取得または設定します[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount/).
+[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) の from を取得または設定します。
 
 ```csharp
 public InvestmentAccount InvestmentAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount/)
-* class [InvestmentStatementEndResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

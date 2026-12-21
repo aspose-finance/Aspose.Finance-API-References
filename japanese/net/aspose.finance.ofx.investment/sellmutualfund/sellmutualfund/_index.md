@@ -1,23 +1,23 @@
 ---
-title: SellMutualFund.SellMutualFund
-second_title: Aspose.Finance for .NET API リファレンス
-description: SellMutualFund コンストラクタ. の新しいインスタンスを初期化しますSellMutualFundclass.
+title: "SellMutualFund"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SellMutualFundaspose.finance.ofx.investment/sellmutualfund クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/sellmutualfund/sellmutualfund/
 ---
 ## SellMutualFund constructor
 
-の新しいインスタンスを初期化します[`SellMutualFund`](../)class.
+[`SellMutualFund`](../../sellmutualfund) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SellMutualFund()
 ```
 
-### 関連項目
+### 参照
 
-* class [SellMutualFund](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

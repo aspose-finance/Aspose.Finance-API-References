@@ -1,14 +1,14 @@
 ---
-title: Enum XlinkType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.XlinkType 列挙. Xlink タイプ enum.
+title: "XlinkType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Xlink タイプ列挙型です。"
 type: docs
 weight: 8280
 url: /ja/net/aspose.finance.xbrl/xlinktype/
 ---
 ## XlinkType enumeration
 
-Xlink タイプ enum.
+Xlink タイプ列挙型です。
 
 ```csharp
 public enum XlinkType
@@ -16,19 +16,19 @@ public enum XlinkType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Unspecified | `0` | 不明なリンク タイプです。 |
-| Simple | `1` | 「単純な」リンクタイプ. |
-| Extended | `2` | 「拡張」リンク タイプ。 |
-| Locator | `3` | 「ロケータ」リンク タイプ。 |
-| Arc | `4` | 「アーク」リンク タイプ。 |
-| Resource | `5` | 「リソース」リンク タイプ。 |
-| Title | `6` | 「タイトル」リンクタイプ. |
+| Unspecified | `0` | 不明なリンクタイプです。 |
+| Simple | `1` | 「simple」リンクタイプです。 |
+| Extended | `2` | 「extended」リンクタイプです。 |
+| Locator | `3` | 「locator」リンクタイプです。 |
+| Arc | `4` | 「arc」リンクタイプです。 |
+| Resource | `5` | 「resource」リンクタイプです。 |
+| Title | `6` | 「title」リンクタイプです。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

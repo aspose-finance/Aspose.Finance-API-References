@@ -1,23 +1,23 @@
 ---
-title: BankTransactionList.BankTransactionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankTransactionList コンストラクタ. の新しいインスタンスを初期化しますBankTransactionListclass.
+title: "BankTransactionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankTransactionListaspose.finance.ofx/banktransactionlist クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/banktransactionlist/banktransactionlist/
 ---
 ## BankTransactionList constructor
 
-の新しいインスタンスを初期化します[`BankTransactionList`](../)class.
+[`BankTransactionList`](../../banktransactionlist) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public BankTransactionList()
 ```
 
-### 関連項目
+### 参照
 
-* class [BankTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx](../../banktransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankTransactionList](../../banktransactionlist)
+* namespace [Aspose.Finance.Ofx](../../banktransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

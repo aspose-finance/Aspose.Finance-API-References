@@ -1,23 +1,23 @@
 ---
-title: Balance.Name
-second_title: Aspose.Finance for .NET API リファレンス
-description: Balance 財産. 天びんの名前を取得または設定します
+title: "名前"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "残高名を取得または設定します"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx/balance/name/
 ---
 ## Balance.Name property
 
-天びんの名前を取得または設定します
+残高名を取得または設定します
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Balance](../)
-* 名前空間 [Aspose.Finance.Ofx](../../balance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

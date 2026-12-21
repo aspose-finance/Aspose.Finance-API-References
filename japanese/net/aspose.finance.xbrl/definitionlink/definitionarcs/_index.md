@@ -1,24 +1,24 @@
 ---
-title: DefinitionLink.DefinitionArcs
-second_title: Aspose.Finance for .NET API リファレンス
-description: DefinitionLink 財産. のコレクションを取得しますDefinitionArc.
+title: "DefinitionArcs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "DefinitionArcaspose.finance.xbrl/definitionarc のコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/definitionlink/definitionarcs/
 ---
 ## DefinitionLink.DefinitionArcs property
 
-のコレクションを取得します[`DefinitionArc`](../../definitionarc/).
+[`DefinitionArc`](../../definitionarc) のコレクションを取得します。
 
 ```csharp
 public List<DefinitionArc> DefinitionArcs { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [DefinitionArc](../../definitionarc/)
-* class [DefinitionLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../definitionlink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [DefinitionArc](../../definitionarc)
+* class [DefinitionLink](../../definitionlink)
+* namespace [Aspose.Finance.Xbrl](../../definitionlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

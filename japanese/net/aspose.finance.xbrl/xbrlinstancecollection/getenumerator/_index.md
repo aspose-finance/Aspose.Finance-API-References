@@ -1,7 +1,7 @@
 ---
-title: XbrlInstanceCollection.GetEnumerator
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstanceCollection 方法. コレクションを反復処理する列挙子を返します
+title: "GetEnumerator"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクションを反復処理する列挙子を返します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl/xbrlinstancecollection/getenumerator/
@@ -16,13 +16,13 @@ public IEnumerator<XbrlInstance> GetEnumerator()
 
 ### 戻り値
 
-コレクションを反復処理するために使用できる列挙子。
+コレクションを反復処理するために使用できる列挙子です。
 
-### 関連項目
+### 参照
 
-* class [XbrlInstance](../../xbrlinstance/)
-* class [XbrlInstanceCollection](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

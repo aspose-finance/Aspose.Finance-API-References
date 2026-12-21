@@ -1,37 +1,37 @@
 ---
-title: Class ImageMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.ImageMessageSetV1 クラス. イメージ メッセージ セットのバージョン 1.
+title: "ImageMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "画像メッセージセット バージョン1です。"
 type: docs
 weight: 4530
 url: /ja/net/aspose.finance.ofx.profile/imagemessagesetv1/
 ---
 ## ImageMessageSetV1 class
 
-イメージ メッセージ セットのバージョン 1.
+画像メッセージセット バージョン1です。
 
 ```csharp
 public class ImageMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ImageMessageSetV1](imagemessagesetv1/)() | の新しいインスタンスを初期化します`ImageMessageSetV1`class. |
+| [ImageMessageSetV1](imagemessagesetv1)() | [`ImageMessageSetV1`](../imagemessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/) { get; set; } | ServerDate (ステートメント イメージの場合) または PostedDate (トランザクション イメージの場合) から、イメージが利用可能になる既定のカレンダー日数を取得または設定します。 |
-| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl/) { get; set; } | イメージが利用可能になった後、イメージがホスト上で利用可能であるデフォルトのカレンダー日数を取得または設定します。 |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
+| [DefaultImageDelay](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay) { get; set; } | 画像が利用可能になるまでの、ServerDate（ステートメント画像用）または PostedDate（取引画像用）からのデフォルトの日数を取得または設定します。 |
+| [DefaultImageTtl](../../aspose.finance.ofx.profile/imagemessagesetv1/defaultimagettl) { get; set; } | 画像が利用可能になった後、ホスト上で画像が利用可能であり続けるデフォルトの日数を取得または設定します。 |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

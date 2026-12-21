@@ -1,23 +1,23 @@
 ---
-title: LastPmtInfoType.LastPaymentAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LastPmtInfoType 財産. アカウントで受け取った支払い額を取得または設定します
+title: "LastPaymentAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するアカウントに受領された支払い額。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/
 ---
 ## LastPmtInfoType.LastPaymentAmount property
 
-アカウントで受け取った支払い額を取得または設定します。
+取得または設定するアカウントに受領された支払い額。
 
 ```csharp
 public string LastPaymentAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LastPmtInfoType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

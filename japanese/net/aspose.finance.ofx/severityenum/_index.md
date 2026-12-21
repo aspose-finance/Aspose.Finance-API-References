@@ -1,14 +1,14 @@
 ---
-title: Enum SeverityEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SeverityEnum 列挙. 重大度 enum.
+title: "SeverityEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "重大度列挙型。"
 type: docs
 weight: 5280
 url: /ja/net/aspose.finance.ofx/severityenum/
 ---
 ## SeverityEnum enumeration
 
-重大度 enum.
+重大度列挙型。
 
 ```csharp
 public enum SeverityEnum
@@ -16,15 +16,15 @@ public enum SeverityEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | INFO | `0` | 情報のみ |
-| WARN | `1` | リクエストで何らかの問題が発生しましたが、有効なレスポンスがまだ存在しています. |
-| ERROR | `2` | 応答できないほど深刻な問題。 |
+| WARN | `1` | リクエストに問題が発生しましたが、有効なレスポンスはまだ存在します。 |
+| ERROR | `2` | レスポンスを作成できないほど深刻な問題です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: LoanDetailType.LoanInitialNumberPayments
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanDetailType 財産. ローン支払いの初期回数を取得または設定します
+title: "LoanInitialNumberPayments"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "初期ローン支払回数を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/loandetailtype/loaninitialnumberpayments/
 ---
 ## LoanDetailType.LoanInitialNumberPayments property
 
-ローン支払いの初期回数を取得または設定します。
+初期ローン支払回数を取得または設定します。
 
 ```csharp
 public string LoanInitialNumberPayments { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanDetailType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loandetailtype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

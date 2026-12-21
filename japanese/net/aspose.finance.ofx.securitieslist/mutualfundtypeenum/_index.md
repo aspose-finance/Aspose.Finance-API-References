@@ -1,14 +1,14 @@
 ---
-title: Enum MutualFundTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.MutualFundTypeEnum 列挙. 投資信託タイプ enum.
+title: "MutualFundTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資信託タイプ列挙型です。"
 type: docs
 weight: 5110
 url: /ja/net/aspose.finance.ofx.securitieslist/mutualfundtypeenum/
 ---
 ## MutualFundTypeEnum enumeration
 
-投資信託タイプ enum.
+投資信託タイプ列挙型です。
 
 ```csharp
 public enum MutualFundTypeEnum
@@ -16,15 +16,15 @@ public enum MutualFundTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | OPENEND | `0` | オープンエンド |
-| CLOSEEND | `1` | 閉じる End |
+| CLOSEEND | `1` | クローズエンド |
 | OTHER | `2` | その他 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

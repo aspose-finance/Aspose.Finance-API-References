@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.Contexts
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 財産. のコレクションを取得しますContextインライン XBRL ドキュメント内
+title: "コンテキスト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL ドキュメント内の Contextaspose.finance.xbrl/context のコレクションを取得します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/contexts/
 ---
 ## InlineXbrlDocument.Contexts property
 
-のコレクションを取得します[`Context`](../../../aspose.finance.xbrl/context/)インライン XBRL ドキュメント内。
+インライン XBRL ドキュメント内の [`Context`](../../../aspose.finance.xbrl/context) のコレクションを取得します。
 
 ```csharp
 public List<Context> Contexts { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

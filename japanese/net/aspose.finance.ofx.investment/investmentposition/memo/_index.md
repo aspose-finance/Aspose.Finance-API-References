@@ -1,7 +1,7 @@
 ---
-title: InvestmentPosition.Memo
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentPosition 財産. コメントを取得または設定します
+title: "Memo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コメントを取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.investment/investmentposition/memo/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/investmentposition/memo/
 public string Memo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentPosition](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

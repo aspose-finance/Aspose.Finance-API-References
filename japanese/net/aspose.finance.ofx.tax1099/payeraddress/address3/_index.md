@@ -1,23 +1,23 @@
 ---
-title: PayerAddress.Address3
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayerAddress 財産. 支払人の住所を取得または設定します行 3.
+title: "住所3"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払人の住所行 3 を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.tax1099/payeraddress/address3/
 ---
 ## PayerAddress.Address3 property
 
-支払人の住所を取得または設定します、行 3.
+支払人住所の3行目を取得または設定します。
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PayerAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: BillPayMessageSetV1.TransferDefaultDaysToPay
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPayMessageSetV1 財産. 振替で支払うデフォルトの日数を取得または設定します
+title: "TransferDefaultDaysToPay"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "振替で支払うデフォルトの日数を取得または設定します。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdayst
 public string TransferDefaultDaysToPay { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPayMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

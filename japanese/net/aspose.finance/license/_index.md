@@ -1,35 +1,35 @@
 ---
-title: Class License
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.License クラス. コンポーネントのライセンスを取得する方法を提供します
+title: "ライセンス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コンポーネントのライセンスを付与するメソッドを提供します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance/license/
 ---
 ## License class
 
-コンポーネントのライセンスを取得する方法を提供します。
+コンポーネントのライセンスを付与するメソッドを提供します。
 
 ```csharp
 public class License
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [License](license/)() | このクラスの新しいインスタンスを初期化します。 |
+| [License](license)() | このクラスの新しいインスタンスを初期化します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [SetLicense](../../aspose.finance/license/setlicense/#setlicense)(Stream) | コンポーネントのライセンスを取得します。 |
-| [SetLicense](../../aspose.finance/license/setlicense/#setlicense_1)(string) | コンポーネントのライセンスを取得します。 |
+| [SetLicense](../../aspose.finance/license/setlicense#setlicense)(Stream) | コンポーネントにライセンスを付与します。 |
+| [SetLicense](../../aspose.finance/license/setlicense#setlicense_1)(string) | コンポーネントにライセンスを付与します。 |
 
 ### 例
 
-この例では、 を含むフォルダーで MyLicense.lic という名前のライセンス ファイルを検索しようとします。 呼び出しアセンブリを含むフォルダー内のコンポーネント、 エントリ アセンブリのフォルダー内、および呼び出しアセンブリの埋め込みリソース内のコンポーネント.
+この例では、コンポーネントが含まれるフォルダー、呼び出しアセンブリが含まれるフォルダー、エントリアセンブリのフォルダー、そして呼び出しアセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンスファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -44,16 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-コンポーネント jar ファイル:
+コンポーネントの jar ファイル:
 
 ```csharp
 License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance](../../aspose.finance/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance](../../aspose.finance)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

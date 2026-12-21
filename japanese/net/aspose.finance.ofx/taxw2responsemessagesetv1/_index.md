@@ -1,35 +1,35 @@
 ---
-title: Class TaxW2ResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.TaxW2ResponseMessageSetV1 クラス. Tax W2 応答メッセージ セット バージョン 1 クラス.
+title: "TaxW2ResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Tax W2 レスポンスメッセージセット バージョン 1 クラスです。"
 type: docs
 weight: 6280
 url: /ja/net/aspose.finance.ofx/taxw2responsemessagesetv1/
 ---
 ## TaxW2ResponseMessageSetV1 class
 
-Tax W2 応答メッセージ セット バージョン 1 クラス.
+Tax W2 レスポンスメッセージセット バージョン 1 クラスです。
 
 ```csharp
 public class TaxW2ResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [TaxW2ResponseMessageSetV1](taxw2responsemessagesetv1/)() | の新しいインスタンスを初期化します`TaxW2ResponseMessageSetV1`class. |
+| [TaxW2ResponseMessageSetV1](taxw2responsemessagesetv1)() | [`TaxW2ResponseMessageSetV1`](../taxw2responsemessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [TaxW2TransactionResponses](../../aspose.finance.ofx/taxw2responsemessagesetv1/taxw2transactionresponses/) { get; set; } | のコレクションを取得または設定します[`TaxW2TransactionResponse`](../../aspose.finance.ofx.taxw2/taxw2transactionresponse/). |
+| [TaxW2TransactionResponses](../../aspose.finance.ofx/taxw2responsemessagesetv1/taxw2transactionresponses) { get; set; } | [`TaxW2TransactionResponse`](../../aspose.finance.ofx.taxw2/taxw2transactionresponse) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

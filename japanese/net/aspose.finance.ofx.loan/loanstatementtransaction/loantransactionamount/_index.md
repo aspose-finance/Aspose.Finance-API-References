@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.LoanTransactionAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanStatementTransaction 財産. を取得または設定しますLoanTransactionAmount.
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanTransactionAmountaspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.loan/loanstatementtransaction/loantransactionamount/
 ---
 ## LoanStatementTransaction.LoanTransactionAmount property
 
-を取得または設定します`LoanTransactionAmount`.
+`LoanTransactionAmount` を取得または設定します。
 
 ```csharp
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount/)
-* class [LoanStatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

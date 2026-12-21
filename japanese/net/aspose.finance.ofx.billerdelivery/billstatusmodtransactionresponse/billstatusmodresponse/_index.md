@@ -1,24 +1,24 @@
 ---
-title: BillStatusModTransactionResponse.BillStatusModResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillStatusModTransactionResponse 財産. を取得または設定しますBillStatusModResponse.
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します BillStatusModResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse/
 ---
 ## BillStatusModTransactionResponse.BillStatusModResponse property
 
-を取得または設定します`BillStatusModResponse`.
+取得または設定します `BillStatusModResponse`。
 
 ```csharp
 public BillStatusModResponse BillStatusModResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillStatusModResponse](../../billstatusmodresponse/)
-* class [BillStatusModTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* class [BillStatusModTransactionResponse](../../billstatusmodtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

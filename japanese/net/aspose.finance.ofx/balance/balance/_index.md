@@ -1,23 +1,23 @@
 ---
-title: Balance.Balance
-second_title: Aspose.Finance for .NET API リファレンス
-description: Balance コンストラクタ. の新しいインスタンスを初期化しますBalanceclass.
+title: "残高"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Balanceaspose.finance.ofx/balance クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/balance/balance/
 ---
 ## Balance constructor
 
-の新しいインスタンスを初期化します[`Balance`](../)class.
+[`Balance`](../../balance) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Balance()
 ```
 
-### 関連項目
+### 参照
 
-* class [Balance](../)
-* 名前空間 [Aspose.Finance.Ofx](../../balance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

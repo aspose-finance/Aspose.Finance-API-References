@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.BillPublisher
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentAccount 財産. 請求書発行者の正式な標準名を取得または設定します
+title: "BillPublisher"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求書発行者の公式標準名を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/presentmentaccount/billpublisher/
 ---
 ## PresentmentAccount.BillPublisher property
 
-請求書発行者の正式な標準名を取得または設定します。
+請求書発行者の公式標準名を取得または設定します。
 
 ```csharp
 public string BillPublisher { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

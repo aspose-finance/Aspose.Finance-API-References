@@ -1,38 +1,38 @@
 ---
-title: Class OpenOrderSellMutualFund
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellMutualFund クラス. オープン オーダー セル ミューチュアル ファンド クラス.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オープンオーダー売却投資信託クラス。"
 type: docs
 weight: 3290
 url: /ja/net/aspose.finance.ofx.investment/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund class
 
-オープン オーダー セル ミューチュアル ファンド クラス.
+オープンオーダー売却投資信託クラス。
 
 ```csharp
 public class OpenOrderSellMutualFund : AbstractOpenOrder
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrderSellMutualFund](openordersellmutualfund/)() | の新しいインスタンスを初期化します`OpenOrderSellMutualFund`class. |
+| [OpenOrderSellMutualFund](openordersellmutualfund)() | 新しい [`OpenOrderSellMutualFund`](../openordersellmutualfund) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | を取得または設定します[`GeneralOpenOrder`](../generalopenorder/). |
-| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall/) { get; set; } | 保有全体を売却するかどうかを取得または設定します. |
-| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype/) { get; set; } | 販売の種類を取得または設定します。 |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype/) { get; set; } | 単位が表すものを取得または設定します。 |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | `[GeneralOpenOrder](../generalopenorder)` を取得または設定します。 |
+| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall) { get; set; } | 全保有株を売却するかどうかを取得または設定します。 |
+| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype) { get; set; } | 売却の種類を取得または設定します。 |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype) { get; set; } | 単位が何を表すかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

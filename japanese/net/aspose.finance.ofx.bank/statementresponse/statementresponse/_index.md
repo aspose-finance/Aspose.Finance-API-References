@@ -1,23 +1,23 @@
 ---
-title: StatementResponse.StatementResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse コンストラクタ. の新しいインスタンスを初期化しますStatementResponseclass.
+title: "StatementResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementResponseaspose.finance.ofx.bank/statementresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/statementresponse/
 ---
 ## StatementResponse constructor
 
-の新しいインスタンスを初期化します[`StatementResponse`](../)class.
+`[`StatementResponse`](../../statementresponse)` クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StatementResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

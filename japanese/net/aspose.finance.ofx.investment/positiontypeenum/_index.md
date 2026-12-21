@@ -1,14 +1,14 @@
 ---
-title: Enum PositionTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.PositionTypeEnum 列挙. ポジションタイプ enum.
+title: "PositionTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ポジションタイプ列挙型。"
 type: docs
 weight: 3430
 url: /ja/net/aspose.finance.ofx.investment/positiontypeenum/
 ---
 ## PositionTypeEnum enumeration
 
-ポジションタイプ enum.
+ポジションタイプ列挙型。
 
 ```csharp
 public enum PositionTypeEnum
@@ -16,14 +16,14 @@ public enum PositionTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| LONG | `0` | オプションのホルダー、その他すべてのロング。 |
-| SHORT | `1` | オプションのライター、その他すべての省略形。 |
+| LONG | `0` | オプションの保有者、その他はロング。 |
+| SHORT | `1` | オプションの売り手、その他はショート。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

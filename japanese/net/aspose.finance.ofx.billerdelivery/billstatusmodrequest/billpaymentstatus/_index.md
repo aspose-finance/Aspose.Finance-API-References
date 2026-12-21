@@ -1,24 +1,24 @@
 ---
-title: BillStatusModRequest.BillPaymentstatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillStatusModRequest 財産. を取得または設定しますBillPaymentstatus.
+title: "BillPaymentstatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillPaymentstatusaspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus の取得または設定を行います。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/billpaymentstatus/
 ---
 ## BillStatusModRequest.BillPaymentstatus property
 
-を取得または設定します`BillPaymentstatus`.
+`BillPaymentstatus` の取得または設定を行います。
 
 ```csharp
 public BillPaymentStatus BillPaymentstatus { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPaymentStatus](../../billpaymentstatus/)
-* class [BillStatusModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* class [BillStatusModRequest](../../billstatusmodrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

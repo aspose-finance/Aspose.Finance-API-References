@@ -1,14 +1,14 @@
 ---
-title: Enum OptionBuyEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.OptionBuyEnum 列挙. オプション購入タイプ enum.
+title: "OptionBuyEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オプション購入タイプ列挙型。"
 type: docs
 weight: 3350
 url: /ja/net/aspose.finance.ofx.investment/optionbuyenum/
 ---
 ## OptionBuyEnum enumeration
 
-オプション購入タイプ enum.
+オプション購入タイプ列挙型。
 
 ```csharp
 public enum OptionBuyEnum
@@ -16,14 +16,14 @@ public enum OptionBuyEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| BUYTOOPEN | `0` | オープンするために購入 |
-| BUYTOCLOSE | `1` | 成約まで購入 |
+| BUYTOOPEN | `0` | Buy To Open |
+| BUYTOCLOSE | `1` | Buy To Close |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

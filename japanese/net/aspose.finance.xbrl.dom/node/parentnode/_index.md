@@ -1,7 +1,7 @@
 ---
-title: Node.ParentNode
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 財産. 親ノードを取得します
+title: "ParentNode"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "親ノードを取得します。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.xbrl.dom/node/parentnode/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/node/parentnode/
 public Node ParentNode { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

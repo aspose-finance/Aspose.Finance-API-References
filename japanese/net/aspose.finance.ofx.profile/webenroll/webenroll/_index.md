@@ -1,23 +1,23 @@
 ---
-title: WebEnroll.WebEnroll
-second_title: Aspose.Finance for .NET API リファレンス
-description: WebEnroll コンストラクタ. の新しいインスタンスを初期化しますWebEnrollclass.
+title: "WebEnroll"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します。WebEnrollaspose.finance.ofx.profile/webenroll クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/webenroll/webenroll/
 ---
 ## WebEnroll constructor
 
-の新しいインスタンスを初期化します[`WebEnroll`](../)class.
+新しいインスタンスを初期化します。[`WebEnroll`](../../webenroll) クラス。
 
 ```csharp
 public WebEnroll()
 ```
 
-### 関連項目
+### 参照
 
-* class [WebEnroll](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../webenroll/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

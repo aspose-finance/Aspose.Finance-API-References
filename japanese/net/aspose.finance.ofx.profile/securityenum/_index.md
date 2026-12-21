@@ -1,14 +1,14 @@
 ---
-title: Enum SecurityEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.SecurityEnum 列挙. セキュリティ レベル列挙型.
+title: "SecurityEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "セキュリティレベル列挙型。"
 type: docs
 weight: 4760
 url: /ja/net/aspose.finance.ofx.profile/securityenum/
 ---
 ## SecurityEnum enumeration
 
-セキュリティ レベル列挙型.
+セキュリティレベル列挙型。
 
 ```csharp
 public enum SecurityEnum
@@ -16,14 +16,14 @@ public enum SecurityEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| NONE | `0` | アプリケーション レベルのセキュリティを使用しないでください。 |
-| TYPE1 | `1` | タイプ 1 のアプリケーション レベル セキュリティを使用します。 |
+| NONE | `0` | アプリケーションレベルのセキュリティは使用しないでください。 |
+| TYPE1 | `1` | タイプ 1 のアプリケーションレベルのセキュリティを使用してください。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

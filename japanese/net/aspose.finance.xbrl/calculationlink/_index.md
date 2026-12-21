@@ -1,14 +1,14 @@
 ---
-title: Class CalculationLink
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.CalculationLink クラス. このクラスはタクソノミの概念間の計算関係を記述します
+title: "CalculationLink"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスはタクソノミー内の Concepts 間の計算リレーションシップを記述します。"
 type: docs
 weight: 6540
 url: /ja/net/aspose.finance.xbrl/calculationlink/
 ---
 ## CalculationLink class
 
-このクラスは、タクソノミの概念間の計算関係を記述します。
+このクラスはタクソノミー内の Concepts 間の計算リレーションシップを記述します。
 
 ```csharp
 public class CalculationLink
@@ -18,12 +18,12 @@ public class CalculationLink
 
 | 名前 | 説明 |
 | --- | --- |
-| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs/) { get; set; } | のコレクションを取得します[`CalculationArc`](../calculationarc/). |
-| [Locators](../../aspose.finance.xbrl/calculationlink/locators/) { get; } | のコレクションを取得します[`Loc`](../loc/). |
+| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | [`CalculationArc`](../calculationarc) のコレクションを取得します。 |
+| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | [`Loc`](../loc) のコレクションを取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

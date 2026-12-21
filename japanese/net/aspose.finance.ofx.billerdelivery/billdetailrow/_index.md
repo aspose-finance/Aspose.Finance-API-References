@@ -1,34 +1,34 @@
 ---
-title: Class BillDetailRow
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.BillDetailRow クラス. 請求明細行クラス.
+title: "BillDetailRow"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Bill detail row class."
 type: docs
 weight: 1410
 url: /ja/net/aspose.finance.ofx.billerdelivery/billdetailrow/
 ---
 ## BillDetailRow class
 
-請求明細行クラス.
+Bill detail row class.
 
 ```csharp
 public class BillDetailRow
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillDetailRow](billdetailrow/)() | の新しいインスタンスを初期化します`BillDetailRow`class. |
+| [BillDetailRow](billdetailrow)() | [`BillDetailRow`](../billdetailrow) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Types](../../aspose.finance.ofx.billerdelivery/billdetailrow/types/) { get; set; } | のコレクションを取得または設定します[`MessageType`](../../aspose.finance.ofx/messagetype/)また[`CharType`](../../aspose.finance.ofx/chartype/). |
+| [Types](../../aspose.finance.ofx.billerdelivery/billdetailrow/types) { get; set; } | [`MessageType`](../../aspose.finance.ofx/messagetype) または [`CharType`](../../aspose.finance.ofx/chartype) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

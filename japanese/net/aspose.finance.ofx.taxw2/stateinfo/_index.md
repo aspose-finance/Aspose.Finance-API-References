@@ -1,37 +1,37 @@
 ---
-title: Class StateInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.TaxW2.StateInfo クラス. 状態情報クラス.
+title: "StateInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "州情報クラス。"
 type: docs
 weight: 6200
 url: /ja/net/aspose.finance.ofx.taxw2/stateinfo/
 ---
 ## StateInfo class
 
-状態情報クラス.
+州情報クラス。
 
 ```csharp
 public class StateInfo
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StateInfo](stateinfo/)() | の新しいインスタンスを初期化します`StateInfo`class. |
+| [StateInfo](stateinfo)() | [`StateInfo`](../stateinfo) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid/) { get; set; } | 雇用者の州 ID を取得または設定します。 |
-| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode/) { get; set; } | 状態コードを取得または設定します。 |
-| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld/) { get; set; } | 州所得税の源泉徴収額を取得または設定します。 |
-| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages/) { get; set; } | 州の賃金、チップなどを取得または設定します。 |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | 雇用主の州 ID を取得または設定します。 |
+| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | 州コードを取得または設定します。 |
+| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | 州の源泉所得税を取得または設定します。 |
+| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | 州の賃金、チップ等を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

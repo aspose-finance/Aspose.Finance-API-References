@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.TargetId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonfraction 財産. のターゲット ID を取得または設定しますInlineNonfraction.
+title: "TargetId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction のターゲット ID を取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonfraction/targetid/
 ---
 ## InlineNonfraction.TargetId property
 
-のターゲット ID を取得または設定します[`InlineNonfraction`](../).
+[`InlineNonfraction`](../../inlinenonfraction) のターゲット ID を取得または設定します。
 
 ```csharp
 public string TargetId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineNonfraction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

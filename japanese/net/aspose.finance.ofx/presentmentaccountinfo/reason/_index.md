@@ -1,7 +1,7 @@
 ---
-title: PresentmentAccountInfo.Reason
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentAccountInfo 財産. 拒否理由を取得または設定します
+title: "理由"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "拒否理由を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/presentmentaccountinfo/reason/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx/presentmentaccountinfo/reason/
 public string Reason { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

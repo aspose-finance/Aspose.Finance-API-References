@@ -1,7 +1,7 @@
 ---
-title: SchemaRef.ChildSchemas
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 財産. 子スキーマを取得します
+title: "ChildSchemas"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "子スキーマを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/schemaref/childschemas/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/schemaref/childschemas/
 public List<SchemaRef> ChildSchemas { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

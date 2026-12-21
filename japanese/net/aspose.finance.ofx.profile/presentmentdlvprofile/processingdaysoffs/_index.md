@@ -1,7 +1,7 @@
 ---
-title: PresentmentDlvProfile.ProcessingDaysOffs
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDlvProfile 財産. 処理が行われない曜日を取得または設定します
+title: "ProcessingDaysOffs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "処理が行われない曜日を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.profile/presentmentdlvprofile/processingdaysoffs
 public List<DaysEnum> ProcessingDaysOffs { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [DaysEnum](../../daysenum/)
-* class [PresentmentDlvProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [DaysEnum](../../daysenum)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

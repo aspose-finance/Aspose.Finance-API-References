@@ -1,23 +1,23 @@
 ---
-title: Concept.IsExplicitDimension
-second_title: Aspose.Finance for .NET API リファレンス
-description: Concept 財産. 明示的な寸法概念かどうかを取得します
+title: "IsExplicitDimension"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "明示的次元概念かどうかを取得します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl/concept/isexplicitdimension/
 ---
 ## Concept.IsExplicitDimension property
 
-明示的な寸法概念かどうかを取得します。
+明示的次元概念かどうかを取得します。
 
 ```csharp
 public bool IsExplicitDimension { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Concept](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../concept/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

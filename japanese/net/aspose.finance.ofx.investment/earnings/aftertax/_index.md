@@ -1,23 +1,23 @@
 ---
-title: Earnings.AfterTax
-second_title: Aspose.Finance for .NET API リファレンス
-description: Earnings 財産. 税引後収益を取得または設定します
+title: "AfterTax"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税引後の収益を取得または設定します"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/earnings/aftertax/
 ---
 ## Earnings.AfterTax property
 
-税引後収益を取得または設定します
+税引後の収益を取得または設定します
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Earnings](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../earnings/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

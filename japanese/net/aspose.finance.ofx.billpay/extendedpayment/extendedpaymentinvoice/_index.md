@@ -1,24 +1,24 @@
 ---
-title: ExtendedPayment.ExtendedPaymentInvoice
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtendedPayment 財産. を取得または設定しますExtendedPaymentInvoice.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ExtendedPaymentInvoiceaspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice/
 ---
 ## ExtendedPayment.ExtendedPaymentInvoice property
 
-を取得または設定します`ExtendedPaymentInvoice`.
+`ExtendedPaymentInvoice` を取得または設定します。
 
 ```csharp
 public ExtendedPaymentInvoice ExtendedPaymentInvoice { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice/)
-* class [ExtendedPayment](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../extendedpayment/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)
+* class [ExtendedPayment](../../extendedpayment)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

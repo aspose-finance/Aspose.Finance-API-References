@@ -1,23 +1,23 @@
 ---
-title: OptionInfo.FIAssetClass
-second_title: Aspose.Finance for .NET API リファレンス
-description: OptionInfo 財産. FI で定義された資産クラスを含むテキスト文字列を取得または設定します
+title: "FIAssetClass"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FIで定義された資産クラスを含むテキスト文字列を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.securitieslist/optioninfo/fiassetclass/
 ---
 ## OptionInfo.FIAssetClass property
 
-FI で定義された資産クラスを含むテキスト文字列を取得または設定します。
+FIで定義された資産クラスを含むテキスト文字列を取得または設定します。
 
 ```csharp
 public string FIAssetClass { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [OptionInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OptionInfo](../../optioninfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

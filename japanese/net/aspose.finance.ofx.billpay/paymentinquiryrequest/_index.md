@@ -1,34 +1,34 @@
 ---
-title: Class PaymentInquiryRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryRequest クラス. 支払状況照会リクエストクラス.
+title: "PaymentInquiryRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払いステータス照会リクエストクラス。"
 type: docs
 weight: 1080
 url: /ja/net/aspose.finance.ofx.billpay/paymentinquiryrequest/
 ---
 ## PaymentInquiryRequest class
 
-支払状況照会リクエストクラス.
+支払いステータス照会リクエストクラス。
 
 ```csharp
 public class PaymentInquiryRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PaymentInquiryRequest](paymentinquiryrequest/)() | の新しいインスタンスを初期化します`PaymentInquiryRequest`class. |
+| [PaymentInquiryRequest](paymentinquiryrequest)() | [`PaymentInquiryRequest`](../paymentinquiryrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid/) { get; set; } | 照会されている支払いにサーバーによって割り当てられた ID を取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryrequest/serverid) { get; set; } | 照会対象の支払いにサーバーが割り当てた ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringInterRequest.InterRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInterRequest 財産. を取得または設定しますInterRequest.
+title: "InterRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します InterRequestaspose.finance.ofx.intertransfer/recurringinterrequest/interrequest。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest/
 ---
 ## RecurringInterRequest.InterRequest property
 
-を取得または設定します`InterRequest`.
+取得または設定します `InterRequest`。
 
 ```csharp
 public InterRequest InterRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InterRequest](../../interrequest/)
-* class [RecurringInterRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../recurringinterrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterRequest](../../interrequest)
+* class [RecurringInterRequest](../../recurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringinterrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

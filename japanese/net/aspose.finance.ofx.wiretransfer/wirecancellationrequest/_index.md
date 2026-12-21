@@ -1,35 +1,35 @@
 ---
-title: Class WireCancellationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.WireTransfer.WireCancellationRequest クラス. 電信送金取消依頼クラス.
+title: "WireCancellationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ワイヤー送金キャンセルリクエストクラス。"
 type: docs
 weight: 6380
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirecancellationrequest/
 ---
 ## WireCancellationRequest class
 
-電信送金取消依頼クラス.
+ワイヤー送金キャンセルリクエストクラス。
 
 ```csharp
 public class WireCancellationRequest : AbstractWireRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [WireCancellationRequest](wirecancellationrequest/)() | の新しいインスタンスを初期化します`WireCancellationRequest`class. |
+| [WireCancellationRequest](wirecancellationrequest)() | 新しい`[`WireCancellationRequest`](../wirecancellationrequest)`クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid/) { get; set; } | キャンセルする転送の ID を取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.wiretransfer/wirecancellationrequest/serverid) { get; set; } | 取得または設定します キャンセル対象の振込ID。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractWireRequest](../abstractwirerequest/)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractWireRequest](../abstractwirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

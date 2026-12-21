@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirProfile.PresentmentDirProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDirProfile コンストラクタ. の新しいインスタンスを初期化しますPresentmentDirProfileclass.
+title: "PresentmentDirProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDirProfileaspose.finance.ofx.profile/presentmentdirprofile クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/presentmentdirprofile/presentmentdirprofile/
 ---
 ## PresentmentDirProfile constructor
 
-の新しいインスタンスを初期化します[`PresentmentDirProfile`](../)class.
+[`PresentmentDirProfile`](../../presentmentdirprofile) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PresentmentDirProfile()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDirProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

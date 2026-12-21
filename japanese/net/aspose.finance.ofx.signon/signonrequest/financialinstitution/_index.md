@@ -1,24 +1,24 @@
 ---
-title: SignonRequest.FinancialInstitution
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequest 財産. を取得または設定しますFinancialInstitution.
+title: "FinancialInstitution"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します FinancialInstitutionaspose.finance.ofx.signon/signonrequest/financialinstitution."
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.signon/signonrequest/financialinstitution/
 ---
 ## SignonRequest.FinancialInstitution property
 
-を取得または設定します`FinancialInstitution`.
+`FinancialInstitution` を取得または設定します。
 
 ```csharp
 public FinancialInstitution FinancialInstitution { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FinancialInstitution](../../financialinstitution/)
-* class [SignonRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

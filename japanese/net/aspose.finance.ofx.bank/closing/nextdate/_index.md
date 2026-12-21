@@ -1,23 +1,23 @@
 ---
-title: Closing.NextDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. 次の明細書の締め日を取得または設定します
+title: "NextDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "次のステートメントの締め日付を取得または設定します。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.ofx.bank/closing/nextdate/
 ---
 ## Closing.NextDate property
 
-次の明細書の締め日を取得または設定します。
+次のステートメントの締め日付を取得または設定します。
 
 ```csharp
 public string NextDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

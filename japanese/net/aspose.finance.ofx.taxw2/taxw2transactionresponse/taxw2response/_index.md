@@ -1,24 +1,24 @@
 ---
-title: TaxW2TransactionResponse.TaxW2Response
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2TransactionResponse 財産. を取得または設定しますTaxW2Response.
+title: "TaxW2Response"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TaxW2Responseaspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2transactionresponse/taxw2response/
 ---
 ## TaxW2TransactionResponse.TaxW2Response property
 
-を取得または設定します`TaxW2Response`.
+`TaxW2Response` を取得または設定します。
 
 ```csharp
 public TaxW2Response TaxW2Response { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2Response](../../taxw2response/)
-* class [TaxW2TransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2Response](../../taxw2response)
+* class [TaxW2TransactionResponse](../../taxw2transactionresponse)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

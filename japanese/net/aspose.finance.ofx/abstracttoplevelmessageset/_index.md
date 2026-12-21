@@ -1,22 +1,22 @@
 ---
-title: Class AbstractTopLevelMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractTopLevelMessageSet クラス. すべての要求および応答メッセージ セット クラスの抽象基本クラス.
+title: "AbstractTopLevelMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべてのリクエストおよびレスポンスメッセージセットクラスの抽象基底クラス。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx/abstracttoplevelmessageset/
 ---
 ## AbstractTopLevelMessageSet class
 
-すべての要求および応答メッセージ セット クラスの抽象基本クラス.
+すべてのリクエストおよびレスポンスメッセージセットクラスの抽象基底クラス。
 
 ```csharp
 public abstract class AbstractTopLevelMessageSet
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: WireRequest.BankAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireRequest 財産. の from を取得または設定しますBankAccount.
+title: "BankAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankAccountaspose.finance.ofx/bankaccount の from を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirerequest/bankaccountfrom/
 ---
 ## WireRequest.BankAccountFrom property
 
-の from を取得または設定します[`BankAccount`](../../../aspose.finance.ofx/bankaccount/).
+[`BankAccount`](../../../aspose.finance.ofx/bankaccount) の from を取得または設定します。
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [WireRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

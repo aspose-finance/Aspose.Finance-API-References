@@ -1,35 +1,35 @@
 ---
-title: Class ContributionPct
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.ContributionPct クラス. 貢献度配分クラス.
+title: "ContributionPct"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "拠出率割り当てクラス。"
 type: docs
 weight: 2770
 url: /ja/net/aspose.finance.ofx.investment/contributionpct/
 ---
 ## ContributionPct class
 
-貢献度配分クラス.
+拠出率割り当てクラス。
 
 ```csharp
 public class ContributionPct
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ContributionPct](contributionpct/)() | の新しいインスタンスを初期化します`ContributionPct`class. |
+| [ContributionPct](contributionpct)() | [`ContributionPct`](../contributionpct) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionpct/type/) { get; set; } | 貢献率の種類を取得または設定します。 |
-| [Value](../../aspose.finance.ofx.investment/contributionpct/value/) { get; set; } | 値を取得または設定します。 |
+| [Type](../../aspose.finance.ofx.investment/contributionpct/type) { get; set; } | 拠出パーセンテージのタイプを取得または設定します。 |
+| [Value](../../aspose.finance.ofx.investment/contributionpct/value) { get; set; } | 値を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

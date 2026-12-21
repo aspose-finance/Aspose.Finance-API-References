@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.Address2
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileResponse 財産. FI アドレスを取得または設定します行 2.
+title: "住所2"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します FI の住所行 2。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/profileresponse/address2/
 ---
 ## ProfileResponse.Address2 property
 
-FI アドレスを取得または設定します、行 2.
+FI の住所、行 2 を取得または設定します。
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

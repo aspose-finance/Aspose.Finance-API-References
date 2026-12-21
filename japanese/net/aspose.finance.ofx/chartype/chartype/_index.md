@@ -1,23 +1,23 @@
 ---
-title: CharType.CharType
-second_title: Aspose.Finance for .NET API リファレンス
-description: CharType コンストラクタ. の新しいインスタンスを初期化しますCharTypeclass.
+title: "CharType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CharTypeaspose.finance.ofx/chartype クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/chartype/chartype/
 ---
 ## CharType constructor
 
-の新しいインスタンスを初期化します[`CharType`](../)class.
+[`CharType`](../../chartype) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CharType()
 ```
 
-### 関連項目
+### 参照
 
-* class [CharType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../chartype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CharType](../../chartype)
+* namespace [Aspose.Finance.Ofx](../../chartype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

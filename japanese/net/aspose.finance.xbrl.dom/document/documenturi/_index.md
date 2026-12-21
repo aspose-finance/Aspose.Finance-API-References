@@ -1,7 +1,7 @@
 ---
-title: Document.DocumentURI
-second_title: Aspose.Finance for .NET API リファレンス
-description: Document 財産. ドキュメントの URI を取得します
+title: "ドキュメントURI"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ドキュメントの URI を取得します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl.dom/document/documenturi/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/document/documenturi/
 public string DocumentURI { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Document](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

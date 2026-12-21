@@ -1,14 +1,14 @@
 ---
-title: DefinitionArc.GetFromLocs
-second_title: Aspose.Finance for .NET API リファレンス
-description: DefinitionArc 方法. からのコレクションを取得しますLocの中にDefinitionArc.
+title: "GetFromLocs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "DefinitionArcaspose.finance.xbrl/definitionarc の中の Locaspose.finance.xbrl/loc からのコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/definitionarc/getfromlocs/
 ---
 ## DefinitionArc.GetFromLocs method
 
-からのコレクションを取得します[`Loc`](../../loc/)の中に[`DefinitionArc`](../).
+[`DefinitionArc`](../../definitionarc) の中の [`Loc`](../../loc) からのコレクションを取得します。
 
 ```csharp
 public List<Loc> GetFromLocs()
@@ -16,13 +16,13 @@ public List<Loc> GetFromLocs()
 
 ### 戻り値
 
-からのコレクション[`Loc`](../../loc/).
+[`Loc`](../../loc) の from コレクションです。
 
-### 関連項目
+### 参照
 
-* class [Loc](../../loc/)
-* class [DefinitionArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../definitionarc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionArc](../../definitionarc)
+* namespace [Aspose.Finance.Xbrl](../../definitionarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

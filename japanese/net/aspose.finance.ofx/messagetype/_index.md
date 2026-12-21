@@ -1,35 +1,35 @@
 ---
-title: Class MessageType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.MessageType クラス. メッセージ文字列型 class.
+title: "MessageType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "メッセージ文字列タイプクラス。"
 type: docs
 weight: 4180
 url: /ja/net/aspose.finance.ofx/messagetype/
 ---
 ## MessageType class
 
-メッセージ文字列型 class.
+メッセージ文字列タイプクラス。
 
 ```csharp
 public class MessageType : AbstractStringType
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MessageType](messagetype/)() | の新しいインスタンスを初期化します`MessageType`class. |
+| [MessageType](messagetype)() | [`MessageType`](../messagetype) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | 文字列値を取得または設定します。 |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | 取得または設定します 文字列の値。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractStringType](../abstractstringtype/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

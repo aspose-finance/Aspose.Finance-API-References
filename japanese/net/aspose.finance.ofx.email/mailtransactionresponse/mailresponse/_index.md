@@ -1,24 +1,24 @@
 ---
-title: MailTransactionResponse.MailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: MailTransactionResponse 財産. を取得または設定しますMailResponse.
+title: "MailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します MailResponseaspose.finance.ofx.email/mailtransactionresponse/mailresponse。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.email/mailtransactionresponse/mailresponse/
 ---
 ## MailTransactionResponse.MailResponse property
 
-を取得または設定します`MailResponse`.
+取得または設定します `MailResponse`。
 
 ```csharp
 public MailResponse MailResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MailResponse](../../mailresponse/)
-* class [MailTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../mailtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MailResponse](../../mailresponse)
+* class [MailTransactionResponse](../../mailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../mailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

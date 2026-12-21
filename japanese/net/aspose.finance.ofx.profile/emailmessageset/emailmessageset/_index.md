@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSet.EmailMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: EmailMessageSet コンストラクタ. の新しいインスタンスを初期化しますEmailMessageSetclass.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "EmailMessageSetaspose.finance.ofx.profile/emailmessageset クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/emailmessageset/emailmessageset/
 ---
 ## EmailMessageSet constructor
 
-の新しいインスタンスを初期化します[`EmailMessageSet`](../)class.
+[`EmailMessageSet`](../../emailmessageset) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public EmailMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../emailmessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailMessageSet](../../emailmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: ContributionSecurity.ContributionSecurity
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionSecurity コンストラクタ. の新しいインスタンスを初期化しますContributionSecurityclass.
+title: "ContributionSecurity"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ContributionSecurity の新しいインスタンスを初期化しますaspose.finance.ofx.investment/contributionsecurity クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/contributionsecurity/contributionsecurity/
 ---
 ## ContributionSecurity constructor
 
-の新しいインスタンスを初期化します[`ContributionSecurity`](../)class.
+[`ContributionSecurity`](../../contributionsecurity) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ContributionSecurity()
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionSecurity](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

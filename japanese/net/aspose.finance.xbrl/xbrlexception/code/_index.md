@@ -1,7 +1,7 @@
 ---
-title: XbrlException.Code
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlException 財産. カスタム例外コードを表します
+title: "Code"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "カスタム例外コードを表します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/xbrlexception/code/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.xbrl/xbrlexception/code/
 public XbrlExceptionType Code { get; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [XbrlExceptionType](../../xbrlexceptiontype/)
-* class [XbrlException](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlexception/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [XbrlExceptionType](../../xbrlexceptiontype)
+* class [XbrlException](../../xbrlexception)
+* namespace [Aspose.Finance.Xbrl](../../xbrlexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

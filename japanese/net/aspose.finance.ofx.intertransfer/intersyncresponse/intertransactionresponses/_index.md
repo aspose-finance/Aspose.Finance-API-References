@@ -1,24 +1,24 @@
 ---
-title: InterSyncResponse.InterTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterSyncResponse 財産. のコレクションを取得または設定しますInterTransactionResponse.
+title: "InterTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.intertransfer/intersyncresponse/intertransactionresponses/
 ---
 ## InterSyncResponse.InterTransactionResponses property
 
-のコレクションを取得または設定します[`InterTransactionResponse`](../../intertransactionresponse/).
+`[`InterTransactionResponse`](../../intertransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<InterTransactionResponse> InterTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InterTransactionResponse](../../intertransactionresponse/)
-* class [InterSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterTransactionResponse](../../intertransactionresponse)
+* class [InterSyncResponse](../../intersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

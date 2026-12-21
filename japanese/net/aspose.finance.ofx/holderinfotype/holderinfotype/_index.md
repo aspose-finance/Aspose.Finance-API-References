@@ -1,23 +1,23 @@
 ---
-title: HolderInfoType.HolderInfoType
-second_title: Aspose.Finance for .NET API リファレンス
-description: HolderInfoType コンストラクタ. の新しいインスタンスを初期化しますHolderInfoTypeclass.
+title: "HolderInfoType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "HolderInfoTypeaspose.finance.ofx/holderinfotype クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/holderinfotype/holderinfotype/
 ---
 ## HolderInfoType constructor
 
-の新しいインスタンスを初期化します[`HolderInfoType`](../)class.
+[`HolderInfoType`](../../holderinfotype) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public HolderInfoType()
 ```
 
-### 関連項目
+### 参照
 
-* class [HolderInfoType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../holderinfotype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccount.AccountId
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardAccount 財産. アカウント識別子を取得または設定します
+title: "AccountId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します アカウント識別子。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/creditcardaccount/accountid/
 ---
 ## CreditCardAccount.AccountId property
 
-アカウント識別子を取得または設定します。
+取得または設定します アカウント識別子。
 
 ```csharp
 public string AccountId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../creditcardaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

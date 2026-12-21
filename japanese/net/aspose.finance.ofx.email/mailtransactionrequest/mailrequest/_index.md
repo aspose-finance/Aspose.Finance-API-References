@@ -1,24 +1,24 @@
 ---
-title: MailTransactionRequest.MailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: MailTransactionRequest 財産. を取得または設定しますMailRequest.
+title: "MailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MailRequestaspose.finance.ofx.email/mailtransactionrequest/mailrequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.email/mailtransactionrequest/mailrequest/
 ---
 ## MailTransactionRequest.MailRequest property
 
-を取得または設定します`MailRequest`.
+`MailRequest` を取得または設定します。
 
 ```csharp
 public MailRequest MailRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MailRequest](../../mailrequest/)
-* class [MailTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../mailtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* class [MailTransactionRequest](../../mailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

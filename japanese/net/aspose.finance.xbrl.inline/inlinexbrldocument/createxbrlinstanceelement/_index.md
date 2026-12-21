@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.CreateXbrlInstanceElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 方法. xbrl インスタンス要素を作成します
+title: "CreateXbrlInstanceElement"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "xbrl インスタンス要素を作成します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrlinstanceelement/
@@ -14,20 +14,20 @@ xbrl インスタンス要素を作成します。
 public XbrlInstanceElement CreateXbrlInstanceElement(string name, string prefix = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | name | String | xbrl インスタンスのローカル名。 |
-| prefix | String | xbrl インスタンス要素のプレフィックス。 |
+| プレフィックス | String | xbrl インスタンス要素のプレフィックス。 |
 
 ### 戻り値
 
 作成された xbrl インスタンス要素。
 
-### 関連項目
+### 参照
 
-* class [XbrlInstanceElement](../../../aspose.finance.xbrl.dom.xbrlinstance/xbrlinstanceelement/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlInstanceElement](../../../aspose.finance.xbrl.dom.xbrlinstance/xbrlinstanceelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

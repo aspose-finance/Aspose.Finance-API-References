@@ -1,24 +1,24 @@
 ---
-title: ProfileTransactionRequest.ProfileRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileTransactionRequest 財産. を取得または設定しますProfileRequest.
+title: "ProfileRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します ProfileRequestaspose.finance.ofx.profile/profiletransactionrequest/profilerequest。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/profiletransactionrequest/profilerequest/
 ---
 ## ProfileTransactionRequest.ProfileRequest property
 
-を取得または設定します`ProfileRequest`.
+取得または設定します `ProfileRequest`。
 
 ```csharp
 public ProfileRequest ProfileRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileRequest](../../profilerequest/)
-* class [ProfileTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileRequest](../../profilerequest)
+* class [ProfileTransactionRequest](../../profiletransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

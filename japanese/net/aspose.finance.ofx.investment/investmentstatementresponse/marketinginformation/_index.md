@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementResponse 財産. マーケティング情報を取得または設定します
+title: "MarketingInformation"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "マーケティング情報を取得または設定します"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation/
 ---
 ## InvestmentStatementResponse.MarketingInformation property
 
-マーケティング情報を取得または設定します,
+マーケティング情報を取得または設定します。
 
 ```csharp
 public string MarketingInformation { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementResponse](../../investmentstatementresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

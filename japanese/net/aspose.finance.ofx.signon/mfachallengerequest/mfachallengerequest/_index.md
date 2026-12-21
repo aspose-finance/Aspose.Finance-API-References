@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeRequest.MFAChallengeRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: MFAChallengeRequest コンストラクタ. の新しいインスタンスを初期化しますMFAChallengeRequestclass.
+title: "MFAChallengeRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MFAChallengeRequestaspose.finance.ofx.signon/mfachallengerequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signon/mfachallengerequest/mfachallengerequest/
 ---
 ## MFAChallengeRequest constructor
 
-の新しいインスタンスを初期化します[`MFAChallengeRequest`](../)class.
+[`MFAChallengeRequest`](../../mfachallengerequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MFAChallengeRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [MFAChallengeRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../mfachallengerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

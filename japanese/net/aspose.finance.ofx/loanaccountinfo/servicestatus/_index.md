@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.ServiceStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanAccountInfo 財産. アカウントのステータスを取得または設定します
+title: "ServiceStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します アカウントのステータス。"
 type: docs
 weight: 160
 url: /ja/net/aspose.finance.ofx/loanaccountinfo/servicestatus/
 ---
 ## LoanAccountInfo.ServiceStatus property
 
-アカウントのステータスを取得または設定します。
+取得または設定します アカウントのステータス。
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [LoanAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

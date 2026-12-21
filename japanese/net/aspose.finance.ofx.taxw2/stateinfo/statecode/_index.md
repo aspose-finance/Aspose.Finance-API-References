@@ -1,23 +1,23 @@
 ---
-title: StateInfo.StateCode
-second_title: Aspose.Finance for .NET API リファレンス
-description: StateInfo 財産. 状態コードを取得または設定します
+title: "StateCode"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "州コードを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.taxw2/stateinfo/statecode/
 ---
 ## StateInfo.StateCode property
 
-状態コードを取得または設定します。
+州コードを取得または設定します。
 
 ```csharp
 public string StateCode { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StateInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

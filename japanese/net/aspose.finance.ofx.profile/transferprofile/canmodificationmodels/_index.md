@@ -1,7 +1,7 @@
 ---
-title: TransferProfile.CanModificationModels
-second_title: Aspose.Finance for .NET API リファレンス
-description: TransferProfile 財産. モデルの変更を許可するかどうかを取得または設定します
+title: "CanModificationModels"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "モデルの変更を許可するかどうかを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.profile/transferprofile/canmodificationmodels/
 public bool CanModificationModels { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

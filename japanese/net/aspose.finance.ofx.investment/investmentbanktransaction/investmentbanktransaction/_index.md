@@ -1,23 +1,23 @@
 ---
-title: InvestmentBankTransaction.InvestmentBankTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBankTransaction コンストラクタ. の新しいインスタンスを初期化しますInvestmentBankTransactionclass.
+title: "InvestmentBankTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentbanktransaction/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction constructor
 
-の新しいインスタンスを初期化します[`InvestmentBankTransaction`](../)class.
+新しいインスタンスを初期化します [`InvestmentBankTransaction`](../../investmentbanktransaction) クラス。
 
 ```csharp
 public InvestmentBankTransaction()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBankTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class SignonMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.SignonMessageSetV1 クラス. サインオン メッセージ セットのバージョン 1.
+title: "SignonMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サインオンメッセージセットのバージョン1。"
 type: docs
 weight: 4810
 url: /ja/net/aspose.finance.ofx.profile/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 class
 
-サインオン メッセージ セットのバージョン 1.
+サインオンメッセージセットのバージョン1。
 
 ```csharp
 public class SignonMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SignonMessageSetV1](signonmessagesetv1/)() | の新しいインスタンスを初期化します`SignonMessageSetV1`class. |
+| [SignonMessageSetV1](signonmessagesetv1)() | `[`SignonMessageSetV1`](../signonmessagesetv1)` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PinChangeTransactionResponse.PinChangeResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: PinChangeTransactionResponse 財産. を取得または設定しますPinChangeResponse.
+title: "PinChangeResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PinChangeResponseaspose.finance.ofx.signon/pinchangetransactionresponse/pinchangeresponse を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.signon/pinchangetransactionresponse/pinchangeresponse/
 ---
 ## PinChangeTransactionResponse.PinChangeResponse property
 
-を取得または設定します`PinChangeResponse`.
+`PinChangeResponse` を取得または設定します。
 
 ```csharp
 public PinChangeResponse PinChangeResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PinChangeResponse](../../pinchangeresponse/)
-* class [PinChangeTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PinChangeResponse](../../pinchangeresponse)
+* class [PinChangeTransactionResponse](../../pinchangetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

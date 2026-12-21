@@ -1,7 +1,7 @@
 ---
-title: CharacterData.Data
-second_title: Aspose.Finance for .NET API リファレンス
-description: CharacterData 財産. このインターフェイスを実装するノードの文字データを取得または設定します
+title: "Data"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このインターフェイスを実装するノードの文字データを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.dom/characterdata/data/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/characterdata/data/
 public string Data { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CharacterData](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

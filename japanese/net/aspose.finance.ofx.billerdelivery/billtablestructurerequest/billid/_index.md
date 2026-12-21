@@ -1,7 +1,7 @@
 ---
-title: BillTableStructureRequest.BillId
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillTableStructureRequest 財産. ステートメント識別子を取得または設定します
+title: "BillId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ステートメント識別子を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid/
 public string BillId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillTableStructureRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillTableStructureRequest](../../billtablestructurerequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

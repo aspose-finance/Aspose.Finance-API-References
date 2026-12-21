@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Loan
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Ofx.Loan"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 120
@@ -12,36 +12,36 @@ url: /ja/net/aspose.finance.ofx.loan/
 
 | クラス | 説明 |
 | --- | --- |
-| [AmortizationRequest](./amortizationrequest/) | 償却計算書要求クラス. |
-| [AmortizationResponse](./amortizationresponse/) | 償却明細応答クラス. |
-| [AmortizationTransaction](./amortizationtransaction/) | 償却トランザクション クラス. |
-| [AmortizationTransactionList](./amortizationtransactionlist/) | 償却明細書一覧 class. |
-| [AmortizationTransactionRequest](./amortizationtransactionrequest/) | 償却明細書トランザクション要求クラス. |
-| [AmortizationTransactionResponse](./amortizationtransactionresponse/) | 償却明細書トランザクション応答クラス. |
-| [EscrowBalance](./escrowbalance/) | エスクロー残高クラス. |
-| [EstimatedPayoff](./estimatedpayoff/) | 推定ペイオフ残高クラス. |
-| [LoanClosing](./loanclosing/) | ローン口座は LoanClosing クラスを使用して、明細書のクロージング情報を記述します。 |
-| [LoanMailRequest](./loanmailrequest/) | 貸与メールリクエストクラス. |
-| [LoanMailResponse](./loanmailresponse/) | 融資メール応答クラス. |
-| [LoanMailSyncRequest](./loanmailsyncrequest/) | 貸与メール同期リクエストクラス. |
-| [LoanMailSyncResponse](./loanmailsyncresponse/) | 貸与メール同期応答クラス. |
-| [LoanMailTransactionRequest](./loanmailtransactionrequest/) | ローン電子メール トランザクション リクエスト クラス. |
-| [LoanMailTransactionResponse](./loanmailtransactionresponse/) | ローン電子メール トランザクション応答クラス. |
-| [LoanStatementEndRequest](./loanstatementendrequest/) | ローン決算書リクエスト クラス. |
-| [LoanStatementEndResponse](./loanstatementendresponse/) | ローン決算書応答クラス. |
-| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest/) | ローン決算書トランザクション要求クラス. |
-| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse/) | ローン決算書トランザクション応答クラス. |
-| [LoanStatementRequest](./loanstatementrequest/) | 貸与ダウンロード要求クラス. |
-| [LoanStatementResponse](./loanstatementresponse/) | 貸与ダウンロード要求クラス. |
-| [LoanStatementTransaction](./loanstatementtransaction/) | このクラスは、単一のトランザクションを記述します。トランザクションのタイプとそれが投稿された日付を識別します。このクラスは、顧客がトランザクションを認識するのに役立つ追加情報を提供することもできます: 小切手番号、名前、メモ、画像. |
-| [LoanStatementTransactionRequest](./loanstatementtransactionrequest/) | ローン ダウンロード トランザクション リクエスト クラス. |
-| [LoanStatementTransactionResponse](./loanstatementtransactionresponse/) | ローン ダウンロード トランザクション応答クラス. |
-| [LoanTransactionList](./loantransactionlist/) | ローン明細書トランザクション データ コレクション クラス. |
+| [AmortizationRequest](./amortizationrequest) | 償却明細リクエストクラス。 |
+| [AmortizationResponse](./amortizationresponse) | 償却明細レスポンスクラス。 |
+| [AmortizationTransaction](./amortizationtransaction) | 償却取引クラス。 |
+| [AmortizationTransactionList](./amortizationtransactionlist) | 償却明細リストクラス。 |
+| [AmortizationTransactionRequest](./amortizationtransactionrequest) | 償却明細取引リクエストクラス。 |
+| [AmortizationTransactionResponse](./amortizationtransactionresponse) | 償却明細取引レスポンスクラス。 |
+| [EscrowBalance](./escrowbalance) | エスクロー残高クラス。 |
+| [EstimatedPayoff](./estimatedpayoff) | 推定返済残高クラス。 |
+| [LoanClosing](./loanclosing) | ローン口座は、ステートメントの締結情報を記述するために LoanClosing クラスを使用します。 |
+| [LoanMailRequest](./loanmailrequest) | ローンメールリクエストクラス。 |
+| [LoanMailResponse](./loanmailresponse) | ローンメールレスポンスクラス。 |
+| [LoanMailSyncRequest](./loanmailsyncrequest) | ローンメール同期リクエストクラス。 |
+| [LoanMailSyncResponse](./loanmailsyncresponse) | ローンメール同期レスポンスクラス。 |
+| [LoanMailTransactionRequest](./loanmailtransactionrequest) | ローンメール取引リクエストクラス。 |
+| [LoanMailTransactionResponse](./loanmailtransactionresponse) | ローンメール取引レスポンスクラス。 |
+| [LoanStatementEndRequest](./loanstatementendrequest) | ローン締結明細リクエストクラス。 |
+| [LoanStatementEndResponse](./loanstatementendresponse) | ローン締結ステートメントのレスポンスクラス。 |
+| [LoanStatementEndTransactionRequest](./loanstatementendtransactionrequest) | ローン締結ステートメント取引リクエストクラス。 |
+| [LoanStatementEndTransactionResponse](./loanstatementendtransactionresponse) | ローン締結ステートメント取引レスポンスクラス。 |
+| [LoanStatementRequest](./loanstatementrequest) | ローンダウンロードリクエストクラス。 |
+| [LoanStatementResponse](./loanstatementresponse) | ローンダウンロードリクエストクラス。 |
+| [LoanStatementTransaction](./loanstatementtransaction) | このクラスは単一の取引を記述します。取引の種類と投稿された日付を識別します。このクラスは、取引を顧客が認識しやすくするための追加情報（小切手番号、名前、メモ、画像）も提供できます。 |
+| [LoanStatementTransactionRequest](./loanstatementtransactionrequest) | ローンダウンロード取引リクエストクラス。 |
+| [LoanStatementTransactionResponse](./loanstatementtransactionresponse) | ローンダウンロード取引レスポンスクラス。 |
+| [LoanTransactionList](./loantransactionlist) | ローンステートメント取引データコレクションクラス。 |
 ## 列挙
 
 | 列挙 | 説明 |
 | --- | --- |
-| [AmortizationType](./amortizationtype/) | 償却タイプ enum. |
-| [LoanTransactionEnum](./loantransactionenum/) | ローン取引タイプ enum. |
+| [AmortizationType](./amortizationtype) | 償却タイプ列挙型。 |
+| [LoanTransactionEnum](./loantransactionenum) | ローン取引タイプ列挙型。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

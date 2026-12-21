@@ -1,23 +1,23 @@
 ---
-title: AdditionalStateTaxWithheldAggregate.AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance for .NET API リファレンス
-description: AdditionalStateTaxWithheldAggregate コンストラクタ. の新しいインスタンスを初期化しますAdditionalStateTaxWithheldAggregateclass.
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AdditionalStateTaxWithheldAggregateaspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/additionalstatetaxwithheldaggregate/
 ---
 ## AdditionalStateTaxWithheldAggregate constructor
 
-の新しいインスタンスを初期化します[`AdditionalStateTaxWithheldAggregate`](../)class.
+[`AdditionalStateTaxWithheldAggregate`](../../additionalstatetaxwithheldaggregate) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public AdditionalStateTaxWithheldAggregate()
 ```
 
-### 関連項目
+### 参照
 
-* class [AdditionalStateTaxWithheldAggregate](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

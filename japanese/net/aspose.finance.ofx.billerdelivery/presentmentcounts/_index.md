@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentCounts
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentCounts クラス. 請求書カウント クラス.
+title: "PresentmentCounts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求カウントクラス。"
 type: docs
 weight: 1600
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentcounts/
 ---
 ## PresentmentCounts class
 
-請求書カウント クラス.
+請求カウントクラス。
 
 ```csharp
 public class PresentmentCounts
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentCounts](presentmentcounts/)() | の新しいインスタンスを初期化します`PresentmentCounts`class. |
+| [PresentmentCounts](presentmentcounts)() | 新しいインスタンスの [`PresentmentCounts`](../presentmentcounts) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillPaymentStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billpaymentstatuscounts/) { get; set; } | のコレクションを取得または設定します[`BillPaymentStatusCounts`](../billpaymentstatuscounts/). |
-| [BillStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts/) { get; set; } | のコレクションを取得または設定します[`BillStatusCounts`](../billstatuscounts/). |
+| [BillPaymentStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billpaymentstatuscounts) { get; set; } | [`BillPaymentStatusCounts`](../billpaymentstatuscounts) のコレクションを取得または設定します。 |
+| [BillStatusCounts](../../aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts) { get; set; } | [`BillStatusCounts`](../billstatuscounts) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

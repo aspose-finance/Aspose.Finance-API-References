@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.MFAChallengeSupport
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonInfo 財産. サーバーが MFACHALLENGE 機能をサポートしているかどうかを取得または設定します
+title: "MFAチャレンジサポート"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが MFACHALLENGE 機能をサポートするかどうかを取得または設定します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx.profile/signoninfo/mfachallengesupport/
 ---
 ## SignonInfo.MFAChallengeSupport property
 
-サーバーが MFACHALLENGE 機能をサポートしているかどうかを取得または設定します。
+サーバーが MFACHALLENGE 機能をサポートするかどうかを取得または設定します。
 
 ```csharp
 public bool MFAChallengeSupport { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

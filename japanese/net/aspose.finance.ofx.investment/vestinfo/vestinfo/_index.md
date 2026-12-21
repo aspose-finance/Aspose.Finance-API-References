@@ -1,23 +1,23 @@
 ---
-title: VestInfo.VestInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: VestInfo コンストラクタ. の新しいインスタンスを初期化しますVestInfoclass.
+title: "VestInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "VestInfoaspose.finance.ofx.investment/vestinfo クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/vestinfo/vestinfo/
 ---
 ## VestInfo constructor
 
-の新しいインスタンスを初期化します[`VestInfo`](../)class.
+新しいインスタンスを初期化します [`VestInfo`](../../vestinfo) クラス。
 
 ```csharp
 public VestInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [VestInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

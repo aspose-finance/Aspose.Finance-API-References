@@ -1,24 +1,24 @@
 ---
-title: PendingTransaction.TransactionType
-second_title: Aspose.Finance for .NET API リファレンス
-description: PendingTransaction 財産. トランザクション タイプを取得または設定します
+title: "TransactionType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引タイプを取得または設定します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx/pendingtransaction/transactiontype/
 ---
 ## PendingTransaction.TransactionType property
 
-トランザクション タイプを取得または設定します。
+取引タイプを取得または設定します。
 
 ```csharp
 public TransactionEnum TransactionType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [TransactionEnum](../../transactionenum/)
-* class [PendingTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../pendingtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [TransactionEnum](../../transactionenum)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

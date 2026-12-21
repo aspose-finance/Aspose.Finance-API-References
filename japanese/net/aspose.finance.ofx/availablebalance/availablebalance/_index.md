@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.AvailableBalance
-second_title: Aspose.Finance for .NET API リファレンス
-description: AvailableBalance コンストラクタ. の新しいインスタンスを初期化しますAvailableBalanceclass.
+title: "AvailableBalance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AvailableBalanceaspose.finance.ofx/availablebalance クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/availablebalance/availablebalance/
 ---
 ## AvailableBalance constructor
 
-の新しいインスタンスを初期化します[`AvailableBalance`](../)class.
+[`AvailableBalance`](../../availablebalance) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public AvailableBalance()
 ```
 
-### 関連項目
+### 参照
 
-* class [AvailableBalance](../)
-* 名前空間 [Aspose.Finance.Ofx](../../availablebalance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

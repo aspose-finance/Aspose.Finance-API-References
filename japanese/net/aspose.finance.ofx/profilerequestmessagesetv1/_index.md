@@ -1,35 +1,35 @@
 ---
-title: Class ProfileRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.ProfileRequestMessageSetV1 クラス. プロファイル リクエスト メッセージ セット バージョン 1 クラス.
+title: "ProfileRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "プロファイルリクエストメッセージセット バージョン1 クラス。"
 type: docs
 weight: 4960
 url: /ja/net/aspose.finance.ofx/profilerequestmessagesetv1/
 ---
 ## ProfileRequestMessageSetV1 class
 
-プロファイル リクエスト メッセージ セット バージョン 1 クラス.
+プロファイルリクエストメッセージセット バージョン1 クラス。
 
 ```csharp
 public class ProfileRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ProfileRequestMessageSetV1](profilerequestmessagesetv1/)() | の新しいインスタンスを初期化します`ProfileRequestMessageSetV1`class. |
+| [ProfileRequestMessageSetV1](profilerequestmessagesetv1)() | `[`ProfileRequestMessageSetV1`](../profilerequestmessagesetv1)` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ProfileTransactionRequests](../../aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests/) { get; set; } | のコレクションを取得または設定します[`ProfileTransactionRequest`](../../aspose.finance.ofx.profile/profiletransactionrequest/). |
+| [ProfileTransactionRequests](../../aspose.finance.ofx/profilerequestmessagesetv1/profiletransactionrequests) { get; set; } | `[`ProfileTransactionRequest`](../../aspose.finance.ofx.profile/profiletransactionrequest)` のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

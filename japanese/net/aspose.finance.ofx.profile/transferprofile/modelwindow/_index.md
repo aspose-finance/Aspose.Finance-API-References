@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.ModelWindow
-second_title: Aspose.Finance for .NET API リファレンス
-description: TransferProfile 財産. モデル ウィンドウを取得または設定しますシステム上でインスタンス化される定期的なトランザクションの処理がスケジュールされるまでの日数です
+title: "ModelWindow"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します モデルウィンドウ：定期取引がシステム上でインスタンス化される前に処理が予定されるまでの日数。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.profile/transferprofile/modelwindow/
 ---
 ## TransferProfile.ModelWindow property
 
-モデル ウィンドウを取得または設定します。システム上でインスタンス化される定期的なトランザクションの処理がスケジュールされるまでの日数です
+モデルウィンドウを取得または設定します。これは、定期取引が処理予定になる前にシステム上でインスタンス化されるまでの日数です
 
 ```csharp
 public string ModelWindow { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

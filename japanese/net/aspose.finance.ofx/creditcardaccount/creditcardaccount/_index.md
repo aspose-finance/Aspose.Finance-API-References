@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccount.CreditCardAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardAccount コンストラクタ. の新しいインスタンスを初期化しますCreditCardAccountclass.
+title: "CreditCardAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CreditCardAccountaspose.finance.ofx/creditcardaccount クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/creditcardaccount/creditcardaccount/
 ---
 ## CreditCardAccount constructor
 
-の新しいインスタンスを初期化します[`CreditCardAccount`](../)class.
+[`CreditCardAccount`](../../creditcardaccount) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CreditCardAccount()
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../creditcardaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

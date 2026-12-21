@@ -1,22 +1,22 @@
 ---
-title: Class AbstractMailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.AbstractMailResponse クラス. すべての銀行メール応答関連クラスの抽象基本クラス.
+title: "AbstractMailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべての銀行メールレスポンス関連クラスの抽象基底クラス。"
 type: docs
 weight: 280
 url: /ja/net/aspose.finance.ofx.bank/abstractmailresponse/
 ---
 ## AbstractMailResponse class
 
-すべての銀行メール応答関連クラスの抽象基本クラス.
+すべての銀行メールレスポンス関連クラスの抽象基底クラス。
 
 ```csharp
 public abstract class AbstractMailResponse
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

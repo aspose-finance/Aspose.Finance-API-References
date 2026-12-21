@@ -1,24 +1,24 @@
 ---
-title: AbstractMessageSetVersion.MessageSetCore
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractMessageSetVersion 財産. を取得または設定しますMessageSetCore.
+title: "MessageSetCore"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MessageSetCoreaspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore を取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/
 ---
 ## AbstractMessageSetVersion.MessageSetCore property
 
-を取得または設定します`MessageSetCore`.
+`MessageSetCore` を取得または設定します。
 
 ```csharp
 public MessageSetCore MessageSetCore { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MessageSetCore](../../messagesetcore/)
-* class [AbstractMessageSetVersion](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* class [AbstractMessageSetVersion](../../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

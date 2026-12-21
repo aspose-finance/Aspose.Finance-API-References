@@ -1,24 +1,24 @@
 ---
-title: Investment401kSummary.PeriodToDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Investment401kSummary 財産. 期間の現在までの貢献度を取得または設定します
+title: "PeriodToDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "期間の現在までの拠出額を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/investment401ksummary/periodtodate/
 ---
 ## Investment401kSummary.PeriodToDate property
 
-期間の現在までの貢献度を取得または設定します。
+期間の現在までの拠出額を取得または設定します。
 
 ```csharp
 public PeriodToDate PeriodToDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PeriodToDate](../../periodtodate/)
-* class [Investment401kSummary](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investment401ksummary/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* class [Investment401kSummary](../../investment401ksummary)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401ksummary)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

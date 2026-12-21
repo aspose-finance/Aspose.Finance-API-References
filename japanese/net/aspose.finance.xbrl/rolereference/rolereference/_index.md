@@ -1,29 +1,29 @@
 ---
-title: RoleReference.RoleReference
-second_title: Aspose.Finance for .NET API リファレンス
-description: RoleReference コンストラクタ. の新しいインスタンスを初期化しますRoleReferenceclass.
+title: "RoleReference"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RoleReferenceaspose.finance.xbrl/rolereference クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/rolereference/rolereference/
 ---
 ## RoleReference constructor
 
-の新しいインスタンスを初期化します[`RoleReference`](../)class.
+[`RoleReference`](../../rolereference) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RoleReference(RoleType roleType)
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| href | href URI。 |
+| href | href の URIです。 |
 | roleURI | ロール URI。 |
 
-### 関連項目
+### 参照
 
-* class [RoleType](../../roletype/)
-* class [RoleReference](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../rolereference/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

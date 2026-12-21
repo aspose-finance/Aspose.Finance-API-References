@@ -1,24 +1,24 @@
 ---
-title: SellOption.RelatedType
-second_title: Aspose.Finance for .NET API リファレンス
-description: SellOption 財産. 関連するオプション取引タイプを取得または設定します.
+title: "RelatedType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "関連するオプション取引タイプを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/selloption/relatedtype/
 ---
 ## SellOption.RelatedType property
 
-関連するオプション取引タイプを取得または設定します.
+関連するオプション取引タイプを取得または設定します。
 
 ```csharp
 public RelatedEnum RelatedType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [RelatedEnum](../../relatedenum/)
-* class [SellOption](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../selloption/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [RelatedEnum](../../relatedenum)
+* class [SellOption](../../selloption)
+* namespace [Aspose.Finance.Ofx.Investment](../../selloption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

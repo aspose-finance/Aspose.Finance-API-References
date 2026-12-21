@@ -1,22 +1,22 @@
 ---
-title: Class AbstractInterResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.AbstractInterResponse クラス. すべての銀行間応答関連クラスの抽象基本クラス
+title: "AbstractInterResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべてのインターバンクレスポンス関連クラスの抽象基底クラス。"
 type: docs
 weight: 2370
 url: /ja/net/aspose.finance.ofx.intertransfer/abstractinterresponse/
 ---
 ## AbstractInterResponse class
 
-すべての銀行間応答関連クラスの抽象基本クラス。
+すべてのインターバンクレスポンス関連クラスの抽象基底クラス。
 
 ```csharp
 public abstract class AbstractInterResponse
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

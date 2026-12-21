@@ -1,23 +1,23 @@
 ---
-title: Closing.InterestRate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. このステートメント期間中に適用された利率の変更を考慮して実効利率を取得または設定します
+title: "InterestRate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このステートメント期間中に適用された金利の変動を考慮した実効金利を取得または設定します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.ofx.bank/closing/interestrate/
 ---
 ## Closing.InterestRate property
 
-このステートメント期間中に適用された利率の変更を考慮して、実効利率を取得または設定します。
+取得または設定します有効金利（このステートメント期間中に適用された金利の変更を考慮）。
 
 ```csharp
 public string InterestRate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.AccountTo
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanStatementTransaction 財産. アカウントを取得または設定しますBankAccountまたLoanAccount.
+title: "口座先"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "宛先口座である BankAccountaspose.finance.ofx/bankaccount または LoanAccountaspose.finance.ofx/loanaccount を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
 ---
 ## LoanStatementTransaction.AccountTo property
 
-アカウントを取得または設定します。[`BankAccount`](../../../aspose.finance.ofx/bankaccount/)また[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/).
+宛先口座である、[`BankAccount`](../../../aspose.finance.ofx/bankaccount) または [`LoanAccount`](../../../aspose.finance.ofx/loanaccount) を取得または設定します。
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [LoanStatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

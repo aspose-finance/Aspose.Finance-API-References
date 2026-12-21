@@ -1,7 +1,7 @@
 ---
-title: ContributionAmt.Value
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionAmt 財産. 値を取得または設定します
+title: "値"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "値を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/contributionamt/value/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/contributionamt/value/
 public string Value { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionAmt](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

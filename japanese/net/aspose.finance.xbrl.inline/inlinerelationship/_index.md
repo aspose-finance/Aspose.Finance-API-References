@@ -1,14 +1,14 @@
 ---
-title: Class InlineRelationship
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Inline.InlineRelationship クラス. このクラスはインライン XBRL ドキュメントの関係用です
+title: "InlineRelationship"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスはインライン XBRL ドキュメントのリレーションシップ用です。"
 type: docs
 weight: 7770
 url: /ja/net/aspose.finance.xbrl.inline/inlinerelationship/
 ---
 ## InlineRelationship class
 
-このクラスは、インライン XBRL ドキュメントの関係用です。
+このクラスはインライン XBRL ドキュメントのリレーションシップ用です。
 
 ```csharp
 public class InlineRelationship
@@ -18,15 +18,15 @@ public class InlineRelationship
 
 | 名前 | 説明 |
 | --- | --- |
-| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole/) { get; set; } | のアークロールを取得または設定します`InlineRelationship`. |
-| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid/) { get; set; } | の参照 ID から取得または設定します`InlineRelationship`. |
-| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole/) { get; set; } | のリンク ロールを取得または設定します`InlineRelationship`. |
-| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order/) { get; set; } | の順序を取得または設定します`InlineRelationship`. |
-| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid/) { get; set; } | の参照 ID を取得または設定します`InlineRelationship`. |
+| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | [`InlineRelationship`](../inlinerelationship) の arcrole を取得または設定します。 |
+| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | [`InlineRelationship`](../inlinerelationship) の from 参照 ID を取得または設定します。 |
+| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | [`InlineRelationship`](../inlinerelationship) のリンクロールを取得または設定します。 |
+| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | [`InlineRelationship`](../inlinerelationship) の順序を取得または設定します。 |
+| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | [`InlineRelationship`](../inlinerelationship) の to 参照 ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,36 +1,36 @@
 ---
-title: Class RewardInfoType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.RewardInfoType クラス. 報酬/ポイント プログラムの現在の情報の開始集計.
+title: "RewardInfoType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "リワード/ポイントプログラムの現在情報のオープニング集計。"
 type: docs
 weight: 4990
 url: /ja/net/aspose.finance.ofx/rewardinfotype/
 ---
 ## RewardInfoType class
 
-報酬/ポイント プログラムの現在の情報の開始集計.
+リワード/ポイントプログラムの現在情報のオープニング集計。
 
 ```csharp
 public class RewardInfoType
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RewardInfoType](rewardinfotype/)() | の新しいインスタンスを初期化します`RewardInfoType`class. |
+| [RewardInfoType](rewardinfotype)() | 新しい [`RewardInfoType`](../rewardinfotype) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/rewardinfotype/name/) { get; set; } | 報酬プログラムの名前を取得または設定します。 |
-| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance/) { get; set; } | ダウンロード時の現在の報酬残高を取得または設定します。 |
-| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned/) { get; set; } | ダウンロード時点で YTD に獲得した報酬額を取得または設定します。 |
+| [Name](../../aspose.finance.ofx/rewardinfotype/name) { get; set; } | 取得または設定するリワードプログラムの名前。 |
+| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance) { get; set; } | 取得または設定するダウンロード時点の現在のリワード残高。 |
+| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | 取得または設定するダウンロード時点の年初来獲得リワード金額。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

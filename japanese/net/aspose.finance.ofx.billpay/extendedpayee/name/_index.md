@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayee.Name
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtendedPayee 財産. 標準の受取人名を取得または設定します
+title: "名前"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "標準の支払先名を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/extendedpayee/name/
 ---
 ## ExtendedPayee.Name property
 
-標準の受取人名を取得または設定します。
+標準の支払先名を取得または設定します。
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtendedPayee](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

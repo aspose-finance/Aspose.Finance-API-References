@@ -1,23 +1,23 @@
 ---
-title: PendingTransactionList.DateAsOf
-second_title: Aspose.Finance for .NET API リファレンス
-description: PendingTransactionList 財産. この一連の保留中のトランザクションが生成された日時を取得または設定します
+title: "DateAsOf"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この保留中取引のセットが生成された日時を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/pendingtransactionlist/dateasof/
 ---
 ## PendingTransactionList.DateAsOf property
 
-この一連の保留中のトランザクションが生成された日時を取得または設定します。
+この保留中取引のセットが生成された日時を取得または設定します。
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PendingTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

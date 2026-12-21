@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.DebitAdjustment
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing 財産. 借方調整を取得または設定します
+title: "DebitAdjustment"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "デビット調整額を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/debitadjustment/
 ---
 ## CreditCardClosing.DebitAdjustment property
 
-借方調整を取得または設定します。
+デビット調整額を取得または設定します。
 
 ```csharp
 public string DebitAdjustment { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

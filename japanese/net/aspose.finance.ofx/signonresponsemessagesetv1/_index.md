@@ -1,37 +1,37 @@
 ---
-title: Class SignonResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SignonResponseMessageSetV1 クラス. サインオン応答メッセージはバージョン 1 クラスを設定します
+title: "SignonResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サインオンレスポンスメッセージセット バージョン1 クラス。"
 type: docs
 weight: 5470
 url: /ja/net/aspose.finance.ofx/signonresponsemessagesetv1/
 ---
 ## SignonResponseMessageSetV1 class
 
-サインオン応答メッセージは、バージョン 1 クラスを設定します。
+サインオンレスポンスメッセージセット バージョン1 クラス。
 
 ```csharp
 public class SignonResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SignonResponseMessageSetV1](signonresponsemessagesetv1/)() | の新しいインスタンスを初期化します`SignonResponseMessageSetV1`class. |
+| [SignonResponseMessageSetV1](signonresponsemessagesetv1)() | [`SignonResponseMessageSetV1`](../signonresponsemessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ChallengeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse/) { get; set; } | を取得または設定します[`ChallengeTransactionResponse`](../../aspose.finance.ofx.signon/challengetransactionresponse/). |
-| [PinChangeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/pinchangetransactionresponse/) { get; set; } | を取得または設定します[`PinChangeTransactionResponse`](../../aspose.finance.ofx.signon/pinchangetransactionresponse/). |
-| [SignonResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/signonresponse/) { get; set; } | を取得または設定します[`SignonResponse`](../../aspose.finance.ofx.signon/signonresponse/). |
+| [ChallengeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/challengetransactionresponse) { get; set; } | [`ChallengeTransactionResponse`](../../aspose.finance.ofx.signon/challengetransactionresponse) を取得または設定します。 |
+| [PinChangeTransactionResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/pinchangetransactionresponse) { get; set; } | [`PinChangeTransactionResponse`](../../aspose.finance.ofx.signon/pinchangetransactionresponse) を取得または設定します。 |
+| [SignonResponse](../../aspose.finance.ofx/signonresponsemessagesetv1/signonresponse) { get; set; } | [`SignonResponse`](../../aspose.finance.ofx.signon/signonresponse) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

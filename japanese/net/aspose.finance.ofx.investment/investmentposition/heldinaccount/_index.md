@@ -1,24 +1,24 @@
 ---
-title: InvestmentPosition.HeldinAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentPosition 財産. サブアカウントの種類を取得または設定します
+title: "HeldinAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サブアカウントのタイプを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.investment/investmentposition/heldinaccount/
 ---
 ## InvestmentPosition.HeldinAccount property
 
-サブアカウントの種類を取得または設定します。
+サブアカウントのタイプを取得または設定します。
 
 ```csharp
 public SubAccountEnum HeldinAccount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [InvestmentPosition](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

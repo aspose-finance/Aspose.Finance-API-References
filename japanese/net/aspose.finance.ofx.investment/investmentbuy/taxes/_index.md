@@ -1,7 +1,7 @@
 ---
-title: InvestmentBuy.Taxes
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBuy 財産. 取引の税金を取得または設定します
+title: "Taxes"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引の税金を取得または設定します。"
 type: docs
 weight: 170
 url: /ja/net/aspose.finance.ofx.investment/investmentbuy/taxes/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/investmentbuy/taxes/
 public string Taxes { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBuy](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

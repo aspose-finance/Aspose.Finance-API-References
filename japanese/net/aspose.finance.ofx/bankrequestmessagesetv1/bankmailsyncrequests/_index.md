@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.BankMailSyncRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankRequestMessageSetV1 財産. のコレクションを取得または設定しますBankMailSyncRequest.
+title: "BankMailSyncRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankMailSyncRequestaspose.finance.ofx.bank/bankmailsyncrequest のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/bankrequestmessagesetv1/bankmailsyncrequests/
 ---
 ## BankRequestMessageSetV1.BankMailSyncRequests property
 
-のコレクションを取得または設定します[`BankMailSyncRequest`](../../../aspose.finance.ofx.bank/bankmailsyncrequest/).
+[`BankMailSyncRequest`](../../../aspose.finance.ofx.bank/bankmailsyncrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<BankMailSyncRequest> BankMailSyncRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankMailSyncRequest](../../../aspose.finance.ofx.bank/bankmailsyncrequest/)
-* class [BankRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../../aspose.finance.ofx.bank/bankmailsyncrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

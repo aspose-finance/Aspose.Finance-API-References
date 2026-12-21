@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.LocalInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: LocalInfo コンストラクタ. の新しいインスタンスを初期化しますLocalInfoclass.
+title: "LocalInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LocalInfoaspose.finance.ofx.taxw2/localinfo クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.taxw2/localinfo/localinfo/
 ---
 ## LocalInfo constructor
 
-の新しいインスタンスを初期化します[`LocalInfo`](../)class.
+[`LocalInfo`](../../localinfo) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LocalInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [LocalInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

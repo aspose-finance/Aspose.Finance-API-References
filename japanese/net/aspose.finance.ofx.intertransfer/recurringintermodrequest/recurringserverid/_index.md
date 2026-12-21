@@ -1,23 +1,23 @@
 ---
-title: RecurringInterModRequest.RecurringServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInterModRequest 財産. 変更中のモデルにサーバーによって割り当てられた ID を取得または設定します
+title: "RecurringServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが変更対象のモデルに割り当てた ID を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/recurringserverid/
 ---
 ## RecurringInterModRequest.RecurringServerId property
 
-変更中のモデルにサーバーによって割り当てられた ID を取得または設定します。
+サーバーが変更対象のモデルに割り当てた ID を取得または設定します。
 
 ```csharp
 public string RecurringServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInterModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInterModRequest](../../recurringintermodrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

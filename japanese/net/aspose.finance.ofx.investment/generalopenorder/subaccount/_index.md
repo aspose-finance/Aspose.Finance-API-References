@@ -1,24 +1,24 @@
 ---
-title: GeneralOpenOrder.SubAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralOpenOrder 財産. サブアカウントの種類を取得または設定します
+title: "SubAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サブアカウントのタイプを取得または設定します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.ofx.investment/generalopenorder/subaccount/
 ---
 ## GeneralOpenOrder.SubAccount property
 
-サブアカウントの種類を取得または設定します。
+サブアカウントのタイプを取得または設定します。
 
 ```csharp
 public SubAccountEnum SubAccount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [GeneralOpenOrder](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

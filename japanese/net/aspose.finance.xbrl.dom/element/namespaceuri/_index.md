@@ -1,23 +1,23 @@
 ---
-title: Element.NamespaceURI
-second_title: Aspose.Finance for .NET API リファレンス
-description: Element 財産. 要素の名前空間 URI を取得します
+title: "NamespaceURI"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "要素の名前空間URIを取得します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl.dom/element/namespaceuri/
 ---
 ## Element.NamespaceURI property
 
-要素の名前空間 URI を取得します。
+要素の名前空間URIを取得します。
 
 ```csharp
 public override string NamespaceURI { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Element](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../element/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

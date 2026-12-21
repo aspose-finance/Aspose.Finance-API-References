@@ -1,36 +1,36 @@
 ---
-title: Class CreditCardAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.CreditCardAccount クラス. OFX はクレジット カード アカウント集計を使用してFI のクレジット カード アカウントを識別します集計にはステートメントのダウンロードと資金移動の目的でアカウントを一意に識別するのに十分な情報が含まれています
+title: "CreditCardAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFX は Credit Card Account アグリゲートを使用して、金融機関（FI）でのクレジットカード口座を識別します。このアグリゲートは、ステートメントのダウンロードおよび資金移動の目的で口座を一意に識別するのに十分な情報を含んでいます。"
 type: docs
 weight: 2040
 url: /ja/net/aspose.finance.ofx/creditcardaccount/
 ---
 ## CreditCardAccount class
 
-OFX は、クレジット カード アカウント集計を使用して、FI のクレジット カード アカウントを識別します。集計には、ステートメントのダウンロードと資金移動の目的でアカウントを一意に識別するのに十分な情報が含まれています。
+OFX は Credit Card Account アグリゲートを使用して、金融機関（FI）でのクレジットカード口座を識別します。このアグリゲートは、ステートメントのダウンロードおよび資金移動の目的で口座を一意に識別するのに十分な情報を含んでいます。
 
 ```csharp
 public class CreditCardAccount : AbstractAccount
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardAccount](creditcardaccount/)() | の新しいインスタンスを初期化します`CreditCardAccount`class. |
+| [CreditCardAccount](creditcardaccount)() | [`CreditCardAccount`](../creditcardaccount) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/creditcardaccount/accountid/) { get; set; } | アカウント識別子を取得または設定します。 |
-| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey/) { get; set; } | 国際銀行のチェックサムを取得または設定します。 |
+| [AccountId](../../aspose.finance.ofx/creditcardaccount/accountid) { get; set; } | 取得または設定します アカウント識別子。 |
+| [AccountKey](../../aspose.finance.ofx/creditcardaccount/accountkey) { get; set; } | 取得または設定します 国際銀行用のチェックサム。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractAccount](../abstractaccount/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

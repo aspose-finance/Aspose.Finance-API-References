@@ -1,24 +1,24 @@
 ---
-title: ContributionSecurity.ContributionAmts
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionSecurity 財産. のコレクションを取得または設定しますContributionAmt.
+title: "拠出金額"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ContributionAmt のコレクションを取得または設定しますaspose.finance.ofx.investment/contributionamt."
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/contributionsecurity/contributionamts/
 ---
 ## ContributionSecurity.ContributionAmts property
 
-のコレクションを取得または設定します[`ContributionAmt`](../../contributionamt/).
+[`ContributionAmt`](../../contributionamt) のコレクションを取得または設定します。
 
 ```csharp
 public List<ContributionAmt> ContributionAmts { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionAmt](../../contributionamt/)
-* class [ContributionSecurity](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

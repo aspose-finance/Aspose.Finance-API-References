@@ -1,24 +1,24 @@
 ---
-title: PendingTransactionList.PendingTransactions
-second_title: Aspose.Finance for .NET API リファレンス
-description: PendingTransactionList 財産. のコレクションを取得または設定しますPendingTransaction.
+title: "PendingTransactions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PendingTransactionaspose.finance.ofx/pendingtransaction のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactions/
 ---
 ## PendingTransactionList.PendingTransactions property
 
-のコレクションを取得または設定します[`PendingTransaction`](../../pendingtransaction/).
+[`PendingTransaction`](../../pendingtransaction) のコレクションを取得または設定します。
 
 ```csharp
 public List<PendingTransaction> PendingTransactions { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PendingTransaction](../../pendingtransaction/)
-* class [PendingTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

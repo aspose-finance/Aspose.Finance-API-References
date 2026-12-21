@@ -1,7 +1,7 @@
 ---
-title: Invoice.InvoiceDescription
-second_title: Aspose.Finance for .NET API リファレンス
-description: Invoice 財産. 請求書の説明を取得または設定します
+title: "InvoiceDescription"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求書の説明を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/invoice/invoicedescription/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx/invoice/invoicedescription/
 public string InvoiceDescription { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Invoice](../)
-* 名前空間 [Aspose.Finance.Ofx](../../invoice/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

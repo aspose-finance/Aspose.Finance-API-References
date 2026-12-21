@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraTransactionResponse.Response
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraTransactionResponse 財産. を取得または設定しますRecurringIntraResponseまたRecurringIntraModResponseまたRecurringIntraCancellationResponse.
+title: "レスポンス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringIntraResponseaspose.finance.ofx.bank/recurringintraresponse または RecurringIntraModResponseaspose.finance.ofx.bank/recurringintramodresponse または RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/recurringintratransactionresponse/response/
 ---
 ## RecurringIntraTransactionResponse.Response property
 
-を取得または設定します[`RecurringIntraResponse`](../../recurringintraresponse/)また[`RecurringIntraModResponse`](../../recurringintramodresponse/)また[`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse/).
+[`RecurringIntraResponse`](../../recurringintraresponse) または [`RecurringIntraModResponse`](../../recurringintramodresponse) または [`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse) を取得または設定します。
 
 ```csharp
 public AbstractRecurringIntraResponse Response { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringIntraResponse](../../abstractrecurringintraresponse/)
-* class [RecurringIntraTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractRecurringIntraResponse](../../abstractrecurringintraresponse)
+* class [RecurringIntraTransactionResponse](../../recurringintratransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

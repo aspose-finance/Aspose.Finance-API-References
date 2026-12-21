@@ -1,38 +1,38 @@
 ---
-title: Class Unit
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Unit クラス. このクラスは数値項目が測定された単位を指定するために使用されます
+title: "Unit"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは数値項目が測定された単位を指定するために使用されます。"
 type: docs
 weight: 8110
 url: /ja/net/aspose.finance.xbrl/unit/
 ---
 ## Unit class
 
-このクラスは、数値項目が測定された単位を指定するために使用されます。
+このクラスは数値項目が測定された単位を指定するために使用されます。
 
 ```csharp
 public class Unit
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Unit](unit/)(UnitType) | の新しいインスタンスを初期化します`Unit`class. |
+| [Unit](unit)(UnitType) | [`Unit`](../unit) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/unit/id/) { get; set; } | ユニット ID を取得または設定します。 |
-| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames/) { get; } | メジャー修飾名のコレクションを取得します。単位タイプがメジャーの場合に使用されます。 |
-| [Type](../../aspose.finance.xbrl/unit/type/) { get; set; } | ユニット タイプを取得または設定します。 |
-| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames/) { get; set; } | 分母修飾名のコレクションを取得します。単位タイプが Divide の場合に使用されます。 |
-| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames/) { get; } | 分子修飾名のコレクションを取得します。単位タイプが Divide の場合に使用されます。 |
+| [Id](../../aspose.finance.xbrl/unit/id) { get; set; } | 単位 ID を取得または設定します。 |
+| [MeasureQualifiedNames](../../aspose.finance.xbrl/unit/measurequalifiednames) { get; } | 単位タイプが Measure の場合に使用される、measure 修飾名のコレクションを取得します。 |
+| [Type](../../aspose.finance.xbrl/unit/type) { get; set; } | 単位タイプを取得または設定します。 |
+| [UnitDenominatorQualifiedNames](../../aspose.finance.xbrl/unit/unitdenominatorqualifiednames) { get; set; } | 単位タイプが Divide の場合に使用される、denominator 修飾名のコレクションを取得します。 |
+| [UnitNumeratorQualifiedNames](../../aspose.finance.xbrl/unit/unitnumeratorqualifiednames) { get; } | 単位タイプが Divide の場合に使用される、numerator 修飾名のコレクションを取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

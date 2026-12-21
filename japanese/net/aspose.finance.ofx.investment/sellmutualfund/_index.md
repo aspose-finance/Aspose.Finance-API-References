@@ -1,38 +1,38 @@
 ---
-title: Class SellMutualFund
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.SellMutualFund クラス. 投資販売ミューチュアル ファンド クラス.
+title: "SellMutualFund"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資売却投資信託クラス。"
 type: docs
 weight: 3500
 url: /ja/net/aspose.finance.ofx.investment/sellmutualfund/
 ---
 ## SellMutualFund class
 
-投資販売ミューチュアル ファンド クラス.
+投資売却投資信託クラス。
 
 ```csharp
 public class SellMutualFund : AbstractInvestmentSellTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SellMutualFund](sellmutualfund/)() | の新しいインスタンスを初期化します`SellMutualFund`class. |
+| [SellMutualFund](sellmutualfund)() | [`SellMutualFund`](../sellmutualfund) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis/) { get; set; } | 平均コスト基準を取得または設定します。 |
-| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/) { get; set; } | を取得または設定します[`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell/). |
-| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid/) { get; set; } | 関連する取引の ID を取得または設定します。 |
-| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype/) { get; set; } | 販売タイプを取得または設定します。 |
+| [AverageCostBasis](../../aspose.finance.ofx.investment/sellmutualfund/averagecostbasis) { get; set; } | 平均コストベースを取得または設定します。 |
+| [InvestmentSell](../../aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell) { get; set; } | 取得または設定します [`InvestmentSell`](../abstractinvestmentselltransaction/investmentsell) 。 |
+| [RelateFITransactionID](../../aspose.finance.ofx.investment/sellmutualfund/relatefitransactionid) { get; set; } | 関連取引のIDを取得または設定します。 |
+| [SellType](../../aspose.finance.ofx.investment/sellmutualfund/selltype) { get; set; } | 売却タイプを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentSellTransaction](../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

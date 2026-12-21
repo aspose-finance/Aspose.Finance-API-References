@@ -1,7 +1,7 @@
 ---
-title: Element.RemoveAttribute
-second_title: Aspose.Finance for .NET API リファレンス
-description: Element 方法. 名前で属性を削除します
+title: "RemoveAttribute"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "名前で属性を削除します。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.xbrl.dom/element/removeattribute/
@@ -14,18 +14,18 @@ url: /ja/net/aspose.finance.xbrl.dom/element/removeattribute/
 public bool RemoveAttribute(string name)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | 属性名。 |
+| name | String | 属性の名前です。 |
 
 ### 戻り値
 
-属性を見つけて削除する場合は true、それ以外の場合は false。
+属性が見つかり削除された場合は True、そうでない場合は false。
 
-### 関連項目
+### 参照
 
-* class [Element](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../element/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

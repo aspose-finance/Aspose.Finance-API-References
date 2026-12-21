@@ -1,23 +1,23 @@
 ---
-title: Node.ELEMENT_NODE
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 分野. 要素ノード タイプ.
+title: "ELEMENT_NODE"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "エレメントノードタイプ。"
 type: docs
 weight: 230
 url: /ja/net/aspose.finance.xbrl.dom/node/element_node/
 ---
 ## Node.ELEMENT_NODE field
 
-要素ノード タイプ.
+エレメントノードタイプ。
 
 ```csharp
 public const ushort ELEMENT_NODE;
 ```
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

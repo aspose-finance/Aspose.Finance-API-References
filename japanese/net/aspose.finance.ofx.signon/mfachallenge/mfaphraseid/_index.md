@@ -1,23 +1,23 @@
 ---
-title: MFAChallenge.MFAPhraseId
-second_title: Aspose.Finance for .NET API リファレンス
-description: MFAChallenge 財産. チャレンジ質問の識別子を取得または設定しますこのチャレンジ質問に対しては一意である必要がありますがユーザーセッションに対しては一意ではありません.
+title: "MFAPhraseId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "チャレンジ質問の識別子を取得または設定します。この識別子はこのチャレンジ質問ごとに一意である必要がありますが、ユーザーセッション全体では一意である必要はありません。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signon/mfachallenge/mfaphraseid/
 ---
 ## MFAChallenge.MFAPhraseId property
 
-チャレンジ質問の識別子を取得または設定します。このチャレンジ質問に対しては一意である必要がありますが、ユーザー、セッションに対しては一意ではありません.
+チャレンジ質問の識別子を取得または設定します。この識別子はこのチャレンジ質問に対しては一意である必要がありますが、ユーザーやセッションに対しては一意である必要はありません。
 
 ```csharp
 public string MFAPhraseId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MFAChallenge](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

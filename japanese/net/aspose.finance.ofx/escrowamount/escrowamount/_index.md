@@ -1,23 +1,23 @@
 ---
-title: EscrowAmount.EscrowAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: EscrowAmount コンストラクタ. の新しいインスタンスを初期化しますEscrowAmountclass.
+title: "EscrowAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します EscrowAmountaspose.finance.ofx/escrowamount クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/escrowamount/escrowamount/
 ---
 ## EscrowAmount constructor
 
-の新しいインスタンスを初期化します[`EscrowAmount`](../)class.
+新しいインスタンスを初期化します [`EscrowAmount`](../../escrowamount) クラス。
 
 ```csharp
 public EscrowAmount()
 ```
 
-### 関連項目
+### 参照
 
-* class [EscrowAmount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../escrowamount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

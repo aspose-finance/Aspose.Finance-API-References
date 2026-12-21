@@ -1,24 +1,24 @@
 ---
-title: Reinvest.SubAccountSecurity
-second_title: Aspose.Finance for .NET API リファレンス
-description: Reinvest 財産. 証券のサブ口座タイプを取得または設定します
+title: "SubAccountSecurity"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券のサブアカウントタイプを取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.investment/reinvest/subaccountsecurity/
 ---
 ## Reinvest.SubAccountSecurity property
 
-証券のサブ口座タイプを取得または設定します。
+証券のサブアカウントタイプを取得または設定します。
 
 ```csharp
 public SubAccountEnum SubAccountSecurity { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [Reinvest](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

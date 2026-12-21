@@ -1,23 +1,23 @@
 ---
-title: CreditcardMessageSetV1.PendingAvailable
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditcardMessageSetV1 財産. 保留中のトランザクションのダウンロードをサポートするフラグを取得または設定しますデフォルトは false です
+title: "PendingAvailable"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "保留中の取引ダウンロードサポートフラグを取得または設定します（デフォルトは false）。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable/
 ---
 ## CreditcardMessageSetV1.PendingAvailable property
 
-保留中のトランザクションのダウンロードをサポートするフラグを取得または設定します。デフォルトは false です。
+保留中の取引ダウンロードサポートフラグを取得または設定します。デフォルトは false です。
 
 ```csharp
 public bool PendingAvailable { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditcardMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

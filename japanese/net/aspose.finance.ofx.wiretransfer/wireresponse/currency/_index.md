@@ -1,7 +1,7 @@
 ---
-title: WireResponse.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireResponse 財産. 送金に使用される通貨を取得または設定します
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "送金に使用される通貨を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.wiretransfer/wireresponse/currency/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.wiretransfer/wireresponse/currency/
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [WireResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

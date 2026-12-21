@@ -1,7 +1,7 @@
 ---
-title: Withdrawals.Rollover
-second_title: Aspose.Finance for .NET API リファレンス
-description: Withdrawals 財産. ロールオーバー引き出しを取得または設定します
+title: "ロールオーバー"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロールオーバー引き出しを取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.investment/withdrawals/rollover/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/withdrawals/rollover/
 public string Rollover { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Withdrawals](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

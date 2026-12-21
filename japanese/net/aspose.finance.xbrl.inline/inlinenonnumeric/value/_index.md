@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.Value
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonnumeric 財産. の値を取得または設定しますInlineNonnumeric.
+title: "値"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric の値を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonnumeric/value/
 ---
 ## InlineNonnumeric.Value property
 
-の値を取得または設定します[`InlineNonnumeric`](../).
+[`InlineNonnumeric`](../../inlinenonnumeric) の値を取得または設定します。
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineNonnumeric](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

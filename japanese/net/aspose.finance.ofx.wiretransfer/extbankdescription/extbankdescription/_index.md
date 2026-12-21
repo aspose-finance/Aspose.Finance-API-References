@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.ExtBankDescription
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtBankDescription コンストラクタ. の新しいインスタンスを初期化しますExtBankDescriptionclass.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-の新しいインスタンスを初期化します[`ExtBankDescription`](../)class.
+[`ExtBankDescription`](../../extbankdescription) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ExtBankDescription()
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtBankDescription](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

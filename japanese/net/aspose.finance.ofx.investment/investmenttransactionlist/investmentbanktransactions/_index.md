@@ -1,24 +1,24 @@
 ---
-title: InvestmentTransactionList.InvestmentBankTransactions
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentTransactionList 財産. のコレクションを取得または設定しますInvestmentBankTransaction.
+title: "InvestmentBankTransactions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/investmenttransactionlist/investmentbanktransactions/
 ---
 ## InvestmentTransactionList.InvestmentBankTransactions property
 
-のコレクションを取得または設定します[`InvestmentBankTransaction`](../../investmentbanktransaction/).
+取得または設定するコレクション [`InvestmentBankTransaction`](../../investmentbanktransaction)です。
 
 ```csharp
 public List<InvestmentBankTransaction> InvestmentBankTransactions { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBankTransaction](../../investmentbanktransaction/)
-* class [InvestmentTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

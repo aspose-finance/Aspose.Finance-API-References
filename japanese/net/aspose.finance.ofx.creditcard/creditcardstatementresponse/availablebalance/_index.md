@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.AvailableBalance
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementResponse 財産. の from を取得または設定しますAvailableBalance.
+title: "AvailableBalance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します AvailableBalanceaspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance の from。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/availablebalance/
 ---
 ## CreditCardStatementResponse.AvailableBalance property
 
-の from を取得または設定します`AvailableBalance`.
+取得または設定します `AvailableBalance` の from。
 
 ```csharp
 public AvailableBalance AvailableBalance { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AvailableBalance](../../../aspose.finance.ofx/availablebalance/)
-* class [CreditCardStatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AvailableBalance](../../../aspose.finance.ofx/availablebalance)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: SecurityListTransactionResponse.SecurityListTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: SecurityListTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますSecurityListTransactionResponseclass.
+title: "SecurityListTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityListTransactionResponseaspose.finance.ofx.securitieslist/securitylisttransactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.securitieslist/securitylisttransactionresponse/securitylisttransactionresponse/
 ---
 ## SecurityListTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`SecurityListTransactionResponse`](../)class.
+[`SecurityListTransactionResponse`](../../securitylisttransactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SecurityListTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityListTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityListTransactionResponse](../../securitylisttransactionresponse)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

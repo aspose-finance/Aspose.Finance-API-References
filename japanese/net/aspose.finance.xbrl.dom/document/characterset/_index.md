@@ -1,7 +1,7 @@
 ---
-title: Document.CharacterSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Document 財産. ドキュメントのエンコーディングを取得します
+title: "文字セット"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ドキュメントのエンコーディングを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl.dom/document/characterset/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/document/characterset/
 public string CharacterSet { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Document](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

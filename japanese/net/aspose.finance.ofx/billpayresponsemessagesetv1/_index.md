@@ -1,43 +1,43 @@
 ---
-title: Class BillPayResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPayResponseMessageSetV1 クラス. 請求書支払い応答メッセージ セット バージョン 1 クラス.
+title: "BillPayResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Bill pay response messages set バージョン 1 クラス。"
 type: docs
 weight: 1390
 url: /ja/net/aspose.finance.ofx/billpayresponsemessagesetv1/
 ---
 ## BillPayResponseMessageSetV1 class
 
-請求書支払い応答メッセージ セット バージョン 1 クラス.
+Bill pay response messages set バージョン 1 クラス。
 
 ```csharp
 public class BillPayResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1/)() | の新しいインスタンスを初期化します`BillPayResponseMessageSetV1`class. |
+| [BillPayResponseMessageSetV1](billpayresponsemessagesetv1)() | `[`BillPayResponseMessageSetV1`](../billpayresponsemessagesetv1)` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses/) { get; set; } | のコレクションを取得または設定します[`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse/). |
-| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses/) { get; set; } | のコレクションを取得または設定します[`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse/). |
-| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses/) { get; set; } | のコレクションを取得または設定します[`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse/). |
-| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses/) { get; set; } | のコレクションを取得または設定します[`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse/). |
-| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse/). |
-| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses/) { get; set; } | のコレクションを取得または設定します[`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse/). |
-| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses/) { get; set; } | のコレクションを取得または設定します[`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse/). |
-| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses/) { get; set; } | のコレクションを取得または設定します[`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse/). |
-| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses/) { get; set; } | のコレクションを取得または設定します[`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/). |
+| [PayeeSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeesyncresponses) { get; set; } | `[`PayeeSyncResponse`](../../aspose.finance.ofx.billpay/payeesyncresponse)` のコレクションを取得または設定します。 |
+| [PayeeTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/payeetransactionresponses) { get; set; } | `[`PayeeTransactionResponse`](../../aspose.finance.ofx.billpay/payeetransactionresponse)` のコレクションを取得または設定します。 |
+| [PaymentInquiryTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentinquirytransactionresponses) { get; set; } | `[`PaymentInquiryTransactionResponse`](../../aspose.finance.ofx.billpay/paymentinquirytransactionresponse)` のコレクションを取得または設定します。 |
+| [PaymentMailSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailsyncresponses) { get; set; } | `[`PaymentMailSyncResponse`](../../aspose.finance.ofx.billpay/paymentmailsyncresponse)` のコレクションを取得または設定します。 |
+| [PaymentMailTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentmailtransactionresponses) { get; set; } | `[`PaymentMailTransactionResponse`](../../aspose.finance.ofx.billpay/paymentmailtransactionresponse)` のコレクションを取得または設定します。 |
+| [PaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymentsyncresponses) { get; set; } | `[`PaymentSyncResponse`](../../aspose.finance.ofx.billpay/paymentsyncresponse)` のコレクションを取得または設定します。 |
+| [PaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/paymenttransactionresponses) { get; set; } | `[`PaymentTransactionResponse`](../../aspose.finance.ofx.billpay/paymenttransactionresponse)` のコレクションを取得または設定します。 |
+| [RecurringPaymentSyncResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymentsyncresponses) { get; set; } | `[`RecurringPaymentSyncResponse`](../../aspose.finance.ofx.billpay/recurringpaymentsyncresponse)` のコレクションを取得または設定します。 |
+| [RecurringPaymentTransactionResponses](../../aspose.finance.ofx/billpayresponsemessagesetv1/recurringpaymenttransactionresponses) { get; set; } | `[`RecurringPaymentTransactionResponse`](../../aspose.finance.ofx.billpay/recurringpaymenttransactionresponse)` のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirProfile.ProcessingEndTime
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDirProfile 財産. 1 日の処理が終了する時刻を取得または設定します
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "処理が終了する日の時刻を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.profile/presentmentdirprofile/processingendtime/
 ---
 ## PresentmentDirProfile.ProcessingEndTime property
 
-1 日の処理が終了する時刻を取得または設定します。
+その日の処理が終了する時刻を取得または設定します。
 
 ```csharp
 public string ProcessingEndTime { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDirProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

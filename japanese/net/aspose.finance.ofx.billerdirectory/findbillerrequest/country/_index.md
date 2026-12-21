@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.Country
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerRequest 財産. 請求元の国コードを取得または設定します ISO/DIS3166 3 文字の国コード標準.
+title: "国"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者の国コードを取得または設定します。ISO/DIS-3166 の3文字国コード標準です。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
 ---
 ## FindBillerRequest.Country property
 
-請求元の国コードを取得または設定します。 ISO/DIS-3166 3 文字の国コード標準.
+請求者の国コードを取得または設定します。ISO/DIS-3166 の3文字国コード標準です。
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

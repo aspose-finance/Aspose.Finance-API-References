@@ -1,23 +1,23 @@
 ---
-title: InvestmentExpense.InvestmentExpense
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentExpense コンストラクタ. の新しいインスタンスを初期化しますInvestmentExpenseclass.
+title: "InvestmentExpense"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentExpense の新しいインスタンスを初期化しますaspose.finance.ofx.investment/investmentexpense クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentexpense/investmentexpense/
 ---
 ## InvestmentExpense constructor
 
-の新しいインスタンスを初期化します[`InvestmentExpense`](../)class.
+InvestmentExpense の新しいインスタンスを初期化します[`InvestmentExpense`](../../investmentexpense) クラス。
 
 ```csharp
 public InvestmentExpense()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentExpense](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentexpense/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentExpense](../../investmentexpense)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentexpense)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

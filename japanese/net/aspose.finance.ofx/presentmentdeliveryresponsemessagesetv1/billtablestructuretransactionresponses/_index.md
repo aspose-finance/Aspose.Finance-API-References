@@ -1,25 +1,25 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.BillTableStructureTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDeliveryResponseMessageSetV1 財産. のコレクションを取得または設定しますBillTableStructureTransactionResponse.
+title: "BillTableStructureTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillTableStructureTransactionResponseaspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/billtablestructuretransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.BillTableStructureTransactionResponses property
 
-のコレクションを取得または設定します[`BillTableStructureTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/).
+[`BillTableStructureTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<BillTableStructureTransactionResponse> 
     BillTableStructureTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillTableStructureTransactionResponse](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionResponse](../../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

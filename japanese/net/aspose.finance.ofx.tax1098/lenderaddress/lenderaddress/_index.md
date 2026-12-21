@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.LenderAddress
-second_title: Aspose.Finance for .NET API リファレンス
-description: LenderAddress コンストラクタ. の新しいインスタンスを初期化しますLenderAddressclass.
+title: "LenderAddress"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LenderAddressaspose.finance.ofx.tax1098/lenderaddress クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1098/lenderaddress/lenderaddress/
 ---
 ## LenderAddress constructor
 
-の新しいインスタンスを初期化します[`LenderAddress`](../)class.
+[`LenderAddress`](../../lenderaddress) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LenderAddress()
 ```
 
-### 関連項目
+### 参照
 
-* class [LenderAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

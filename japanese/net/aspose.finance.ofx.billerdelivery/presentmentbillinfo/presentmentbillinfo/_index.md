@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.PresentmentBillInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentBillInfo コンストラクタ. の新しいインスタンスを初期化しますPresentmentBillInfoclass.
+title: "PresentmentBillInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しい PresentmentBillInfoaspose.finance.ofx.billerdelivery/presentmentbillinfo クラスのインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentbillinfo/
 ---
 ## PresentmentBillInfo constructor
 
-の新しいインスタンスを初期化します[`PresentmentBillInfo`](../)class.
+新しい [`PresentmentBillInfo`](../../presentmentbillinfo) クラスのインスタンスを初期化します。
 
 ```csharp
 public PresentmentBillInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentBillInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

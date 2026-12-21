@@ -1,23 +1,23 @@
 ---
-title: InlineTuple.TargetId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineTuple 財産. のターゲット ID を取得または設定しますInlineTuple
+title: "TargetId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineTupleaspose.finance.xbrl.inline/inlinetuple のターゲット ID を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl.inline/inlinetuple/targetid/
 ---
 ## InlineTuple.TargetId property
 
-のターゲット ID を取得または設定します[`InlineTuple`](../)
+[`InlineTuple`](../../inlinetuple) のターゲット ID を取得または設定します。
 
 ```csharp
 public string TargetId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineTuple](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

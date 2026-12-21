@@ -1,24 +1,24 @@
 ---
-title: JournalSecurity.SubAccountTo
-second_title: Aspose.Finance for .NET API リファレンス
-description: JournalSecurity 財産. セキュリティまたは現金が転送されるサブアカウントを取得または設定します
+title: "SubAccountTo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券または現金が転送される先のサブアカウントを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.investment/journalsecurity/subaccountto/
 ---
 ## JournalSecurity.SubAccountTo property
 
-セキュリティまたは現金が転送されるサブアカウントを取得または設定します。
+証券または現金が転送される先のサブアカウントを取得または設定します。
 
 ```csharp
 public SubAccountEnum SubAccountTo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [JournalSecurity](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

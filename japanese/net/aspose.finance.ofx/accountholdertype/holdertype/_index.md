@@ -1,24 +1,24 @@
 ---
-title: AccountHolderType.HolderType
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountHolderType 財産. アカウント所有者のタイプを取得または設定します
+title: "HolderType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定する口座保有者のタイプ。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx/accountholdertype/holdertype/
 ---
 ## AccountHolderType.HolderType property
 
-アカウント所有者のタイプを取得または設定します。
+取得または設定する口座保有者のタイプ。
 
 ```csharp
 public HolderTypeEnum HolderType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [HolderTypeEnum](../../holdertypeenum/)
-* class [AccountHolderType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../accountholdertype/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [HolderTypeEnum](../../holdertypeenum)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementRequest.InvestmentStatementRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementRequest コンストラクタ. の新しいインスタンスを初期化しますInvestmentStatementRequestclass.
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentStatementRequestaspose.finance.ofx.investment/investmentstatementrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentstatementrequest/investmentstatementrequest/
 ---
 ## InvestmentStatementRequest constructor
 
-の新しいインスタンスを初期化します[`InvestmentStatementRequest`](../)class.
+[`InvestmentStatementRequest`](../../investmentstatementrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentStatementRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

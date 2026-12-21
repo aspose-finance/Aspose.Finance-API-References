@@ -1,24 +1,24 @@
 ---
-title: PaymentTransactionResponse.Response
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentTransactionResponse 財産. を取得または設定しますPaymentResponseまたPaymentModResponseまたPaymentCancelResponse.
+title: "レスポンス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PaymentResponseaspose.finance.ofx.billpay/paymentresponse または PaymentModResponseaspose.finance.ofx.billpay/paymentmodresponse または PaymentCancelResponseaspose.finance.ofx.billpay/paymentcancelresponse を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billpay/paymenttransactionresponse/response/
 ---
 ## PaymentTransactionResponse.Response property
 
-を取得または設定します[`PaymentResponse`](../../paymentresponse/)また[`PaymentModResponse`](../../paymentmodresponse/)また[`PaymentCancelResponse`](../../paymentcancelresponse/).
+[`PaymentResponse`](../../paymentresponse) または [`PaymentModResponse`](../../paymentmodresponse) または [`PaymentCancelResponse`](../../paymentcancelresponse) を取得または設定します。
 
 ```csharp
 public AbstractPaymentResponse Response { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractPaymentResponse](../../abstractpaymentresponse/)
-* class [PaymentTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymenttransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractPaymentResponse](../../abstractpaymentresponse)
+* class [PaymentTransactionResponse](../../paymenttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymenttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

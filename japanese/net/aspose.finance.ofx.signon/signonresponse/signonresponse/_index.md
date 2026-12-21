@@ -1,23 +1,23 @@
 ---
-title: SignonResponse.SignonResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonResponse コンストラクタ. の新しいインスタンスを初期化しますSignonResponseclass.
+title: "SignonResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SignonResponseaspose.finance.ofx.signon/signonresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signon/signonresponse/signonresponse/
 ---
 ## SignonResponse constructor
 
-の新しいインスタンスを初期化します[`SignonResponse`](../)class.
+[`SignonResponse`](../../signonresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SignonResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

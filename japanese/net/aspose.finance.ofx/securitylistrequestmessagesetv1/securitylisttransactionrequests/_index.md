@@ -1,24 +1,24 @@
 ---
-title: SecurityListRequestMessageSetV1.SecurityListTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: SecurityListRequestMessageSetV1 財産. のコレクションを取得または設定しますSecurityListTransactionRequest.
+title: "SecurityListTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityListTransactionRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/securitylistrequestmessagesetv1/securitylisttransactionrequests/
 ---
 ## SecurityListRequestMessageSetV1.SecurityListTransactionRequests property
 
-のコレクションを取得または設定します[`SecurityListTransactionRequest`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/).
+[`SecurityListTransactionRequest`](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<SecurityListTransactionRequest> SecurityListTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityListTransactionRequest](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest/)
-* class [SecurityListRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../securitylistrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityListTransactionRequest](../../../aspose.finance.ofx.securitieslist/securitylisttransactionrequest)
+* class [SecurityListRequestMessageSetV1](../../securitylistrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../securitylistrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

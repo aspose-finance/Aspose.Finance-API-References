@@ -1,24 +1,24 @@
 ---
-title: LoanRequestMessageSetV1.LoanStatementTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanRequestMessageSetV1 財産. のコレクションを取得または設定しますLoanStatementTransactionRequest.
+title: "LoanStatementTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LoanStatementTransactionRequestaspose.finance.ofx.loan/loanstatementtransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx/loanrequestmessagesetv1/loanstatementtransactionrequests/
 ---
 ## LoanRequestMessageSetV1.LoanStatementTransactionRequests property
 
-のコレクションを取得または設定します[`LoanStatementTransactionRequest`](../../../aspose.finance.ofx.loan/loanstatementtransactionrequest/).
+[`LoanStatementTransactionRequest`](../../../aspose.finance.ofx.loan/loanstatementtransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<LoanStatementTransactionRequest> LoanStatementTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanStatementTransactionRequest](../../../aspose.finance.ofx.loan/loanstatementtransactionrequest/)
-* class [LoanRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanStatementTransactionRequest](../../../aspose.finance.ofx.loan/loanstatementtransactionrequest)
+* class [LoanRequestMessageSetV1](../../loanrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

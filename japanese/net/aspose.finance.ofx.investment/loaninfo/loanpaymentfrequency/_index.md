@@ -1,7 +1,7 @@
 ---
-title: LoanInfo.LoanPaymentFrequency
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanInfo 財産. ローン返済の頻度を取得または設定します
+title: "LoanPaymentFrequency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローン返済の頻度を取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx.investment/loaninfo/loanpaymentfrequency/
 public InvestmentFrequencyEnum LoanPaymentFrequency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [InvestmentFrequencyEnum](../../../aspose.finance.ofx/investmentfrequencyenum/)
-* class [LoanInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [InvestmentFrequencyEnum](../../../aspose.finance.ofx/investmentfrequencyenum)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

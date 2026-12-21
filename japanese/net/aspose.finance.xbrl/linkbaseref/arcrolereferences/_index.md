@@ -1,24 +1,24 @@
 ---
-title: LinkbaseRef.ArcroleReferences
-second_title: Aspose.Finance for .NET API リファレンス
-description: LinkbaseRef 財産. のコレクションを取得または設定しますArcroleReferenceリンクベース内のオブジェクト.
+title: "ArcroleReferences"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "linkbase 内の ArcroleReferenceaspose.finance.xbrl/arcrolereference オブジェクトのコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/linkbaseref/arcrolereferences/
 ---
 ## LinkbaseRef.ArcroleReferences property
 
-のコレクションを取得または設定します[`ArcroleReference`](../../arcrolereference/)リンクベース内のオブジェクト.
+linkbase 内の [`ArcroleReference`](../../arcrolereference) オブジェクトのコレクションを取得または設定します。
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ArcroleReference](../../arcrolereference/)
-* class [LinkbaseRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../linkbaseref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

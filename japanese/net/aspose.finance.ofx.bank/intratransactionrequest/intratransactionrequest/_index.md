@@ -1,23 +1,23 @@
 ---
-title: IntraTransactionRequest.IntraTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますIntraTransactionRequestclass.
+title: "IntraTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/intratransactionrequest/intratransactionrequest/
 ---
 ## IntraTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`IntraTransactionRequest`](../)class.
+[`IntraTransactionRequest`](../../intratransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public IntraTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intratransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraTransactionRequest](../../intratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

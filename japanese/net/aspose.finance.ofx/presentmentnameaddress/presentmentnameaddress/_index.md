@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.PresentmentNameAddress
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentNameAddress コンストラクタ. の新しいインスタンスを初期化しますPresentmentNameAddressclass.
+title: "PresentmentNameAddress"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentNameAddressaspose.finance.ofx/presentmentnameaddress クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/presentmentnameaddress/presentmentnameaddress/
 ---
 ## PresentmentNameAddress constructor
 
-の新しいインスタンスを初期化します[`PresentmentNameAddress`](../)class.
+[`PresentmentNameAddress`](../../presentmentnameaddress) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PresentmentNameAddress()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentNameAddress](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

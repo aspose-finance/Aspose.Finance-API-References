@@ -1,24 +1,24 @@
 ---
-title: LoanStatementRequest.IncTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanStatementRequest 財産. を取得または設定しますIncTransaction.
+title: "IncTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IncTransactionaspose.finance.ofx.loan/loanstatementrequest/inctransaction を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.loan/loanstatementrequest/inctransaction/
 ---
 ## LoanStatementRequest.IncTransaction property
 
-を取得または設定します`IncTransaction`.
+`IncTransaction` を取得または設定します。
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IncTransaction](../../../aspose.finance.ofx/inctransaction/)
-* class [LoanStatementRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

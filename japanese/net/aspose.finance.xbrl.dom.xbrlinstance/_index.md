@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Xbrl.Dom.XbrlInstance
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Xbrl.Dom.XbrlInstance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 250
@@ -12,12 +12,12 @@ url: /ja/net/aspose.finance.xbrl.dom.xbrlinstance/
 
 | クラス | 説明 |
 | --- | --- |
-| [XbrlInstanceContextElement](./xbrlinstancecontextelement/) |  |
-| [XbrlInstanceDivideElement](./xbrlinstancedivideelement/) |  |
-| [XbrlInstanceElement](./xbrlinstanceelement/) | xbrl インスタンス要素の基本クラス。 |
-| [XbrlInstanceEntityElement](./xbrlinstanceentityelement/) | クラスは、xbrl インスタンス エンティティ要素を表します。 |
-| [XbrlInstanceMeasureElement](./xbrlinstancemeasureelement/) | クラスは xbrl インスタンス メジャー要素を表します。 |
-| [XbrlInstancePeroidElement](./xbrlinstanceperoidelement/) | クラスは xbrl インスタンスの期間要素を表します. |
-| [XbrlInstanceUnitElement](./xbrlinstanceunitelement/) | クラスは xbrl インスタンス ユニット要素を表します. |
+| [XbrlInstanceContextElement](./xbrlinstancecontextelement) |  |
+| [XbrlInstanceDivideElement](./xbrlinstancedivideelement) |  |
+| [XbrlInstanceElement](./xbrlinstanceelement) | xbrl インスタンス要素の基底クラス。 |
+| [XbrlInstanceEntityElement](./xbrlinstanceentityelement) | このクラスは xbrl インスタンスエンティティ要素を表します。 |
+| [XbrlInstanceMeasureElement](./xbrlinstancemeasureelement) | このクラスは xbrl インスタンスの測定要素を表します。 |
+| [XbrlInstancePeroidElement](./xbrlinstanceperoidelement) | このクラスは xbrl インスタンスの期間要素を表します。 |
+| [XbrlInstanceUnitElement](./xbrlinstanceunitelement) | このクラスは xbrl インスタンスの単位要素を表します。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

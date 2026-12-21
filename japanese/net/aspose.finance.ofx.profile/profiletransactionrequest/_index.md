@@ -1,39 +1,39 @@
 ---
-title: Class ProfileTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.ProfileTransactionRequest クラス. プロファイル トランザクション要求クラス.
+title: "ProfileTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "プロファイルトランザクション要求クラス。"
 type: docs
 weight: 4740
 url: /ja/net/aspose.finance.ofx.profile/profiletransactionrequest/
 ---
 ## ProfileTransactionRequest class
 
-プロファイル トランザクション要求クラス.
+プロファイルトランザクション要求クラス。
 
 ```csharp
 public class ProfileTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ProfileTransactionRequest](profiletransactionrequest/)() | の新しいインスタンスを初期化します`ProfileTransactionRequest`class. |
+| [ProfileTransactionRequest](profiletransactionrequest)() | [`ProfileTransactionRequest`](../profiletransactionrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [OfxExtension](../../aspose.finance.ofx.profile/profiletransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [ProfileRequest](../../aspose.finance.ofx.profile/profiletransactionrequest/profilerequest/) { get; set; } | を取得または設定します[`ProfileRequest`](./profilerequest/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.profile/profiletransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [ProfileRequest](../../aspose.finance.ofx.profile/profiletransactionrequest/profilerequest) { get; set; } | [`ProfileRequest`](./profilerequest) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

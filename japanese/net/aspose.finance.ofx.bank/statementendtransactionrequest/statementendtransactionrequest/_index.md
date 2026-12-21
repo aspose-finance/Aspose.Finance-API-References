@@ -1,23 +1,23 @@
 ---
-title: StatementEndTransactionRequest.StatementEndTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementEndTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますStatementEndTransactionRequestclass.
+title: "StatementEndTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementEndTransactionRequestaspose.finance.ofx.bank/statementendtransactionrequest クラスの新しいインスタンスを初期化します."
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendtransactionrequest/
 ---
 ## StatementEndTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`StatementEndTransactionRequest`](../)class.
+[`StatementEndTransactionRequest`](../../statementendtransactionrequest) クラスの新しいインスタンスを初期化します.
 
 ```csharp
 public StatementEndTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementEndTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

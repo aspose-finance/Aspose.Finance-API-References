@@ -1,39 +1,39 @@
 ---
-title: Class MarginInterest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.MarginInterest クラス. 投資証拠金金利クラス.
+title: "MarginInterest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資マージン金利クラス。"
 type: docs
 weight: 3210
 url: /ja/net/aspose.finance.ofx.investment/margininterest/
 ---
 ## MarginInterest class
 
-投資証拠金金利クラス.
+投資マージン金利クラス。
 
 ```csharp
 public class MarginInterest : AbstractInvestmentTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MarginInterest](margininterest/)() | の新しいインスタンスを初期化します`MarginInterest`class. |
+| [MarginInterest](margininterest)() | 新しい [`MarginInterest`](../margininterest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/margininterest/currency/) { get; set; } | を取得または設定します[`Currency`](./currency/). |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | を取得または設定します[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/). |
-| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency/) { get; set; } | 原点を取得または設定します[`Currency`](./currency/). |
-| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund/) { get; set; } | トランザクションのお金がどこから来たか、またはどこに行くかを取得または設定します. |
-| [Total](../../aspose.finance.ofx.investment/margininterest/total/) { get; set; } | トランザクションの合計を取得または設定します。 |
+| [Currency](../../aspose.finance.ofx.investment/margininterest/currency) { get; set; } | [`Currency`](./currency) を取得または設定します。 |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) を取得または設定します。 |
+| [OriginCurrency](../../aspose.finance.ofx.investment/margininterest/origincurrency) { get; set; } | 元となる [`Currency`](./currency) を取得または設定します。 |
+| [SubAccountFund](../../aspose.finance.ofx.investment/margininterest/subaccountfund) { get; set; } | 取引の資金がどこから来て、どこへ行くかを取得または設定します。 |
+| [Total](../../aspose.finance.ofx.investment/margininterest/total) { get; set; } | 取引合計を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.BillPubInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentInfo 財産. を取得または設定しますBillPubInfo.
+title: "BillPubInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します BillPubInfoaspose.finance.ofx.billpay/paymentinfo/billpubinfo。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/paymentinfo/billpubinfo/
 ---
 ## PaymentInfo.BillPubInfo property
 
-を取得または設定します`BillPubInfo`.
+取得または設定します `BillPubInfo`。
 
 ```csharp
 public BillPubInfo BillPubInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPubInfo](../../billpubinfo/)
-* class [PaymentInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

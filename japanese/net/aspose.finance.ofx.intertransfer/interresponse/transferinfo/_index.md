@@ -1,24 +1,24 @@
 ---
-title: InterResponse.TransferInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterResponse 財産. を取得または設定しますTransferInfo.
+title: "TransferInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します TransferInfoaspose.finance.ofx.intertransfer/interresponse/transferinfo。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.intertransfer/interresponse/transferinfo/
 ---
 ## InterResponse.TransferInfo property
 
-を取得または設定します`TransferInfo`.
+取得または設定します `TransferInfo`。
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferInfo](../../../aspose.finance.ofx/transferinfo/)
-* class [InterResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

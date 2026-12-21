@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoResponse.Country
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChangeUserInfoResponse 財産. 国コードを取得または設定します ISO/DIS3166. の 3 文字の国コード
+title: "国"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "国コードを取得または設定します。ISO/DIS-3166 の3文字の国コードです。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.signup/changeuserinforesponse/country/
 ---
 ## ChangeUserInfoResponse.Country property
 
-国コードを取得または設定します。 ISO/DIS-3166. の 3 文字の国コード
+国コードを取得または設定します。ISO/DIS-3166 の3文字の国コードです。
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChangeUserInfoResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

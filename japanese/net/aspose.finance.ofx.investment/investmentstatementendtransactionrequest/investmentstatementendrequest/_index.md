@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndTransactionRequest.InvestmentStatementEndRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementEndTransactionRequest 財産. を取得または設定しますInvestmentStatementEndRequest.
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentStatementEndRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/investmentstatementendtransactionrequest/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndTransactionRequest.InvestmentStatementEndRequest property
 
-を取得または設定します`InvestmentStatementEndRequest`.
+`InvestmentStatementEndRequest` を取得または設定します。
 
 ```csharp
 public InvestmentStatementEndRequest InvestmentStatementEndRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementEndRequest](../../investmentstatementendrequest/)
-* class [InvestmentStatementEndTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementEndRequest](../../investmentstatementendrequest)
+* class [InvestmentStatementEndTransactionRequest](../../investmentstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

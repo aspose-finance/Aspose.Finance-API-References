@@ -1,14 +1,14 @@
 ---
-title: FootnoteArc.GetToFootnotes
-second_title: Aspose.Finance for .NET API リファレンス
-description: FootnoteArc 方法. のコレクションを取得しますFootnoteの中にFootnoteArc.
+title: "GetToFootnotes"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Footnoteaspose.finance.xbrl/footnote のコレクションを取得し、FootnoteArcaspose.finance.xbrl/footnotearc に含めます。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl/footnotearc/gettofootnotes/
 ---
 ## FootnoteArc.GetToFootnotes method
 
-のコレクションを取得します[`Footnote`](../../footnote/)の中に[`FootnoteArc`](../).
+[`Footnote`](../../footnote) のコレクションを取得し、[`FootnoteArc`](../../footnotearc) に含めます。
 
 ```csharp
 public List<Footnote> GetToFootnotes()
@@ -16,13 +16,13 @@ public List<Footnote> GetToFootnotes()
 
 ### 戻り値
 
-のコレクション[`Footnote`](../../footnote/).
+[`Footnote`](../../footnote) のコレクションです。
 
-### 関連項目
+### 参照
 
-* class [Footnote](../../footnote/)
-* class [FootnoteArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../footnotearc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

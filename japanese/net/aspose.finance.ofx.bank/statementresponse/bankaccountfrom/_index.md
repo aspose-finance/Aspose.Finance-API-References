@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.BankAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse 財産. の from を取得または設定しますBankAccount.
+title: "BankAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankAccountaspose.finance.ofx/bankaccount の from を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/bankaccountfrom/
 ---
 ## StatementResponse.BankAccountFrom property
 
-の from を取得または設定します[`BankAccount`](../../../aspose.finance.ofx/bankaccount/).
+[`BankAccount`](../../../aspose.finance.ofx/bankaccount) の from を取得または設定します。
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

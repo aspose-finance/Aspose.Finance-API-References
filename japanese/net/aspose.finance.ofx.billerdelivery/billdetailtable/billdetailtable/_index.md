@@ -1,23 +1,23 @@
 ---
-title: BillDetailTable.BillDetailTable
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillDetailTable コンストラクタ. の新しいインスタンスを初期化しますBillDetailTableclass.
+title: "BillDetailTable"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtable/
 ---
 ## BillDetailTable constructor
 
-の新しいインスタンスを初期化します[`BillDetailTable`](../)class.
+新しいインスタンスを初期化します [`BillDetailTable`](../../billdetailtable) クラス。
 
 ```csharp
 public BillDetailTable()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillDetailTable](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraSyncRequest.RecurringIntraTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraSyncRequest 財産. のコレクションを取得または設定しますRecurringIntraTransactionRequest.
+title: "RecurringIntraTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/
 ---
 ## RecurringIntraSyncRequest.RecurringIntraTransactionRequests property
 
-のコレクションを取得または設定します[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest/).
+`[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest)` のコレクションを取得または設定します。
 
 ```csharp
 public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest/)
-* class [RecurringIntraSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

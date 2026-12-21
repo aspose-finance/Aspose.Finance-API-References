@@ -1,24 +1,24 @@
 ---
-title: AbstractSecurityInfo.SecurityInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractSecurityInfo 財産. を取得または設定しますGeneralSecurityInfo.
+title: "SecurityInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo を取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/
 ---
 ## AbstractSecurityInfo.SecurityInfo property
 
-を取得または設定します[`GeneralSecurityInfo`](../../generalsecurityinfo/).
+[`GeneralSecurityInfo`](../../generalsecurityinfo) を取得または設定します。
 
 ```csharp
 public GeneralSecurityInfo SecurityInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [GeneralSecurityInfo](../../generalsecurityinfo/)
-* class [AbstractSecurityInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../abstractsecurityinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* class [AbstractSecurityInfo](../../abstractsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../abstractsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

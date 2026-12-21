@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.LoanInterestLoanToDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanInterestType 財産. date に支払った利息の合計を取得または設定します
+title: "LoanInterestLoanToDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "これまでに支払われた総利息（ローン）を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/loaninteresttype/loaninterestloantodate/
 ---
 ## LoanInterestType.LoanInterestLoanToDate property
 
-date に支払った利息の合計を取得または設定します
+これまでに支払われた総利息（ローン）を取得または設定します。
 
 ```csharp
 public string LoanInterestLoanToDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanInterestType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loaninteresttype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

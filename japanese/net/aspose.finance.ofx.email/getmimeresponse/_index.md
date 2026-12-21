@@ -1,34 +1,34 @@
 ---
-title: Class GetMimeResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Email.GetMimeResponse クラス. MIME 取得応答クラス.
+title: "GetMimeResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MIME 取得レスポンス クラスです。"
 type: docs
 weight: 2130
 url: /ja/net/aspose.finance.ofx.email/getmimeresponse/
 ---
 ## GetMimeResponse class
 
-MIME 取得応答クラス.
+MIME 取得レスポンス クラスです。
 
 ```csharp
 public class GetMimeResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [GetMimeResponse](getmimeresponse/)() | の新しいインスタンスを初期化します`GetMimeResponse`class. |
+| [GetMimeResponse](getmimeresponse)() | 新しいインスタンスを初期化します [`GetMimeResponse`](../getmimeresponse) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.email/getmimeresponse/url/) { get; set; } | URL を取得または設定します。 |
+| [Url](../../aspose.finance.ofx.email/getmimeresponse/url) { get; set; } | URL を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

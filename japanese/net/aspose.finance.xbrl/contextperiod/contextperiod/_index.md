@@ -1,69 +1,69 @@
 ---
-title: ContextPeriod.ContextPeriod
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContextPeriod コンストラクタ. の新しいインスタンスを初期化しますContextPeriodDuration type. のクラス
+title: "ContextPeriod"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Duration タイプで ContextPeriodaspose.finance.xbrl/contextperiod クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/contextperiod/contextperiod/
 ---
 ## ContextPeriod(DateTime, DateTime) {#constructor_2}
 
-の新しいインスタンスを初期化します[`ContextPeriod`](../)Duration type. のクラス
+[`ContextPeriod`](../../contextperiod) クラスの新しいインスタンスを Duration タイプで初期化します。
 
 ```csharp
 public ContextPeriod(DateTime startDate, DateTime endDate)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| startDate | DateTime | 開始日。 |
-| endDate | DateTime | 終了日。 |
+| startDate | DateTime | 開始日です。 |
+| endDate | DateTime | 終了日です。 |
 
-### 関連項目
+### 参照
 
-* class [ContextPeriod](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(DateTime) {#constructor_1}
 
-の新しいインスタンスを初期化します[`ContextPeriod`](../)インスタント型のクラス.
+[`ContextPeriod`](../../contextperiod) クラスの新しいインスタンスを Instant タイプで初期化します。
 
 ```csharp
 public ContextPeriod(DateTime instantDate)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| instantDate | DateTime | インスタントデート。 |
+| instantDate | DateTime | 瞬時の日付です。 |
 
-### 関連項目
+### 参照
 
-* class [ContextPeriod](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(ContextPeriodType) {#constructor}
 
-の新しいインスタンスを初期化します[`ContextPeriod`](../)class.
+[`ContextPeriod`](../../contextperiod) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ContextPeriod(ContextPeriodType peroidType)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| peroidType | ContextPeriodType | 期間タイプ。 |
+| peroidType | ContextPeriodType | 期間タイプです。 |
 
-### 関連項目
+### 参照
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

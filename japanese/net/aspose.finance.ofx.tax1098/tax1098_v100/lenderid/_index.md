@@ -1,23 +1,23 @@
 ---
-title: Tax1098_V100.LenderId
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098_V100 財産. 貸し手の連邦識別番号を取得または設定します
+title: "LenderId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 貸し手の連邦識別番号。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098_v100/lenderid/
 ---
 ## Tax1098_V100.LenderId property
 
-貸し手の連邦識別番号を取得または設定します。
+取得または設定します 貸し手の連邦識別番号を。
 
 ```csharp
 public string LenderId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

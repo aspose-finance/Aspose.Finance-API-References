@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.TaxId
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollRequest 財産. 税務目的で使用される ID SSN など を取得または設定しますユーザー ID と同じ場合があります
+title: "TaxId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税務目的（例：SSN）で使用されるIDを取得または設定します。ユーザーIDと同じ場合があります。"
 type: docs
 weight: 180
 url: /ja/net/aspose.finance.ofx.signup/enrollrequest/taxid/
 ---
 ## EnrollRequest.TaxId property
 
-税務目的で使用される ID (SSN など) を取得または設定します。ユーザー ID と同じ場合があります。
+税務目的で使用される ID（例：SSN）を取得または設定します。ユーザー ID と同じ場合があります。
 
 ```csharp
 public string TaxId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EnrollRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: Closing.InterestYearToDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. 口座に支払われた年初来の利息を取得または設定します
+title: "InterestYearToDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します口座の年初来支払利息。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.ofx.bank/closing/interestyeartodate/
 ---
 ## Closing.InterestYearToDate property
 
-口座に支払われた年初来の利息を取得または設定します。
+取得または設定します口座の年初来支払利息。
 
 ```csharp
 public string InterestYearToDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

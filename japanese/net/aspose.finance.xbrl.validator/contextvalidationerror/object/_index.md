@@ -1,24 +1,24 @@
 ---
-title: ContextValidationError.Object
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContextValidationError 財産. を取得しますContext検証エラーのあるオブジェクト.
+title: "オブジェクト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "検証エラーがある Contextaspose.finance.xbrl/context オブジェクトを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.validator/contextvalidationerror/object/
 ---
 ## ContextValidationError.Object property
 
-を取得します[`Context`](../../../aspose.finance.xbrl/context/)検証エラーのあるオブジェクト.
+検証エラーがある[`Context`](../../../aspose.finance.xbrl/context)オブジェクトを取得します。
 
 ```csharp
 public Context Object { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Context](../../../aspose.finance.xbrl/context/)
-* class [ContextValidationError](../)
-* 名前空間 [Aspose.Finance.Xbrl.Validator](../../contextvalidationerror/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Context](../../../aspose.finance.xbrl/context)
+* class [ContextValidationError](../../contextvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../contextvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

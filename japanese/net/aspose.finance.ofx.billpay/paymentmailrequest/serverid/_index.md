@@ -1,23 +1,23 @@
 ---
-title: PaymentMailRequest.ServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentMailRequest 財産. 通信の対象となる支払いのトランザクション ID を取得または設定します
+title: "ServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "通信の対象となる支払いの取引 ID を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/paymentmailrequest/serverid/
 ---
 ## PaymentMailRequest.ServerId property
 
-通信の対象となる支払いのトランザクション ID を取得または設定します。
+通信の対象となる支払いの取引 ID を取得または設定します。
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentMailRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentMailRequest](../../paymentmailrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

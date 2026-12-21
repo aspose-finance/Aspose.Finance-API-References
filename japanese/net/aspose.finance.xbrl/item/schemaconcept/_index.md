@@ -1,7 +1,7 @@
 ---
-title: Item.SchemaConcept
-second_title: Aspose.Finance for .NET API リファレンス
-description: Item 財産. 概念を取得します
+title: "SchemaConcept"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "概念を取得します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.xbrl/item/schemaconcept/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.xbrl/item/schemaconcept/
 public Concept SchemaConcept { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Concept](../../concept/)
-* class [Item](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../item/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

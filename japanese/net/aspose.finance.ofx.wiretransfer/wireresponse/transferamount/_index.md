@@ -1,23 +1,23 @@
 ---
-title: WireResponse.TransferAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireResponse 財産. 送金金額を取得または設定します
+title: "TransferAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 振込金額。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.wiretransfer/wireresponse/transferamount/
 ---
 ## WireResponse.TransferAmount property
 
-送金金額を取得または設定します。
+取得または設定します 振込金額。
 
 ```csharp
 public string TransferAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [WireResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

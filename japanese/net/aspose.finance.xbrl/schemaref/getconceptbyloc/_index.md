@@ -1,7 +1,7 @@
 ---
-title: SchemaRef.GetConceptByLoc
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 方法. ロケーターで概念を取得します
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロケーターで概念を取得します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.xbrl/schemaref/getconceptbyloc/
@@ -14,20 +14,20 @@ url: /ja/net/aspose.finance.xbrl/schemaref/getconceptbyloc/
 public Concept GetConceptByLoc(Loc loc)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | loc | Loc | ロケータ |
 
 ### 戻り値
 
-コンセプト。
+概念。
 
-### 関連項目
+### 参照
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->
