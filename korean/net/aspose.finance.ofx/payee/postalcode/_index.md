@@ -1,7 +1,7 @@
 ---
-title: Payee.PostalCode
-second_title: .NET API 참조용 Aspose.Finance
-description: Payee 재산. 수취인의 우편 번호를 가져오거나 설정합니다.
+title: "PostalCode"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "수취인 우편번호를 가져오거나 설정합니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.finance.ofx/payee/postalcode/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx/payee/postalcode/
 public string PostalCode { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Payee](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../payee/)
-* 집회 [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

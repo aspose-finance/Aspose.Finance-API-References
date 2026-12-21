@@ -1,24 +1,24 @@
 ---
-title: Tax1098_V100.LenderAddress
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098_V100 재산. 가져오거나 설정합니다.LenderAddress .
+title: "LenderAddress"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LenderAddressaspose.finance.ofx.tax1098/tax1098_v100/lenderaddress의 값을 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.tax1098/tax1098_v100/lenderaddress/
 ---
 ## Tax1098_V100.LenderAddress property
 
-가져오거나 설정합니다.`LenderAddress` .
+`LenderAddress`의 값을 가져오거나 설정합니다.
 
 ```csharp
 public LenderAddress LenderAddress { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LenderAddress](../../lenderaddress/)
-* class [Tax1098_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* class [Tax1098_V100](../../tax1098_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

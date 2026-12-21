@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirRequestMessageSetV1.PresentmentDirRequestMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDirRequestMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.PresentmentDirRequestMessageSetV1 클래스.
+title: "PresentmentDirRequestMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PresentmentDirRequestMessageSetV1aspose.finance.ofx/presentmentdirrequestmessagesetv1 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/presentmentdirrequestmessagesetv1/presentmentdirrequestmessagesetv1/
 ---
 ## PresentmentDirRequestMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentDirRequestMessageSetV1`](../) 클래스.
+[`PresentmentDirRequestMessageSetV1`](../../presentmentdirrequestmessagesetv1) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PresentmentDirRequestMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentDirRequestMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../presentmentdirrequestmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdirrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

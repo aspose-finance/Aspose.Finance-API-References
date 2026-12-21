@@ -1,23 +1,23 @@
 ---
-title: PayeeDeleteRequest.PayeeDeleteRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PayeeDeleteRequest 건설자. 의 새 인스턴스를 초기화합니다.PayeeDeleteRequest 클래스.
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/payeedeleterequest/payeedeleterequest/
 ---
 ## PayeeDeleteRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`PayeeDeleteRequest`](../) 클래스.
+[`PayeeDeleteRequest`](../../payeedeleterequest) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public PayeeDeleteRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PayeeDeleteRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PayeeDeleteRequest](../../payeedeleterequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

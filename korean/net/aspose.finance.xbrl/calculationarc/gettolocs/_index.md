@@ -1,14 +1,14 @@
 ---
-title: CalculationArc.GetToLocs
-second_title: .NET API 참조용 Aspose.Finance
-description: CalculationArc 방법. 에 대한 컬렉션을 가져옵니다.Loc 에서CalculationArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "CalculationArcaspose.finance.xbrl/calculationarc에서 Locaspose.finance.xbrl/loc 로의 컬렉션을 가져옵니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl/calculationarc/gettolocs/
 ---
 ## CalculationArc.GetToLocs method
 
-에 대한 컬렉션을 가져옵니다.[`Loc`](../../loc/) 에서[`CalculationArc`](../) .
+[`CalculationArc`](../../calculationarc)에서 [`Loc`](../../loc) 로의 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Loc> GetToLocs()
@@ -16,13 +16,13 @@ public List<Loc> GetToLocs()
 
 ### 반환 값
 
-의 컬렉션[`Loc`](../../loc/).
+[`Loc`](../../loc)의 컬렉션입니다.
 
-### 또한보십시오
+### 또 보기
 
-* class [Loc](../../loc/)
-* class [CalculationArc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../calculationarc/)
-* 집회 [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [CalculationArc](../../calculationarc)
+* namespace [Aspose.Finance.Xbrl](../../calculationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

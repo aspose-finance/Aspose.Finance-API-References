@@ -1,24 +1,24 @@
 ---
-title: InlineTuple.Facts
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineTuple 재산. 의 하위 팩트 모음을 가져오거나 설정합니다.InlineTuple .
+title: "Facts"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InlineTupleaspose.finance.xbrl.inline/inlinetuple의 자식 팩트 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.inline/inlinetuple/facts/
 ---
 ## InlineTuple.Facts property
 
-의 하위 팩트 모음을 가져오거나 설정합니다.[`InlineTuple`](../) .
+[`InlineTuple`](../../inlinetuple)의 자식 팩트 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InlineFact](../../inlinefact/)
-* class [InlineTuple](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* 집회 [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,24 +1,24 @@
 ---
-title: InlineFactValidationError.Object
-second_title: .NET API 참조용 Aspose.Finance
-description: InlineFactValidationError 재산. 가져오기Fact유효성 검사 오류가 있는 개체입니다.
+title: "Object"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "검증 오류가 있는 Factaspose.finance.xbrl/fact 객체를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl.validator/inlinefactvalidationerror/object/
 ---
 ## InlineFactValidationError.Object property
 
-가져오기[`Fact`](../../../aspose.finance.xbrl/fact/)유효성 검사 오류가 있는 개체입니다.
+[`Fact`](../../../aspose.finance.xbrl/fact) 객체를 가져옵니다. 검증 오류가 있습니다.
 
 ```csharp
 public InlineFact Object { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact/)
-* class [InlineFactValidationError](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror/)
-* 집회 [Aspose.Finance](../../../)
+* class [InlineFact](../../../aspose.finance.xbrl.inline/inlinefact)
+* class [InlineFactValidationError](../../inlinefactvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../inlinefactvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

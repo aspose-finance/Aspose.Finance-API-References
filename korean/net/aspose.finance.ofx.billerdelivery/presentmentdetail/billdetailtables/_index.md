@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetail.BillDetailTables
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDetail 재산. 컬렉션을 가져오거나 설정합니다.BillDetailTable .
+title: "BillDetailTables"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables/
 ---
 ## PresentmentDetail.BillDetailTables property
 
-컬렉션을 가져오거나 설정합니다.[`BillDetailTable`](../../billdetailtable/) .
+`BillDetailTable` 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<BillDetailTable> BillDetailTables { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillDetailTable](../../billdetailtable/)
-* class [PresentmentDetail](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

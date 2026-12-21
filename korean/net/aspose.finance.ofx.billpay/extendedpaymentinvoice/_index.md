@@ -1,14 +1,14 @@
 ---
-title: Class ExtendedPaymentInvoice
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentInvoice 수업. 확장 결제 송장 클래스.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "확장된 결제 청구서 클래스."
 type: docs
 weight: 930
 url: /ko/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/
 ---
 ## ExtendedPaymentInvoice class
 
-확장 결제 송장 클래스.
+확장된 결제 청구서 클래스.
 
 ```csharp
 public class ExtendedPaymentInvoice
@@ -18,17 +18,17 @@ public class ExtendedPaymentInvoice
 
 | 이름 | 설명 |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice/)() | 의 새 인스턴스를 초기화합니다.`ExtendedPaymentInvoice` 클래스. |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | [`ExtendedPaymentInvoice`](../extendedpaymentinvoice) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/) { get; set; } | 컬렉션을 가져오거나 설정합니다.[`Invoice`](../../aspose.finance.ofx/invoice/) . |
+| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | [`Invoice`](../../aspose.finance.ofx/invoice) 컬렉션을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

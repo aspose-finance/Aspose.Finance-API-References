@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.PostalCode
-second_title: .NET API 참조용 Aspose.Finance
-description: BillerInfo 재산. 청구인의 우편 번호를 가져오거나 설정합니다.
+title: "PostalCode"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "청구자의 우편 번호를 가져오거나 설정합니다."
 type: docs
 weight: 170
 url: /ko/net/aspose.finance.ofx.billerdirectory/billerinfo/postalcode/
 ---
 ## BillerInfo.PostalCode property
 
-청구인의 우편 번호를 가져오거나 설정합니다.
+청구자의 우편번호를 가져오거나 설정합니다.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillerInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

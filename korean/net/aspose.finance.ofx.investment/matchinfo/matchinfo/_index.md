@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MatchInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: MatchInfo 건설자. 의 새 인스턴스를 초기화합니다.MatchInfo 클래스.
+title: "MatchInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MatchInfoaspose.finance.ofx.investment/matchinfo 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/matchinfo/matchinfo/
 ---
 ## MatchInfo constructor
 
-의 새 인스턴스를 초기화합니다.[`MatchInfo`](../) 클래스.
+[`MatchInfo`](../../matchinfo) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MatchInfo()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MatchInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

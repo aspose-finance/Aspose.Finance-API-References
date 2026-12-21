@@ -1,23 +1,23 @@
 ---
-title: TransferProcessingStatus.TransferProcessingStatus
-second_title: .NET API 참조용 Aspose.Finance
-description: TransferProcessingStatus 건설자. 의 새 인스턴스를 초기화합니다.TransferProcessingStatus 클래스.
+title: "TransferProcessingStatus"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "TransferProcessingStatusaspose.finance.ofx/transferprocessingstatus 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingstatus/
 ---
 ## TransferProcessingStatus constructor
 
-의 새 인스턴스를 초기화합니다.[`TransferProcessingStatus`](../) 클래스.
+[`TransferProcessingStatus`](../../transferprocessingstatus) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public TransferProcessingStatus()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [TransferProcessingStatus](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* 집회 [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: ArcroleReference.ArcroleUri
-second_title: .NET API 참조용 Aspose.Finance
-description: ArcroleReference 재산. arcrole URI를 가져옵니다.
+title: "ArcroleUri"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "arcrole URI를 가져옵니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
@@ -14,10 +14,10 @@ arcrole URI를 가져옵니다.
 public Uri ArcroleUri { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ArcroleReference](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../arcrolereference/)
-* 집회 [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

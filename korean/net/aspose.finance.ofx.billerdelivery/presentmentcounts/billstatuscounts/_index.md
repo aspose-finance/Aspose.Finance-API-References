@@ -1,24 +1,24 @@
 ---
-title: PresentmentCounts.BillStatusCounts
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentCounts 재산. 컬렉션을 가져오거나 설정합니다.BillStatusCounts .
+title: "BillStatusCounts"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 BillStatusCountsaspose.finance.ofx.billerdelivery/billstatuscounts 컬렉션."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentcounts/billstatuscounts/
 ---
 ## PresentmentCounts.BillStatusCounts property
 
-컬렉션을 가져오거나 설정합니다.[`BillStatusCounts`](../../billstatuscounts/) .
+가져오거나 설정합니다 [`BillStatusCounts`](../../billstatuscounts) 컬렉션.
 
 ```csharp
 public List<BillStatusCounts> BillStatusCounts { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BillStatusCounts](../../billstatuscounts/)
-* class [PresentmentCounts](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* 집회 [Aspose.Finance](../../../)
+* class [BillStatusCounts](../../billstatuscounts)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

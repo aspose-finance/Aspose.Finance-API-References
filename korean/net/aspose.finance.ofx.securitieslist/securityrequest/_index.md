@@ -1,7 +1,7 @@
 ---
-title: Class SecurityRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityRequest 수업. 보안 목록 요청 클래스.
+title: "SecurityRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "보안 목록 요청 클래스."
 type: docs
 weight: 5200
 url: /ko/net/aspose.finance.ofx.securitieslist/securityrequest/
@@ -18,19 +18,19 @@ public class SecurityRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [SecurityRequest](securityrequest/)() | 의 새 인스턴스를 초기화합니다.`SecurityRequest` 클래스. |
+| [SecurityRequest](securityrequest)() | 새 인스턴스인 [`SecurityRequest`](../securityrequest) 클래스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid/) { get; set; } | 보안에 대한 FI 특정 ID를 가져오거나 설정합니다. |
-| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid/) { get; set; } | 가져오거나 설정합니다.[`SecurityId`](./securityid/) . |
-| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker/) { get; set; } | 시세 기호를 가져오거나 설정합니다. |
+| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | 보안에 대한 FI 고유 ID를 가져오거나 설정합니다. |
+| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid) { get; set; } | [`SecurityId`](./securityid)을 가져오거나 설정합니다. |
+| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker) { get; set; } | 티커 심볼을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

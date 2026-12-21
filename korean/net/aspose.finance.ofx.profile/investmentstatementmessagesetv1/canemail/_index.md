@@ -1,7 +1,7 @@
 ---
-title: InvestmentStatementMessageSetV1.CanEmail
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementMessageSetV1 재산. FI가 투자 이메일을 지원하는지 여부를 가져오거나 설정합니다.
+title: "CanEmail"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "FI가 투자 이메일을 지원하는지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/canemail/
@@ -14,10 +14,10 @@ FI가 투자 이메일을 지원하는지 여부를 가져오거나 설정합니
 public bool CanEmail { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentStatementMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

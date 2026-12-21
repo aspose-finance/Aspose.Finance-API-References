@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyDebt.Auction
-second_title: .NET API 참조용 Aspose.Finance
-description: OpenOrderBuyDebt 재산. 경매에서 부채를 구매해야 하는지 여부를 가져오거나 설정합니다.
+title: "Auction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "경매에서 부채를 구매할지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.investment/openorderbuydebt/auction/
 ---
 ## OpenOrderBuyDebt.Auction property
 
-경매에서 부채를 구매해야 하는지 여부를 가져오거나 설정합니다.
+경매에서 부채를 구매할지 여부를 가져오거나 설정합니다.
 
 ```csharp
 public bool Auction { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OpenOrderBuyDebt](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../openorderbuydebt/)
-* 집회 [Aspose.Finance](../../../)
+* class [OpenOrderBuyDebt](../../openorderbuydebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuydebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

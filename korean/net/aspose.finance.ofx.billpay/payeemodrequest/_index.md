@@ -1,7 +1,7 @@
 ---
-title: Class PayeeModRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.PayeeModRequest 수업. 수취인 수정 요청 클래스.
+title: "PayeeModRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "수취인 수정 요청 클래스."
 type: docs
 weight: 970
 url: /ko/net/aspose.finance.ofx.billpay/payeemodrequest/
@@ -18,21 +18,21 @@ public class PayeeModRequest : AbstractPayeeRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [PayeeModRequest](payeemodrequest/)() | 의 새 인스턴스를 초기화합니다.`PayeeModRequest` 클래스. |
+| [PayeeModRequest](payeemodrequest)() | [`PayeeModRequest`](../payeemodrequest) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto/) { get; set; } | 대상을 가져오거나 설정합니다.[`BankAccount`](../../aspose.finance.ofx/bankaccount/) 송금을 사용하여 지불하는 국가의 경우. |
-| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee/) { get; set; } | 가져오거나 설정합니다.[`Payee`](./payee/) 수정할 정보. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts/) { get; set; } | 수취인과 함께 수집 사용자의 계정 번호를 가져오거나 설정합니다. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid/) { get; set; } | 이 수취인 레코드에 대한 서버 할당 레코드 ID를 가져오거나 설정합니다. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | 송금을 사용하는 국가에 대한 목적지 `[`BankAccount`](../../aspose.finance.ofx/bankaccount)`을(를) 가져오거나 설정합니다. |
+| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | 수정할 `[`Payee`](./payee)` 정보를 가져오거나 설정합니다. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | payee와 함께 사용자의 계좌 번호 컬렉션을 가져오거나 설정합니다. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | 이 수취인 레코드에 대한 서버 할당 레코드 ID를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

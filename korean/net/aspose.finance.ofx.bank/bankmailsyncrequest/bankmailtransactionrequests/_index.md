@@ -1,24 +1,24 @@
 ---
-title: BankMailSyncRequest.BankMailTransactionRequests
-second_title: .NET API 참조용 Aspose.Finance
-description: BankMailSyncRequest 재산. 컬렉션을 가져오거나 설정합니다.BankMailTransactionRequest .
+title: "BankMailTransactionRequests"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BankMailTransactionRequestaspose.finance.ofx.bank/bankmailtransactionrequest의 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.bank/bankmailsyncrequest/bankmailtransactionrequests/
 ---
 ## BankMailSyncRequest.BankMailTransactionRequests property
 
-컬렉션을 가져오거나 설정합니다.[`BankMailTransactionRequest`](../../bankmailtransactionrequest/) .
+[`BankMailTransactionRequest`](../../bankmailtransactionrequest)의 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<BankMailTransactionRequest> BankMailTransactionRequests { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankMailTransactionRequest](../../bankmailtransactionrequest/)
-* class [BankMailSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankMailTransactionRequest](../../bankmailtransactionrequest)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

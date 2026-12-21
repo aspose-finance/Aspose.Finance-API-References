@@ -1,7 +1,7 @@
 ---
-title: Attr.LocalName
-second_title: .NET API 참조용 Aspose.Finance
-description: Attr 재산. 속성의 로컬 이름을 가져옵니다.
+title: "LocalName"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "속성의 로컬 이름을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl.dom/attr/localname/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl.dom/attr/localname/
 public string LocalName { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Attr](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../attr/)
-* 집회 [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

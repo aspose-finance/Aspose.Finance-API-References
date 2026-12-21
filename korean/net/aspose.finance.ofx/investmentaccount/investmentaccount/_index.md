@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccount.InvestmentAccount
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentAccount 건설자. 의 새 인스턴스를 초기화합니다.InvestmentAccount 클래스.
+title: "InvestmentAccount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InvestmentAccountaspose.finance.ofx/investmentaccount 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/investmentaccount/investmentaccount/
 ---
 ## InvestmentAccount constructor
 
-의 새 인스턴스를 초기화합니다.[`InvestmentAccount`](../) 클래스.
+[`InvestmentAccount`](../../investmentaccount) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InvestmentAccount()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentAccount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../investmentaccount/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../investmentaccount)
+* namespace [Aspose.Finance.Ofx](../../investmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

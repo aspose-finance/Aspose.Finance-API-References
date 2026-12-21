@@ -1,24 +1,24 @@
 ---
-title: SignupResponseMessageSetV1.AccountTransactionResponses
-second_title: .NET API 참조용 Aspose.Finance
-description: SignupResponseMessageSetV1 재산. 컬렉션을 가져오거나 설정합니다.AccountTransactionResponse .
+title: "AccountTransactionResponses"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/signupresponsemessagesetv1/accounttransactionresponses/
 ---
 ## SignupResponseMessageSetV1.AccountTransactionResponses property
 
-컬렉션을 가져오거나 설정합니다.[`AccountTransactionResponse`](../../../aspose.finance.ofx.signup/accounttransactionresponse/) .
+[`AccountTransactionResponse`](../../../aspose.finance.ofx.signup/accounttransactionresponse)의 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<AccountTransactionResponse> AccountTransactionResponses { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountTransactionResponse](../../../aspose.finance.ofx.signup/accounttransactionresponse/)
-* class [SignupResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../signupresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountTransactionResponse](../../../aspose.finance.ofx.signup/accounttransactionresponse)
+* class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signupresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

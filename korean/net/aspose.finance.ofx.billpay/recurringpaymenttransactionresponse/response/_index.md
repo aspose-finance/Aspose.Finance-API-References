@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentTransactionResponse.Response
-second_title: .NET API 참조용 Aspose.Finance
-description: RecurringPaymentTransactionResponse 재산. 가져오거나 설정합니다.RecurringPaymentResponse 또는RecurringPaymentModResponse 또는RecurringPaymentCancelResponse .
+title: "응답"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse 또는 RecurringPaymentModResponseaspose.finance.ofx.billpay/recurringpaymentmodresponse 또는 RecurringPaymentCancelResponseaspose.finance.ofx.billpay/recurringpaymentcancelresponse을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/response/
 ---
 ## RecurringPaymentTransactionResponse.Response property
 
-가져오거나 설정합니다.[`RecurringPaymentResponse`](../../recurringpaymentresponse/) 또는[`RecurringPaymentModResponse`](../../recurringpaymentmodresponse/) 또는[`RecurringPaymentCancelResponse`](../../recurringpaymentcancelresponse/) .
+[`RecurringPaymentResponse`](../../recurringpaymentresponse)을 가져오거나 설정합니다 또는 [`RecurringPaymentModResponse`](../../recurringpaymentmodresponse)을 가져오거나 설정합니다 또는 [`RecurringPaymentCancelResponse`](../../recurringpaymentcancelresponse)을 가져오거나 설정합니다.
 
 ```csharp
 public AbstractRecurringPaymentResponse Response { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse/)
-* class [RecurringPaymentTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
+* class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

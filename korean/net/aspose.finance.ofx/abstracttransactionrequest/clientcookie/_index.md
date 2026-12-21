@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.ClientCookie
-second_title: .NET API 참조용 Aspose.Finance
-description: AbstractTransactionRequest 재산. 트랜잭션 response 에서 반향될 데이터를 가져오거나 설정합니다.
+title: "ClientCookie"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "거래 응답에 에코될 데이터를 가져오거나 설정합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/abstracttransactionrequest/clientcookie/
 ---
 ## AbstractTransactionRequest.ClientCookie property
 
-트랜잭션 response 에서 반향될 데이터를 가져오거나 설정합니다.
+거래 응답에 에코될 데이터를 가져오거나 설정합니다
 
 ```csharp
 public string ClientCookie { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

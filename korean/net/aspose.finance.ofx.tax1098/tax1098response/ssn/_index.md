@@ -1,23 +1,23 @@
 ---
-title: Tax1098Response.SSN
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098Response 재산. 차용인의 주민등록번호를 가져오거나 설정합니다.
+title: "SSN"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출자의 사회 보장 번호를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.tax1098/tax1098response/ssn/
 ---
 ## Tax1098Response.SSN property
 
-차용인의 주민등록번호를 가져오거나 설정합니다.
+대출자의 사회보장번호를 가져오거나 설정합니다.
 
 ```csharp
 public string SSN { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1098Response](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../tax1098response/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1098Response](../../tax1098response)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

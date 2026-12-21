@@ -1,31 +1,31 @@
 ---
-title: Enum DebtClassEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.SecuritiesList.DebtClassEnum 열거형. 부채 분류 enum.
+title: "DebtClassEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "채무 분류 열거형."
 type: docs
 weight: 5050
 url: /ko/net/aspose.finance.ofx.securitieslist/debtclassenum/
 ---
 ## DebtClassEnum enumeration
 
-부채 분류 enum.
+채무 분류 열거형.
 
 ```csharp
 public enum DebtClassEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| TREASURY | `0` | 재무부 |
-| MUNICIPAL | `1` | 시립 |
-| CORPORATE | `2` | 기업 |
+| TREASURY | `0` | 국채 |
+| MUNICIPAL | `1` | 지방채 |
+| CORPORATE | `2` | 기업채 |
 | OTHER | `3` | 기타 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

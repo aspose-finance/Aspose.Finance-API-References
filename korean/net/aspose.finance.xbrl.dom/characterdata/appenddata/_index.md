@@ -1,27 +1,27 @@
 ---
-title: CharacterData.AppendData
-second_title: .NET API 참조용 Aspose.Finance
-description: CharacterData 방법. 노드의 문자 데이터 끝에 문자열을 추가합니다.
+title: "AppendData"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "문자 데이터의 끝에 문자열을 추가합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl.dom/characterdata/appenddata/
 ---
 ## CharacterData.AppendData method
 
-노드의 문자 데이터 끝에 문자열을 추가합니다.
+문자 데이터의 끝에 문자열을 추가합니다.
 
 ```csharp
 public virtual void AppendData(string data)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| value | String | 콘텐츠 데이터입니다. |
+| value | 문자열 | 내용 데이터. |
 
-### 또한보십시오
+### 또 보기
 
-* class [CharacterData](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* 집회 [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

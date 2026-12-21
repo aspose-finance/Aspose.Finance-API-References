@@ -1,23 +1,23 @@
 ---
-title: TransferInfo.DateDue
-second_title: .NET API 참조용 Aspose.Finance
-description: TransferInfo 재산. 전송이 전송될 날짜를 가져오거나 설정합니다.
+title: "DateDue"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이체가 전송될 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/transferinfo/datedue/
 ---
 ## TransferInfo.DateDue property
 
-전송이 전송될 날짜를 가져오거나 설정합니다.
+이체가 전송될 날짜를 가져오거나 설정합니다.
 
 ```csharp
 public string DateDue { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [TransferInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../transferinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [TransferInfo](../../transferinfo)
+* namespace [Aspose.Finance.Ofx](../../transferinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

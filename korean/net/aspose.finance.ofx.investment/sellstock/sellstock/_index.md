@@ -1,23 +1,23 @@
 ---
-title: SellStock.SellStock
-second_title: .NET API 참조용 Aspose.Finance
-description: SellStock 건설자. 의 새 인스턴스를 초기화합니다.SellStock 클래스.
+title: "SellStock"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SellStockaspose.finance.ofx.investment/sellstock 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/sellstock/sellstock/
 ---
 ## SellStock constructor
 
-의 새 인스턴스를 초기화합니다.[`SellStock`](../) 클래스.
+[`SellStock`](../../sellstock) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SellStock()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SellStock](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../sellstock/)
-* 집회 [Aspose.Finance](../../../)
+* class [SellStock](../../sellstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

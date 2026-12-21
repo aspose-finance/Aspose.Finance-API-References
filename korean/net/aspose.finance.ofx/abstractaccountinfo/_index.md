@@ -1,7 +1,7 @@
 ---
-title: Class AbstractAccountInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.AbstractAccountInfo 수업. 모든 계정 정보 관련 클래스에 대한 추상 기본 클래스.
+title: "AbstractAccountInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "모든 계정 정보 관련 클래스에 대한 추상 기본 클래스."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/abstractaccountinfo/
@@ -14,9 +14,9 @@ url: /ko/net/aspose.finance.ofx/abstractaccountinfo/
 public abstract class AbstractAccountInfo
 ```
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

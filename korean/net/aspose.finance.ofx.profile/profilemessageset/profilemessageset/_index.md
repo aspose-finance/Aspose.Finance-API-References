@@ -1,23 +1,23 @@
 ---
-title: ProfileMessageSet.ProfileMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: ProfileMessageSet 건설자. 의 새 인스턴스를 초기화합니다.ProfileMessageSet 클래스.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ProfileMessageSetaspose.finance.ofx.profile/profilemessageset 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/profilemessageset/profilemessageset/
 ---
 ## ProfileMessageSet constructor
 
-의 새 인스턴스를 초기화합니다.[`ProfileMessageSet`](../) 클래스.
+[`ProfileMessageSet`](../../profilemessageset) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ProfileMessageSet()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ProfileMessageSet](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../profilemessageset/)
-* 집회 [Aspose.Finance](../../../)
+* class [ProfileMessageSet](../../profilemessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

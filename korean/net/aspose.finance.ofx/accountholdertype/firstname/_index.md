@@ -1,7 +1,7 @@
 ---
-title: AccountHolderType.FirstName
-second_title: .NET API 참조용 Aspose.Finance
-description: AccountHolderType 재산. 사용자의 이름을 가져오거나 설정합니다.
+title: "FirstName"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용자의 이름을 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.ofx/accountholdertype/firstname/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx/accountholdertype/firstname/
 public string FirstName { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountHolderType](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../accountholdertype/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

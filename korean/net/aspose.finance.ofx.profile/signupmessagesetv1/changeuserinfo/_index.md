@@ -1,7 +1,7 @@
 ---
-title: SignupMessageSetV1.ChangeUserInfo
-second_title: .NET API 참조용 Aspose.Finance
-description: SignupMessageSetV1 재산. 서버가 클라이언트 기반 사용자 정보 변경을 지원하는지 여부를 가져오거나 설정합니다.
+title: "ChangeUserInfo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "서버가 클라이언트 기반 사용자 정보 변경을 지원하는지 여부를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo/
 public bool ChangeUserInfo { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignupMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

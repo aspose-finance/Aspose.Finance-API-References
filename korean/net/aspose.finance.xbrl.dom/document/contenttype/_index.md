@@ -1,23 +1,23 @@
 ---
-title: Document.ContentType
-second_title: .NET API 참조용 Aspose.Finance
-description: Document 재산. 문서 콘텐츠 형식을 가져옵니다.
+title: "ContentType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "문서의 콘텐츠 유형을 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.xbrl.dom/document/contenttype/
 ---
 ## Document.ContentType property
 
-문서 콘텐츠 형식을 가져옵니다.
+문서의 콘텐츠 유형을 가져옵니다.
 
 ```csharp
 public string ContentType { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Document](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 집회 [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

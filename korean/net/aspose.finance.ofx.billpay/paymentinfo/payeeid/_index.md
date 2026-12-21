@@ -1,7 +1,7 @@
 ---
-title: PaymentInfo.PayeeId
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentInfo 재산. 서버 수취인 식별자를 가져오거나 설정합니다할당된 경우 필수.
+title: "PayeeId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지정된 경우 필요한 서버 수취인 식별자를 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.billpay/paymentinfo/payeeid/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billpay/paymentinfo/payeeid/
 public string PayeeId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

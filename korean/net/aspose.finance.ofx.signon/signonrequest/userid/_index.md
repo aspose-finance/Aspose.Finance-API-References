@@ -1,7 +1,7 @@
 ---
-title: SignonRequest.UserId
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonRequest 재산. 사용자 식별 문자열을 가져오거나 설정합니다.
+title: "UserId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용자 식별 문자열을 가져오거나 설정합니다."
 type: docs
 weight: 180
 url: /ko/net/aspose.finance.ofx.signon/signonrequest/userid/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.signon/signonrequest/userid/
 public string UserId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignonRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: StatementEndResponse.Currency
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementEndResponse 재산. 마감 정보에 사용되는 기본 통화를 가져오거나 설정합니다.
+title: "통화"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "마감 정보에 사용되는 기본 통화를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.bank/statementendresponse/currency/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx.bank/statementendresponse/currency/
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [StatementEndResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../statementendresponse/)
-* 집회 [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [StatementEndResponse](../../statementendresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

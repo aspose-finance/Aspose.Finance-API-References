@@ -1,14 +1,14 @@
 ---
-title: Class StateTaxWithheldAggregate
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Tax1099.StateTaxWithheldAggregate 수업. 주세 원천징수 등급.
+title: "StateTaxWithheldAggregate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "주 세금 원천징수 클래스."
 type: docs
 weight: 6000
 url: /ko/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/
 ---
 ## StateTaxWithheldAggregate class
 
-주세 원천징수 등급.
+주 세금 원천징수 클래스.
 
 ```csharp
 public class StateTaxWithheldAggregate
@@ -18,20 +18,20 @@ public class StateTaxWithheldAggregate
 
 | 이름 | 설명 |
 | --- | --- |
-| [StateTaxWithheldAggregate](statetaxwithheldaggregate/)() | 의 새 인스턴스를 초기화합니다.`StateTaxWithheldAggregate` 클래스. |
+| [StateTaxWithheldAggregate](statetaxwithheldaggregate)() | [`StateTaxWithheldAggregate`](../statetaxwithheldaggregate) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Amount](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount/) { get; set; } | 원천징수 금액을 가져오거나 설정합니다. |
-| [PayerState](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate/) { get; set; } | 지불인의 상태 코드를 가져오거나 설정합니다. |
-| [PayerStateId](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid/) { get; set; } | 지급인의 주 ID 번호를 가져오거나 설정합니다. |
-| [StateDistribution](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution/) { get; set; } | 상태 분포를 가져오거나 설정합니다. |
+| [Amount](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/amount) { get; set; } | 원천징수된 금액을 가져오거나 설정합니다. |
+| [PayerState](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstate) { get; set; } | 지불자의 주 코드를 가져오거나 설정합니다. |
+| [PayerStateId](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid) { get; set; } | 지불자의 주 ID 번호를 가져오거나 설정합니다. |
+| [StateDistribution](../../aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution) { get; set; } | 주 배분을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

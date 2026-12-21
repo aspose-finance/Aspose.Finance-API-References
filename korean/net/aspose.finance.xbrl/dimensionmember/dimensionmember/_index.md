@@ -1,52 +1,52 @@
 ---
-title: DimensionMember.DimensionMember
-second_title: .NET API 참조용 Aspose.Finance
-description: DimensionMember 건설자. typed의 새 인스턴스를 초기화합니다.DimensionMember 클래스.
+title: "DimensionMember"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "typed DimensionMemberaspose.finance.xbrl/dimensionmember 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/dimensionmember/dimensionmember/
 ---
 ## DimensionMember(Concept, Element) {#constructor_1}
 
-typed의 새 인스턴스를 초기화합니다.[`DimensionMember`](../) 클래스.
+typed [`DimensionMember`](../../dimensionmember) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Element typeMember)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
 | dimensionConcept | Concept | 차원 개념입니다. |
-| typeMember | Element | 형식화된 멤버 요소입니다. |
+| typeMember | Element | 타입이 지정된 멤버 요소입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../../concept/)
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [DimensionMember](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../dimensionmember/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## DimensionMember(Concept, Concept) {#constructor}
 
-명시적인 새 인스턴스를 초기화합니다.[`DimensionMember`](../) 클래스.
+명시적 [`DimensionMember`](../../dimensionmember) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
 | dimensionConcept | Concept | 차원 개념입니다. |
 | explicitMemberConcept | Concept | 명시적 멤버 개념입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../dimensionmember/)
-* 집회 [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

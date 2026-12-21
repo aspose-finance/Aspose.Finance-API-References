@@ -1,23 +1,23 @@
 ---
-title: Closing.ChecksAndDebits
-second_title: .NET API 참조용 Aspose.Finance
-description: Closing 재산. 수수료를 포함하여 총 수표 및 차변 금액을 가져오거나 설정합니다.
+title: "ChecksAndDebits"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 수표 및 차변의 총액(수수료 포함)."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.bank/closing/checksanddebits/
 ---
 ## Closing.ChecksAndDebits property
 
-수수료를 포함하여 총 수표 및 차변 금액을 가져오거나 설정합니다.
+수수료를 포함한 수표 및 출금 총액을 가져오거나 설정합니다.
 
 ```csharp
 public string ChecksAndDebits { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Closing](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 집회 [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

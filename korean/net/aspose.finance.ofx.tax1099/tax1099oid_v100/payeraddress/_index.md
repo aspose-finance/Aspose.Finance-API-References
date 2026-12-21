@@ -1,24 +1,24 @@
 ---
-title: Tax1099OID_V100.PayerAddress
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1099OID_V100 재산. 가져오거나 설정합니다.PayerAddress .
+title: "PayerAddress"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PayerAddressaspose.finance.ofx.tax1099/tax1099oid_v100/payeraddress를 가져오거나 설정합니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.finance.ofx.tax1099/tax1099oid_v100/payeraddress/
 ---
 ## Tax1099OID_V100.PayerAddress property
 
-가져오거나 설정합니다.`PayerAddress` .
+가져오거나 설정합니다 `PayerAddress`.
 
 ```csharp
 public PayerAddress PayerAddress { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PayerAddress](../../payeraddress/)
-* class [Tax1099OID_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

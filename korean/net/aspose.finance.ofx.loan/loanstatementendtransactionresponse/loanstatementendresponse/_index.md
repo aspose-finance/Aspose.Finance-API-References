@@ -1,24 +1,24 @@
 ---
-title: LoanStatementEndTransactionResponse.LoanStatementEndResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanStatementEndTransactionResponse 재산. 가져오거나 설정합니다.LoanStatementEndResponse .
+title: "LoanStatementEndResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LoanStatementEndResponseaspose.finance.ofx.loan/loanstatementendtransactionresponse/loanstatementendresponse을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.loan/loanstatementendtransactionresponse/loanstatementendresponse/
 ---
 ## LoanStatementEndTransactionResponse.LoanStatementEndResponse property
 
-가져오거나 설정합니다.`LoanStatementEndResponse` .
+`LoanStatementEndResponse`를 가져오거나 설정합니다.
 
 ```csharp
 public LoanStatementEndResponse LoanStatementEndResponse { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanStatementEndResponse](../../loanstatementendresponse/)
-* class [LoanStatementEndTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanStatementEndResponse](../../loanstatementendresponse)
+* class [LoanStatementEndTransactionResponse](../../loanstatementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

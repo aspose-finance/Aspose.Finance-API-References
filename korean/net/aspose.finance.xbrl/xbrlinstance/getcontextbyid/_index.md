@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.GetContextById
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstance 방법. 지정된 ID를 가진 컨텍스트를 가져옵니다.
+title: "GetContextById"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지정된 ID를 가진 컨텍스트를 가져옵니다."
 type: docs
 weight: 200
 url: /ko/net/aspose.finance.xbrl/xbrlinstance/getcontextbyid/
@@ -14,19 +14,19 @@ url: /ko/net/aspose.finance.xbrl/xbrlinstance/getcontextbyid/
 public Context GetContextById(string id)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| id | String | 컨텍스트 ID |
+| id | 문자열 | 컨텍스트 ID |
 
 ### 반환 값
 
-문맥.
+컨텍스트.
 
-### 또한보십시오
+### 또 보기
 
-* class [Context](../../context/)
-* class [XbrlInstance](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 집회 [Aspose.Finance](../../../)
+* class [Context](../../context)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSet.EmailMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: EmailMessageSet 건설자. 의 새 인스턴스를 초기화합니다.EmailMessageSet 클래스.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "EmailMessageSetaspose.finance.ofx.profile/emailmessageset 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/emailmessageset/emailmessageset/
 ---
 ## EmailMessageSet constructor
 
-의 새 인스턴스를 초기화합니다.[`EmailMessageSet`](../) 클래스.
+[`EmailMessageSet`](../../emailmessageset) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public EmailMessageSet()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EmailMessageSet](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../emailmessageset/)
-* 집회 [Aspose.Finance](../../../)
+* class [EmailMessageSet](../../emailmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

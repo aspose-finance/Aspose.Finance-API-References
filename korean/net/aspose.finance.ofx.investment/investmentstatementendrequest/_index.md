@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentStatementEndRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementEndRequest 수업. 종료문 요청 클래스.
+title: "InvestmentStatementEndRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "마감 명세서 요청 클래스."
 type: docs
 weight: 3080
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementendrequest/
 ---
 ## InvestmentStatementEndRequest class
 
-종료문 요청 클래스.
+마감 명세서 요청 클래스.
 
 ```csharp
 public class InvestmentStatementEndRequest
@@ -18,20 +18,20 @@ public class InvestmentStatementEndRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [InvestmentStatementEndRequest](investmentstatementendrequest/)() | 의 새 인스턴스를 초기화합니다.`InvestmentStatementEndRequest` 클래스. |
+| [InvestmentStatementEndRequest](investmentstatementendrequest)() | [`InvestmentStatementEndRequest`](../investmentstatementendrequest) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate/) { get; set; } | 명세서 마감 정보의 종료 날짜를 가져오거나 설정합니다. |
-| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage/) { get; set; } | 닫는 문 이미지에 대한 데이터 포함 여부를 가져오거나 설정합니다. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom/) { get; set; } | 에서 가져오거나 설정합니다.[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate/) { get; set; } | 명세서 마감 정보의 시작 날짜를 가져오거나 설정합니다. |
+| [EndDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/enddate) { get; set; } | 명세서 마감 정보의 종료 날짜를 가져오거나 설정합니다. |
+| [IncludeStatementImage](../../aspose.finance.ofx.investment/investmentstatementendrequest/includestatementimage) { get; set; } | 마감 명세서 이미지에 대한 데이터를 포함할지 여부를 가져오거나 설정합니다. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementendrequest/investmentaccountfrom) { get; set; } | `[InvestmentAccount`](../../aspose.finance.ofx/investmentaccount)의 from을 가져오거나 설정합니다. |
+| [StartDate](../../aspose.finance.ofx.investment/investmentstatementendrequest/startdate) { get; set; } | 명세서 마감 정보의 시작 날짜를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

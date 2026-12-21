@@ -1,23 +1,23 @@
 ---
-title: CreditcardRequestMessageSetV1.CreditcardRequestMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditcardRequestMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.CreditcardRequestMessageSetV1 클래스.
+title: "CreditcardRequestMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "CreditcardRequestMessageSetV1aspose.finance.ofx/creditcardrequestmessagesetv1 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/creditcardrequestmessagesetv1/creditcardrequestmessagesetv1/
 ---
 ## CreditcardRequestMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`CreditcardRequestMessageSetV1`](../) 클래스.
+[`CreditcardRequestMessageSetV1`](../../creditcardrequestmessagesetv1) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public CreditcardRequestMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditcardRequestMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

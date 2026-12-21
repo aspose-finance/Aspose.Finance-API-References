@@ -1,24 +1,24 @@
 ---
-title: StatementRequest.IncTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: StatementRequest 재산. 가져오거나 설정합니다.IncTransaction .
+title: "IncTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 IncTransactionaspose.finance.ofx.bank/statementrequest/inctransaction."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.bank/statementrequest/inctransaction/
 ---
 ## StatementRequest.IncTransaction property
 
-가져오거나 설정합니다.`IncTransaction` .
+`IncTransaction`를 가져오거나 설정합니다.
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IncTransaction](../../../aspose.finance.ofx/inctransaction/)
-* class [StatementRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../statementrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
+* class [StatementRequest](../../statementrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

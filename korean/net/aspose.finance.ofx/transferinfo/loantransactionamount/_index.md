@@ -1,24 +1,24 @@
 ---
-title: TransferInfo.LoanTransactionAmount
-second_title: .NET API 참조용 Aspose.Finance
-description: TransferInfo 재산. 가져오거나 설정합니다.LoanTransactionAmount .
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LoanTransactionAmountaspose.finance.ofx/transferinfo/loantransactionamount를 가져오거나 설정합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx/transferinfo/loantransactionamount/
 ---
 ## TransferInfo.LoanTransactionAmount property
 
-가져오거나 설정합니다.`LoanTransactionAmount` .
+`LoanTransactionAmount`을(를) 가져오거나 설정합니다.
 
 ```csharp
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanTransactionAmount](../../loantransactionamount/)
-* class [TransferInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../transferinfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* class [TransferInfo](../../transferinfo)
+* namespace [Aspose.Finance.Ofx](../../transferinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

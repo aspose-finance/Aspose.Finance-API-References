@@ -1,23 +1,23 @@
 ---
-title: PaymentCancelRequest.PaymentCancelRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentCancelRequest 건설자. 의 새 인스턴스를 초기화합니다.PaymentCancelRequest 클래스.
+title: "PaymentCancelRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "`PaymentCancelRequestaspose.finance.ofx.billpay/paymentcancelrequest 클래스의 새 인스턴스를 초기화합니다.`"
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/paymentcancelrequest/paymentcancelrequest/
 ---
 ## PaymentCancelRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`PaymentCancelRequest`](../) 클래스.
+`[`PaymentCancelRequest`](../../paymentcancelrequest) 클래스의 새 인스턴스를 초기화합니다.`
 
 ```csharp
 public PaymentCancelRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentCancelRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentCancelRequest](../../paymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

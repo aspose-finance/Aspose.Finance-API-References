@@ -1,23 +1,23 @@
 ---
-title: AmortizationTransaction.AmortizationTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: AmortizationTransaction 건설자. 의 새 인스턴스를 초기화합니다.AmortizationTransaction 클래스.
+title: "AmortizationTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AmortizationTransactionaspose.finance.ofx.loan/amortizationtransaction 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtransaction/
 ---
 ## AmortizationTransaction constructor
 
-의 새 인스턴스를 초기화합니다.[`AmortizationTransaction`](../) 클래스.
+[`AmortizationTransaction`](../../amortizationtransaction) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public AmortizationTransaction()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AmortizationTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

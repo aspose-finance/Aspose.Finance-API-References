@@ -1,7 +1,7 @@
 ---
-title: ExtendedPayee.Name
-second_title: .NET API 참조용 Aspose.Finance
-description: ExtendedPayee 재산. 표준 수취인 이름을 가져오거나 설정합니다.
+title: "이름"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "표준 수취인 이름을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.billpay/extendedpayee/name/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billpay/extendedpayee/name/
 public string Name { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ExtendedPayee](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* 집회 [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

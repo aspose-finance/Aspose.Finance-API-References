@@ -1,7 +1,7 @@
 ---
-title: LoadOptions.LoadOptions
-second_title: .NET API 참조용 Aspose.Finance
-description: LoadOptions 건설자. 기본 생성자입니다.
+title: "LoadOptions"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "기본 생성자입니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/loadoptions/loadoptions/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/loadoptions/loadoptions/
 public LoadOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoadOptions](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../loadoptions/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* namespace [Aspose.Finance.Xbrl](../../loadoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

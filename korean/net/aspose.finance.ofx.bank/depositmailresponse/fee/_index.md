@@ -1,23 +1,23 @@
 ---
-title: DepositMailResponse.Fee
-second_title: .NET API 참조용 Aspose.Finance
-description: DepositMailResponse 재산. NSF에 대해 평가된 수수료를 가져오거나 설정합니다.
+title: "수수료"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "NSF에 부과된 수수료를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.bank/depositmailresponse/fee/
 ---
 ## DepositMailResponse.Fee property
 
-NSF에 대해 평가된 수수료를 가져오거나 설정합니다.
+NSF에 부과된 수수료를 가져오거나 설정합니다.
 
 ```csharp
 public string Fee { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [DepositMailResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

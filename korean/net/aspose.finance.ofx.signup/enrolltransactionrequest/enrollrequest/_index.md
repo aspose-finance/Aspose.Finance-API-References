@@ -1,24 +1,24 @@
 ---
-title: EnrollTransactionRequest.EnrollRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: EnrollTransactionRequest 재산. 가져오거나 설정합니다.EnrollRequest .
+title: "EnrollRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "EnrollRequestaspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest 를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest/
 ---
 ## EnrollTransactionRequest.EnrollRequest property
 
-가져오거나 설정합니다.`EnrollRequest` .
+`EnrollRequest` 를 가져오거나 설정합니다.
 
 ```csharp
 public EnrollRequest EnrollRequest { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [EnrollRequest](../../enrollrequest/)
-* class [EnrollTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* class [EnrollTransactionRequest](../../enrolltransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: StateTaxWithheldAggregate.PayerStateId
-second_title: .NET API 참조용 Aspose.Finance
-description: StateTaxWithheldAggregate 재산. 지급인의 주 ID 번호를 가져오거나 설정합니다.
+title: "PayerStateId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지불자의 주 ID 번호를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/payerstateid/
 ---
 ## StateTaxWithheldAggregate.PayerStateId property
 
-지급인의 주 ID 번호를 가져오거나 설정합니다.
+지불자의 주 ID 번호를 가져오거나 설정합니다.
 
 ```csharp
 public string PayerStateId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StateTaxWithheldAggregate](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* 집회 [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

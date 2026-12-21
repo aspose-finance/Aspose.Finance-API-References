@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetUnitById
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstance 방법. 지정된 id를 가진 유닛을 가져옵니다.
+title: "GetUnitById"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "지정된 ID를 가진 단위를 가져옵니다."
 type: docs
 weight: 230
 url: /ko/net/aspose.finance.xbrl/xbrlinstance/getunitbyid/
 ---
 ## XbrlInstance.GetUnitById method
 
-지정된 id를 가진 유닛을 가져옵니다.
+지정된 ID를 가진 단위를 가져옵니다.
 
 ```csharp
 public Unit GetUnitById(string id)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| id | String | 유닛 아이디 |
+| id | 문자열 | 단위 ID |
 
 ### 반환 값
 
-단위.
+단위입니다.
 
-### 또한보십시오
+### 또 보기
 
-* class [Unit](../../unit/)
-* class [XbrlInstance](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 집회 [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

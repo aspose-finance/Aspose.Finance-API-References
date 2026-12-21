@@ -1,23 +1,23 @@
 ---
-title: LoanMailRequest.LoanMailRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanMailRequest 건설자. 의 새 인스턴스를 초기화합니다.LoanMailRequest 클래스.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LoanMailRequestaspose.finance.ofx.loan/loanmailrequest 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.loan/loanmailrequest/loanmailrequest/
 ---
 ## LoanMailRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`LoanMailRequest`](../) 클래스.
+[`LoanMailRequest`](../../loanmailrequest) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public LoanMailRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanMailRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../loanmailrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanMailRequest](../../loanmailrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementEndResponse.InvestmentStatementEndResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementEndResponse 건설자. 의 새 인스턴스를 초기화합니다.InvestmentStatementEndResponse 클래스.
+title: "InvestmentStatementEndResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InvestmentStatementEndResponseaspose.finance.ofx.investment/investmentstatementendresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementendresponse/investmentstatementendresponse/
 ---
 ## InvestmentStatementEndResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`InvestmentStatementEndResponse`](../) 클래스.
+[`InvestmentStatementEndResponse`](../../investmentstatementendresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InvestmentStatementEndResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentStatementEndResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

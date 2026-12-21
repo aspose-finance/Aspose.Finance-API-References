@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellDebt.OpenOrderSellDebt
-second_title: .NET API 참조용 Aspose.Finance
-description: OpenOrderSellDebt 건설자. 의 새 인스턴스를 초기화합니다.OpenOrderSellDebt 클래스.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다OpenOrderSellDebtaspose.finance.ofx.investment/openorderselldebt 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/openorderselldebt/openorderselldebt/
 ---
 ## OpenOrderSellDebt constructor
 
-의 새 인스턴스를 초기화합니다.[`OpenOrderSellDebt`](../) 클래스.
+새 인스턴스를 초기화합니다 [`OpenOrderSellDebt`](../../openorderselldebt) 클래스.
 
 ```csharp
 public OpenOrderSellDebt()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [OpenOrderSellDebt](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../openorderselldebt/)
-* 집회 [Aspose.Finance](../../../)
+* class [OpenOrderSellDebt](../../openorderselldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

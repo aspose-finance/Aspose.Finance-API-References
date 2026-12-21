@@ -1,7 +1,7 @@
 ---
-title: Adjustment.AdjustmentDate
-second_title: .NET API 참조용 Aspose.Finance
-description: Adjustment 재산. 조정 날짜를 가져오거나 설정합니다.
+title: "AdjustmentDate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "조정 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx/adjustment/adjustmentdate/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx/adjustment/adjustmentdate/
 public string AdjustmentDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Adjustment](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../adjustment/)
-* 집회 [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoRequest.Email
-second_title: .NET API 참조용 Aspose.Finance
-description: ChangeUserInfoRequest 재산. 전자 메일 주소를 가져오거나 설정합니다.
+title: "이메일"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "전자 메일 주소를 가져오거나 설정합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.finance.ofx.signup/changeuserinforequest/email/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.signup/changeuserinforequest/email/
 public string Email { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ChangeUserInfoRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

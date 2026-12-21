@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirProfile.ProcessingEndTime
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDirProfile 재산. 하루 중 처리가 종료되는 시간을 가져오거나 설정합니다.
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "날짜 처리 종료 시각을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.profile/presentmentdirprofile/processingendtime/
 ---
 ## PresentmentDirProfile.ProcessingEndTime property
 
-하루 중 처리가 종료되는 시간을 가져오거나 설정합니다.
+그 날의 처리가 종료되는 시간을 가져오거나 설정합니다.
 
 ```csharp
 public string ProcessingEndTime { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentDirProfile](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

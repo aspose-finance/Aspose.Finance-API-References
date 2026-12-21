@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.PresentmentDlvProfile
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDlvProfile 건설자. 의 새 인스턴스를 초기화합니다.PresentmentDlvProfile 클래스.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvprofile 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/presentmentdlvprofile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentDlvProfile`](../) 클래스.
+새 인스턴스를 초기화합니다 [`PresentmentDlvProfile`](../../presentmentdlvprofile) 클래스.
 
 ```csharp
 public PresentmentDlvProfile()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentDlvProfile](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

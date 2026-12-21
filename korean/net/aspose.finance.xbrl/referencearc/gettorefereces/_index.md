@@ -1,14 +1,14 @@
 ---
-title: ReferenceArc.GetToRefereces
-second_title: .NET API 참조용 Aspose.Finance
-description: ReferenceArc 방법. 에 대한 컬렉션을 가져옵니다.Reference 에서ReferenceArc .
+title: "GetToRefereces"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ReferenceArcaspose.finance.xbrl/referencearc에서 Referenceaspose.finance.xbrl/reference 컬렉션을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/referencearc/gettorefereces/
 ---
 ## ReferenceArc.GetToRefereces method
 
-에 대한 컬렉션을 가져옵니다.[`Reference`](../../reference/) 에서[`ReferenceArc`](../) .
+[`ReferenceArc`](../../referencearc)에서 [`Reference`](../../reference) 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Reference> GetToRefereces()
@@ -16,13 +16,13 @@ public List<Reference> GetToRefereces()
 
 ### 반환 값
 
-의 컬렉션[`Reference`](../../reference/).
+컬렉션을 [`Reference`](../../reference) 로 이동합니다.
 
-### 또한보십시오
+### 또 보기
 
-* class [Reference](../../reference/)
-* class [ReferenceArc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../referencearc/)
-* 집회 [Aspose.Finance](../../../)
+* class [Reference](../../reference)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

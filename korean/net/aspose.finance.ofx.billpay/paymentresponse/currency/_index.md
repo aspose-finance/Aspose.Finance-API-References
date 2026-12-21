@@ -1,24 +1,24 @@
 ---
-title: PaymentResponse.Currency
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentResponse 재산. 결제 응답의 기본 통화를 가져오거나 설정합니다.
+title: "통화"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 응답에 대한 기본 통화를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billpay/paymentresponse/currency/
 ---
 ## PaymentResponse.Currency property
 
-결제 응답의 기본 통화를 가져오거나 설정합니다.
+결제 응답에 대한 기본 통화를 가져오거나 설정합니다.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [PaymentResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* 집회 [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

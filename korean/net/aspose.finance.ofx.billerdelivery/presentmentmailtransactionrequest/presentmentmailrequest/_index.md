@@ -1,24 +1,24 @@
 ---
-title: PresentmentMailTransactionRequest.PresentmentMailRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentMailTransactionRequest 재산. 가져오거나 설정합니다.PresentmentMailRequest .
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 PresentmentMailRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest/
 ---
 ## PresentmentMailTransactionRequest.PresentmentMailRequest property
 
-가져오거나 설정합니다.`PresentmentMailRequest` .
+가져오거나 설정합니다 `PresentmentMailRequest`.
 
 ```csharp
 public PresentmentMailRequest PresentmentMailRequest { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentMailRequest](../../presentmentmailrequest/)
-* class [PresentmentMailTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentMailRequest](../../presentmentmailrequest)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

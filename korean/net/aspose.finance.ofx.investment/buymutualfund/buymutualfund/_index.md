@@ -1,23 +1,23 @@
 ---
-title: BuyMutualFund.BuyMutualFund
-second_title: .NET API 참조용 Aspose.Finance
-description: BuyMutualFund 건설자. 의 새 인스턴스를 초기화합니다.BuyMutualFund 클래스.
+title: "BuyMutualFund"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BuyMutualFundaspose.finance.ofx.investment/buymutualfund 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/buymutualfund/buymutualfund/
 ---
 ## BuyMutualFund constructor
 
-의 새 인스턴스를 초기화합니다.[`BuyMutualFund`](../) 클래스.
+[`BuyMutualFund`](../../buymutualfund) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public BuyMutualFund()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BuyMutualFund](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../buymutualfund/)
-* 집회 [Aspose.Finance](../../../)
+* class [BuyMutualFund](../../buymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../buymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

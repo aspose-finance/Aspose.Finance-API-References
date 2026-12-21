@@ -1,23 +1,23 @@
 ---
-title: PositionStock.PositionStock
-second_title: .NET API 참조용 Aspose.Finance
-description: PositionStock 건설자. 의 새 인스턴스를 초기화합니다.PositionStock 클래스.
+title: "PositionStock"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PositionStockaspose.finance.ofx.investment/positionstock 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/positionstock/positionstock/
 ---
 ## PositionStock constructor
 
-의 새 인스턴스를 초기화합니다.[`PositionStock`](../) 클래스.
+[`PositionStock`](../../positionstock) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public PositionStock()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PositionStock](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* 집회 [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

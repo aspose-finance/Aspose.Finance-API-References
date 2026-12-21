@@ -1,23 +1,23 @@
 ---
-title: PaymentInstrument.PaymentInstrument
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentInstrument 건설자. 의 새 인스턴스를 초기화합니다.PaymentInstrument 클래스.
+title: "PaymentInstrument"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrument/
 ---
 ## PaymentInstrument constructor
 
-의 새 인스턴스를 초기화합니다.[`PaymentInstrument`](../) 클래스.
+[`PaymentInstrument`](../../paymentinstrument) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public PaymentInstrument()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentInstrument](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../paymentinstrument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

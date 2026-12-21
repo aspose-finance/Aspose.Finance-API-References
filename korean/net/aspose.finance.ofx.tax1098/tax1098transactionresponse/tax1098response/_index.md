@@ -1,24 +1,24 @@
 ---
-title: Tax1098TransactionResponse.Tax1098Response
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098TransactionResponse 재산. 가져오거나 설정합니다.Tax1098Response .
+title: "Tax1098Response"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Tax1098Responseaspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098response을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098response/
 ---
 ## Tax1098TransactionResponse.Tax1098Response property
 
-가져오거나 설정합니다.`Tax1098Response` .
+`Tax1098Response`을(를) 가져오거나 설정합니다.
 
 ```csharp
 public Tax1098Response Tax1098Response { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1098Response](../../tax1098response/)
-* class [Tax1098TransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1098Response](../../tax1098response)
+* class [Tax1098TransactionResponse](../../tax1098transactionresponse)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

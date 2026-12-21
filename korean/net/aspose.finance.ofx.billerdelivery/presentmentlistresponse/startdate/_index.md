@@ -1,7 +1,7 @@
 ---
-title: PresentmentListResponse.StartDate
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentListResponse 재산. 반환된 청구서의 시작 날짜를 가져오거나 설정합니다.
+title: "StartDate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "반환된 청구서의 시작 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate
 public string StartDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentListResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

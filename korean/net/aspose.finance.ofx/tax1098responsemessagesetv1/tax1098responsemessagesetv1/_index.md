@@ -1,23 +1,23 @@
 ---
-title: Tax1098ResponseMessageSetV1.Tax1098ResponseMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1098ResponseMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.Tax1098ResponseMessageSetV1 클래스.
+title: "Tax1098ResponseMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Tax1098ResponseMessageSetV1aspose.finance.ofx/tax1098responsemessagesetv1 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/tax1098responsemessagesetv1/tax1098responsemessagesetv1/
 ---
 ## Tax1098ResponseMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`Tax1098ResponseMessageSetV1`](../) 클래스.
+[`Tax1098ResponseMessageSetV1`](../../tax1098responsemessagesetv1) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Tax1098ResponseMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1098ResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../tax1098responsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1098ResponseMessageSetV1](../../tax1098responsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../tax1098responsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

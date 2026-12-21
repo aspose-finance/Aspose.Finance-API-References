@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.LenderAddress
-second_title: .NET API 참조용 Aspose.Finance
-description: LenderAddress 건설자. 의 새 인스턴스를 초기화합니다.LenderAddress 클래스.
+title: "LenderAddress"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LenderAddressaspose.finance.ofx.tax1098/lenderaddress 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.tax1098/lenderaddress/lenderaddress/
 ---
 ## LenderAddress constructor
 
-의 새 인스턴스를 초기화합니다.[`LenderAddress`](../) 클래스.
+`[`LenderAddress`](../../lenderaddress)` 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public LenderAddress()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LenderAddress](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* 집회 [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

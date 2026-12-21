@@ -1,7 +1,7 @@
 ---
-title: Enum OptionSellEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.OptionSellEnum 열거형. 옵션 매도 열거형.
+title: "OptionSellEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "옵션 매도 열거형."
 type: docs
 weight: 3360
 url: /ko/net/aspose.finance.ofx.investment/optionsellenum/
@@ -14,16 +14,16 @@ url: /ko/net/aspose.finance.ofx.investment/optionsellenum/
 public enum OptionSellEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| SELLTOOPEN | `0` | Open 에 판매 |
-| SELLTOCLOSE | `1` | Close 에 매도 |
+| SELLTOOPEN | `0` | 매도 개시 |
+| SELLTOCLOSE | `1` | 매도 청산 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

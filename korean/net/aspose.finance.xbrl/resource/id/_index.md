@@ -1,7 +1,7 @@
 ---
-title: Resource.Id
-second_title: .NET API 참조용 Aspose.Finance
-description: Resource 재산. 리소스의 ID를 가져오거나 설정합니다.
+title: "Id"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "리소스의 ID를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/resource/id/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/resource/id/
 public string Id { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Resource](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../resource/)
-* 집회 [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

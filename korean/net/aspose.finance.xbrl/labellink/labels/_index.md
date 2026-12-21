@@ -1,24 +1,24 @@
 ---
-title: LabelLink.Labels
-second_title: .NET API 참조용 Aspose.Finance
-description: LabelLink 재산. 컬렉션을 가져옵니다.Label .
+title: "라벨"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Labelaspose.finance.xbrl/label의 컬렉션을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/labellink/labels/
 ---
 ## LabelLink.Labels property
 
-컬렉션을 가져옵니다.[`Label`](../../label/) .
+[`Label`](../../label)의 컬렉션을 가져옵니다.
 
 ```csharp
 public List<Label> Labels { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Label](../../label/)
-* class [LabelLink](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../labellink/)
-* 집회 [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

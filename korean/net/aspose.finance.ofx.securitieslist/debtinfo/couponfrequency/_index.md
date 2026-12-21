@@ -1,7 +1,7 @@
 ---
-title: DebtInfo.CouponFrequency
-second_title: .NET API 참조용 Aspose.Finance
-description: DebtInfo 재산. 쿠폰 빈도를 가져오거나 설정합니다.
+title: "CouponFrequency"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "쿠폰 빈도를 가져오거나 설정합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx.securitieslist/debtinfo/couponfrequency/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.finance.ofx.securitieslist/debtinfo/couponfrequency/
 public CouponFrequencyEnum CouponFrequency { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [CouponFrequencyEnum](../../couponfrequencyenum/)
-* class [DebtInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* 집회 [Aspose.Finance](../../../)
+* enum [CouponFrequencyEnum](../../couponfrequencyenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

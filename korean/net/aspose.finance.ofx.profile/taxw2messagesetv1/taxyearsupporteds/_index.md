@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSetV1.TaxYearSupporteds
-second_title: .NET API 참조용 Aspose.Finance
-description: TaxW2MessageSetV1 재산. 이 서버에 대한 W2 다운로드가 지원되는 연도를 가져오거나 설정합니다.
+title: "TaxYearSupporteds"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "이 서버에서 W2 다운로드를 지원하는 연도를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds/
 ---
 ## TaxW2MessageSetV1.TaxYearSupporteds property
 
-이 서버에 대한 W2 다운로드가 지원되는 연도를 가져오거나 설정합니다.
+이 서버에서 W2 다운로드를 지원하는 연도를 가져오거나 설정합니다.
 
 ```csharp
 public List<string> TaxYearSupporteds { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [TaxW2MessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [TaxW2MessageSetV1](../../taxw2messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: Reinvest.Taxes
-second_title: .NET API 참조용 Aspose.Finance
-description: Reinvest 재산. 거래에 대한 세금을 가져오거나 설정합니다.
+title: "Taxes"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "거래에 대한 세금을 가져오거나 설정합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.finance.ofx.investment/reinvest/taxes/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.investment/reinvest/taxes/
 public string Taxes { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Reinvest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* 집회 [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

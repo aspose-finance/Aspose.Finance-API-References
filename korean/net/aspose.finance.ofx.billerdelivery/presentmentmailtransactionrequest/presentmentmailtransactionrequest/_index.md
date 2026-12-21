@@ -1,23 +1,23 @@
 ---
-title: PresentmentMailTransactionRequest.PresentmentMailTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentMailTransactionRequest 건설자. 의 새 인스턴스를 초기화합니다.PresentmentMailTransactionRequest 클래스.
+title: "PresentmentMailTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 PresentmentMailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailtransactionrequest/
 ---
 ## PresentmentMailTransactionRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentMailTransactionRequest`](../) 클래스.
+새 인스턴스를 초기화합니다 [`PresentmentMailTransactionRequest`](../../presentmentmailtransactionrequest) 클래스.
 
 ```csharp
 public PresentmentMailTransactionRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentMailTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstanceCollection.Add
-second_title: .NET API 참조용 Aspose.Finance
-description: XbrlInstanceCollection 방법. 추가XbrlInstance컬렉션으로.
+title: "추가"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "XbrlInstanceaspose.finance.xbrl/xbrlinstance를 컬렉션에 추가합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.xbrl/xbrlinstancecollection/add/
 ---
 ## XbrlInstanceCollection.Add method
 
-추가[`XbrlInstance`](../../xbrlinstance/)컬렉션으로.
+[`XbrlInstance`](../../xbrlinstance)를 컬렉션에 추가합니다.
 
 ```csharp
 public int Add()
@@ -16,12 +16,12 @@ public int Add()
 
 ### 반환 값
 
-[`XbrlInstance`](../../xbrlinstance/) 개체 색인.
+[`XbrlInstance`](../../xbrlinstance) object index.
 
-### 또한보십시오
+### 또 보기
 
-* class [XbrlInstanceCollection](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* 집회 [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

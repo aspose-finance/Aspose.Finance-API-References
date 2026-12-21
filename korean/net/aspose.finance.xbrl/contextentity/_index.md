@@ -1,14 +1,14 @@
 ---
-title: Class ContextEntity
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Xbrl.ContextEntity 수업. 의 엔티티Context .
+title: "ContextEntity"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Context./context.의 엔터티."
 type: docs
 weight: 6580
 url: /ko/net/aspose.finance.xbrl/contextentity/
 ---
 ## ContextEntity class
 
-의 엔티티[`Context`](../context/) .
+[`Context`](../context)의 엔터티.
 
 ```csharp
 public class ContextEntity
@@ -18,19 +18,19 @@ public class ContextEntity
 
 | 이름 | 설명 |
 | --- | --- |
-| [ContextEntity](contextentity/)(string, string) | 의 새 인스턴스를 초기화합니다.`ContextEntity` 클래스. |
+| [ContextEntity](contextentity)(string, string) | [`ContextEntity`](../contextentity) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextentity/dimensionmemberlist/) { get; } | 세그먼트에 정의된 차원 구성원 목록을 가져옵니다. |
-| [Identifier](../../aspose.finance.xbrl/contextentity/identifier/) { get; set; } | 컨텍스트 엔터티 식별자를 가져오거나 설정합니다. |
-| [IdentifierScheme](../../aspose.finance.xbrl/contextentity/identifierscheme/) { get; set; } | 컨텍스트 엔터티 식별자 체계를 가져오거나 설정합니다. |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextentity/dimensionmemberlist) { get; } | segment에 정의된 차원 멤버 목록을 가져옵니다. |
+| [Identifier](../../aspose.finance.xbrl/contextentity/identifier) { get; set; } | 컨텍스트 엔터티 식별자를 가져오거나 설정합니다. |
+| [IdentifierScheme](../../aspose.finance.xbrl/contextentity/identifierscheme) { get; set; } | 컨텍스트 엔터티 식별자 스킴을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

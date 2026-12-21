@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementRequest.IncPosition
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentStatementRequest 재산. 가져오거나 설정합니다.IncPosition .
+title: "IncPosition"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "IncPositionaspose.finance.ofx.investment/investmentstatementrequest/incposition을 가져오거나 설정합니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.finance.ofx.investment/investmentstatementrequest/incposition/
 ---
 ## InvestmentStatementRequest.IncPosition property
 
-가져오거나 설정합니다.`IncPosition` .
+`IncPosition`을 가져오거나 설정합니다.
 
 ```csharp
 public IncPosition IncPosition { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IncPosition](../../incposition/)
-* class [InvestmentStatementRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

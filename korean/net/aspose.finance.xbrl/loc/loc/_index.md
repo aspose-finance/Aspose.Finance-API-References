@@ -1,28 +1,28 @@
 ---
-title: Loc.Loc
-second_title: .NET API 참조용 Aspose.Finance
-description: Loc 건설자. 의 새 인스턴스를 초기화합니다.Loc 클래스.
+title: "Loc"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Locaspose.finance.xbrl/loc 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/loc/loc/
 ---
 ## Loc constructor
 
-의 새 인스턴스를 초기화합니다.[`Loc`](../) 클래스.
+[`Loc`](../../loc) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Loc(string href, string label)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| href | String | href URI입니다. |
-| label | String | 라벨. |
+| href | 문자열 | href URI입니다. |
+| label | 문자열 | label입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [Loc](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../loc/)
-* 집회 [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* namespace [Aspose.Finance.Xbrl](../../loc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

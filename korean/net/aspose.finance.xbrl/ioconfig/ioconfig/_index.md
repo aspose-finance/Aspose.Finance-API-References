@@ -1,7 +1,7 @@
 ---
-title: IOConfig.IOConfig
-second_title: .NET API 참조용 Aspose.Finance
-description: IOConfig 건설자. 기본 생성자입니다.
+title: "IOConfig"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "기본 생성자입니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/ioconfig/ioconfig/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.xbrl/ioconfig/ioconfig/
 public IOConfig()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IOConfig](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../ioconfig/)
-* 집회 [Aspose.Finance](../../../)
+* class [IOConfig](../../ioconfig)
+* namespace [Aspose.Finance.Xbrl](../../ioconfig)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

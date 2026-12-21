@@ -1,7 +1,7 @@
 ---
-title: Enum DurationEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.DurationEnum 열거형. 기간 열거형.
+title: "DurationEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "기간 열거형."
 type: docs
 weight: 2820
 url: /ko/net/aspose.finance.ofx.investment/durationenum/
@@ -14,17 +14,17 @@ url: /ko/net/aspose.finance.ofx.investment/durationenum/
 public enum DurationEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
 | DAY | `0` | 일 |
-| GOODTILCANCEL | `1` | 취소 까지 유효 |
+| GOODTILCANCEL | `1` | 취소될 때까지 유효 |
 | IMMEDIATE | `2` | 즉시 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

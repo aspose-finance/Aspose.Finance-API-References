@@ -1,24 +1,24 @@
 ---
-title: PayeeRequest.BankAccountTo
-second_title: .NET API 참조용 Aspose.Finance
-description: PayeeRequest 재산. 대상을 가져오거나 설정합니다.BankAccount  transfers 를 사용하여 결제하는 국가에 지정됨
+title: "BankAccountTo"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "송금을 사용하여 지불하는 국가에서 지정된 목적지 BankAccountaspose.finance.ofx/bankaccount 를 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.billpay/payeerequest/bankaccountto/
 ---
 ## PayeeRequest.BankAccountTo property
 
-대상을 가져오거나 설정합니다.[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) , transfers 를 사용하여 결제하는 국가에 지정됨
+송금을 사용하여 지불하는 국가에서 지정된 목적지 [`BankAccount`](../../../aspose.finance.ofx/bankaccount) 를 가져오거나 설정합니다.
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PayeeRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

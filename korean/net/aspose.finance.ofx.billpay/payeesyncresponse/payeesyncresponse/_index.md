@@ -1,23 +1,23 @@
 ---
-title: PayeeSyncResponse.PayeeSyncResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: PayeeSyncResponse 건설자. 의 새 인스턴스를 초기화합니다.PayeeSyncResponse 클래스.
+title: "PayeeSyncResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PayeeSyncResponseaspose.finance.ofx.billpay/payeesyncresponse 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billpay/payeesyncresponse/payeesyncresponse/
 ---
 ## PayeeSyncResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`PayeeSyncResponse`](../) 클래스.
+[`PayeeSyncResponse`](../../payeesyncresponse) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public PayeeSyncResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PayeeSyncResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PayeeSyncResponse](../../payeesyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeesyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

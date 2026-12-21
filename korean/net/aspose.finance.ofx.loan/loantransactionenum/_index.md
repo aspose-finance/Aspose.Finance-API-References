@@ -1,35 +1,35 @@
 ---
-title: Enum LoanTransactionEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Loan.LoanTransactionEnum 열거형. 대출 트랜잭션 유형 enum.
+title: "LoanTransactionEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출 거래 유형 열거형."
 type: docs
 weight: 4010
 url: /ko/net/aspose.finance.ofx.loan/loantransactionenum/
 ---
 ## LoanTransactionEnum enumeration
 
-대출 트랜잭션 유형 enum.
+대출 거래 유형 열거형.
 
 ```csharp
 public enum LoanTransactionEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| PAYMENT | `0` | 대출금 - 원금, 이자, 에스크로 합계 |
+| PAYMENT | `0` | 대출 상환 - 원금, 이자, 에스크로 총액 |
 | FEE | `1` | 대출 수수료 |
-| LATE | `2` | 연체료 |
-| INT | `3` | 이자 부과, 대출 잔액에 추가 |
-| ADVANCE | `4` | 원금 잔액에 추가되는 현금 서비스 |
-| XFER | `5` | 다른 계정으로/에서 원금 이체, 대출 또는 DDA |
-| BALLOON | `6` | 벌룬 금액 지불 |
+| LATE | `2` | 연체 수수료 |
+| INT | `3` | 부과된 이자, 대출 잔액에 추가됩니다 |
+| ADVANCE | `4` | 원금 잔액에 추가되는 현금 선지급 |
+| XFER | `5` | 다른 계좌, 대출 또는 DDA 간 원금 이체 |
+| BALLOON | `6` | 버블 금액 지급 |
 | OTHER | `7` | 기타 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

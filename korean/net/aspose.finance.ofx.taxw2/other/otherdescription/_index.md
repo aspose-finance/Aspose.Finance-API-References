@@ -1,23 +1,23 @@
 ---
-title: Other.OtherDescription
-second_title: .NET API 참조용 Aspose.Finance
-description: Other 재산. 상자 14 항목 설명을 가져오거나 설정합니다.
+title: "OtherDescription"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Box 14 항목 설명을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.taxw2/other/otherdescription/
 ---
 ## Other.OtherDescription property
 
-상자 14 항목 설명을 가져오거나 설정합니다.
+Box 14 항목 설명을 가져오거나 설정합니다.
 
 ```csharp
 public string OtherDescription { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Other](../)
-* 네임스페이스 [Aspose.Finance.Ofx.TaxW2](../../other/)
-* 집회 [Aspose.Finance](../../../)
+* class [Other](../../other)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../other)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,23 +1,23 @@
 ---
-title: AccountInfoResponse.AccountInfoResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: AccountInfoResponse 건설자. 의 새 인스턴스를 초기화합니다.AccountInfoResponse 클래스.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountInfoResponseaspose.finance.ofx/accountinforesponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/accountinforesponse/accountinforesponse/
 ---
 ## AccountInfoResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`AccountInfoResponse`](../) 클래스.
+[`AccountInfoResponse`](../../accountinforesponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public AccountInfoResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountInfoResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../accountinforesponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountInfoResponse](../../accountinforesponse)
+* namespace [Aspose.Finance.Ofx](../../accountinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

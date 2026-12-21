@@ -1,23 +1,23 @@
 ---
-title: MailSyncRequest.MailSyncRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: MailSyncRequest 건설자. 의 새 인스턴스를 초기화합니다.MailSyncRequest 클래스.
+title: "MailSyncRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MailSyncRequestaspose.finance.ofx.email/mailsyncrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.email/mailsyncrequest/mailsyncrequest/
 ---
 ## MailSyncRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`MailSyncRequest`](../) 클래스.
+[`MailSyncRequest`](../../mailsyncrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MailSyncRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MailSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Email](../../mailsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [MailSyncRequest](../../mailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

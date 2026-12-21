@@ -1,28 +1,28 @@
 ---
-title: ElementList.Add
-second_title: .NET API 참조용 Aspose.Finance
-description: ElementList 방법. 목록 끝에 요소를 추가합니다.
+title: "추가"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "목록의 끝에 요소를 추가합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl.dom/elementlist/add/
 ---
 ## ElementList.Add method
 
-목록 끝에 요소를 추가합니다.
+목록의 끝에 요소를 추가합니다.
 
 ```csharp
 public void Add(Element node)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| node | Element |  |
+| 노드 | Element |  |
 
-### 또한보십시오
+### 또 보기
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* 네임스페이스 [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* 집회 [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

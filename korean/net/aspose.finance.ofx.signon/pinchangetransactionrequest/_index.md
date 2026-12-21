@@ -1,7 +1,7 @@
 ---
-title: Class PinChangeTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Signon.PinChangeTransactionRequest 수업. 사용자 비밀번호 변경 트랜잭션 요청 클래스.
+title: "PinChangeTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용자 비밀번호 변경 트랜잭션 요청 클래스."
 type: docs
 weight: 5420
 url: /ko/net/aspose.finance.ofx.signon/pinchangetransactionrequest/
@@ -18,22 +18,22 @@ public class PinChangeTransactionRequest : AbstractTransactionRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [PinChangeTransactionRequest](pinchangetransactionrequest/)() | 의 새 인스턴스를 초기화합니다.`PinChangeTransactionRequest` 클래스. |
+| [PinChangeTransactionRequest](pinchangetransactionrequest)() | `[`PinChangeTransactionRequest`](../pinchangetransactionrequest)` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | 트랜잭션 response 에서 반향될 데이터를 가져오거나 설정합니다. |
-| [OfxExtension](../../aspose.finance.ofx.signon/pinchangetransactionrequest/ofxextension/) { get; set; } | 가져오거나 설정합니다.[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [PinChangeRequest](../../aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest/) { get; set; } | 가져오거나 설정합니다.[`PinChangeRequest`](./pinchangerequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | 거래 승인 번호를 가져오거나 설정합니다. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | 이 transaction 에 대해 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | 거래 응답에 에코될 데이터를 가져오거나 설정합니다 |
+| [OfxExtension](../../aspose.finance.ofx.signon/pinchangetransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)을 가져오거나 설정합니다. |
+| [PinChangeRequest](../../aspose.finance.ofx.signon/pinchangetransactionrequest/pinchangerequest) { get; set; } | `[`PinChangeRequest`](./pinchangerequest)`을(를) 가져오거나 설정합니다. |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | 거래 승인 번호를 가져오거나 설정합니다. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | 이 거래에 대한 클라이언트가 할당한 전역 고유 ID를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

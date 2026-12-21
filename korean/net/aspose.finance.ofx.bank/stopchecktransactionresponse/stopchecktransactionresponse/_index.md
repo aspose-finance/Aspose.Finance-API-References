@@ -1,23 +1,23 @@
 ---
-title: StopCheckTransactionResponse.StopCheckTransactionResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: StopCheckTransactionResponse 건설자. 의 새 인스턴스를 초기화합니다.StopCheckTransactionResponse 클래스.
+title: "StopCheckTransactionResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopchecktransactionresponse/
 ---
 ## StopCheckTransactionResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`StopCheckTransactionResponse`](../) 클래스.
+[`StopCheckTransactionResponse`](../../stopchecktransactionresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public StopCheckTransactionResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StopCheckTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

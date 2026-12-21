@@ -1,23 +1,23 @@
 ---
-title: PaymentMailSyncRequest.UseHtml
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentMailSyncRequest 재산. 클라이언트가 HTML 응답을 원하는 경우 참 클라이언트가 일반 텍스트를 원하는 경우 거짓.
+title: "UseHtml"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "클라이언트가 HTML 응답을 원하면 true, 일반 텍스트를 원하면 false."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.billpay/paymentmailsyncrequest/usehtml/
 ---
 ## PaymentMailSyncRequest.UseHtml property
 
-클라이언트가 HTML 응답을 원하는 경우 참, 클라이언트가 일반 텍스트를 원하는 경우 거짓.
+클라이언트가 HTML 응답을 원하는 경우 True, 클라이언트가 일반 텍스트를 원하는 경우 false.
 
 ```csharp
 public bool UseHtml { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PaymentMailSyncRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PaymentMailSyncRequest](../../paymentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

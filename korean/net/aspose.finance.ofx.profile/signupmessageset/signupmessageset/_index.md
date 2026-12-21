@@ -1,23 +1,23 @@
 ---
-title: SignupMessageSet.SignupMessageSet
-second_title: .NET API 참조용 Aspose.Finance
-description: SignupMessageSet 건설자. 의 새 인스턴스를 초기화합니다.SignupMessageSet 클래스.
+title: "SignupMessageSet"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SignupMessageSetaspose.finance.ofx.profile/signupmessageset 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/signupmessageset/signupmessageset/
 ---
 ## SignupMessageSet constructor
 
-의 새 인스턴스를 초기화합니다.[`SignupMessageSet`](../) 클래스.
+[`SignupMessageSet`](../../signupmessageset) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SignupMessageSet()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignupMessageSet](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../signupmessageset/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignupMessageSet](../../signupmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

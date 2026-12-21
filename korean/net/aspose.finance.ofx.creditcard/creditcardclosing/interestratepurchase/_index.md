@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.InterestRatePurchase
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardClosing 재산. 이 명세서 기간 동안 적용된 이자율의 모든 변경 사항을 고려하여 구매에 대한 유효 이자율을 가져오거나 설정합니다.
+title: "InterestRatePurchase"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "구매에 대한 실효 이자율을 가져오거나 설정하며, 해당 명세 기간 동안 적용된 금리 변동을 고려합니다."
 type: docs
 weight: 140
 url: /ko/net/aspose.finance.ofx.creditcard/creditcardclosing/interestratepurchase/
 ---
 ## CreditCardClosing.InterestRatePurchase property
 
-이 명세서 기간 동안 적용된 이자율의 모든 변경 사항을 고려하여 구매에 대한 유효 이자율을 가져오거나 설정합니다.
+구매에 대한 실효 이자율을 가져오거나 설정합니다(이 명세서 기간 동안 적용된 금리 변동을 고려함).
 
 ```csharp
 public string InterestRatePurchase { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardClosing](../)
-* 네임스페이스 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

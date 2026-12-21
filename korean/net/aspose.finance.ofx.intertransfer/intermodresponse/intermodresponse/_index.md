@@ -1,23 +1,23 @@
 ---
-title: InterModResponse.InterModResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: InterModResponse 건설자. 의 새 인스턴스를 초기화합니다.InterModResponse 클래스.
+title: "InterModResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "InterModResponseaspose.finance.ofx.intertransfer/intermodresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.intertransfer/intermodresponse/intermodresponse/
 ---
 ## InterModResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`InterModResponse`](../) 클래스.
+[`InterModResponse`](../../intermodresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public InterModResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InterModResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

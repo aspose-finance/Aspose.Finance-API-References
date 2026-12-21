@@ -1,24 +1,24 @@
 ---
-title: SellStock.SellType
-second_title: .NET API 참조용 Aspose.Finance
-description: SellStock 재산. 판매 유형을 가져오거나 설정합니다.
+title: "SellType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "매도 유형을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.investment/sellstock/selltype/
 ---
 ## SellStock.SellType property
 
-판매 유형을 가져오거나 설정합니다.
+매도 유형을 가져오거나 설정합니다.
 
 ```csharp
 public SellTypeEnum SellType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [SellTypeEnum](../../selltypeenum/)
-* class [SellStock](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../sellstock/)
-* 집회 [Aspose.Finance](../../../)
+* enum [SellTypeEnum](../../selltypeenum)
+* class [SellStock](../../sellstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

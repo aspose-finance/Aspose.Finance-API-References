@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddLabelLinkbaseRef
-second_title: .NET API 참조용 Aspose.Finance
-description: LinkbaseRefCollection 방법. 추가LabelLinkbaseRef컬렉션으로.
+title: "AddLabelLinkbaseRef"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "컬렉션에 LabelLinkbaseRefaspose.finance.xbrl/labellinkbaseref을 추가합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.xbrl/linkbaserefcollection/addlabellinkbaseref/
 ---
 ## LinkbaseRefCollection.AddLabelLinkbaseRef method
 
-추가[`LabelLinkbaseRef`](../../labellinkbaseref/)컬렉션으로.
+컬렉션에 [`LabelLinkbaseRef`](../../labellinkbaseref)를 추가합니다.
 
 ```csharp
 public void AddLabelLinkbaseRef(string href)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| href | String | 레이블 linkbase href. |
+| href | 문자열 | 라벨 링크베이스 href. |
 
-### 또한보십시오
+### 또 보기
 
-* class [LinkbaseRefCollection](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* 집회 [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

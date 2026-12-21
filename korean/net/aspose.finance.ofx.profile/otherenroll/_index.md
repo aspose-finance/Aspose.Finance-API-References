@@ -1,14 +1,14 @@
 ---
-title: Class OtherEnroll
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Profile.OtherEnroll 수업. 기타 등록 프로세스
+title: "OtherEnroll"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "다른 등록 프로세스"
 type: docs
 weight: 4630
 url: /ko/net/aspose.finance.ofx.profile/otherenroll/
 ---
 ## OtherEnroll class
 
-기타 등록 프로세스
+다른 등록 프로세스
 
 ```csharp
 public class OtherEnroll
@@ -18,17 +18,17 @@ public class OtherEnroll
 
 | 이름 | 설명 |
 | --- | --- |
-| [OtherEnroll](otherenroll/)() | 의 새 인스턴스를 초기화합니다.`OtherEnroll` 클래스. |
+| [OtherEnroll](otherenroll)() | 새 [`OtherEnroll`](../otherenroll) 클래스 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message/) { get; set; } | 다음에 수행할 작업에 대한 메시지를 소비자에게 가져오거나 설정합니다. |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | 다음에 해야 할 일에 대한 메시지를 소비자에게 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

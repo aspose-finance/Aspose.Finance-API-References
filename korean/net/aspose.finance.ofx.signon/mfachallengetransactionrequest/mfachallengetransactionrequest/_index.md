@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeTransactionRequest.MFAChallengeTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: MFAChallengeTransactionRequest 건설자. 의 새 인스턴스를 초기화합니다.MFAChallengeTransactionRequest 클래스.
+title: "MFAChallengeTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MFAChallengeTransactionRequestaspose.finance.ofx.signon/mfachallengetransactionrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengetransactionrequest/
 ---
 ## MFAChallengeTransactionRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`MFAChallengeTransactionRequest`](../) 클래스.
+[`MFAChallengeTransactionRequest`](../../mfachallengetransactionrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MFAChallengeTransactionRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MFAChallengeTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [MFAChallengeTransactionRequest](../../mfachallengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

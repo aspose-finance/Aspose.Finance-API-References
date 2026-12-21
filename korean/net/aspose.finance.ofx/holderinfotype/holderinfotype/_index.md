@@ -1,23 +1,23 @@
 ---
-title: HolderInfoType.HolderInfoType
-second_title: .NET API 참조용 Aspose.Finance
-description: HolderInfoType 건설자. 의 새 인스턴스를 초기화합니다.HolderInfoType 클래스.
+title: "HolderInfoType"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "HolderInfoTypeaspose.finance.ofx/holderinfotype 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/holderinfotype/holderinfotype/
 ---
 ## HolderInfoType constructor
 
-의 새 인스턴스를 초기화합니다.[`HolderInfoType`](../) 클래스.
+[`HolderInfoType`](../../holderinfotype) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public HolderInfoType()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [HolderInfoType](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../holderinfotype/)
-* 집회 [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

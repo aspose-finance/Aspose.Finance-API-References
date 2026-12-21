@@ -1,24 +1,24 @@
 ---
-title: PaymentTransactionResponse.Response
-second_title: .NET API 참조용 Aspose.Finance
-description: PaymentTransactionResponse 재산. 가져오거나 설정합니다.PaymentResponse 또는PaymentModResponse 또는PaymentCancelResponse .
+title: "응답"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PaymentResponseaspose.finance.ofx.billpay/paymentresponse 또는 PaymentModResponseaspose.finance.ofx.billpay/paymentmodresponse 또는 PaymentCancelResponseaspose.finance.ofx.billpay/paymentcancelresponse을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billpay/paymenttransactionresponse/response/
 ---
 ## PaymentTransactionResponse.Response property
 
-가져오거나 설정합니다.[`PaymentResponse`](../../paymentresponse/) 또는[`PaymentModResponse`](../../paymentmodresponse/) 또는[`PaymentCancelResponse`](../../paymentcancelresponse/) .
+[`PaymentResponse`](../../paymentresponse) 또는 [`PaymentModResponse`](../../paymentmodresponse) 또는 [`PaymentCancelResponse`](../../paymentcancelresponse)을 가져오거나 설정합니다.
 
 ```csharp
 public AbstractPaymentResponse Response { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractPaymentResponse](../../abstractpaymentresponse/)
-* class [PaymentTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../paymenttransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AbstractPaymentResponse](../../abstractpaymentresponse)
+* class [PaymentTransactionResponse](../../paymenttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymenttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

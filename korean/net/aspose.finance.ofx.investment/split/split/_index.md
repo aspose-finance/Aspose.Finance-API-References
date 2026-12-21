@@ -1,23 +1,23 @@
 ---
-title: Split.Split
-second_title: .NET API 참조용 Aspose.Finance
-description: Split 건설자. 의 새 인스턴스를 초기화합니다.Split 클래스.
+title: "분할"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Splitaspose.finance.ofx.investment/split 클래스를 새 인스턴스로 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/split/split/
 ---
 ## Split constructor
 
-의 새 인스턴스를 초기화합니다.[`Split`](../) 클래스.
+[`Split`](../../split) 클래스를 새 인스턴스로 초기화합니다.
 
 ```csharp
 public Split()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Split](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../split/)
-* 집회 [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

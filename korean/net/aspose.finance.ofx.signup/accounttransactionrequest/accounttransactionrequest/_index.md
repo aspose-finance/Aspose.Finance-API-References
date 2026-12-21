@@ -1,23 +1,23 @@
 ---
-title: AccountTransactionRequest.AccountTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: AccountTransactionRequest 건설자. 의 새 인스턴스를 초기화합니다.AccountTransactionRequest 클래스.
+title: "AccountTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountTransactionRequestaspose.finance.ofx.signup/accounttransactionrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signup/accounttransactionrequest/accounttransactionrequest/
 ---
 ## AccountTransactionRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`AccountTransactionRequest`](../) 클래스.
+[`AccountTransactionRequest`](../../accounttransactionrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public AccountTransactionRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountTransactionRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountTransactionRequest](../../accounttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accounttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

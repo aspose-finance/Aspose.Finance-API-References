@@ -1,29 +1,29 @@
 ---
-title: Enum ExtendedPaymentForEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentForEnum 열거형. 유형 enum. 에 대한 지불
+title: "ExtendedPaymentForEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 유형 열거형."
 type: docs
 weight: 920
 url: /ko/net/aspose.finance.ofx.billpay/extendedpaymentforenum/
 ---
 ## ExtendedPaymentForEnum enumeration
 
-유형 enum. 에 대한 지불
+결제 유형 열거형.
 
 ```csharp
 public enum ExtendedPaymentForEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| INDIVIDUAL | `0` | 개별 |
-| BUSINESS | `1` | 비즈니스 |
+| INDIVIDUAL | `0` | Individual |
+| BUSINESS | `1` | Business |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

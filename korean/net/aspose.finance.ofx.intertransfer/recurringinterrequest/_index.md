@@ -1,14 +1,14 @@
 ---
-title: Class RecurringInterRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterRequest 수업. 반복적인 은행 간 이체 요청 클래스.
+title: "RecurringInterRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "정기 인터뱅크 이체 요청 클래스."
 type: docs
 weight: 2540
 url: /ko/net/aspose.finance.ofx.intertransfer/recurringinterrequest/
 ---
 ## RecurringInterRequest class
 
-반복적인 은행 간 이체 요청 클래스.
+정기 인터뱅크 이체 요청 클래스.
 
 ```csharp
 public class RecurringInterRequest : AbstractRecurringInterRequest
@@ -18,19 +18,19 @@ public class RecurringInterRequest : AbstractRecurringInterRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [RecurringInterRequest](recurringinterrequest/)() | 의 새 인스턴스를 초기화합니다.`RecurringInterRequest` 클래스. |
+| [RecurringInterRequest](recurringinterrequest)() | `[`RecurringInterRequest`](../recurringinterrequest)` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest/) { get; set; } | 가져오거나 설정합니다.[`InterRequest`](./interrequest/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions/) { get; set; } | 가져오거나 설정합니다.[`RecurringInstructions`](./recurringinstructions/) . |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest) { get; set; } | `[`InterRequest`](./interrequest)`을(를) 가져오거나 설정합니다. |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions)을(를) 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,30 +1,30 @@
 ---
-title: Enum BalanceEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BalanceEnum 열거형. 잔액 유형 enum
+title: "BalanceEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "잔액 유형 열거형"
 type: docs
 weight: 240
 url: /ko/net/aspose.finance.ofx/balanceenum/
 ---
 ## BalanceEnum enumeration
 
-잔액 유형 enum
+잔액 유형 열거형
 
 ```csharp
 public enum BalanceEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| DOLLAR | `0` | 달러(DDDD.cc 형식의 값) |
-| PERCENT | `1` | 백분율(XXXX.YYYY 형식의 값) |
-| NUMBER | `2` | 숫자(있는 그대로 형식화된 값) |
+| DOLLAR | `0` | 달러 (값 형식 DDDD.cc) |
+| PERCENT | `1` | 백분율 (값 형식 XXXX.YYYY) |
+| NUMBER | `2` | 숫자 (값은 그대로 형식) |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

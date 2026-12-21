@@ -1,7 +1,7 @@
 ---
-title: LocalCacheService.EnableService
-second_title: .NET API 참조용 Aspose.Finance
-description: LocalCacheService 방법. 서비스를 활성화합니다.
+title: "EnableService"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "서비스를 활성화합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.xbrl/localcacheservice/enableservice/
@@ -14,14 +14,14 @@ url: /ko/net/aspose.finance.xbrl/localcacheservice/enableservice/
 public static void EnableService(string cacheDir)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| cacheDir | String | 캐시 디렉토리 경로. |
+| cacheDir | 문자열 | 캐시 디렉터리 경로입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [LocalCacheService](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../localcacheservice/)
-* 집회 [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

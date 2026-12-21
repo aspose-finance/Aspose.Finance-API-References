@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccount.BrokerId
-second_title: .NET API 참조용 Aspose.Finance
-description: InvestmentAccount 재산. FI의 고유 식별자를 가져오거나 설정합니다.
+title: "BrokerId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "FI에 대한 고유 식별자를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx/investmentaccount/brokerid/
 ---
 ## InvestmentAccount.BrokerId property
 
-FI의 고유 식별자를 가져오거나 설정합니다.
+FI에 대한 고유 식별자를 가져오거나 설정합니다.
 
 ```csharp
 public string BrokerId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InvestmentAccount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../investmentaccount/)
-* 집회 [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../investmentaccount)
+* namespace [Aspose.Finance.Ofx](../../investmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

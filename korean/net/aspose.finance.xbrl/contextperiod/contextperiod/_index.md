@@ -1,69 +1,69 @@
 ---
-title: ContextPeriod.ContextPeriod
-second_title: .NET API 참조용 Aspose.Finance
-description: ContextPeriod 건설자. 의 새 인스턴스를 초기화합니다.ContextPeriod 기간 유형이 있는 클래스.
+title: "ContextPeriod"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "Duration 유형으로 ContextPeriodaspose.finance.xbrl/contextperiod 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.xbrl/contextperiod/contextperiod/
 ---
 ## ContextPeriod(DateTime, DateTime) {#constructor_2}
 
-의 새 인스턴스를 초기화합니다.[`ContextPeriod`](../) 기간 유형이 있는 클래스.
+[`ContextPeriod`](../../contextperiod) 클래스를 Duration 유형으로 초기화합니다.
 
 ```csharp
 public ContextPeriod(DateTime startDate, DateTime endDate)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
 | startDate | DateTime | 시작 날짜입니다. |
 | endDate | DateTime | 종료 날짜입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [ContextPeriod](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 집회 [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(DateTime) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`ContextPeriod`](../) 인스턴트 유형의 클래스.
+[`ContextPeriod`](../../contextperiod) 클래스를 Instant 유형으로 초기화합니다.
 
 ```csharp
 public ContextPeriod(DateTime instantDate)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| instantDate | DateTime | 즉석 데이트. |
+| instantDate | DateTime | 즉시 날짜입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [ContextPeriod](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 집회 [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(ContextPeriodType) {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`ContextPeriod`](../) 클래스.
+[`ContextPeriod`](../../contextperiod) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public ContextPeriod(ContextPeriodType peroidType)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| peroidType | ContextPeriodType | 기간 유형입니다. |
+| peroidType | ContextPeriodType | 기간 유형. |
 
-### 또한보십시오
+### 또 보기
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../contextperiod/)
-* 집회 [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

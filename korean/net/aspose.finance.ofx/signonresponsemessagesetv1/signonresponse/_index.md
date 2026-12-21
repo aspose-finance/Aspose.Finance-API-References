@@ -1,24 +1,24 @@
 ---
-title: SignonResponseMessageSetV1.SignonResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonResponseMessageSetV1 재산. 가져오거나 설정합니다.SignonResponse .
+title: "SignonResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SignonResponseaspose.finance.ofx.signon/signonresponse를 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx/signonresponsemessagesetv1/signonresponse/
 ---
 ## SignonResponseMessageSetV1.SignonResponse property
 
-가져오거나 설정합니다.[`SignonResponse`](../../../aspose.finance.ofx.signon/signonresponse/) .
+[`SignonResponse`](../../../aspose.finance.ofx.signon/signonresponse)를 가져오거나 설정합니다.
 
 ```csharp
 public SignonResponse SignonResponse { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [SignonResponse](../../../aspose.finance.ofx.signon/signonresponse/)
-* class [SignonResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../signonresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [SignonResponse](../../../aspose.finance.ofx.signon/signonresponse)
+* class [SignonResponseMessageSetV1](../../signonresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

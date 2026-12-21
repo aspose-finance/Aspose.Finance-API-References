@@ -1,24 +1,24 @@
 ---
-title: AccountInfoResponse.AccountInfos
-second_title: .NET API 참조용 Aspose.Finance
-description: AccountInfoResponse 재산. 컬렉션을 가져오거나 설정합니다.AccountInfo .
+title: "AccountInfos"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "AccountInfoaspose.finance.ofx/accountinfo 컬렉션을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx/accountinforesponse/accountinfos/
 ---
 ## AccountInfoResponse.AccountInfos property
 
-컬렉션을 가져오거나 설정합니다.[`AccountInfo`](../../accountinfo/) .
+[`AccountInfo`](../../accountinfo) 컬렉션을 가져오거나 설정합니다.
 
 ```csharp
 public List<AccountInfo> AccountInfos { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [AccountInfo](../../accountinfo/)
-* class [AccountInfoResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../accountinforesponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [AccountInfo](../../accountinfo)
+* class [AccountInfoResponse](../../accountinforesponse)
+* namespace [Aspose.Finance.Ofx](../../accountinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

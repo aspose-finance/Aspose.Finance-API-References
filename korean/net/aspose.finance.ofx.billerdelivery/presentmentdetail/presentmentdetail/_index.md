@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetail.PresentmentDetail
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentDetail 건설자. 의 새 인스턴스를 초기화합니다.PresentmentDetail 클래스.
+title: "PresentmentDetail"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentdetail/
 ---
 ## PresentmentDetail constructor
 
-의 새 인스턴스를 초기화합니다.[`PresentmentDetail`](../) 클래스.
+새 인스턴스를 초기화합니다 [`PresentmentDetail`](../../presentmentdetail) 클래스.
 
 ```csharp
 public PresentmentDetail()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentDetail](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: PresentmentListResponse.EndDate
-second_title: .NET API 참조용 Aspose.Finance
-description: PresentmentListResponse 재산. 다음 요청의 시작 날짜로 표시할 날짜를 가져오거나 설정합니다.
+title: "EndDate"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "다음 요청의 시작 날짜로 표시할 날짜를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate/
 public string EndDate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PresentmentListResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

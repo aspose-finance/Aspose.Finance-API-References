@@ -1,7 +1,7 @@
 ---
-title: PendingTransaction.TransactionAmount
-second_title: .NET API 참조용 Aspose.Finance
-description: PendingTransaction 재산. 거래 금액을 가져오거나 설정합니다.
+title: "TransactionAmount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "거래 금액을 가져오거나 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.finance.ofx/pendingtransaction/transactionamount/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx/pendingtransaction/transactionamount/
 public string TransactionAmount { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PendingTransaction](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../pendingtransaction/)
-* 집회 [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

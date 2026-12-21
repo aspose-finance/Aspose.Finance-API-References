@@ -1,23 +1,23 @@
 ---
-title: CreditCardAccount.CreditCardAccount
-second_title: .NET API 참조용 Aspose.Finance
-description: CreditCardAccount 건설자. 의 새 인스턴스를 초기화합니다.CreditCardAccount 클래스.
+title: "CreditCardAccount"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 CreditCardAccountaspose.finance.ofx/creditcardaccount 클래스."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/creditcardaccount/creditcardaccount/
 ---
 ## CreditCardAccount constructor
 
-의 새 인스턴스를 초기화합니다.[`CreditCardAccount`](../) 클래스.
+새 인스턴스를 초기화합니다 [`CreditCardAccount`](../../creditcardaccount) 클래스.
 
 ```csharp
 public CreditCardAccount()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [CreditCardAccount](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../creditcardaccount/)
-* 집회 [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../creditcardaccount)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

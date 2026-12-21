@@ -1,23 +1,23 @@
 ---
-title: LoanStatementResponse.LoanStatementResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanStatementResponse 건설자. 의 새 인스턴스를 초기화합니다.LoanStatementResponse 클래스.
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "LoanStatementResponseaspose.finance.ofx.loan/loanstatementresponse 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.loan/loanstatementresponse/loanstatementresponse/
 ---
 ## LoanStatementResponse constructor
 
-의 새 인스턴스를 초기화합니다.[`LoanStatementResponse`](../) 클래스.
+[`LoanStatementResponse`](../../loanstatementresponse) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public LoanStatementResponse()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanStatementResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,7 +1,7 @@
 ---
-title: Class PaymentModResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.PaymentModResponse 수업. 결제 수정 응답 클래스.
+title: "PaymentModResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 수정 응답 클래스."
 type: docs
 weight: 1190
 url: /ko/net/aspose.finance.ofx.billpay/paymentmodresponse/
@@ -18,20 +18,20 @@ public class PaymentModResponse : AbstractPaymentResponse
 
 | 이름 | 설명 |
 | --- | --- |
-| [PaymentModResponse](paymentmodresponse/)() | 의 새 인스턴스를 초기화합니다.`PaymentModResponse` 클래스. |
+| [PaymentModResponse](paymentmodresponse)() | [`PaymentModResponse`](../paymentmodresponse) 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentinfo/) { get; set; } | 가져오거나 설정합니다.[`PaymentInfo`](./paymentinfo/) . |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentprocessingstatus/) { get; set; } | 가져오거나 설정합니다.[`PaymentProcessingStatus`](./paymentprocessingstatus/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | 서버에서 결제에 할당한 ID를 가져오거나 설정합니다. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo)을(를) 가져오거나 설정합니다. |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentmodresponse/paymentprocessingstatus) { get; set; } | [`PaymentProcessingStatus`](./paymentprocessingstatus)을(를) 가져오거나 설정합니다. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | 결제에 대해 서버가 할당한 ID를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractPaymentResponse](../abstractpaymentresponse/)
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractPaymentResponse](../abstractpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

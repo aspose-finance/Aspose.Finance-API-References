@@ -1,32 +1,32 @@
 ---
-title: Enum PaymentProcessStatusEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.BillPay.PaymentProcessStatusEnum 열거형. 결제 처리 상태 enum.
+title: "PaymentProcessStatusEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "결제 처리 상태 열거형."
 type: docs
 weight: 1200
 url: /ko/net/aspose.finance.ofx.billpay/paymentprocessstatusenum/
 ---
 ## PaymentProcessStatusEnum enumeration
 
-결제 처리 상태 enum.
+결제 처리 상태 열거형.
 
 ```csharp
 public enum PaymentProcessStatusEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| CANCELEDON | `0` | 사용자가 지불을 취소함 |
-| WILLPROCESSON | `1` | 처리 예정 |
-| PROCESSEDON | `2` | 결제 처리됨 |
-| NOFUNDSON | `3` | 결제에 사용할 수 없는 금액 |
-| FAILEDON | `4` | 알 수 없는 이유로 결제할 수 없습니다. |
+| CANCELEDON | `0` | 사용자가 결제를 취소했습니다. |
+| WILLPROCESSON | `1` | 처리 예정. |
+| PROCESSEDON | `2` | 결제 처리가 완료되었습니다. |
+| NOFUNDSON | `3` | 결제에 필요한 자금이 부족합니다. |
+| FAILEDON | `4` | 특정되지 않은 이유로 결제를 할 수 없습니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

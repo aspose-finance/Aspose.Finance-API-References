@@ -1,23 +1,23 @@
 ---
-title: IntraCancellationRequest.IntraCancellationRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: IntraCancellationRequest 건설자. 의 새 인스턴스를 초기화합니다.IntraCancellationRequest 클래스.
+title: "IntraCancellationRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "IntraCancellationRequestaspose.finance.ofx.bank/intracancellationrequest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.bank/intracancellationrequest/intracancellationrequest/
 ---
 ## IntraCancellationRequest constructor
 
-의 새 인스턴스를 초기화합니다.[`IntraCancellationRequest`](../) 클래스.
+[`IntraCancellationRequest`](../../intracancellationrequest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public IntraCancellationRequest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [IntraCancellationRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../intracancellationrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [IntraCancellationRequest](../../intracancellationrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intracancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

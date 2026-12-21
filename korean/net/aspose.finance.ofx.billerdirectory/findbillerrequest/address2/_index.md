@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.Address2
-second_title: .NET API 참조용 Aspose.Finance
-description: FindBillerRequest 재산. 청구인의 주소 라인 2를 가져오거나 설정합니다.
+title: "Address2"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "가져오거나 설정합니다 청구인 주소 라인 2."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.billerdirectory/findbillerrequest/address2/
 ---
 ## FindBillerRequest.Address2 property
 
-청구인의 주소 라인 2를 가져오거나 설정합니다.
+청구자의 주소 2줄을 가져오거나 설정합니다.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [FindBillerRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

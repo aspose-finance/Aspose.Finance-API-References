@@ -1,24 +1,24 @@
 ---
-title: SignonRequestMessageSetV1.PinChangeTransactionRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: SignonRequestMessageSetV1 재산. 가져오거나 설정합니다.PinChangeTransactionRequest .
+title: "PinChangeTransactionRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "PinChangeTransactionRequestaspose.finance.ofx.signon/pinchangetransactionrequest 를 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx/signonrequestmessagesetv1/pinchangetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.PinChangeTransactionRequest property
 
-가져오거나 설정합니다.[`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/) .
+[`PinChangeTransactionRequest`](../../../aspose.finance.ofx.signon/pinchangetransactionrequest) 를 가져오거나 설정합니다.
 
 ```csharp
 public PinChangeTransactionRequest PinChangeTransactionRequest { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest/)
-* class [SignonRequestMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [PinChangeTransactionRequest](../../../aspose.finance.ofx.signon/pinchangetransactionrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

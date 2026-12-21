@@ -1,31 +1,31 @@
 ---
-title: Enum RelatedEnum
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.RelatedEnum 열거형. 관련 옵션 트랜잭션 유형 enum.
+title: "RelatedEnum"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "관련 옵션 거래 유형 열거형."
 type: docs
 weight: 3450
 url: /ko/net/aspose.finance.ofx.investment/relatedenum/
 ---
 ## RelatedEnum enumeration
 
-관련 옵션 트랜잭션 유형 enum.
+관련 옵션 거래 유형 열거형.
 
 ```csharp
 public enum RelatedEnum
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| SPREAD | `0` | 스프레드 |
-| STRADDLE | `1` | 스트래들 |
-| NONE | `2` | 없음 |
+| SPREAD | `0` | Spread |
+| STRADDLE | `1` | Straddle |
+| NONE | `2` | None |
 | OTHER | `3` | 기타 |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

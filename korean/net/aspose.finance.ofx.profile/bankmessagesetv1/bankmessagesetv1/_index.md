@@ -1,23 +1,23 @@
 ---
-title: BankMessageSetV1.BankMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: BankMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.BankMessageSetV1 클래스.
+title: "BankMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "BankMessageSetV1aspose.finance.ofx.profile/bankmessagesetv1 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.profile/bankmessagesetv1/bankmessagesetv1/
 ---
 ## BankMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`BankMessageSetV1`](../) 클래스.
+[`BankMessageSetV1`](../../bankmessagesetv1) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public BankMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [BankMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

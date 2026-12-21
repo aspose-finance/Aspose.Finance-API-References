@@ -1,23 +1,23 @@
 ---
-title: Tax1099MISC_V100.ExcessGolden
-second_title: .NET API 참조용 Aspose.Finance
-description: Tax1099MISC_V100 재산. 초과 황금 낙하산 지급액을 가져오거나 설정합니다.
+title: "ExcessGolden"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "초과 골든 패러슈트 지급액을 가져오거나 설정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.finance.ofx.tax1099/tax1099misc_v100/excessgolden/
 ---
 ## Tax1099MISC_V100.ExcessGolden property
 
-초과 황금 낙하산 지급액을 가져오거나 설정합니다.
+초과 골든 패러슈트 지급액을 가져오거나 설정합니다.
 
 ```csharp
 public string ExcessGolden { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [Tax1099MISC_V100](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* 집회 [Aspose.Finance](../../../)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

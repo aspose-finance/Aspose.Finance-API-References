@@ -1,23 +1,23 @@
 ---
-title: MarginInterest.MarginInterest
-second_title: .NET API 참조용 Aspose.Finance
-description: MarginInterest 건설자. 의 새 인스턴스를 초기화합니다.MarginInterest 클래스.
+title: "MarginInterest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "MarginInterestaspose.finance.ofx.investment/margininterest 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.investment/margininterest/margininterest/
 ---
 ## MarginInterest constructor
 
-의 새 인스턴스를 초기화합니다.[`MarginInterest`](../) 클래스.
+[`MarginInterest`](../../margininterest) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MarginInterest()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [MarginInterest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../margininterest/)
-* 집회 [Aspose.Finance](../../../)
+* class [MarginInterest](../../margininterest)
+* namespace [Aspose.Finance.Ofx.Investment](../../margininterest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

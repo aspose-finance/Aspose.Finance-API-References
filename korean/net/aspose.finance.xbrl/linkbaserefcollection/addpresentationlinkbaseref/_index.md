@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddPresentationLinkbaseRef
-second_title: .NET API 참조용 Aspose.Finance
-description: LinkbaseRefCollection 방법. 추가PresentationLinkbaseRef컬렉션으로.
+title: "AddPresentationLinkbaseRef"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "컬렉션에 PresentationLinkbaseRefaspose.finance.xbrl/presentationlinkbaseref을 추가합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.xbrl/linkbaserefcollection/addpresentationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddPresentationLinkbaseRef method
 
-추가[`PresentationLinkbaseRef`](../../presentationlinkbaseref/)컬렉션으로.
+컬렉션에 [`PresentationLinkbaseRef`](../../presentationlinkbaseref)를 추가합니다.
 
 ```csharp
 public void AddPresentationLinkbaseRef(string href)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| href | String | 프리젠테이션 링크 베이스 href. |
+| href | 문자열 | 프레젠테이션 링크베이스 href. |
 
-### 또한보십시오
+### 또 보기
 
-* class [LinkbaseRefCollection](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* 집회 [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

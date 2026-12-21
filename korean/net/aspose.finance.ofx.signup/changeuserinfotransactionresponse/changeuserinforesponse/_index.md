@@ -1,24 +1,24 @@
 ---
-title: ChangeUserInfoTransactionResponse.ChangeUserInfoResponse
-second_title: .NET API 참조용 Aspose.Finance
-description: ChangeUserInfoTransactionResponse 재산. 가져오거나 설정합니다.ChangeUserInfoResponse .
+title: "ChangeUserInfoResponse"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "ChangeUserInfoResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse의 값을 가져오거나 설정합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinforesponse/
 ---
 ## ChangeUserInfoTransactionResponse.ChangeUserInfoResponse property
 
-가져오거나 설정합니다.`ChangeUserInfoResponse` .
+`ChangeUserInfoResponse`의 값을 가져오거나 설정합니다.
 
 ```csharp
 public ChangeUserInfoResponse ChangeUserInfoResponse { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [ChangeUserInfoResponse](../../changeuserinforesponse/)
-* class [ChangeUserInfoTransactionResponse](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse/)
-* 집회 [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* class [ChangeUserInfoTransactionResponse](../../changeuserinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

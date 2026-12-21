@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentTransaction
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentTransaction 수업. 투자 거래매수/매도 아님 관련 클래스의 추상 기본 클래스.
+title: "AbstractInvestmentTransaction"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "투자 거래(매수/매도와 관련 없는) 클래스들의 추상 기본 클래스."
 type: docs
 weight: 2640
 url: /ko/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/
 ---
 ## AbstractInvestmentTransaction class
 
-투자 거래(매수/매도 아님) 관련 클래스의 추상 기본 클래스.
+투자 거래(매수/매도가 아님)와 관련된 클래스들의 추상 기본 클래스.
 
 ```csharp
 public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
@@ -18,12 +18,12 @@ public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
 
 | 이름 | 설명 |
 | --- | --- |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | 가져오거나 설정합니다.[`InvestmentTransaction`](./investmenttransaction/) . |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](./investmenttransaction)를 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

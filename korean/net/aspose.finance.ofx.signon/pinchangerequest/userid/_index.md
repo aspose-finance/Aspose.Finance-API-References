@@ -1,7 +1,7 @@
 ---
-title: PinChangeRequest.UserId
-second_title: .NET API 참조용 Aspose.Finance
-description: PinChangeRequest 재산. 사용자 식별 문자열을 가져오거나 설정합니다.
+title: "UserId"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "사용자 식별 문자열을 가져오거나 설정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.ofx.signon/pinchangerequest/userid/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.finance.ofx.signon/pinchangerequest/userid/
 public string UserId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [PinChangeRequest](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../pinchangerequest/)
-* 집회 [Aspose.Finance](../../../)
+* class [PinChangeRequest](../../pinchangerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

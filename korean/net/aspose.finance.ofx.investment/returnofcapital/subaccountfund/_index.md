@@ -1,24 +1,24 @@
 ---
-title: ReturnOfCapital.SubAccountFund
-second_title: .NET API 참조용 Aspose.Finance
-description: ReturnOfCapital 재산. 거래 금액이 어디서 오거나 어디로 갔는지 가져오거나 설정합니다.
+title: "하위계정펀드"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "거래에 대한 자금이 어디에서 왔는지 또는 어디로 갔는지를 가져오거나 설정합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx.investment/returnofcapital/subaccountfund/
 ---
 ## ReturnOfCapital.SubAccountFund property
 
-거래 금액이 어디서 오거나 어디로 갔는지 가져오거나 설정합니다.
+거래에 대한 자금이 어디에서 왔는지 또는 어디로 갔는지를 가져오거나 설정합니다.
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [ReturnOfCapital](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../returnofcapital/)
-* 집회 [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [ReturnOfCapital](../../returnofcapital)
+* namespace [Aspose.Finance.Ofx.Investment](../../returnofcapital)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

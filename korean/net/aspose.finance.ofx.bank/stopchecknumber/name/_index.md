@@ -1,23 +1,23 @@
 ---
-title: StopCheckNumber.Name
-second_title: .NET API 참조용 Aspose.Finance
-description: StopCheckNumber 재산. 수취인 이름 또는 description 를 가져오거나 설정합니다.
+title: "이름"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "수취인 이름 또는 설명을 가져오거나 설정합니다"
 type: docs
 weight: 60
 url: /ko/net/aspose.finance.ofx.bank/stopchecknumber/name/
 ---
 ## StopCheckNumber.Name property
 
-수취인 이름 또는 description 를 가져오거나 설정합니다.
+수취인 이름 또는 설명을 가져오거나 설정합니다
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [StopCheckNumber](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* 집회 [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

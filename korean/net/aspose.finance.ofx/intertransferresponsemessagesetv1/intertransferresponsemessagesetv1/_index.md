@@ -1,23 +1,23 @@
 ---
-title: InterTransferResponseMessageSetV1.InterTransferResponseMessageSetV1
-second_title: .NET API 참조용 Aspose.Finance
-description: InterTransferResponseMessageSetV1 건설자. 의 새 인스턴스를 초기화합니다.InterTransferResponseMessageSetV1 클래스.
+title: "InterTransferResponseMessageSetV1"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "새 인스턴스를 초기화합니다 InterTransferResponseMessageSetV1aspose.finance.ofx/intertransferresponsemessagesetv1 class."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx/intertransferresponsemessagesetv1/intertransferresponsemessagesetv1/
 ---
 ## InterTransferResponseMessageSetV1 constructor
 
-의 새 인스턴스를 초기화합니다.[`InterTransferResponseMessageSetV1`](../) 클래스.
+새 인스턴스를 초기화합니다 [`InterTransferResponseMessageSetV1`](../../intertransferresponsemessagesetv1) class.
 
 ```csharp
 public InterTransferResponseMessageSetV1()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [InterTransferResponseMessageSetV1](../)
-* 네임스페이스 [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1/)
-* 집회 [Aspose.Finance](../../../)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../intertransferresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

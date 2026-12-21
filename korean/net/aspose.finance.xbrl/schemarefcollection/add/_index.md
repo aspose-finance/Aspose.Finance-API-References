@@ -1,58 +1,58 @@
 ---
-title: SchemaRefCollection.Add
-second_title: .NET API 참조용 Aspose.Finance
-description: SchemaRefCollection 방법. 추가SchemaRef컬렉션으로.
+title: "추가"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "SchemaRefaspose.finance.xbrl/schemaref 를 컬렉션에 추가합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.finance.xbrl/schemarefcollection/add/
 ---
 ## Add(string, string, string) {#add_1}
 
-추가[`SchemaRef`](../../schemaref/)컬렉션으로.
+[`SchemaRef`](../../schemaref) 를 컬렉션에 추가합니다.
 
 ```csharp
 public int Add(string href, string namespacePrefix, string namspaceUri)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| href | String | 스키마 참조 href URI. |
-| namespacePrefix | String | 스키마 참조 네임스페이스 접두사 |
-| namspaceUri | String | 스키마 참조 네임스페이스 URI. |
+| href | 문자열 | 스키마 참조 href URI. |
+| namespacePrefix | 문자열 | 스키마 참조 네임스페이스 접두사 |
+| namspaceUri | 문자열 | 스키마 참조 네임스페이스 URI. |
 
 ### 반환 값
 
-[`SchemaRef`](../../schemaref/) 개체 색인.
+[`SchemaRef`](../../schemaref) object index.
 
-### 또한보십시오
+### 또 보기
 
-* class [SchemaRefCollection](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* 집회 [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## Add(string, string) {#add}
 
-추가[`SchemaRef`](../../schemaref/)컬렉션으로.
+[`SchemaRef`](../../schemaref) 를 컬렉션에 추가합니다.
 
 ```csharp
 public int Add(string href, string namespacePrefix)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 형식 | 설명 |
 | --- | --- | --- |
-| href | String | 스키마 참조 href URI. |
-| namespacePrefix | String | 스키마 참조 네임스페이스 접두사 |
+| href | 문자열 | 스키마 참조 href URI. |
+| namespacePrefix | 문자열 | 스키마 참조 네임스페이스 접두사 |
 
 ### 반환 값
 
-[`SchemaRef`](../../schemaref/) 개체 색인.
+[`SchemaRef`](../../schemaref) object index.
 
-### 또한보십시오
+### 또 보기
 
-* class [SchemaRefCollection](../)
-* 네임스페이스 [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* 집회 [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

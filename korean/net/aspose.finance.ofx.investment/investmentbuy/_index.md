@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentBuy
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.Investment.InvestmentBuy 수업. 투자 구매 거래 클래스.
+title: "InvestmentBuy"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "투자 매수 거래 클래스."
 type: docs
 weight: 2950
 url: /ko/net/aspose.finance.ofx.investment/investmentbuy/
 ---
 ## InvestmentBuy class
 
-투자 구매 거래 클래스.
+투자 매수 거래 클래스.
 
 ```csharp
 public class InvestmentBuy : AbstractInvestmentTransaction
@@ -18,37 +18,37 @@ public class InvestmentBuy : AbstractInvestmentTransaction
 
 | 이름 | 설명 |
 | --- | --- |
-| [InvestmentBuy](investmentbuy/)() | 의 새 인스턴스를 초기화합니다.`InvestmentBuy` 클래스. |
+| [InvestmentBuy](investmentbuy)() | 새 인스턴스를 초기화합니다 [`InvestmentBuy`](../investmentbuy) 클래스. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Commission](../../aspose.finance.ofx.investment/investmentbuy/commission/) { get; set; } | 거래 수수료를 가져오거나 설정합니다. |
-| [Currency](../../aspose.finance.ofx.investment/investmentbuy/currency/) { get; set; } | 가져오거나 설정합니다.[`Currency`](./currency/) . |
-| [Fees](../../aspose.finance.ofx.investment/investmentbuy/fees/) { get; set; } | 거래에 적용되는 수수료를 가져오거나 설정합니다. |
-| [Investment401kSource](../../aspose.finance.ofx.investment/investmentbuy/investment401ksource/) { get; set; } | 이 거래의 자금 출처를 가져오거나 설정합니다. |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | 가져오거나 설정합니다.[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/) . |
-| [Load](../../aspose.finance.ofx.investment/investmentbuy/load/) { get; set; } | 트랜잭션의 로드를 가져오거나 설정합니다. |
-| [LoanId](../../aspose.finance.ofx.investment/investmentbuy/loanid/) { get; set; } | 거래가 대출 또는 대출 상환으로 인한 것인지, 그리고 어떤 대출인지 가져오거나 설정합니다. 401(k) 계정에만 해당됩니다. |
-| [LoanInterest](../../aspose.finance.ofx.investment/investmentbuy/loaninterest/) { get; set; } | 대출금 상환액 중 이자를 가져오거나 설정합니다. 401(k) 계정 전용. |
-| [LoanPrincipal](../../aspose.finance.ofx.investment/investmentbuy/loanprincipal/) { get; set; } | 원금 상환액을 가져오거나 설정합니다. 401(k) 계정 전용. |
-| [Markup](../../aspose.finance.ofx.investment/investmentbuy/markup/) { get; set; } | 딜러 마크업에 귀속되는 단가 부분을 가져오거나 설정합니다. |
-| [OriginCurrency](../../aspose.finance.ofx.investment/investmentbuy/origincurrency/) { get; set; } | 원점을 가져오거나 설정합니다.[`Currency`](./currency/) . |
-| [PayrollDate](../../aspose.finance.ofx.investment/investmentbuy/payrolldate/) { get; set; } | 401(k) 계정에 대한 급여 공제를 통해 이 거래에 대한 자금을 얻은 날짜를 가져오거나 설정합니다. |
-| [PriorYearContribution](../../aspose.finance.ofx.investment/investmentbuy/prioryearcontribution/) { get; set; } | 이 구매가 401(k) 계정에 대한 전년도 기여금으로 이루어졌는지 여부를 가져오거나 설정합니다. |
-| [SecurityId](../../aspose.finance.ofx.investment/investmentbuy/securityid/) { get; set; } | 가져오거나 설정합니다.[`SecurityId`](./securityid/) . |
-| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbuy/subaccountfund/) { get; set; } | 거래 금액이 어디서 오거나 어디로 갔는지 가져오거나 설정합니다. |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/investmentbuy/subaccountsecurity/) { get; set; } | security 에 대한 하위 계정 유형을 가져오거나 설정합니다. |
-| [Taxes](../../aspose.finance.ofx.investment/investmentbuy/taxes/) { get; set; } | 거래에 대한 세금을 가져오거나 설정합니다. |
-| [Total](../../aspose.finance.ofx.investment/investmentbuy/total/) { get; set; } | 거래 총계를 가져오거나 설정합니다. |
-| [UnitPrice](../../aspose.finance.ofx.investment/investmentbuy/unitprice/) { get; set; } | 일반적으로 인용되는 단위당 가격을 가져오거나 설정합니다. 마크업/마크다운은 포함하지 않습니다. 주식, 뮤추얼 펀드 등의 주가. 채권의 액면가 백분율. 옵션에 대한 주당(계약 아님). |
-| [Units](../../aspose.finance.ofx.investment/investmentbuy/units/) { get; set; } | 단위를 가져오거나 설정합니다. 주식 분할 이외의 보안 기반 조치. 주식, 뮤추얼 펀드 등의 주식. 채권의 액면가. 옵션 계약. |
+| [Commission](../../aspose.finance.ofx.investment/investmentbuy/commission) { get; set; } | 거래 수수료를 가져오거나 설정합니다. |
+| [Currency](../../aspose.finance.ofx.investment/investmentbuy/currency) { get; set; } | [`Currency`](./currency)을(를) 가져오거나 설정합니다. |
+| [Fees](../../aspose.finance.ofx.investment/investmentbuy/fees) { get; set; } | 거래에 적용되는 수수료를 가져오거나 설정합니다. |
+| [Investment401kSource](../../aspose.finance.ofx.investment/investmentbuy/investment401ksource) { get; set; } | 이 거래에 대한 자금 출처를 가져오거나 설정합니다. |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction)을 가져오거나 설정합니다. |
+| [Load](../../aspose.finance.ofx.investment/investmentbuy/load) { get; set; } | 거래에 대한 부하를 가져오거나 설정합니다. |
+| [LoanId](../../aspose.finance.ofx.investment/investmentbuy/loanid) { get; set; } | 거래가 대출 또는 대출 상환으로 인한 것인지, 그리고 어떤 대출인지 가져오거나 설정합니다. 401(k) 계정에만 적용됩니다. |
+| [LoanInterest](../../aspose.finance.ofx.investment/investmentbuy/loaninterest) { get; set; } | 대출 상환 중 이자 비율을 가져오거나 설정합니다. 401(k) 계정에만 적용됩니다. |
+| [LoanPrincipal](../../aspose.finance.ofx.investment/investmentbuy/loanprincipal) { get; set; } | 대출 상환 중 원금 비율을 가져오거나 설정합니다. 401(k) 계정에만 적용됩니다. |
+| [Markup](../../aspose.finance.ofx.investment/investmentbuy/markup) { get; set; } | 딜러 마크업에 해당하는 단가의 비율을 가져오거나 설정합니다. |
+| [OriginCurrency](../../aspose.finance.ofx.investment/investmentbuy/origincurrency) { get; set; } | 원본 [`Currency`](./currency)을 가져오거나 설정합니다. |
+| [PayrollDate](../../aspose.finance.ofx.investment/investmentbuy/payrolldate) { get; set; } | 해당 거래에 대한 자금이 급여 공제(401(k) 계정)를 통해 확보된 날짜를 가져오거나 설정합니다. |
+| [PriorYearContribution](../../aspose.finance.ofx.investment/investmentbuy/prioryearcontribution) { get; set; } | 이 구매가 401(k) 계정의 전년도 기여금으로 이루어졌는지 여부를 가져오거나 설정합니다. |
+| [SecurityId](../../aspose.finance.ofx.investment/investmentbuy/securityid) { get; set; } | [`SecurityId`](./securityid)을 가져오거나 설정합니다. |
+| [SubAccountFund](../../aspose.finance.ofx.investment/investmentbuy/subaccountfund) { get; set; } | 거래에 대한 자금이 어디에서 왔는지 또는 어디로 갔는지를 가져오거나 설정합니다. |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/investmentbuy/subaccountsecurity) { get; set; } | 보안에 대한 하위 계정 유형을 가져오거나 설정합니다. |
+| [Taxes](../../aspose.finance.ofx.investment/investmentbuy/taxes) { get; set; } | 거래에 대한 세금을 가져오거나 설정합니다. |
+| [Total](../../aspose.finance.ofx.investment/investmentbuy/total) { get; set; } | 거래 총액을 가져오거나 설정합니다. |
+| [UnitPrice](../../aspose.finance.ofx.investment/investmentbuy/unitprice) { get; set; } | 일반적으로 인용되는 단위당 가격을 가져오거나 설정합니다. 마크업/마크다운은 포함되지 않습니다. 주식, 뮤추얼 펀드 등에 대한 주가. 채권의 액면가 비율. 옵션의 경우 계약이 아닌 주당 가격. |
+| [Units](../../aspose.finance.ofx.investment/investmentbuy/units) { get; set; } | 단위를 가져오거나 설정합니다. 주식 분할 외의 증권 기반 작업에 사용됩니다. 주식, 뮤추얼 펀드 등에 대한 주식 수. 채권의 액면가. 옵션에 대한 계약 수. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

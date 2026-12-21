@@ -1,23 +1,23 @@
 ---
-title: LoanInfo.LoanDescription
-second_title: .NET API 참조용 Aspose.Finance
-description: LoanInfo 재산. 대출 설명 을 가져오거나 설정합니다.
+title: "LoanDescription"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "대출 설명을 가져오거나 설정합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.finance.ofx.investment/loaninfo/loandescription/
 ---
 ## LoanInfo.LoanDescription property
 
-대출 설명 을 가져오거나 설정합니다.
+대출 설명을 가져오거나 설정합니다
 
 ```csharp
 public string LoanDescription { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [LoanInfo](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* 집회 [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

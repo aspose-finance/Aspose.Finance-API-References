@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitution.FinancialInstitution
-second_title: .NET API 참조용 Aspose.Finance
-description: FinancialInstitution 건설자. 의 새 인스턴스를 초기화합니다.FinancialInstitution 클래스.
+title: "FinancialInstitution"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "FinancialInstitutionaspose.finance.ofx.signon/financialinstitution 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.finance.ofx.signon/financialinstitution/financialinstitution/
 ---
 ## FinancialInstitution constructor
 
-의 새 인스턴스를 초기화합니다.[`FinancialInstitution`](../) 클래스.
+[`FinancialInstitution`](../../financialinstitution) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public FinancialInstitution()
 ```
 
-### 또한보십시오
+### 또 보기
 
-* class [FinancialInstitution](../)
-* 네임스페이스 [Aspose.Finance.Ofx.Signon](../../financialinstitution/)
-* 집회 [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->

@@ -1,14 +1,14 @@
 ---
-title: Class WireSyncRequest
-second_title: .NET API 참조용 Aspose.Finance
-description: Aspose.Finance.Ofx.WireTransfer.WireSyncRequest 수업. 유선 트랜잭션 동기화 요청 클래스.
+title: "WireSyncRequest"
+second_title: "Aspose.Finance for .NET API 참조"
+description: "전신 트랜잭션 동기화 요청 클래스."
 type: docs
 weight: 6430
 url: /ko/net/aspose.finance.ofx.wiretransfer/wiresyncrequest/
 ---
 ## WireSyncRequest class
 
-유선 트랜잭션 동기화 요청 클래스.
+전신 트랜잭션 동기화 요청 클래스.
 
 ```csharp
 public class WireSyncRequest : AbstractSyncRequest
@@ -18,24 +18,24 @@ public class WireSyncRequest : AbstractSyncRequest
 
 | 이름 | 설명 |
 | --- | --- |
-| [WireSyncRequest](wiresyncrequest/)() | 의 새 인스턴스를 초기화합니다.`WireSyncRequest` 클래스. |
+| [WireSyncRequest](wiresyncrequest)() | `[`WireSyncRequest`](../wiresyncrequest)` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/bankaccountfrom/) { get; set; } | 에서 가져오거나 설정합니다.[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/ofxextension/) { get; set; } | 가져오거나 설정합니다.[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | 현재 상태의 새로 고침 요청 여부를 가져오거나 설정합니다. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | 그렇다면 클라이언트 토큰이 오래된 경우 요청을 처리하지 마십시오. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | 토큰을 가져오거나 설정합니다. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | 히스토리 없이 현재 토큰에 대한 요청 여부를 가져오거나 설정합니다. |
-| [WireTransactionRequests](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests/) { get; set; } | 컬렉션을 가져오거나 설정합니다.[`WireTransactionRequest`](../wiretransactionrequest/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/bankaccountfrom) { get; set; } | `[`BankAccount`](../../aspose.finance.ofx/bankaccount)`의 from을 가져오거나 설정합니다. |
+| [OfxExtension](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype)을 가져오거나 설정합니다. |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | 현재 상태 새로 고침 요청 여부를 가져오거나 설정합니다. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | 예인 경우, 클라이언트 토큰이 오래된 경우 요청을 처리하지 않습니다. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | 토큰을 가져오거나 설정합니다. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 이전 기록 없이 현재 토큰만 요청할지 여부를 가져오거나 설정합니다. |
+| [WireTransactionRequests](../../aspose.finance.ofx.wiretransfer/wiresyncrequest/wiretransactionrequests) { get; set; } | `[`WireTransactionRequest`](../wiretransactionrequest)` 컬렉션을 가져오거나 설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* 네임스페이스 [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* 집회 [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 수정 금지: Aspose.Finance.dll용 xmldocmd에 의해 생성됨 -->
