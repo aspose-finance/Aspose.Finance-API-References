@@ -20,10 +20,8 @@ The ImageRefTypeEnum type exposes the following members:
 | Field | Description |
 | :- | :- |
 | OPAQUE | The image is accessed via an explicit OFX [ImageRequest](/finance/python-net/aspose.finance.ofx.image/imagerequest) request, which will be followed by the image data. |
-| URL | The image is accessed directly via the URL provided. The image cannot be retrieved via an OFX image request. The expectation is
-<br/>that the client will not provide authentication and will simply follow the URL provided. |
-| FORMURL | The image is accessed directly via an encoded URL. The image cannot be retrieved via an OFX image request. The expectation is
-<br/>that the client will send authentication to the server. |
+| URL | The image is accessed directly via the URL provided. The image cannot be retrieved via an OFX image request. The expectation is<br/>that the client will not provide authentication and will simply follow the URL provided. |
+| FORMURL | The image is accessed directly via an encoded URL. The image cannot be retrieved via an OFX image request. The expectation is<br/>that the client will send authentication to the server. |
 
 
 ### See Also
