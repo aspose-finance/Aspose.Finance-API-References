@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Bank
-second_title: Referencia de API de Aspose.Finance para .NET
+title: "Aspose.Finance.Ofx.Bank"
+second_title: "Referencia de la API de Aspose.Finance para .NET"
 description: 
 type: docs
 weight: 30
@@ -12,31 +12,31 @@ url: /es/net/aspose.finance.ofx.bank/
 
 | Clase | Descripción |
 | --- | --- |
-| [AbstractCheckInfo](./abstractcheckinfo) | Clase base abstracta para todas las clases relacionadas con la información de verificación. |
-| [AbstractIntraRequest](./abstractintrarequest) | Clase base abstracta para todas las clases relacionadas con la solicitud de transferencia intrabancaria. |
-| [AbstractIntraResponse](./abstractintraresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta de transferencia intrabancaria. |
-| [AbstractMailResponse](./abstractmailresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta de correo bancario. |
-| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de transferencias intrabancarias recurrentes. |
-| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Clase base abstracta para todas las clases relacionadas con la respuesta de transferencia intrabancaria recurrente. |
-| [BankMailRequest](./bankmailrequest) | Clase de solicitud de correo electrónico bancario. |
+| [AbstractCheckInfo](./abstractcheckinfo) | Clase base abstracta para todas las clases relacionadas con información de cheques. |
+| [AbstractIntraRequest](./abstractintrarequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de transferencia intrabancaria. |
+| [AbstractIntraResponse](./abstractintraresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de transferencia intrabancaria. |
+| [AbstractMailResponse](./abstractmailresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de correo bancario. |
+| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Clase base abstracta para todas las clases relacionadas con solicitudes de transferencia intrabancaria recurrente. |
+| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Clase base abstracta para todas las clases relacionadas con respuestas de transferencia intrabancaria recurrente. |
+| [BankMailRequest](./bankmailrequest) | Clase de solicitud de correo electrónico del banco. |
 | [BankMailResponse](./bankmailresponse) | Clase de respuesta de correo electrónico del banco. |
-| [BankMailSyncRequest](./bankmailsyncrequest) | Clase de solicitud de sincronización de correo bancario. |
-| [BankMailSyncResponse](./bankmailsyncresponse) | Clase de respuesta de sincronización de correo bancario. |
-| [BankMailTransactionRequest](./bankmailtransactionrequest) | Clase de solicitud de transacción de correo bancario. |
-| [BankMailTransactionResponse](./bankmailtransactionresponse) | Clase de respuesta de transacción de correo bancario. |
-| [CheckDescription](./checkdescription) | La descripción de un cheque debe incluir el nombre o la descripción del beneficiario. También puede incluir un número de cheque, la fecha en que el usuario escribió el cheque y el monto de la transacción. |
-| [CheckMailResponse](./checkmailresponse) | Comprobar la clase de respuesta del mensaje de notificación de correo. El servidor devuelve esta respuesta (cuando se ha devuelto un cheque), si recibe un mensaje de sincronización de correo electrónico bancario. |
-| [CheckRange](./checkrange) | Comprobar clase de rango. |
-| [Closing](./closing) | Una cuenta corriente, de ahorros, del mercado monetario, de CD o de línea de crédito utiliza la clase para describir la información de cierre del estado de cuenta. |
-| [DepositMailResponse](./depositmailresponse) | Clase de respuesta de mensaje de notificación de correo de depósito. El servidor devuelve esta respuesta (cuando se ha devuelto un depósito), si recibe un mensaje de sincronización de correo electrónico bancario. |
+| [BankMailSyncRequest](./bankmailsyncrequest) | Clase de solicitud de sincronización de correo del banco. |
+| [BankMailSyncResponse](./bankmailsyncresponse) | Clase de respuesta de sincronización de correo del banco. |
+| [BankMailTransactionRequest](./bankmailtransactionrequest) | Clase de solicitud de transacción de correo del banco. |
+| [BankMailTransactionResponse](./bankmailtransactionresponse) | Clase de respuesta de transacción de correo del banco. |
+| [CheckDescription](./checkdescription) | Una descripción de cheque debe incluir el nombre o la descripción del beneficiario. También puede incluir el número del cheque, la fecha en que el usuario escribió el cheque y el monto de la transacción. |
+| [CheckMailResponse](./checkmailresponse) | Clase de respuesta de mensaje de notificación de correo de cheque. El servidor devuelve esta respuesta (cuando se ha devuelto un cheque), si recibe un mensaje de sincronización de correo bancario. |
+| [CheckRange](./checkrange) | Clase de rango de cheque. |
+| [Closing](./closing) | Una cuenta corriente, de ahorros, del mercado monetario, CD o línea de crédito utiliza la clase para describir la información de cierre de estado de cuenta. |
+| [DepositMailResponse](./depositmailresponse) | Clase de respuesta de mensaje de notificación de correo de depósito. El servidor devuelve esta respuesta (cuando se ha devuelto un depósito), si recibe un mensaje de sincronización de correo bancario. |
 | [IntraCancellationRequest](./intracancellationrequest) | Clase de solicitud de cancelación de transferencia intrabancaria. |
 | [IntraCancellationResponse](./intracancellationresponse) | Clase de respuesta de cancelación de transferencia intrabancaria. |
 | [IntraModRequest](./intramodrequest) | Clase de solicitud de modificación de transferencia intrabancaria. |
-| [IntraModResponse](./intramodresponse) | Clase respuesta modificación transferencia intrabancaria. |
+| [IntraModResponse](./intramodresponse) | Clase de respuesta de modificación de transferencia intrabancaria. |
 | [IntraRequest](./intrarequest) | Clase de solicitud de transferencia intrabancaria. |
 | [IntraResponse](./intraresponse) | Clase de respuesta de transferencia intrabancaria. |
-| [IntraSyncRequest](./intrasyncrequest) | Clase de solicitud de sincronización de transacciones intrabancarias. |
-| [IntraSyncResponse](./intrasyncresponse) | Clase de respuesta de sincronización de transacciones intrabancarias. |
+| [IntraSyncRequest](./intrasyncrequest) | Clase de solicitud de sincronización de transacción intrabancaria. |
+| [IntraSyncResponse](./intrasyncresponse) | Clase de respuesta de sincronización de transacción intrabancaria. |
 | [IntraTransactionRequest](./intratransactionrequest) | Clase de solicitud de transacción de transferencia intrabancaria. |
 | [IntraTransactionResponse](./intratransactionresponse) | Clase de respuesta de transacción de transferencia intrabancaria. |
 | [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Clase de solicitud de cancelación de transferencia intrabancaria recurrente. |
@@ -49,25 +49,25 @@ url: /es/net/aspose.finance.ofx.bank/
 | [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Clase de respuesta de sincronización de transacción intrabancaria recurrente. |
 | [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Clase de solicitud de transacción intrabancaria recurrente. |
 | [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Clase de respuesta de transacción intrabancaria recurrente. |
-| [StatementEndRequest](./statementendrequest) | Clase de solicitud de declaración de cierre. |
-| [StatementEndResponse](./statementendresponse) | Clase de respuesta de declaración de cierre. |
-| [StatementEndTransactionRequest](./statementendtransactionrequest) | Clase de solicitud de transacción de declaración de cierre. |
-| [StatementEndTransactionResponse](./statementendtransactionresponse) | Clase de respuesta de transacción de declaración de cierre. |
-| [StatementRequest](./statementrequest) | Solicitud de declaración class |
-| [StatementResponse](./statementresponse) | Clase de respuesta de instrucción. |
-| [StatementTransactionRequest](./statementtransactionrequest) | Clase de solicitud de transacción de declaración. |
-| [StatementTransactionResponse](./statementtransactionresponse) | Clase de respuesta de transacción de declaración. |
-| [StopCheckNumber](./stopchecknumber) | Detener clase de elemento de verificación. |
-| [StopCheckRequest](./stopcheckrequest) | Detener clase de solicitud de verificación. |
-| [StopCheckResponse](./stopcheckresponse) | Clase de respuesta de verificación de parada. |
-| [StopCheckSyncRequest](./stopchecksyncrequest) | Detener la clase de solicitud de sincronización de verificación. |
-| [StopCheckSyncResponse](./stopchecksyncresponse) | Clase de respuesta de sincronización Stop Check. |
-| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Detener clase de solicitud de transacción de cheque. |
-| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Detener clase de respuesta de transacción de verificación. |
+| [StatementEndRequest](./statementendrequest) | Clase de solicitud de estado de cierre. |
+| [StatementEndResponse](./statementendresponse) | Clase de respuesta de estado de cierre. |
+| [StatementEndTransactionRequest](./statementendtransactionrequest) | Clase de solicitud de transacción de estado de cierre. |
+| [StatementEndTransactionResponse](./statementendtransactionresponse) | Clase de respuesta de transacción de estado de cierre. |
+| [StatementRequest](./statementrequest) | Clase de solicitud de estado |
+| [StatementResponse](./statementresponse) | Clase de respuesta de estado. |
+| [StatementTransactionRequest](./statementtransactionrequest) | Clase de solicitud de transacción de estado. |
+| [StatementTransactionResponse](./statementtransactionresponse) | Clase de respuesta de transacción de estado. |
+| [StopCheckNumber](./stopchecknumber) | Clase de elemento de verificación de detención. |
+| [StopCheckRequest](./stopcheckrequest) | Clase de solicitud de verificación de detención. |
+| [StopCheckResponse](./stopcheckresponse) | Clase de respuesta de verificación de detención. |
+| [StopCheckSyncRequest](./stopchecksyncrequest) | Clase de solicitud de sincronización de verificación de detención. |
+| [StopCheckSyncResponse](./stopchecksyncresponse) | Clase de respuesta de sincronización de verificación de detención. |
+| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Clase de solicitud de transacción de verificación de detención. |
+| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Clase de respuesta de transacción de verificación de detención. |
 ## Enumeración
 
 | Enumeración | Descripción |
 | --- | --- |
-| [CheckStatusEnum](./checkstatusenum) | Comprobar estado enum. |
+| [CheckStatusEnum](./checkstatusenum) | Enumeración de estado de verificación. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NO EDITAR: generado por xmldocmd para Aspose.Finance.dll -->

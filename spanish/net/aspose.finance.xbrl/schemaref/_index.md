@@ -1,14 +1,14 @@
 ---
-title: SchemaRef
-second_title: Referencia de API de Aspose.Finance para .NET
-description: Esta clase es una referencia a un esquema de taxonomía que pasa a formar parte del DTS que admite la instancia XBRL.
+title: "SchemaRef"
+second_title: "Referencia de la API de Aspose.Finance para .NET"
+description: "Esta clase es una referencia a un esquema de taxonomía que se convierte en parte del DTS que soporta la instancia XBRL."
 type: docs
-weight: 8010
+weight: 8060
 url: /es/net/aspose.finance.xbrl/schemaref/
 ---
 ## SchemaRef class
 
-Esta clase es una referencia a un esquema de taxonomía que pasa a formar parte del DTS que admite la instancia XBRL.
+Esta clase es una referencia a un esquema de taxonomía que se convierte en parte del DTS que soporta la instancia XBRL.
 
 ```csharp
 public class SchemaRef : SimpleLink
@@ -18,19 +18,19 @@ public class SchemaRef : SimpleLink
 
 | Nombre | Descripción |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Obtiene o establece el atributo de activación de enlace simple. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Obtiene o establece el enlace simple arcrole. |
-| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Obtiene la colección de[`ArcroleType`](../arcroletype) objetos en el esquema. |
-| [ChildSchemas](../../aspose.finance.xbrl/schemaref/childschemas) { get; } | Obtiene los esquemas secundarios. |
-| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Obtiene la colección de[`Concept`](../concept) definido en el esquema. |
-| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Obtiene o establece el enlace simple href URI. |
-| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Obtiene el[`LinkbaseRefCollection`](./linkbaserefcollection) en el esquema. |
-| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Obtiene o establece el prefijo del espacio de nombres del esquema en la instancia XBRL. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Obtiene o establece el atributo actuate del enlace simple. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Obtiene o establece el arcrole del enlace simple. |
+| [ArcroleTypes](../../aspose.finance.xbrl/schemaref/arcroletypes) { get; set; } | Obtiene la colección de objetos [`ArcroleType`](../arcroletype) en el esquema. |
+| [ChildSchemas](../../aspose.finance.xbrl/schemaref/childschemas) { get; } | Obtiene los esquemas hijos. |
+| [Concepts](../../aspose.finance.xbrl/schemaref/concepts) { get; } | Obtiene la colección de [`Concept`](../concept) definidos en el esquema. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Obtiene o establece el URI href del enlace simple. |
+| [LinkbaseRefCollection](../../aspose.finance.xbrl/schemaref/linkbaserefcollection) { get; } | Obtiene la [`LinkbaseRefCollection`](./linkbaserefcollection) en el esquema. |
+| [NamespacePrefix](../../aspose.finance.xbrl/schemaref/namespaceprefix) { get; set; } | Obtiene o establece el prefijo de espacio de nombres del esquema en la instancia XBRL. |
 | [NamespaceUri](../../aspose.finance.xbrl/schemaref/namespaceuri) { get; set; } | Obtiene o establece el URI del espacio de nombres del esquema en la instancia XBRL. |
-| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Obtiene o establece el rol de vínculo simple. |
-| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Obtiene la colección de[`RoleType`](../roletype) objetos en el esquema. |
-| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Obtiene o establece el atributo de mostrar enlace simple. |
-| [TargetNamespace](../../aspose.finance.xbrl/schemaref/targetnamespace) { get; set; } | Obtiene o establece el espacio de nombres de destino del esquema. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Obtiene o establece el rol del enlace simple. |
+| [RoleTypes](../../aspose.finance.xbrl/schemaref/roletypes) { get; set; } | Obtiene la colección de objetos [`RoleType`](../roletype) en el esquema. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Obtiene o establece el atributo show del enlace simple. |
+| [TargetNamespace](../../aspose.finance.xbrl/schemaref/targetnamespace) { get; set; } | Obtiene o establece el espacio de nombres objetivo del esquema. |
 | [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Obtiene o establece el título del enlace simple. |
 | [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Obtiene el tipo de enlace. |
 
@@ -47,7 +47,7 @@ public class SchemaRef : SimpleLink
 ### Ver también
 
 * class [SimpleLink](../simplelink)
-* espacio de nombres [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
-* asamblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NO EDITAR: generado por xmldocmd para Aspose.Finance.dll -->
