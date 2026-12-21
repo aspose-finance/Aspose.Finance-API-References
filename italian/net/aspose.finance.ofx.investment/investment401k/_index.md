@@ -1,14 +1,14 @@
 ---
-title: Investment401k
-second_title: Aspose.Finance per .NET API Reference
-description: Classe di informazioni sullaccount Investment 401k.
+title: "Investment401k"
+second_title: "Riferimento API Aspose.Finance per .NET"
+description: "Classe di informazioni sull'account Investment 401k."
 type: docs
-weight: 2890
+weight: 2900
 url: /it/net/aspose.finance.ofx.investment/investment401k/
 ---
 ## Investment401k class
 
-Classe di informazioni sull'account Investment 401(k).
+Classe di informazioni sull'account 401(k) di investimento.
 
 ```csharp
 public class Investment401k
@@ -18,29 +18,29 @@ public class Investment401k
 
 | Nome | Descrizione |
 | --- | --- |
-| [Investment401k](investment401k)() | Inizializza una nuova istanza di[`Investment401k`](../investment401k) classe. |
+| [Investment401k](investment401k)() | Inizializza una nuova istanza della classe [`Investment401k`](../investment401k). |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [BrokerContactInformation](../../aspose.finance.ofx.investment/investment401k/brokercontactinformation) { get; set; } | Ottiene o imposta il nome della persona di contatto presso il broker, oltre a tutte le informazioni di contatto disponibili, come il numero di telefono. |
-| [ContributionInformation](../../aspose.finance.ofx.investment/investment401k/contributioninformation) { get; set; } | Ottiene o imposta la raccolta di[`ContributionSecurity`](../contributionsecurity) . |
+| [BrokerContactInformation](../../aspose.finance.ofx.investment/investment401k/brokercontactinformation) { get; set; } | Ottiene o imposta il nome della persona di contatto presso il broker, più eventuali informazioni di contatto disponibili, come il numero di telefono. |
+| [ContributionInformation](../../aspose.finance.ofx.investment/investment401k/contributioninformation) { get; set; } | Ottiene o imposta la collezione di [`ContributionSecurity`](../contributionsecurity). |
 | [CurrentVestPercent](../../aspose.finance.ofx.investment/investment401k/currentvestpercent) { get; set; } | Ottiene o imposta la percentuale stimata dei contributi del datore di lavoro maturati alla data corrente. |
-| [DeferPercentAfterTax](../../aspose.finance.ofx.investment/investment401k/deferpercentaftertax) { get; set; } | Ottiene o imposta la percentuale di stipendio del dipendente differito al netto delle imposte. |
-| [DeferPercentPreTax](../../aspose.finance.ofx.investment/investment401k/deferpercentpretax) { get; set; } | Ottiene o imposta la percentuale di stipendio del dipendente differito prima delle imposte. |
-| [EmployerContactInformation](../../aspose.finance.ofx.investment/investment401k/employercontactinformation) { get; set; } | Ottiene o imposta il nome della persona di contatto presso il datore di lavoro, oltre a tutte le informazioni di contatto disponibili, come il numero di telefono. |
+| [DeferPercentAfterTax](../../aspose.finance.ofx.investment/investment401k/deferpercentaftertax) { get; set; } | Ottiene o imposta la percentuale dello stipendio del dipendente differita dopo le tasse. |
+| [DeferPercentPreTax](../../aspose.finance.ofx.investment/investment401k/deferpercentpretax) { get; set; } | Ottiene o imposta la percentuale dello stipendio del dipendente differita prima delle tasse. |
+| [EmployerContactInformation](../../aspose.finance.ofx.investment/investment401k/employercontactinformation) { get; set; } | Ottiene o imposta il nome della persona di contatto presso il datore di lavoro, più eventuali informazioni di contatto disponibili, come il numero di telefono. |
 | [EmployerName](../../aspose.finance.ofx.investment/investment401k/employername) { get; set; } | Ottiene o imposta il nome del datore di lavoro. |
-| [Investment401kSummary](../../aspose.finance.ofx.investment/investment401k/investment401ksummary) { get; set; } | Ottiene o imposta il[`Investment401kSummary`](./investment401ksummary) . |
-| [LoanInfos](../../aspose.finance.ofx.investment/investment401k/loaninfos) { get; set; } | Ottiene o imposta la raccolta di[`LoanInfo`](../loaninfo) . |
-| [MatchInfo](../../aspose.finance.ofx.investment/investment401k/matchinfo) { get; set; } | Ottiene o imposta il[`MatchInfo`](./matchinfo) . |
+| [Investment401kSummary](../../aspose.finance.ofx.investment/investment401k/investment401ksummary) { get; set; } | Ottiene o imposta il [`Investment401kSummary`](./investment401ksummary). |
+| [LoanInfos](../../aspose.finance.ofx.investment/investment401k/loaninfos) { get; set; } | Ottiene o imposta la collezione di [`LoanInfo`](../loaninfo). |
+| [MatchInfo](../../aspose.finance.ofx.investment/investment401k/matchinfo) { get; set; } | Ottiene o imposta il [`MatchInfo`](./matchinfo). |
 | [PlanId](../../aspose.finance.ofx.investment/investment401k/planid) { get; set; } | Ottiene o imposta il numero del piano. |
 | [PlanJoinDate](../../aspose.finance.ofx.investment/investment401k/planjoindate) { get; set; } | Ottiene o imposta la data in cui il dipendente ha aderito al piano. |
-| [VestInfos](../../aspose.finance.ofx.investment/investment401k/vestinfos) { get; set; } | Ottiene o imposta la raccolta di[`VestInfo`](../vestinfo) . |
+| [VestInfos](../../aspose.finance.ofx.investment/investment401k/vestinfos) { get; set; } | Ottiene o imposta la collezione di [`VestInfo`](../vestinfo). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* assemblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NON MODIFICARE: generato da xmldocmd per Aspose.Finance.dll -->

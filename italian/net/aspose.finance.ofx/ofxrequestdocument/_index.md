@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument
-second_title: Aspose.Finance per .NET API Reference
-description: Classe documento richiesta Ofx.
+title: "OfxRequestDocument"
+second_title: "Riferimento API Aspose.Finance per .NET"
+description: "Classe del documento di richiesta Ofx."
 type: docs
-weight: 4210
+weight: 4230
 url: /it/net/aspose.finance.ofx/ofxrequestdocument/
 ---
 ## OfxRequestDocument class
 
-Classe documento richiesta Ofx.
+Classe del documento di richiesta Ofx.
 
 ```csharp
 public class OfxRequestDocument
@@ -18,41 +18,43 @@ public class OfxRequestDocument
 
 | Nome | Descrizione |
 | --- | --- |
-| [OfxRequestDocument](ofxrequestdocument#constructor)() | Inizializza una nuova istanza di[`OfxRequestDocument`](../ofxrequestdocument) classe. |
-| [OfxRequestDocument](ofxrequestdocument#constructor_1)(string) | Inizializza una nuova istanza di[`OfxRequestDocument`](../ofxrequestdocument) classe. |
+| [OfxRequestDocument](ofxrequestdocument#constructor)() | Inizializza una nuova istanza della classe [`OfxRequestDocument`](../ofxrequestdocument). |
+| [OfxRequestDocument](ofxrequestdocument#constructor_1)(string) | Inizializza una nuova istanza della classe [`OfxRequestDocument`](../ofxrequestdocument). |
+| [OfxRequestDocument](ofxrequestdocument#constructor_2)(string, LoadOptions) | Inizializza una nuova istanza della classe [`OfxRequestDocument`](../ofxrequestdocument). |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [BankRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`BankRequestMessageSetV1`](./bankrequestmessagesetv1) . |
-| [BillPayRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`BillPayRequestMessageSetV1`](./billpayrequestmessagesetv1) . |
-| [CreditcardRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`CreditcardRequestMessageSetV1`](./creditcardrequestmessagesetv1) . |
-| [EmailRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`EmailRequestMessageSetV1`](./emailrequestmessagesetv1) . |
-| [ImageRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1) { get; set; } | Ottiene o imposta il[`ImageRequestMessageSetV1`](./imagerequestmessagesetv1) . |
-| [InterTransferRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`InterTransferRequestMessageSetV1`](./intertransferrequestmessagesetv1) . |
-| [InvestmentStatementRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`InvestmentStatementRequestMessageSetV1`](./investmentstatementrequestmessagesetv1) . |
-| [LoanRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/loanrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`LoanRequestMessageSetV1`](./loanrequestmessagesetv1) . |
-| [PresentmentDeliveryRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/presentmentdeliveryrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`PresentmentDeliveryRequestMessageSetV1`](./presentmentdeliveryrequestmessagesetv1) . |
-| [PresentmentDirRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`PresentmentDirRequestMessageSetV1`](./presentmentdirrequestmessagesetv1) . |
-| [ProfileRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1) { get; set; } | Ottiene o imposta il[`ProfileRequestMessageSetV1`](./profilerequestmessagesetv1) . |
-| [SecurityListRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/securitylistrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`SecurityListRequestMessageSetV1`](./securitylistrequestmessagesetv1) . |
-| [SignonRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/signonrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`SignonRequestMessageSetV1`](./signonrequestmessagesetv1) . |
-| [SignupRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/signuprequestmessagesetv1) { get; set; } | Ottiene o imposta il[`SignupRequestMessageSetV1`](./signuprequestmessagesetv1) . |
-| [Tax1098RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1) { get; set; } | Ottiene o imposta il[`Tax1098RequestMessageSetV1`](./tax1098requestmessagesetv1) . |
-| [Tax1099RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/tax1099requestmessagesetv1) { get; set; } | Ottiene o imposta il[`Tax1099RequestMessageSetV1`](./tax1099requestmessagesetv1) . |
-| [TaxW2RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/taxw2requestmessagesetv1) { get; set; } | Ottiene o imposta il[`TaxW2RequestMessageSetV1`](./taxw2requestmessagesetv1) . |
-| [WireTransferRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/wiretransferrequestmessagesetv1) { get; set; } | Ottiene o imposta il[`WireTransferRequestMessageSetV1`](./wiretransferrequestmessagesetv1) . |
+| [BankRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/bankrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`BankRequestMessageSetV1`](./bankrequestmessagesetv1). |
+| [BillPayRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/billpayrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`BillPayRequestMessageSetV1`](./billpayrequestmessagesetv1). |
+| [CreditcardRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`CreditcardRequestMessageSetV1`](./creditcardrequestmessagesetv1). |
+| [EmailRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/emailrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`EmailRequestMessageSetV1`](./emailrequestmessagesetv1). |
+| [ImageRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/imagerequestmessagesetv1) { get; set; } | Ottiene o imposta il [`ImageRequestMessageSetV1`](./imagerequestmessagesetv1). |
+| [InterTransferRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/intertransferrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`InterTransferRequestMessageSetV1`](./intertransferrequestmessagesetv1). |
+| [InvestmentStatementRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`InvestmentStatementRequestMessageSetV1`](./investmentstatementrequestmessagesetv1). |
+| [LoanRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/loanrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`LoanRequestMessageSetV1`](./loanrequestmessagesetv1). |
+| [PresentmentDeliveryRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/presentmentdeliveryrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`PresentmentDeliveryRequestMessageSetV1`](./presentmentdeliveryrequestmessagesetv1). |
+| [PresentmentDirRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`PresentmentDirRequestMessageSetV1`](./presentmentdirrequestmessagesetv1). |
+| [ProfileRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1) { get; set; } | Ottiene o imposta il [`ProfileRequestMessageSetV1`](./profilerequestmessagesetv1). |
+| [SecurityListRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/securitylistrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`SecurityListRequestMessageSetV1`](./securitylistrequestmessagesetv1). |
+| [SignonRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/signonrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`SignonRequestMessageSetV1`](./signonrequestmessagesetv1). |
+| [SignupRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/signuprequestmessagesetv1) { get; set; } | Ottiene o imposta il [`SignupRequestMessageSetV1`](./signuprequestmessagesetv1). |
+| [Tax1098RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/tax1098requestmessagesetv1) { get; set; } | Ottiene o imposta il [`Tax1098RequestMessageSetV1`](./tax1098requestmessagesetv1). |
+| [Tax1099RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/tax1099requestmessagesetv1) { get; set; } | Ottiene o imposta il [`Tax1099RequestMessageSetV1`](./tax1099requestmessagesetv1). |
+| [TaxW2RequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/taxw2requestmessagesetv1) { get; set; } | Ottiene o imposta il [`TaxW2RequestMessageSetV1`](./taxw2requestmessagesetv1). |
+| [WireTransferRequestMessageSetV1](../../aspose.finance.ofx/ofxrequestdocument/wiretransferrequestmessagesetv1) { get; set; } | Ottiene o imposta il [`WireTransferRequestMessageSetV1`](./wiretransferrequestmessagesetv1). |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Save](../../aspose.finance.ofx/ofxrequestdocument/save)(string, OfxVersionEnum) | Crea e salva il file OFX sul disco. |
+| [Save](../../aspose.finance.ofx/ofxrequestdocument/save#save)(string, OfxVersionEnum) | Crea e salva il file OFX su disco. |
+| [Save](../../aspose.finance.ofx/ofxrequestdocument/save#save_1)(string, SaveOptions) | Crea e salva il file OFX su disco. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Finance.Ofx](../../aspose.finance.ofx)
-* assemblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NON MODIFICARE: generato da xmldocmd per Aspose.Finance.dll -->
