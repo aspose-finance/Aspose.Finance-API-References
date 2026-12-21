@@ -1,14 +1,14 @@
 ---
-title: TaxW2_V100
-second_title: Aspose.Finance för .NET API-referens
-description: Skatt W2 v100 blankettklass.
+title: "TaxW2_V100"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Tax W2 v100-formulärklass."
 type: docs
-weight: 6220
+weight: 6250
 url: /sv/net/aspose.finance.ofx.taxw2/taxw2_v100/
 ---
 ## TaxW2_V100 class
 
-Skatt W2 v100 blankettklass.
+Tax W2 v100-formulärklass.
 
 ```csharp
 public class TaxW2_V100 : AbstractTaxW2
@@ -16,40 +16,40 @@ public class TaxW2_V100 : AbstractTaxW2
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [TaxW2_V100](taxw2_v100)() | Initierar en ny instans av[`TaxW2_V100`](../taxw2_v100) class. |
+| [TaxW2_V100](taxw2_v100)() | Initierar en ny instans av klassen [`TaxW2_V100`](../taxw2_v100). |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | Får eller ställer in EIC-förskottsbetalningen. |
-| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Hämtar eller ställer in de tilldelade tipsen. |
-| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | Hämtar eller ställer in samlingen av[`Codes`](../codes) . |
-| [ControlNumber](../../aspose.finance.ofx.taxw2/abstracttaxw2/controlnumber) { get; set; } | Hämtar eller ställer in kontrollnumret. |
-| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Får eller ställer in de beroende vårdförmånerna. |
-| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | Hämtar eller ställer in[`Employee`](./employee) . |
-| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | Hämtar eller ställer in[`Employer`](./employer) . |
-| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Får eller sätter in den federala skatten. |
-| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | Hämtar eller ställer in samlingen av[`LocalInfo`](../localinfo) . |
-| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Får eller sätter in sjukvårdsskatten. |
-| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Får eller sätter medicinska löner och dricks. |
-| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Får eller ställer in den icke-kvalificerade planen. |
-| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | Hämtar eller ställer in samlingen av[`Other`](../other) . |
-| [SocialSecurityTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytaxwithheld) { get; set; } | Får eller sätter in socialförsäkringsskatten. |
-| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Får eller ställer in socialförsäkringstipsen. |
-| [SocialSecurityWages](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritywages) { get; set; } | Får eller sätter socialförsäkringslönerna. |
-| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | Hämtar eller ställer in samlingen av[`StateInfo`](../stateinfo) . |
-| [Statutory](../../aspose.finance.ofx.taxw2/taxw2_v100/statutory) { get; set; } | Får eller sätter den lagstadgade anställde. |
-| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Hämtar eller ställer in skatteåret för detta formulär, i formatet "ÅÅÅÅ". |
-| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Hämtar eller ställer in om denna W2 är ogiltig och en ny W2 kommer att tillhandahållas. |
-| [Wages](../../aspose.finance.ofx.taxw2/taxw2_v100/wages) { get; set; } | Får eller sätter löner, dricks, annan ersättning. |
+| [AdvancedEIC](../../aspose.finance.ofx.taxw2/taxw2_v100/advancedeic) { get; set; } | Hämtar eller anger förskottsbetalning för EIC. |
+| [AllocatedTips](../../aspose.finance.ofx.taxw2/taxw2_v100/allocatedtips) { get; set; } | Hämtar eller anger de tilldelade dricksen. |
+| [Codeses](../../aspose.finance.ofx.taxw2/taxw2_v100/codeses) { get; set; } | Hämtar eller anger samlingen av [`Codes`](../codes). |
+| [ControlNumber](../../aspose.finance.ofx.taxw2/abstracttaxw2/controlnumber) { get; set; } | Hämtar eller anger kontrollnumret. |
+| [DependentCareBenefit](../../aspose.finance.ofx.taxw2/taxw2_v100/dependentcarebenefit) { get; set; } | Hämtar eller anger förmåner för beroendekostnader. |
+| [Employee](../../aspose.finance.ofx.taxw2/taxw2_v100/employee) { get; set; } | Hämtar eller anger [`Employee`](./employee). |
+| [Employer](../../aspose.finance.ofx.taxw2/taxw2_v100/employer) { get; set; } | Hämtar eller anger [`Employer`](./employer). |
+| [FederalTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/federaltaxwithheld) { get; set; } | Hämtar eller anger den federala skatten som hållits inne. |
+| [LocalInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/localinfos) { get; set; } | Hämtar eller anger samlingen av [`LocalInfo`](../localinfo). |
+| [MedicareTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/medicaretaxwithheld) { get; set; } | Hämtar eller anger Medicare-skatten som hållits inne. |
+| [MedicareWages](../../aspose.finance.ofx.taxw2/taxw2_v100/medicarewages) { get; set; } | Hämtar eller anger Medicare-löner och dricks. |
+| [NonqualifiedPlan](../../aspose.finance.ofx.taxw2/taxw2_v100/nonqualifiedplan) { get; set; } | Hämtar eller anger den icke‑kvalificerade planen. |
+| [Others](../../aspose.finance.ofx.taxw2/taxw2_v100/others) { get; set; } | Hämtar eller anger samlingen av [`Other`](../other). |
+| [SocialSecurityTaxWithheld](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytaxwithheld) { get; set; } | Hämtar eller anger socialförsäkringsskatten som hållits inne. |
+| [SocialSecurityTips](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritytips) { get; set; } | Hämtar eller anger socialförsäkringsdricksen. |
+| [SocialSecurityWages](../../aspose.finance.ofx.taxw2/taxw2_v100/socialsecuritywages) { get; set; } | Hämtar eller anger socialförsäkringslöner. |
+| [StateInfos](../../aspose.finance.ofx.taxw2/taxw2_v100/stateinfos) { get; set; } | Hämtar eller anger samlingen av [`StateInfo`](../stateinfo). |
+| [Statutory](../../aspose.finance.ofx.taxw2/taxw2_v100/statutory) { get; set; } | Hämtar eller anger den lagstadgade anställde. |
+| [TaxYear](../../aspose.finance.ofx.taxw2/abstracttaxw2/taxyear) { get; set; } | Hämtar eller anger skatteåret för detta formulär, i formatet “YYYY”. |
+| [Void](../../aspose.finance.ofx.taxw2/abstracttaxw2/void) { get; set; } | Hämtar eller anger om detta W2 är ogiltigt och ett nytt W2 kommer att tillhandahållas. |
+| [Wages](../../aspose.finance.ofx.taxw2/taxw2_v100/wages) { get; set; } | Hämtar eller anger löner, dricks, annan ersättning. |
 
 ### Se även
 
 * class [AbstractTaxW2](../abstracttaxw2)
-* namnutrymme [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

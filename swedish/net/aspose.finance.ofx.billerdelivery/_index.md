@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDelivery
-second_title: Aspose.Finance för .NET API-referens
+title: "Aspose.Finance.Ofx.BillerDelivery"
+second_title: "Aspose.Finance för .NET API-referens"
 description: 
 type: docs
 weight: 40
@@ -12,53 +12,53 @@ url: /sv/net/aspose.finance.ofx.billerdelivery/
 
 | Klass | Beskrivning |
 | --- | --- |
-| [BillDetailRow](./billdetailrow) | Bill detalj radklass. |
-| [BillDetailTable](./billdetailtable) | Faktureringstabellen tillåter fakturorer att skicka tabelldata till kunden på ett flexibelt sätt. Tabellen kan innehålla telefonsamtal från en telefonräkning eller elmätaravläsningar för en elräkning. |
-| [BillPaymentStatus](./billpaymentstatus) | Statusklass för fakturabetalning. |
-| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Status för fakturabetalning Räknar klass. |
-| [BillStatus](./billstatus) | Faktureringsstatusklass. |
-| [BillStatusCounts](./billstatuscounts) | Fakturans status räknas klass. |
-| [BillStatusModRequest](./billstatusmodrequest) | Klass för begäran om ändring av fakturastatus. |
-| [BillStatusModResponse](./billstatusmodresponse) | Svarsklass för modifiering av fakturastatus. |
-| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Klass för ändring av faktureringsstatus för transaktionsbegäran. |
-| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Modifiering av fakturastatus transaktionssvarsklass. |
-| [BillTableStructureRequest](./billtablestructurerequest) | Klass för begäran om tabellstruktur. |
-| [BillTableStructureResponse](./billtablestructureresponse) | Tabellstruktur svarsklass. |
-| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Faktureringstabellstruktur transaktionsbegäran klass. |
-| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Faktureringstabellstruktur transaktionssvarsklass. |
-| [ColumnDefinition](./columndefinition) | Kolumndefinitionsklass. |
-| [PresentmentBillInfo](./presentmentbillinfo) | Faktureringsinformationsklass. |
-| [PresentmentCounts](./presentmentcounts) | Bill Counts class. |
-| [PresentmentDeliveryId](./presentmentdeliveryid) | Den här klassen identifierar en fakturaleveransinstans och föreslår när fakturan sågs. |
-| [PresentmentDetail](./presentmentdetail) | Presentationsdetaljklass. |
-| [PresentmentDetailRequest](./presentmentdetailrequest) | Klass för begäran om fakturadetalj. |
-| [PresentmentDetailResponse](./presentmentdetailresponse) | Svarsklass för fakturadetalj. |
-| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Klass för transaktionsbegäran för fakturadetalj. |
-| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Faktureringsdetalj transaktionssvarsklass. |
-| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Klass för begäran om begäran om gruppkontoinformation. Den här klassen anger om klienten begär kontoinformation för en enskild användare eller en grupp av användare. |
-| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Gruppkontoinformation transaktionssvarsklass. |
-| [PresentmentListRequest](./presentmentlistrequest) | Klass för begäran om fakturalista. Kunden begär räkningar från en fakturautgivare efter datumintervall. |
-| [PresentmentListResponse](./presentmentlistresponse) | Svarsklass för fakturalista. |
+| [BillDetailRow](./billdetailrow) | Fakturaraddetalj-klass. |
+| [BillDetailTable](./billdetailtable) | Fakturadetaljtabelen tillåter fakturautställare att skicka tabulär data till kunden på ett flexibelt sätt. Tabellen kan innehålla telefonsamtal från en telefonräkning, eller elmätaravläsningar för en elräkning. |
+| [BillPaymentStatus](./billpaymentstatus) | Bill payment status-klass. |
+| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Bill Payment Status Counts-klass. |
+| [BillStatus](./billstatus) | Bill status-klass. |
+| [BillStatusCounts](./billstatuscounts) | Bill status counts-klass. |
+| [BillStatusModRequest](./billstatusmodrequest) | Bill status modification request-klass. |
+| [BillStatusModResponse](./billstatusmodresponse) | Bill status modification response-klass. |
+| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Bill status modification transaction request-klass. |
+| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Bill status modification transaction response-klass. |
+| [BillTableStructureRequest](./billtablestructurerequest) | Table structure request-klass. |
+| [BillTableStructureResponse](./billtablestructureresponse) | Table structure response-klass. |
+| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Bill table structure transaction request-klass. |
+| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Bill table structure transaction response-klass. |
+| [ColumnDefinition](./columndefinition) | Column definition-klass. |
+| [PresentmentBillInfo](./presentmentbillinfo) | Bill Information-klass. |
+| [PresentmentCounts](./presentmentcounts) | Bill Counts-klass. |
+| [PresentmentDeliveryId](./presentmentdeliveryid) | Denna klass identifierar en fakturaleveransinstans och föreslår när fakturan sågs. |
+| [PresentmentDetail](./presentmentdetail) | Presentment detail-klass. |
+| [PresentmentDetailRequest](./presentmentdetailrequest) | Bill detail request-klass. |
+| [PresentmentDetailResponse](./presentmentdetailresponse) | Bill detail response-klass. |
+| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Bill detail transaction request-klass. |
+| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Bill detail transaction response-klass. |
+| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Group account information transaction request-klass. Denna klass specificerar om klienten begär kontoinformation för en enskild användare eller en grupp av användare. |
+| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Group account information transaction response-klass. |
+| [PresentmentListRequest](./presentmentlistrequest) | Bill list request-klass. Klienten begär fakturor från en fakturautgivare efter datumintervall. |
+| [PresentmentListResponse](./presentmentlistresponse) | Klass för svar på fakturalista. |
 | [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | Klass för transaktionsbegäran för fakturalista. |
-| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Räkningslista transaktionssvarsklass. |
-| [PresentmentMailRequest](./presentmentmailrequest) | E-postbegäran klass för fakturapresentation. |
-| [PresentmentMailResponse](./presentmentmailresponse) | Svarsklass för fakturapresentation via e-post. |
-| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Klass för begäran om synkronisering av fakturapresentation. |
-| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Svarsklass för e-postsynkronisering med fakturapresentation. |
-| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Klass för begäran om transaktionsbegäran för fakturapresentation. |
-| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Svarsklass för fakturapresentation via e-posttransaktion. |
-| [PresentmentNotifyRequest](./presentmentnotifyrequest) | Klass för begäran om leveransavisering. |
-| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Svarsklass för leveransavisering. |
-| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Klass för begäran om leveransaviseringstransaktion. |
-| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Svarsklass för leveransaviseringstransaktioner. |
-| [StatementImage](./statementimage) | Klassen tillhandahåller en eller flera webbadresser som pekar på en fullständigt återgiven bild av räkningen, i HTML. |
+| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Klass för transaktionssvar för fakturalista. |
+| [PresentmentMailRequest](./presentmentmailrequest) | Klass för begäran om fakturapresentation via e‑post. |
+| [PresentmentMailResponse](./presentmentmailresponse) | Klass för svar på fakturapresentation via e‑post. |
+| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Klass för begäran om synkronisering av fakturapresentation via e‑post. |
+| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Klass för svar på synkronisering av fakturapresentation via e‑post. |
+| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Klass för transaktionsbegäran för fakturapresentation via e‑post. |
+| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Klass för transaktionssvar för fakturapresentation via e‑post. |
+| [PresentmentNotifyRequest](./presentmentnotifyrequest) | Klass för leveransaviseringens begäran. |
+| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Klass för leveransaviseringens svar. |
+| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Klass för transaktionsbegäran för leveransavisering. |
+| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Klass för transaktionssvar för leveransavisering. |
+| [StatementImage](./statementimage) | Klassen tillhandahåller en eller flera URL:er som pekar på en fullständigt renderad bild av fakturan, i HTML. |
 ## Uppräkning
 
 | Uppräkning | Beskrivning |
 | --- | --- |
-| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Fakturans betalningsstatuskod enum. |
-| [BillStatusCodeEnum](./billstatuscodeenum) | Fakturans statuskod enum. |
-| [BillTypeEnum](./billtypeenum) | Enum. |
-| [StatusModByEnum](./statusmodbyenum) | Status ändrad av enum. |
+| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Enum för fakturabetalningsstatuskod. |
+| [BillStatusCodeEnum](./billstatuscodeenum) | Enum för fakturastatuskod. |
+| [BillTypeEnum](./billtypeenum) | Enum för fakturatyp. |
+| [StatusModByEnum](./statusmodbyenum) | Enum för status modifierad av. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

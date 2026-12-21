@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementResponse
-second_title: Aspose.Finance för .NET API-referens
-description: svarsklass för investeringsutdrag.
+title: "InvestmentStatementResponse"
+second_title: "Aspose.Finance för .NET API-referens"
+description: "Investment statement response klass."
 type: docs
-weight: 3120
+weight: 3130
 url: /sv/net/aspose.finance.ofx.investment/investmentstatementresponse/
 ---
 ## InvestmentStatementResponse class
 
-svarsklass för investeringsutdrag.
+Investment statement response klass.
 
 ```csharp
 public class InvestmentStatementResponse
@@ -16,28 +16,28 @@ public class InvestmentStatementResponse
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [InvestmentStatementResponse](investmentstatementresponse)() | Initierar en ny instans av[`InvestmentStatementResponse`](../investmentstatementresponse) class. |
+| [InvestmentStatementResponse](investmentstatementresponse)() | Initierar en ny instans av klassen [`InvestmentStatementResponse`](../investmentstatementresponse). |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency) { get; set; } | Hämtar eller ställer in standardvalutan för uttalandet. |
+| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency) { get; set; } | Hämtar eller anger standardvalutan för utskriften. |
 | [DateAsOf](../../aspose.finance.ofx.investment/investmentstatementresponse/dateasof) { get; set; } |  |
-| [Investment401k](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401k) { get; set; } | Hämtar eller ställer in[`Investment401k`](./investment401k) . |
-| [Investment401kBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance) { get; set; } | Hämtar eller ställer in[`Investment401kBalance`](./investment401kbalance) . |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom) { get; set; } | Hämtar eller ställer in från av[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) . |
-| [InvestmentBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance) { get; set; } | Hämtar eller ställer in[`InvestmentBalance`](./investmentbalance) . |
-| [InvestmentOpenOrderList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist) { get; set; } | Hämtar eller ställer in[`InvestmentOpenOrderList`](./investmentopenorderlist) . |
-| [InvestmentPositionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist) { get; set; } | Hämtar eller ställer in[`InvestmentPositionList`](./investmentpositionlist) . |
-| [InvestmentTransactionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist) { get; set; } | Hämtar eller ställer in[`InvestmentTransactionList`](./investmenttransactionlist) . |
-| [MarketingInformation](../../aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation) { get; set; } | Hämtar eller ställer in marknadsföringsinformationen, |
+| [Investment401k](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401k) { get; set; } | Hämtar eller anger [`Investment401k`](./investment401k). |
+| [Investment401kBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance) { get; set; } | Hämtar eller anger [`Investment401kBalance`](./investment401kbalance). |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom) { get; set; } | Hämtar eller anger från-fältet för [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount). |
+| [InvestmentBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance) { get; set; } | Hämtar eller anger [`InvestmentBalance`](./investmentbalance). |
+| [InvestmentOpenOrderList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist) { get; set; } | Hämtar eller anger [`InvestmentOpenOrderList`](./investmentopenorderlist). |
+| [InvestmentPositionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist) { get; set; } | Hämtar eller anger [`InvestmentPositionList`](./investmentpositionlist). |
+| [InvestmentTransactionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist) { get; set; } | Hämtar eller anger [`InvestmentTransactionList`](./investmenttransactionlist). |
+| [MarketingInformation](../../aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation) { get; set; } | Hämtar eller anger marknadsföringsinformationen, |
 
 ### Se även
 
-* namnutrymme [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
-* hopsättning [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->

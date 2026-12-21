@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Bank
-second_title: Aspose.Finance för .NET API-referens
+title: "Aspose.Finance.Ofx.Bank"
+second_title: "Aspose.Finance för .NET API-referens"
 description: 
 type: docs
 weight: 30
@@ -12,62 +12,62 @@ url: /sv/net/aspose.finance.ofx.bank/
 
 | Klass | Beskrivning |
 | --- | --- |
-| [AbstractCheckInfo](./abstractcheckinfo) | Abstrakt basklass för alla checkinformationsrelaterade klasser. |
-| [AbstractIntraRequest](./abstractintrarequest) | Abstrakt basklass för alla klasser som är relaterade till begäranden inom banköverföring. |
-| [AbstractIntraResponse](./abstractintraresponse) | Abstrakt basklass för alla intrabanköverföringssvarsrelaterade klasser. |
-| [AbstractMailResponse](./abstractmailresponse) | Abstrakt basklass för alla banksvarsrelaterade klasser. |
-| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Abstrakt basklass för alla klasser som är relaterade till återkommande begäranden inom banköverföring. |
-| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Abstrakt basklass för alla återkommande intrabanköverföringssvarsrelaterade klasser. |
-| [BankMailRequest](./bankmailrequest) | Klass för begäran om e-post för bank. |
-| [BankMailResponse](./bankmailresponse) | Banksvarsklass för e-post. |
-| [BankMailSyncRequest](./bankmailsyncrequest) | Klass för begäran om synkronisering av bankpost. |
-| [BankMailSyncResponse](./bankmailsyncresponse) | Svarsklass för banke-postsynkronisering. |
-| [BankMailTransactionRequest](./bankmailtransactionrequest) | Klass för begäran om bankposttransaktion. |
-| [BankMailTransactionResponse](./bankmailtransactionresponse) | Svarsklass för bankposttransaktioner. |
-| [CheckDescription](./checkdescription) | En checkbeskrivning måste innehålla ett betalningsmottagarens namn eller en beskrivning. Den kan också inkludera ett checknummer, datumet då användaren skrev checken och ett transaktionsbelopp. |
-| [CheckMailResponse](./checkmailresponse) | Kontrollera svarsklass för e-postmeddelande. Servern returnerar detta svar (när en check har returnerats) om den tar emot ett e-postsynkroniseringsmeddelande. |
-| [CheckRange](./checkrange) | Kontrollera intervallklass. |
-| [Closing](./closing) | Ett check-, spar-, penningmarknads-, CD- eller kreditkonto använder klassen för att beskriva information om avslutande av utdrag. |
-| [DepositMailResponse](./depositmailresponse) | Svarsklass för insättningsmeddelanden för meddelanden. Servern returnerar detta svar (när en insättning har returnerats), om den tar emot ett e-postsynkroniseringsmeddelande för banktjänster. |
-| [IntraCancellationRequest](./intracancellationrequest) | Klass för begäran om annullering av intrabanköverföring. |
-| [IntraCancellationResponse](./intracancellationresponse) | Svarsklass för annullering av intrabanköverföring. |
-| [IntraModRequest](./intramodrequest) | Klass för begäran om ändring av intrabanköverföring. |
-| [IntraModResponse](./intramodresponse) | Svarsklass för ändring av intrabanköverföring. |
-| [IntraRequest](./intrarequest) | Klass för begäran om intrabanköverföring. |
-| [IntraResponse](./intraresponse) | Intrabanköverföring svarsklass. |
-| [IntraSyncRequest](./intrasyncrequest) | Klass för begäran om synkronisering av transaktioner inom bank. |
-| [IntraSyncResponse](./intrasyncresponse) | Intrabank transaktionssynkronisering svarsklass. |
-| [IntraTransactionRequest](./intratransactionrequest) | Klass för begäran om transaktioner inom banköverföring. |
+| [AbstractCheckInfo](./abstractcheckinfo) | Abstrakt basklass för alla kontrollinformationsrelaterade klasser. |
+| [AbstractIntraRequest](./abstractintrarequest) | Abstrakt basklass för alla intrabank-överföringsförfrågningsrelaterade klasser. |
+| [AbstractIntraResponse](./abstractintraresponse) | Abstrakt basklass för alla intrabank-överföringsresponsrelaterade klasser. |
+| [AbstractMailResponse](./abstractmailresponse) | Abstrakt basklass för alla bankpostresponsrelaterade klasser. |
+| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Abstrakt basklass för alla återkommande intrabank-överföringsförfrågningsrelaterade klasser. |
+| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Abstrakt basklass för alla återkommande intrabank-överföringsresponsrelaterade klasser. |
+| [BankMailRequest](./bankmailrequest) | Bank e-postförfrågningsklass. |
+| [BankMailResponse](./bankmailresponse) | Bank e-postsvarsklass. |
+| [BankMailSyncRequest](./bankmailsyncrequest) | Bank e-postsynkroniseringsförfrågningsklass. |
+| [BankMailSyncResponse](./bankmailsyncresponse) | Bank e-postsynkroniseringssvarsklass. |
+| [BankMailTransactionRequest](./bankmailtransactionrequest) | Bank e-posttransaktionsförfrågningsklass. |
+| [BankMailTransactionResponse](./bankmailtransactionresponse) | Bank e-posttransaktionssvarsklass. |
+| [CheckDescription](./checkdescription) | En checkbeskrivning måste innehålla ett mottagarnamn eller en beskrivning. Den kan också innehålla ett checknummer, datumet då användaren skrev checken och ett transaktionsbelopp. |
+| [CheckMailResponse](./checkmailresponse) | Check e-postnotifieringsmeddelandesvarsklass. Servern returnerar detta svar (när en check har returnerats) om den mottar ett bank-e-postsynkroniseringsmeddelande. |
+| [CheckRange](./checkrange) | Checkintervallklass. |
+| [Closing](./closing) | Ett checkkonto, sparkonto, penningmarknadskonto, CD eller kreditlinjekonto använder klassen för att beskriva information om kontoutdragets avslutning. |
+| [DepositMailResponse](./depositmailresponse) | Insättnings e-postnotifieringsmeddelandesvarsklass. Servern returnerar detta svar (när en insättning har returnerats) om den mottar ett bank-e-postsynkroniseringsmeddelande. |
+| [IntraCancellationRequest](./intracancellationrequest) | Intrabanköverföringsavbokningsförfrågningsklass. |
+| [IntraCancellationResponse](./intracancellationresponse) | Intrabanköverföringsavbokningssvarsklass. |
+| [IntraModRequest](./intramodrequest) | Intrabanköverföringsändringsförfrågningsklass. |
+| [IntraModResponse](./intramodresponse) | Intrabanköverföringsändringssvarsklass. |
+| [IntraRequest](./intrarequest) | Intrabanköverföringsförfrågningsklass. |
+| [IntraResponse](./intraresponse) | Intrabanköverföringssvarsklass. |
+| [IntraSyncRequest](./intrasyncrequest) | Intrabanktransaktionssynkroniseringsförfrågningsklass. |
+| [IntraSyncResponse](./intrasyncresponse) | Intrabanktransaktionssynkroniseringssvarsklass. |
+| [IntraTransactionRequest](./intratransactionrequest) | Intrabanköverföringstransaktionsförfrågningsklass. |
 | [IntraTransactionResponse](./intratransactionresponse) | Intrabanköverföringstransaktionssvarsklass. |
-| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Klass för återkommande annullering av intrabanköverföring. |
-| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Svarsklass för återkommande avbokning av intrabanköverföring. |
-| [RecurringIntraModRequest](./recurringintramodrequest) | Klass för återkommande ändringsbegäran inom bank. |
-| [RecurringIntraModResponse](./recurringintramodresponse) | Återkommande svarsklass för modifiering inom bank. |
-| [RecurringIntraRequest](./recurringintrarequest) | Klass för återkommande begäran om överföring inom bank. |
-| [RecurringIntraResponse](./recurringintraresponse) | Återkommande svarsklass inom banköverföring. |
-| [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Klass för begäran om återkommande transaktionssynkronisering inom bank. |
-| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Svarsklass för återkommande intrabanktransaktionssynkronisering. |
-| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Klass för återkommande intrabanktransaktionsbegäran. |
-| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Svarsklass för återkommande intrabanktransaktioner. |
-| [StatementEndRequest](./statementendrequest) | Klass för begäran om avslutande uttalande. |
-| [StatementEndResponse](./statementendresponse) | Slutsats svarsklass. |
-| [StatementEndTransactionRequest](./statementendtransactionrequest) | Klass för begäran om avslutande transaktion. |
-| [StatementEndTransactionResponse](./statementendtransactionresponse) | Slututdrag transaktionssvarsklass. |
-| [StatementRequest](./statementrequest) | Utdragsbegäran class |
-| [StatementResponse](./statementresponse) | Utlåtande svarsklass. |
-| [StatementTransactionRequest](./statementtransactionrequest) | Utdrag transaktionsbegäran klass. |
-| [StatementTransactionResponse](./statementtransactionresponse) | Utdrag transaktions svarsklass. |
-| [StopCheckNumber](./stopchecknumber) | Stop check item class. |
-| [StopCheckRequest](./stopcheckrequest) | Stop check request class. |
-| [StopCheckResponse](./stopcheckresponse) | Slutkontroll svarsklass. |
-| [StopCheckSyncRequest](./stopchecksyncrequest) | Stop check synkroniseringsbegäran klass. |
-| [StopCheckSyncResponse](./stopchecksyncresponse) | Stop Check synchronization response class. |
-| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Stop check transaktionsbegäran klass. |
-| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Stop check transaktionssvarsklass. |
+| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Återkommande intrabanköverföringsavbokningsförfrågningsklass. |
+| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Återkommande intrabanköverföringsavbokningssvarsklass. |
+| [RecurringIntraModRequest](./recurringintramodrequest) | Återkommande intrabankändringsförfrågningsklass. |
+| [RecurringIntraModResponse](./recurringintramodresponse) | Återkommande intrabankändringssvarsklass. |
+| [RecurringIntraRequest](./recurringintrarequest) | Återkommande internbanköverföringsbegäran klass. |
+| [RecurringIntraResponse](./recurringintraresponse) | Återkommande internbanköverföringsrespons klass. |
+| [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Återkommande internbanktransaktionssynkroniseringsbegäran klass. |
+| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Återkommande internbanktransaktionssynkroniseringsrespons klass. |
+| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Återkommande internbanktransaktionsbegäran klass. |
+| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Återkommande internbanktransaktionsrespons klass. |
+| [StatementEndRequest](./statementendrequest) | Avslutande kontoutdragsbegäran klass. |
+| [StatementEndResponse](./statementendresponse) | Avslutande kontoutdragsrespons klass. |
+| [StatementEndTransactionRequest](./statementendtransactionrequest) | Avslutande kontoutdragstransaktionsbegäran klass. |
+| [StatementEndTransactionResponse](./statementendtransactionresponse) | Avslutande kontoutdragstransaktionsrespons klass. |
+| [StatementRequest](./statementrequest) | Kontoutdragsbegäran klass |
+| [StatementResponse](./statementresponse) | Kontoutdragsrespons klass. |
+| [StatementTransactionRequest](./statementtransactionrequest) | Kontoutdragstransaktionsbegäran klass. |
+| [StatementTransactionResponse](./statementtransactionresponse) | Kontoutdragstransaktionsrespons klass. |
+| [StopCheckNumber](./stopchecknumber) | Stoppkontrollobjekt klass. |
+| [StopCheckRequest](./stopcheckrequest) | Stoppkontrollbegäran klass. |
+| [StopCheckResponse](./stopcheckresponse) | Stoppkontrollrespons klass. |
+| [StopCheckSyncRequest](./stopchecksyncrequest) | Stoppkontrollsynkroniseringsbegäran klass. |
+| [StopCheckSyncResponse](./stopchecksyncresponse) | Stoppkontrollsynkroniseringsrespons klass. |
+| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Stoppkontrolltransaktionsbegäran klass. |
+| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Stoppkontrolltransaktionsrespons klass. |
 ## Uppräkning
 
 | Uppräkning | Beskrivning |
 | --- | --- |
-| [CheckStatusEnum](./checkstatusenum) | Kontrollera statusenum. |
+| [CheckStatusEnum](./checkstatusenum) | Kontrollstatus enum. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- FÅ INTE REDIGERA: genererad av xmldocmd för Aspose.Finance.dll -->
