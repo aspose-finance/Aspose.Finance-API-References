@@ -1,14 +1,14 @@
 ---
-title: InlineNonnumeric
-second_title: Aspose.Finance per .NET API Reference
-description: Questa classe è per elementi XBRL non numerici nel documento XBRL inline.
+title: "InlineNonnumeric"
+second_title: "Riferimento API Aspose.Finance per .NET"
+description: "Questa classe è per l'elemento non numerico XBRL in un documento XBRL inline."
 type: docs
-weight: 7710
+weight: 7750
 url: /it/net/aspose.finance.xbrl.inline/inlinenonnumeric/
 ---
 ## InlineNonnumeric class
 
-Questa classe è per elementi XBRL non numerici nel documento XBRL inline.
+Questa classe è per l'elemento non numerico XBRL in un documento XBRL inline.
 
 ```csharp
 public class InlineNonnumeric : InlineFact
@@ -18,24 +18,24 @@ public class InlineNonnumeric : InlineFact
 
 | Nome | Descrizione |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref) { get; set; } | Ottiene o imposta il riferimento a[`Context`](../../aspose.finance.xbrl/context) del[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | Ottiene o imposta l'ID di riferimento di continuazione di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape) { get; set; } | Ottiene o imposta se è sottoposto a escape. |
-| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format) { get; set; } | Ottiene o imposta il formato del file[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Ottiene o imposta se questo fatto è nascosto. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Ottiene o imposta l'id del fatto inline. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Ottiene o imposta il nome completo del fatto inline. |
-| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order) { get; set; } | Ottiene o imposta l'ordine di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept) { get; } | Ottiene il concetto di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement) { get; } | Ottiene il concetto di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid) { get; set; } | Ottiene o imposta l'ID di destinazione di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid) { get; set; } | Ottiene o imposta l'ID di riferimento della tupla di[`InlineNonnumeric`](../inlinenonnumeric) . |
-| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value) { get; set; } | Ottiene o imposta il valore di[`InlineNonnumeric`](../inlinenonnumeric) . |
+| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref) { get; set; } | Ottiene o imposta il riferimento al [`Context`](../../aspose.finance.xbrl/context) del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | Ottiene o imposta l'id del riferimento di continuazione del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape) { get; set; } | Ottiene o imposta se è escaped. |
+| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format) { get; set; } | Ottiene o imposta il formato del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Ottiene o imposta se questo fact è nascosto. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Ottiene o imposta l'id del fact inline. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Ottiene o imposta il nome qualificato del fact inline. |
+| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order) { get; set; } | Ottiene o imposta l'ordine del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept) { get; } | Ottiene il concetto del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement) { get; } | Ottiene il concetto del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid) { get; set; } | Ottiene o imposta l'id di destinazione del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid) { get; set; } | Ottiene o imposta l'id del riferimento della tupla del [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value) { get; set; } | Ottiene o imposta il valore di [`InlineNonnumeric`](../inlinenonnumeric). |
 
-### Guarda anche
+### Vedi anche
 
 * class [InlineFact](../inlinefact)
-* spazio dei nomi [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
-* assemblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NON MODIFICARE: generato da xmldocmd per Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx
-second_title: Aspose.Finance per .NET API Reference
+title: "Aspose.Finance.Ofx"
+second_title: "Riferimento API Aspose.Finance per .NET"
 description: 
 type: docs
 weight: 20
@@ -12,138 +12,141 @@ url: /it/net/aspose.finance.ofx/
 
 | Classe | Descrizione |
 | --- | --- |
-| [AbstractAccount](./abstractaccount) | Classe base astratta per tutte le classi relative all'account. |
-| [AbstractAccountInfo](./abstractaccountinfo) | Classe base astratta per tutte le classi relative alle informazioni sull'account. |
-| [AbstractRequest](./abstractrequest) | Classe base astratta per tutte le classi relative alla richiesta. |
+| [AbstractAccount](./abstractaccount) | Classe base astratta per tutte le classi relative ai conti. |
+| [AbstractAccountInfo](./abstractaccountinfo) | Classe base astratta per tutte le classi relative alle informazioni sui conti. |
+| [AbstractRequest](./abstractrequest) | Classe base astratta per tutte le classi relative alle richieste. |
 | [AbstractRequestMessageSet](./abstractrequestmessageset) | Classe base astratta per tutte le classi del set di messaggi di richiesta. |
-| [AbstractResponse](./abstractresponse) | Classe base astratta per tutte le classi relative alla risposta. |
-| [AbstractResponseMessageSet](./abstractresponsemessageset) | Classe base astratta per tutte le classi dei set di messaggi di risposta. |
-| [AbstractStringType](./abstractstringtype) | Classe base astratta di classi correlate a stringhe. |
-| [AbstractSyncRequest](./abstractsyncrequest) | Classe base astratta delle classi relative alla richiesta di sincronizzazione |
-| [AbstractSyncResponse](./abstractsyncresponse) | Classe base astratta delle classi relative alla risposta di sincronizzazione |
-| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset) | Classe base astratta per tutte le classi dei set di messaggi di richiesta e risposta. |
-| [AbstractTransactionRequest](./abstracttransactionrequest) | Classe base astratta per classi relative alla richiesta di transazione. |
-| [AbstractTransactionResponse](./abstracttransactionresponse) | Classe base astratta per classi relative alla risposta alla transazione. |
-| [AccountHolderType](./accountholdertype) | Classe di informazioni sul titolare del conto. |
-| [AccountInfo](./accountinfo) | Classe di informazioni sull'account. |
-| [AccountInfoRequest](./accountinforequest) | Il client utilizza questa classe per richiedere informazioni sugli account il cui stato è cambiato dall'ultima volta che è stata effettuata la richiesta. Questa richiesta viene in genere utilizzata per recuperare un elenco di account il cui stato è cambiato da PEND ad ACTIVE. |
-| [AccountInfoResponse](./accountinforesponse) | Classe di risposta alle informazioni sull'account. |
-| [Adjustment](./adjustment) | Classe di regolazione. |
-| [AvailableBalance](./availablebalance) | Classe di equilibrio disponibile. |
-| [Balance](./balance) | Diverse risposte consentono ai FI di inviare un insieme arbitrario di informazioni sul saldo come parte di una risposta, ad esempio il download di un estratto conto bancario. I FI potrebbero voler inviare informazioni su saldi in sospeso, date di pagamento, tassi di interesse e così via. |
-| [BankAccount](./bankaccount) | OFX utilizza gli aggregati del conto bancario per identificare un conto presso un FI. Gli aggregati contengono informazioni sufficienti per identificare in modo univoco un account ai fini del download dell'estratto conto, del pagamento della fattura e del trasferimento di fondi. |
-| [BankAccountInfo](./bankaccountinfo) | OFX utilizza l'aggregato delle informazioni sul conto bancario per scaricare le informazioni sul conto da un FI. |
-| [BankRequestMessageSetV1](./bankrequestmessagesetv1) | Messaggi di richiesta banca impostati classe versione 1. |
-| [BankResponseMessageSetV1](./bankresponsemessagesetv1) | Messaggi di risposta della banca impostati classe versione 1. |
-| [BankTransactionList](./banktransactionlist) | Classe raccolta dati transazione rendiconto. |
-| [BillPaymentAccountInfo](./billpaymentaccountinfo) | OFX utilizza la classe di informazioni sull'account pagamenti per scaricare le informazioni sull'account da un FI. |
-| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1) | Messaggi di richiesta pagamento fattura impostati classe versione 1. |
-| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1) | Messaggi di risposta pagamento fattura impostati classe versione 1. |
-| [CharType](./chartype) | Classe di tipo stringa di caratteri. |
-| [CreditCardAccount](./creditcardaccount) | OFX utilizza l'aggregato conto carta di credito per identificare un conto carta di credito presso un FI. L'aggregato contiene informazioni sufficienti per identificare in modo univoco un account ai fini del download di estratti conto e del trasferimento di fondi. |
-| [CreditCardAccountInfo](./creditcardaccountinfo) | OFX utilizza l'aggregato delle informazioni sull'account della carta di credito per scaricare le informazioni sull'account da un FI. |
-| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1) | Messaggi di richiesta carta di credito impostati classe versione 1. |
-| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1) | Messaggi di risposta della carta di credito impostati classe versione 1. |
-| [CreditLineInfoType](./creditlineinfotype) | Raccolta di informazioni che forniscono informazioni aggiuntive per i conti CREDITLINE. Non utilizzato per altri tipi di account. |
-| [Currency](./currency) | Classe valuta. |
-| [Discount](./discount) | Classe di sconto. |
-| [EmailRequestMessageSetV1](./emailrequestmessagesetv1) | Messaggi di richiesta e-mail impostati classe versione 1. |
-| [EmailResponseMessageSetV1](./emailresponsemessagesetv1) | Messaggi di risposta e-mail impostati classe versione 1. |
-| [EscrowAmount](./escrowamount) | Classe importo impegno. |
-| [HolderInfoType](./holderinfotype) | Informazioni sull'intestatario del conto, include le informazioni sull'intestatario principale e secondario. |
-| [ImageData](./imagedata) | Classe di informazioni sull'immagine. |
-| [ImageRequestMessageSetV1](./imagerequestmessagesetv1) | Messaggi di richiesta immagine impostati classe versione 1. |
-| [IncTransaction](./inctransaction) | Includi classe transazioni |
-| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1) | Messaggi di richiesta trasferimento interbancario set versione 1 classe. |
-| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1) | Messaggi di risposta trasferimento interbancario set versione 1 classe. |
-| [InvestmentAccount](./investmentaccount) | Classe conto investimento. |
+| [AbstractResponse](./abstractresponse) | Classe base astratta per tutte le classi relative alle risposte. |
+| [AbstractResponseMessageSet](./abstractresponsemessageset) | Classe base astratta per tutte le classi del set di messaggi di risposta. |
+| [AbstractStringType](./abstractstringtype) | Classe base astratta di classi relative alle stringhe. |
+| [AbstractSyncRequest](./abstractsyncrequest) | Classe base astratta di classi relative alle richieste di sincronizzazione |
+| [AbstractSyncResponse](./abstractsyncresponse) | Classe base astratta di classi relative alle risposte di sincronizzazione |
+| [AbstractTopLevelMessageSet](./abstracttoplevelmessageset) | Classe base astratta per tutte le classi del set di messaggi di richiesta e risposta. |
+| [AbstractTransactionRequest](./abstracttransactionrequest) | Classe base astratta per classi relative alle richieste di transazione. |
+| [AbstractTransactionResponse](./abstracttransactionresponse) | Classe base astratta per classi relative alle risposte di transazione. |
+| [AccountHolderType](./accountholdertype) | Classe delle informazioni del titolare del conto. |
+| [AccountInfo](./accountinfo) | Classe delle informazioni del conto. |
+| [AccountInfoRequest](./accountinforequest) | Il client utilizza questa classe per richiedere informazioni sui conti il cui stato è cambiato dall'ultima volta che è stata effettuata la richiesta. Questa richiesta è tipicamente usata per recuperare un elenco di conti il cui stato è passato da PEND a ACTIVE. |
+| [AccountInfoResponse](./accountinforesponse) | Classe di risposta delle informazioni del conto. |
+| [Adjustment](./adjustment) | Classe di rettifica. |
+| [AvailableBalance](./availablebalance) | Classe del saldo disponibile. |
+| [Balance](./balance) | Diverse risposte consentono alle istituzioni finanziarie (FIs) di inviare un insieme arbitrario di informazioni sul saldo come parte di una risposta, ad esempio il download di un estratto conto. Le FIs potrebbero voler inviare informazioni sui saldi in sospeso, le date di pagamento, i tassi di interesse e così via. |
+| [BankAccount](./bankaccount) | OFX utilizza gli aggregati Banking Account per identificare un conto presso un FI. Gli aggregati contengono informazioni sufficienti per identificare in modo univoco un conto ai fini del download dell'estratto conto, del pagamento delle bollette e del trasferimento di fondi. |
+| [BankAccountInfo](./bankaccountinfo) | OFX utilizza l'aggregato di informazioni sul conto bancario per scaricare le informazioni del conto da un FI. |
+| [BankRequestMessageSetV1](./bankrequestmessagesetv1) | Classe Bank request messages set version 1. |
+| [BankResponseMessageSetV1](./bankresponsemessagesetv1) | Classe Bank response messages set version 1. |
+| [BankTransactionList](./banktransactionlist) | Classe di raccolta dati delle transazioni di estratto conto. |
+| [BillPaymentAccountInfo](./billpaymentaccountinfo) | OFX utilizza la classe di informazioni sull'account dei pagamenti per scaricare le informazioni del conto da un FI. |
+| [BillPayRequestMessageSetV1](./billpayrequestmessagesetv1) | Classe Bill pay request messages set version 1. |
+| [BillPayResponseMessageSetV1](./billpayresponsemessagesetv1) | Classe Bill pay response messages set version 1. |
+| [CharType](./chartype) | Classe di tipo stringa Char. |
+| [CreditCardAccount](./creditcardaccount) | OFX utilizza l'aggregato Credit Card Account per identificare un conto di carta di credito presso un FI. L'aggregato contiene informazioni sufficienti per identificare in modo univoco un conto ai fini del download degli estratti conto e del trasferimento di fondi. |
+| [CreditCardAccountInfo](./creditcardaccountinfo) | OFX utilizza l'aggregato di informazioni sul conto della carta di credito per scaricare le informazioni del conto da un FI. |
+| [CreditcardRequestMessageSetV1](./creditcardrequestmessagesetv1) | Classe Creditcard request messages set version 1. |
+| [CreditcardResponseMessageSetV1](./creditcardresponsemessagesetv1) | Classe Creditcard response messages set version 1. |
+| [CreditLineInfoType](./creditlineinfotype) | Raccolta di informazioni che fornisce dati aggiuntivi per i conti CREDITLINE. Non utilizzata per altri tipi di conto. |
+| [Currency](./currency) | Classe Currency. |
+| [Discount](./discount) | Classe Discount. |
+| [EmailRequestMessageSetV1](./emailrequestmessagesetv1) | Classe Email request messages set version 1. |
+| [EmailResponseMessageSetV1](./emailresponsemessagesetv1) | Classe Email response messages set version 1. |
+| [EscrowAmount](./escrowamount) | Classe Escrow amount. |
+| [HolderInfoType](./holderinfotype) | Informazioni sul titolare del conto, include le informazioni del titolare primario e secondario. |
+| [ImageData](./imagedata) | Classe Image information. |
+| [ImageRequestMessageSetV1](./imagerequestmessagesetv1) | Classe Image request messages set version 1. |
+| [IncTransaction](./inctransaction) | Classe Include transactions |
+| [InterTransferRequestMessageSetV1](./intertransferrequestmessagesetv1) | Classe Interbank Transfer request messages set version 1. |
+| [InterTransferResponseMessageSetV1](./intertransferresponsemessagesetv1) | Classe Interbank Transfer response messages set version 1. |
+| [InvestmentAccount](./investmentaccount) | Classe di conto di investimento. |
 | [InvestmentAccountInfo](./investmentaccountinfo) | Classe di informazioni sul conto di investimento. |
-| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1) | Messaggi di richiesta dichiarazione di investimento impostati classe versione 1. |
-| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1) | Messaggi di risposta dichiarazione di investimento impostati classe versione 1. |
+| [InvestmentStatementRequestMessageSetV1](./investmentstatementrequestmessagesetv1) | Classe del set di messaggi di richiesta di estratto di investimento versione 1. |
+| [InvestmentStatementResponseMessageSetV1](./investmentstatementresponsemessagesetv1) | Classe del set di messaggi di risposta di estratto di investimento versione 1. |
 | [Invoice](./invoice) | Classe fattura. |
-| [LastPmtInfoType](./lastpmtinfotype) | Tipo di informazioni sull'ultimo pagamento class. |
-| [LedgerBalance](./ledgerbalance) | Classe di saldo contabile. |
-| [LineItem](./lineitem) | Classe elemento pubblicitario. |
-| [LoanAccount](./loanaccount) | Open Financial Exchange utilizza il conto prestito per identificare un conto prestito presso un istituto finanziario. La classe contiene informazioni sufficienti per identificare in modo univoco un conto ai fini del download dell'estratto conto e del trasferimento di fondi. |
-| [LoanAccountInfo](./loanaccountinfo) | Informazioni sull'account di prestito. |
-| [LoanDetailType](./loandetailtype) | Classe dettaglio prestito. |
-| [LoanInterestType](./loaninteresttype) | Interessi sul prestito pagati. |
-| [LoanPaymentAmount](./loanpaymentamount) | Classe importo pagamento prestito. |
-| [LoanRateType](./loanratetype) | Classe tasso prestito. |
-| [LoanRequestMessageSetV1](./loanrequestmessagesetv1) | Messaggi di richiesta di prestito impostati classe versione 1. |
-| [LoanResponseMessageSetV1](./loanresponsemessagesetv1) | Messaggi di risposta prestito impostati classe versione 1. |
-| [LoanTransactionAmount](./loantransactionamount) | Classe importo transazione prestito. |
+| [IOConfig](./ioconfig) |  |
+| [LastPmtInfoType](./lastpmtinfotype) | Classe del tipo di informazioni sull'ultimo pagamento. |
+| [LedgerBalance](./ledgerbalance) | Classe del saldo del libro mastro. |
+| [LineItem](./lineitem) | Classe di voce di riga. |
+| [LoadOptions](./loadoptions) | La classe base per configurare le opzioni nel caricamento dei file per diversi tipi |
+| [LoanAccount](./loanaccount) | Open Financial Exchange utilizza il Loan Account per identificare un conto di prestito presso un istituto finanziario. La classe contiene informazioni sufficienti per identificare in modo univoco un conto ai fini del download dell'estratto e del trasferimento di fondi. |
+| [LoanAccountInfo](./loanaccountinfo) | Informazioni sul conto di prestito. |
+| [LoanDetailType](./loandetailtype) | Classe dei dettagli del prestito. |
+| [LoanInterestType](./loaninteresttype) | Interesse del prestito pagato. |
+| [LoanPaymentAmount](./loanpaymentamount) | Classe dell'importo del pagamento del prestito. |
+| [LoanRateType](./loanratetype) | Classe del tasso del prestito. |
+| [LoanRequestMessageSetV1](./loanrequestmessagesetv1) | Classe del set di messaggi di richiesta di prestito versione 1. |
+| [LoanResponseMessageSetV1](./loanresponsemessagesetv1) | Classe del set di messaggi di risposta di prestito versione 1. |
+| [LoanTransactionAmount](./loantransactionamount) | Classe dell'importo della transazione del prestito. |
 | [Mail](./mail) | Classe posta. |
-| [MessageType](./messagetype) | Classe tipo stringa messaggio. |
-| [OfxElementType](./ofxelementtype) | Classe di elementi personalizzati Ofx. |
-| [OfxException](./ofxexception) | Classe eccezione Ofx. |
-| [OfxExtensionType](./ofxextensiontype) | Classe estensione OFX. |
-| [OfxRequestDocument](./ofxrequestdocument) | Classe documento richiesta Ofx. |
-| [OfxResponseDocument](./ofxresponsedocument) | Classe documento di risposta Ofx. |
-| [Payee](./payee) | Questa classe specifica un indirizzo di fatturazione completo per un beneficiario. |
+| [MessageType](./messagetype) | Classe del tipo di stringa del messaggio. |
+| [OfxElementType](./ofxelementtype) | Classe dell'elemento personalizzato Ofx. |
+| [OfxException](./ofxexception) | Classe dell'eccezione Ofx. |
+| [OfxExtensionType](./ofxextensiontype) | Classe dell'estensione OFX. |
+| [OfxRequestDocument](./ofxrequestdocument) | Classe del documento di richiesta Ofx. |
+| [OfxResponseDocument](./ofxresponsedocument) | Classe del documento di risposta Ofx. |
+| [Payee](./payee) | Questa classe specifica un indirizzo di fatturazione completo per il beneficiario. |
 | [PendingTransaction](./pendingtransaction) | Questa classe descrive una singola transazione in sospeso. Identifica il tipo di transazione e la data in cui è stata avviata. La classe può anche fornire informazioni aggiuntive per aiutare il cliente a riconoscere la transazione: numero dell'assegno, nome del beneficiario e memo. |
-| [PendingTransactionList](./pendingtransactionlist) | Classe raccolta dati transazione dichiarazione in sospeso |
-| [PresentmentAccount](./presentmentaccount) | Questa classe identifica in modo univoco l'account di un cliente con un emettitore di fatturazione tramite la combinazione di editore fattura, ID fatturante e numero di conto. |
-| [PresentmentAccountInfo](./presentmentaccountinfo) | Classe informazioni conto presentazione fatture. |
-| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1) | Messaggi di richiesta di consegna fattura impostati classe versione 1. |
-| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1) | Messaggi di risposta alla consegna dell'addebito di fatturazione impostati classe versione 1. |
-| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1) | Messaggi di richiesta directory emittenti di fatturazione impostati classe versione 1. |
-| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1) | I messaggi di risposta della directory dell'addetto alla fatturazione impostano la classe versione 1. |
-| [PresentmentNameAddress](./presentmentnameaddress) | Informazioni sul cliente con l'emittente di fatture. |
-| [PrincipalBalanceType](./principalbalancetype) | Saldo capitale prestito. |
-| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1) | Messaggi di richiesta profilo impostati classe versione 1. |
-| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1) | Messaggi di risposta del profilo impostati classe versione 1. |
-| [RecurringInstructions](./recurringinstructions) | Classe di istruzioni ricorrenti. |
-| [RewardInfoType](./rewardinfotype) | Aggregato di apertura per informazioni aggiornate sul programma premi/punti. |
-| [SecurityId](./securityid) | titoli devono essere identificati in modo coerente per consentire alle applicazioni client di preparare report accurati di investimento su tutti i conti di investimento degli utenti, anche in più FI. Al momento, né il nome di un titolo né il suo simbolo sono standardizzati. Pertanto, OFX utilizza i numeri CUSIP (un unico 9 -cifra alfanumerico identificatore) per identificare i titoli. I numeri CUSIP sono disponibili per la stragrande maggioranza dei titoli scambiati oggi, compresi quelli senza simboli come le obbligazioni. Per un titolo che non ha un CUSIP, un istituto finanziario deve seguire la procedura standard di assegnazione di un CUSIP utilizzando se stesso come emittente per evitare conflitti con qualsiasi altro CUSIP. |
-| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1) | Messaggi di richiesta elenco di sicurezza impostati classe versione 1. |
-| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1) | Messaggi di risposta dell'elenco di sicurezza impostati classe versione 1. |
-| [SignonRequestMessageSetV1](./signonrequestmessagesetv1) | Messaggi di richiesta di accesso impostati classe versione 1. |
-| [SignonResponseMessageSetV1](./signonresponsemessagesetv1) | Messaggi di risposta di accesso impostati classe versione 1. |
-| [SignupRequestMessageSetV1](./signuprequestmessagesetv1) | Messaggi di richiesta di iscrizione impostati classe versione 1. |
-| [SignupResponseMessageSetV1](./signupresponsemessagesetv1) | Messaggi di risposta alla registrazione impostati classe versione 1. |
-| [StatementTransaction](./statementtransaction) | Questa classe descrive una singola transazione. Identifica il tipo di transazione e la data in cui è stata registrata. La classe può anche fornire informazioni aggiuntive per aiutare il cliente a riconoscere la transazione: numero dell'assegno, nome del beneficiario e memo. La transazione può avere un codice industriale standard che un cliente può utilizzare per classificare la transazione. |
-| [Status](./status) | Classe di segnalazione errori. |
-| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1) | Imposta 1098 messaggi di richiesta imposta versione 1 classe. |
-| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1) | Messaggi di risposta imposta 1098 imposta versione 1 classe. |
-| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1) | Imposta 1099 messaggi di richiesta imposta versione 1 classe. |
-| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1) | I messaggi di risposta imposta 1099 impostano la classe versione 1. |
-| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1) | Imposta messaggi di richiesta W2 imposta versione 1 classe. |
-| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1) | I messaggi di risposta Tax W2 impostano la classe versione 1. |
+| [PendingTransactionList](./pendingtransactionlist) | Classe di raccolta dati delle transazioni di estratto conto in sospeso |
+| [PresentmentAccount](./presentmentaccount) | Questa classe identifica in modo univoco l'account di un cliente con l'emittente della fattura tramite la combinazione di editore della fattura, ID dell'emittente e numero di account. |
+| [PresentmentAccountInfo](./presentmentaccountinfo) | Classe di informazioni sull'account di presentazione della fattura. |
+| [PresentmentDeliveryRequestMessageSetV1](./presentmentdeliveryrequestmessagesetv1) | Classe del set di messaggi di richiesta di consegna dell'emittente versione 1. |
+| [PresentmentDeliveryResponseMessageSetV1](./presentmentdeliveryresponsemessagesetv1) | Classe del set di messaggi di risposta di consegna dell'emittente versione 1. |
+| [PresentmentDirRequestMessageSetV1](./presentmentdirrequestmessagesetv1) | Classe del set di messaggi di richiesta di directory dell'emittente versione 1. |
+| [PresentmentDirResponseMessageSetV1](./presentmentdirresponsemessagesetv1) | Classe del set di messaggi di risposta di directory dell'emittente versione 1. |
+| [PresentmentNameAddress](./presentmentnameaddress) | Informazioni del cliente con l'emittente. |
+| [PrincipalBalanceType](./principalbalancetype) | Saldo principale del prestito. |
+| [ProfileRequestMessageSetV1](./profilerequestmessagesetv1) | Classe del set di messaggi di richiesta di profilo versione 1. |
+| [ProfileResponseMessageSetV1](./profileresponsemessagesetv1) | Classe del set di messaggi di risposta di profilo versione 1. |
+| [RecurringInstructions](./recurringinstructions) | Classe delle istruzioni ricorrenti. |
+| [RewardInfoType](./rewardinfotype) | Aggregato di apertura per le informazioni correnti del programma premi/punti. |
+| [SaveOptions](./saveoptions) | Rappresenta le opzioni di salvataggio. |
+| [SecurityId](./securityid) | Le attività devono essere identificate in modo coerente per consentire alle applicazioni client di preparare report di investimento accurati su tutti gli account di investimento degli utenti, anche presso più istituzioni finanziarie. Al momento, né il nome di un'attività né il suo simbolo sono standardizzati. Pertanto, OFX utilizza i numeri CUSIP (un identificatore alfanumerico unico a 9 cifre) per identificare le attività. I numeri CUSIP sono disponibili per la stragrande maggioranza delle attività negoziate oggi, inclusi quelli senza simboli come le obbligazioni. Per un'attività che non dispone di un CUSIP, un'istituzione finanziaria deve seguire la procedura standard di assegnare un CUSIP utilizzando sé stessa come emittente per evitare conflitti con altri CUSIP. |
+| [SecurityListRequestMessageSetV1](./securitylistrequestmessagesetv1) | Classe del set di messaggi di richiesta dell'elenco di sicurezza versione 1. |
+| [SecurityListResponseMessageSetV1](./securitylistresponsemessagesetv1) | Classe del set di messaggi di risposta dell'elenco di sicurezza versione 1. |
+| [SignonRequestMessageSetV1](./signonrequestmessagesetv1) | Classe del set di messaggi di richiesta di accesso versione 1. |
+| [SignonResponseMessageSetV1](./signonresponsemessagesetv1) | Classe del set di messaggi di risposta di accesso versione 1. |
+| [SignupRequestMessageSetV1](./signuprequestmessagesetv1) | Classe del set di messaggi di richiesta di registrazione versione 1. |
+| [SignupResponseMessageSetV1](./signupresponsemessagesetv1) | Classe del set di messaggi di risposta di registrazione versione 1. |
+| [StatementTransaction](./statementtransaction) | Questa classe descrive una singola transazione. Identifica il tipo di transazione e la data in cui è stata registrata. La classe può anche fornire informazioni aggiuntive per aiutare il cliente a riconoscere la transazione: numero dell'assegno, nome del beneficiario e memo. La transazione può avere un Standard Industrial Code che il cliente può utilizzare per categorizzare la transazione. |
+| [Status](./status) | Classe di segnalazione degli errori. |
+| [Tax1098RequestMessageSetV1](./tax1098requestmessagesetv1) | Tax 1098 classe del set di messaggi di richiesta versione 1. |
+| [Tax1098ResponseMessageSetV1](./tax1098responsemessagesetv1) | Tax 1099 classe del set di messaggi di risposta versione 1. |
+| [Tax1099RequestMessageSetV1](./tax1099requestmessagesetv1) | Tax 1099 classe del set di messaggi di richiesta versione 1. |
+| [Tax1099ResponseMessageSetV1](./tax1099responsemessagesetv1) | Tax 1099 classe del set di messaggi di risposta versione 1. |
+| [TaxW2RequestMessageSetV1](./taxw2requestmessagesetv1) | Tax W2 classe del set di messaggi di richiesta versione 1. |
+| [TaxW2ResponseMessageSetV1](./taxw2responsemessagesetv1) | Tax W2 classe del set di messaggi di risposta versione 1. |
 | [TransferInfo](./transferinfo) | Questa classe identifica i conti che fanno parte del trasferimento, l'importo da trasferire e la data del trasferimento. |
-| [TransferProcessingStatus](./transferprocessingstatus) | Lo stato di elaborazione del trasferimento contiene lo stato di elaborazione corrente per un trasferimento. Questa classe ha lo scopo di descrivere le modifiche di stato al trasferimento associato dopo la creazione. |
-| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1) | Messaggi di richiesta bonifico impostato classe versione 1. |
-| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1) | Messaggi di risposta al bonifico impostato classe versione 1. |
+| [TransferProcessingStatus](./transferprocessingstatus) | Lo Stato di Elaborazione del Trasferimento contiene lo stato di elaborazione corrente per un trasferimento. Questa classe è destinata a descrivere le modifiche di stato del trasferimento associato dopo la creazione. |
+| [WireTransferRequestMessageSetV1](./wiretransferrequestmessagesetv1) | Wire transfer classe del set di messaggi di richiesta versione 1. |
+| [WireTransferResponseMessageSetV1](./wiretransferresponsemessagesetv1) | Wire transfer classe del set di messaggi di risposta versione 1. |
 ## Enumerazione
 
 | Enumerazione | Descrizione |
 | --- | --- |
-| [AccountClassificationEnum](./accountclassificationenum) | Tipo classificazione account enum. |
-| [AccountEnum](./accountenum) | Il tipo di conto enum. |
-| [BalanceEnum](./balanceenum) | Tipo di saldo enum |
-| [CheckSupportEnum](./checksupportenum) | Verifica supporto enum. |
-| [CorrectiveActionEnum](./correctiveactionenum) | Azione correttiva enum. |
-| [CurrencyEnum](./currencyenum) | Enumerazione degli identificatori di valuta, basata su ISO-4217. |
-| [FrequencyEnum](./frequencyenum) | Tipo di frequenza enum. |
-| [HolderTypeEnum](./holdertypeenum) | Tipo titolare conto enum. |
-| [ImageRefTypeEnum](./imagereftypeenum) | Tipo di riferimento immagine enum. |
-| [ImageTypeEnum](./imagetypeenum) | Tipo di immagine enum. |
-| [Investment401kSourceEnum](./investment401ksourceenum) | Per conti 401(k), fonte di denaro tipo enum. |
-| [InvestmentAccountEnum](./investmentaccountenum) | Tipo di conto investimento enum. |
-| [InvestmentFrequencyEnum](./investmentfrequencyenum) | Tipo di frequenza di investimento enum. |
-| [LanguageEnum](./languageenum) | Enumerazione lingua |
-| [LoanAccountEnum](./loanaccountenum) | Tipo di conto prestito enum |
-| [LoanFrequencyEnum](./loanfrequencyenum) | Frequenza prestito enum. |
-| [LoanPaymentEnum](./loanpaymentenum) | Tipo di pagamento del prestito enum. |
-| [LoanRateEnum](./loanrateenum) | Tipo di tasso di prestito enum. |
-| [LoanTypeEnum](./loantypeenum) | Tipo di prestito enum. |
-| [OfxExceptionType](./ofxexceptiontype) | Tipo eccezione Ofx enum. |
-| [OfxVersionEnum](./ofxversionenum) | Versione Ofx enum. |
-| [ServiceStatus2Enum](./servicestatus2enum) | Stato del servizio di presentazione fatture enum. |
-| [ServiceStatusEnum](./servicestatusenum) | Stato servizio enum |
-| [SeverityEnum](./severityenum) | Severità enum. |
-| [TransactionEnum](./transactionenum) | Tipo di transazione enum. |
-| [TransferStatusEnum](./transferstatusenum) | Trasferimento valori di stato elaborazione enum. |
-| [UsProductEnum](./usproductenum) | classifica gli account in base al tipo di account. |
+| [AccountClassificationEnum](./accountclassificationenum) | Enum del tipo di classificazione del conto. |
+| [AccountEnum](./accountenum) | Enum del tipo di conto. |
+| [BalanceEnum](./balanceenum) | Enum del tipo di saldo |
+| [CheckSupportEnum](./checksupportenum) | Enum del supporto dei controlli. |
+| [CorrectiveActionEnum](./correctiveactionenum) | Enum dell'azione correttiva. |
+| [CurrencyEnum](./currencyenum) | Enum degli identificatori di valuta, basato su ISO-4217. |
+| [FrequencyEnum](./frequencyenum) | Enum del tipo di frequenza. |
+| [HolderTypeEnum](./holdertypeenum) | Enum del tipo di intestatario del conto. |
+| [ImageRefTypeEnum](./imagereftypeenum) | Enum del tipo di riferimento immagine. |
+| [ImageTypeEnum](./imagetypeenum) | Enum del tipo di immagine. |
+| [Investment401kSourceEnum](./investment401ksourceenum) | Enum del tipo di fonte di denaro per i conti 401(k). |
+| [InvestmentAccountEnum](./investmentaccountenum) | Enum del tipo di conto di investimento. |
+| [InvestmentFrequencyEnum](./investmentfrequencyenum) | Enum del tipo di frequenza di investimento. |
+| [LanguageEnum](./languageenum) | Enum della lingua. |
+| [LoanAccountEnum](./loanaccountenum) | Enum del tipo di conto di prestito. |
+| [LoanFrequencyEnum](./loanfrequencyenum) | Enum della frequenza del prestito. |
+| [LoanPaymentEnum](./loanpaymentenum) | Enum del tipo di pagamento del prestito. |
+| [LoanRateEnum](./loanrateenum) | Enum del tipo di tasso del prestito. |
+| [LoanTypeEnum](./loantypeenum) | Enum del tipo di prestito. |
+| [OfxExceptionType](./ofxexceptiontype) | Enum del tipo di eccezione OFX. |
+| [OfxVersionEnum](./ofxversionenum) | Enum della versione OFX. |
+| [ServiceStatus2Enum](./servicestatus2enum) | Enum dello stato del servizio di presentazione delle fatture. |
+| [ServiceStatusEnum](./servicestatusenum) | Enum dello stato del servizio |
+| [SeverityEnum](./severityenum) | Enum della gravità. |
+| [TransactionEnum](./transactionenum) | Enum del tipo di transazione. |
+| [TransferStatusEnum](./transferstatusenum) | Enum dei valori di stato dell'elaborazione dei trasferimenti. |
+| [UsProductEnum](./usproductenum) | classifica i conti in base al loro tipo di conto. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NON MODIFICARE: generato da xmldocmd per Aspose.Finance.dll -->

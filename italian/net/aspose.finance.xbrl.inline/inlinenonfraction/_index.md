@@ -1,14 +1,14 @@
 ---
-title: InlineNonfraction
-second_title: Aspose.Finance per .NET API Reference
-description: Questa classe è per lelemento numerico XBRL che non è fractionItemType nel documento XBRL inline.
+title: "InlineNonfraction"
+second_title: "Riferimento API Aspose.Finance per .NET"
+description: "Questa classe è per l'elemento numerico XBRL che non è di tipo fractionItemType in un documento XBRL inline."
 type: docs
-weight: 7700
+weight: 7740
 url: /it/net/aspose.finance.xbrl.inline/inlinenonfraction/
 ---
 ## InlineNonfraction class
 
-Questa classe è per l'elemento numerico XBRL che non è fractionItemType nel documento XBRL inline.
+Questa classe è per l'elemento numerico XBRL che non è di tipo fractionItemType in un documento XBRL inline.
 
 ```csharp
 public class InlineNonfraction : InlineFact
@@ -18,28 +18,28 @@ public class InlineNonfraction : InlineFact
 
 | Nome | Descrizione |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonfraction/contextref) { get; set; } | Ottiene o imposta il riferimento a[`Context`](../../aspose.finance.xbrl/context) del[`InlineNonfraction`](../inlinenonfraction) . |
-| [Decimals](../../aspose.finance.xbrl.inline/inlinenonfraction/decimals) { get; set; } | Ottiene o imposta il decimale di[`InlineNonfraction`](../inlinenonfraction) . |
-| [Format](../../aspose.finance.xbrl.inline/inlinenonfraction/format) { get; set; } | Ottiene o imposta il formato del file[`InlineNonfraction`](../inlinenonfraction) . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Ottiene o imposta se questo fatto è nascosto. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Ottiene o imposta l'id del fatto inline. |
-| [InfiniteDecimals](../../aspose.finance.xbrl.inline/inlinenonfraction/infinitedecimals) { get; set; } | Ottiene o imposta se ha decimali infiniti. |
+| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonfraction/contextref) { get; set; } | Ottiene o imposta il riferimento al [`Context`](../../aspose.finance.xbrl/context) di [`InlineNonfraction`](../inlinenonfraction). |
+| [Decimals](../../aspose.finance.xbrl.inline/inlinenonfraction/decimals) { get; set; } | Ottiene o imposta il decimale di [`InlineNonfraction`](../inlinenonfraction). |
+| [Format](../../aspose.finance.xbrl.inline/inlinenonfraction/format) { get; set; } | Ottiene o imposta il formato di [`InlineNonfraction`](../inlinenonfraction). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Ottiene o imposta se questo fact è nascosto. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Ottiene o imposta l'id del fact inline. |
+| [InfiniteDecimals](../../aspose.finance.xbrl.inline/inlinenonfraction/infinitedecimals) { get; set; } | Ottiene o imposta se ha un decimale infinito. |
 | [InfinitePrecision](../../aspose.finance.xbrl.inline/inlinenonfraction/infiniteprecision) { get; set; } | Ottiene o imposta se ha una precisione infinita. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Ottiene o imposta il nome completo del fatto inline. |
-| [Order](../../aspose.finance.xbrl.inline/inlinenonfraction/order) { get; set; } | Ottiene o imposta l'ordine di[`InlineNonfraction`](../inlinenonfraction) . |
-| [Precision](../../aspose.finance.xbrl.inline/inlinenonfraction/precision) { get; set; } | Ottiene o imposta la precisione di[`InlineNonfraction`](../inlinenonfraction) . |
-| [Scale](../../aspose.finance.xbrl.inline/inlinenonfraction/scale) { get; set; } | Ottiene o imposta la scala di[`InlineNonfraction`](../inlinenonfraction) . |
-| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept) { get; } | Ottiene il concetto di[`InlineNonfraction`](../inlinenonfraction) . |
-| [Sign](../../aspose.finance.xbrl.inline/inlinenonfraction/sign) { get; set; } | Ottiene o imposta il segno di[`InlineNonfraction`](../inlinenonfraction) . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinenonfraction/targetid) { get; set; } | Ottiene o imposta l'ID di destinazione di[`InlineNonfraction`](../inlinenonfraction) . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonfraction/tuplerefid) { get; set; } | Ottiene o imposta l'ID di riferimento della tupla di[`InlineNonfraction`](../inlinenonfraction) . |
-| [UnitRef](../../aspose.finance.xbrl.inline/inlinenonfraction/unitref) { get; set; } | Ottiene o imposta il riferimento a[`Unit`](../../aspose.finance.xbrl/unit) del[`InlineNonfraction`](../inlinenonfraction) . |
-| [Value](../../aspose.finance.xbrl.inline/inlinenonfraction/value) { get; set; } | Ottiene o imposta il valore di[`InlineNonfraction`](../inlinenonfraction) . |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Ottiene o imposta il nome qualificato del fact inline. |
+| [Order](../../aspose.finance.xbrl.inline/inlinenonfraction/order) { get; set; } | Ottiene o imposta l'ordine di [`InlineNonfraction`](../inlinenonfraction). |
+| [Precision](../../aspose.finance.xbrl.inline/inlinenonfraction/precision) { get; set; } | Ottiene o imposta la precisione di [`InlineNonfraction`](../inlinenonfraction). |
+| [Scale](../../aspose.finance.xbrl.inline/inlinenonfraction/scale) { get; set; } | Ottiene o imposta la scala di [`InlineNonfraction`](../inlinenonfraction). |
+| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonfraction/schemaconcept) { get; } | Ottiene il concetto del [`InlineNonfraction`](../inlinenonfraction). |
+| [Sign](../../aspose.finance.xbrl.inline/inlinenonfraction/sign) { get; set; } | Ottiene o imposta il segno di [`InlineNonfraction`](../inlinenonfraction). |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinenonfraction/targetid) { get; set; } | Ottiene o imposta l'id di destinazione di [`InlineNonfraction`](../inlinenonfraction). |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonfraction/tuplerefid) { get; set; } | Ottiene o imposta l'id di riferimento della tupla di [`InlineNonfraction`](../inlinenonfraction). |
+| [UnitRef](../../aspose.finance.xbrl.inline/inlinenonfraction/unitref) { get; set; } | Ottiene o imposta il riferimento al [`Unit`](../../aspose.finance.xbrl/unit) di [`InlineNonfraction`](../inlinenonfraction). |
+| [Value](../../aspose.finance.xbrl.inline/inlinenonfraction/value) { get; set; } | Ottiene o imposta il valore di [`InlineNonfraction`](../inlinenonfraction). |
 
-### Guarda anche
+### Vedi anche
 
 * class [InlineFact](../inlinefact)
-* spazio dei nomi [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
-* assemblea [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Finance.dll -->
+<!-- NON MODIFICARE: generato da xmldocmd per Aspose.Finance.dll -->
