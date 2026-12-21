@@ -1,24 +1,24 @@
 ---
-title: BillTableStructureTransactionRequest.BillTableStructureRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillTableStructureTransactionRequest 財産. を取得または設定しますBillTableStructureRequest.
+title: "BillTableStructureRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillTableStructureRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructurerequest/
 ---
 ## BillTableStructureTransactionRequest.BillTableStructureRequest property
 
-を取得または設定します`BillTableStructureRequest`.
+`BillTableStructureRequest` を取得または設定します。
 
 ```csharp
 public BillTableStructureRequest BillTableStructureRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillTableStructureRequest](../../billtablestructurerequest/)
-* class [BillTableStructureTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillTableStructureRequest](../../billtablestructurerequest)
+* class [BillTableStructureTransactionRequest](../../billtablestructuretransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: PayeeTransactionRequest.PayeeTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますPayeeTransactionRequestclass.
+title: "PayeeTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/payeetransactionrequest/payeetransactionrequest/
 ---
 ## PayeeTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`PayeeTransactionRequest`](../)class.
+[`PayeeTransactionRequest`](../../payeetransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PayeeTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [PayeeTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

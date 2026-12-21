@@ -1,23 +1,23 @@
 ---
-title: RecurringInterCancellationRequest.RecurringServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInterCancellationRequest 財産. サーバーによってキャンセルされるモデルに割り当てられた ID を取得または設定します
+title: "RecurringServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーがキャンセル対象のモデルに割り当てた ID を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintercancellationrequest/recurringserverid/
 ---
 ## RecurringInterCancellationRequest.RecurringServerId property
 
-サーバーによってキャンセルされるモデルに割り当てられた ID を取得または設定します。
+サーバーがキャンセル対象のモデルに割り当てた ID を取得または設定します。
 
 ```csharp
 public string RecurringServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInterCancellationRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInterCancellationRequest](../../recurringintercancellationrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class ContributionAmt
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.ContributionAmt クラス. 拠出金配分クラス.
+title: "ContributionAmt"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "拠出金額割り当てクラス。"
 type: docs
 weight: 2750
 url: /ja/net/aspose.finance.ofx.investment/contributionamt/
 ---
 ## ContributionAmt class
 
-拠出金配分クラス.
+拠出金額割り当てクラス。
 
 ```csharp
 public class ContributionAmt
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ContributionAmt](contributionamt/)() | の新しいインスタンスを初期化します`ContributionAmt`class. |
+| [ContributionAmt](contributionamt)() | [`ContributionAmt`](../contributionamt) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Type](../../aspose.finance.ofx.investment/contributionamt/type/) { get; set; } | 寄付金額タイプを取得または設定します。 |
-| [Value](../../aspose.finance.ofx.investment/contributionamt/value/) { get; set; } | 値を取得または設定します。 |
+| [Type](../../aspose.finance.ofx.investment/contributionamt/type) { get; set; } | 拠出金額のタイプを取得または設定します。 |
+| [Value](../../aspose.finance.ofx.investment/contributionamt/value) { get; set; } | 値を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

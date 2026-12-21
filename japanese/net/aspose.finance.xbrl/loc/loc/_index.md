@@ -1,28 +1,28 @@
 ---
-title: Loc.Loc
-second_title: Aspose.Finance for .NET API リファレンス
-description: Loc コンストラクタ. の新しいインスタンスを初期化しますLocclass.
+title: "Loc"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Locaspose.finance.xbrl/loc クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/loc/loc/
 ---
 ## Loc constructor
 
-の新しいインスタンスを初期化します[`Loc`](../)class.
+[`Loc`](../../loc) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Loc(string href, string label)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| href | String | href URI。 |
-| label | String | ラベル。 |
+| href | String | href の URIです。 |
+| label | String | ラベルです。 |
 
-### 関連項目
+### 参照
 
-* class [Loc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../loc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* namespace [Aspose.Finance.Xbrl](../../loc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

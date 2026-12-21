@@ -1,7 +1,7 @@
 ---
-title: Item.Precision
-second_title: Aspose.Finance for .NET API リファレンス
-description: Item 財産. 精度を取得または設定します
+title: "Precision"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "精度を取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl/item/precision/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/item/precision/
 public int Precision { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Item](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../item/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

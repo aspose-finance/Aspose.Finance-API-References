@@ -1,23 +1,23 @@
 ---
-title: MutualFundInfo.Yield
-second_title: Aspose.Finance for .NET API リファレンス
-description: MutualFundInfo 財産. ファンドの資産の一部として報告された現在の利回りを取得または設定します
+title: "Yield"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ファンド資産の一部として報告される現在の利回りを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.securitieslist/mutualfundinfo/yield/
 ---
 ## MutualFundInfo.Yield property
 
-ファンドの資産の一部として報告された現在の利回りを取得または設定します。
+ファンドの資産の一部として報告される現在の利回りを取得または設定します。
 
 ```csharp
 public string Yield { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MutualFundInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MutualFundInfo](../../mutualfundinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../mutualfundinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

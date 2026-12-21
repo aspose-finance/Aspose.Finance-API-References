@@ -1,24 +1,24 @@
 ---
-title: IntraSyncRequest.IntraTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraSyncRequest 財産. のコレクションを取得または設定しますIntraTransactionRequest.
+title: "IntraTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraTransactionRequestaspose.finance.ofx.bank/intratransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/intrasyncrequest/intratransactionrequests/
 ---
 ## IntraSyncRequest.IntraTransactionRequests property
 
-のコレクションを取得または設定します[`IntraTransactionRequest`](../../intratransactionrequest/).
+[`IntraTransactionRequest`](../../intratransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<IntraTransactionRequest> IntraTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraTransactionRequest](../../intratransactionrequest/)
-* class [IntraSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intrasyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraTransactionRequest](../../intratransactionrequest)
+* class [IntraSyncRequest](../../intrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

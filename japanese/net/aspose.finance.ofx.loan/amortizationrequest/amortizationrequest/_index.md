@@ -1,23 +1,23 @@
 ---
-title: AmortizationRequest.AmortizationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationRequest コンストラクタ. の新しいインスタンスを初期化しますAmortizationRequestclass.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AmortizationRequestaspose.finance.ofx.loan/amortizationrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.loan/amortizationrequest/amortizationrequest/
 ---
 ## AmortizationRequest constructor
 
-の新しいインスタンスを初期化します[`AmortizationRequest`](../)class.
+[`AmortizationRequest`](../../amortizationrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public AmortizationRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [AmortizationRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraSyncRequest.RecurringIntraSyncRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraSyncRequest コンストラクタ. の新しいインスタンスを初期化しますRecurringIntraSyncRequestclass.
+title: "RecurringIntraSyncRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringIntraSyncRequestaspose.finance.ofx.bank/recurringintrasyncrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintrasyncrequest/
 ---
 ## RecurringIntraSyncRequest constructor
 
-の新しいインスタンスを初期化します[`RecurringIntraSyncRequest`](../)class.
+`[`RecurringIntraSyncRequest`](../../recurringintrasyncrequest)` クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RecurringIntraSyncRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringIntraSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

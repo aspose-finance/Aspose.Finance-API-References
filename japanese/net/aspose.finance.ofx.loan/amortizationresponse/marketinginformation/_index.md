@@ -1,7 +1,7 @@
 ---
-title: AmortizationResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationResponse 財産. マーケティング情報を取得または設定します
+title: "MarketingInformation"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "マーケティング情報を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.loan/amortizationresponse/marketinginformation/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.loan/amortizationresponse/marketinginformation/
 public string MarketingInformation { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AmortizationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

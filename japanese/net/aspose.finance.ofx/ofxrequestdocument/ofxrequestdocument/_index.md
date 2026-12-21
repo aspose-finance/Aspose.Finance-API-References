@@ -1,107 +1,65 @@
 ---
-title: OfxRequestDocument.OfxRequestDocument
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxRequestDocument コンストラクタ. の新しいインスタンスを初期化しますOfxRequestDocumentclass.
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-の新しいインスタンスを初期化します[`OfxRequestDocument`](../)class.
+[`OfxRequestDocument`](../../ofxrequestdocument) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public OfxRequestDocument()
 ```
 
-### 関連項目
+### 参照
 
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string) {#constructor_3}
+## OfxRequestDocument(string) {#constructor_1}
 
-の新しいインスタンスを初期化します[`OfxRequestDocument`](../)class.
+[`OfxRequestDocument`](../../ofxrequestdocument) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public OfxRequestDocument(string fileName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | ofx ファイル名。 |
+| fileName | String | ofx ファイル名です。 |
 
-### 関連項目
+### 参照
 
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(Stream) {#constructor_1}
+## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-の新しいインスタンスを初期化します[`OfxRequestDocument`](../)class.
-
-```csharp
-public OfxRequestDocument(Stream stream)
-```
-
-| パラメータ | タイプ | 説明 |
-| --- | --- | --- |
-| stream | Stream | ofx ファイル ストリーム。 |
-
-### 関連項目
-
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
-
----
-
-## OfxRequestDocument(string, LoadOptions) {#constructor_4}
-
-の新しいインスタンスを初期化します[`OfxRequestDocument`](../)class.
+[`OfxRequestDocument`](../../ofxrequestdocument) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fileName | String | ofx ファイル名。 |
-| options | LoadOptions | 読み込みオプション。 |
+| fileName | String | ofx ファイル名です。 |
+| options | LoadOptions | ロード オプションです。 |
 
-### 関連項目
+### 参照
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxRequestDocument(Stream, LoadOptions) {#constructor_2}
-
-の新しいインスタンスを初期化します[`OfxRequestDocument`](../)class.
-
-```csharp
-public OfxRequestDocument(Stream stream, LoadOptions options)
-```
-
-| パラメータ | タイプ | 説明 |
-| --- | --- | --- |
-| stream | Stream | ファイル ストリーム。 |
-| options | LoadOptions | 読み込みオプション。 |
-
-### 関連項目
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* 組み立て [Aspose.Finance](../../../)
-
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

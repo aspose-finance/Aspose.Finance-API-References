@@ -1,14 +1,14 @@
 ---
-title: Enum OfxExceptionType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.OfxExceptionType 列挙. Ofx 例外タイプ enum.
+title: "OfxExceptionType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFX例外タイプ列挙型。"
 type: docs
 weight: 4210
 url: /ja/net/aspose.finance.ofx/ofxexceptiontype/
 ---
 ## OfxExceptionType enumeration
 
-Ofx 例外タイプ enum.
+OFX例外タイプ列挙型。
 
 ```csharp
 public enum OfxExceptionType
@@ -16,13 +16,13 @@ public enum OfxExceptionType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| FileFormat | `0` | ファイル形式関連の例外. |
+| FileFormat | `0` | ファイル形式に関連する例外です。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Class XbrlException
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.XbrlException クラス. Aspose.Finance.Xbrl 指定のエラーが発生した場合にスローされる例外
+title: "XbrlException"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Aspose.Finance.Xbrl で指定されたエラーが発生したときにスローされる例外です。"
 type: docs
 weight: 8230
 url: /ja/net/aspose.finance.xbrl/xbrlexception/
 ---
 ## XbrlException class
 
-Aspose.Finance.Xbrl 指定のエラーが発生した場合にスローされる例外。
+Aspose.Finance.Xbrl で指定されたエラーが発生したときにスローされる例外です。
 
 ```csharp
 public class XbrlException : ApplicationException
@@ -18,11 +18,11 @@ public class XbrlException : ApplicationException
 
 | 名前 | 説明 |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl/xbrlexception/code/) { get; } | カスタム例外コードを表します。 |
+| [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | カスタム例外コードを表します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

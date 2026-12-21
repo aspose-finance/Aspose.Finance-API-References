@@ -1,23 +1,23 @@
 ---
-title: IncPosition.IncPosition
-second_title: Aspose.Finance for .NET API リファレンス
-description: IncPosition コンストラクタ. の新しいインスタンスを初期化しますIncPositionclass.
+title: "IncPosition"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IncPositionaspose.finance.ofx.investment/incposition クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/incposition/incposition/
 ---
 ## IncPosition constructor
 
-の新しいインスタンスを初期化します[`IncPosition`](../)class.
+[`IncPosition`](../../incposition) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public IncPosition()
 ```
 
-### 関連項目
+### 参照
 
-* class [IncPosition](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../incposition/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IncPosition](../../incposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../incposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

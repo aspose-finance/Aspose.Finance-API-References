@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.RoleReferences
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 財産. のコレクションを取得または設定しますRoleReference XBRL インスタンス内のオブジェクト.
+title: "ロール参照"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL インスタンス内の RoleReferenceaspose.finance.xbrl/rolereference オブジェクトのコレクションを取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/rolereferences/
 ---
 ## XbrlInstance.RoleReferences property
 
-のコレクションを取得または設定します[`RoleReference`](../../rolereference/) XBRL インスタンス内のオブジェクト.
+XBRL インスタンス内の [`RoleReference`](../../rolereference) オブジェクトのコレクションを取得または設定します。
 
 ```csharp
 public List<RoleReference> RoleReferences { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RoleReference](../../rolereference/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleReference](../../rolereference)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

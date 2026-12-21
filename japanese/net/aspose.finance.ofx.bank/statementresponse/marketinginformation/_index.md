@@ -1,7 +1,7 @@
 ---
-title: StatementResponse.MarketingInformation
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse 財産. マーケティング情報を取得または設定します
+title: "MarketingInformation"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "マーケティング情報を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/marketinginformation/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.bank/statementresponse/marketinginformation/
 public string MarketingInformation { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

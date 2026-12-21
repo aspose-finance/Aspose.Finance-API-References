@@ -1,24 +1,24 @@
 ---
-title: InterTransferMessageSetV1.TransferProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterTransferMessageSetV1 財産. を取得または設定しますTransferProfile.
+title: "TransferProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。TransferProfileaspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile/
 ---
 ## InterTransferMessageSetV1.TransferProfile property
 
-を取得または設定します`TransferProfile`.
+取得または設定します。`TransferProfile`。
 
 ```csharp
 public TransferProfile TransferProfile { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProfile](../../transferprofile/)
-* class [InterTransferMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

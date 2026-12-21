@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransactionResponse.AmortizationResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationTransactionResponse 財産. を取得または設定しますAmortizationResponse.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AmortizationResponseaspose.finance.ofx.loan/amortizationtransactionresponse/amortizationresponse を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizationresponse/
 ---
 ## AmortizationTransactionResponse.AmortizationResponse property
 
-を取得または設定します`AmortizationResponse`.
+`AmortizationResponse` を取得または設定します。
 
 ```csharp
 public AmortizationResponse AmortizationResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AmortizationResponse](../../amortizationresponse/)
-* class [AmortizationTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* class [AmortizationTransactionResponse](../../amortizationtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

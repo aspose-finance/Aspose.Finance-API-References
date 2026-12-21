@@ -1,23 +1,23 @@
 ---
-title: LoanTransactionAmount.PrincipalAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanTransactionAmount 財産. 元金に適用される支払い額を取得または設定します
+title: "元本金額"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "元本に適用される支払額を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/loantransactionamount/principalamount/
 ---
 ## LoanTransactionAmount.PrincipalAmount property
 
-元金に適用される支払い額を取得または設定します。
+元本に適用される支払額を取得または設定します。
 
 ```csharp
 public string PrincipalAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanTransactionAmount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loantransactionamount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* namespace [Aspose.Finance.Ofx](../../loantransactionamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

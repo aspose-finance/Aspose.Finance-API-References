@@ -1,24 +1,24 @@
 ---
-title: BankMessageSetV1.InvalidAccountTypes
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankMessageSetV1 財産. サポートされていないアカウント タイプのコレクションを取得または設定します
+title: "InvalidAccountTypes"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定できる、サポートされていない口座タイプのコレクション。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/
 ---
 ## BankMessageSetV1.InvalidAccountTypes property
 
-サポートされていないアカウント タイプのコレクションを取得または設定します。
+取得または設定できる、サポートされていない口座タイプのコレクション。
 
 ```csharp
 public List<AccountEnum> InvalidAccountTypes { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [AccountEnum](../../../aspose.finance.ofx/accountenum/)
-* class [BankMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [AccountEnum](../../../aspose.finance.ofx/accountenum)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

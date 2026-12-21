@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementRequest.IncTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementRequest 財産. を取得または設定しますIncTransaction.
+title: "IncTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します IncTransactionaspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/inctransaction/
 ---
 ## CreditCardStatementRequest.IncTransaction property
 
-を取得または設定します`IncTransaction`.
+`IncTransaction` を取得または設定します。
 
 ```csharp
 public IncTransaction IncTransaction { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IncTransaction](../../../aspose.finance.ofx/inctransaction/)
-* class [CreditCardStatementRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IncTransaction](../../../aspose.finance.ofx/inctransaction)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,34 +1,34 @@
 ---
-title: Class MailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Email.MailRequest クラス. 電子メール メッセージ リクエスト クラス.
+title: "MailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "メールメッセージ リクエスト クラスです。"
 type: docs
 weight: 2160
 url: /ja/net/aspose.finance.ofx.email/mailrequest/
 ---
 ## MailRequest class
 
-電子メール メッセージ リクエスト クラス.
+メールメッセージ リクエスト クラスです。
 
 ```csharp
 public class MailRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MailRequest](mailrequest/)() | の新しいインスタンスを初期化します`MailRequest`class. |
+| [MailRequest](mailrequest)() | 新しいインスタンスを初期化します [`MailRequest`](../mailrequest) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.email/mailrequest/mail/) { get; set; } | を取得または設定します[`Mail`](./mail/). |
+| [Mail](../../aspose.finance.ofx.email/mailrequest/mail) { get; set; } | [`Mail`](./mail) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Email](../../aspose.finance.ofx.email)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

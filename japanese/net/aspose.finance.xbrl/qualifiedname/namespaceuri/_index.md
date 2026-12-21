@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.NamespaceUri
-second_title: Aspose.Finance for .NET API リファレンス
-description: QualifiedName 財産. 修飾名の名前空間 URI を取得または設定します
+title: "名前空間URI"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "修飾名の名前空間 URI を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/qualifiedname/namespaceuri/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/qualifiedname/namespaceuri/
 public string NamespaceUri { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [QualifiedName](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../qualifiedname/)
-* 組み立て [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

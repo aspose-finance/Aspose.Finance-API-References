@@ -1,45 +1,45 @@
 ---
-title: Class Income
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.Income クラス. 投資所得区分.
+title: "収入"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資収入クラス。"
 type: docs
 weight: 2880
 url: /ja/net/aspose.finance.ofx.investment/income/
 ---
 ## Income class
 
-投資所得区分.
+投資収入クラス。
 
 ```csharp
 public class Income : AbstractInvestmentTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Income](income/)() | の新しいインスタンスを初期化します`Income`class. |
+| [Income](income)() | 新しい [`Income`](../income) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/income/currency/) { get; set; } | を取得または設定します[`Currency`](./currency/). |
-| [IncomeType](../../aspose.finance.ofx.investment/income/incometype/) { get; set; } | 投資収入の種類を取得または設定します。 |
-| [Investment401kSource](../../aspose.finance.ofx.investment/income/investment401ksource/) { get; set; } | このトランザクションの資金源を取得または設定します。 |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | を取得または設定します[`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction/). |
-| [OriginCurrency](../../aspose.finance.ofx.investment/income/origincurrency/) { get; set; } | 原点を取得または設定します[`Currency`](./currency/). |
-| [SecurityId](../../aspose.finance.ofx.investment/income/securityid/) { get; set; } | を取得または設定します[`SecurityId`](./securityid/). |
-| [SubAccountFund](../../aspose.finance.ofx.investment/income/subaccountfund/) { get; set; } | トランザクションのお金がどこから来たか、またはどこに行くかを取得または設定します. |
-| [SubAccountSecurity](../../aspose.finance.ofx.investment/income/subaccountsecurity/) { get; set; } | 証券のサブ口座タイプを取得または設定します。 |
-| [TaxExempt](../../aspose.finance.ofx.investment/income/taxexempt/) { get; set; } | 免税取引かどうかを取得または設定します。 |
-| [Total](../../aspose.finance.ofx.investment/income/total/) { get; set; } | トランザクションの合計を取得または設定します。 |
-| [Withholding](../../aspose.finance.ofx.investment/income/withholding/) { get; set; } | 連邦税の源泉徴収を取得または設定します。 |
+| [Currency](../../aspose.finance.ofx.investment/income/currency) { get; set; } | [`Currency`](./currency) を取得または設定します。 |
+| [IncomeType](../../aspose.finance.ofx.investment/income/incometype) { get; set; } | 投資収入のタイプを取得または設定します。 |
+| [Investment401kSource](../../aspose.finance.ofx.investment/income/investment401ksource) { get; set; } | この取引の資金源を取得または設定します。 |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](../abstractinvestmenttransaction/investmenttransaction) を取得または設定します。 |
+| [OriginCurrency](../../aspose.finance.ofx.investment/income/origincurrency) { get; set; } | 元となる [`Currency`](./currency) を取得または設定します。 |
+| [SecurityId](../../aspose.finance.ofx.investment/income/securityid) { get; set; } | [`SecurityId`](./securityid) を取得または設定します。 |
+| [SubAccountFund](../../aspose.finance.ofx.investment/income/subaccountfund) { get; set; } | 取引の資金がどこから来て、どこへ行くかを取得または設定します。 |
+| [SubAccountSecurity](../../aspose.finance.ofx.investment/income/subaccountsecurity) { get; set; } | 証券のサブアカウントタイプを取得または設定します。 |
+| [TaxExempt](../../aspose.finance.ofx.investment/income/taxexempt) { get; set; } | 税免除取引かどうかを取得または設定します。 |
+| [Total](../../aspose.finance.ofx.investment/income/total) { get; set; } | 取引合計を取得または設定します。 |
+| [Withholding](../../aspose.finance.ofx.investment/income/withholding) { get; set; } | 連邦税の源泉徴収額を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentTransaction](../abstractinvestmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

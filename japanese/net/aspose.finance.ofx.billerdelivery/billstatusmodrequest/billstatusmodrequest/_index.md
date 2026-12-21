@@ -1,23 +1,23 @@
 ---
-title: BillStatusModRequest.BillStatusModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillStatusModRequest コンストラクタ. の新しいインスタンスを初期化しますBillStatusModRequestclass.
+title: "BillStatusModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BillStatusModRequestaspose.finance.ofx.billerdelivery/billstatusmodrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatusmodrequest/billstatusmodrequest/
 ---
 ## BillStatusModRequest constructor
 
-の新しいインスタンスを初期化します[`BillStatusModRequest`](../)class.
+[`BillStatusModRequest`](../../billstatusmodrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public BillStatusModRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillStatusModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillStatusModRequest](../../billstatusmodrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

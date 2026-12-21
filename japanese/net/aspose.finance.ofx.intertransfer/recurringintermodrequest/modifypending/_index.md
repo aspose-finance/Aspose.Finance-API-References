@@ -1,23 +1,23 @@
 ---
-title: RecurringInterModRequest.ModifyPending
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInterModRequest 財産. 修正保留フラグを取得または設定しますクライアントがこのフラグを設定した場合サーバーは保留中および将来の転送を変更する必要があります.
+title: "ModifyPending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します modify pending フラグ。クライアントがこのフラグを設定した場合、サーバーは保留中および将来の転送を変更しなければなりません。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/modifypending/
 ---
 ## RecurringInterModRequest.ModifyPending property
 
-修正保留フラグを取得または設定します。クライアントがこのフラグを設定した場合、サーバーは保留中および将来の転送を変更する必要があります.
+modify pending フラグを取得または設定します。クライアントがこのフラグを設定した場合、サーバーは保留中および将来の転送を変更しなければなりません。
 
 ```csharp
 public bool ModifyPending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInterModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInterModRequest](../../recurringintermodrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

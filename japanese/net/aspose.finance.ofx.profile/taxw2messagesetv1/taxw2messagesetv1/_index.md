@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSetV1.TaxW2MessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2MessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますTaxW2MessageSetV1class.
+title: "TaxW2MessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TaxW2MessageSetV1aspose.finance.ofx.profile/taxw2messagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxw2messagesetv1/
 ---
 ## TaxW2MessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`TaxW2MessageSetV1`](../)class.
+[`TaxW2MessageSetV1`](../../taxw2messagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public TaxW2MessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2MessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2MessageSetV1](../../taxw2messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: ChangeUserInfoRequest.PostalCode
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChangeUserInfoRequest 財産. 郵便番号を取得または設定します
+title: "郵便番号"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "郵便番号を取得または設定します。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.ofx.signup/changeuserinforequest/postalcode/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.signup/changeuserinforequest/postalcode/
 public string PostalCode { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChangeUserInfoRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

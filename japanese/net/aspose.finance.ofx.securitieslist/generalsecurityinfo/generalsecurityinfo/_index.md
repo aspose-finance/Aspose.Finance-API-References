@@ -1,23 +1,23 @@
 ---
-title: GeneralSecurityInfo.GeneralSecurityInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralSecurityInfo コンストラクタ. の新しいインスタンスを初期化しますGeneralSecurityInfoclass.
+title: "GeneralSecurityInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "GeneralSecurityInfoaspose.finance.ofx.securitieslist/generalsecurityinfo クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/generalsecurityinfo/
 ---
 ## GeneralSecurityInfo constructor
 
-の新しいインスタンスを初期化します[`GeneralSecurityInfo`](../)class.
+[`GeneralSecurityInfo`](../../generalsecurityinfo) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GeneralSecurityInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [GeneralSecurityInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

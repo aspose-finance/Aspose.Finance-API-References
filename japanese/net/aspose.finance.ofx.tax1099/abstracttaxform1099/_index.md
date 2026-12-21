@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTaxForm1099
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Tax1099.AbstractTaxForm1099 クラス. 税フォーム 1099 クラスの抽象基本クラス.
+title: "AbstractTaxForm1099"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税務フォーム 1099 クラスの抽象基底クラスです。"
 type: docs
 weight: 5890
 url: /ja/net/aspose.finance.ofx.tax1099/abstracttaxform1099/
 ---
 ## AbstractTaxForm1099 class
 
-税フォーム 1099 クラスの抽象基本クラス.
+税務フォーム 1099 クラスの抽象基底クラスです。
 
 ```csharp
 public abstract class AbstractTaxForm1099
@@ -18,14 +18,14 @@ public abstract class AbstractTaxForm1099
 
 | 名前 | 説明 |
 | --- | --- |
-| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected/) { get; set; } | 修正済みフォームかどうかを取得または設定します。 |
-| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid/) { get; set; } | ホスト サーバーによってフォームに割り当てられた ID を取得または設定します。 |
-| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear/) { get; set; } | このフォームの課税年度を取得または設定します。 |
-| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void/) { get; set; } | フォームが無効かどうかを取得または設定します。 |
+| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected) { get; set; } | これが修正済みのフォームかどうかを取得または設定します。 |
+| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid) { get; set; } | ホストサーバーがフォームに割り当てたIDを取得または設定します。 |
+| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | このフォームの課税年度を取得または設定します。 |
+| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | フォームが無効かどうかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

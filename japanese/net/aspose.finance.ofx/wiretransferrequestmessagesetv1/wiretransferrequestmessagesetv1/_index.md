@@ -1,23 +1,23 @@
 ---
-title: WireTransferRequestMessageSetV1.WireTransferRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireTransferRequestMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますWireTransferRequestMessageSetV1class.
+title: "WireTransferRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "WireTransferRequestMessageSetV1aspose.finance.ofx/wiretransferrequestmessagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiretransferrequestmessagesetv1/
 ---
 ## WireTransferRequestMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`WireTransferRequestMessageSetV1`](../)class.
+[`WireTransferRequestMessageSetV1`](../../wiretransferrequestmessagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public WireTransferRequestMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [WireTransferRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireTransferRequestMessageSetV1](../../wiretransferrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

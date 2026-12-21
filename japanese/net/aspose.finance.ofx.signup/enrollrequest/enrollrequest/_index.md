@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.EnrollRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollRequest コンストラクタ. の新しいインスタンスを初期化しますEnrollRequestclass.
+title: "EnrollRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "EnrollRequestaspose.finance.ofx.signup/enrollrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signup/enrollrequest/enrollrequest/
 ---
 ## EnrollRequest constructor
 
-の新しいインスタンスを初期化します[`EnrollRequest`](../)class.
+[`EnrollRequest`](../../enrollrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public EnrollRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [EnrollRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraModRequest.RecurringInstructions
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraModRequest 財産. を取得または設定しますRecurringInstructions.
+title: "RecurringInstructions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringInstructionsaspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions/
 ---
 ## RecurringIntraModRequest.RecurringInstructions property
 
-を取得または設定します`RecurringInstructions`.
+`RecurringInstructions` を取得または設定します。
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions/)
-* class [RecurringIntraModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
+* class [RecurringIntraModRequest](../../recurringintramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

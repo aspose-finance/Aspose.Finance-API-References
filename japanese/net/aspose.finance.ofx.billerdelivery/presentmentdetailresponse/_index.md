@@ -1,34 +1,34 @@
 ---
-title: Class PresentmentDetailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailResponse クラス. 請求明細応答クラス.
+title: "PresentmentDetailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求明細レスポンスクラス。"
 type: docs
 weight: 1640
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetailresponse/
 ---
 ## PresentmentDetailResponse class
 
-請求明細応答クラス.
+請求明細レスポンスクラス。
 
 ```csharp
 public class PresentmentDetailResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDetailResponse](presentmentdetailresponse/)() | の新しいインスタンスを初期化します`PresentmentDetailResponse`class. |
+| [PresentmentDetailResponse](presentmentdetailresponse)() | [`PresentmentDetailResponse`](../presentmentdetailresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails/) { get; set; } | のコレクションを取得または設定します[`PresentmentDetail`](../presentmentdetail/). |
+| [PresentmentDetails](../../aspose.finance.ofx.billerdelivery/presentmentdetailresponse/presentmentdetails) { get; set; } | [`PresentmentDetail`](../presentmentdetail) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

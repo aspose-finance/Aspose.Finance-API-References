@@ -1,14 +1,14 @@
 ---
-title: Class Fact
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Fact クラス. ファクトは単純である場合がありその場合それらの値は単純なコンテンツとして表現される必要があります. ファクトは複合的である場合がありますこの場合それらの値は他の単純および/または複合ファクトから構成されます 単純な事実はItem . 複合ファクトはTupleタプル.
+title: "事実"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Fact は単純である場合、その値は単純なコンテンツとして表現する必要があり、Fact は複合である場合、その値は他の単純または複合の Fact から構成されます。単純な Fact は Item./item を使用して表現されます。複合的な Fact は Tuple./tupletuple を使用して表現されます。"
 type: docs
 weight: 7650
 url: /ja/net/aspose.finance.xbrl/fact/
 ---
 ## Fact class
 
-ファクトは単純である場合があり、その場合、それらの値は単純なコンテンツとして表現される必要があります. ファクトは複合的である場合があります。この場合、それらの値は他の単純および/または複合ファクトから構成されます。 単純な事実は、[`Item`](../item/) . 複合ファクトは、[`Tuple`](../tuple/)タプル.
+Fact は単純である場合、その値は単純なコンテンツとして表現する必要があり、Fact は複合である場合、その値は他の単純または複合の Fact から構成されます。単純な Fact は [`Item`](../item) を使用して表現されます。複合的な Fact は [`Tuple`](../tuple)tuple を使用して表現されます。
 
 ```csharp
 public abstract class Fact
@@ -18,12 +18,12 @@ public abstract class Fact
 
 | 名前 | 説明 |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/fact/id/) { get; set; } | ファクトの ID を取得または設定します。 |
-| [Name](../../aspose.finance.xbrl/fact/name/) { get; set; } | ファクトの修飾名を取得または設定します。 |
+| [Id](../../aspose.finance.xbrl/fact/id) { get; set; } | Fact の id を取得または設定します。 |
+| [Name](../../aspose.finance.xbrl/fact/name) { get; set; } | Fact の修飾名を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

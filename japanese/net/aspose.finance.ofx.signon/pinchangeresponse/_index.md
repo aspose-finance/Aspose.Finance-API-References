@@ -1,35 +1,35 @@
 ---
-title: Class PinChangeResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signon.PinChangeResponse クラス. ユーザーパスワード変更応答クラス.
+title: "PinChangeResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "User password change response class."
 type: docs
 weight: 5410
 url: /ja/net/aspose.finance.ofx.signon/pinchangeresponse/
 ---
 ## PinChangeResponse class
 
-ユーザーパスワード変更応答クラス.
+User password change response class.
 
 ```csharp
 public class PinChangeResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PinChangeResponse](pinchangeresponse/)() | の新しいインスタンスを初期化します`PinChangeResponse`class. |
+| [PinChangeResponse](pinchangeresponse)() | 新しい [`PinChangeResponse`](../pinchangeresponse) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ChangedDate](../../aspose.finance.ofx.signon/pinchangeresponse/changeddate/) { get; set; } | パスワードが変更された日時を取得または設定します。 |
-| [UserId](../../aspose.finance.ofx.signon/pinchangeresponse/userid/) { get; set; } | ユーザー識別文字列を取得または設定します。 |
+| [ChangedDate](../../aspose.finance.ofx.signon/pinchangeresponse/changeddate) { get; set; } | 取得または設定: パスワードが変更された日時。 |
+| [UserId](../../aspose.finance.ofx.signon/pinchangeresponse/userid) { get; set; } | ユーザー識別文字列を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

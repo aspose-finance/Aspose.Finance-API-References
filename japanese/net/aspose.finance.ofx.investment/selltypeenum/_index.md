@@ -1,14 +1,14 @@
 ---
-title: Enum SellTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.SellTypeEnum 列挙. 販売タイプ enum.
+title: "SellTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "売却タイプ列挙型。"
 type: docs
 weight: 3550
 url: /ja/net/aspose.finance.ofx.investment/selltypeenum/
 ---
 ## SellTypeEnum enumeration
 
-販売タイプ enum.
+売却タイプ列挙型。
 
 ```csharp
 public enum SellTypeEnum
@@ -16,14 +16,14 @@ public enum SellTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| SELL | `0` | 売る |
+| SELL | `0` | 売却 |
 | SELLSHORT | `1` | 空売り |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

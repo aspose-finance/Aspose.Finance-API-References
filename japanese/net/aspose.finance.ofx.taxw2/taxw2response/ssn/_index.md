@@ -1,7 +1,7 @@
 ---
-title: TaxW2Response.SSN
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2Response 財産. 従業員の社会保障番号を取得または設定します
+title: "SSN"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "従業員の社会保障番号を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2response/ssn/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.taxw2/taxw2response/ssn/
 public string SSN { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2Response](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2response/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2Response](../../taxw2response)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

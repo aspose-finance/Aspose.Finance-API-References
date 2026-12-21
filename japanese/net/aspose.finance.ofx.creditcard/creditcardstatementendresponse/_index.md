@@ -1,36 +1,36 @@
 ---
-title: Class CreditCardStatementEndResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.CreditCard.CreditCardStatementEndResponse クラス. クレジット カード決算明細応答クラス.
+title: "CreditCardStatementEndResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クレジットカード締結明細レスポンスクラス。"
 type: docs
 weight: 1970
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/
 ---
 ## CreditCardStatementEndResponse class
 
-クレジット カード決算明細応答クラス.
+クレジットカード締結明細レスポンスクラス。
 
 ```csharp
 public class CreditCardStatementEndResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardStatementEndResponse](creditcardstatementendresponse/)() | の新しいインスタンスを初期化します`CreditCardStatementEndResponse`class. |
+| [CreditCardStatementEndResponse](creditcardstatementendresponse)() | [`CreditCardStatementEndResponse`](../creditcardstatementendresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount/) { get; set; } | の from を取得または設定します[`CreditCardAccount`](./creditcardaccount/). |
-| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings/) { get; set; } | のコレクションを取得または設定します[`CreditCardClosing`](../creditcardclosing/). |
-| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency/) { get; set; } | 終値情報に使用されるデフォルトの通貨を取得または設定します. |
+| [CreditCardAccount](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount) { get; set; } | [`CreditCardAccount`](./creditcardaccount) の from を取得または設定します。 |
+| [CreditCardClosings](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardclosings) { get; set; } | [`CreditCardClosing`](../creditcardclosing) のコレクションを取得または設定します。 |
+| [Currency](../../aspose.finance.ofx.creditcard/creditcardstatementendresponse/currency) { get; set; } | 締結情報に使用されるデフォルト通貨を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../aspose.finance.ofx.creditcard)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

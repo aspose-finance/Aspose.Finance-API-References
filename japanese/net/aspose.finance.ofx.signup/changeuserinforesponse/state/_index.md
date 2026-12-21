@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoResponse.State
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChangeUserInfoResponse 財産. 都道府県を取得または設定します
+title: "State"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "州または県を取得または設定します。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.ofx.signup/changeuserinforesponse/state/
 ---
 ## ChangeUserInfoResponse.State property
 
-都道府県を取得または設定します。
+州または県を取得または設定します。
 
 ```csharp
 public string State { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChangeUserInfoResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: TransferProcessingStatus.TransferProcessingDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: TransferProcessingStatus 財産. 転送処理日を取得または設定します
+title: "TransferProcessingDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "転送処理日付を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingdate/
 ---
 ## TransferProcessingStatus.TransferProcessingDate property
 
-転送処理日を取得または設定します。
+転送処理日付を取得または設定します。
 
 ```csharp
 public string TransferProcessingDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProcessingStatus](../)
-* 名前空間 [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,34 +1,34 @@
 ---
-title: Class SecurityList
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityList クラス. セキュリティ リスト リクエスト クラス.
+title: "SecurityList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券リスト要求クラスです。"
 type: docs
 weight: 5160
 url: /ja/net/aspose.finance.ofx.securitieslist/securitylist/
 ---
 ## SecurityList class
 
-セキュリティ リスト リクエスト クラス.
+証券リスト要求クラスです。
 
 ```csharp
 public class SecurityList
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityList](securitylist/)() | の新しいインスタンスを初期化します`SecurityList`class. |
+| [SecurityList](securitylist)() | 新しい[`SecurityList`](../securitylist)クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos/) { get; set; } | のコレクションを取得または設定します[`MutualFundInfo`](../mutualfundinfo/)また[`StockInfo`](../stockinfo/)また[`OptionInfo`](../optioninfo/)また[`DebtInfo`](../debtinfo/)また[`OtherInfo`](../otherinfo/). |
+| [SecurityInfos](../../aspose.finance.ofx.securitieslist/securitylist/securityinfos) { get; set; } | `[`MutualFundInfo`](../mutualfundinfo)`, `[`StockInfo`](../stockinfo)`, `[`OptionInfo`](../optioninfo)`, `[`DebtInfo`](../debtinfo)`, `[`OtherInfo`](../otherinfo)` のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

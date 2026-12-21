@@ -1,23 +1,23 @@
 ---
-title: Document.Document
-second_title: Aspose.Finance for .NET API リファレンス
-description: Document コンストラクタ. デフォルトのコンストラクター
+title: "Document"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "デフォルトコンストラクタです。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.dom/document/document/
 ---
 ## Document constructor
 
-デフォルトのコンストラクター。
+デフォルトコンストラクタです。
 
 ```csharp
 public Document()
 ```
 
-### 関連項目
+### 参照
 
-* class [Document](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../document/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

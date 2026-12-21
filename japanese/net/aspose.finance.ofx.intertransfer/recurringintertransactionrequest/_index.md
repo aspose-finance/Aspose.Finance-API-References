@@ -1,39 +1,39 @@
 ---
-title: Class RecurringInterTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterTransactionRequest クラス. Recurring Interbank transfer transaction request class.
+title: "RecurringInterTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期インターバンク転送取引リクエストクラス。"
 type: docs
 weight: 2580
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintertransactionrequest/
 ---
 ## RecurringInterTransactionRequest class
 
-Recurring Interbank transfer transaction request class.
+定期インターバンク転送取引リクエストクラス。
 
 ```csharp
 public class RecurringInterTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringInterTransactionRequest](recurringintertransactionrequest/)() | の新しいインスタンスを初期化します`RecurringInterTransactionRequest`class. |
+| [RecurringInterTransactionRequest](recurringintertransactionrequest)() | 新しいインスタンスとして[`RecurringInterTransactionRequest`](../recurringintertransactionrequest)クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [Request](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/request/) { get; set; } | を取得または設定します[`RecurringInterRequest`](../recurringinterrequest/)また[`RecurringInterModRequest`](../recurringintermodrequest/)また[`RecurringInterCancellationRequest`](../recurringintercancellationrequest/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [Request](../../aspose.finance.ofx.intertransfer/recurringintertransactionrequest/request) { get; set; } | [`RecurringInterRequest`](../recurringinterrequest) または [`RecurringInterModRequest`](../recurringintermodrequest) または [`RecurringInterCancellationRequest`](../recurringintercancellationrequest) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

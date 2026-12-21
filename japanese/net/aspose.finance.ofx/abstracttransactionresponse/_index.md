@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractTransactionResponse クラス. トランザクション応答関連クラスの抽象基本クラス
+title: "AbstractTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引レスポンス関連クラスの抽象基底クラス。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.ofx/abstracttransactionresponse/
 ---
 ## AbstractTransactionResponse class
 
-トランザクション応答関連クラスの抽象基本クラス。
+取引レスポンス関連クラスの抽象基底クラス。
 
 ```csharp
 public class AbstractTransactionResponse : AbstractResponse
@@ -18,14 +18,14 @@ public class AbstractTransactionResponse : AbstractResponse
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | を取得または設定します[`Status`](./status/). |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します。 |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | [`Status`](./status) を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponse](../abstractresponse/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponse](../abstractresponse)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

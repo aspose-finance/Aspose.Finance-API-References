@@ -1,23 +1,23 @@
 ---
-title: Attr.Specified
-second_title: Aspose.Finance for .NET API リファレンス
-description: Attr 財産. この属性がインスタンス ドキュメントで明示的に値を与えられた場合は trueそれ以外の場合は false
+title: "指定済み"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インスタンス文書でこの属性に明示的に値が設定されていれば true、そうでなければ false を返します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl.dom/attr/specified/
 ---
 ## Attr.Specified property
 
-この属性がインスタンス ドキュメントで明示的に値を与えられた場合は true、それ以外の場合は false。
+インスタンス文書でこの属性に明示的に値が設定されている場合は true、そうでない場合は false を返します。
 
 ```csharp
 public bool Specified { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Attr](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../attr/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,40 +1,40 @@
 ---
-title: Class InterTransferMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.InterTransferMessageSetV1 クラス. インターバンク転送メッセージ セットのバージョン 1.
+title: "InterTransferMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行間送金メッセージセット バージョン1です。"
 type: docs
 weight: 4560
 url: /ja/net/aspose.finance.ofx.profile/intertransfermessagesetv1/
 ---
 ## InterTransferMessageSetV1 class
 
-インターバンク転送メッセージ セットのバージョン 1.
+銀行間送金メッセージセット バージョン1です。
 
 ```csharp
 public class InterTransferMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InterTransferMessageSetV1](intertransfermessagesetv1/)() | の新しいインスタンスを初期化します`InterTransferMessageSetV1`class. |
+| [InterTransferMessageSetV1](intertransfermessagesetv1)() | 新しいインスタンスを初期化します [`InterTransferMessageSetV1`](../intertransfermessagesetv1) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CanBillPay](../../aspose.finance.ofx.profile/intertransfermessagesetv1/canbillpay/) { get; set; } | サーバーが送金の形式として請求書の支払いを処理できるかどうかを取得または設定します. |
-| [CancelWindow](../../aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/) { get; set; } | 銀行間送金が発生してからキャンセルできるまでの日数を取得または設定します。 |
-| [DomesticTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransferfee/) { get; set; } | 国内の銀行間送金の標準手数料を取得または設定します。 |
-| [InternationalTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/internationaltransferfee/) { get; set; } | 国際銀行間送金の標準手数料を取得または設定します。 |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
-| [TransferProfile](../../aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile/) { get; set; } | を取得または設定します[`TransferProfile`](./transferprofile/). |
+| [CanBillPay](../../aspose.finance.ofx.profile/intertransfermessagesetv1/canbillpay) { get; set; } | 取得または設定します サーバーが請求書支払いを転送の形態として処理できるかどうか を。 |
+| [CancelWindow](../../aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow) { get; set; } | 取得または設定します 銀行間転送が発生した後にキャンセルできる日数 を。 |
+| [DomesticTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/domestictransferfee) { get; set; } | 取得または設定します 国内銀行間転送の標準手数料 を。 |
+| [InternationalTransferFee](../../aspose.finance.ofx.profile/intertransfermessagesetv1/internationaltransferfee) { get; set; } | 取得または設定します 国際銀行間転送の標準手数料 を。 |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
+| [TransferProfile](../../aspose.finance.ofx.profile/intertransfermessagesetv1/transferprofile) { get; set; } | 取得または設定します [`TransferProfile`](./transferprofile) を。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

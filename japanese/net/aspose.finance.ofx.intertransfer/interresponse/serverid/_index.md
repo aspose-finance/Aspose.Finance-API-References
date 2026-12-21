@@ -1,23 +1,23 @@
 ---
-title: InterResponse.ServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterResponse 財産. この転送のサーバー ID を取得または設定します
+title: "ServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この転送のサーバーIDを取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.intertransfer/interresponse/serverid/
 ---
 ## InterResponse.ServerId property
 
-この転送のサーバー ID を取得または設定します。
+この転送のサーバーIDを取得または設定します。
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InterResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../interresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterResponse](../../interresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class PositionDebt
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.PositionDebt クラス. 投資ポジション債務クラス.
+title: "PositionDebt"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資ポジション債務クラス。"
 type: docs
 weight: 3380
 url: /ja/net/aspose.finance.ofx.investment/positiondebt/
 ---
 ## PositionDebt class
 
-投資ポジション債務クラス.
+投資ポジション債務クラス。
 
 ```csharp
 public class PositionDebt : AbstractPositionBase
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PositionDebt](positiondebt/)() | の新しいインスタンスを初期化します`PositionDebt`class. |
+| [PositionDebt](positiondebt)() | [`PositionDebt`](../positiondebt) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | を取得または設定します[`InvestmentPosition`](../abstractpositionbase/investmentposition/). |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | [`InvestmentPosition`](../abstractpositionbase/investmentposition) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

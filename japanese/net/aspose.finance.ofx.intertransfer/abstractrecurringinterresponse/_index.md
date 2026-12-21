@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRecurringInterResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.AbstractRecurringInterResponse クラス. 定期的な銀行間応答関連のすべてのクラスの抽象基本クラス.
+title: "AbstractRecurringInterResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべての定期インターバンクレスポンス関連クラスの抽象基底クラス。"
 type: docs
 weight: 2390
 url: /ja/net/aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/
 ---
 ## AbstractRecurringInterResponse class
 
-定期的な銀行間応答関連のすべてのクラスの抽象基本クラス.
+すべての定期インターバンクレスポンス関連クラスの抽象基底クラス。
 
 ```csharp
 public abstract class AbstractRecurringInterResponse
@@ -18,11 +18,11 @@ public abstract class AbstractRecurringInterResponse
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | このモデルのサーバー割り当て ID を取得または設定します。 |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | このモデルのサーバー割り当てIDを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

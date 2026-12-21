@@ -1,24 +1,24 @@
 ---
-title: AccountInfoTransactionRequest.AccountInfoRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountInfoTransactionRequest 財産. を取得または設定しますAccountInfoRequest.
+title: "AccountInfoRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します AccountInfoRequestaspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signup/accountinfotransactionrequest/accountinforequest/
 ---
 ## AccountInfoTransactionRequest.AccountInfoRequest property
 
-を取得または設定します`AccountInfoRequest`.
+取得または設定します `AccountInfoRequest`。
 
 ```csharp
 public AccountInfoRequest AccountInfoRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountInfoRequest](../../../aspose.finance.ofx/accountinforequest/)
-* class [AccountInfoTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountInfoRequest](../../../aspose.finance.ofx/accountinforequest)
+* class [AccountInfoTransactionRequest](../../accountinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

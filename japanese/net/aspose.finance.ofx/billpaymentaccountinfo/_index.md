@@ -1,36 +1,36 @@
 ---
-title: Class BillPaymentAccountInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPaymentAccountInfo クラス. OFX は支払いアカウント情報クラスを使用してFI. からアカウント情報をダウンロードします
+title: "BillPaymentAccountInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFX は payments account information クラスを使用して、金融機関（FI）から口座情報をダウンロードします。"
 type: docs
 weight: 1400
 url: /ja/net/aspose.finance.ofx/billpaymentaccountinfo/
 ---
 ## BillPaymentAccountInfo class
 
-OFX は、支払いアカウント情報クラスを使用して、FI. からアカウント情報をダウンロードします。
+OFX は payments account information クラスを使用して、金融機関（FI）から口座情報をダウンロードします。
 
 ```csharp
 public class BillPaymentAccountInfo : AbstractAccountInfo
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillPaymentAccountInfo](billpaymentaccountinfo/)() | の新しいインスタンスを初期化します`BillPaymentAccountInfo`class. |
+| [BillPaymentAccountInfo](billpaymentaccountinfo)() | [`BillPaymentAccountInfo`](../billpaymentaccountinfo) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../bankaccount/). |
-| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus/) { get; set; } | アカウントのステータスを取得または設定します。 |
+| [BankAccountFrom](../../aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../bankaccount) の from。 |
+| [ServiceStatus](../../aspose.finance.ofx/billpaymentaccountinfo/servicestatus) { get; set; } | 取得または設定します アカウントのステータス。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

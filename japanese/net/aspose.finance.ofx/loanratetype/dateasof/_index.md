@@ -1,23 +1,23 @@
 ---
-title: LoanRateType.DateAsOf
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanRateType 財産. 現在の利率の日時を取得または設定します
+title: "DateAsOf"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "現在の金利の日付と時刻を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/loanratetype/dateasof/
 ---
 ## LoanRateType.DateAsOf property
 
-現在の利率の日時を取得または設定します。
+現在の金利の日付と時刻を取得または設定します。
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanRateType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanratetype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanRateType](../../loanratetype)
+* namespace [Aspose.Finance.Ofx](../../loanratetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

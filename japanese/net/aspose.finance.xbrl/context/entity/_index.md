@@ -1,7 +1,7 @@
 ---
-title: Context.Entity
-second_title: Aspose.Finance for .NET API リファレンス
-description: Context 財産. コンテキストのエンティティを取得または設定します
+title: "エンティティ"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コンテキストのエンティティを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/context/entity/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.xbrl/context/entity/
 public ContextEntity Entity { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContextEntity](../../contextentity/)
-* class [Context](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../context/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

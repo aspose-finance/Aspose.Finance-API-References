@@ -1,24 +1,24 @@
 ---
-title: AbstractInvestmentSellTransaction.InvestmentSell
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractInvestmentSellTransaction 財産. を取得または設定しますInvestmentSell.
+title: "InvestmentSell"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します InvestmentSellaspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell."
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/abstractinvestmentselltransaction/investmentsell/
 ---
 ## AbstractInvestmentSellTransaction.InvestmentSell property
 
-を取得または設定します`InvestmentSell`.
+取得または設定します `InvestmentSell`.
 
 ```csharp
 public InvestmentSell InvestmentSell { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentSell](../../investmentsell/)
-* class [AbstractInvestmentSellTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../abstractinvestmentselltransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* class [AbstractInvestmentSellTransaction](../../abstractinvestmentselltransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmentselltransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

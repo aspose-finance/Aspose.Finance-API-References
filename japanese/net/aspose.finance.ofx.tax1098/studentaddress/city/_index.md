@@ -1,23 +1,23 @@
 ---
-title: StudentAddress.City
-second_title: Aspose.Finance for .NET API リファレンス
-description: StudentAddress 財産. 学生の住所都市を取得または設定します
+title: "市"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "学生の住所の市区町村を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.tax1098/studentaddress/city/
 ---
 ## StudentAddress.City property
 
-学生の住所都市を取得または設定します。
+学生の住所の市区町村を取得または設定します。
 
 ```csharp
 public string City { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StudentAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../studentaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StudentAddress](../../studentaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../studentaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

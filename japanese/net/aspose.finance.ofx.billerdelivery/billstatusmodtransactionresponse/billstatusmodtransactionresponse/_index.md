@@ -1,23 +1,23 @@
 ---
-title: BillStatusModTransactionResponse.BillStatusModTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillStatusModTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますBillStatusModTransactionResponseclass.
+title: "BillStatusModTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します BillStatusModTransactionResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodtransactionresponse/
 ---
 ## BillStatusModTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`BillStatusModTransactionResponse`](../)class.
+新しいインスタンスを初期化します [`BillStatusModTransactionResponse`](../../billstatusmodtransactionresponse) クラス。
 
 ```csharp
 public BillStatusModTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillStatusModTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillStatusModTransactionResponse](../../billstatusmodtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

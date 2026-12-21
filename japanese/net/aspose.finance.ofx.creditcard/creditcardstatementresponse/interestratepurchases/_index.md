@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementResponse.InterestRatePurchases
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementResponse 財産. ダウンロード時に有効な購入の現在の利率を取得または設定します
+title: "InterestRatePurchases"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ダウンロード時点で有効な購入の現在の金利を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/interestratepurchases/
 ---
 ## CreditCardStatementResponse.InterestRatePurchases property
 
-ダウンロード時に有効な購入の現在の利率を取得または設定します。
+ダウンロード時点で有効な購入の現在の金利を取得または設定します。
 
 ```csharp
 public string InterestRatePurchases { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardStatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

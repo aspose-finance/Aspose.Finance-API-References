@@ -1,23 +1,23 @@
 ---
-title: WireCancellationResponse.ServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireCancellationResponse 財産. キャンセルする転送の ID を取得または設定します
+title: "ServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します キャンセル対象の振込ID。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirecancellationresponse/serverid/
 ---
 ## WireCancellationResponse.ServerId property
 
-キャンセルする転送の ID を取得または設定します。
+取得または設定します キャンセル対象の振込ID。
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [WireCancellationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireCancellationResponse](../../wirecancellationresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

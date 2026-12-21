@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyTransactionRequest.PresentmentNotifyRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentNotifyTransactionRequest 財産. を取得または設定しますPresentmentNotifyRequest.
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PresentmentNotifyRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifyrequest。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyTransactionRequest.PresentmentNotifyRequest property
 
-を取得または設定します`PresentmentNotifyRequest`.
+`PresentmentNotifyRequest` を取得または設定します。
 
 ```csharp
 public PresentmentNotifyRequest PresentmentNotifyRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentNotifyRequest](../../presentmentnotifyrequest/)
-* class [PresentmentNotifyTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentNotifyRequest](../../presentmentnotifyrequest)
+* class [PresentmentNotifyTransactionRequest](../../presentmentnotifytransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

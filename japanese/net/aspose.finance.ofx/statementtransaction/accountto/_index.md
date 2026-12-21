@@ -1,24 +1,24 @@
 ---
-title: StatementTransaction.AccountTo
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementTransaction 財産. アカウントを取得または設定しますBankAccountまたCreditCardAccount.
+title: "口座先"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankAccountaspose.finance.ofx/bankaccount または CreditCardAccountaspose.finance.ofx/creditcardaccount の宛先口座を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/statementtransaction/accountto/
 ---
 ## StatementTransaction.AccountTo property
 
-アカウントを取得または設定します。[`BankAccount`](../../bankaccount/)また[`CreditCardAccount`](../../creditcardaccount/).
+宛先口座として、[`BankAccount`](../../bankaccount) または [`CreditCardAccount`](../../creditcardaccount) を取得または設定します。
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractAccount](../../abstractaccount/)
-* class [StatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../statementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractAccount](../../abstractaccount)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

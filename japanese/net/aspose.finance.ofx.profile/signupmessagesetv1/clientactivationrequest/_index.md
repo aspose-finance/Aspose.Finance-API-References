@@ -1,23 +1,23 @@
 ---
-title: SignupMessageSetV1.ClientActivationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignupMessageSetV1 財産. サーバーがクライアントにサービスのアクティブ化要求を許可する場合は Trueサーバーがサービスの追加変更または削除の同期を介してのみクライアントに通知する場合は False.
+title: "ClientActivationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーがクライアントにサービス有効化リクエストを行うことを許可する場合は True、サーバーがサービスの追加、変更、削除の同期を通じてのみクライアントに助言する場合は False です。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.profile/signupmessagesetv1/clientactivationrequest/
 ---
 ## SignupMessageSetV1.ClientActivationRequest property
 
-サーバーがクライアントにサービスのアクティブ化要求を許可する場合は True、サーバーがサービスの追加、変更、または削除の同期を介してのみクライアントに通知する場合は False.
+サーバーがクライアントによるサービス有効化リクエストを許可する場合は True、サーバーがサービスの追加、変更、削除の同期を通じてのみクライアントに助言する場合は False です。
 
 ```csharp
 public bool ClientActivationRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignupMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: LoanPaymentAmount.EscrowAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanPaymentAmount 財産. を取得または設定しますEscrowAmount住宅ローン用.
+title: "EscrowAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "住宅ローンのために EscrowAmountaspose.finance.ofx/loanpaymentamount/escrowamount を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/loanpaymentamount/escrowamount/
 ---
 ## LoanPaymentAmount.EscrowAmount property
 
-を取得または設定します`EscrowAmount`住宅ローン用.
+住宅ローンのために `EscrowAmount` を取得または設定します。
 
 ```csharp
 public EscrowAmount EscrowAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EscrowAmount](../../escrowamount/)
-* class [LoanPaymentAmount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

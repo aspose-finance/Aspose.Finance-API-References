@@ -1,24 +1,24 @@
 ---
-title: OpenOrderBuyMutualFund.UnitType
-second_title: Aspose.Finance for .NET API リファレンス
-description: OpenOrderBuyMutualFund 財産. 単位が表すものを取得または設定します
+title: "UnitType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "単位が何を表すかを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/openorderbuymutualfund/unittype/
 ---
 ## OpenOrderBuyMutualFund.UnitType property
 
-単位が表すものを取得または設定します。
+単位が何を表すかを取得または設定します。
 
 ```csharp
 public UnitTypeEnum UnitType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [UnitTypeEnum](../../unittypeenum/)
-* class [OpenOrderBuyMutualFund](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [UnitTypeEnum](../../unittypeenum)
+* class [OpenOrderBuyMutualFund](../../openorderbuymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

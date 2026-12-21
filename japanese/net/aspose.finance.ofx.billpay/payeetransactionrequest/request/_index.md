@@ -1,24 +1,24 @@
 ---
-title: PayeeTransactionRequest.Request
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeTransactionRequest 財産. を取得または設定しますPayeeRequestまたPayeeModRequestまたPayeeDeleteRequest.
+title: "リクエスト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PayeeRequestaspose.finance.ofx.billpay/payeerequest または PayeeModRequestaspose.finance.ofx.billpay/payeemodrequest または PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billpay/payeetransactionrequest/request/
 ---
 ## PayeeTransactionRequest.Request property
 
-を取得または設定します[`PayeeRequest`](../../payeerequest/)また[`PayeeModRequest`](../../payeemodrequest/)また[`PayeeDeleteRequest`](../../payeedeleterequest/).
+取得または設定します [`PayeeRequest`](../../payeerequest) または [`PayeeModRequest`](../../payeemodrequest) または [`PayeeDeleteRequest`](../../payeedeleterequest)。
 
 ```csharp
 public AbstractPayeeRequest Request { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractPayeeRequest](../../abstractpayeerequest/)
-* class [PayeeTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractPayeeRequest](../../abstractpayeerequest)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

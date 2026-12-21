@@ -1,7 +1,7 @@
 ---
-title: ContributionPct.Value
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionPct 財産. 値を取得または設定します
+title: "値"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "値を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/contributionpct/value/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/contributionpct/value/
 public string Value { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionPct](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionpct/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionPct](../../contributionpct)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

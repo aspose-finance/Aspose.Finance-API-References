@@ -1,7 +1,7 @@
 ---
-title: Class IOConfig
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.IOConfig クラス. 
+title: "IOConfig"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: 
 type: docs
 weight: 2280
 url: /ja/net/aspose.finance.ofx/ioconfig/
@@ -12,15 +12,15 @@ url: /ja/net/aspose.finance.ofx/ioconfig/
 public class IOConfig
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IOConfig](ioconfig/)() | デフォルトのコンストラクター。 |
+| [IOConfig](ioconfig)() | デフォルトコンストラクタです。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementTransactionResponse.CreditCardStatementTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますCreditCardStatementTransactionResponseclass.
+title: "CreditCardStatementTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CreditCardStatementTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementtransactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/creditcardstatementtransactionresponse/
 ---
 ## CreditCardStatementTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`CreditCardStatementTransactionResponse`](../)class.
+[`CreditCardStatementTransactionResponse`](../../creditcardstatementtransactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CreditCardStatementTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardStatementTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardStatementTransactionResponse](../../creditcardstatementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

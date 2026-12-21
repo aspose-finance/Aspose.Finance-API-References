@@ -1,23 +1,23 @@
 ---
-title: LedgerBalance.LedgerBalance
-second_title: Aspose.Finance for .NET API リファレンス
-description: LedgerBalance コンストラクタ. の新しいインスタンスを初期化しますLedgerBalanceclass.
+title: "LedgerBalance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "LedgerBalanceaspose.finance.ofx/ledgerbalance クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/ledgerbalance/ledgerbalance/
 ---
 ## LedgerBalance constructor
 
-の新しいインスタンスを初期化します[`LedgerBalance`](../)class.
+[`LedgerBalance`](../../ledgerbalance) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LedgerBalance()
 ```
 
-### 関連項目
+### 参照
 
-* class [LedgerBalance](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ledgerbalance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LedgerBalance](../../ledgerbalance)
+* namespace [Aspose.Finance.Ofx](../../ledgerbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

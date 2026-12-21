@@ -1,38 +1,38 @@
 ---
-title: Class FootnoteLink
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.FootnoteLink クラス. このクラスにはXBRL インスタンス内のファクト間の不規則な関係を記述するロケーターリソースおよびアークが含まれます
+title: "FootnoteLink"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは XBRL インスタンスの事実間の不規則な関係を記述する Locators リソースとアークを含みます。"
 type: docs
 weight: 7680
 url: /ja/net/aspose.finance.xbrl/footnotelink/
 ---
 ## FootnoteLink class
 
-このクラスには、XBRL インスタンス内のファクト間の不規則な関係を記述するロケーター、リソース、およびアークが含まれます。
+このクラスは、XBRL インスタンス内の Fact 間の不規則な関係を記述するロケーター、リソース、アークを含みます。
 
 ```csharp
 public class FootnoteLink
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FootnoteLink](footnotelink/)() | の新しいインスタンスを初期化します`FootnoteLink`class. |
+| [FootnoteLink](footnotelink)() | [`FootnoteLink`](../footnotelink) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FootnoteArcs](../../aspose.finance.xbrl/footnotelink/footnotearcs/) { get; } | のコレクションを取得します[`FootnoteArc`](../footnotearc/). |
-| [Footnotes](../../aspose.finance.xbrl/footnotelink/footnotes/) { get; } | のコレクションを取得します[`Footnote`](../footnote/). |
-| [Id](../../aspose.finance.xbrl/footnotelink/id/) { get; set; } | ID を取得または設定します。 |
-| [Locators](../../aspose.finance.xbrl/footnotelink/locators/) { get; } | のコレクションを取得します[`Loc`](../loc/). |
-| [Title](../../aspose.finance.xbrl/footnotelink/title/) { get; set; } | タイトルを取得または設定します。 |
+| [FootnoteArcs](../../aspose.finance.xbrl/footnotelink/footnotearcs) { get; } | [`FootnoteArc`](../footnotearc) のコレクションを取得します。 |
+| [Footnotes](../../aspose.finance.xbrl/footnotelink/footnotes) { get; } | [`Footnote`](../footnote) のコレクションを取得します。 |
+| [Id](../../aspose.finance.xbrl/footnotelink/id) { get; set; } | id を取得または設定します。 |
+| [Locators](../../aspose.finance.xbrl/footnotelink/locators) { get; } | [`Loc`](../loc) のコレクションを取得します。 |
+| [Title](../../aspose.finance.xbrl/footnotelink/title) { get; set; } | タイトルを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

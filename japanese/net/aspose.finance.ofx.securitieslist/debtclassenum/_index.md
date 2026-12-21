@@ -1,14 +1,14 @@
 ---
-title: Enum DebtClassEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.DebtClassEnum 列挙. 債務分類 enum.
+title: "DebtClassEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "債務分類列挙型です。"
 type: docs
 weight: 5050
 url: /ja/net/aspose.finance.ofx.securitieslist/debtclassenum/
 ---
 ## DebtClassEnum enumeration
 
-債務分類 enum.
+債務分類列挙型です。
 
 ```csharp
 public enum DebtClassEnum
@@ -16,16 +16,16 @@ public enum DebtClassEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| TREASURY | `0` | 国庫 |
-| MUNICIPAL | `1` | 自治体 |
-| CORPORATE | `2` | 法人 |
+| TREASURY | `0` | 国債 |
+| MUNICIPAL | `1` | 地方債 |
+| CORPORATE | `2` | 社債 |
 | OTHER | `3` | その他 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

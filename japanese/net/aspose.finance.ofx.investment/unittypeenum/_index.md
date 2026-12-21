@@ -1,14 +1,14 @@
 ---
-title: Enum UnitTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.UnitTypeEnum 列挙. ユニットタイプ enum.
+title: "UnitTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "単位タイプ列挙型。"
 type: docs
 weight: 3590
 url: /ja/net/aspose.finance.ofx.investment/unittypeenum/
 ---
 ## UnitTypeEnum enumeration
 
-ユニットタイプ enum.
+単位タイプ列挙型。
 
 ```csharp
 public enum UnitTypeEnum
@@ -16,14 +16,14 @@ public enum UnitTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| SHARES | `0` | シェア |
-| CURRENCY | `1` | 通貨 |
+| SHARES | `0` | 株式 |
+| CURRENCY | `1` | Currency |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: PeriodToDate.PeriodToDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: PeriodToDate コンストラクタ. の新しいインスタンスを初期化しますPeriodToDateclass.
+title: "PeriodToDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PeriodToDateaspose.finance.ofx.investment/periodtodate クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/periodtodate/periodtodate/
 ---
 ## PeriodToDate constructor
 
-の新しいインスタンスを初期化します[`PeriodToDate`](../)class.
+[`PeriodToDate`](../../periodtodate) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PeriodToDate()
 ```
 
-### 関連項目
+### 参照
 
-* class [PeriodToDate](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,41 +1,41 @@
 ---
-title: Class RecurringIntraSyncRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.RecurringIntraSyncRequest クラス. 定期的な銀行内トランザクション同期要求クラス.
+title: "RecurringIntraSyncRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期的な銀行間取引同期リクエストクラス。"
 type: docs
 weight: 590
 url: /ja/net/aspose.finance.ofx.bank/recurringintrasyncrequest/
 ---
 ## RecurringIntraSyncRequest class
 
-定期的な銀行内トランザクション同期要求クラス.
+定期的な銀行間取引同期リクエストクラス。
 
 ```csharp
 public class RecurringIntraSyncRequest : AbstractSyncRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringIntraSyncRequest](recurringintrasyncrequest/)() | の新しいインスタンスを初期化します`RecurringIntraSyncRequest`class. |
+| [RecurringIntraSyncRequest](recurringintrasyncrequest)() | 新しいインスタンスの [`RecurringIntraSyncRequest`](../recurringintrasyncrequest) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/recurringintrasyncrequest/accountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/)また[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/)また[`LoanAccount`](../../aspose.finance.ofx/loanaccount/). |
-| [OfxExtension](../../aspose.finance.ofx.bank/recurringintrasyncrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [RecurringIntraTransactionRequests](../../aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/) { get; set; } | のコレクションを取得または設定します[`RecurringIntraTransactionRequest`](../recurringintratransactionrequest/). |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | 現在の状態のリフレッシュを要求するかどうかを取得または設定します。 |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | はいの場合、クライアント トークンが期限切れの場合は要求を処理しないでください。 |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | トークンを取得または設定します。 |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | 履歴なしで現在のトークンのみを要求するかどうかを取得または設定します。 |
+| [AccountFrom](../../aspose.finance.ofx.bank/recurringintrasyncrequest/accountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) または [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount) または [`LoanAccount`](../../aspose.finance.ofx/loanaccount) の送信元。 |
+| [OfxExtension](../../aspose.finance.ofx.bank/recurringintrasyncrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [RecurringIntraTransactionRequests](../../aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests) { get; set; } | 取得または設定する [`RecurringIntraTransactionRequest`](../recurringintratransactionrequest) のコレクションです。 |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | 現在の状態のリフレッシュ要求かどうかを取得または設定します。 |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | はいの場合、クライアントトークンが期限切れの場合はリクエストを処理しません。 |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | トークンを取得または設定します。 |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | 履歴なしで現在のトークンのみを要求するかどうかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

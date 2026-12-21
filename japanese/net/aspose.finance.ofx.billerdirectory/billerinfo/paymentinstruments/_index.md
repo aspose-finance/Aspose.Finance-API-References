@@ -1,24 +1,24 @@
 ---
-title: BillerInfo.PaymentInstruments
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillerInfo 財産. のコレクションを取得または設定しますPaymentInstrument.
+title: "PaymentInstruments"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PaymentInstrumentaspose.finance.ofx.billerdirectory/paymentinstrument のコレクション。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.ofx.billerdirectory/billerinfo/paymentinstruments/
 ---
 ## BillerInfo.PaymentInstruments property
 
-のコレクションを取得または設定します[`PaymentInstrument`](../../paymentinstrument/).
+取得または設定します [`PaymentInstrument`](../../paymentinstrument) のコレクション。
 
 ```csharp
 public List<PaymentInstrument> PaymentInstruments { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentInstrument](../../paymentinstrument/)
-* class [BillerInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentInstrument](../../paymentinstrument)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

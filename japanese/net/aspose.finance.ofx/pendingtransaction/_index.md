@@ -1,44 +1,44 @@
 ---
-title: Class PendingTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.PendingTransaction クラス. このクラスは単一の保留中のトランザクションを表しますトランザクションのタイプと開始日を識別しますこのクラスは顧客がトランザクションを認識するのに役立つ追加情報 小切手番号受取人名およびメモ も提供できます
+title: "PendingTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは単一の保留中取引を表します。取引の種類と開始日を特定します。また、取引を認識しやすくするために、チェック番号、受取人名、メモなどの追加情報を提供することもできます。"
 type: docs
 weight: 4270
 url: /ja/net/aspose.finance.ofx/pendingtransaction/
 ---
 ## PendingTransaction class
 
-このクラスは、単一の保留中のトランザクションを表します。トランザクションのタイプと開始日を識別します。このクラスは、顧客がトランザクションを認識するのに役立つ追加情報 (小切手番号、受取人名、およびメモ) も提供できます。
+このクラスは単一の保留中取引を記述します。取引の種類と開始日を識別します。また、クラスは顧客が取引を認識できるように、チェック番号、支払先名、メモといった追加情報を提供することもできます。
 
 ```csharp
 public class PendingTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PendingTransaction](pendingtransaction/)() | の新しいインスタンスを初期化します`PendingTransaction`class. |
+| [PendingTransaction](pendingtransaction)() | 新しい [`PendingTransaction`](../pendingtransaction) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx/pendingtransaction/currency/) { get; set; } | を取得または設定します[`Currency`](./currency/). |
-| [ExpireDate](../../aspose.finance.ofx/pendingtransaction/expiredate/) { get; set; } | このトランザクションの保留が期限切れになる日付を取得または設定します。 TransactionType でのみ有効なのは HOLD. です。 |
-| [ExtendedName](../../aspose.finance.ofx/pendingtransaction/extendedname/) { get; set; } | 受取人の拡張名またはトランザクションの説明を取得または設定します。 |
-| [ImageDatas](../../aspose.finance.ofx/pendingtransaction/imagedatas/) { get; set; } | のコレクションを取得または設定します[`ImageData`](../imagedata/). |
-| [Memo](../../aspose.finance.ofx/pendingtransaction/memo/) { get; set; } | 追加情報を取得または設定します |
-| [Name](../../aspose.finance.ofx/pendingtransaction/name/) { get; set; } | 受取人の名前またはトランザクションの説明を取得または設定します。 |
-| [OriginCurrency](../../aspose.finance.ofx/pendingtransaction/origincurrency/) { get; set; } | Origin を取得または設定します[`Currency`](./currency/). |
-| [ReferenceNumber](../../aspose.finance.ofx/pendingtransaction/referencenumber/) { get; set; } | トランザクションの参照番号があれば、取得または設定します。 |
-| [TransactionAmount](../../aspose.finance.ofx/pendingtransaction/transactionamount/) { get; set; } | トランザクションの金額を取得または設定します。 |
-| [TransactionDate](../../aspose.finance.ofx/pendingtransaction/transactiondate/) { get; set; } | トランザクションが開始された日付を取得または設定します。 |
-| [TransactionType](../../aspose.finance.ofx/pendingtransaction/transactiontype/) { get; set; } | トランザクション タイプを取得または設定します。 |
+| [Currency](../../aspose.finance.ofx/pendingtransaction/currency) { get; set; } | [`Currency`](./currency) を取得または設定します。 |
+| [ExpireDate](../../aspose.finance.ofx/pendingtransaction/expiredate) { get; set; } | この取引の保留が期限切れになる日付を取得または設定します。TransactionType が HOLD の場合にのみ有効です。 |
+| [ExtendedName](../../aspose.finance.ofx/pendingtransaction/extendedname) { get; set; } | 受取人の拡張名または取引の説明を取得または設定します。 |
+| [ImageDatas](../../aspose.finance.ofx/pendingtransaction/imagedatas) { get; set; } | [`ImageData`](../imagedata) のコレクションを取得または設定します。 |
+| [Memo](../../aspose.finance.ofx/pendingtransaction/memo) { get; set; } | 追加情報を取得または設定します。 |
+| [Name](../../aspose.finance.ofx/pendingtransaction/name) { get; set; } | 受取人の名前または取引の説明を取得または設定します。 |
+| [OriginCurrency](../../aspose.finance.ofx/pendingtransaction/origincurrency) { get; set; } | 元[`Currency`](./currency) を取得または設定します。 |
+| [ReferenceNumber](../../aspose.finance.ofx/pendingtransaction/referencenumber) { get; set; } | 取引の参照番号（存在する場合）を取得または設定します。 |
+| [TransactionAmount](../../aspose.finance.ofx/pendingtransaction/transactionamount) { get; set; } | 取引金額を取得または設定します。 |
+| [TransactionDate](../../aspose.finance.ofx/pendingtransaction/transactiondate) { get; set; } | 取引が開始された日付を取得または設定します。 |
+| [TransactionType](../../aspose.finance.ofx/pendingtransaction/transactiontype) { get; set; } | 取引タイプを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

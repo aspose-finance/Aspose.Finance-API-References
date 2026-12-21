@@ -1,24 +1,24 @@
 ---
-title: SaveOptions.OfxVersion
-second_title: Aspose.Finance for .NET API リファレンス
-description: SaveOptions 財産. 保存ファイル形式を取得および設定します
+title: "OfxVersion"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得および設定します 保存ファイル形式。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/saveoptions/ofxversion/
 ---
 ## SaveOptions.OfxVersion property
 
-保存ファイル形式を取得および設定します。
+取得および設定します 保存ファイル形式。
 
 ```csharp
 public OfxVersionEnum OfxVersion { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [OfxVersionEnum](../../ofxversionenum/)
-* class [SaveOptions](../)
-* 名前空間 [Aspose.Finance.Ofx](../../saveoptions/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [OfxVersionEnum](../../ofxversionenum)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Ofx](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

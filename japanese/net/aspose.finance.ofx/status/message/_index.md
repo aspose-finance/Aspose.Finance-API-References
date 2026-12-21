@@ -1,23 +1,23 @@
 ---
-title: Status.Message
-second_title: Aspose.Finance for .NET API リファレンス
-description: Status 財産. FI からテキストによる説明を取得または設定します
+title: "Message"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FI からのテキスト説明を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/status/message/
 ---
 ## Status.Message property
 
-FI からテキストによる説明を取得または設定します。
+FI からのテキスト説明を取得または設定します。
 
 ```csharp
 public string Message { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Status](../)
-* 名前空間 [Aspose.Finance.Ofx](../../status/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,40 +1,40 @@
 ---
-title: Class RecurringPaymentModResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentModResponse クラス. 定期支払い変更応答クラス.
+title: "RecurringPaymentModResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期支払い変更レスポンスクラス。"
 type: docs
 weight: 1310
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/
 ---
 ## RecurringPaymentModResponse class
 
-定期支払い変更応答クラス.
+定期支払い変更レスポンスクラス。
 
 ```csharp
 public class RecurringPaymentModResponse : AbstractRecurringPaymentResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringPaymentModResponse](recurringpaymentmodresponse/)() | の新しいインスタンスを初期化します`RecurringPaymentModResponse`class. |
+| [RecurringPaymentModResponse](recurringpaymentmodresponse)() | [`RecurringPaymentModResponse`](../recurringpaymentmodresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount/) { get; set; } | 最終支払い額を取得または設定します。 |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount/) { get; set; } | 初回支払い額を取得または設定します。 |
-| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending/) { get; set; } | サーバーが保留中および将来の支払いを変更するようにクライアントが要求した場合は true。サーバーが保留中および将来の支払いを変更することをクライアントが要求しなかった場合は False. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/paymentinfo/) { get; set; } | を取得または設定します[`PaymentInfo`](./paymentinfo/). |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringinstructions/) { get; set; } | を取得または設定します[`RecurringInstructions`](./recurringinstructions/). |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/) { get; set; } | このトランザクションのサーバー割り当て ID を取得または設定します。 |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/finalamount) { get; set; } | 最終支払いの金額を取得または設定します。 |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount) { get; set; } | 初回支払いの金額を取得または設定します。 |
+| [ModifyPending](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/modifypending) { get; set; } | クライアントがサーバーに保留中および将来の支払いの変更を要求した場合は True。クライアントがサーバーに保留中および将来の支払いの変更を要求しなかった場合は False。 |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo) を取得または設定します。 |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentmodresponse/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) を取得または設定します。 |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | この取引のサーバー割り当てIDを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

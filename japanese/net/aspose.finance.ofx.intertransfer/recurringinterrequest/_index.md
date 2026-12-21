@@ -1,36 +1,36 @@
 ---
-title: Class RecurringInterRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.RecurringInterRequest クラス. Recurring Interbank transfer request class.
+title: "RecurringInterRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期インターバンク転送リクエストクラス。"
 type: docs
 weight: 2540
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringinterrequest/
 ---
 ## RecurringInterRequest class
 
-Recurring Interbank transfer request class.
+定期インターバンク転送リクエストクラス。
 
 ```csharp
 public class RecurringInterRequest : AbstractRecurringInterRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringInterRequest](recurringinterrequest/)() | の新しいインスタンスを初期化します`RecurringInterRequest`class. |
+| [RecurringInterRequest](recurringinterrequest)() | 新しいインスタンスとして[`RecurringInterRequest`](../recurringinterrequest)クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest/) { get; set; } | を取得または設定します[`InterRequest`](./interrequest/). |
-| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions/) { get; set; } | を取得または設定します[`RecurringInstructions`](./recurringinstructions/). |
+| [InterRequest](../../aspose.finance.ofx.intertransfer/recurringinterrequest/interrequest) { get; set; } | [`InterRequest`](./interrequest) を取得または設定します。 |
+| [RecurringInstructions](../../aspose.finance.ofx.intertransfer/recurringinterrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest/)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringInterRequest](../abstractrecurringinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

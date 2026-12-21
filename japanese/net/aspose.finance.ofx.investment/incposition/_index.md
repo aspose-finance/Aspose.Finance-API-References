@@ -1,35 +1,35 @@
 ---
-title: Class IncPosition
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.IncPosition クラス. 応答に投資ポジションを含めます
+title: "IncPosition"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "レスポンスに投資ポジションを含める。"
 type: docs
 weight: 2860
 url: /ja/net/aspose.finance.ofx.investment/incposition/
 ---
 ## IncPosition class
 
-応答に投資ポジションを含めます。
+レスポンスに投資ポジションを含める。
 
 ```csharp
 public class IncPosition
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IncPosition](incposition/)() | の新しいインスタンスを初期化します`IncPosition`class. |
+| [IncPosition](incposition)() | [`IncPosition`](../incposition) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof/) { get; set; } | ポジションを送信する日付を取得または設定します。 |
-| [Include](../../aspose.finance.ofx.investment/incposition/include/) { get; set; } | 明細書のダウンロードに位置を含めるかどうかを取得または設定します。 |
+| [DateAsOf](../../aspose.finance.ofx.investment/incposition/dateasof) { get; set; } | ポジションを送信する日付を取得または設定します。 |
+| [Include](../../aspose.finance.ofx.investment/incposition/include) { get; set; } | ステートメントのダウンロードにポジションを含めるかどうかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

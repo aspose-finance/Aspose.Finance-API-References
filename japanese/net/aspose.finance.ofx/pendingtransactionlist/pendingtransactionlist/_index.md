@@ -1,23 +1,23 @@
 ---
-title: PendingTransactionList.PendingTransactionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: PendingTransactionList コンストラクタ. の新しいインスタンスを初期化しますPendingTransactionListclass.
+title: "PendingTransactionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PendingTransactionListaspose.finance.ofx/pendingtransactionlist クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactionlist/
 ---
 ## PendingTransactionList constructor
 
-の新しいインスタンスを初期化します[`PendingTransactionList`](../)class.
+[`PendingTransactionList`](../../pendingtransactionlist) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PendingTransactionList()
 ```
 
-### 関連項目
+### 参照
 
-* class [PendingTransactionList](../)
-* 名前空間 [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

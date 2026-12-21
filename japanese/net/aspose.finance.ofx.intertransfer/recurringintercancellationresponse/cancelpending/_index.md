@@ -1,23 +1,23 @@
 ---
-title: RecurringInterCancellationResponse.CancelPending
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInterCancellationResponse 財産. キャンセル保留フラグを取得または設定しますクライアントが保留中および生成されていないすべての転送をサーバーがキャンセルするように要求した場合ははいクライアントがサーバーが未生成の転送のみをキャンセルするように要求した場合はいいえ.
+title: "CancelPending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "cancel pending フラグを取得または設定します。クライアントがサーバーに保留中および未生成のすべての転送をキャンセルするよう要求した場合は Yes、未生成の転送のみをキャンセルするよう要求した場合は No です。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.intertransfer/recurringintercancellationresponse/cancelpending/
 ---
 ## RecurringInterCancellationResponse.CancelPending property
 
-キャンセル保留フラグを取得または設定します。クライアントが、保留中および生成されていないすべての転送をサーバーがキャンセルするように要求した場合は、はい。クライアントが、サーバーが未生成の転送のみをキャンセルするように要求した場合は、いいえ.
+cancel pending フラグを取得または設定します。クライアントがサーバーに保留中および未生成のすべての転送をキャンセルするよう要求した場合は Yes、未生成の転送のみをキャンセルするよう要求した場合は No です。
 
 ```csharp
 public bool CancelPending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringInterCancellationResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringInterCancellationResponse](../../recurringintercancellationresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintercancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

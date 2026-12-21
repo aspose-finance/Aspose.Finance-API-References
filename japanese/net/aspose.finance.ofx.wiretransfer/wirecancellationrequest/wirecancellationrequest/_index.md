@@ -1,23 +1,23 @@
 ---
-title: WireCancellationRequest.WireCancellationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireCancellationRequest コンストラクタ. の新しいインスタンスを初期化しますWireCancellationRequestclass.
+title: "WireCancellationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "WireCancellationRequestaspose.finance.ofx.wiretransfer/wirecancellationrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirecancellationrequest/wirecancellationrequest/
 ---
 ## WireCancellationRequest constructor
 
-の新しいインスタンスを初期化します[`WireCancellationRequest`](../)class.
+[`WireCancellationRequest`](../../wirecancellationrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public WireCancellationRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [WireCancellationRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireCancellationRequest](../../wirecancellationrequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirecancellationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

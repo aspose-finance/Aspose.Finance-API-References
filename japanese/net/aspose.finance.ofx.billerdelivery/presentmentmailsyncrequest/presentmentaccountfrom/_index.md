@@ -1,24 +1,24 @@
 ---
-title: PresentmentMailSyncRequest.PresentmentAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentMailSyncRequest 財産. の from を取得または設定しますPresentmentAccount.
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentAccountaspose.finance.ofx/presentmentaccount の from を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentaccountfrom/
 ---
 ## PresentmentMailSyncRequest.PresentmentAccountFrom property
 
-の from を取得または設定します[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/).
+取得または設定します [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) の from。
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount/)
-* class [PresentmentMailSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
+* class [PresentmentMailSyncRequest](../../presentmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

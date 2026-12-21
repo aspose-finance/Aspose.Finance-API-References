@@ -1,24 +1,24 @@
 ---
-title: TaxW2_V100.Employee
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2_V100 財産. を取得または設定しますEmployee.
+title: "Employee"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Employeeaspose.finance.ofx.taxw2/taxw2_v100/employee を取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2_v100/employee/
 ---
 ## TaxW2_V100.Employee property
 
-を取得または設定します`Employee`.
+`Employee` を取得または設定します。
 
 ```csharp
 public Employee Employee { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Employee](../../employee/)
-* class [TaxW2_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* class [TaxW2_V100](../../taxw2_v100)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

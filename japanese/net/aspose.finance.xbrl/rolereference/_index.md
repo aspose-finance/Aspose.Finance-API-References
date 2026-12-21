@@ -1,43 +1,43 @@
 ---
-title: Class RoleReference
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.RoleReference クラス. このクラスは XBRL インスタンスで使用されXBRL インスタンスの脚注リンクで使用される任意のカスタム ロール属性値の定義を参照します
+title: "RoleReference"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは XBRL インスタンスで、脚注リンクで使用されるカスタムロール属性値の定義を参照するために使用されます。"
 type: docs
 weight: 8020
 url: /ja/net/aspose.finance.xbrl/rolereference/
 ---
 ## RoleReference class
 
-このクラスは XBRL インスタンスで使用され、XBRL インスタンスの脚注リンクで使用される任意のカスタム ロール属性値の定義を参照します。
+このクラスは XBRL インスタンスで、脚注リンクで使用されるカスタムロール属性値の定義を参照するために使用されます。
 
 ```csharp
 public class RoleReference : SimpleLink
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RoleReference](rolereference/)(RoleType) | の新しいインスタンスを初期化します`RoleReference`class. |
+| [RoleReference](rolereference)(RoleType) | [`RoleReference`](../rolereference) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate/) { get; set; } | 単純なリンク作動属性を取得または設定します. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole/) { get; set; } | シンプル リンク アークロールを取得または設定します。 |
-| [Href](../../aspose.finance.xbrl/simplelink/href/) { get; set; } | 単純なリンクの href URI を取得または設定します。 |
-| [Role](../../aspose.finance.xbrl/simplelink/role/) { get; set; } | 単純なリンクの役割を取得または設定します。 |
-| [RoleType](../../aspose.finance.xbrl/rolereference/roletype/) { get; set; } | を取得または設定します[`RoleType`](./roletype/) |
-| [RoleUri](../../aspose.finance.xbrl/rolereference/roleuri/) { get; } | ロール URI を取得または設定します。 |
-| [Show](../../aspose.finance.xbrl/simplelink/show/) { get; set; } | 簡易リンク表示属性を取得または設定します。 |
-| [Title](../../aspose.finance.xbrl/simplelink/title/) { get; set; } | 単純なリンクのタイトルを取得または設定します。 |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | リンクタイプを取得します. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | シンプルリンクの actuate 属性を取得または設定します。 |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | シンプルリンクの arcrole を取得または設定します。 |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | シンプルリンクの href URI を取得または設定します。 |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | シンプルリンクの role を取得または設定します。 |
+| [RoleType](../../aspose.finance.xbrl/rolereference/roletype) { get; set; } | [`RoleType`](./roletype) を取得または設定します |
+| [RoleUri](../../aspose.finance.xbrl/rolereference/roleuri) { get; } | ロール URI を取得または設定します。 |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | シンプルリンクの show 属性を取得または設定します。 |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | シンプルリンクの title を取得または設定します。 |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | リンクタイプを取得します。 |
 
-### 関連項目
+### 参照
 
-* class [SimpleLink](../simplelink/)
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* class [SimpleLink](../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

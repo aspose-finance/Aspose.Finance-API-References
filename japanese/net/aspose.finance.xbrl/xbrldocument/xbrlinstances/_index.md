@@ -1,24 +1,24 @@
 ---
-title: XbrlDocument.XbrlInstances
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlDocument 財産. XBRL インスタンス コレクションを取得します
+title: "XbrlInstances"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL インスタンスのコレクションを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/xbrldocument/xbrlinstances/
 ---
 ## XbrlDocument.XbrlInstances property
 
-XBRL インスタンス コレクションを取得します
+XBRL インスタンスのコレクションを取得します。
 
 ```csharp
 public XbrlInstanceCollection XbrlInstances { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [XbrlInstanceCollection](../../xbrlinstancecollection/)
-* class [XbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

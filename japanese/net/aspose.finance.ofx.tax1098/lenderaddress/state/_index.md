@@ -1,23 +1,23 @@
 ---
-title: LenderAddress.State
-second_title: Aspose.Finance for .NET API リファレンス
-description: LenderAddress 財産. 貸し手のアドレス状態を取得または設定します
+title: "State"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "貸し手の住所の州を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.tax1098/lenderaddress/state/
 ---
 ## LenderAddress.State property
 
-貸し手のアドレス状態を取得または設定します。
+貸し手の住所の州を取得または設定します。
 
 ```csharp
 public string State { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LenderAddress](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../lenderaddress/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LenderAddress](../../lenderaddress)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../lenderaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

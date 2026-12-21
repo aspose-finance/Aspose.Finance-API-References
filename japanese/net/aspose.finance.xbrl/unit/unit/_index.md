@@ -1,28 +1,28 @@
 ---
-title: Unit.Unit
-second_title: Aspose.Finance for .NET API リファレンス
-description: Unit コンストラクタ. の新しいインスタンスを初期化しますUnitclass.
+title: "Unit"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Unitaspose.finance.xbrl/unit クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/unit/unit/
 ---
 ## Unit constructor
 
-の新しいインスタンスを初期化します[`Unit`](../)class.
+[`Unit`](../../unit) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Unit(UnitType type)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| type | UnitType | ユニットタイプ。 |
+| タイプ | UnitType | 単位タイプです。 |
 
-### 関連項目
+### 参照
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../unit/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum BuyEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.BuyEnum 列挙. 購入タイプ enum.
+title: "BuyEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "購入タイプ列挙型。"
 type: docs
 weight: 2690
 url: /ja/net/aspose.finance.ofx.investment/buyenum/
 ---
 ## BuyEnum enumeration
 
-購入タイプ enum.
+購入タイプ列挙型。
 
 ```csharp
 public enum BuyEnum
@@ -16,14 +16,14 @@ public enum BuyEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| BUY | `0` | 購入 |
-| BUYTOCOVER | `1` | カバーするために購入 |
+| BUY | `0` | Buy |
+| BUYTOCOVER | `1` | カバー買い |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

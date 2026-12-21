@@ -1,23 +1,23 @@
 ---
-title: InlineReferences.Id
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineReferences 財産. の ID を取得または設定しますInlineReferences.
+title: "Id"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineReferencesaspose.finance.xbrl.inline/inlinereferences の ID を取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.inline/inlinereferences/id/
 ---
 ## InlineReferences.Id property
 
-の ID を取得または設定します[`InlineReferences`](../).
+[`InlineReferences`](../../inlinereferences) の ID を取得または設定します。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineReferences](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinereferences/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineReferences](../../inlinereferences)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

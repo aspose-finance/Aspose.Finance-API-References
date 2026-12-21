@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.TransferProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: TransferProfile コンストラクタ. の新しいインスタンスを初期化しますTransferProfileclass.
+title: "TransferProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TransferProfileaspose.finance.ofx.profile/transferprofile クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/transferprofile/transferprofile/
 ---
 ## TransferProfile constructor
 
-の新しいインスタンスを初期化します[`TransferProfile`](../)class.
+[`TransferProfile`](../../transferprofile) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public TransferProfile()
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

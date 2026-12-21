@@ -1,24 +1,24 @@
 ---
-title: LoanRateType.RateType
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanRateType 財産. レートのタイプを取得または設定します
+title: "レートタイプ"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "金利の種類を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/loanratetype/ratetype/
 ---
 ## LoanRateType.RateType property
 
-レートのタイプを取得または設定します。
+金利の種類を取得または設定します。
 
 ```csharp
 public LoanRateEnum RateType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [LoanRateEnum](../../loanrateenum/)
-* class [LoanRateType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanratetype/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [LoanRateEnum](../../loanrateenum)
+* class [LoanRateType](../../loanratetype)
+* namespace [Aspose.Finance.Ofx](../../loanratetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,36 +1,36 @@
 ---
-title: Class OpenOrderSellOther
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellOther クラス. オープン オーダー 売り 他のクラス.
+title: "OpenOrderSellOther"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オープンオーダー売却その他クラス。"
 type: docs
 weight: 3310
 url: /ja/net/aspose.finance.ofx.investment/openordersellother/
 ---
 ## OpenOrderSellOther class
 
-オープン オーダー 売り 他のクラス.
+オープンオーダー売却その他クラス。
 
 ```csharp
 public class OpenOrderSellOther : AbstractOpenOrder
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrderSellOther](openordersellother/)() | の新しいインスタンスを初期化します`OpenOrderSellOther`class. |
+| [OpenOrderSellOther](openordersellother)() | 新しいインスタンスを初期化します [`OpenOrderSellOther`](../openordersellother) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | を取得または設定します[`GeneralOpenOrder`](../generalopenorder/). |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellother/unittype/) { get; set; } | 単位が表すものを取得または設定します。 |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | `[GeneralOpenOrder](../generalopenorder)` を取得または設定します。 |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellother/unittype) { get; set; } | 単位が何を表すかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

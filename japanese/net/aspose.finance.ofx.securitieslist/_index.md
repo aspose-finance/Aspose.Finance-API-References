@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.SecuritiesList
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Ofx.SecuritiesList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 140
@@ -12,31 +12,31 @@ url: /ja/net/aspose.finance.ofx.securitieslist/
 
 | クラス | 説明 |
 | --- | --- |
-| [AbstractSecurityInfo](./abstractsecurityinfo/) | セキュリティ情報関連のクラスの抽象基本クラス. |
-| [DebtInfo](./debtinfo/) | 債務情報クラス. |
-| [FinancialInstitutionPortion](./financialinstitutionportion/) | 特定の資産分類を持つ投資信託の一部. |
-| [GeneralSecurityInfo](./generalsecurityinfo/) | クラスには、すべてのセキュリティ タイプに共通のフィールドが含まれています。 |
-| [MutualFundInfo](./mutualfundinfo/) | 投資信託情報クラス. |
-| [OptionInfo](./optioninfo/) | オプション情報クラス. |
-| [OtherInfo](./otherinfo/) | 債務、ミューチュアル ファンド、オプション、株式以外の種類の証券には、このクラスを使用します。 |
-| [Portion](./portion/) | 特定の資産分類を持つ投資信託の一部. |
-| [SecurityList](./securitylist/) | セキュリティ リスト リクエスト クラス. |
-| [SecurityListRequest](./securitylistrequest/) | セキュリティ リスト要求 class |
-| [SecurityListTransactionRequest](./securitylisttransactionrequest/) | セキュリティ リスト トランザクション リクエスト クラス. |
-| [SecurityListTransactionResponse](./securitylisttransactionresponse/) | セキュリティ リスト トランザクション応答クラス. |
-| [SecurityRequest](./securityrequest/) | セキュリティ リスト リクエスト クラス. |
-| [StockInfo](./stockinfo/) | 株式情報クラス. |
+| [AbstractSecurityInfo](./abstractsecurityinfo) | 証券情報関連クラスの抽象基底クラスです。 |
+| [DebtInfo](./debtinfo) | 債務情報クラスです。 |
+| [FinancialInstitutionPortion](./financialinstitutionportion) | 特定の資産分類を持つ投資信託の一部です。 |
+| [GeneralSecurityInfo](./generalsecurityinfo) | このクラスには、すべての証券タイプに共通するフィールドが含まれています。 |
+| [MutualFundInfo](./mutualfundinfo) | 投資信託情報クラスです。 |
+| [OptionInfo](./optioninfo) | オプション情報クラスです。 |
+| [OtherInfo](./otherinfo) | このクラスは、債務、投資信託、オプション、株式以外の証券タイプに使用してください。 |
+| [Portion](./portion) | 特定の資産分類を持つ投資信託の一部です。 |
+| [SecurityList](./securitylist) | 証券リスト要求クラスです。 |
+| [SecurityListRequest](./securitylistrequest) | 証券リスト要求クラス |
+| [SecurityListTransactionRequest](./securitylisttransactionrequest) | 証券リスト取引要求クラスです。 |
+| [SecurityListTransactionResponse](./securitylisttransactionresponse) | 証券リスト取引応答クラスです。 |
+| [SecurityRequest](./securityrequest) | 証券リスト要求クラスです。 |
+| [StockInfo](./stockinfo) | 株式情報クラスです。 |
 ## 列挙
 
 | 列挙 | 説明 |
 | --- | --- |
-| [AssetClassEnum](./assetclassenum/) | 資産クラス列挙型. |
-| [CallTypeEnum](./calltypeenum/) | コール タイプ enum. |
-| [CouponFrequencyEnum](./couponfrequencyenum/) | クーポン頻度 enum. |
-| [DebtClassEnum](./debtclassenum/) | 債務分類 enum. |
-| [DebtEnum](./debtenum/) | 債務タイプ enum. |
-| [MutualFundTypeEnum](./mutualfundtypeenum/) | 投資信託タイプ enum. |
-| [OptionTypeEnum](./optiontypeenum/) | オプションの種類 enum. |
-| [StockEnum](./stockenum/) | ストックタイプ列挙型. |
+| [AssetClassEnum](./assetclassenum) | 資産クラス列挙型です。 |
+| [CallTypeEnum](./calltypeenum) | コールタイプ列挙型です。 |
+| [CouponFrequencyEnum](./couponfrequencyenum) | クーポン頻度列挙型です。 |
+| [DebtClassEnum](./debtclassenum) | 債務分類列挙型です。 |
+| [DebtEnum](./debtenum) | 債務タイプ列挙型です。 |
+| [MutualFundTypeEnum](./mutualfundtypeenum) | 投資信託タイプ列挙型です。 |
+| [OptionTypeEnum](./optiontypeenum) | オプションタイプ列挙型です。 |
+| [StockEnum](./stockenum) | 株式タイプ列挙型です。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: BankResponseMessageSetV1.BankResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankResponseMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますBankResponseMessageSetV1class.
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankResponseMessageSetV1aspose.finance.ofx/bankresponsemessagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/bankresponsemessagesetv1/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`BankResponseMessageSetV1`](../)class.
+[`BankResponseMessageSetV1`](../../bankresponsemessagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public BankResponseMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [BankResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

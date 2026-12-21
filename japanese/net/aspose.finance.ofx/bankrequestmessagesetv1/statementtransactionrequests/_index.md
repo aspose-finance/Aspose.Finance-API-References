@@ -1,24 +1,24 @@
 ---
-title: BankRequestMessageSetV1.StatementTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankRequestMessageSetV1 財産. のコレクションを取得または設定しますStatementTransactionRequest.
+title: "StatementTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementTransactionRequestaspose.finance.ofx.bank/statementtransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx/bankrequestmessagesetv1/statementtransactionrequests/
 ---
 ## BankRequestMessageSetV1.StatementTransactionRequests property
 
-のコレクションを取得または設定します[`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest/).
+[`StatementTransactionRequest`](../../../aspose.finance.ofx.bank/statementtransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<StatementTransactionRequest> StatementTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementTransactionRequest](../../../aspose.finance.ofx.bank/statementtransactionrequest/)
-* class [BankRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementTransactionRequest](../../../aspose.finance.ofx.bank/statementtransactionrequest)
+* class [BankRequestMessageSetV1](../../bankrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Class NodeList
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Dom.NodeList クラス. ノードのリスト.
+title: "NodeList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ノードの一覧。"
 type: docs
 weight: 7470
 url: /ja/net/aspose.finance.xbrl.dom/nodelist/
 ---
 ## NodeList class
 
-ノードのリスト.
+ノードの一覧。
 
 ```csharp
 public class NodeList : IEnumerable<Node>
@@ -18,20 +18,20 @@ public class NodeList : IEnumerable<Node>
 
 | 名前 | 説明 |
 | --- | --- |
-| [Item](../../aspose.finance.xbrl.dom/nodelist/item/) { get; } | リスト内の指定されたインデックスにあるノードを取得します。 |
-| [Length](../../aspose.finance.xbrl.dom/nodelist/length/) { get; } | リスト内のノード数を取得します。 |
+| [Item](../../aspose.finance.xbrl.dom/nodelist/item) { get; } | リスト内の指定インデックスにあるノードを取得します。 |
+| [Length](../../aspose.finance.xbrl.dom/nodelist/length) { get; } | リスト内のノード数を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl.dom/nodelist/add/)(Node) | ノードをリストの最後に追加します。 |
-| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator/)() | リストを反復処理する列挙子を返します。 |
+| [Add](../../aspose.finance.xbrl.dom/nodelist/add)(Node) | ノードをリストの末尾に追加します。 |
+| [GetEnumerator](../../aspose.finance.xbrl.dom/nodelist/getenumerator)() | リストを反復処理する列挙子を返します。 |
 
-### 関連項目
+### 参照
 
-* class [Node](../node/)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom/)
-* 組み立て [Aspose.Finance](../../)
+* class [Node](../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../aspose.finance.xbrl.dom)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

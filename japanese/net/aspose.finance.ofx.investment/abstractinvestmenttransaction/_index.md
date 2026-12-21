@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentTransaction クラス. 投資取引売買ではない関連クラスの抽象基底クラス.
+title: "AbstractInvestmentTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "投資取引の買売に関係しないクラスの抽象基底クラスです。"
 type: docs
 weight: 2640
 url: /ja/net/aspose.finance.ofx.investment/abstractinvestmenttransaction/
 ---
 ## AbstractInvestmentTransaction class
 
-投資取引(売買ではない)関連クラスの抽象基底クラス.
+投資取引（買い/売り以外）に関連するクラスの抽象基底クラス。
 
 ```csharp
 public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
@@ -18,12 +18,12 @@ public class AbstractInvestmentTransaction : AbstractInvestmentTransactionBase
 
 | 名前 | 説明 |
 | --- | --- |
-| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction/) { get; set; } | を取得または設定します[`InvestmentTransaction`](./investmenttransaction/). |
+| [InvestmentTransaction](../../aspose.finance.ofx.investment/abstractinvestmenttransaction/investmenttransaction) { get; set; } | [`InvestmentTransaction`](./investmenttransaction) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.BillType
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentBillInfo 財産. 請求書タイプを取得または設定します
+title: "BillType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求タイプを取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billtype/
 ---
 ## PresentmentBillInfo.BillType property
 
-請求書タイプを取得または設定します。
+請求タイプを取得または設定します。
 
 ```csharp
 public BillTypeEnum BillType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [BillTypeEnum](../../billtypeenum/)
-* class [PresentmentBillInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [BillTypeEnum](../../billtypeenum)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

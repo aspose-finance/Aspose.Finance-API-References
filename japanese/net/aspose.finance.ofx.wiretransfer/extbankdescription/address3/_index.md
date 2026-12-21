@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Address3
-second_title: Aspose.Finance for .NET API リファレンス
-description: ExtBankDescription 財産. バンクのアドレス ラインを取得または設定します 3.
+title: "住所3"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行の住所行 3 を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.wiretransfer/extbankdescription/address3/
 ---
 ## ExtBankDescription.Address3 property
 
-バンクのアドレス ラインを取得または設定します 3.
+取得または設定します 銀行の住所行 3。
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ExtBankDescription](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

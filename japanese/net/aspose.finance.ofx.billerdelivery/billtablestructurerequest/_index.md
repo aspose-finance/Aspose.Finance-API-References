@@ -1,35 +1,35 @@
 ---
-title: Class BillTableStructureRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureRequest クラス. テーブル構造要求クラス.
+title: "BillTableStructureRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "テーブル構造リクエストクラス。"
 type: docs
 weight: 1530
 url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/
 ---
 ## BillTableStructureRequest class
 
-テーブル構造要求クラス.
+テーブル構造リクエストクラス。
 
 ```csharp
 public class BillTableStructureRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillTableStructureRequest](billtablestructurerequest/)() | の新しいインスタンスを初期化します`BillTableStructureRequest`class. |
+| [BillTableStructureRequest](billtablestructurerequest)() | 新しい [`BillTableStructureRequest`](../billtablestructurerequest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype/) { get; set; } | 構造体が要求されるテーブル タイプを取得または設定します。 |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid/) { get; set; } | ステートメント識別子を取得または設定します。 |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype) { get; set; } | 構造が要求されるテーブルタイプを取得または設定します。 |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructurerequest/billid) { get; set; } | ステートメント識別子を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,25 +1,25 @@
 ---
-title: PresentmentDeliveryRequestMessageSetV1.PresentmentGroupAccountInfoTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDeliveryRequestMessageSetV1 財産. のコレクションを取得または設定しますPresentmentGroupAccountInfoTransactionRequest.
+title: "PresentmentGroupAccountInfoTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentGroupAccountInfoTransactionRequestaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/presentmentdeliveryrequestmessagesetv1/presentmentgroupaccountinfotransactionrequests/
 ---
 ## PresentmentDeliveryRequestMessageSetV1.PresentmentGroupAccountInfoTransactionRequests property
 
-のコレクションを取得または設定します[`PresentmentGroupAccountInfoTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/).
+[`PresentmentGroupAccountInfoTransactionRequest`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<PresentmentGroupAccountInfoTransactionRequest> 
     PresentmentGroupAccountInfoTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentGroupAccountInfoTransactionRequest](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/)
-* class [PresentmentDeliveryRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionRequest](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest)
+* class [PresentmentDeliveryRequestMessageSetV1](../../presentmentdeliveryrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

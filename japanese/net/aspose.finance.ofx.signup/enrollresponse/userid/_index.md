@@ -1,7 +1,7 @@
 ---
-title: EnrollResponse.UserId
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollResponse 財産. ユーザー ID を取得または設定します
+title: "UserId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー ID を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.signup/enrollresponse/userid/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.signup/enrollresponse/userid/
 public string UserId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EnrollResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

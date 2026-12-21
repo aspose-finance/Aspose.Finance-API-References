@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Profile
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Ofx.Profile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 130
@@ -12,68 +12,68 @@ url: /ja/net/aspose.finance.ofx.profile/
 
 | クラス | 説明 |
 | --- | --- |
-| [AbstractMessageSet](./abstractmessageset/) | メッセージ セット関連クラスの抽象基本クラス。 |
-| [AbstractMessageSetVersion](./abstractmessagesetversion/) | メッセージセット実装関連の抽象基底クラス classes |
-| [BankMessageSet](./bankmessageset/) | バンキング用メッセージセット. |
-| [BankMessageSetV1](./bankmessagesetv1/) | 銀行メッセージ セットのバージョン 1. |
-| [BillPayMessageSet](./billpaymessageset/) | 請求書支払いメッセージ セット. |
-| [BillPayMessageSetV1](./billpaymessagesetv1/) | 請求書支払いメッセージ セットのバージョン 1. |
-| [ClientEnroll](./clientenroll/) | クライアントベースの登録がサポートされています. |
-| [CreditcardMessageSet](./creditcardmessageset/) | クレジット カード メッセージ セット クラス. |
-| [CreditcardMessageSetV1](./creditcardmessagesetv1/) | クレジット カード メッセージのバージョン 1 set |
-| [EmailMessageSet](./emailmessageset/) | メール メッセージ セット. |
-| [EmailMessageSetV1](./emailmessagesetv1/) | 電子メール メッセージ セットのバージョン 1. |
-| [EmailProfile](./emailprofile/) | 電子メール プロファイル クラス. |
-| [ImageMessageSet](./imagemessageset/) | 画像メッセージセット. |
-| [ImageMessageSetV1](./imagemessagesetv1/) | イメージ メッセージ セットのバージョン 1. |
-| [ImageProfile](./imageprofile/) | イメージ プロファイル クラス. |
-| [InterTransferMessageSet](./intertransfermessageset/) | インターバンク転送メッセージ セット. |
-| [InterTransferMessageSetV1](./intertransfermessagesetv1/) | インターバンク転送メッセージ セットのバージョン 1. |
-| [InvestmentStatementMessageSet](./investmentstatementmessageset/) | 投資明細メッセージ セット. |
-| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1/) | 投資明細メッセージ セットのバージョン 1. |
-| [LoanMessageSet](./loanmessageset/) | 融資メッセージ セット. |
-| [LoanMessageSetV1](./loanmessagesetv1/) | ローン メッセージ セットのバージョン 1. |
-| [MessageSetCore](./messagesetcore/) | 共通メッセージセット情報クラス. |
-| [MessageSetList](./messagesetlist/) | メッセージ セット リスト情報 class. |
-| [OtherEnroll](./otherenroll/) | その他の登録プロセス |
-| [PresentmentDirMessageSet](./presentmentdirmessageset/) | ビラー ディレクトリ メッセージ セット. |
-| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1/) | ビラー ディレクトリ メッセージ セットのバージョン 1. |
-| [PresentmentDirProfile](./presentmentdirprofile/) | ビラー ディレクトリ プロファイル クラス. |
-| [PresentmentDlvMessageSet](./presentmentdlvmessageset/) | ビラー配信メッセージ セット. |
-| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1/) | ビラー配信メッセージ セットのバージョン 1. |
-| [PresentmentDlvProfile](./presentmentdlvprofile/) | ビラー配信プロファイル クラス. |
-| [ProfileMessageSet](./profilemessageset/) | プロファイル メッセージ セット. |
-| [ProfileMessageSetV1](./profilemessagesetv1/) |  |
-| [ProfileRequest](./profilerequest/) | プロファイル リクエストは、クライアントが希望するプロファイル コンポーネントを示します。また、クライアントの ルーティング機能が何であるかも示します。 FI によって返されるプロファイルは、要求されたルーティング スタイルと互換性がある必要があります。互換性がない場合、 サーバーはエラーを返します. |
-| [ProfileResponse](./profileresponse/) | プロファイル応答クラス. |
-| [ProfileTransactionRequest](./profiletransactionrequest/) | プロファイル トランザクション要求クラス. |
-| [ProfileTransactionResponse](./profiletransactionresponse/) | プロファイル トランザクション応答クラス. |
-| [SecurityListMessageSet](./securitylistmessageset/) | セキュリティ情報メッセージセット. |
-| [SecurityListMessageSetV1](./securitylistmessagesetv1/) | セキュリティ情報メッセージ セットのバージョン 1. |
-| [SignonInfo](./signoninfo/) | サインオン情報クラス. |
-| [SignonMessageSet](./signonmessageset/) | サインオン メッセージ セット. |
-| [SignonMessageSetV1](./signonmessagesetv1/) | サインオン メッセージ セットのバージョン 1. |
-| [SignupMessageSet](./signupmessageset/) | サインアップ メッセージ セット. |
-| [SignupMessageSetV1](./signupmessagesetv1/) | サインアップ メッセージ セットのバージョン 1. |
-| [StopCheckProfile](./stopcheckprofile/) | チェック プロファイル クラスを停止します。 |
-| [Tax1098MessageSet](./tax1098messageset/) | 税金 1098 メッセージ セット. |
-| [Tax1098MessageSetV1](./tax1098messagesetv1/) | Tax 1098 メッセージ セットのバージョン 1.. |
-| [Tax1099MessageSet](./tax1099messageset/) | 税 1099 メッセージ セット. |
-| [Tax1099MessageSetV1](./tax1099messagesetv1/) | Tax 1099 メッセージ セットのバージョン 1. |
-| [TaxW2MessageSet](./taxw2messageset/) | 税金 W2 メッセージ セット. |
-| [TaxW2MessageSetV1](./taxw2messagesetv1/) | 税金 W2 メッセージ セットのバージョン 1. |
-| [TransferProfile](./transferprofile/) | 銀行内振替プロファイル class. |
-| [WebEnroll](./webenroll/) | Web ベースの登録がサポートされています。 |
-| [WireTransferMessageSet](./wiretransfermessageset/) | 電信送金メッセージ セット. |
-| [WireTransferMessageSetV1](./wiretransfermessagesetv1/) | 電信送金メッセージ セットのバージョン 1. |
+| [AbstractMessageSet](./abstractmessageset) | メッセージセット関連クラスの抽象基底クラスです。 |
+| [AbstractMessageSetVersion](./abstractmessagesetversion) | メッセージセット実装関連クラスの抽象基底クラスです |
+| [BankMessageSet](./bankmessageset) | 銀行向けメッセージセットです。 |
+| [BankMessageSetV1](./bankmessagesetv1) | 銀行メッセージセット バージョン1です。 |
+| [BillPayMessageSet](./billpaymessageset) | 請求支払いメッセージセットです。 |
+| [BillPayMessageSetV1](./billpaymessagesetv1) | 請求支払いメッセージセット バージョン1です。 |
+| [ClientEnroll](./clientenroll) | クライアントベースの登録がサポートされています。 |
+| [CreditcardMessageSet](./creditcardmessageset) | クレジットカードメッセージセットクラスです。 |
+| [CreditcardMessageSetV1](./creditcardmessagesetv1) | クレジットカードメッセージセット バージョン1です |
+| [EmailMessageSet](./emailmessageset) | メールメッセージセットです。 |
+| [EmailMessageSetV1](./emailmessagesetv1) | メールメッセージセット バージョン1です。 |
+| [EmailProfile](./emailprofile) | メールプロファイルクラスです。 |
+| [ImageMessageSet](./imagemessageset) | 画像メッセージセットです。 |
+| [ImageMessageSetV1](./imagemessagesetv1) | 画像メッセージセット バージョン1です。 |
+| [ImageProfile](./imageprofile) | 画像プロファイルクラスです。 |
+| [InterTransferMessageSet](./intertransfermessageset) | 銀行間送金メッセージセットです。 |
+| [InterTransferMessageSetV1](./intertransfermessagesetv1) | 銀行間送金メッセージセット バージョン1です。 |
+| [InvestmentStatementMessageSet](./investmentstatementmessageset) | 投資ステートメントメッセージセットです。 |
+| [InvestmentStatementMessageSetV1](./investmentstatementmessagesetv1) | 投資ステートメントメッセージセット バージョン1です。 |
+| [LoanMessageSet](./loanmessageset) | ローンメッセージセットです。 |
+| [LoanMessageSetV1](./loanmessagesetv1) | ローンメッセージセット バージョン1です。 |
+| [MessageSetCore](./messagesetcore) | 共通メッセージセット情報クラスです。 |
+| [MessageSetList](./messagesetlist) | メッセージセットリスト情報クラスです。 |
+| [OtherEnroll](./otherenroll) | その他の登録プロセスです |
+| [PresentmentDirMessageSet](./presentmentdirmessageset) | 請求者ディレクトリメッセージセットです。 |
+| [PresentmentDirMessageSetV1](./presentmentdirmessagesetv1) | 請求者ディレクトリメッセージセットのバージョン1。 |
+| [PresentmentDirProfile](./presentmentdirprofile) | 請求者ディレクトリプロファイルクラス。 |
+| [PresentmentDlvMessageSet](./presentmentdlvmessageset) | 請求者配信メッセージセット。 |
+| [PresentmentDlvMessageSetV1](./presentmentdlvmessagesetv1) | 請求者配信メッセージセットのバージョン1。 |
+| [PresentmentDlvProfile](./presentmentdlvprofile) | 請求者配信プロファイルクラス。 |
+| [ProfileMessageSet](./profilemessageset) | プロファイルメッセージセット。 |
+| [ProfileMessageSetV1](./profilemessagesetv1) |  |
+| [ProfileRequest](./profilerequest) | プロファイル要求は、クライアントが希望するプロファイルコンポーネントを示します。また、クライアントのルーティング機能が何であるかも示します。FI が返すプロファイルは、要求されたルーティングスタイルと互換性がある必要があり、互換性がない場合はサーバーがエラーを返します。 |
+| [ProfileResponse](./profileresponse) | プロファイルレスポンスクラス。 |
+| [ProfileTransactionRequest](./profiletransactionrequest) | プロファイルトランザクション要求クラス。 |
+| [ProfileTransactionResponse](./profiletransactionresponse) | プロファイルトランザクションレスポンスクラス。 |
+| [SecurityListMessageSet](./securitylistmessageset) | セキュリティ情報メッセージセット。 |
+| [SecurityListMessageSetV1](./securitylistmessagesetv1) | セキュリティ情報メッセージセットのバージョン1。 |
+| [SignonInfo](./signoninfo) | サインオン情報クラス。 |
+| [SignonMessageSet](./signonmessageset) | サインオンメッセージセット。 |
+| [SignonMessageSetV1](./signonmessagesetv1) | サインオンメッセージセットのバージョン1。 |
+| [SignupMessageSet](./signupmessageset) | サインアップメッセージセット。 |
+| [SignupMessageSetV1](./signupmessagesetv1) | サインアップメッセージセットのバージョン1。 |
+| [StopCheckProfile](./stopcheckprofile) | ストップチェックプロファイルクラス。 |
+| [Tax1098MessageSet](./tax1098messageset) | 税1098メッセージセット。 |
+| [Tax1098MessageSetV1](./tax1098messagesetv1) | 税1098メッセージセットのバージョン1.. |
+| [Tax1099MessageSet](./tax1099messageset) | 税1099メッセージセット。 |
+| [Tax1099MessageSetV1](./tax1099messagesetv1) | 税1099メッセージセットのバージョン1。 |
+| [TaxW2MessageSet](./taxw2messageset) | 税W2メッセージセット。 |
+| [TaxW2MessageSetV1](./taxw2messagesetv1) | 税W2メッセージセットのバージョン1。 |
+| [TransferProfile](./transferprofile) | 銀行間送金プロファイルクラス。 |
+| [WebEnroll](./webenroll) | Webベースの登録がサポートされています。 |
+| [WireTransferMessageSet](./wiretransfermessageset) | 電信送金メッセージセット。 |
+| [WireTransferMessageSetV1](./wiretransfermessagesetv1) | 電信送金メッセージセットのバージョン1。 |
 ## 列挙
 
 | 列挙 | 説明 |
 | --- | --- |
-| [CharTypeEnum](./chartypeenum/) | パスワードで許可される文字の列挙型を入力します。 |
-| [ClientRoutingEnum](./clientroutingenum/) | クライアント ルーティング列挙型. |
-| [DaysEnum](./daysenum/) | 曜日 enum. |
-| [SecurityEnum](./securityenum/) | セキュリティ レベル列挙型. |
-| [SyncEnum](./syncenum/) | 同期モード enum. |
+| [CharTypeEnum](./chartypeenum) | パスワードで許可される文字のタイプ列挙型。 |
+| [ClientRoutingEnum](./clientroutingenum) | クライアントルーティング列挙型。 |
+| [DaysEnum](./daysenum) | 曜日列挙型。 |
+| [SecurityEnum](./securityenum) | セキュリティレベル列挙型。 |
+| [SyncEnum](./syncenum) | 同期モード列挙型。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

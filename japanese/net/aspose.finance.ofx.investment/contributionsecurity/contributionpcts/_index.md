@@ -1,24 +1,24 @@
 ---
-title: ContributionSecurity.ContributionPcts
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionSecurity 財産. のコレクションを取得または設定しますContributionPct.
+title: "拠出割合"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ContributionPct のコレクションを取得または設定しますaspose.finance.ofx.investment/contributionpct."
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/contributionsecurity/contributionpcts/
 ---
 ## ContributionSecurity.ContributionPcts property
 
-のコレクションを取得または設定します[`ContributionPct`](../../contributionpct/).
+[`ContributionPct`](../../contributionpct) のコレクションを取得または設定します。
 
 ```csharp
 public List<ContributionPct> ContributionPcts { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionPct](../../contributionpct/)
-* class [ContributionSecurity](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionPct](../../contributionpct)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

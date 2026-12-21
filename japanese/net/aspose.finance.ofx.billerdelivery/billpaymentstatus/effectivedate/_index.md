@@ -1,7 +1,7 @@
 ---
-title: BillPaymentStatus.EffectiveDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPaymentStatus 財産. ステータスが有効になった日時を取得または設定します
+title: "EffectiveDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ステータスが有効になった日時を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/effectivedate/
 public string EffectiveDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPaymentStatus](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

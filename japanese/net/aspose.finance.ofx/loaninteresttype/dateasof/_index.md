@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.DateAsOf
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanInterestType 財産. 関心情報の日時を取得または設定します
+title: "DateAsOf"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "利息情報の日付と時刻を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/loaninteresttype/dateasof/
 ---
 ## LoanInterestType.DateAsOf property
 
-関心情報の日時を取得または設定します。
+利息情報の日付と時刻を取得または設定します。
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanInterestType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loaninteresttype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

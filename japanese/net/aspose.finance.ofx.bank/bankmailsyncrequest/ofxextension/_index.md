@@ -1,24 +1,24 @@
 ---
-title: BankMailSyncRequest.OfxExtension
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankMailSyncRequest 財産. を取得または設定しますOfxExtensionType.
+title: "OfxExtension"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OfxExtensionTypeaspose.finance.ofx/ofxextensiontype を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.bank/bankmailsyncrequest/ofxextension/
 ---
 ## BankMailSyncRequest.OfxExtension property
 
-を取得または設定します[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/).
+[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [BankMailSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

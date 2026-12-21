@@ -1,23 +1,23 @@
 ---
-title: InterRequest.InterRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterRequest コンストラクタ. の新しいインスタンスを初期化しますInterRequestclass.
+title: "InterRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterRequestaspose.finance.ofx.intertransfer/interrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/interrequest/interrequest/
 ---
 ## InterRequest constructor
 
-の新しいインスタンスを初期化します[`InterRequest`](../)class.
+[`InterRequest`](../../interrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InterRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../interrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterRequest](../../interrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../interrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

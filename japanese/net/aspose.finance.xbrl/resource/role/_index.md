@@ -1,23 +1,23 @@
 ---
-title: Resource.Role
-second_title: Aspose.Finance for .NET API リファレンス
-description: Resource 財産. リソースの役割を取得または設定します
+title: "ロール"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "リソースのロールを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/resource/role/
 ---
 ## Resource.Role property
 
-リソースの役割を取得または設定します。
+リソースのロールを取得または設定します。
 
 ```csharp
 public string Role { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Resource](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../resource/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

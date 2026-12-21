@@ -1,35 +1,35 @@
 ---
-title: Class LastPmtInfoType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.LastPmtInfoType クラス. 最後の支払情報タイプ class.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "最終支払情報タイプクラス。"
 type: docs
 weight: 3720
 url: /ja/net/aspose.finance.ofx/lastpmtinfotype/
 ---
 ## LastPmtInfoType class
 
-最後の支払情報タイプ class.
+最終支払情報タイプクラス。
 
 ```csharp
 public class LastPmtInfoType
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LastPmtInfoType](lastpmtinfotype/)() | の新しいインスタンスを初期化します`LastPmtInfoType`class. |
+| [LastPmtInfoType](lastpmtinfotype)() | 新しい [`LastPmtInfoType`](../lastpmtinfotype) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/) { get; set; } | アカウントで受け取った支払い額を取得または設定します。 |
-| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate/) { get; set; } | アカウントの最後の支払い日を取得または設定します。 |
+| [LastPaymentAmount](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentamount) { get; set; } | 取得または設定するアカウントに受領された支払い額。 |
+| [LastPaymentDate](../../aspose.finance.ofx/lastpmtinfotype/lastpaymentdate) { get; set; } | 取得または設定するアカウントに受領された最終支払日。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

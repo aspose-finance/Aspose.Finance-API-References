@@ -1,23 +1,23 @@
 ---
-title: Mail.UserId
-second_title: Aspose.Finance for .NET API リファレンス
-description: Mail 財産. ユーザー ID を取得または設定します
+title: "UserId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー識別子を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx/mail/userid/
 ---
 ## Mail.UserId property
 
-ユーザー ID を取得または設定します。
+ユーザー識別子を取得または設定します。
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Mail](../)
-* 名前空間 [Aspose.Finance.Ofx](../../mail/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

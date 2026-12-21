@@ -1,23 +1,23 @@
 ---
-title: StatementEndRequest.StatementEndRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementEndRequest コンストラクタ. の新しいインスタンスを初期化しますStatementEndRequestclass.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementEndRequestaspose.finance.ofx.bank/statementendrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/statementendrequest/statementendrequest/
 ---
 ## StatementEndRequest constructor
 
-の新しいインスタンスを初期化します[`StatementEndRequest`](../)class.
+[`StatementEndRequest`](../../statementendrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StatementEndRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementEndRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

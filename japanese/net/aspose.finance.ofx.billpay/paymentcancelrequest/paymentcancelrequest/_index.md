@@ -1,23 +1,23 @@
 ---
-title: PaymentCancelRequest.PaymentCancelRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentCancelRequest コンストラクタ. の新しいインスタンスを初期化しますPaymentCancelRequestclass.
+title: "PaymentCancelRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PaymentCancelRequestaspose.finance.ofx.billpay/paymentcancelrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/paymentcancelrequest/paymentcancelrequest/
 ---
 ## PaymentCancelRequest constructor
 
-の新しいインスタンスを初期化します[`PaymentCancelRequest`](../)class.
+[`PaymentCancelRequest`](../../paymentcancelrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PaymentCancelRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentCancelRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentCancelRequest](../../paymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

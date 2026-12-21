@@ -1,23 +1,23 @@
 ---
-title: VestInfo.VestPercent
-second_title: Aspose.Finance for .NET API リファレンス
-description: VestInfo 財産. 対応する日付の推定権利確定率を取得または設定します
+title: "VestPercent"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "対応する日付時点の推定ベスト率を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/vestinfo/vestpercent/
 ---
 ## VestInfo.VestPercent property
 
-対応する日付の推定権利確定率を取得または設定します。
+対応する日付時点の推定ベスト率を取得または設定します。
 
 ```csharp
 public string VestPercent { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [VestInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

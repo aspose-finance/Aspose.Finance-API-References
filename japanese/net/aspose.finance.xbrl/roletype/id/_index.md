@@ -1,23 +1,23 @@
 ---
-title: RoleType.Id
-second_title: Aspose.Finance for .NET API リファレンス
-description: RoleType 財産. の ID を取得しますRoleType.
+title: "Id"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RoleTypeaspose.finance.xbrl/roletype の ID を取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/roletype/id/
 ---
 ## RoleType.Id property
 
-の ID を取得します[`RoleType`](../).
+[`RoleType`](../../roletype) の ID を取得します。
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RoleType](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../roletype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

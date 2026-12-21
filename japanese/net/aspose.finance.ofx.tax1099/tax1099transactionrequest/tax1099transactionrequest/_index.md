@@ -1,23 +1,23 @@
 ---
-title: Tax1099TransactionRequest.Tax1099TransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1099TransactionRequest コンストラクタ. の新しいインスタンスを初期化しますTax1099TransactionRequestclass.
+title: "Tax1099TransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Tax1099TransactionRequestaspose.finance.ofx.tax1099/tax1099transactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099transactionrequest/
 ---
 ## Tax1099TransactionRequest constructor
 
-の新しいインスタンスを初期化します[`Tax1099TransactionRequest`](../)class.
+[`Tax1099TransactionRequest`](../../tax1099transactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Tax1099TransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1099TransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../tax1099transactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1099TransactionRequest](../../tax1099transactionrequest)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099transactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

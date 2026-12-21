@@ -1,23 +1,23 @@
 ---
-title: Tax1098TransactionResponse.Tax1098TransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098TransactionResponse コンストラクタ. の新しいインスタンスを初期化しますTax1098TransactionResponseclass.
+title: "Tax1098TransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Tax1098TransactionResponseaspose.finance.ofx.tax1098/tax1098transactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098transactionresponse/tax1098transactionresponse/
 ---
 ## Tax1098TransactionResponse constructor
 
-の新しいインスタンスを初期化します[`Tax1098TransactionResponse`](../)class.
+[`Tax1098TransactionResponse`](../../tax1098transactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Tax1098TransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098TransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098TransactionResponse](../../tax1098transactionresponse)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098transactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: BankMessageSetV1.TransferProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankMessageSetV1 財産. を取得または設定しますTransferProfile.
+title: "TransferProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TransferProfileaspose.finance.ofx.profile/bankmessagesetv1/transferprofile を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.profile/bankmessagesetv1/transferprofile/
 ---
 ## BankMessageSetV1.TransferProfile property
 
-を取得または設定します`TransferProfile`.
+取得または設定します。`TransferProfile`。
 
 ```csharp
 public TransferProfile TransferProfile { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TransferProfile](../../transferprofile/)
-* class [BankMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

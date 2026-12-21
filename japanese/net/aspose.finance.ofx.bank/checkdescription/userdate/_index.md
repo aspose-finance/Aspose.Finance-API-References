@@ -1,7 +1,7 @@
 ---
-title: CheckDescription.UserDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: CheckDescription 財産. チェックの日付を取得または設定します
+title: "UserDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "チェックの日付を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.bank/checkdescription/userdate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.bank/checkdescription/userdate/
 public string UserDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CheckDescription](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

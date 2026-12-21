@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.BillPaymentStatuses
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentBillInfo 財産. のコレクションを取得または設定しますBillPaymentStatus.
+title: "BillPaymentStatuses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus のコレクション。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentstatuses/
 ---
 ## PresentmentBillInfo.BillPaymentStatuses property
 
-のコレクションを取得または設定します[`BillPaymentStatus`](../../billpaymentstatus/).
+取得または設定します。[`BillPaymentStatus`](../../billpaymentstatus) のコレクション。
 
 ```csharp
 public List<BillPaymentStatus> BillPaymentStatuses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPaymentStatus](../../billpaymentstatus/)
-* class [PresentmentBillInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

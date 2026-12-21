@@ -1,24 +1,24 @@
 ---
-title: InlineReferences.SchemaRefs
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineReferences 財産. の SchemaRef コレクションを取得しますInlineReferences
+title: "SchemaRefs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineReferencesaspose.finance.xbrl.inline/inlinereferences の SchemaRef コレクションを取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl.inline/inlinereferences/schemarefs/
 ---
 ## InlineReferences.SchemaRefs property
 
-の SchemaRef コレクションを取得します[`InlineReferences`](../)
+[`InlineReferences`](../../inlinereferences) の SchemaRef コレクションを取得します
 
 ```csharp
 public SchemaRefCollection SchemaRefs { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SchemaRefCollection](../../../aspose.finance.xbrl/schemarefcollection/)
-* class [InlineReferences](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinereferences/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../../aspose.finance.xbrl/schemarefcollection)
+* class [InlineReferences](../../inlinereferences)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinereferences)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

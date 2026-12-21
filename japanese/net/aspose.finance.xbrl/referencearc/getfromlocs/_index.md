@@ -1,14 +1,14 @@
 ---
-title: ReferenceArc.GetFromLocs
-second_title: Aspose.Finance for .NET API リファレンス
-description: ReferenceArc 方法. からのコレクションを取得しますLocの中にReferenceArc.
+title: "GetFromLocs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ReferenceArcaspose.finance.xbrl/referencearc の中の Locaspose.finance.xbrl/loc からのコレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/referencearc/getfromlocs/
 ---
 ## ReferenceArc.GetFromLocs method
 
-からのコレクションを取得します[`Loc`](../../loc/)の中に[`ReferenceArc`](../).
+[`ReferenceArc`](../../referencearc) の中の [`Loc`](../../loc) からのコレクションを取得します。
 
 ```csharp
 public List<Loc> GetFromLocs()
@@ -16,13 +16,13 @@ public List<Loc> GetFromLocs()
 
 ### 戻り値
 
-からのコレクション[`Loc`](../../loc/).
+[`Loc`](../../loc) の from コレクションです。
 
-### 関連項目
+### 参照
 
-* class [Loc](../../loc/)
-* class [ReferenceArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../referencearc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

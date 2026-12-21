@@ -1,24 +1,24 @@
 ---
-title: Arc.Use
-second_title: Aspose.Finance for .NET API リファレンス
-description: Arc 財産. アークのアーク使用を取得または設定します
+title: "Use"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "アークの arc use を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.xbrl/arc/use/
 ---
 ## Arc.Use property
 
-アークのアーク使用を取得または設定します。
+アークの arc use を取得または設定します。
 
 ```csharp
 public ArcUse Use { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ArcUse](../../arcuse/)
-* class [Arc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../arc/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ArcUse](../../arcuse)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

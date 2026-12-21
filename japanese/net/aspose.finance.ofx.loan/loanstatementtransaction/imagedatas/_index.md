@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.ImageDatas
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanStatementTransaction 財産. のコレクションを取得または設定しますImageData.
+title: "ImageDatas"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ImageDataaspose.finance.ofx/imagedata のコレクションを取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.loan/loanstatementtransaction/imagedatas/
 ---
 ## LoanStatementTransaction.ImageDatas property
 
-のコレクションを取得または設定します[`ImageData`](../../../aspose.finance.ofx/imagedata/).
+[`ImageData`](../../../aspose.finance.ofx/imagedata) のコレクションを取得または設定します。
 
 ```csharp
 public List<ImageData> ImageDatas { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [LoanStatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

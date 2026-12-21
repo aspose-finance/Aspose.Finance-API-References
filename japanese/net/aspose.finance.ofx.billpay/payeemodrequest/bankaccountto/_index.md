@@ -1,24 +1,24 @@
 ---
-title: PayeeModRequest.BankAccountTo
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeModRequest 財産. 宛先を取得または設定しますBankAccount送金を使用して支払う国の場合.
+title: "BankAccountTo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankAccountaspose.finance.ofx/bankaccount を、振替で支払う国向けの送金先として取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billpay/payeemodrequest/bankaccountto/
 ---
 ## PayeeModRequest.BankAccountTo property
 
-宛先を取得または設定します[`BankAccount`](../../../aspose.finance.ofx/bankaccount/)送金を使用して支払う国の場合.
+[`BankAccount`](../../../aspose.finance.ofx/bankaccount) の送金先を、振替で支払う国向けに取得または設定します。
 
 ```csharp
 public BankAccount BankAccountTo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [PayeeModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeemodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [PayeeModRequest](../../payeemodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

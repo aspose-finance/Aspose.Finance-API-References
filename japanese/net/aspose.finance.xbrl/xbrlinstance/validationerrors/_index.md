@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.ValidationErrors
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 財産. 検証エラーのコレクションを取得します
+title: "検証エラー"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "検証エラーのコレクションを取得します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/validationerrors/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.xbrl/xbrlinstance/validationerrors/
 public List<ValidationError> ValidationErrors { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

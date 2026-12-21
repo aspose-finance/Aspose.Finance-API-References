@@ -1,36 +1,36 @@
 ---
-title: Class OpenOrderBuyStock
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyStock クラス. 株式クラスを購入するオープン注文.
+title: "OpenOrderBuyStock"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オープンオーダー買付株式クラス。"
 type: docs
 weight: 3270
 url: /ja/net/aspose.finance.ofx.investment/openorderbuystock/
 ---
 ## OpenOrderBuyStock class
 
-株式クラスを購入するオープン注文.
+オープンオーダー買付株式クラス。
 
 ```csharp
 public class OpenOrderBuyStock : AbstractOpenOrder
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenOrderBuyStock](openorderbuystock/)() | の新しいインスタンスを初期化します`OpenOrderBuyStock`class. |
+| [OpenOrderBuyStock](openorderbuystock)() | [`OpenOrderBuyStock`](../openorderbuystock) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype/) { get; set; } | 購入の種類を取得または設定します。 |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | を取得または設定します[`GeneralOpenOrder`](../generalopenorder/). |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | 購入タイプを取得または設定します。 |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | `[GeneralOpenOrder](../generalopenorder)` を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

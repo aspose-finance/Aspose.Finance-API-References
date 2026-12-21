@@ -1,23 +1,23 @@
 ---
-title: ContributionPct.ContributionPct
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContributionPct コンストラクタ. の新しいインスタンスを初期化しますContributionPctclass.
+title: "ContributionPct"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ContributionPctaspose.finance.ofx.investment/contributionpct クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/contributionpct/contributionpct/
 ---
 ## ContributionPct constructor
 
-の新しいインスタンスを初期化します[`ContributionPct`](../)class.
+[`ContributionPct`](../../contributionpct) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ContributionPct()
 ```
 
-### 関連項目
+### 参照
 
-* class [ContributionPct](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributionpct/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContributionPct](../../contributionpct)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionpct)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

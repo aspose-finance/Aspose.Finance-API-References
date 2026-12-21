@@ -1,24 +1,24 @@
 ---
-title: AccountInfoTransactionResponse.AccountInfoResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountInfoTransactionResponse 財産. を取得または設定しますAccountInfoResponse.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AccountInfoResponseaspose.finance.ofx.signup/accountinfotransactionresponse/accountinforesponse を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signup/accountinfotransactionresponse/accountinforesponse/
 ---
 ## AccountInfoTransactionResponse.AccountInfoResponse property
 
-を取得または設定します`AccountInfoResponse`.
+`AccountInfoResponse` を取得または設定します。
 
 ```csharp
 public AccountInfoResponse AccountInfoResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse/)
-* class [AccountInfoTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountInfoResponse](../../../aspose.finance.ofx/accountinforesponse)
+* class [AccountInfoTransactionResponse](../../accountinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

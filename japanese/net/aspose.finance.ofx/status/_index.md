@@ -1,36 +1,36 @@
 ---
-title: Class Status
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Status クラス. エラー報告クラス.
+title: "ステータス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "エラー報告クラス。"
 type: docs
 weight: 5740
 url: /ja/net/aspose.finance.ofx/status/
 ---
 ## Status class
 
-エラー報告クラス.
+エラー報告クラス。
 
 ```csharp
 public class Status
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Status](status/)() | の新しいインスタンスを初期化します`Status`class. |
+| [Status](status)() | 新しい [`Status`](../status) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/status/code/) { get; set; } | エラー コードを取得または設定します。 |
-| [Message](../../aspose.finance.ofx/status/message/) { get; set; } | FI からテキストによる説明を取得または設定します。 |
-| [Severity](../../aspose.finance.ofx/status/severity/) { get; set; } | エラーの重大度を取得または設定します。 |
+| [Code](../../aspose.finance.ofx/status/code) { get; set; } | エラーコードを取得または設定します。 |
+| [Message](../../aspose.finance.ofx/status/message) { get; set; } | FI からのテキスト説明を取得または設定します。 |
+| [Severity](../../aspose.finance.ofx/status/severity) { get; set; } | エラーの重大度を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

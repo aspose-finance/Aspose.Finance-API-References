@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.Equals
-second_title: Aspose.Finance for .NET API リファレンス
-description: QualifiedName 方法. この修飾名がオブジェクトと等しいかどうかを確認します
+title: "Equals"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この修飾名がオブジェクトと等しいかどうかを確認します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl/qualifiedname/equals/
@@ -14,18 +14,18 @@ url: /ja/net/aspose.finance.xbrl/qualifiedname/equals/
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | 比較対象。 |
+| obj | オブジェクト | 比較対象のオブジェクトです。 |
 
 ### 戻り値
 
-等しい場合は true を返します。それ以外の場合は false。
+等しい場合は true を返し、そうでない場合は false を返します。
 
-### 関連項目
+### 参照
 
-* class [QualifiedName](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../qualifiedname/)
-* 組み立て [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

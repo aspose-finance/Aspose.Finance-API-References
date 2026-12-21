@@ -1,7 +1,7 @@
 ---
-title: PresentationLink.Role
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentationLink 財産. ロールを取得または設定します
+title: "ロール"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロールを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl/presentationlink/role/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/presentationlink/role/
 public string Role { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentationLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../presentationlink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* namespace [Aspose.Finance.Xbrl](../../presentationlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

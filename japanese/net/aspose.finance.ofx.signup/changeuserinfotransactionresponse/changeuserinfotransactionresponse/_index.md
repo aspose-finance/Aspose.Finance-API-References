@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoTransactionResponse.ChangeUserInfoTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChangeUserInfoTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますChangeUserInfoTransactionResponseclass.
+title: "ChangeUserInfoTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ChangeUserInfoTransactionResponseaspose.finance.ofx.signup/changeuserinfotransactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signup/changeuserinfotransactionresponse/changeuserinfotransactionresponse/
 ---
 ## ChangeUserInfoTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`ChangeUserInfoTransactionResponse`](../)class.
+[`ChangeUserInfoTransactionResponse`](../../changeuserinfotransactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ChangeUserInfoTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [ChangeUserInfoTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChangeUserInfoTransactionResponse](../../changeuserinfotransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: MailRequest.MailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: MailRequest コンストラクタ. の新しいインスタンスを初期化しますMailRequestclass.
+title: "MailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MailRequestaspose.finance.ofx.email/mailrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.email/mailrequest/mailrequest/
 ---
 ## MailRequest constructor
 
-の新しいインスタンスを初期化します[`MailRequest`](../)class.
+[`MailRequest`](../../mailrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MailRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [MailRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../mailrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MailRequest](../../mailrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

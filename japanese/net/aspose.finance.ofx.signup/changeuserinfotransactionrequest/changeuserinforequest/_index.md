@@ -1,24 +1,24 @@
 ---
-title: ChangeUserInfoTransactionRequest.ChangeUserInfoRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChangeUserInfoTransactionRequest 財産. を取得または設定しますChangeUserInfoRequest.
+title: "ChangeUserInfoRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest/
 ---
 ## ChangeUserInfoTransactionRequest.ChangeUserInfoRequest property
 
-を取得または設定します`ChangeUserInfoRequest`.
+`ChangeUserInfoRequest` を取得または設定します。
 
 ```csharp
 public ChangeUserInfoRequest ChangeUserInfoRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChangeUserInfoRequest](../../changeuserinforequest/)
-* class [ChangeUserInfoTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfotransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

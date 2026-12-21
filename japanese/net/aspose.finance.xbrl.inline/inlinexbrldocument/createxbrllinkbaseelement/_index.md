@@ -1,7 +1,7 @@
 ---
-title: InlineXbrlDocument.CreateXbrlLinkbaseElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 方法. xbrl リンクベース要素を作成します
+title: "CreateXbrlLinkbaseElement"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "xbrl リンクベース要素を作成します。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/createxbrllinkbaseelement/
@@ -14,20 +14,20 @@ xbrl リンクベース要素を作成します。
 public XbrlLinkbaseElement CreateXbrlLinkbaseElement(string name, string prefix = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | xbrl リンクベースのローカル名。 |
-| prefix | String | xbrl リンクベース要素のプレフィックス。 |
+| name | String | xbrl リンクベース ローカル名。 |
+| プレフィックス | String | xbrl リンクベース 要素 プレフィックス。 |
 
 ### 戻り値
 
-作成された xbrl linkbase 要素。
+作成された xbrl リンクベース 要素。
 
-### 関連項目
+### 参照
 
-* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlLinkbaseElement](../../../aspose.finance.xbrl.dom.xbrllinkbase/xbrllinkbaseelement)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

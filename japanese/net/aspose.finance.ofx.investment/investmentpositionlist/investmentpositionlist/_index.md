@@ -1,23 +1,23 @@
 ---
-title: InvestmentPositionList.InvestmentPositionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentPositionList コンストラクタ. の新しいインスタンスを初期化しますInvestmentPositionListclass.
+title: "InvestmentPositionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentPositionListaspose.finance.ofx.investment/investmentpositionlist クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentpositionlist/investmentpositionlist/
 ---
 ## InvestmentPositionList constructor
 
-の新しいインスタンスを初期化します[`InvestmentPositionList`](../)class.
+[`InvestmentPositionList`](../../investmentpositionlist) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentPositionList()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentPositionList](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentpositionlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentPositionList](../../investmentpositionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentpositionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

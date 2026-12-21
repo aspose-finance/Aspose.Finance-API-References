@@ -1,35 +1,35 @@
 ---
-title: Class InterRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.InterTransfer.InterRequest クラス. 銀行間振替リクエストクラス.
+title: "InterRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インターバンク転送リクエストクラス。"
 type: docs
 weight: 2440
 url: /ja/net/aspose.finance.ofx.intertransfer/interrequest/
 ---
 ## InterRequest class
 
-銀行間振替リクエストクラス.
+インターバンク転送リクエストクラス。
 
 ```csharp
 public class InterRequest : AbstractInterRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [InterRequest](interrequest/)() | の新しいインスタンスを初期化します`InterRequest`class. |
+| [InterRequest](interrequest)() | 新しいインスタンスとして[`InterRequest`](../interrequest)クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo/) { get; set; } | を取得または設定します[`TransferInfo`](./transferinfo/). |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo) { get; set; } | [`TransferInfo`](./transferinfo) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

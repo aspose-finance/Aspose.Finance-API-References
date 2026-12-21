@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.Address3
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollRequest 財産. アドレス行を取得または設定します 3.
+title: "住所3"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "住所行3を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.signup/enrollrequest/address3/
 ---
 ## EnrollRequest.Address3 property
 
-アドレス行を取得または設定します 3.
+住所行3を取得または設定します。
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EnrollRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

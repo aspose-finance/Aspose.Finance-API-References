@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.PrincipalYearToDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: PrincipalBalanceType 財産. 現在までに支払われた元本合計を取得または設定します
+title: "PrincipalYearToDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "年初来の総元本支払額を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/principalbalancetype/principalyeartodate/
 ---
 ## PrincipalBalanceType.PrincipalYearToDate property
 
-現在までに支払われた元本合計を取得または設定します。
+年初来の総元本支払額を取得または設定します。
 
 ```csharp
 public string PrincipalYearToDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PrincipalBalanceType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../principalbalancetype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

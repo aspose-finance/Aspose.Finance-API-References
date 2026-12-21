@@ -1,24 +1,24 @@
 ---
-title: EnrollRequest.AccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: EnrollRequest 財産. の from を取得または設定しますBankAccountまたCreditCardAccountまたInvestmentAccountまたPresentmentAccount.
+title: "口座元"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "BankAccountaspose.finance.ofx/bankaccount、CreditCardAccountaspose.finance.ofx/creditcardaccount、InvestmentAccountaspose.finance.ofx/investmentaccount、PresentmentAccountaspose.finance.ofx/presentmentaccount の from を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signup/enrollrequest/accountfrom/
 ---
 ## EnrollRequest.AccountFrom property
 
-の from を取得または設定します[`BankAccount`](../../../aspose.finance.ofx/bankaccount/)また[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/)また[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount/)また[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/).
+[`BankAccount`](../../../aspose.finance.ofx/bankaccount)、[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount)、[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount)、[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) の from を取得または設定します。
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [EnrollRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

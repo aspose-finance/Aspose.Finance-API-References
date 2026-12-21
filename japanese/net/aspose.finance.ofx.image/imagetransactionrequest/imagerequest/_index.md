@@ -1,24 +1,24 @@
 ---
-title: ImageTransactionRequest.ImageRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageTransactionRequest 財産. を取得または設定しますImageRequest.
+title: "ImageRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ImageRequestaspose.finance.ofx.image/imagetransactionrequest/imagerequest の取得または設定。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.image/imagetransactionrequest/imagerequest/
 ---
 ## ImageTransactionRequest.ImageRequest property
 
-を取得または設定します`ImageRequest`.
+`ImageRequest` の取得または設定。
 
 ```csharp
 public ImageRequest ImageRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageRequest](../../imagerequest/)
-* class [ImageTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Image](../../imagetransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* class [ImageTransactionRequest](../../imagetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

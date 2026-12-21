@@ -1,23 +1,23 @@
 ---
-title: EmailProfile.CanNotify
-second_title: Aspose.Finance for .NET API リファレンス
-description: EmailProfile 財産. サーバーが同期応答で DepositMailResponse または CheckMailResponse を返すかどうかを取得または設定します
+title: "CanNotify"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。サーバーが同期応答で DepositMailResponse または CheckMailResponse を返すかどうか。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/emailprofile/cannotify/
 ---
 ## EmailProfile.CanNotify property
 
-サーバーが同期応答で DepositMailResponse または CheckMailResponse を返すかどうかを取得または設定します。
+取得または設定します サーバーが同期応答で !:DepositMailResponse または !:CheckMailResponse を返すかどうか を。
 
 ```csharp
 public bool CanNotify { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../emailprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailProfile](../../emailprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: Discount.DiscountAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Discount 財産. 割引額を取得または設定します
+title: "DiscountAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 割引額を。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/discount/discountamount/
 ---
 ## Discount.DiscountAmount property
 
-割引額を取得または設定します。
+取得または設定します 割引額を。
 
 ```csharp
 public string DiscountAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Discount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../discount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

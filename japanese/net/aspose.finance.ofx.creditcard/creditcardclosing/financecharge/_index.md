@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.FinanceCharge
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing 財産. 金融費用を取得または設定します
+title: "FinanceCharge"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "金融手数料を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/financecharge/
 ---
 ## CreditCardClosing.FinanceCharge property
 
-金融費用を取得または設定します。
+金融手数料を取得または設定します。
 
 ```csharp
 public string FinanceCharge { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

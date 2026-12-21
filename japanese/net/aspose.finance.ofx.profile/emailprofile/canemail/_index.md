@@ -1,23 +1,23 @@
 ---
-title: EmailProfile.CanEmail
-second_title: Aspose.Finance for .NET API リファレンス
-description: EmailProfile 財産. 一般化されたバンキング電子メールをサポートするかどうかを取得または設定します
+title: "CanEmail"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 一般的な銀行メールをサポートするかどうか を。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/emailprofile/canemail/
 ---
 ## EmailProfile.CanEmail property
 
-一般化されたバンキング電子メールをサポートするかどうかを取得または設定します
+取得または設定します 一般的な銀行メールをサポートするかどうか を。
 
 ```csharp
 public bool CanEmail { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../emailprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailProfile](../../emailprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

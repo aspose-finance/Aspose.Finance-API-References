@@ -1,14 +1,14 @@
 ---
-title: License.SetLicense
-second_title: Aspose.Finance for .NET API リファレンス
-description: License 方法. コンポーネントのライセンスを取得します
+title: "SetLicense"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コンポーネントにライセンスを付与します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(string licenseName)
@@ -16,7 +16,7 @@ public void SetLicense(string licenseName)
 
 ### 備考
 
-次の場所でライセンスを見つけようとします。
+次の場所でライセンスを探します:
 
 1. 明示的なパス。
 
@@ -28,7 +28,7 @@ public void SetLicense(string licenseName)
 
 5. クライアントの呼び出しアセンブリに埋め込まれたリソース。
 
-**ノート：**.NET Compact Framework では、次の場所でのみライセンスを見つけようとします。
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. 明示的なパス。
 
@@ -42,7 +42,7 @@ public void SetLicense(string licenseName)
 
 ### 例
 
-この例では、 を含むフォルダーで MyLicense.lic という名前のライセンス ファイルを検索しようとします。 呼び出しアセンブリを含むフォルダー内のコンポーネント、 エントリ アセンブリのフォルダー内、および呼び出しアセンブリの埋め込みリソース内のコンポーネント.
+この例では、コンポーネントが含まれるフォルダー、呼び出しアセンブリが含まれるフォルダー、エントリアセンブリのフォルダー、そして呼び出しアセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンスファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -57,34 +57,34 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
-コンポーネント jar ファイル:
+コンポーネントの jar ファイル:
 
 ```csharp
 License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-完全または短いファイル名にすることができますまたは埋め込みリソースの名前. 空の文字列を使用して、評価モードに切り替えます。
+完全または短いファイル名、または埋め込みリソースの名前を指定できます。空文字列を使用すると評価モードに切り替わります。
 
-### 関連項目
+### 参照
 
-* class [License](../)
-* 名前空間 [Aspose.Finance](../../license/)
-* 組み立て [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | ライセンスを含むストリーム。 |
+| ストリーム | ストリーム | ライセンスを含むストリーム。 |
 
 ### 備考
 
@@ -108,10 +108,10 @@ License license = new License();
 license.setLicense(myStream);
 ```
 
-### 関連項目
+### 参照
 
-* class [License](../)
-* 名前空間 [Aspose.Finance](../../license/)
-* 組み立て [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

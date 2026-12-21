@@ -1,24 +1,24 @@
 ---
-title: AccountSyncResponse.AccountTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountSyncResponse 財産. のコレクションを取得または設定しますAccountTransactionResponse.
+title: "AccountTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.signup/accountsyncresponse/accounttransactionresponses/
 ---
 ## AccountSyncResponse.AccountTransactionResponses property
 
-のコレクションを取得または設定します[`AccountTransactionResponse`](../../accounttransactionresponse/).
+[`AccountTransactionResponse`](../../accounttransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<AccountTransactionResponse> AccountTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountTransactionResponse](../../accounttransactionresponse/)
-* class [AccountSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../accountsyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountTransactionResponse](../../accounttransactionresponse)
+* class [AccountSyncResponse](../../accountsyncresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

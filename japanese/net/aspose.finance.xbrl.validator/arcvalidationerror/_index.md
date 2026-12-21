@@ -1,14 +1,14 @@
 ---
-title: Class ArcValidationError
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Validator.ArcValidationError クラス. このクラスはArc 検証関連のエラー用です
+title: "ArcValidationError"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは Arc 検証関連エラー用です。"
 type: docs
 weight: 8130
 url: /ja/net/aspose.finance.xbrl.validator/arcvalidationerror/
 ---
 ## ArcValidationError class
 
-このクラスは、Arc 検証関連のエラー用です。
+このクラスは Arc 検証関連エラー用です。
 
 ```csharp
 public class ArcValidationError : ValidationError
@@ -18,14 +18,14 @@ public class ArcValidationError : ValidationError
 
 | 名前 | 説明 |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | 検証エラー コードを取得します。 |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | エラー メッセージを取得します。 |
-| [Object](../../aspose.finance.xbrl.validator/arcvalidationerror/object/) { get; } | を取得します[`Arc`](../../aspose.finance.xbrl/arc/)検証エラーのあるオブジェクト. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | 検証エラーコードを取得します。 |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | エラーメッセージを取得します。 |
+| [Object](../../aspose.finance.xbrl.validator/arcvalidationerror/object) { get; } | 検証エラーがある [`Arc`](../../aspose.finance.xbrl/arc) オブジェクトを取得します。 |
 
-### 関連項目
+### 参照
 
-* class [ValidationError](../validationerror/)
-* 名前空間 [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* 組み立て [Aspose.Finance](../../)
+* class [ValidationError](../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

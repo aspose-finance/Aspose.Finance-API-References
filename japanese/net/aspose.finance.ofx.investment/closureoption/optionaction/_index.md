@@ -1,24 +1,24 @@
 ---
-title: ClosureOption.OptionAction
-second_title: Aspose.Finance for .NET API リファレンス
-description: ClosureOption 財産. オプション アクション タイプを取得または設定します
+title: "OptionAction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オプションのアクションタイプを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/closureoption/optionaction/
 ---
 ## ClosureOption.OptionAction property
 
-オプション アクション タイプを取得または設定します。
+オプションのアクションタイプを取得または設定します。
 
 ```csharp
 public OptionActionEnum OptionAction { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [OptionActionEnum](../../optionactionenum/)
-* class [ClosureOption](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [OptionActionEnum](../../optionactionenum)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,14 +1,14 @@
 ---
-title: Enum Investment401kSourceEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Investment401kSourceEnum 列挙. 401k アカウントの場合マネー タイプ enum. のソース
+title: "Investment401kSourceEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "401k アカウントの資金源タイプ列挙体です。"
 type: docs
 weight: 3630
 url: /ja/net/aspose.finance.ofx/investment401ksourceenum/
 ---
 ## Investment401kSourceEnum enumeration
 
-401(k) アカウントの場合、マネー タイプ enum. のソース
+401(k) アカウントの資金源タイプ列挙体です。
 
 ```csharp
 public enum Investment401kSourceEnum
@@ -16,19 +16,19 @@ public enum Investment401kSourceEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| PRETAX | `0` | 税引前 |
+| PRETAX | `0` | PreTax |
 | AFTERTAX | `1` | AfterTax |
-| MATCH | `2` | マッチ |
+| MATCH | `2` | Match |
 | PROFITSHARING | `3` | 利益分配 |
 | ROLLOVER | `4` | ロールオーバー |
 | OTHERVEST | `5` | その他のベスト |
-| OTHERNONVEST | `6` | その他 Nonvest |
+| OTHERNONVEST | `6` | その他のノンベスト |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

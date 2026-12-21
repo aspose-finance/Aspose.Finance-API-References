@@ -1,24 +1,24 @@
 ---
-title: InterTransferRequestMessageSetV1.InterTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterTransferRequestMessageSetV1 財産. のコレクションを取得または設定しますInterTransactionRequest.
+title: "InterTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterTransactionRequestaspose.finance.ofx.intertransfer/intertransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/intertransferrequestmessagesetv1/intertransactionrequests/
 ---
 ## InterTransferRequestMessageSetV1.InterTransactionRequests property
 
-のコレクションを取得または設定します[`InterTransactionRequest`](../../../aspose.finance.ofx.intertransfer/intertransactionrequest/).
+[`InterTransactionRequest`](../../../aspose.finance.ofx.intertransfer/intertransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<InterTransactionRequest> InterTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InterTransactionRequest](../../../aspose.finance.ofx.intertransfer/intertransactionrequest/)
-* class [InterTransferRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../intertransferrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterTransactionRequest](../../../aspose.finance.ofx.intertransfer/intertransactionrequest)
+* class [InterTransferRequestMessageSetV1](../../intertransferrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../intertransferrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

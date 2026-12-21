@@ -1,14 +1,14 @@
 ---
-title: Class Xlink
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Xlink クラス. 単純リンク拡張リンクなどXBRL のすべての種類のリンクの抽象クラス
+title: "Xlink"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL のすべての種類のリンク（シンプルリンク、拡張リンクなど）に対する抽象クラスです。"
 type: docs
 weight: 8270
 url: /ja/net/aspose.finance.xbrl/xlink/
 ---
 ## Xlink class
 
-単純リンク、拡張リンクなど、XBRL のすべての種類のリンクの抽象クラス。
+シンプルリンク、拡張リンクなど、XBRL のあらゆる種類のリンクのための抽象クラスです。
 
 ```csharp
 public abstract class Xlink
@@ -18,11 +18,11 @@ public abstract class Xlink
 
 | 名前 | 説明 |
 | --- | --- |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | リンクタイプを取得します. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | リンクタイプを取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

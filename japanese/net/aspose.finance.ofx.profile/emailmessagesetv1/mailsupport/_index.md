@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSetV1.MailSupport
-second_title: Aspose.Finance for .NET API リファレンス
-description: EmailMessageSetV1 財産. サーバーがサポートしている場合は真MailRequestリクエストサーバーがMailSyncRequestrequest.
+title: "MailSupport"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが MailRequestaspose.finance.ofx.email/mailrequest リクエストをサポートする場合は True、サーバーが MailSyncRequestaspose.finance.ofx.email/mailsyncrequest リクエストのみをサポートする場合は False です。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/emailmessagesetv1/mailsupport/
 ---
 ## EmailMessageSetV1.MailSupport property
 
-サーバーがサポートしている場合は真[`MailRequest`](../../../aspose.finance.ofx.email/mailrequest/)リクエスト。サーバーが[`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest/)request.
+[`MailRequest`](../../../aspose.finance.ofx.email/mailrequest) リクエストをサーバーがサポートする場合は True、サーバーが [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest) リクエストのみをサポートする場合は False です。
 
 ```csharp
 public bool MailSupport { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailMessageSetV1](../../emailmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

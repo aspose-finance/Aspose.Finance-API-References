@@ -1,23 +1,23 @@
 ---
-title: IntraRequest.IntraRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraRequest コンストラクタ. の新しいインスタンスを初期化しますIntraRequestclass.
+title: "IntraRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraRequestaspose.finance.ofx.bank/intrarequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.bank/intrarequest/intrarequest/
 ---
 ## IntraRequest constructor
 
-の新しいインスタンスを初期化します[`IntraRequest`](../)class.
+[`IntraRequest`](../../intrarequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public IntraRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intrarequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraRequest](../../intrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrarequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

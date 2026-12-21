@@ -1,23 +1,23 @@
 ---
-title: OfxElementType.OfxElementType
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxElementType コンストラクタ. の新しいインスタンスを初期化しますOfxElementTypeclass.
+title: "OfxElementType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OfxElementTypeaspose.finance.ofx/ofxelementtype クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/ofxelementtype/ofxelementtype/
 ---
 ## OfxElementType constructor
 
-の新しいインスタンスを初期化します[`OfxElementType`](../)class.
+[`OfxElementType`](../../ofxelementtype) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public OfxElementType()
 ```
 
-### 関連項目
+### 参照
 
-* class [OfxElementType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxelementtype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetContextById
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 方法. 指定された id を持つコンテキストを取得します
+title: "GetContextById"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "指定された ID を持つコンテキストを取得します。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/getcontextbyid/
 ---
 ## XbrlInstance.GetContextById method
 
-指定された id を持つコンテキストを取得します。
+指定された ID を持つコンテキストを取得します。
 
 ```csharp
 public Context GetContextById(string id)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| id | String | コンテキスト ID |
+| id | String | コンテキスト id |
 
 ### 戻り値
 
 コンテキスト。
 
-### 関連項目
+### 参照
 
-* class [Context](../../context/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Context](../../context)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

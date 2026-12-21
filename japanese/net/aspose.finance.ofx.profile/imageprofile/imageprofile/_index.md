@@ -1,23 +1,23 @@
 ---
-title: ImageProfile.ImageProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageProfile コンストラクタ. の新しいインスタンスを初期化しますImageProfileclass.
+title: "ImageProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ImageProfileaspose.finance.ofx.profile/imageprofile クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/imageprofile/imageprofile/
 ---
 ## ImageProfile constructor
 
-の新しいインスタンスを初期化します[`ImageProfile`](../)class.
+[`ImageProfile`](../../imageprofile) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ImageProfile()
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

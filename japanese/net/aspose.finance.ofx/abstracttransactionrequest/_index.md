@@ -1,14 +1,14 @@
 ---
-title: Class AbstractTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractTransactionRequest クラス. トランザクション要求関連クラスの抽象基本クラス
+title: "AbstractTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引リクエスト関連クラスの抽象基底クラス。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.ofx/abstracttransactionrequest/
 ---
 ## AbstractTransactionRequest class
 
-トランザクション要求関連クラスの抽象基本クラス。
+取引リクエスト関連クラスの抽象基底クラス。
 
 ```csharp
 public class AbstractTransactionRequest : AbstractRequest
@@ -18,14 +18,14 @@ public class AbstractTransactionRequest : AbstractRequest
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRequest](../abstractrequest/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRequest](../abstractrequest)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

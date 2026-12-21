@@ -1,24 +1,24 @@
 ---
-title: RecurringInstructions.Frequency
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringInstructions 財産. 周波数を取得または設定します
+title: "頻度"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定する頻度です。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/recurringinstructions/frequency/
 ---
 ## RecurringInstructions.Frequency property
 
-周波数を取得または設定します。
+取得または設定する頻度です。
 
 ```csharp
 public FrequencyEnum Frequency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [FrequencyEnum](../../frequencyenum/)
-* class [RecurringInstructions](../)
-* 名前空間 [Aspose.Finance.Ofx](../../recurringinstructions/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [FrequencyEnum](../../frequencyenum)
+* class [RecurringInstructions](../../recurringinstructions)
+* namespace [Aspose.Finance.Ofx](../../recurringinstructions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

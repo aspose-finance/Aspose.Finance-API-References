@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.RoleReferences
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineXbrlDocument 財産. のコレクションを取得しますRoleReferenceインライン XBRL ドキュメント内
+title: "ロール参照"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "インライン XBRL ドキュメント内の RoleReferenceaspose.finance.xbrl/rolereference のコレクションを取得します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.xbrl.inline/inlinexbrldocument/rolereferences/
 ---
 ## InlineXbrlDocument.RoleReferences property
 
-のコレクションを取得します[`RoleReference`](../../../aspose.finance.xbrl/rolereference/)インライン XBRL ドキュメント内。
+インライン XBRL ドキュメント内の [`RoleReference`](../../../aspose.finance.xbrl/rolereference) のコレクションを取得します。
 
 ```csharp
 public List<RoleReference> RoleReferences { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RoleReference](../../../aspose.finance.xbrl/rolereference/)
-* class [InlineXbrlDocument](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleReference](../../../aspose.finance.xbrl/rolereference)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

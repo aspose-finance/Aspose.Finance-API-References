@@ -1,24 +1,24 @@
 ---
-title: YearToDate.Withdrawals
-second_title: Aspose.Finance for .NET API リファレンス
-description: YearToDate 財産. を取得または設定しますWithdrawals.
+title: "Withdrawals"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Withdrawals を取得または設定しますaspose.finance.ofx.investment/yeartodate/withdrawals."
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.investment/yeartodate/withdrawals/
 ---
 ## YearToDate.Withdrawals property
 
-を取得または設定します`Withdrawals`.
+`Withdrawals` を取得または設定します。
 
 ```csharp
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Withdrawals](../../withdrawals/)
-* class [YearToDate](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

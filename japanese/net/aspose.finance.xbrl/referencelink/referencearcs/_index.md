@@ -1,24 +1,24 @@
 ---
-title: ReferenceLink.ReferenceArcs
-second_title: Aspose.Finance for .NET API リファレンス
-description: ReferenceLink 財産. のコレクションを取得しますReferenceArc.
+title: "ReferenceArcs"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ReferenceArcaspose.finance.xbrl/referencearc のコレクションを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/referencelink/referencearcs/
 ---
 ## ReferenceLink.ReferenceArcs property
 
-のコレクションを取得します[`ReferenceArc`](../../referencearc/).
+[`ReferenceArc`](../../referencearc) のコレクションを取得します。
 
 ```csharp
 public List<ReferenceArc> ReferenceArcs { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ReferenceArc](../../referencearc/)
-* class [ReferenceLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../referencelink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ReferenceArc](../../referencearc)
+* class [ReferenceLink](../../referencelink)
+* namespace [Aspose.Finance.Xbrl](../../referencelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

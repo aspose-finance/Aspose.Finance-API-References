@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Signon
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Ofx.Signon"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 150
@@ -12,22 +12,22 @@ url: /ja/net/aspose.finance.ofx.signon/
 
 | クラス | 説明 |
 | --- | --- |
-| [ChallengeRequest](./challengerequest/) | チャレンジリクエストクラス。チャレンジ リクエストは、タイプ 1 アプリケーション レベル セキュリティの最初のステップです。基本的に、サーバーから some ランダム データを要求します。チャレンジ レスポンスは、サーバーが生成したランダム データを提供し、タイプ 1 セキュリティの 2 番目のステップです。 |
-| [ChallengeResponse](./challengeresponse/) | チャレンジ レスポンス クラス. |
-| [ChallengeTransactionRequest](./challengetransactionrequest/) | チャレンジ トランザクション リクエスト クラス. |
-| [ChallengeTransactionResponse](./challengetransactionresponse/) | チャレンジ トランザクション レスポンス クラス. |
-| [FinancialInstitution](./financialinstitution/) | 金融機関クラス. |
-| [MFAChallenge](./mfachallenge/) | チャレンジ問題クラス. |
-| [MFAChallengeAnswer](./mfachallengeanswer/) | チャレンジ質問へのサインオン回答. |
-| [MFAChallengeRequest](./mfachallengerequest/) | MFA チャレンジ リクエスト クラス。 OFXクライアントがさらにOFXリクエストを続行する前に、サーバーが正しく回答する必要があるチャレンジ質問のリストを送信するリクエストです. |
-| [MFAChallengeResponse](./mfachallengeresponse/) | MFA チャレンジ レスポンス クラス. |
-| [MFAChallengeTransactionRequest](./mfachallengetransactionrequest/) | MFA チャレンジ トランザクション リクエスト class |
-| [MFAChallengeTransactionResponse](./mfachallengetransactionresponse/) | MFA チャレンジ トランザクション レスポンス class |
-| [PinChangeRequest](./pinchangerequest/) | ユーザーパスワード変更要求クラス. |
-| [PinChangeResponse](./pinchangeresponse/) | ユーザーパスワード変更応答クラス. |
-| [PinChangeTransactionRequest](./pinchangetransactionrequest/) | ユーザーパスワード変更トランザクションリクエストクラス. |
-| [PinChangeTransactionResponse](./pinchangetransactionresponse/) | ユーザーパスワード変更トランザクション応答クラス. |
-| [SignonRequest](./signonrequest/) | サインオン要求クラス. |
-| [SignonResponse](./signonresponse/) | サインオン応答クラス. |
+| [ChallengeRequest](./challengerequest) | チャレンジリクエストクラス。チャレンジリクエストは、タイプ1アプリケーションレベルのセキュリティにおける最初のステップです。実質的に、サーバーからランダムデータを要求します。チャレンジレスポンスは、そのサーバー生成のランダムデータを提供し、タイプ1セキュリティの第二ステップとなります。 |
+| [ChallengeResponse](./challengeresponse) | チャレンジレスポンスクラス。 |
+| [ChallengeTransactionRequest](./challengetransactionrequest) | チャレンジ取引リクエストクラス。 |
+| [ChallengeTransactionResponse](./challengetransactionresponse) | チャレンジ取引レスポンスクラス。 |
+| [FinancialInstitution](./financialinstitution) | 金融機関クラス。 |
+| [MFAChallenge](./mfachallenge) | チャレンジ質問クラス。 |
+| [MFAChallengeAnswer](./mfachallengeanswer) | Signon はチャレンジ質問への回答です。 |
+| [MFAChallengeRequest](./mfachallengerequest) | MFA challenge request class. これは、サーバーがチャレンジ質問のリストを送信し、OFX クライアントがさらに OFX リクエストを続行できるようになる前に、正しく回答されなければならない要求です。 |
+| [MFAChallengeResponse](./mfachallengeresponse) | MFA challenge response class. |
+| [MFAChallengeTransactionRequest](./mfachallengetransactionrequest) | MFA challenge transaction request class |
+| [MFAChallengeTransactionResponse](./mfachallengetransactionresponse) | MFA challenge transaction response class |
+| [PinChangeRequest](./pinchangerequest) | User password change request class. |
+| [PinChangeResponse](./pinchangeresponse) | User password change response class. |
+| [PinChangeTransactionRequest](./pinchangetransactionrequest) | User password change transaction request class. |
+| [PinChangeTransactionResponse](./pinchangetransactionresponse) | User password change transaction response class. |
+| [SignonRequest](./signonrequest) | Signon request class. |
+| [SignonResponse](./signonresponse) | Signon response class. |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

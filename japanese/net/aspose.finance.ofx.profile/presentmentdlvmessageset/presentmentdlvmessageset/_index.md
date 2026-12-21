@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvMessageSet.PresentmentDlvMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDlvMessageSet コンストラクタ. の新しいインスタンスを初期化しますPresentmentDlvMessageSetclass.
+title: "PresentmentDlvMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDlvMessageSetaspose.finance.ofx.profile/presentmentdlvmessageset クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet constructor
 
-の新しいインスタンスを初期化します[`PresentmentDlvMessageSet`](../)class.
+[`PresentmentDlvMessageSet`](../../presentmentdlvmessageset) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PresentmentDlvMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDlvMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSet](../../presentmentdlvmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

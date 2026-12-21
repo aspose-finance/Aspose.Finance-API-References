@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSwitchMutualFund.SwitchAll
-second_title: Aspose.Finance for .NET API リファレンス
-description: OpenOrderSwitchMutualFund 財産. ホールディング全体を切り替えるかどうかを取得または設定します
+title: "SwitchAll"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "スイッチ全体の保有かどうかを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.investment/openorderswitchmutualfund/switchall/
 ---
 ## OpenOrderSwitchMutualFund.SwitchAll property
 
-ホールディング全体を切り替えるかどうかを取得または設定します。
+スイッチ全体の保有かどうかを取得または設定します。
 
 ```csharp
 public bool SwitchAll { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [OpenOrderSwitchMutualFund](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OpenOrderSwitchMutualFund](../../openorderswitchmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderswitchmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

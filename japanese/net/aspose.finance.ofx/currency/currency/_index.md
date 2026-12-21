@@ -1,23 +1,23 @@
 ---
-title: Currency.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: Currency コンストラクタ. の新しいインスタンスを初期化しますCurrencyclass.
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Currencyaspose.finance.ofx/currency クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/currency/currency/
 ---
 ## Currency constructor
 
-の新しいインスタンスを初期化します[`Currency`](../)class.
+[`Currency`](../../currency) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Currency()
 ```
 
-### 関連項目
+### 参照
 
-* class [Currency](../)
-* 名前空間 [Aspose.Finance.Ofx](../../currency/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* namespace [Aspose.Finance.Ofx](../../currency)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

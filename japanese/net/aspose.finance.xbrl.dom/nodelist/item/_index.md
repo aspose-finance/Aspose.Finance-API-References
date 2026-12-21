@@ -1,32 +1,32 @@
 ---
-title: NodeList.Item
-second_title: Aspose.Finance for .NET API リファレンス
-description: NodeList 財産. リスト内の指定されたインデックスにあるノードを取得します
+title: "Item"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "リスト内の指定インデックスにあるノードを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.dom/nodelist/item/
 ---
 ## NodeList indexer
 
-リスト内の指定されたインデックスにあるノードを取得します。
+リスト内の指定インデックスにあるノードを取得します。
 
 ```csharp
 public Node this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | ノードのゼロから始まるインデックス。 |
+| index | ノードのゼロベースインデックスです。 |
 
 ### 戻り値
 
-指定されたインデックスのノード。
+指定されたインデックスのノードです。
 
-### 関連項目
+### 参照
 
-* class [Node](../../node/)
-* class [NodeList](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../nodelist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* class [NodeList](../../nodelist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../nodelist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentAccountInfo コンストラクタ. の新しいインスタンスを初期化しますInvestmentAccountInfoclass.
+title: "InvestmentAccountInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentAccountInfoaspose.finance.ofx/investmentaccountinfo クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/investmentaccountinfo/investmentaccountinfo/
 ---
 ## InvestmentAccountInfo constructor
 
-の新しいインスタンスを初期化します[`InvestmentAccountInfo`](../)class.
+[`InvestmentAccountInfo`](../../investmentaccountinfo) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentAccountInfo()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

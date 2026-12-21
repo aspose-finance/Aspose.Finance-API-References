@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureResponse.BillTableStructureResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillTableStructureResponse コンストラクタ. の新しいインスタンスを初期化しますBillTableStructureResponseclass.
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しい BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructureresponse クラスのインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billtablestructureresponse/
 ---
 ## BillTableStructureResponse constructor
 
-の新しいインスタンスを初期化します[`BillTableStructureResponse`](../)class.
+新しい [`BillTableStructureResponse`](../../billtablestructureresponse) クラスのインスタンスを初期化します。
 
 ```csharp
 public BillTableStructureResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillTableStructureResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: Class ProfileMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSetV1 クラス. 
+title: "ProfileMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: 
 type: docs
 weight: 4710
 url: /ja/net/aspose.finance.ofx.profile/profilemessagesetv1/
@@ -12,22 +12,22 @@ url: /ja/net/aspose.finance.ofx.profile/profilemessagesetv1/
 public class ProfileMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ProfileMessageSetV1](profilemessagesetv1/)() | の新しいインスタンスを初期化します`ProfileMessageSetV1`class. |
+| [ProfileMessageSetV1](profilemessagesetv1)() | 新しい [`ProfileMessageSetV1`](../profilemessagesetv1) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

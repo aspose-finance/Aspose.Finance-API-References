@@ -1,24 +1,24 @@
 ---
-title: PresentmentDirMessageSet.PresentmentDirMessageSetV1s
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDirMessageSet 財産. のコレクションを取得または設定しますPresentmentDirMessageSetV1.
+title: "PresentmentDirMessageSetV1s"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。PresentmentDirMessageSetV1aspose.finance.ofx.profile/presentmentdirmessagesetv1 のコレクション。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessagesetv1s/
 ---
 ## PresentmentDirMessageSet.PresentmentDirMessageSetV1s property
 
-のコレクションを取得または設定します[`PresentmentDirMessageSetV1`](../../presentmentdirmessagesetv1/).
+取得または設定します。[`PresentmentDirMessageSetV1`](../../presentmentdirmessagesetv1) のコレクション。
 
 ```csharp
 public List<PresentmentDirMessageSetV1> PresentmentDirMessageSetV1s { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDirMessageSetV1](../../presentmentdirmessagesetv1/)
-* class [PresentmentDirMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDirMessageSetV1](../../presentmentdirmessagesetv1)
+* class [PresentmentDirMessageSet](../../presentmentdirmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

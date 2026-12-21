@@ -1,35 +1,35 @@
 ---
-title: Class StopCheckRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.StopCheckRequest クラス. 停止チェック要求クラス.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "停止チェックリクエストクラス。"
 type: docs
 weight: 720
 url: /ja/net/aspose.finance.ofx.bank/stopcheckrequest/
 ---
 ## StopCheckRequest class
 
-停止チェック要求クラス.
+停止チェックリクエストクラス。
 
 ```csharp
 public class StopCheckRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest/)() | の新しいインスタンスを初期化します`StopCheckRequest`class. |
+| [StopCheckRequest](stopcheckrequest)() | [`StopCheckRequest`](../stopcheckrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/). |
-| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo/) { get; set; } | チェック情報を取得または設定します。[`CheckRange`](../checkrange/)また[`CheckDescription`](../checkdescription/). |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) の送信元。 |
+| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | チェック情報（[`CheckRange`](../checkrange) または [`CheckDescription`](../checkdescription)）を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

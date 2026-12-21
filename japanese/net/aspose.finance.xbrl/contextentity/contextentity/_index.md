@@ -1,28 +1,28 @@
 ---
-title: ContextEntity.ContextEntity
-second_title: Aspose.Finance for .NET API リファレンス
-description: ContextEntity コンストラクタ. の新しいインスタンスを初期化しますContextEntityclass.
+title: "ContextEntity"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ContextEntityaspose.finance.xbrl/contextentity クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/contextentity/contextentity/
 ---
 ## ContextEntity constructor
 
-の新しいインスタンスを初期化します[`ContextEntity`](../)class.
+[`ContextEntity`](../../contextentity) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ContextEntity(string identifierScheme, string identifier)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | identifierScheme | String | 識別子スキーム。 |
 | identifier | String | 識別子。 |
 
-### 関連項目
+### 参照
 
-* class [ContextEntity](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../contextentity/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

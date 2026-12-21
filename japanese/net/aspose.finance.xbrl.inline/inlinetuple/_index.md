@@ -1,14 +1,14 @@
 ---
-title: Class InlineTuple
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Inline.InlineTuple クラス. このクラスはインライン XBRL ドキュメント内のタプル用です
+title: "InlineTuple"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスはインライン XBRL ドキュメントのタプル用です。"
 type: docs
 weight: 7780
 url: /ja/net/aspose.finance.xbrl.inline/inlinetuple/
 ---
 ## InlineTuple class
 
-このクラスは、インライン XBRL ドキュメント内のタプル用です。
+このクラスはインライン XBRL ドキュメントのタプル用です。
 
 ```csharp
 public class InlineTuple : InlineFact
@@ -18,19 +18,19 @@ public class InlineTuple : InlineFact
 
 | 名前 | 説明 |
 | --- | --- |
-| [Facts](../../aspose.finance.xbrl.inline/inlinetuple/facts/) { get; } | の子ファクトのコレクションを取得または設定します`InlineTuple`. |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | このファクトが非表示かどうかを取得または設定します。 |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | インライン ファクトの ID を取得または設定します。 |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | インライン ファクトの修飾名を取得または設定します。 |
-| [Order](../../aspose.finance.xbrl.inline/inlinetuple/order/) { get; set; } | の順序を取得または設定します`InlineTuple` |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinetuple/targetid/) { get; set; } | のターゲット ID を取得または設定します`InlineTuple` |
-| [TupleId](../../aspose.finance.xbrl.inline/inlinetuple/tupleid/) { get; set; } | のタプル ID を取得または設定します`InlineTuple` |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinetuple/tuplerefid/) { get; set; } | のタプル参照 ID を取得または設定します`InlineTuple` |
+| [Facts](../../aspose.finance.xbrl.inline/inlinetuple/facts) { get; } | [`InlineTuple`](../inlinetuple) の子ファクトのコレクションを取得または設定します。 |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | このファクトが非表示かどうかを取得または設定します。 |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | インラインファクトの ID を取得または設定します。 |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | インラインファクトの修飾名を取得または設定します。 |
+| [Order](../../aspose.finance.xbrl.inline/inlinetuple/order) { get; set; } | [`InlineTuple`](../inlinetuple) の順序を取得または設定します。 |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinetuple/targetid) { get; set; } | [`InlineTuple`](../inlinetuple) のターゲット ID を取得または設定します。 |
+| [TupleId](../../aspose.finance.xbrl.inline/inlinetuple/tupleid) { get; set; } | [`InlineTuple`](../inlinetuple) のタプル ID を取得または設定します。 |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinetuple/tuplerefid) { get; set; } | [`InlineTuple`](../inlinetuple) のタプル参照 ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [InlineFact](../inlinefact/)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* 組み立て [Aspose.Finance](../../)
+* class [InlineFact](../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

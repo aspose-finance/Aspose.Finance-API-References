@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Penalty
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentSell 財産. ペナルティによる源泉徴収額を取得または設定します
+title: "罰金"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "罰金による差し引かれた金額を取得または設定します"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.investment/investmentsell/penalty/
 ---
 ## InvestmentSell.Penalty property
 
-ペナルティによる源泉徴収額を取得または設定します
+罰金による差し引かれた金額を取得または設定します
 
 ```csharp
 public string Penalty { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentSell](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

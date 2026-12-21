@@ -1,7 +1,7 @@
 ---
-title: LocalInfo.LocalTaxWithheld
-second_title: Aspose.Finance for .NET API リファレンス
-description: LocalInfo 財産. 地方税の源泉徴収額を取得または設定します
+title: "LocalTaxWithheld"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "地方税の源泉徴収額を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/
 public string LocalTaxWithheld { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LocalInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

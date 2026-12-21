@@ -1,36 +1,36 @@
 ---
-title: Class LoanStatementEndRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndRequest クラス. ローン決算書リクエスト クラス.
+title: "LoanStatementEndRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローン締結明細リクエストクラス。"
 type: docs
 weight: 3920
 url: /ja/net/aspose.finance.ofx.loan/loanstatementendrequest/
 ---
 ## LoanStatementEndRequest class
 
-ローン決算書リクエスト クラス.
+ローン締結明細リクエストクラス。
 
 ```csharp
 public class LoanStatementEndRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LoanStatementEndRequest](loanstatementendrequest/)() | の新しいインスタンスを初期化します`LoanStatementEndRequest`class. |
+| [LoanStatementEndRequest](loanstatementendrequest)() | [`LoanStatementEndRequest`](../loanstatementendrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate/) { get; set; } | 決算情報の終了日を取得または設定します。 |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom/) { get; set; } | の from を取得または設定します[`LoanAccount`](../../aspose.finance.ofx/loanaccount/). |
-| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate/) { get; set; } | 決算情報の開始日を取得または設定します。 |
+| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | ステートメントの締め情報の終了日を取得または設定します。 |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | [`LoanAccount`](../../aspose.finance.ofx/loanaccount) の送信元を取得または設定します。 |
+| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | ステートメントの締め情報の開始日を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

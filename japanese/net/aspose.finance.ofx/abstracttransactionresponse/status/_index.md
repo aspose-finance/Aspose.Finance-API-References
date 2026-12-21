@@ -1,24 +1,24 @@
 ---
-title: AbstractTransactionResponse.Status
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractTransactionResponse 財産. を取得または設定しますStatus.
+title: "ステータス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Statusaspose.finance.ofx/abstracttransactionresponse/status を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/abstracttransactionresponse/status/
 ---
 ## AbstractTransactionResponse.Status property
 
-を取得または設定します`Status`.
+`Status` を取得または設定します。
 
 ```csharp
 public Status Status { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Status](../../status/)
-* class [AbstractTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx](../../abstracttransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Status](../../status)
+* class [AbstractTransactionResponse](../../abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

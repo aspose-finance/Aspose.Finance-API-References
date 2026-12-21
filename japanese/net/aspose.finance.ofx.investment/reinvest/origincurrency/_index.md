@@ -1,24 +1,24 @@
 ---
-title: Reinvest.OriginCurrency
-second_title: Aspose.Finance for .NET API リファレンス
-description: Reinvest 財産. 原点を取得または設定しますCurrency.
+title: "OriginCurrency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "元の Currencyaspose.finance.ofx.investment/reinvest/currency を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.investment/reinvest/origincurrency/
 ---
 ## Reinvest.OriginCurrency property
 
-原点を取得または設定します[`Currency`](../currency/).
+元の [`Currency`](../currency) を取得または設定します。
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Reinvest](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.OpenDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardClosing 財産. 開始ステートメントの日付を取得または設定します
+title: "OpenDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "開示ステートメントの日付を取得または設定します。"
 type: docs
 weight: 220
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardclosing/opendate/
 ---
 ## CreditCardClosing.OpenDate property
 
-開始ステートメントの日付を取得または設定します。
+開示ステートメントの日付を取得または設定します。
 
 ```csharp
 public string OpenDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

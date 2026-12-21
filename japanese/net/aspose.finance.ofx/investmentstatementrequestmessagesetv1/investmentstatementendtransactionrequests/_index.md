@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementRequestMessageSetV1 財産. のコレクションを取得または設定しますInvestmentStatementEndTransactionRequest.
+title: "InvestmentStatementEndTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentStatementEndTransactionRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest のコレクションを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests property
 
-のコレクションを取得または設定します[`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/).
+[`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<InvestmentStatementEndTransactionRequest> 
     InvestmentStatementEndTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

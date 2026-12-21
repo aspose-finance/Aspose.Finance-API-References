@@ -1,23 +1,23 @@
 ---
-title: EscrowBalance.EscrowInsuranceBalance
-second_title: Aspose.Finance for .NET API リファレンス
-description: EscrowBalance 財産. エスクローに保持されている保険の残高を取得または設定します
+title: "EscrowInsuranceBalance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定しますエスクローに保有されている保険の残高。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.loan/escrowbalance/escrowinsurancebalance/
 ---
 ## EscrowBalance.EscrowInsuranceBalance property
 
-エスクローに保持されている保険の残高を取得または設定します。
+取得または設定しますエスクローに保有されている保険の残高。
 
 ```csharp
 public string EscrowInsuranceBalance { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [EscrowBalance](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

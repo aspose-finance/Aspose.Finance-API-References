@@ -1,24 +1,24 @@
 ---
-title: StatementEndTransactionResponse.StatementEndResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementEndTransactionResponse 財産. を取得または設定しますStatementEndResponse.
+title: "StatementEndResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementEndResponseaspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/statementendtransactionresponse/statementendresponse/
 ---
 ## StatementEndTransactionResponse.StatementEndResponse property
 
-を取得または設定します`StatementEndResponse`.
+`StatementEndResponse` を取得または設定します。
 
 ```csharp
 public StatementEndResponse StatementEndResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementEndResponse](../../statementendresponse/)
-* class [StatementEndTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementEndResponse](../../statementendresponse)
+* class [StatementEndTransactionResponse](../../statementendtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

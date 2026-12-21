@@ -1,23 +1,23 @@
 ---
-title: InlineFraction.TupleRefId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineFraction 財産. のタプル参照 ID を取得または設定しますInlineFraction.
+title: "TupleRefId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineFractionaspose.finance.xbrl.inline/inlinefraction のタプル参照 ID を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl.inline/inlinefraction/tuplerefid/
 ---
 ## InlineFraction.TupleRefId property
 
-のタプル参照 ID を取得または設定します[`InlineFraction`](../).
+[`InlineFraction`](../../inlinefraction) のタプル参照 ID を取得または設定します。
 
 ```csharp
 public string TupleRefId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineFraction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

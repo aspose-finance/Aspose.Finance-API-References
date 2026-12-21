@@ -1,36 +1,36 @@
 ---
-title: Class SecurityListResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecurityListResponseMessageSetV1 クラス. セキュリティ リスト応答メッセージ セット バージョン 1 クラス.
+title: "SecurityListResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "証券リストレスポンスメッセージセット バージョン1 クラス。"
 type: docs
 weight: 5250
 url: /ja/net/aspose.finance.ofx/securitylistresponsemessagesetv1/
 ---
 ## SecurityListResponseMessageSetV1 class
 
-セキュリティ リスト応答メッセージ セット バージョン 1 クラス.
+証券リストレスポンスメッセージセット バージョン1 クラス。
 
 ```csharp
 public class SecurityListResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityListResponseMessageSetV1](securitylistresponsemessagesetv1/)() | の新しいインスタンスを初期化します`SecurityListResponseMessageSetV1`class. |
+| [SecurityListResponseMessageSetV1](securitylistresponsemessagesetv1)() | [`SecurityListResponseMessageSetV1`](../securitylistresponsemessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SecurityList](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist/) { get; set; } | を取得または設定します[`SecurityList`](../../aspose.finance.ofx.securitieslist/securitylist/). |
-| [SecurityListTransactionResponses](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses/) { get; set; } | のコレクションを取得または設定します[`SecurityListTransactionResponse`](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse/). |
+| [SecurityList](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylist) { get; set; } | [`SecurityList`](../../aspose.finance.ofx.securitieslist/securitylist) を取得または設定します。 |
+| [SecurityListTransactionResponses](../../aspose.finance.ofx/securitylistresponsemessagesetv1/securitylisttransactionresponses) { get; set; } | [`SecurityListTransactionResponse`](../../aspose.finance.ofx.securitieslist/securitylisttransactionresponse) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

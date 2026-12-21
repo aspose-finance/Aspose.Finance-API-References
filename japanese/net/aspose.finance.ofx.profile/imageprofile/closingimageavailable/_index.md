@@ -1,23 +1,23 @@
 ---
-title: ImageProfile.ClosingImageAvailable
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageProfile 財産. サーバーがクロージング ステートメント イメージをサポートするかどうかを取得または設定します
+title: "ClosingImageAvailable"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定できるかどうか、サーバーが決算書画像をサポートしているか。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/imageprofile/closingimageavailable/
 ---
 ## ImageProfile.ClosingImageAvailable property
 
-サーバーがクロージング ステートメント イメージをサポートするかどうかを取得または設定します。
+取得または設定できるかどうか、サーバーが決算書画像をサポートしているか。
 
 ```csharp
 public bool ClosingImageAvailable { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

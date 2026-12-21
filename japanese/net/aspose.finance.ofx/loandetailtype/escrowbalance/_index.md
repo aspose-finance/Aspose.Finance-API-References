@@ -1,23 +1,23 @@
 ---
-title: LoanDetailType.EscrowBalance
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanDetailType 財産. エスクローに保持されている合計金額を取得または設定します
+title: "EscrowBalance"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定しますエスクローに保有されている合計金額。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/loandetailtype/escrowbalance/
 ---
 ## LoanDetailType.EscrowBalance property
 
-エスクローに保持されている合計金額を取得または設定します。
+取得または設定しますエスクローに保有されている合計金額。
 
 ```csharp
 public string EscrowBalance { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanDetailType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loandetailtype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanDetailType](../../loandetailtype)
+* namespace [Aspose.Finance.Ofx](../../loandetailtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

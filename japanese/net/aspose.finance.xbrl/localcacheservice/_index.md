@@ -1,14 +1,14 @@
 ---
-title: Class LocalCacheService
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.LocalCacheService クラス. このクラスはスキーマおよびリンクベースの外部ファイル用のローカル キャッシュ サービスです
+title: "LocalCacheService"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスはスキーマおよびリンクベースの外部ファイル用のローカルキャッシュサービスです。"
 type: docs
 weight: 7890
 url: /ja/net/aspose.finance.xbrl/localcacheservice/
 ---
 ## LocalCacheService class
 
-このクラスは、スキーマおよびリンクベースの外部ファイル用のローカル キャッシュ サービスです。
+このクラスはスキーマおよびリンクベースの外部ファイル用のローカルキャッシュサービスです。
 
 ```csharp
 public static class LocalCacheService
@@ -18,17 +18,17 @@ public static class LocalCacheService
 
 | 名前 | 説明 |
 | --- | --- |
-| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable/) { get; } | サービスが有効かどうかを取得します。 |
+| static [Enable](../../aspose.finance.xbrl/localcacheservice/enable) { get; } | サービスが有効かどうかを取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice/)(string) | サービスを有効にします。 |
+| static [EnableService](../../aspose.finance.xbrl/localcacheservice/enableservice)(string) | サービスを有効にします。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

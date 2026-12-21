@@ -1,24 +1,24 @@
 ---
-title: InlineNonnumeric.SchemaElement
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonnumeric 財産. の概念を取得しますInlineNonnumeric.
+title: "SchemaElement"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric の概念を取得します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement/
 ---
 ## InlineNonnumeric.SchemaElement property
 
-の概念を取得します[`InlineNonnumeric`](../).
+[`InlineNonnumeric`](../../inlinenonnumeric) の概念を取得します。
 
 ```csharp
 public Concept SchemaElement { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineNonnumeric](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

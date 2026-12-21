@@ -1,23 +1,23 @@
 ---
-title: StatementImage.StatementImage
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementImage コンストラクタ. の新しいインスタンスを初期化しますStatementImageclass.
+title: "StatementImage"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementImageaspose.finance.ofx.billerdelivery/statementimage クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/statementimage/statementimage/
 ---
 ## StatementImage constructor
 
-の新しいインスタンスを初期化します[`StatementImage`](../)class.
+[`StatementImage`](../../statementimage) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StatementImage()
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementImage](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

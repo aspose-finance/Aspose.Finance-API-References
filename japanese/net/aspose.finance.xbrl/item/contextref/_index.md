@@ -1,24 +1,24 @@
 ---
-title: Item.ContextRef
-second_title: Aspose.Finance for .NET API リファレンス
-description: Item 財産. への参照を取得または設定しますContext.
+title: "ContextRef"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Contextaspose.finance.xbrl/context への参照を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/item/contextref/
 ---
 ## Item.ContextRef property
 
-への参照を取得または設定します[`Context`](../../context/).
+[`Context`](../../context) への参照を取得または設定します。
 
 ```csharp
 public Context ContextRef { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Context](../../context/)
-* class [Item](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../item/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Context](../../context)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

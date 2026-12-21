@@ -1,23 +1,23 @@
 ---
-title: ServiceDelete.ServiceDelete
-second_title: Aspose.Finance for .NET API リファレンス
-description: ServiceDelete コンストラクタ. の新しいインスタンスを初期化しますServiceDeleteclass.
+title: "ServiceDelete"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ServiceDeleteaspose.finance.ofx.signup/servicedelete クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.signup/servicedelete/servicedelete/
 ---
 ## ServiceDelete constructor
 
-の新しいインスタンスを初期化します[`ServiceDelete`](../)class.
+[`ServiceDelete`](../../servicedelete) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public ServiceDelete()
 ```
 
-### 関連項目
+### 参照
 
-* class [ServiceDelete](../)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../servicedelete/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ServiceDelete](../../servicedelete)
+* namespace [Aspose.Finance.Ofx.Signup](../../servicedelete)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

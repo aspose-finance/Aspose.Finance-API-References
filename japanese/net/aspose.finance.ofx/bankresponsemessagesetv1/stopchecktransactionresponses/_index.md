@@ -1,24 +1,24 @@
 ---
-title: BankResponseMessageSetV1.StopCheckTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankResponseMessageSetV1 財産. のコレクションを取得または設定しますStopCheckTransactionResponse.
+title: "StopCheckTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します コレクションの StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx/bankresponsemessagesetv1/stopchecktransactionresponses/
 ---
 ## BankResponseMessageSetV1.StopCheckTransactionResponses property
 
-のコレクションを取得または設定します[`StopCheckTransactionResponse`](../../../aspose.finance.ofx.bank/stopchecktransactionresponse/).
+取得または設定します コレクションの [`StopCheckTransactionResponse`](../../../aspose.finance.ofx.bank/stopchecktransactionresponse)。
 
 ```csharp
 public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckTransactionResponse](../../../aspose.finance.ofx.bank/stopchecktransactionresponse/)
-* class [BankResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../../aspose.finance.ofx.bank/stopchecktransactionresponse)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

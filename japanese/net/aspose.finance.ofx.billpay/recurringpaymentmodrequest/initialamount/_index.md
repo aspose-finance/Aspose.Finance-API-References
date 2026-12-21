@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentModRequest.InitialAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentModRequest 財産. 初回支払い額を取得または設定します
+title: "InitialAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "初回支払いの金額を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentmodrequest/initialamount/
 ---
 ## RecurringPaymentModRequest.InitialAmount property
 
-初回支払い額を取得または設定します。
+初回支払いの金額を取得または設定します。
 
 ```csharp
 public string InitialAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentModRequest](../../recurringpaymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

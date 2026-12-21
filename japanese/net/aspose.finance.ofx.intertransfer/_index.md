@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.InterTransfer
-second_title: Aspose.Finance for .NET API リファレンス
+title: "Aspose.Finance.Ofx.InterTransfer"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
 description: 
 type: docs
 weight: 100
@@ -12,29 +12,29 @@ url: /ja/net/aspose.finance.ofx.intertransfer/
 
 | クラス | 説明 |
 | --- | --- |
-| [AbstractInterRequest](./abstractinterrequest/) | すべてのインターバンク要求関連クラスの抽象基本クラス。 |
-| [AbstractInterResponse](./abstractinterresponse/) | すべての銀行間応答関連クラスの抽象基本クラス。 |
-| [AbstractRecurringInterRequest](./abstractrecurringinterrequest/) | すべての定期的なインターバンク要求関連クラスの抽象基本クラス。 |
-| [AbstractRecurringInterResponse](./abstractrecurringinterresponse/) | 定期的な銀行間応答関連のすべてのクラスの抽象基本クラス. |
-| [InterCancellationRequest](./intercancellationrequest/) | 銀行間振替取消依頼クラス. |
-| [InterCancellationResponse](./intercancellationresponse/) | 銀行間振替キャンセル応答クラス. |
-| [InterModRequest](./intermodrequest/) | 銀行間振替変更要求クラス. |
-| [InterModResponse](./intermodresponse/) | 銀行間振替変更応答クラス. |
-| [InterRequest](./interrequest/) | 銀行間振替リクエストクラス. |
-| [InterResponse](./interresponse/) | 銀行間振替応答クラス. |
-| [InterSyncRequest](./intersyncrequest/) | 銀行間トランザクション同期要求クラス. |
-| [InterSyncResponse](./intersyncresponse/) | 銀行間トランザクション同期応答クラス. |
-| [InterTransactionRequest](./intertransactionrequest/) | 銀行間振替トランザクション要求クラス. |
-| [InterTransactionResponse](./intertransactionresponse/) | 銀行間振替トランザクション応答クラス. |
-| [RecurringInterCancellationRequest](./recurringintercancellationrequest/) | 定期的な銀行間送金のキャンセル要求クラス. |
-| [RecurringInterCancellationResponse](./recurringintercancellationresponse/) | 定期的な銀行間振替キャンセル応答クラス. |
-| [RecurringInterModRequest](./recurringintermodrequest/) | 定期的なインターバンク変更リクエスト クラス. |
-| [RecurringInterModResponse](./recurringintermodresponse/) | Recurring Interbank 変更応答クラス. |
-| [RecurringInterRequest](./recurringinterrequest/) | Recurring Interbank transfer request class. |
-| [RecurringInterResponse](./recurringinterresponse/) | Recurring Interbank transfer 応答クラス. |
-| [RecurringInterSyncRequest](./recurringintersyncrequest/) | 定期的な銀行間トランザクション同期要求クラス. |
-| [RecurringInterSyncResponse](./recurringintersyncresponse/) | 定期的な銀行間トランザクション同期応答クラス. |
-| [RecurringInterTransactionRequest](./recurringintertransactionrequest/) | Recurring Interbank transfer transaction request class. |
-| [RecurringInterTransactionResponse](./recurringintertransactionresponse/) | Recurring Interbank transfer transaction response class. |
+| [AbstractInterRequest](./abstractinterrequest) | すべてのインターバンクリクエスト関連クラスの抽象基底クラス。 |
+| [AbstractInterResponse](./abstractinterresponse) | すべてのインターバンクレスポンス関連クラスの抽象基底クラス。 |
+| [AbstractRecurringInterRequest](./abstractrecurringinterrequest) | すべての定期インターバンクリクエスト関連クラスの抽象基底クラス。 |
+| [AbstractRecurringInterResponse](./abstractrecurringinterresponse) | すべての定期インターバンクレスポンス関連クラスの抽象基底クラス。 |
+| [InterCancellationRequest](./intercancellationrequest) | インターバンク転送キャンセルリクエストクラス。 |
+| [InterCancellationResponse](./intercancellationresponse) | インターバンク転送キャンセル応答クラス。 |
+| [InterModRequest](./intermodrequest) | インターバンク転送変更リクエストクラス。 |
+| [InterModResponse](./intermodresponse) | インターバンク転送変更レスポンスクラス。 |
+| [InterRequest](./interrequest) | インターバンク転送リクエストクラス。 |
+| [InterResponse](./interresponse) | インターバンク転送レスポンスクラス。 |
+| [InterSyncRequest](./intersyncrequest) | インターバンク取引同期リクエストクラス。 |
+| [InterSyncResponse](./intersyncresponse) | インターバンク取引同期レスポンスクラス。 |
+| [InterTransactionRequest](./intertransactionrequest) | インターバンク転送取引リクエストクラス。 |
+| [InterTransactionResponse](./intertransactionresponse) | インターバンク転送取引レスポンスクラス。 |
+| [RecurringInterCancellationRequest](./recurringintercancellationrequest) | 定期インターバンク転送キャンセルリクエストクラス。 |
+| [RecurringInterCancellationResponse](./recurringintercancellationresponse) | 定期インターバンク転送キャンセルレスポンスクラス。 |
+| [RecurringInterModRequest](./recurringintermodrequest) | 定期インターバンク修正リクエストクラス。 |
+| [RecurringInterModResponse](./recurringintermodresponse) | 定期インターバンク修正レスポンスクラス。 |
+| [RecurringInterRequest](./recurringinterrequest) | 定期インターバンク転送リクエストクラス。 |
+| [RecurringInterResponse](./recurringinterresponse) | 定期インターバンク転送レスポンスクラス。 |
+| [RecurringInterSyncRequest](./recurringintersyncrequest) | 定期インターバンク取引同期リクエストクラス。 |
+| [RecurringInterSyncResponse](./recurringintersyncresponse) | 定期インターバンク取引同期レスポンスクラス。 |
+| [RecurringInterTransactionRequest](./recurringintertransactionrequest) | 定期インターバンク転送取引リクエストクラス。 |
+| [RecurringInterTransactionResponse](./recurringintertransactionresponse) | 定期インターバンク転送取引レスポンスクラス。 |
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

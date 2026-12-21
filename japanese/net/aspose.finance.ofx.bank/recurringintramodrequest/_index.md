@@ -1,38 +1,38 @@
 ---
-title: Class RecurringIntraModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.RecurringIntraModRequest クラス. 定期的な銀行内変更リクエスト クラス.
+title: "RecurringIntraModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期銀行内部振替変更リクエストクラス。"
 type: docs
 weight: 550
 url: /ja/net/aspose.finance.ofx.bank/recurringintramodrequest/
 ---
 ## RecurringIntraModRequest class
 
-定期的な銀行内変更リクエスト クラス.
+定期銀行内部振替変更リクエストクラス。
 
 ```csharp
 public class RecurringIntraModRequest : AbstractRecurringIntraRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringIntraModRequest](recurringintramodrequest/)() | の新しいインスタンスを初期化します`RecurringIntraModRequest`class. |
+| [RecurringIntraModRequest](recurringintramodrequest)() | 新しいインスタンスの [`RecurringIntraModRequest`](../recurringintramodrequest) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IntraRequest](../../aspose.finance.ofx.bank/recurringintramodrequest/intrarequest/) { get; set; } | を取得または設定します[`IntraRequest`](./intrarequest/). |
-| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending/) { get; set; } | 変更保留フラグを取得または設定します。 |
-| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions/) { get; set; } | を取得または設定します[`RecurringInstructions`](./recurringinstructions/). |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid/) { get; set; } | 変更中のモデルにサーバーによって割り当てられた ID を取得または設定します。 |
+| [IntraRequest](../../aspose.finance.ofx.bank/recurringintramodrequest/intrarequest) { get; set; } | 取得または設定します [`IntraRequest`](./intrarequest)。 |
+| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending) { get; set; } | 変更保留フラグを取得または設定します。 |
+| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) を取得または設定します。 |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid) { get; set; } | サーバーが変更対象モデルに割り当てた ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

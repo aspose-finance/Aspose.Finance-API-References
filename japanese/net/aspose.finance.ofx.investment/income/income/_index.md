@@ -1,23 +1,23 @@
 ---
-title: Income.Income
-second_title: Aspose.Finance for .NET API リファレンス
-description: Income コンストラクタ. の新しいインスタンスを初期化しますIncomeclass.
+title: "収入"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Incomeaspose.finance.ofx.investment/income クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/income/income/
 ---
 ## Income constructor
 
-の新しいインスタンスを初期化します[`Income`](../)class.
+[`Income`](../../income) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Income()
 ```
 
-### 関連項目
+### 参照
 
-* class [Income](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../income/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: SignupResponseMessageSetV1.AccountInfoTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignupResponseMessageSetV1 財産. のコレクションを取得または設定しますAccountInfoTransactionResponse.
+title: "AccountInfoTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AccountInfoTransactionResponseaspose.finance.ofx.signup/accountinfotransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/signupresponsemessagesetv1/accountinfotransactionresponses/
 ---
 ## SignupResponseMessageSetV1.AccountInfoTransactionResponses property
 
-のコレクションを取得または設定します[`AccountInfoTransactionResponse`](../../../aspose.finance.ofx.signup/accountinfotransactionresponse/).
+[`AccountInfoTransactionResponse`](../../../aspose.finance.ofx.signup/accountinfotransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<AccountInfoTransactionResponse> AccountInfoTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountInfoTransactionResponse](../../../aspose.finance.ofx.signup/accountinfotransactionresponse/)
-* class [SignupResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../signupresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountInfoTransactionResponse](../../../aspose.finance.ofx.signup/accountinfotransactionresponse)
+* class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signupresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

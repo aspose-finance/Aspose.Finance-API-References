@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.LateFeeAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanPaymentAmount 財産. 延滞料金を取得または設定します
+title: "LateFeeAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "遅延手数料を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/loanpaymentamount/latefeeamount/
 ---
 ## LoanPaymentAmount.LateFeeAmount property
 
-延滞料金を取得または設定します。
+遅延手数料を取得または設定します。
 
 ```csharp
 public string LateFeeAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanPaymentAmount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

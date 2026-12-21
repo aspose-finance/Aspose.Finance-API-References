@@ -1,24 +1,24 @@
 ---
-title: SchemaRef.RoleTypes
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 財産. のコレクションを取得しますRoleTypeスキーマ内のオブジェクト.
+title: "RoleTypes"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "スキーマ内の RoleTypeaspose.finance.xbrl/roletype オブジェクトのコレクションを取得します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.xbrl/schemaref/roletypes/
 ---
 ## SchemaRef.RoleTypes property
 
-のコレクションを取得します[`RoleType`](../../roletype/)スキーマ内のオブジェクト.
+スキーマ内の [`RoleType`](../../roletype) オブジェクトのコレクションを取得します。
 
 ```csharp
 public List<RoleType> RoleTypes { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RoleType](../../roletype/)
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

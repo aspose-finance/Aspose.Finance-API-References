@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetailTransactionRequest.PresentmentDetailTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDetailTransactionRequest コンストラクタ. の新しいインスタンスを初期化しますPresentmentDetailTransactionRequestclass.
+title: "PresentmentDetailTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDetailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailtransactionrequest/
 ---
 ## PresentmentDetailTransactionRequest constructor
 
-の新しいインスタンスを初期化します[`PresentmentDetailTransactionRequest`](../)class.
+[`PresentmentDetailTransactionRequest`](../../presentmentdetailtransactionrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PresentmentDetailTransactionRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDetailTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDetailTransactionRequest](../../presentmentdetailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

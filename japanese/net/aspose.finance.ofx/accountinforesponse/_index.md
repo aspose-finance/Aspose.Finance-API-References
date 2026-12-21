@@ -1,35 +1,35 @@
 ---
-title: Class AccountInfoResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AccountInfoResponse クラス. アカウント情報応答クラス.
+title: "AccountInfoResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "口座情報レスポンスクラス。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.ofx/accountinforesponse/
 ---
 ## AccountInfoResponse class
 
-アカウント情報応答クラス.
+口座情報レスポンスクラス。
 
 ```csharp
 public class AccountInfoResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountInfoResponse](accountinforesponse/)() | の新しいインスタンスを初期化します`AccountInfoResponse`class. |
+| [AccountInfoResponse](accountinforesponse)() | 新しい [`AccountInfoResponse`](../accountinforesponse) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos/) { get; set; } | のコレクションを取得または設定します[`AccountInfo`](../accountinfo/). |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate/) { get; set; } | サーバー上のアカウント情報を最後に更新した日時を取得または設定します。 |
+| [AccountInfos](../../aspose.finance.ofx/accountinforesponse/accountinfos) { get; set; } | [`AccountInfo`](../accountinfo) のコレクションを取得または設定します。 |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforesponse/accountupdatedate) { get; set; } | サーバー上のアカウント情報の最終更新日時を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

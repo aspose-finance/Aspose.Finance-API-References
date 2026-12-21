@@ -1,39 +1,39 @@
 ---
-title: Class PresentmentListResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentListResponse クラス. 請求リスト応答クラス
+title: "PresentmentListResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求書リスト応答クラス。"
 type: docs
 weight: 1700
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/
 ---
 ## PresentmentListResponse class
 
-請求リスト応答クラス。
+請求書リスト応答クラス。
 
 ```csharp
 public class PresentmentListResponse
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentListResponse](presentmentlistresponse/)() | の新しいインスタンスを初期化します`PresentmentListResponse`class. |
+| [PresentmentListResponse](presentmentlistresponse)() | [`PresentmentListResponse`](../presentmentlistresponse) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher/) { get; set; } | 請求書発行者の正式な標準名を取得または設定します。 |
-| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate/) { get; set; } | 次のリクエストの開始日として提示する日付を取得または設定します。 |
-| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos/) { get; set; } | のコレクションを取得または設定します[`PresentmentBillInfo`](../presentmentbillinfo/). |
-| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/) { get; set; } | を取得または設定します[`PresentmentCounts`](./presentmentcounts/). |
-| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate/) { get; set; } | 返された請求書の開始日を取得または設定します。 |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid/) { get; set; } | 請求書データが返されるユーザーを取得または設定します。 |
+| [BillPublisher](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/billpublisher) { get; set; } | 請求書発行者の公式標準名を取得または設定します。 |
+| [EndDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/enddate) { get; set; } | 次のリクエストの開始日として使用する日付を取得または設定します。 |
+| [PresentmentBillInfos](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentbillinfos) { get; set; } | [`PresentmentBillInfo`](../presentmentbillinfo) のコレクションを取得または設定します。 |
+| [PresentmentCounts](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts) { get; set; } | [`PresentmentCounts`](./presentmentcounts) を取得または設定します。 |
+| [StartDate](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/startdate) { get; set; } | 返却された請求書の開始日を取得または設定します。 |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentlistresponse/userid) { get; set; } | 請求書データが返却されるユーザーを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

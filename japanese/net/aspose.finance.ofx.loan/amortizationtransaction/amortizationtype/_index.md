@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationTransaction 財産. 償却タイプを取得または設定します
+title: "AmortizationType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します償却タイプを。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
 ---
 ## AmortizationTransaction.AmortizationType property
 
-償却タイプを取得または設定します。
+取得または設定します償却タイプを。
 
 ```csharp
 public AmortizationType AmortizationType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

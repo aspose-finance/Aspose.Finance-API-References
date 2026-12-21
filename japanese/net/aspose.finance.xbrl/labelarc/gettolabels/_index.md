@@ -1,14 +1,14 @@
 ---
-title: LabelArc.GetToLabels
-second_title: Aspose.Finance for .NET API リファレンス
-description: LabelArc 方法. のコレクションを取得しますLabelの中にLabelArc.
+title: "GetToLabels"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Labelaspose.finance.xbrl/label のコレクションを取得し、LabelArcaspose.finance.xbrl/labelarc に含めます。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/labelarc/gettolabels/
 ---
 ## LabelArc.GetToLabels method
 
-のコレクションを取得します[`Label`](../../label/)の中に[`LabelArc`](../).
+[`Label`](../../label) のコレクションを取得し、[`LabelArc`](../../labelarc) に含めます。
 
 ```csharp
 public List<Label> GetToLabels()
@@ -16,13 +16,13 @@ public List<Label> GetToLabels()
 
 ### 戻り値
 
-のコレクション[`Label`](../../label/).
+[`Label`](../../label) のコレクションです。
 
-### 関連項目
+### 参照
 
-* class [Label](../../label/)
-* class [LabelArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../labelarc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelArc](../../labelarc)
+* namespace [Aspose.Finance.Xbrl](../../labelarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

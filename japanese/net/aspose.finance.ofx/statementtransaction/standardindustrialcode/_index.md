@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.StandardIndustrialCode
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementTransaction 財産. 標準産業コードを取得または設定します
+title: "StandardIndustrialCode"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Standard Industrial Code を取得または設定します。"
 type: docs
 weight: 200
 url: /ja/net/aspose.finance.ofx/statementtransaction/standardindustrialcode/
 ---
 ## StatementTransaction.StandardIndustrialCode property
 
-標準産業コードを取得または設定します。
+Standard Industrial Code を取得または設定します。
 
 ```csharp
 public string StandardIndustrialCode { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../statementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

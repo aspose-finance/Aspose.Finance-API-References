@@ -1,14 +1,14 @@
 ---
-title: Enum OfxVersionEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.OfxVersionEnum 列挙. Ofx バージョン enum.
+title: "OfxVersionEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFXバージョン列挙型。"
 type: docs
 weight: 4250
 url: /ja/net/aspose.finance.ofx/ofxversionenum/
 ---
 ## OfxVersionEnum enumeration
 
-Ofx バージョン enum.
+OFXバージョン列挙型。
 
 ```csharp
 public enum OfxVersionEnum
@@ -16,15 +16,15 @@ public enum OfxVersionEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Unkown | `0` | 不明なバージョン. |
-| V1x | `1` | 1.x バージョン、sgml ファイル形式. |
-| V2x | `2` | 2.x バージョン、xml ファイル形式. |
+| Unkown | `0` | 不明なバージョン。 |
+| V1x | `1` | 1.x バージョン、sgml ファイル形式。 |
+| V2x | `2` | 2.x バージョン、xml ファイル形式。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

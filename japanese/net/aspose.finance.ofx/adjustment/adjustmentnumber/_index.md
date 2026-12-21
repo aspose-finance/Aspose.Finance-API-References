@@ -1,23 +1,23 @@
 ---
-title: Adjustment.AdjustmentNumber
-second_title: Aspose.Finance for .NET API リファレンス
-description: Adjustment 財産. payment に関連付けられた調整番号を取得または設定します
+title: "AdjustmentNumber"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定する支払いに関連付けられた調整番号"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/adjustment/adjustmentnumber/
 ---
 ## Adjustment.AdjustmentNumber property
 
-payment に関連付けられた調整番号を取得または設定します
+取得または設定する支払いに関連付けられた調整番号
 
 ```csharp
 public string AdjustmentNumber { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Adjustment](../)
-* 名前空間 [Aspose.Finance.Ofx](../../adjustment/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,7 +1,7 @@
 ---
-title: BankAccount.AccountKey
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankAccount 財産. チェックサムを取得または設定します
+title: "AccountKey"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "チェックサムを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/bankaccount/accountkey/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx/bankaccount/accountkey/
 public string AccountKey { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BankAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../bankaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

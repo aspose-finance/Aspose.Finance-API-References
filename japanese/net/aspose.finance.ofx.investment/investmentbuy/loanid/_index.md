@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.LoanId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentBuy 財産. トランザクションがローンまたはローンの返済によるものであったことおよびどのローンであったかを取得または設定します 401k アカウントのみ
+title: "LoanId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引がローンまたはローン返済によるものか、そしてどのローンであるかを取得または設定します。401k アカウント専用です。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.investment/investmentbuy/loanid/
 ---
 ## InvestmentBuy.LoanId property
 
-トランザクションがローンまたはローンの返済によるものであったこと、およびどのローンであったかを取得または設定します。 401(k) アカウントのみ。
+取引がローンまたはローン返済によるものか、そしてどのローンかを取得または設定します。401(k) アカウントのみ対象です。
 
 ```csharp
 public string LoanId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentBuy](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

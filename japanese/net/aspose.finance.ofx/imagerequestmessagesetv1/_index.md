@@ -1,35 +1,35 @@
 ---
-title: Class ImageRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.ImageRequestMessageSetV1 クラス. イメージ要求メッセージはバージョン 1 クラスを設定します
+title: "ImageRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Image request messages set バージョン 1 クラス。"
 type: docs
 weight: 2330
 url: /ja/net/aspose.finance.ofx/imagerequestmessagesetv1/
 ---
 ## ImageRequestMessageSetV1 class
 
-イメージ要求メッセージは、バージョン 1 クラスを設定します。
+Image request messages set バージョン 1 クラス。
 
 ```csharp
 public class ImageRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ImageRequestMessageSetV1](imagerequestmessagesetv1/)() | の新しいインスタンスを初期化します`ImageRequestMessageSetV1`class. |
+| [ImageRequestMessageSetV1](imagerequestmessagesetv1)() | [`ImageRequestMessageSetV1`](../imagerequestmessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/) { get; set; } | のコレクションを取得または設定します[`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest/). |
+| [ImageTransactionRequests](../../aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests) { get; set; } | [`ImageTransactionRequest`](../../aspose.finance.ofx.image/imagetransactionrequest) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

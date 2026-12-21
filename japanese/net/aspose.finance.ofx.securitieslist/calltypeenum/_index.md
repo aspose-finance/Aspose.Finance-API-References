@@ -1,14 +1,14 @@
 ---
-title: Enum CallTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.CallTypeEnum 列挙. コール タイプ enum.
+title: "CallTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コールタイプ列挙型です。"
 type: docs
 weight: 5030
 url: /ja/net/aspose.finance.ofx.securitieslist/calltypeenum/
 ---
 ## CallTypeEnum enumeration
 
-コール タイプ enum.
+コールタイプ列挙型です。
 
 ```csharp
 public enum CallTypeEnum
@@ -16,16 +16,16 @@ public enum CallTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| CALL | `0` | コール |
+| CALL | `0` | Call |
 | PUT | `1` | Put |
-| PREFUND | `2` | 前払い |
-| MATURITY | `3` | 成熟度 |
+| PREFUND | `2` | Prefund |
+| MATURITY | `3` | Maturity |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

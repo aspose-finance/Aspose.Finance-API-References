@@ -1,23 +1,23 @@
 ---
-title: Concept.IsDimension
-second_title: Aspose.Finance for .NET API リファレンス
-description: Concept 財産. 寸法概念かどうかを取得します
+title: "IsDimension"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "次元概念かどうかを取得します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/concept/isdimension/
 ---
 ## Concept.IsDimension property
 
-寸法概念かどうかを取得します。
+次元概念かどうかを取得します。
 
 ```csharp
 public bool IsDimension { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Concept](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../concept/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: Codes.Codes
-second_title: Aspose.Finance for .NET API リファレンス
-description: Codes コンストラクタ. の新しいインスタンスを初期化しますCodesclass.
+title: "コード"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しい Codesaspose.finance.ofx.taxw2/codes クラスのインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.taxw2/codes/codes/
 ---
 ## Codes constructor
 
-の新しいインスタンスを初期化します[`Codes`](../)class.
+新しい [`Codes`](../../codes) クラスのインスタンスを初期化します。
 
 ```csharp
 public Codes()
 ```
 
-### 関連項目
+### 参照
 
-* class [Codes](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

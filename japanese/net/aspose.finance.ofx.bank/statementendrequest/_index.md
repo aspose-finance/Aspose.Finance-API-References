@@ -1,37 +1,37 @@
 ---
-title: Class StatementEndRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.StatementEndRequest クラス. クロージング ステートメント リクエスト クラス.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "決算書リクエストクラス。"
 type: docs
 weight: 630
 url: /ja/net/aspose.finance.ofx.bank/statementendrequest/
 ---
 ## StatementEndRequest class
 
-クロージング ステートメント リクエスト クラス.
+決算書リクエストクラス。
 
 ```csharp
 public class StatementEndRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StatementEndRequest](statementendrequest/)() | の新しいインスタンスを初期化します`StatementEndRequest`class. |
+| [StatementEndRequest](statementendrequest)() | [`StatementEndRequest`](../statementendrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../../aspose.finance.ofx/bankaccount/). |
-| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate/) { get; set; } | 決算情報の終了日を取得または設定します。 |
-| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage/) { get; set; } | ステートメント イメージを閉じるためのデータを含めるかどうかを取得または設定します。 |
-| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate/) { get; set; } | 決算情報の開始日を取得または設定します。 |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../../aspose.finance.ofx/bankaccount) の送信元。 |
+| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate) { get; set; } | ステートメントの締め情報の終了日を取得または設定します。 |
+| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage) { get; set; } | 締めステートメント画像のデータを含めるかどうかを取得または設定します。 |
+| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate) { get; set; } | ステートメントの締め情報の開始日を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

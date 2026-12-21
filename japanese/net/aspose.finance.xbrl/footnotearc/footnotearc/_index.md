@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.FootnoteArc
-second_title: Aspose.Finance for .NET API リファレンス
-description: FootnoteArc コンストラクタ. の新しいインスタンスを初期化しますFootnoteArcclass.
+title: "FootnoteArc"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FootnoteArcaspose.finance.xbrl/footnotearc クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/footnotearc/footnotearc/
 ---
 ## FootnoteArc constructor
 
-の新しいインスタンスを初期化します[`FootnoteArc`](../)class.
+[`FootnoteArc`](../../footnotearc) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public FootnoteArc(string fromLabel, string toLabel)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| fromLabel | String | from Loc ラベル。 |
-| toLabel | String | 脚注へのラベル。 |
+| fromLabel | String | from Loc ラベルです。 |
+| toLabel | String | to footnote ラベルです。 |
 
-### 関連項目
+### 参照
 
-* class [FootnoteArc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../footnotearc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

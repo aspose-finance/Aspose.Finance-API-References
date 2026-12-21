@@ -1,7 +1,7 @@
 ---
-title: ProfileResponse.State
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileResponse 財産. FI アドレスの状態を取得または設定します
+title: "State"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FI アドレスの状態を取得または設定します。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.ofx.profile/profileresponse/state/
@@ -14,10 +14,10 @@ FI アドレスの状態を取得または設定します。
 public string State { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

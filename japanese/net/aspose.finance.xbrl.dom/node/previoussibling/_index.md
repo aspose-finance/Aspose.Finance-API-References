@@ -1,23 +1,23 @@
 ---
-title: Node.PreviousSibling
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 財産. このノードの直前のノードを取得しますそのようなノードがない場合これは null を返します
+title: "PreviousSibling"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このノードの直前のノードを取得します。そのようなノードが存在しない場合、null を返します。"
 type: docs
 weight: 150
 url: /ja/net/aspose.finance.xbrl.dom/node/previoussibling/
 ---
 ## Node.PreviousSibling property
 
-このノードの直前のノードを取得します。そのようなノードがない場合、これは null を返します。
+このノードの直前にあるノードを取得します。該当するノードがない場合、null を返します。
 
 ```csharp
 public Node PreviousSibling { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

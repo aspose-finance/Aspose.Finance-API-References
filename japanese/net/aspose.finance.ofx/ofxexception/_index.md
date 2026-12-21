@@ -1,14 +1,14 @@
 ---
-title: Class OfxException
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.OfxException クラス. Ofx 例外クラス.
+title: "OfxException"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Ofx 例外クラス。"
 type: docs
 weight: 4200
 url: /ja/net/aspose.finance.ofx/ofxexception/
 ---
 ## OfxException class
 
-Ofx 例外クラス.
+Ofx 例外クラス。
 
 ```csharp
 public class OfxException : ApplicationException
@@ -18,11 +18,11 @@ public class OfxException : ApplicationException
 
 | 名前 | 説明 |
 | --- | --- |
-| [Code](../../aspose.finance.ofx/ofxexception/code/) { get; } | カスタム例外コードを表します。 |
+| [Code](../../aspose.finance.ofx/ofxexception/code) { get; } | カスタム例外コードを表します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

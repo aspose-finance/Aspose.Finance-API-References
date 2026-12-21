@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentSyncRequest.RecurringPaymentTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentSyncRequest 財産. のコレクションを取得または設定しますRecurringPaymentTransactionRequest.
+title: "RecurringPaymentTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するコレクション RecurringPaymentTransactionRequestaspose.finance.ofx.billpay/recurringpaymenttransactionrequest。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/recurringpaymenttransactionrequests/
 ---
 ## RecurringPaymentSyncRequest.RecurringPaymentTransactionRequests property
 
-のコレクションを取得または設定します[`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest/).
+[`RecurringPaymentTransactionRequest`](../../recurringpaymenttransactionrequest) のコレクションを取得または設定します。
 
 ```csharp
 public List<RecurringPaymentTransactionRequest> RecurringPaymentTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest/)
-* class [RecurringPaymentSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest)
+* class [RecurringPaymentSyncRequest](../../recurringpaymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,44 +1,44 @@
 ---
-title: Class Arc
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Arc クラス. Arc タイプの Xlink の基本抽象クラス
+title: "Arc"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Arc タイプを持つ Xlink の基底抽象クラスです。"
 type: docs
 weight: 6490
 url: /ja/net/aspose.finance.xbrl/arc/
 ---
 ## Arc class
 
-Arc タイプの Xlink の基本抽象クラス。
+Arc タイプを持つ Xlink の基底抽象クラスです。
 
 ```csharp
 public abstract class Arc : Xlink
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Arc](arc/)() | の新しいインスタンスを初期化します`Arc`class. |
+| [Arc](arc)() | [`Arc`](../arc) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/arc/actuate/) { get; set; } | 円弧の作動を取得または設定します。 |
-| [Arcrole](../../aspose.finance.xbrl/arc/arcrole/) { get; set; } | アークのアークロールを取得または設定します。 |
-| [From](../../aspose.finance.xbrl/arc/from/) { get; set; } | 円弧のラベルから取得または設定します。 |
-| [Order](../../aspose.finance.xbrl/arc/order/) { get; set; } | 円弧の順序を取得または設定します。 |
-| [Priority](../../aspose.finance.xbrl/arc/priority/) { get; set; } | アークの優先度を取得または設定します。 |
-| [Show](../../aspose.finance.xbrl/arc/show/) { get; set; } | 円弧の表示を取得または設定します。 |
-| [Title](../../aspose.finance.xbrl/arc/title/) { get; set; } | アークのタイトルを取得または設定します。 |
-| [To](../../aspose.finance.xbrl/arc/to/) { get; set; } | 円弧のラベルを取得または設定します。 |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | リンクタイプを取得します. |
-| [Use](../../aspose.finance.xbrl/arc/use/) { get; set; } | アークのアーク使用を取得または設定します。 |
+| [Actuate](../../aspose.finance.xbrl/arc/actuate) { get; set; } | アークの actuate を取得または設定します。 |
+| [Arcrole](../../aspose.finance.xbrl/arc/arcrole) { get; set; } | アークの arcrole を取得または設定します。 |
+| [From](../../aspose.finance.xbrl/arc/from) { get; set; } | アークの from ラベルを取得または設定します。 |
+| [Order](../../aspose.finance.xbrl/arc/order) { get; set; } | アークの順序を取得または設定します。 |
+| [Priority](../../aspose.finance.xbrl/arc/priority) { get; set; } | アークの優先度を取得または設定します。 |
+| [Show](../../aspose.finance.xbrl/arc/show) { get; set; } | アークの show を取得または設定します。 |
+| [Title](../../aspose.finance.xbrl/arc/title) { get; set; } | アークのタイトルを取得または設定します。 |
+| [To](../../aspose.finance.xbrl/arc/to) { get; set; } | アークの to ラベルを取得または設定します。 |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | リンクタイプを取得します。 |
+| [Use](../../aspose.finance.xbrl/arc/use) { get; set; } | アークの arc use を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [Xlink](../xlink/)
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* class [Xlink](../xlink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

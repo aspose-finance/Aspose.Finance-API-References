@@ -1,37 +1,37 @@
 ---
-title: Class EmailResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.EmailResponseMessageSetV1 クラス. 電子メール応答メッセージ セット バージョン 1 クラス.
+title: "EmailResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Email response messages set バージョン 1 クラス。"
 type: docs
 weight: 2230
 url: /ja/net/aspose.finance.ofx/emailresponsemessagesetv1/
 ---
 ## EmailResponseMessageSetV1 class
 
-電子メール応答メッセージ セット バージョン 1 クラス.
+Email response messages set バージョン 1 クラス。
 
 ```csharp
 public class EmailResponseMessageSetV1 : AbstractResponseMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EmailResponseMessageSetV1](emailresponsemessagesetv1/)() | の新しいインスタンスを初期化します`EmailResponseMessageSetV1`class. |
+| [EmailResponseMessageSetV1](emailresponsemessagesetv1)() | `[`EmailResponseMessageSetV1`](../emailresponsemessagesetv1)` の新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses/) { get; set; } | のコレクションを取得または設定します[`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse/). |
-| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses/) { get; set; } | のコレクションを取得または設定します[`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse/). |
-| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses/) { get; set; } | のコレクションを取得または設定します[`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse/). |
+| [GetMimeTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/getmimetransactionresponses) { get; set; } | `[`GetMimeTransactionResponse`](../../aspose.finance.ofx.email/getmimetransactionresponse)` のコレクションを取得または設定します。 |
+| [MailSyncResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailsyncresponses) { get; set; } | `[`MailSyncResponse`](../../aspose.finance.ofx.email/mailsyncresponse)` のコレクションを取得または設定します。 |
+| [MailTransactionResponses](../../aspose.finance.ofx/emailresponsemessagesetv1/mailtransactionresponses) { get; set; } | `[`MailTransactionResponse`](../../aspose.finance.ofx.email/mailtransactionresponse)` のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

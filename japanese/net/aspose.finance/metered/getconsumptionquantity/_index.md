@@ -1,14 +1,14 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.Finance for .NET API リファレンス
-description: Metered 方法. 消費ファイルサイズを取得
+title: "GetConsumptionQuantity"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "消費ファイルサイズを取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-消費ファイルサイズを取得
+消費ファイルサイズを取得します
 
 ```csharp
 public static decimal GetConsumptionQuantity()
@@ -18,10 +18,10 @@ public static decimal GetConsumptionQuantity()
 
 消費量
 
-### 関連項目
+### 参照
 
-* class [Metered](../)
-* 名前空間 [Aspose.Finance](../../metered/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Metered](../../metered)
+* namespace [Aspose.Finance](../../metered)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

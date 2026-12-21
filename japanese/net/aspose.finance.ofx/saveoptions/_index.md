@@ -1,7 +1,7 @@
 ---
-title: Class SaveOptions
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SaveOptions クラス. 保存オプションを表します
+title: "SaveOptions"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "保存オプションを表します。"
 type: docs
 weight: 5000
 url: /ja/net/aspose.finance.ofx/saveoptions/
@@ -14,22 +14,22 @@ url: /ja/net/aspose.finance.ofx/saveoptions/
 public class SaveOptions : IOConfig
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [SaveOptions](saveoptions/)() | デフォルトのコンストラクター。 |
+| [SaveOptions](saveoptions)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion/) { get; set; } | 保存ファイル形式を取得および設定します。 |
+| [OfxVersion](../../aspose.finance.ofx/saveoptions/ofxversion) { get; set; } | 取得および設定します 保存ファイル形式。 |
 
-### 関連項目
+### 参照
 
-* class [IOConfig](../ioconfig/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [IOConfig](../ioconfig)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

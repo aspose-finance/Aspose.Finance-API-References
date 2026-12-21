@@ -1,34 +1,34 @@
 ---
-title: Class MFAChallengeRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signon.MFAChallengeRequest クラス. MFA チャレンジ リクエスト クラス OFXクライアントがさらにOFXリクエストを続行する前にサーバーが正しく回答する必要があるチャレンジ質問のリストを送信するリクエストです.
+title: "MFAChallengeRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MFA challenge request class. これは、サーバーがチャレンジ質問のリストを送信し、OFX クライアントがさらに OFX リクエストを続行できるようになる前に、正しく回答されなければならない要求です。"
 type: docs
 weight: 5360
 url: /ja/net/aspose.finance.ofx.signon/mfachallengerequest/
 ---
 ## MFAChallengeRequest class
 
-MFA チャレンジ リクエスト クラス。 OFXクライアントがさらにOFXリクエストを続行する前に、サーバーが正しく回答する必要があるチャレンジ質問のリストを送信するリクエストです.
+MFA challenge request class. これは、サーバーがチャレンジ質問のリストを送信し、OFX クライアントがさらに OFX リクエストを続行できるようになる前に、正しく回答されなければならない要求です。
 
 ```csharp
 public class MFAChallengeRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MFAChallengeRequest](mfachallengerequest/)() | の新しいインスタンスを初期化します`MFAChallengeRequest`class. |
+| [MFAChallengeRequest](mfachallengerequest)() | [`MFAChallengeRequest`](../mfachallengerequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientDate](../../aspose.finance.ofx.signon/mfachallengerequest/clientdate/) { get; set; } | クライアント コンピューターからの要求の日時を取得または設定します。 |
+| [ClientDate](../../aspose.finance.ofx.signon/mfachallengerequest/clientdate) { get; set; } | クライアントコンピュータからのリクエストの日付と時刻を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

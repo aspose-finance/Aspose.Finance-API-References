@@ -1,24 +1,24 @@
 ---
-title: StatementEndTransactionRequest.StatementEndRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementEndTransactionRequest 財産. を取得または設定しますStatementEndRequest.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StatementEndRequestaspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest を取得または設定します."
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/statementendtransactionrequest/statementendrequest/
 ---
 ## StatementEndTransactionRequest.StatementEndRequest property
 
-を取得または設定します`StatementEndRequest`.
+`StatementEndRequest` を取得または設定します.
 
 ```csharp
 public StatementEndRequest StatementEndRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementEndRequest](../../statementendrequest/)
-* class [StatementEndTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* class [StatementEndTransactionRequest](../../statementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

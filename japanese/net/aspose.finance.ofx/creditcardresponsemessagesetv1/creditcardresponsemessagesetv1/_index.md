@@ -1,23 +1,23 @@
 ---
-title: CreditcardResponseMessageSetV1.CreditcardResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditcardResponseMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますCreditcardResponseMessageSetV1class.
+title: "CreditcardResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CreditcardResponseMessageSetV1aspose.finance.ofx/creditcardresponsemessagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardresponsemessagesetv1/
 ---
 ## CreditcardResponseMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`CreditcardResponseMessageSetV1`](../)class.
+[`CreditcardResponseMessageSetV1`](../../creditcardresponsemessagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CreditcardResponseMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditcardResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditcardResponseMessageSetV1](../../creditcardresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

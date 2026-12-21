@@ -1,24 +1,24 @@
 ---
-title: TaxW2TransactionRequest.TaxW2Request
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2TransactionRequest 財産. を取得または設定しますTaxW2Request.
+title: "TaxW2Request"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "TaxW2Requestaspose.finance.ofx.taxw2/taxw2transactionrequest/taxw2request を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.taxw2/taxw2transactionrequest/taxw2request/
 ---
 ## TaxW2TransactionRequest.TaxW2Request property
 
-を取得または設定します`TaxW2Request`.
+`TaxW2Request` を取得または設定します。
 
 ```csharp
 public TaxW2Request TaxW2Request { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2Request](../../taxw2request/)
-* class [TaxW2TransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2Request](../../taxw2request)
+* class [TaxW2TransactionRequest](../../taxw2transactionrequest)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2transactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: SignupResponseMessageSetV1.AccountSyncResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignupResponseMessageSetV1 財産. のコレクションを取得または設定しますAccountSyncResponse.
+title: "AccountSyncResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するコレクション AccountSyncResponseaspose.finance.ofx.signup/accountsyncresponse."
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/signupresponsemessagesetv1/accountsyncresponses/
 ---
 ## SignupResponseMessageSetV1.AccountSyncResponses property
 
-のコレクションを取得または設定します[`AccountSyncResponse`](../../../aspose.finance.ofx.signup/accountsyncresponse/).
+取得または設定するコレクション [`AccountSyncResponse`](../../../aspose.finance.ofx.signup/accountsyncresponse).
 
 ```csharp
 public List<AccountSyncResponse> AccountSyncResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountSyncResponse](../../../aspose.finance.ofx.signup/accountsyncresponse/)
-* class [SignupResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../signupresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountSyncResponse](../../../aspose.finance.ofx.signup/accountsyncresponse)
+* class [SignupResponseMessageSetV1](../../signupresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signupresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

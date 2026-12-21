@@ -1,38 +1,38 @@
 ---
-title: Class Tax1099TransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Tax1099.Tax1099TransactionRequest クラス. Tax 1099 トランザクション リクエスト クラス
+title: "Tax1099TransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "税務 1099 取引リクエストクラスです。"
 type: docs
 weight: 6100
 url: /ja/net/aspose.finance.ofx.tax1099/tax1099transactionrequest/
 ---
 ## Tax1099TransactionRequest class
 
-Tax 1099 トランザクション リクエスト クラス。
+税務 1099 取引リクエストクラスです。
 
 ```csharp
 public class Tax1099TransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Tax1099TransactionRequest](tax1099transactionrequest/)() | の新しいインスタンスを初期化します`Tax1099TransactionRequest`class. |
+| [Tax1099TransactionRequest](tax1099transactionrequest)() | [`Tax1099TransactionRequest`](../tax1099transactionrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [Tax1099Request](../../aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099request/) { get; set; } | を取得または設定します[`Tax1099Request`](./tax1099request/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [Tax1099Request](../../aspose.finance.ofx.tax1099/tax1099transactionrequest/tax1099request) { get; set; } | [`Tax1099Request`](./tax1099request) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

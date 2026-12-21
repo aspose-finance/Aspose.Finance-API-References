@@ -1,23 +1,23 @@
 ---
-title: PresentmentListRequest.IncludeBillPaymentStatus
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentListRequest 財産. 請求書の支払い状況を含める必要があることを示すフラグを取得または設定します.
+title: "IncludeBillPaymentStatus"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求支払ステータスを含めるかどうかを示すフラグを取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/includebillpaymentstatus/
 ---
 ## PresentmentListRequest.IncludeBillPaymentStatus property
 
-請求書の支払い状況を含める必要があることを示すフラグを取得または設定します.
+請求支払ステータスを含めるかどうかを示すフラグを取得または設定します。
 
 ```csharp
 public bool IncludeBillPaymentStatus { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentListRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

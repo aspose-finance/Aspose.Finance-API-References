@@ -1,24 +1,24 @@
 ---
-title: GeneralSecurityInfo.SecurityId
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralSecurityInfo 財産. を取得または設定しますSecurityId.
+title: "SecurityId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "SecurityIdaspose.finance.ofx.securitieslist/generalsecurityinfo/securityid を取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/securityid/
 ---
 ## GeneralSecurityInfo.SecurityId property
 
-を取得または設定します`SecurityId`.
+`SecurityId` を取得または設定します。
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [GeneralSecurityInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

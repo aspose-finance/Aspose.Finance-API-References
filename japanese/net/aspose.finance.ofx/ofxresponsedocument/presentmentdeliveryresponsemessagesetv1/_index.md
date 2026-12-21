@@ -1,24 +1,24 @@
 ---
-title: OfxResponseDocument.PresentmentDeliveryResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxResponseDocument 財産. を取得または設定しますPresentmentDeliveryResponseMessageSetV1.
+title: "PresentmentDeliveryResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentDeliveryResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1 を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx/ofxresponsedocument/presentmentdeliveryresponsemessagesetv1/
 ---
 ## OfxResponseDocument.PresentmentDeliveryResponseMessageSetV1 property
 
-を取得または設定します`PresentmentDeliveryResponseMessageSetV1`.
+`PresentmentDeliveryResponseMessageSetV1` を取得または設定します。
 
 ```csharp
 public PresentmentDeliveryResponseMessageSetV1 PresentmentDeliveryResponseMessageSetV1 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

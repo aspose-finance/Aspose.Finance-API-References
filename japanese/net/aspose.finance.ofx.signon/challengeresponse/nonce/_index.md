@@ -1,23 +1,23 @@
 ---
-title: ChallengeResponse.Nonce
-second_title: Aspose.Finance for .NET API リファレンス
-description: ChallengeResponse 財産. サーバーが生成したランダム データを取得または設定します
+title: "Nonce"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバー生成のランダムデータを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.signon/challengeresponse/nonce/
 ---
 ## ChallengeResponse.Nonce property
 
-サーバーが生成したランダム データを取得または設定します。
+サーバー生成のランダムデータを取得または設定します。
 
 ```csharp
 public string Nonce { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ChallengeResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../challengeresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ChallengeResponse](../../challengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

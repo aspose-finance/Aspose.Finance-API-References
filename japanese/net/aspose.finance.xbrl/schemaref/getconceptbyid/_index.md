@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetConceptById
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 方法. 指定されたidを持つ概念を取得します.
+title: "GetConceptById"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "指定された ID を持つ概念を取得します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.xbrl/schemaref/getconceptbyid/
 ---
 ## SchemaRef.GetConceptById method
 
-指定されたidを持つ概念を取得します.
+指定された ID を持つ概念を取得します。
 
 ```csharp
 public Concept GetConceptById(string conceptId)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| conceptId | String | コンセプト ID。 |
+| conceptId | String | 概念 IDです。 |
 
 ### 戻り値
 
-コンセプト。
+概念。
 
-### 関連項目
+### 参照
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

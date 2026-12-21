@@ -1,39 +1,39 @@
 ---
-title: Class BankAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BankAccount クラス. OFX は銀行口座集計を使用してFI の口座を識別します集計には明細書のダウンロード請求書の支払いおよび資金移動の目的でアカウントを一意に識別するのに十分な情報が含まれています.
+title: "BankAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFX は Banking Account アグリゲートを使用して、FI の口座を識別します。これらのアグリゲートは、ステートメントのダウンロード、請求支払い、資金移動の目的で口座を一意に識別するのに十分な情報を含んでいます。"
 type: docs
 weight: 780
 url: /ja/net/aspose.finance.ofx/bankaccount/
 ---
 ## BankAccount class
 
-OFX は銀行口座集計を使用して、FI の口座を識別します。集計には、明細書のダウンロード、請求書の支払い、および資金移動の目的でアカウントを一意に識別するのに十分な情報が含まれています.
+OFX は Banking Account アグリゲートを使用して、金融機関（FI）での口座を識別します。これらのアグリゲートは、ステートメントのダウンロード、請求書支払い、資金移動の目的で口座を一意に識別するのに十分な情報を含んでいます。
 
 ```csharp
 public class BankAccount : AbstractAccount
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [BankAccount](bankaccount/)() | の新しいインスタンスを初期化します`BankAccount`class. |
+| [BankAccount](bankaccount)() | [`BankAccount`](../bankaccount) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/bankaccount/accountid/) { get; set; } | アカウント識別子を取得または設定します。 |
-| [AccountKey](../../aspose.finance.ofx/bankaccount/accountkey/) { get; set; } | チェックサムを取得または設定します。 |
-| [AccountType](../../aspose.finance.ofx/bankaccount/accounttype/) { get; set; } | アカウント タイプを取得または設定します |
-| [BankId](../../aspose.finance.ofx/bankaccount/bankid/) { get; set; } | 銀行識別子を取得または設定します。 |
-| [BranchId](../../aspose.finance.ofx/bankaccount/branchid/) { get; set; } | ブランチ識別子を取得または設定します。一部の米国以外の銀行で必要になる場合があります. |
+| [AccountId](../../aspose.finance.ofx/bankaccount/accountid) { get; set; } | 取得または設定します アカウント識別子。 |
+| [AccountKey](../../aspose.finance.ofx/bankaccount/accountkey) { get; set; } | チェックサムを取得または設定します。 |
+| [AccountType](../../aspose.finance.ofx/bankaccount/accounttype) { get; set; } | 口座タイプを取得または設定します |
+| [BankId](../../aspose.finance.ofx/bankaccount/bankid) { get; set; } | 銀行識別子を取得または設定します。 |
+| [BranchId](../../aspose.finance.ofx/bankaccount/branchid) { get; set; } | 支店識別子を取得または設定します。米国以外の一部の銀行では必要になる場合があります。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractAccount](../abstractaccount/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

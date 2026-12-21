@@ -1,36 +1,36 @@
 ---
-title: Class CheckRange
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.CheckRange クラス. チェック範囲クラス.
+title: "CheckRange"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "小切手範囲クラス。"
 type: docs
 weight: 390
 url: /ja/net/aspose.finance.ofx.bank/checkrange/
 ---
 ## CheckRange class
 
-チェック範囲クラス.
+小切手範囲クラス。
 
 ```csharp
 public class CheckRange : AbstractCheckInfo
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CheckRange](checkrange/)() | の新しいインスタンスを初期化します`CheckRange`class. |
+| [CheckRange](checkrange)() | [`CheckRange`](../checkrange) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber/) { get; set; } | キャンセルする終了チェック番号を取得または設定します。 1 つのチェックのみを停止する場合は省略します。 |
-| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber/) { get; set; } | キャンセルする開始チェック番号を取得または設定します。 |
+| [EndCheckNumber](../../aspose.finance.ofx.bank/checkrange/endchecknumber) { get; set; } | キャンセルする終了チェック番号を取得または設定します。1枚だけ停止する場合は省略してください、 |
+| [StartCheckNumber](../../aspose.finance.ofx.bank/checkrange/startchecknumber) { get; set; } | キャンセルする開始チェック番号を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractCheckInfo](../abstractcheckinfo/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractCheckInfo](../abstractcheckinfo)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: WireRequest.WireRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireRequest コンストラクタ. の新しいインスタンスを初期化しますWireRequestclass.
+title: "WireRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "WireRequestaspose.finance.ofx.wiretransfer/wirerequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.wiretransfer/wirerequest/wirerequest/
 ---
 ## WireRequest constructor
 
-の新しいインスタンスを初期化します[`WireRequest`](../)class.
+[`WireRequest`](../../wirerequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public WireRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [WireRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

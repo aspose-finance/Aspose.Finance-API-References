@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.TransferDaysWithdraw
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPayMessageSetV1 財産. 送金による支払いのために資金が引き落とされる処理日の前の日数を取得または設定します.
+title: "TransferDaysWithdraw"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "振替による支払いのために資金が引き出される処理日以前の日数を取得または設定します。"
 type: docs
 weight: 190
 url: /ja/net/aspose.finance.ofx.profile/billpaymessagesetv1/transferdayswithdraw/
 ---
 ## BillPayMessageSetV1.TransferDaysWithdraw property
 
-送金による支払いのために資金が引き落とされる処理日の前の日数を取得または設定します.
+振替による支払いのために資金が引き出される処理日以前の日数を取得または設定します。
 
 ```csharp
 public string TransferDaysWithdraw { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPayMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

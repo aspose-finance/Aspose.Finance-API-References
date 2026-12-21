@@ -1,36 +1,36 @@
 ---
-title: Class IntraModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Bank.IntraModRequest クラス. 銀行内振替変更依頼クラス.
+title: "IntraModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "銀行内部振替変更リクエストクラス。"
 type: docs
 weight: 450
 url: /ja/net/aspose.finance.ofx.bank/intramodrequest/
 ---
 ## IntraModRequest class
 
-銀行内振替変更依頼クラス.
+銀行内部振替変更リクエストクラス。
 
 ```csharp
 public class IntraModRequest : AbstractIntraRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IntraModRequest](intramodrequest/)() | の新しいインスタンスを初期化します`IntraModRequest`class. |
+| [IntraModRequest](intramodrequest)() | [`IntraModRequest`](../intramodrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid/) { get; set; } | 変更中の転送にサーバーによって割り当てられた ID を取得または設定します。 |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo/) { get; set; } | を取得または設定します[`TransferInfo`](./transferinfo/). |
+| [ServerId](../../aspose.finance.ofx.bank/intramodrequest/serverid) { get; set; } | サーバーが変更対象の転送に割り当てた ID を取得または設定します。 |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodrequest/transferinfo) { get; set; } | [`TransferInfo`](./transferinfo) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

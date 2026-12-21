@@ -1,23 +1,23 @@
 ---
-title: GetMimeTransactionResponse.GetMimeTransactionResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: GetMimeTransactionResponse コンストラクタ. の新しいインスタンスを初期化しますGetMimeTransactionResponseclass.
+title: "GetMimeTransactionResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "GetMimeTransactionResponseaspose.finance.ofx.email/getmimetransactionresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.email/getmimetransactionresponse/getmimetransactionresponse/
 ---
 ## GetMimeTransactionResponse constructor
 
-の新しいインスタンスを初期化します[`GetMimeTransactionResponse`](../)class.
+[`GetMimeTransactionResponse`](../../getmimetransactionresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GetMimeTransactionResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [GetMimeTransactionResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [GetMimeTransactionResponse](../../getmimetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

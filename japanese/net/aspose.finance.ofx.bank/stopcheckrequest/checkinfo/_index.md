@@ -1,24 +1,24 @@
 ---
-title: StopCheckRequest.CheckInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckRequest 財産. チェック情報を取得または設定しますCheckRangeまたCheckDescription.
+title: "CheckInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "CheckRangeaspose.finance.ofx.bank/checkrange または CheckDescriptionaspose.finance.ofx.bank/checkdescription のチェック情報を取得または設定します."
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/stopcheckrequest/checkinfo/
 ---
 ## StopCheckRequest.CheckInfo property
 
-チェック情報を取得または設定します。[`CheckRange`](../../checkrange/)また[`CheckDescription`](../../checkdescription/).
+チェック情報（[`CheckRange`](../../checkrange) または [`CheckDescription`](../../checkdescription)）を取得または設定します.
 
 ```csharp
 public AbstractCheckInfo CheckInfo { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractCheckInfo](../../abstractcheckinfo/)
-* class [StopCheckRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractCheckInfo](../../abstractcheckinfo)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

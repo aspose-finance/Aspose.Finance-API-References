@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraResponse.IntraResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraResponse 財産. を取得または設定しますIntraResponse.
+title: "IntraResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "IntraResponseaspose.finance.ofx.bank/recurringintraresponse/intraresponse を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.bank/recurringintraresponse/intraresponse/
 ---
 ## RecurringIntraResponse.IntraResponse property
 
-を取得または設定します`IntraResponse`.
+`IntraResponse` を取得または設定します。
 
 ```csharp
 public IntraResponse IntraResponse { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraResponse](../../intraresponse/)
-* class [RecurringIntraResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintraresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* class [RecurringIntraResponse](../../recurringintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

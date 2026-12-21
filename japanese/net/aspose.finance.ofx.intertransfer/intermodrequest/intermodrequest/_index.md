@@ -1,23 +1,23 @@
 ---
-title: InterModRequest.InterModRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterModRequest コンストラクタ. の新しいインスタンスを初期化しますInterModRequestclass.
+title: "InterModRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InterModRequestaspose.finance.ofx.intertransfer/intermodrequest クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/intermodrequest/intermodrequest/
 ---
 ## InterModRequest constructor
 
-の新しいインスタンスを初期化します[`InterModRequest`](../)class.
+[`InterModRequest`](../../intermodrequest) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InterModRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intermodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterModRequest](../../intermodrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

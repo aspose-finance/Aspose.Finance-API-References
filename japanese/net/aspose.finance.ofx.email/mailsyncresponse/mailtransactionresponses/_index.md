@@ -1,24 +1,24 @@
 ---
-title: MailSyncResponse.MailTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: MailSyncResponse 財産. のコレクションを取得または設定しますMailTransactionResponse.
+title: "MailTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "MailTransactionResponseaspose.finance.ofx.email/mailtransactionresponse のコレクションを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.email/mailsyncresponse/mailtransactionresponses/
 ---
 ## MailSyncResponse.MailTransactionResponses property
 
-のコレクションを取得または設定します[`MailTransactionResponse`](../../mailtransactionresponse/).
+[`MailTransactionResponse`](../../mailtransactionresponse) のコレクションを取得または設定します。
 
 ```csharp
 public List<MailTransactionResponse> MailTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [MailTransactionResponse](../../mailtransactionresponse/)
-* class [MailSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../mailsyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [MailTransactionResponse](../../mailtransactionresponse)
+* class [MailSyncResponse](../../mailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../mailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

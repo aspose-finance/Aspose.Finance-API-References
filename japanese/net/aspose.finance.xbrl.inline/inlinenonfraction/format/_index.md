@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.Format
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineNonfraction 財産. の形式を取得または設定しますInlineNonfraction.
+title: "Format"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction の形式を。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl.inline/inlinenonfraction/format/
 ---
 ## InlineNonfraction.Format property
 
-の形式を取得または設定します[`InlineNonfraction`](../).
+取得または設定します [`InlineNonfraction`](../../inlinenonfraction) の形式を。
 
 ```csharp
 public XmlQualifiedName Format { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineNonfraction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

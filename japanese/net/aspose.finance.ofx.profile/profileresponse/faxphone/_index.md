@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.FaxPhone
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProfileResponse 財産. ファックス番号を取得または設定します
+title: "FaxPhone"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "FAX 番号を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx.profile/profileresponse/faxphone/
 ---
 ## ProfileResponse.FaxPhone property
 
-ファックス番号を取得または設定します。
+FAX 番号を取得または設定します。
 
 ```csharp
 public string FaxPhone { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

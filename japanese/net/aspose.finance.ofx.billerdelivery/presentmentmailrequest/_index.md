@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentMailRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentMailRequest クラス. 請求書提示メール依頼クラス.
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求書提示メールリクエストクラス。"
 type: docs
 weight: 1730
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/
 ---
 ## PresentmentMailRequest class
 
-請求書提示メール依頼クラス.
+請求書提示メールリクエストクラス。
 
 ```csharp
 public class PresentmentMailRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentMailRequest](presentmentmailrequest/)() | の新しいインスタンスを初期化します`PresentmentMailRequest`class. |
+| [PresentmentMailRequest](presentmentmailrequest)() | 新しいインスタンスを初期化します [`PresentmentMailRequest`](../presentmentmailrequest) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail/) { get; set; } | を取得または設定します[`Mail`](./mail/). |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom/) { get; set; } | の from を取得または設定します[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/). |
+| [Mail](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/mail) { get; set; } | [`Mail`](./mail) を取得または設定します。 |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom) { get; set; } | [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) の from を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

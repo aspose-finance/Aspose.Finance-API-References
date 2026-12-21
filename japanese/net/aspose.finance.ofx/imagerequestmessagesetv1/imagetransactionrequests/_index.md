@@ -1,24 +1,24 @@
 ---
-title: ImageRequestMessageSetV1.ImageTransactionRequests
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageRequestMessageSetV1 財産. のコレクションを取得または設定しますImageTransactionRequest.
+title: "ImageTransactionRequests"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest のコレクション。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx/imagerequestmessagesetv1/imagetransactionrequests/
 ---
 ## ImageRequestMessageSetV1.ImageTransactionRequests property
 
-のコレクションを取得または設定します[`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest/).
+取得または設定します [`ImageTransactionRequest`](../../../aspose.finance.ofx.image/imagetransactionrequest) のコレクション。
 
 ```csharp
 public List<ImageTransactionRequest> ImageTransactionRequests { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ImageTransactionRequest](../../../aspose.finance.ofx.image/imagetransactionrequest/)
-* class [ImageRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../imagerequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ImageTransactionRequest](../../../aspose.finance.ofx.image/imagetransactionrequest)
+* class [ImageRequestMessageSetV1](../../imagerequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../imagerequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

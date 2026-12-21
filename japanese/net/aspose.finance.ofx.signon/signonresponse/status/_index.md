@@ -1,24 +1,24 @@
 ---
-title: SignonResponse.Status
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonResponse 財産. を取得または設定しますStatus.
+title: "ステータス"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Statusaspose.finance.ofx.signon/signonresponse/status を取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.signon/signonresponse/status/
 ---
 ## SignonResponse.Status property
 
-を取得または設定します`Status`.
+`Status` を取得または設定します。
 
 ```csharp
 public Status Status { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Status](../../../aspose.finance.ofx/status/)
-* class [SignonResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Status](../../../aspose.finance.ofx/status)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

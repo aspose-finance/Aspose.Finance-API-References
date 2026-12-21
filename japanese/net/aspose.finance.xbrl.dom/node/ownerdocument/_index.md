@@ -1,24 +1,24 @@
 ---
-title: Node.OwnerDocument
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 財産. このノードに関連付けられたドキュメント オブジェクトを取得します
+title: "OwnerDocument"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このノードに関連付けられたドキュメントオブジェクトを取得します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.xbrl.dom/node/ownerdocument/
 ---
 ## Node.OwnerDocument property
 
-このノードに関連付けられたドキュメント オブジェクトを取得します。
+このノードに関連付けられたドキュメントオブジェクトを取得します。
 
 ```csharp
 public Document OwnerDocument { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Document](../../document/)
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Document](../../document)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

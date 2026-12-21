@@ -1,23 +1,23 @@
 ---
-title: InlineTuple.TupleRefId
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineTuple 財産. のタプル参照 ID を取得または設定しますInlineTuple
+title: "TupleRefId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineTupleaspose.finance.xbrl.inline/inlinetuple のタプル参照 ID を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.xbrl.inline/inlinetuple/tuplerefid/
 ---
 ## InlineTuple.TupleRefId property
 
-のタプル参照 ID を取得または設定します[`InlineTuple`](../)
+[`InlineTuple`](../../inlinetuple) のタプル参照 ID を取得または設定します。
 
 ```csharp
 public string TupleRefId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineTuple](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

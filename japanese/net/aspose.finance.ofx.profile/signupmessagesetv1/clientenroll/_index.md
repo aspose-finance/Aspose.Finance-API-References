@@ -1,24 +1,24 @@
 ---
-title: SignupMessageSetV1.ClientEnroll
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignupMessageSetV1 財産. を取得または設定しますClientEnroll.
+title: "ClientEnroll"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ClientEnrollaspose.finance.ofx.profile/signupmessagesetv1/clientenroll の取得または設定を行います。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.profile/signupmessagesetv1/clientenroll/
 ---
 ## SignupMessageSetV1.ClientEnroll property
 
-を取得または設定します`ClientEnroll`.
+`ClientEnroll` の取得または設定を行います。
 
 ```csharp
 public ClientEnroll ClientEnroll { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ClientEnroll](../../clientenroll/)
-* class [SignupMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ClientEnroll](../../clientenroll)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

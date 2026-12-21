@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetAllLinkbaseRefCollections
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 方法. xbrl インスタンスおよびスキーマ参照内のすべてのリンクベース参照コレクションを取得します
+title: "GetAllLinkbaseRefCollections"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "XBRL インスタンスおよびスキーマ参照内のすべての linkbase 参照コレクションを取得します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
 ---
 ## XbrlInstance.GetAllLinkbaseRefCollections method
 
-xbrl インスタンスおよびスキーマ参照内のすべてのリンクベース参照コレクションを取得します。
+XBRL インスタンスおよびスキーマ参照内のすべての linkbase 参照コレクションを取得します。
 
 ```csharp
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
@@ -16,13 +16,13 @@ public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 
 ### 戻り値
 
-xbrl インスタンス内のすべてのリンクベース参照コレクションとスキーマ参照。
+xbrl インスタンスとスキーマ参照内のすべてのリンクベース参照コレクション。
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

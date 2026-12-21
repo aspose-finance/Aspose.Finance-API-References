@@ -1,24 +1,24 @@
 ---
-title: StopCheckNumber.Currency
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckNumber 財産. を取得または設定しますCurrency.
+title: "Currency"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Currencyaspose.finance.ofx.bank/stopchecknumber/currency を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.bank/stopchecknumber/currency/
 ---
 ## StopCheckNumber.Currency property
 
-を取得または設定します`Currency`.
+`Currency` を取得または設定します。
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [StopCheckNumber](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

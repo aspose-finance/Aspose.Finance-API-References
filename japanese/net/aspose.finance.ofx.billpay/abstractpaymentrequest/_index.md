@@ -1,22 +1,22 @@
 ---
-title: Class AbstractPaymentRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.AbstractPaymentRequest クラス. 支払い要求に関連するすべてのクラスの抽象基本クラス.
+title: "AbstractPaymentRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべての支払いリクエスト関連クラスの抽象基底クラスです。"
 type: docs
 weight: 850
 url: /ja/net/aspose.finance.ofx.billpay/abstractpaymentrequest/
 ---
 ## AbstractPaymentRequest class
 
-支払い要求に関連するすべてのクラスの抽象基本クラス.
+すべての支払いリクエスト関連クラスの抽象基底クラスです。
 
 ```csharp
 public abstract class AbstractPaymentRequest
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

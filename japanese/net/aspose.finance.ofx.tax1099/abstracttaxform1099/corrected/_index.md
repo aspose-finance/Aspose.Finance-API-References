@@ -1,23 +1,23 @@
 ---
-title: AbstractTaxForm1099.Corrected
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractTaxForm1099 財産. 修正済みフォームかどうかを取得または設定します
+title: "修正済み"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "これが修正済みのフォームかどうかを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.tax1099/abstracttaxform1099/corrected/
 ---
 ## AbstractTaxForm1099.Corrected property
 
-修正済みフォームかどうかを取得または設定します。
+これが修正済みのフォームかどうかを取得または設定します。
 
 ```csharp
 public bool Corrected { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractTaxForm1099](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractTaxForm1099](../../abstracttaxform1099)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

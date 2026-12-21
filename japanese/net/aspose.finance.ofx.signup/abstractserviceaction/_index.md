@@ -1,22 +1,22 @@
 ---
-title: Class AbstractServiceAction
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signup.AbstractServiceAction クラス. サービス アクション関連クラスの抽象基本クラス
+title: "AbstractServiceAction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サービス アクション関連クラスの抽象基底クラスです。"
 type: docs
 weight: 5480
 url: /ja/net/aspose.finance.ofx.signup/abstractserviceaction/
 ---
 ## AbstractServiceAction class
 
-サービス アクション関連クラスの抽象基本クラス。
+サービス アクション関連クラスの抽象基底クラスです。
 
 ```csharp
 public abstract class AbstractServiceAction
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: PresentmentDeliveryId.SeenDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDeliveryId 財産. 依頼者のクライアントが請求書を利用できるようになった日時を取得または設定します
+title: "SeenDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します 請求書がリクエスターのクライアントに提供された日時。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/
 ---
 ## PresentmentDeliveryId.SeenDate property
 
-依頼者のクライアントが請求書を利用できるようになった日時を取得または設定します。
+取得または設定します 請求書が要求者のクライアントに提供された日時。
 
 ```csharp
 public string SeenDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDeliveryId](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

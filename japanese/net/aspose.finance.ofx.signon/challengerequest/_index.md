@@ -1,35 +1,35 @@
 ---
-title: Class ChallengeRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signon.ChallengeRequest クラス. チャレンジリクエストクラスチャレンジ リクエストはタイプ 1 アプリケーション レベル セキュリティの最初のステップです基本的にサーバーから some ランダム データを要求しますチャレンジ レスポンスはサーバーが生成したランダム データを提供しタイプ 1 セキュリティの 2 番目のステップです
+title: "ChallengeRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Challenge request クラス。Challenge request は Type 1 アプリケーションレベルのセキュリティにおける最初のステップです。本質的にサーバーからランダムデータを要求します。Challenge response はそのサーバー生成のランダムデータを提供し、Type 1 セキュリティの第二ステップとなります。"
 type: docs
 weight: 5290
 url: /ja/net/aspose.finance.ofx.signon/challengerequest/
 ---
 ## ChallengeRequest class
 
-チャレンジリクエストクラス。チャレンジ リクエストは、タイプ 1 アプリケーション レベル セキュリティの最初のステップです。基本的に、サーバーから some ランダム データを要求します。チャレンジ レスポンスは、サーバーが生成したランダム データを提供し、タイプ 1 セキュリティの 2 番目のステップです。
+チャレンジリクエストクラス。チャレンジリクエストは、タイプ1アプリケーションレベルのセキュリティにおける最初のステップです。実質的に、サーバーからランダムデータを要求します。チャレンジレスポンスは、そのサーバー生成のランダムデータを提供し、タイプ1セキュリティの第二ステップとなります。
 
 ```csharp
 public class ChallengeRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ChallengeRequest](challengerequest/)() | の新しいインスタンスを初期化します`ChallengeRequest`class. |
+| [ChallengeRequest](challengerequest)() | [`ChallengeRequest`](../challengerequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid/) { get; set; } | オプションのサーバー証明書 ID を取得または設定します。 |
-| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid/) { get; set; } | ユーザー識別文字列を取得または設定します。 |
+| [FICertificateId](../../aspose.finance.ofx.signon/challengerequest/ficertificateid) { get; set; } | オプションのサーバー証明書 ID を取得または設定します。 |
+| [UserId](../../aspose.finance.ofx.signon/challengerequest/userid) { get; set; } | ユーザー識別文字列を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

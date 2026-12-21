@@ -1,7 +1,7 @@
 ---
-title: Earnings.Rollover
-second_title: Aspose.Finance for .NET API リファレンス
-description: Earnings 財産. ロールオーバー収益を取得または設定します
+title: "ロールオーバー"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロールオーバー収益を取得または設定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.investment/earnings/rollover/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/earnings/rollover/
 public string Rollover { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Earnings](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../earnings/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: IntraModRequest.ServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: IntraModRequest 財産. 変更中の転送にサーバーによって割り当てられた ID を取得または設定します
+title: "ServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サーバーが変更対象の転送に割り当てた ID を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.bank/intramodrequest/serverid/
 ---
 ## IntraModRequest.ServerId property
 
-変更中の転送にサーバーによって割り当てられた ID を取得または設定します。
+サーバーが変更対象の転送に割り当てた ID を取得または設定します。
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [IntraModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../intramodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [IntraModRequest](../../intramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

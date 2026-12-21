@@ -1,24 +1,24 @@
 ---
-title: MailRequest.Mail
-second_title: Aspose.Finance for .NET API リファレンス
-description: MailRequest 財産. を取得または設定しますMail.
+title: "メール"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Mailaspose.finance.ofx.email/mailrequest/mail を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.email/mailrequest/mail/
 ---
 ## MailRequest.Mail property
 
-を取得または設定します`Mail`.
+`Mail` を取得または設定します。
 
 ```csharp
 public Mail Mail { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Mail](../../../aspose.finance.ofx/mail/)
-* class [MailRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Email](../../mailrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Mail](../../../aspose.finance.ofx/mail)
+* class [MailRequest](../../mailrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

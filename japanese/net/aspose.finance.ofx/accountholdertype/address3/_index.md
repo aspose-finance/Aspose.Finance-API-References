@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.Address3
-second_title: Aspose.Finance for .NET API リファレンス
-description: AccountHolderType 財産. アドレス行を取得または設定します 3.
+title: "住所3"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "住所行3を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/accountholdertype/address3/
 ---
 ## AccountHolderType.Address3 property
 
-アドレス行を取得または設定します 3.
+住所行3を取得または設定します。
 
 ```csharp
 public string Address3 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AccountHolderType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../accountholdertype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

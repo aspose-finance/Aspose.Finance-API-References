@@ -1,24 +1,24 @@
 ---
-title: Concept.BalanceType
-second_title: Aspose.Finance for .NET API リファレンス
-description: Concept 財産. コンセプトのバランス タイプを取得または設定します
+title: "BalanceType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "概念のバランスタイプを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/concept/balancetype/
 ---
 ## Concept.BalanceType property
 
-コンセプトのバランス タイプを取得または設定します。
+概念のバランスタイプを取得または設定します。
 
 ```csharp
 public ElementBalanceType BalanceType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ElementBalanceType](../../elementbalancetype/)
-* class [Concept](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../concept/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ElementBalanceType](../../elementbalancetype)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

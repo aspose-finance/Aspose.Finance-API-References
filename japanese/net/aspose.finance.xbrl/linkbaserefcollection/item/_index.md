@@ -1,32 +1,32 @@
 ---
-title: LinkbaseRefCollection.Item
-second_title: Aspose.Finance for .NET API リファレンス
-description: LinkbaseRefCollection 財産. 取得LinkbaseRefコレクション内の指定されたインデックスにあるアイテム.
+title: "Item"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクション内の指定されたインデックスで LinkbaseRefaspose.finance.xbrl/linkbaseref アイテムを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/linkbaserefcollection/item/
 ---
 ## LinkbaseRefCollection indexer
 
-取得[`LinkbaseRef`](../../linkbaseref/)コレクション内の指定されたインデックスにあるアイテム.
+コレクション内の指定されたインデックスで [`LinkbaseRef`](../../linkbaseref) アイテムを取得します。
 
 ```csharp
 public LinkbaseRef this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | 要素のゼロから始まるインデックス。 |
+| index | 要素のゼロベースインデックスです。 |
 
 ### 戻り値
 
-指定されたインデックスの要素。
+指定されたインデックスの要素です。
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRef](../../linkbaseref/)
-* class [LinkbaseRefCollection](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

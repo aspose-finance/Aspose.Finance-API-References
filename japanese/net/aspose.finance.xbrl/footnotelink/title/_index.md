@@ -1,7 +1,7 @@
 ---
-title: FootnoteLink.Title
-second_title: Aspose.Finance for .NET API リファレンス
-description: FootnoteLink 財産. タイトルを取得または設定します
+title: "タイトル"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "タイトルを取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl/footnotelink/title/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/footnotelink/title/
 public string Title { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FootnoteLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../footnotelink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

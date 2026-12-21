@@ -1,7 +1,7 @@
 ---
-title: PresentmentBillInfo.BillDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentBillInfo 財産. 請求日を取得または設定します
+title: "BillDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求日を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billdate/
 public string BillDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentBillInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

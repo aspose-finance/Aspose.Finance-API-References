@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetArcroleTypeByURI
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRef 方法. 指定された uri. を持つ ArcroleType を取得します
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "指定された URI を持つ ArcroleType を取得します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.xbrl/schemaref/getarcroletypebyuri/
 ---
 ## SchemaRef.GetArcroleTypeByURI method
 
-指定された uri. を持つ ArcroleType を取得します
+指定された URI を持つ ArcroleType を取得します。
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| arcroleTypeUri | String | アーク ロール タイプの uri。 |
+| arcroleTypeUri | String | アークロール タイプ uri。 |
 
 ### 戻り値
 
 ArcroleType。
 
-### 関連項目
+### 参照
 
-* class [ArcroleType](../../arcroletype/)
-* class [SchemaRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../schemaref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

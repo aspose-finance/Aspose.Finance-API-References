@@ -1,29 +1,29 @@
 ---
-title: QualifiedName.QualifiedName
-second_title: Aspose.Finance for .NET API リファレンス
-description: QualifiedName コンストラクタ. の新しいインスタンスを初期化しますQualifiedNameclass.
+title: "QualifiedName"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "QualifiedNameaspose.finance.xbrl/qualifiedname クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/qualifiedname/qualifiedname/
 ---
 ## QualifiedName constructor
 
-の新しいインスタンスを初期化します[`QualifiedName`](../)class.
+[`QualifiedName`](../../qualifiedname) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public QualifiedName(string localName, string ns, string namespaceUri)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| localName | String | ローカル名。 |
-| ns | String | 名前空間。 |
-| namespaceUri | String | 名前空間 URI。 |
+| localName | String | ローカル名です。 |
+| ns | String | 名前空間です。 |
+| namespaceUri | String | 名前空間 URI です。 |
 
-### 関連項目
+### 参照
 
-* class [QualifiedName](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../qualifiedname/)
-* 組み立て [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

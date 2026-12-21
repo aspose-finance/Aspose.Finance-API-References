@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransactionRequest.AmortizationRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: AmortizationTransactionRequest 財産. を取得または設定しますAmortizationRequest.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "AmortizationRequestaspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest を取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.loan/amortizationtransactionrequest/amortizationrequest/
 ---
 ## AmortizationTransactionRequest.AmortizationRequest property
 
-を取得または設定します`AmortizationRequest`.
+`AmortizationRequest` を取得または設定します。
 
 ```csharp
 public AmortizationRequest AmortizationRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AmortizationRequest](../../amortizationrequest/)
-* class [AmortizationTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../amortizationtransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* class [AmortizationTransactionRequest](../../amortizationtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

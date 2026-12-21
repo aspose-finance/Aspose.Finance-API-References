@@ -1,14 +1,14 @@
 ---
-title: Class ValidationError
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.Validator.ValidationError クラス. このクラスは検証関連のエラーの基本クラスです
+title: "ValidationError"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このクラスは検証に関連するエラーの基底クラス用です。"
 type: docs
 weight: 8200
 url: /ja/net/aspose.finance.xbrl.validator/validationerror/
 ---
 ## ValidationError class
 
-このクラスは、検証関連のエラーの基本クラスです。
+このクラスは検証に関連するエラーの基底クラス用です。
 
 ```csharp
 public abstract class ValidationError
@@ -18,12 +18,12 @@ public abstract class ValidationError
 
 | 名前 | 説明 |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | 検証エラー コードを取得します。 |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | エラー メッセージを取得します。 |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | 検証エラーコードを取得します。 |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | エラーメッセージを取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

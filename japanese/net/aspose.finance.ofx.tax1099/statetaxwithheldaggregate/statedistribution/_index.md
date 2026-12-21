@@ -1,23 +1,23 @@
 ---
-title: StateTaxWithheldAggregate.StateDistribution
-second_title: Aspose.Finance for .NET API リファレンス
-description: StateTaxWithheldAggregate 財産. 状態分布を取得または設定します
+title: "州分配"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "州の分配を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.tax1099/statetaxwithheldaggregate/statedistribution/
 ---
 ## StateTaxWithheldAggregate.StateDistribution property
 
-状態分布を取得または設定します。
+州の分配を取得または設定します。
 
 ```csharp
 public string StateDistribution { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StateTaxWithheldAggregate](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StateTaxWithheldAggregate](../../statetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../statetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

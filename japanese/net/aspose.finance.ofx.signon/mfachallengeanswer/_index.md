@@ -1,35 +1,35 @@
 ---
-title: Class MFAChallengeAnswer
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signon.MFAChallengeAnswer クラス. チャレンジ質問へのサインオン回答.
+title: "MFAChallengeAnswer"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Signon はチャレンジ質問への回答です。"
 type: docs
 weight: 5350
 url: /ja/net/aspose.finance.ofx.signon/mfachallengeanswer/
 ---
 ## MFAChallengeAnswer class
 
-チャレンジ質問へのサインオン回答.
+Signon はチャレンジ質問への回答です。
 
 ```csharp
 public class MFAChallengeAnswer
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MFAChallengeAnswer](mfachallengeanswer/)() | の新しいインスタンスを初期化します`MFAChallengeAnswer`class. |
+| [MFAChallengeAnswer](mfachallengeanswer)() | 新しいインスタンスの [`MFAChallengeAnswer`](../mfachallengeanswer) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer/) { get; set; } | チャレンジ質問に対するユーザーの回答を取得または設定します。 |
-| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid/) { get; set; } | チャレンジ質問の識別子を取得または設定します。このチャレンジ質問に対しては一意である必要がありますが、ユーザー、セッションに対しては一意ではありません. |
+| [MFAPhraseAnswer](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseanswer) { get; set; } | ユーザーのチャレンジ質問への回答を取得または設定します。 |
+| [MFAPhraseId](../../aspose.finance.ofx.signon/mfachallengeanswer/mfaphraseid) { get; set; } | チャレンジ質問の識別子を取得または設定します。この識別子はこのチャレンジ質問に対しては一意である必要がありますが、ユーザーやセッションに対しては一意である必要はありません。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

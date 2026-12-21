@@ -1,7 +1,7 @@
 ---
-title: ArcroleReference.ArcroleUri
-second_title: Aspose.Finance for .NET API リファレンス
-description: ArcroleReference 財産. アークロール URI を取得します
+title: "ArcroleUri"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "アークロール URI を取得します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
 public Uri ArcroleUri { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ArcroleReference](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../arcrolereference/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

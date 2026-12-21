@@ -1,7 +1,7 @@
 ---
-title: NamedNodeMap.RemoveNamedItem
-second_title: Aspose.Finance for .NET API リファレンス
-description: NamedNodeMap 方法. 名前で指定された属性を削除します
+title: "RemoveNamedItem"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "名前で指定された属性を削除します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.finance.xbrl.dom/namednodemap/removenameditem/
 public Attr RemoveNamedItem(string name)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | 属性名。 |
+| name | String | 属性の名前です。 |
 
 ### 戻り値
 
-削除された属性。
+削除された属性です。
 
-### 関連項目
+### 参照
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

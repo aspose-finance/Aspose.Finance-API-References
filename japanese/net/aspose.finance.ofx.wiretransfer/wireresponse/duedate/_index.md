@@ -1,23 +1,23 @@
 ---
-title: WireResponse.DueDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: WireResponse 財産. 発生する日付を取得または設定します
+title: "DueDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "発生日付を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.wiretransfer/wireresponse/duedate/
 ---
 ## WireResponse.DueDate property
 
-発生する日付を取得または設定します。
+発生日付を取得または設定します。
 
 ```csharp
 public string DueDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [WireResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

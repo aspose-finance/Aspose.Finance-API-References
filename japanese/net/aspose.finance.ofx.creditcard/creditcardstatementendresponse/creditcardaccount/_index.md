@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementEndResponse.CreditCardAccount
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementEndResponse 財産. の from を取得または設定しますCreditCardAccount.
+title: "CreditCardAccount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します CreditCardAccountaspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount の from。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementendresponse/creditcardaccount/
 ---
 ## CreditCardStatementEndResponse.CreditCardAccount property
 
-の from を取得または設定します`CreditCardAccount`.
+取得または設定します `CreditCardAccount` の from。
 
 ```csharp
 public CreditCardAccount CreditCardAccount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount/)
-* class [CreditCardStatementEndResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount)
+* class [CreditCardStatementEndResponse](../../creditcardstatementendresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

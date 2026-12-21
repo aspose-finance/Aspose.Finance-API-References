@@ -1,28 +1,28 @@
 ---
-title: Node.ReplaceChild
-second_title: Aspose.Finance for .NET API リファレンス
-description: Node 方法. 子ノードの古い子を子のリスト内の新しい子に置き換え古い子ノードを返します
+title: "ReplaceChild"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "子ノード old child を新しい子ノード new child に置き換え、子ノードのリストで置換し、古い子ノード old child を返します。"
 type: docs
 weight: 190
 url: /ja/net/aspose.finance.xbrl.dom/node/replacechild/
 ---
 ## Node.ReplaceChild method
 
-子ノードの古い子を子のリスト内の新しい子に置き換え、古い子ノードを返します。
+子ノードリスト内の子ノード old child を new child に置き換え、古い子ノードを返します。
 
 ```csharp
 public Node ReplaceChild(Node node, Node child)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| node | Node | 新しいノード。 |
-| child | Node | 年老いた子供。 |
+| ノード | Node | 新しいノード。 |
+| 子 | Node | 古い子。 |
 
-### 関連項目
+### 参照
 
-* class [Node](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../node/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

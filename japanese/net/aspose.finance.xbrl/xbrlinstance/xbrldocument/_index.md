@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.XbrlDocument
-second_title: Aspose.Finance for .NET API リファレンス
-description: XbrlInstance 財産. を取得XbrlDocumentこのインスタンスを含む.
+title: "XbrlDocument"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このインスタンスを含む XbrlDocumentaspose.finance.xbrl/xbrlinstance/xbrldocument を取得します。"
 type: docs
 weight: 120
 url: /ja/net/aspose.finance.xbrl/xbrlinstance/xbrldocument/
 ---
 ## XbrlInstance.XbrlDocument property
 
-を取得`XbrlDocument`このインスタンスを含む.
+このインスタンスを含む `XbrlDocument` を取得します。
 
 ```csharp
 public XbrlDocument XbrlDocument { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [XbrlDocument](../../xbrldocument/)
-* class [XbrlInstance](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* 組み立て [Aspose.Finance](../../../)
+* class [XbrlDocument](../../xbrldocument)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

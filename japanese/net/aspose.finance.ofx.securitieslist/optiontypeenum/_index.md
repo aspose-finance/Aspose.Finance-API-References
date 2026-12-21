@@ -1,14 +1,14 @@
 ---
-title: Enum OptionTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.SecuritiesList.OptionTypeEnum 列挙. オプションの種類 enum.
+title: "OptionTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オプションタイプ列挙型です。"
 type: docs
 weight: 5130
 url: /ja/net/aspose.finance.ofx.securitieslist/optiontypeenum/
 ---
 ## OptionTypeEnum enumeration
 
-オプションの種類 enum.
+オプションタイプ列挙型です。
 
 ```csharp
 public enum OptionTypeEnum
@@ -16,14 +16,14 @@ public enum OptionTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| CALL | `0` | コール |
+| CALL | `0` | Call |
 | PUT | `1` | Put |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

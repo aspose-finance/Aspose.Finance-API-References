@@ -1,23 +1,23 @@
 ---
-title: FindBillerResponse.UpdateDate
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerResponse 財産. この応答の一部であるかどうかにかかわらずディレクトリ内のエントリに最後に追加または変更された日時を取得または設定します
+title: "UpdateDate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ディレクトリ内のエントリの最終追加または変更の日付と時刻を取得または設定します（この応答の一部であるかどうかにかかわらず）。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillerresponse/updatedate/
 ---
 ## FindBillerResponse.UpdateDate property
 
-この応答の一部であるかどうかにかかわらず、ディレクトリ内のエントリに最後に追加または変更された日時を取得または設定します。
+ディレクトリ内のエントリの最終追加または変更日時を取得または設定します（このレスポンスの一部であるかどうかにかかわらず）。
 
 ```csharp
 public string UpdateDate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerResponse](../../findbillerresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

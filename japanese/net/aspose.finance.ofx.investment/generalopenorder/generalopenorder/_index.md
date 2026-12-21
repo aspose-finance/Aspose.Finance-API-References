@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.GeneralOpenOrder
-second_title: Aspose.Finance for .NET API リファレンス
-description: GeneralOpenOrder コンストラクタ. の新しいインスタンスを初期化しますGeneralOpenOrderclass.
+title: "GeneralOpenOrder"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "GeneralOpenOrderaspose.finance.ofx.investment/generalopenorder クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/generalopenorder/generalopenorder/
 ---
 ## GeneralOpenOrder constructor
 
-の新しいインスタンスを初期化します[`GeneralOpenOrder`](../)class.
+[`GeneralOpenOrder`](../../generalopenorder) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public GeneralOpenOrder()
 ```
 
-### 関連項目
+### 参照
 
-* class [GeneralOpenOrder](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* 組み立て [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

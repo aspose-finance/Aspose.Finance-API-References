@@ -1,24 +1,24 @@
 ---
-title: BankMessageSetV1.StopCheckProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: BankMessageSetV1 財産. を取得または設定しますStopCheckProfile.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StopCheckProfileaspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile を取得または設定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile/
 ---
 ## BankMessageSetV1.StopCheckProfile property
 
-を取得または設定します`StopCheckProfile`.
+`StopCheckProfile` を取得または設定します。
 
 ```csharp
 public StopCheckProfile StopCheckProfile { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckProfile](../../stopcheckprofile/)
-* class [BankMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* class [BankMessageSetV1](../../bankmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../bankmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

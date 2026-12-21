@@ -1,23 +1,23 @@
 ---
-title: AbstractRecurringPaymentResponse.RecurringServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractRecurringPaymentResponse 財産. このトランザクションのサーバー割り当て ID を取得または設定します
+title: "RecurringServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この取引のサーバー割り当てIDを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/
 ---
 ## AbstractRecurringPaymentResponse.RecurringServerId property
 
-このトランザクションのサーバー割り当て ID を取得または設定します。
+この取引のサーバー割り当てIDを取得または設定します。
 
 ```csharp
 public string RecurringServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringPaymentResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

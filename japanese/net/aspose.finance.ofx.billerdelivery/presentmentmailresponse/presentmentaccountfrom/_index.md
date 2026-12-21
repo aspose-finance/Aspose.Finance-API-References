@@ -1,24 +1,24 @@
 ---
-title: PresentmentMailResponse.PresentmentAccountFrom
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentMailResponse 財産. の from を取得または設定しますPresentmentAccount.
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PresentmentAccountaspose.finance.ofx/presentmentaccount の from を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentmailresponse/presentmentaccountfrom/
 ---
 ## PresentmentMailResponse.PresentmentAccountFrom property
 
-の from を取得または設定します[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/).
+取得または設定します [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount) の from。
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount/)
-* class [PresentmentMailResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
+* class [PresentmentMailResponse](../../presentmentmailresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,40 +1,40 @@
 ---
-title: Class LoanMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.LoanMessageSetV1 クラス. ローン メッセージ セットのバージョン 1.
+title: "LoanMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローンメッセージセット バージョン1です。"
 type: docs
 weight: 4600
 url: /ja/net/aspose.finance.ofx.profile/loanmessagesetv1/
 ---
 ## LoanMessageSetV1 class
 
-ローン メッセージ セットのバージョン 1.
+ローンメッセージセット バージョン1です。
 
 ```csharp
 public class LoanMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LoanMessageSetV1](loanmessagesetv1/)() | の新しいインスタンスを初期化します`LoanMessageSetV1`class. |
+| [LoanMessageSetV1](loanmessagesetv1)() | [`LoanMessageSetV1`](../loanmessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AmortizationAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/amortizationavailable/) { get; set; } | 償却明細書情報が利用可能かどうかを取得または設定します |
-| [CanEmail](../../aspose.finance.ofx.profile/loanmessagesetv1/canemail/) { get; set; } | 一般化されたローン電子メールをサポートするかどうかを取得または設定します。 |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/closingavailable/) { get; set; } | クロージング ステートメント情報が利用可能かどうかを取得または設定します |
-| [ImageProfile](../../aspose.finance.ofx.profile/loanmessagesetv1/imageprofile/) { get; set; } | を取得または設定します[`ImageProfile`](./imageprofile/). |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | を取得または設定します[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/). |
-| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload/) { get; set; } | ローン明細書トランザクションのダウンロードが利用可能かどうかを取得または設定します。 |
+| [AmortizationAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/amortizationavailable) { get; set; } | 償却明細情報が利用可能かどうかを取得または設定します |
+| [CanEmail](../../aspose.finance.ofx.profile/loanmessagesetv1/canemail) { get; set; } | 汎用ローンメールをサポートしているかどうかを取得または設定します。 |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/loanmessagesetv1/closingavailable) { get; set; } | クロージングステートメント情報が利用可能かどうかを取得または設定します |
+| [ImageProfile](../../aspose.finance.ofx.profile/loanmessagesetv1/imageprofile) { get; set; } | [`ImageProfile`](./imageprofile) を取得または設定します。 |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | 取得または設定します [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) を。 |
+| [TransactionDownload](../../aspose.finance.ofx.profile/loanmessagesetv1/transactiondownload) { get; set; } | ローンステートメント取引のダウンロードが利用可能かどうかを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

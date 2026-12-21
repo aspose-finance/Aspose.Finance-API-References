@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.RecurringPaymentResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringPaymentResponse コンストラクタ. の新しいインスタンスを初期化しますRecurringPaymentResponseclass.
+title: "RecurringPaymentResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentresponse/recurringpaymentresponse/
 ---
 ## RecurringPaymentResponse constructor
 
-の新しいインスタンスを初期化します[`RecurringPaymentResponse`](../)class.
+[`RecurringPaymentResponse`](../../recurringpaymentresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RecurringPaymentResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringPaymentResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

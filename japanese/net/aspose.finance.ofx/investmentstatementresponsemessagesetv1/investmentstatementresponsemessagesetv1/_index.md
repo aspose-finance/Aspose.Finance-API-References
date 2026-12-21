@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementResponseMessageSetV1.InvestmentStatementResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentStatementResponseMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますInvestmentStatementResponseMessageSetV1class.
+title: "InvestmentStatementResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentStatementResponseMessageSetV1aspose.finance.ofx/investmentstatementresponsemessagesetv1 クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementresponsemessagesetv1/
 ---
 ## InvestmentStatementResponseMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`InvestmentStatementResponseMessageSetV1`](../)class.
+[`InvestmentStatementResponseMessageSetV1`](../../investmentstatementresponsemessagesetv1) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentStatementResponseMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentStatementResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentStatementResponseMessageSetV1](../../investmentstatementresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

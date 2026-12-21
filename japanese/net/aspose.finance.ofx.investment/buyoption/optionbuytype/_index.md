@@ -1,24 +1,24 @@
 ---
-title: BuyOption.OptionBuyType
-second_title: Aspose.Finance for .NET API リファレンス
-description: BuyOption 財産. オプションの購入タイプを取得または設定します
+title: "OptionBuyType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "オプション購入タイプを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/buyoption/optionbuytype/
 ---
 ## BuyOption.OptionBuyType property
 
-オプションの購入タイプを取得または設定します。
+オプション購入タイプを取得または設定します。
 
 ```csharp
 public OptionBuyEnum OptionBuyType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [OptionBuyEnum](../../optionbuyenum/)
-* class [BuyOption](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../buyoption/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [OptionBuyEnum](../../optionbuyenum)
+* class [BuyOption](../../buyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

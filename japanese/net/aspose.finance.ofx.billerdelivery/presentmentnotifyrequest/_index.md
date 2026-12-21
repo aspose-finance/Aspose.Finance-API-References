@@ -1,34 +1,34 @@
 ---
-title: Class PresentmentNotifyRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyRequest クラス. 配送通知依頼クラス.
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "配達通知リクエストクラス。"
 type: docs
 weight: 1790
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyRequest class
 
-配送通知依頼クラス.
+配達通知リクエストクラス。
 
 ```csharp
 public class PresentmentNotifyRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest/)() | の新しいインスタンスを初期化します`PresentmentNotifyRequest`class. |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | 新しいインスタンスの [`PresentmentNotifyRequest`](../presentmentnotifyrequest) クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/) { get; set; } | を取得または設定します[`PresentmentDeliveryId`](./presentmentdeliveryid/). |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | [`PresentmentDeliveryId`](./presentmentdeliveryid) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

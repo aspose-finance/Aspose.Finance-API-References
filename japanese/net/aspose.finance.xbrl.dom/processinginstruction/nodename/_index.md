@@ -1,7 +1,7 @@
 ---
-title: ProcessingInstruction.NodeName
-second_title: Aspose.Finance for .NET API リファレンス
-description: ProcessingInstruction 財産. この処理命令の名前を取得します
+title: "ノード名"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この処理命令の名前を取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.dom/processinginstruction/nodename/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/processinginstruction/nodename/
 public override string NodeName { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProcessingInstruction](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../processinginstruction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProcessingInstruction](../../processinginstruction)
+* namespace [Aspose.Finance.Xbrl.Dom](../../processinginstruction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

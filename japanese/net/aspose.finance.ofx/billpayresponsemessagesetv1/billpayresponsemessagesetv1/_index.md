@@ -1,23 +1,23 @@
 ---
-title: BillPayResponseMessageSetV1.BillPayResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPayResponseMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますBillPayResponseMessageSetV1class.
+title: "BillPayResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します: BillPayResponseMessageSetV1aspose.finance.ofx/billpayresponsemessagesetv1 クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/billpayresponsemessagesetv1/billpayresponsemessagesetv1/
 ---
 ## BillPayResponseMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`BillPayResponseMessageSetV1`](../)class.
+新しいインスタンスを初期化します: [`BillPayResponseMessageSetV1`](../../billpayresponsemessagesetv1) クラス。
 
 ```csharp
 public BillPayResponseMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPayResponseMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPayResponseMessageSetV1](../../billpayresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

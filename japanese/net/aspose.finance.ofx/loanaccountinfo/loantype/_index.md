@@ -1,7 +1,7 @@
 ---
-title: LoanAccountInfo.LoanType
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanAccountInfo 財産. ローンの種類を取得または設定します
+title: "LoanType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローンの種類を取得または設定します。"
 type: docs
 weight: 140
 url: /ja/net/aspose.finance.ofx/loanaccountinfo/loantype/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx/loanaccountinfo/loantype/
 public LoanTypeEnum LoanType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [LoanTypeEnum](../../loantypeenum/)
-* class [LoanAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [LoanTypeEnum](../../loantypeenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

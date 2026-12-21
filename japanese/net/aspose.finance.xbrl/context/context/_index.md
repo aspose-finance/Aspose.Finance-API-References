@@ -1,30 +1,30 @@
 ---
-title: Context.Context
-second_title: Aspose.Finance for .NET API リファレンス
-description: Context コンストラクタ. の新しいインスタンスを初期化しますContextclass.
+title: "Context"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Contextaspose.finance.xbrl/context クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/context/context/
 ---
 ## Context constructor
 
-の新しいインスタンスを初期化します[`Context`](../)class.
+[`Context`](../../context) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Context(ContextPeriod period, ContextEntity entity)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| period | ContextPeriod | コンテキスト期間。 |
-| entity | ContextEntity | コンテキスト エンティティ。 |
+| period | ContextPeriod | コンテキストの期間。 |
+| entity | ContextEntity | コンテキストのエンティティ。 |
 
-### 関連項目
+### 参照
 
-* class [ContextPeriod](../../contextperiod/)
-* class [ContextEntity](../../contextentity/)
-* class [Context](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../context/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* class [ContextEntity](../../contextentity)
+* class [Context](../../context)
+* namespace [Aspose.Finance.Xbrl](../../context)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

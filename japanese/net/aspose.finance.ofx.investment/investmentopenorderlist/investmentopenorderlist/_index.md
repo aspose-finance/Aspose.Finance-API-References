@@ -1,23 +1,23 @@
 ---
-title: InvestmentOpenOrderList.InvestmentOpenOrderList
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentOpenOrderList コンストラクタ. の新しいインスタンスを初期化しますInvestmentOpenOrderListclass.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InvestmentOpenOrderListaspose.finance.ofx.investment/investmentopenorderlist クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/investmentopenorderlist/investmentopenorderlist/
 ---
 ## InvestmentOpenOrderList constructor
 
-の新しいインスタンスを初期化します[`InvestmentOpenOrderList`](../)class.
+[`InvestmentOpenOrderList`](../../investmentopenorderlist) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public InvestmentOpenOrderList()
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentOpenOrderList](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentopenorderlist/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentOpenOrderList](../../investmentopenorderlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentopenorderlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

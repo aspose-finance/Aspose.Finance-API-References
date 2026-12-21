@@ -1,7 +1,7 @@
 ---
-title: RecurringIntraModRequest.ModifyPending
-second_title: Aspose.Finance for .NET API リファレンス
-description: RecurringIntraModRequest 財産. 変更保留フラグを取得または設定します
+title: "ModifyPending"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "変更保留フラグを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.bank/recurringintramodrequest/modifypending/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.bank/recurringintramodrequest/modifypending/
 public bool ModifyPending { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RecurringIntraModRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RecurringIntraModRequest](../../recurringintramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

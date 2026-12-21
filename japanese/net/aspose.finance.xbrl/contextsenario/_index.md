@@ -1,34 +1,34 @@
 ---
-title: Class ContextSenario
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Xbrl.ContextSenario クラス. のシナリオContext.
+title: "ContextSenario"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Context./context のシナリオです。"
 type: docs
 weight: 6610
 url: /ja/net/aspose.finance.xbrl/contextsenario/
 ---
 ## ContextSenario class
 
-のシナリオ[`Context`](../context/).
+[`Context`](../context) のシナリオです。
 
 ```csharp
 public class ContextSenario
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ContextSenario](contextsenario/)() | デフォルトのコンストラクター。 |
+| [ContextSenario](contextsenario)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist/) { get; } | シナリオで定義されたディメンション メンバ リストを取得します。 |
+| [DimensionMemberList](../../aspose.finance.xbrl/contextsenario/dimensionmemberlist) { get; } | シナリオで定義された次元メンバーリストを取得します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

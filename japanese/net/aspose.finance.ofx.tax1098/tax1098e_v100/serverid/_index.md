@@ -1,23 +1,23 @@
 ---
-title: Tax1098E_V100.ServerId
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098E_V100 財産. ホスト サーバーによってフォームに割り当てられた ID を取得または設定します
+title: "ServerId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します ホストサーバーがフォームに割り当てたIDを。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098e_v100/serverid/
 ---
 ## Tax1098E_V100.ServerId property
 
-ホスト サーバーによってフォームに割り当てられた ID を取得または設定します。
+取得または設定します ホストサーバーがフォームに割り当てたIDを。
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098E_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098E_V100](../../tax1098e_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

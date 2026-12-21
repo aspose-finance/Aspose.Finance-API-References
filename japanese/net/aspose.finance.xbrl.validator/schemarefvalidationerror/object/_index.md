@@ -1,24 +1,24 @@
 ---
-title: SchemaRefValidationError.Object
-second_title: Aspose.Finance for .NET API リファレンス
-description: SchemaRefValidationError 財産. を取得しますSchemaRef検証エラーのあるオブジェクト.
+title: "オブジェクト"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "検証エラーがある SchemaRefaspose.finance.xbrl/schemaref オブジェクトを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.validator/schemarefvalidationerror/object/
 ---
 ## SchemaRefValidationError.Object property
 
-を取得します[`SchemaRef`](../../../aspose.finance.xbrl/schemaref/)検証エラーのあるオブジェクト.
+検証エラーがある[`SchemaRef`](../../../aspose.finance.xbrl/schemaref)オブジェクトを取得します。
 
 ```csharp
 public SchemaRef Object { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SchemaRef](../../../aspose.finance.xbrl/schemaref/)
-* class [SchemaRefValidationError](../)
-* 名前空間 [Aspose.Finance.Xbrl.Validator](../../schemarefvalidationerror/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SchemaRef](../../../aspose.finance.xbrl/schemaref)
+* class [SchemaRefValidationError](../../schemarefvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../schemarefvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.PendingTransactionList
-second_title: Aspose.Finance for .NET API リファレンス
-description: CreditCardStatementResponse 財産. の from を取得または設定しますPendingTransactionList.
+title: "PendingTransactionList"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します PendingTransactionListaspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist の from。"
 type: docs
 weight: 130
 url: /ja/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/pendingtransactionlist/
 ---
 ## CreditCardStatementResponse.PendingTransactionList property
 
-の from を取得または設定します`PendingTransactionList`.
+取得または設定します `PendingTransactionList` の from。
 
 ```csharp
 public PendingTransactionList PendingTransactionList { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PendingTransactionList](../../../aspose.finance.ofx/pendingtransactionlist/)
-* class [CreditCardStatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../../aspose.finance.ofx/pendingtransactionlist)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

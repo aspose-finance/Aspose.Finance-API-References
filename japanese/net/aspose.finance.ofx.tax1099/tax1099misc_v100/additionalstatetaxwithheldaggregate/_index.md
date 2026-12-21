@@ -1,24 +1,24 @@
 ---
-title: Tax1099MISC_V100.AdditionalStateTaxWithheldAggregate
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1099MISC_V100 財産. を取得または設定しますAdditionalStateTaxWithheldAggregate.
+title: "AdditionalStateTaxWithheldAggregate"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します AdditionalStateTaxWithheldAggregateaspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.tax1099/tax1099misc_v100/additionalstatetaxwithheldaggregate/
 ---
 ## Tax1099MISC_V100.AdditionalStateTaxWithheldAggregate property
 
-を取得または設定します`AdditionalStateTaxWithheldAggregate`.
+`AdditionalStateTaxWithheldAggregate` を取得または設定します。
 
 ```csharp
 public AdditionalStateTaxWithheldAggregate AdditionalStateTaxWithheldAggregate { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate/)
-* class [Tax1099MISC_V100](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

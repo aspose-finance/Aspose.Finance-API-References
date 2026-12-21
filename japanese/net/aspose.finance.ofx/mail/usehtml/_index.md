@@ -1,23 +1,23 @@
 ---
-title: Mail.UseHtml
-second_title: Aspose.Finance for .NET API リファレンス
-description: Mail 財産. HTML 形式のテキストの場合は trueプレーン テキストの場合は false
+title: "UseHtml"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "HTML形式のテキストの場合は true、プレーンテキストの場合は false です。"
 type: docs
 weight: 80
 url: /ja/net/aspose.finance.ofx/mail/usehtml/
 ---
 ## Mail.UseHtml property
 
-HTML 形式のテキストの場合は true。プレーン テキストの場合は false。
+HTML形式のテキストの場合は true、プレーンテキストの場合は false です。
 
 ```csharp
 public bool UseHtml { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Mail](../)
-* 名前空間 [Aspose.Finance.Ofx](../../mail/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

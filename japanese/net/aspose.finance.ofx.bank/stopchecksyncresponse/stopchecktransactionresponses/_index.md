@@ -1,24 +1,24 @@
 ---
-title: StopCheckSyncResponse.StopCheckTransactionResponses
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckSyncResponse 財産. のコレクションを取得または設定しますStopCheckTransactionResponse.
+title: "StopCheckTransactionResponses"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します コレクションの StopCheckTransactionResponseaspose.finance.ofx.bank/stopchecktransactionresponse。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.bank/stopchecksyncresponse/stopchecktransactionresponses/
 ---
 ## StopCheckSyncResponse.StopCheckTransactionResponses property
 
-のコレクションを取得または設定します[`StopCheckTransactionResponse`](../../stopchecktransactionresponse/).
+`[`StopCheckTransactionResponse`](../../stopchecktransactionresponse)` のコレクションを取得または設定します。
 
 ```csharp
 public List<StopCheckTransactionResponse> StopCheckTransactionResponses { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckTransactionResponse](../../stopchecktransactionresponse/)
-* class [StopCheckSyncResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../stopchecksyncresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* class [StopCheckSyncResponse](../../stopchecksyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecksyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

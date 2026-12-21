@@ -1,7 +1,7 @@
 ---
-title: StatementImage.ImageUrl
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementImage 財産. HTML としてエンコードされた完全な請求書の画像を取得するための URL アドレスを取得または設定します
+title: "ImageUrl"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "HTML としてエンコードされた完全な請求書の画像を取得するための URL アドレスを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.billerdelivery/statementimage/imageurl/
@@ -14,10 +14,10 @@ HTML としてエンコードされた完全な請求書の画像を取得する
 public string ImageUrl { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementImage](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: InlineTuple.Facts
-second_title: Aspose.Finance for .NET API リファレンス
-description: InlineTuple 財産. の子ファクトのコレクションを取得または設定しますInlineTuple.
+title: "Facts"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "InlineTupleaspose.finance.xbrl.inline/inlinetuple の子ファクトのコレクションを取得または設定します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl.inline/inlinetuple/facts/
 ---
 ## InlineTuple.Facts property
 
-の子ファクトのコレクションを取得または設定します[`InlineTuple`](../).
+[`InlineTuple`](../../inlinetuple) の子ファクトのコレクションを取得または設定します。
 
 ```csharp
 public List<InlineFact> Facts { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InlineFact](../../inlinefact/)
-* class [InlineTuple](../)
-* 名前空間 [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InlineFact](../../inlinefact)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,36 +1,36 @@
 ---
-title: Class RecurringPaymentCancelRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentCancelRequest クラス. 定期支払いキャンセル要求クラス.
+title: "RecurringPaymentCancelRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期支払いキャンセルリクエストクラス。"
 type: docs
 weight: 1280
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/
 ---
 ## RecurringPaymentCancelRequest class
 
-定期支払いキャンセル要求クラス.
+定期支払いキャンセルリクエストクラス。
 
 ```csharp
 public class RecurringPaymentCancelRequest : AbstractRecurringPaymentRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest/)() | の新しいインスタンスを初期化します`RecurringPaymentCancelRequest`class. |
+| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest)() | [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending/) { get; set; } | Cancel pending フラグを取得または設定します。 true の場合、サーバーはすべての保留中および未発生の支払いをキャンセルする必要があります。 false の場合、サーバーはモデル (および生成されていない支払い) のみをキャンセルする必要があります。 |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/) { get; set; } | キャンセルされる支払いにサーバーによって割り当てられた ID を取得または設定します。 |
+| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending) { get; set; } | Cancel pending フラグを取得または設定します。true の場合、サーバーは保留中および未生成の支払いをすべてキャンセルすべきです。false の場合、サーバーはモデルのみ（未生成の支払いも含む）をキャンセルすべきです。 |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid) { get; set; } | キャンセル対象の支払いにサーバーが割り当てた ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

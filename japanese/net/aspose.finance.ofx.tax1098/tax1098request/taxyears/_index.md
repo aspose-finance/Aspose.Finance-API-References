@@ -1,7 +1,7 @@
 ---
-title: Tax1098Request.TaxYears
-second_title: Aspose.Finance for .NET API リファレンス
-description: Tax1098Request 財産. 要求されたフォームの税年度を取得または設定します
+title: "TaxYears"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "要求されたフォームの税年度を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.tax1098/tax1098request/taxyears/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.tax1098/tax1098request/taxyears/
 public List<string> TaxYears { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Tax1098Request](../)
-* 名前空間 [Aspose.Finance.Ofx.Tax1098](../../tax1098request/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Tax1098Request](../../tax1098request)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098request)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,24 +1,24 @@
 ---
-title: LabelLink.Labels
-second_title: Aspose.Finance for .NET API リファレンス
-description: LabelLink 財産. のコレクションを取得しますLabel.
+title: "Labels"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Labelaspose.finance.xbrl/label のコレクションを取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.xbrl/labellink/labels/
 ---
 ## LabelLink.Labels property
 
-のコレクションを取得します[`Label`](../../label/).
+[`Label`](../../label) のコレクションを取得します。
 
 ```csharp
 public List<Label> Labels { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Label](../../label/)
-* class [LabelLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../labellink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Label](../../label)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

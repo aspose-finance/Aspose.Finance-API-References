@@ -1,14 +1,14 @@
 ---
-title: Enum HolderTypeEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.HolderTypeEnum 列挙. アカウント所有者タイプ enum.
+title: "HolderTypeEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "口座保有者タイプ列挙体です。"
 type: docs
 weight: 2270
 url: /ja/net/aspose.finance.ofx/holdertypeenum/
 ---
 ## HolderTypeEnum enumeration
 
-アカウント所有者タイプ enum.
+口座保有者タイプ列挙体です。
 
 ```csharp
 public enum HolderTypeEnum
@@ -16,17 +16,17 @@ public enum HolderTypeEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | 個人アカウント |
-| JOINT | `1` | 共同口座 |
-| CUSTODIAL | `2` | カストディアルアカウント |
-| TRUST | `3` | Trust account |
-| OTHER | `4` | その他のアカウント関係 |
+| JOINT | `1` | 共同アカウント |
+| CUSTODIAL | `2` | 保管口座 |
+| TRUST | `3` | 信託口座 |
+| OTHER | `4` | その他の口座関係タイプ |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

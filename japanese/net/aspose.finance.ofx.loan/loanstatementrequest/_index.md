@@ -1,36 +1,36 @@
 ---
-title: Class LoanStatementRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Loan.LoanStatementRequest クラス. 貸与ダウンロード要求クラス.
+title: "LoanStatementRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローンダウンロードリクエストクラス。"
 type: docs
 weight: 3960
 url: /ja/net/aspose.finance.ofx.loan/loanstatementrequest/
 ---
 ## LoanStatementRequest class
 
-貸与ダウンロード要求クラス.
+ローンダウンロードリクエストクラス。
 
 ```csharp
 public class LoanStatementRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LoanStatementRequest](loanstatementrequest/)() | の新しいインスタンスを初期化します`LoanStatementRequest`class. |
+| [LoanStatementRequest](loanstatementrequest)() | 新しいインスタンスの[`LoanStatementRequest`](../loanstatementrequest)クラスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/) { get; set; } | トランザクションのデータを含めるかどうかを取得または設定します images |
-| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction/) { get; set; } | を取得または設定します[`IncTransaction`](./inctransaction/). |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/) { get; set; } | の from を取得または設定します[`LoanAccount`](../../aspose.finance.ofx/loanaccount/). |
+| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | 取引画像のデータを含めるかどうかを取得または設定します |
+| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | [`IncTransaction`](./inctransaction) を取得または設定します。 |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom) { get; set; } | [`LoanAccount`](../../aspose.finance.ofx/loanaccount) の送信元を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

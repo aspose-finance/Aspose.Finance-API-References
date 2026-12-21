@@ -1,23 +1,23 @@
 ---
-title: Discount.Discount
-second_title: Aspose.Finance for .NET API リファレンス
-description: Discount コンストラクタ. の新しいインスタンスを初期化しますDiscountclass.
+title: "Discount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Discountaspose.finance.ofx/discount クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/discount/discount/
 ---
 ## Discount constructor
 
-の新しいインスタンスを初期化します[`Discount`](../)class.
+[`Discount`](../../discount) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Discount()
 ```
 
-### 関連項目
+### 参照
 
-* class [Discount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../discount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

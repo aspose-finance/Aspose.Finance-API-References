@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.StopCheckProfile
-second_title: Aspose.Finance for .NET API リファレンス
-description: StopCheckProfile コンストラクタ. の新しいインスタンスを初期化しますStopCheckProfileclass.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-の新しいインスタンスを初期化します[`StopCheckProfile`](../)class.
+[`StopCheckProfile`](../../stopcheckprofile) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public StopCheckProfile()
 ```
 
-### 関連項目
+### 参照
 
-* class [StopCheckProfile](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

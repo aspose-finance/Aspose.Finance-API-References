@@ -1,22 +1,22 @@
 ---
-title: Class AbstractAccountInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.AbstractAccountInfo クラス. すべてのアカウント情報関連クラスの抽象基本クラス.
+title: "AbstractAccountInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "すべてのアカウント情報関連クラスの抽象基底クラス。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx/abstractaccountinfo/
 ---
 ## AbstractAccountInfo class
 
-すべてのアカウント情報関連クラスの抽象基本クラス.
+すべてのアカウント情報関連クラスの抽象基底クラス。
 
 ```csharp
 public abstract class AbstractAccountInfo
 ```
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

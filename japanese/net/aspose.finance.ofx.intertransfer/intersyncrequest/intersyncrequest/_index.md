@@ -1,23 +1,23 @@
 ---
-title: InterSyncRequest.InterSyncRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: InterSyncRequest コンストラクタ. の新しいインスタンスを初期化しますInterSyncRequestclass.
+title: "InterSyncRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.intertransfer/intersyncrequest/intersyncrequest/
 ---
 ## InterSyncRequest constructor
 
-の新しいインスタンスを初期化します[`InterSyncRequest`](../)class.
+新しいインスタンスを初期化します [`InterSyncRequest`](../../intersyncrequest) クラス。
 
 ```csharp
 public InterSyncRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [InterSyncRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

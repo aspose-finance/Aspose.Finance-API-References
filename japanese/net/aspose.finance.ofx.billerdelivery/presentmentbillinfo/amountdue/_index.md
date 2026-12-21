@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.AmountDue
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentBillInfo 財産. 未払いの全額を取得または設定します
+title: "AmountDue"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "支払期限の全額を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue/
 ---
 ## PresentmentBillInfo.AmountDue property
 
-未払いの全額を取得または設定します。
+支払期限の全額を取得または設定します。
 
 ```csharp
 public string AmountDue { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentBillInfo](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

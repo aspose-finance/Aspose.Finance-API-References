@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSetV1.TaxW2Download
-second_title: Aspose.Finance for .NET API リファレンス
-description: TaxW2MessageSetV1 財産. サーバーが W2 税フォームのダウンロードをサポートするかどうかを取得または設定します
+title: "TaxW2Download"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定できるかどうか、サーバーがW2税務フォームのダウンロードをサポートしているか。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download/
 ---
 ## TaxW2MessageSetV1.TaxW2Download property
 
-サーバーが W2 税フォームのダウンロードをサポートするかどうかを取得または設定します。
+取得または設定できるかどうか、サーバーがW2税務フォームのダウンロードをサポートしているか。
 
 ```csharp
 public bool TaxW2Download { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [TaxW2MessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [TaxW2MessageSetV1](../../taxw2messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

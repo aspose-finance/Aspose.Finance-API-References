@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirMessageSet.PresentmentDirMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentDirMessageSet コンストラクタ. の新しいインスタンスを初期化しますPresentmentDirMessageSetclass.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します。PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet constructor
 
-の新しいインスタンスを初期化します[`PresentmentDirMessageSet`](../)class.
+新しいインスタンスを初期化します。[`PresentmentDirMessageSet`](../../presentmentdirmessageset) クラス。
 
 ```csharp
 public PresentmentDirMessageSet()
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentDirMessageSet](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentDirMessageSet](../../presentmentdirmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

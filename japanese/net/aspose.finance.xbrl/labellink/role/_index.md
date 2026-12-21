@@ -1,7 +1,7 @@
 ---
-title: LabelLink.Role
-second_title: Aspose.Finance for .NET API リファレンス
-description: LabelLink 財産. ロールを取得または設定します
+title: "ロール"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ロールを取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.xbrl/labellink/role/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl/labellink/role/
 public string Role { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LabelLink](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../labellink/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LabelLink](../../labellink)
+* namespace [Aspose.Finance.Xbrl](../../labellink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

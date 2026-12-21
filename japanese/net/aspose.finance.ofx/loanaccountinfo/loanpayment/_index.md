@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.LoanPayment
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanAccountInfo 財産. ローンの支払いを取得または設定します
+title: "ローン支払"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定するローン支払額。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx/loanaccountinfo/loanpayment/
 ---
 ## LoanAccountInfo.LoanPayment property
 
-ローンの支払いを取得または設定します。
+取得または設定するローン支払額。
 
 ```csharp
 public LoanPaymentAmount LoanPayment { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanPaymentAmount](../../loanpaymentamount/)
-* class [LoanAccountInfo](../)
-* 名前空間 [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

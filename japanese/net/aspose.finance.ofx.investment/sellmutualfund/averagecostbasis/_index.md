@@ -1,23 +1,23 @@
 ---
-title: SellMutualFund.AverageCostBasis
-second_title: Aspose.Finance for .NET API リファレンス
-description: SellMutualFund 財産. 平均コスト基準を取得または設定します
+title: "AverageCostBasis"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "平均コストベースを取得または設定します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.investment/sellmutualfund/averagecostbasis/
 ---
 ## SellMutualFund.AverageCostBasis property
 
-平均コスト基準を取得または設定します。
+平均コストベースを取得または設定します。
 
 ```csharp
 public string AverageCostBasis { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SellMutualFund](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../sellmutualfund/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SellMutualFund](../../sellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../sellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

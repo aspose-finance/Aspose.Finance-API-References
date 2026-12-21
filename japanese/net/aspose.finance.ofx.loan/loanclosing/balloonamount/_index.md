@@ -1,23 +1,23 @@
 ---
-title: LoanClosing.BalloonAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: LoanClosing 財産. バルーンの支払い額を取得または設定します通常のローンの場合は含まれないかゼロそれ以外の場合はバルーンの支払い額.
+title: "バルーン金額"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します バルーン支払金額。通常のローンでは含まれないかゼロです。それ以外の場合はバルーン支払金額です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.loan/loanclosing/balloonamount/
 ---
 ## LoanClosing.BalloonAmount property
 
-バルーンの支払い額を取得または設定します。通常のローンの場合は含まれないかゼロ、それ以外の場合はバルーンの支払い額.
+バルーン支払額を取得または設定します。通常のローンでは含まれないかゼロです。それ以外の場合はバルーン支払額です。
 
 ```csharp
 public string BalloonAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [LoanClosing](../)
-* 名前空間 [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: EmailRequestMessageSetV1.EmailRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: EmailRequestMessageSetV1 コンストラクタ. の新しいインスタンスを初期化しますEmailRequestMessageSetV1class.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1 クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/emailrequestmessagesetv1/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 constructor
 
-の新しいインスタンスを初期化します[`EmailRequestMessageSetV1`](../)class.
+新しいインスタンスを初期化します [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1) クラス。
 
 ```csharp
 public EmailRequestMessageSetV1()
 ```
 
-### 関連項目
+### 参照
 
-* class [EmailRequestMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx](../../emailrequestmessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

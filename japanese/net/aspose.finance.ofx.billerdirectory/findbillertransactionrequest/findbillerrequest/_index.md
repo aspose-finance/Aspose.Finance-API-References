@@ -1,24 +1,24 @@
 ---
-title: FindBillerTransactionRequest.FindBillerRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: FindBillerTransactionRequest 財産. を取得または設定しますFindBillerRequest.
+title: "FindBillerRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します FindBillerRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest。"
 type: docs
 weight: 20
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest/
 ---
 ## FindBillerTransactionRequest.FindBillerRequest property
 
-を取得または設定します`FindBillerRequest`.
+取得または設定します `FindBillerRequest`。
 
 ```csharp
 public FindBillerRequest FindBillerRequest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [FindBillerRequest](../../findbillerrequest/)
-* class [FindBillerTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* class [FindBillerTransactionRequest](../../findbillertransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

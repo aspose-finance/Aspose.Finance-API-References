@@ -1,7 +1,7 @@
 ---
-title: OfxException.Code
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxException 財産. カスタム例外コードを表します
+title: "Code"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "カスタム例外コードを表します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/ofxexception/code/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx/ofxexception/code/
 public OfxExceptionType Code { get; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [OfxExceptionType](../../ofxexceptiontype/)
-* class [OfxException](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxexception/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [OfxExceptionType](../../ofxexceptiontype)
+* class [OfxException](../../ofxexception)
+* namespace [Aspose.Finance.Ofx](../../ofxexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

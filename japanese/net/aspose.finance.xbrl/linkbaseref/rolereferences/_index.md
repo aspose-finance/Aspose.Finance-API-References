@@ -1,24 +1,24 @@
 ---
-title: LinkbaseRef.RoleReferences
-second_title: Aspose.Finance for .NET API リファレンス
-description: LinkbaseRef 財産. のコレクションを取得または設定しますRoleReferenceリンクベース内のオブジェクト.
+title: "ロール参照"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "linkbase 内の RoleReferenceaspose.finance.xbrl/rolereference オブジェクトのコレクションを取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl/linkbaseref/rolereferences/
 ---
 ## LinkbaseRef.RoleReferences property
 
-のコレクションを取得または設定します[`RoleReference`](../../rolereference/)リンクベース内のオブジェクト.
+linkbase 内の [`RoleReference`](../../rolereference) オブジェクトのコレクションを取得または設定します。
 
 ```csharp
 public List<RoleReference> RoleReferences { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [RoleReference](../../rolereference/)
-* class [LinkbaseRef](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../linkbaseref/)
-* 組み立て [Aspose.Finance](../../../)
+* class [RoleReference](../../rolereference)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

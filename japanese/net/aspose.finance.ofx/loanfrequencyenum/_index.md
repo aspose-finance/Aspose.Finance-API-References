@@ -1,14 +1,14 @@
 ---
-title: Enum LoanFrequencyEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.LoanFrequencyEnum 列挙. ローンの頻度 enum.
+title: "LoanFrequencyEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローン頻度列挙型。"
 type: docs
 weight: 4070
 url: /ja/net/aspose.finance.ofx/loanfrequencyenum/
 ---
 ## LoanFrequencyEnum enumeration
 
-ローンの頻度 enum.
+ローン頻度列挙型。
 
 ```csharp
 public enum LoanFrequencyEnum
@@ -16,22 +16,22 @@ public enum LoanFrequencyEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | WEEKLY | `0` | 毎週 |
 | BIWEEKLY | `1` | 隔週 |
-| TWICEMONTHLY | `2` | 月に 2 回 |
+| TWICEMONTHLY | `2` | 月に2回 |
 | MONTHLY | `3` | 毎月 |
-| FOURWEEKS | `4` | 4 週間ごと |
-| BIMONTHLY | `5` | 隔月 |
+| FOURWEEKS | `4` | 4週間ごと |
+| BIMONTHLY | `5` | 2か月ごと |
 | QUARTERLY | `6` | 四半期ごと |
 | SEMIANNUALLY | `7` | 半年ごと |
 | ANNUALLY | `8` | 毎年 |
-| MATURITY | `9` | お支払いは、loan の満期時にのみ行われます |
+| MATURITY | `9` | 支払いはローンの満期時にのみ期限が来ます。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

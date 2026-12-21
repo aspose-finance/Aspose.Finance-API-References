@@ -1,38 +1,38 @@
 ---
-title: Class RecurringPaymentRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentRequest クラス. 定期支払いリクエスト クラス.
+title: "RecurringPaymentRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "定期支払いリクエストクラス。"
 type: docs
 weight: 1320
 url: /ja/net/aspose.finance.ofx.billpay/recurringpaymentrequest/
 ---
 ## RecurringPaymentRequest class
 
-定期支払いリクエスト クラス.
+定期支払いリクエストクラス。
 
 ```csharp
 public class RecurringPaymentRequest : AbstractRecurringPaymentRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RecurringPaymentRequest](recurringpaymentrequest/)() | の新しいインスタンスを初期化します`RecurringPaymentRequest`class. |
+| [RecurringPaymentRequest](recurringpaymentrequest)() | [`RecurringPaymentRequest`](../recurringpaymentrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount/) { get; set; } | 最終支払い額を取得または設定します。 |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount/) { get; set; } | 初回支払い額を取得または設定します。 |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo/) { get; set; } | を取得または設定します[`PaymentInfo`](./paymentinfo/). |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions/) { get; set; } | を取得または設定します[`RecurringInstructions`](./recurringinstructions/). |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount) { get; set; } | 最終支払いの金額を取得または設定します。 |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount) { get; set; } | 初回支払いの金額を取得または設定します。 |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo) { get; set; } | [`PaymentInfo`](./paymentinfo) を取得または設定します。 |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions) { get; set; } | [`RecurringInstructions`](./recurringinstructions) を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

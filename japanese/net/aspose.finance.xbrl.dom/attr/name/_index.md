@@ -1,7 +1,7 @@
 ---
-title: Attr.Name
-second_title: Aspose.Finance for .NET API リファレンス
-description: Attr 財産. この属性の名前を取得します
+title: "名前"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "この属性の名前を取得します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.xbrl.dom/attr/name/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.xbrl.dom/attr/name/
 public string Name { get; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Attr](../)
-* 名前空間 [Aspose.Finance.Xbrl.Dom](../../attr/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

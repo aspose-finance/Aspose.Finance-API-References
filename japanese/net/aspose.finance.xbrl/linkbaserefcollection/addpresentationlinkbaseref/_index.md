@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddPresentationLinkbaseRef
-second_title: Aspose.Finance for .NET API リファレンス
-description: LinkbaseRefCollection 方法. 追加PresentationLinkbaseRefコレクションへ.
+title: "AddPresentationLinkbaseRef"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "コレクションに PresentationLinkbaseRefaspose.finance.xbrl/presentationlinkbaseref を追加します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.xbrl/linkbaserefcollection/addpresentationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddPresentationLinkbaseRef method
 
-追加[`PresentationLinkbaseRef`](../../presentationlinkbaseref/)コレクションへ.
+コレクションに [`PresentationLinkbaseRef`](../../presentationlinkbaseref) を追加します。
 
 ```csharp
 public void AddPresentationLinkbaseRef(string href)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| href | String | プレゼンテーション リンクベースの href。 |
+| href | String | プレゼンテーションリンクベースの href。 |
 
-### 関連項目
+### 参照
 
-* class [LinkbaseRefCollection](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* 組み立て [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: StatementResponse.CashAdvanceBalanceAmount
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementResponse 財産. ダウンロード時のキャッシングの現在の残高を取得または設定します CREDITLINE アカウントにのみ適用されます
+title: "CashAdvanceBalanceAmount"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ダウンロード時点でのキャッシュアドバンスの現在残高額を取得または設定します。CREDITLINE アカウントにのみ適用されます。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx.bank/statementresponse/cashadvancebalanceamount/
 ---
 ## StatementResponse.CashAdvanceBalanceAmount property
 
-ダウンロード時のキャッシングの現在の残高を取得または設定します。 CREDITLINE アカウントにのみ適用されます。
+ダウンロード時点でのキャッシュアドバンスの現在残高額を取得または設定します。CREDITLINE アカウントにのみ適用されます。
 
 ```csharp
 public string CashAdvanceBalanceAmount { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

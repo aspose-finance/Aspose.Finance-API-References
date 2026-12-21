@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.CorrectFinancialInstitutionTransactionId
-second_title: Aspose.Finance for .NET API リファレンス
-description: StatementTransaction 財産. 修正されたトランザクション ID を取得または設定します存在する場合はこのレコードによって修正された以前に送信されたトランザクションの FinancialInstitutionTransactionId.
+title: "CorrectFinancialInstitutionTransactionId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "修正された取引 ID を取得または設定します。存在する場合、このレコードによって修正される、以前に送信された取引の FinancialInstitutionTransactionId です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx/statementtransaction/correctfinancialinstitutiontransactionid/
 ---
 ## StatementTransaction.CorrectFinancialInstitutionTransactionId property
 
-修正されたトランザクション ID を取得または設定します。存在する場合は、このレコードによって修正された、以前に送信されたトランザクションの FinancialInstitutionTransactionId.
+訂正された取引 ID を取得または設定します。存在する場合、このレコードによって訂正される、以前に送信された取引の FinancialInstitutionTransactionId です。
 
 ```csharp
 public string CorrectFinancialInstitutionTransactionId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [StatementTransaction](../)
-* 名前空間 [Aspose.Finance.Ofx](../../statementtransaction/)
-* 組み立て [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

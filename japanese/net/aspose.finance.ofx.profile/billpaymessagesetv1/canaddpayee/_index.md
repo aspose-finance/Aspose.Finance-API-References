@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.CanAddPayee
-second_title: Aspose.Finance for .NET API リファレンス
-description: BillPayMessageSetV1 財産. ユーザーが受取人を追加できるかどうかを取得または設定しますfalse の場合ユーザーは支払システムによってユーザーの受取人リストに追加された受取人に制限されます
+title: "CanAddPayee"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザーが支払先を追加できるかどうかを取得または設定します。false の場合、ユーザーは支払システムによってユーザーの支払先リストに追加された支払先に限定されます。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee/
 ---
 ## BillPayMessageSetV1.CanAddPayee property
 
-ユーザーが受取人を追加できるかどうかを取得または設定します。false の場合、ユーザーは支払システムによってユーザーの受取人リストに追加された受取人に制限されます。
+ユーザーが受取人を追加できるかどうかを取得または設定します。false の場合、ユーザーは支払いシステムによってユーザーの受取人リストに追加された受取人に制限されます。
 
 ```csharp
 public bool CanAddPayee { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [BillPayMessageSetV1](../)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* 組み立て [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

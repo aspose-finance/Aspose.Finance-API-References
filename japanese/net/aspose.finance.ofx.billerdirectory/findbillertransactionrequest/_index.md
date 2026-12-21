@@ -1,39 +1,39 @@
 ---
-title: Class FindBillerTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BillerDirectory.FindBillerTransactionRequest クラス. ビラー トランザクション リクエスト クラスを検索します
+title: "FindBillerTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者取引検索リクエストクラス。"
 type: docs
 weight: 1880
 url: /ja/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest class
 
-ビラー トランザクション リクエスト クラスを検索します。
+請求者取引検索リクエストクラス。
 
 ```csharp
 public class FindBillerTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FindBillerTransactionRequest](findbillertransactionrequest/)() | の新しいインスタンスを初期化します`FindBillerTransactionRequest`class. |
+| [FindBillerTransactionRequest](findbillertransactionrequest)() | 新しい [`FindBillerTransactionRequest`](../findbillertransactionrequest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest/) { get; set; } | を取得または設定します[`FindBillerRequest`](./findbillerrequest/). |
-| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [FindBillerRequest](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillerrequest) { get; set; } | [`FindBillerRequest`](./findbillerrequest) を取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

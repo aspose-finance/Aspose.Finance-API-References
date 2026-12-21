@@ -1,35 +1,35 @@
 ---
-title: Class PinChangeRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signon.PinChangeRequest クラス. ユーザーパスワード変更要求クラス.
+title: "PinChangeRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "User password change request class."
 type: docs
 weight: 5400
 url: /ja/net/aspose.finance.ofx.signon/pinchangerequest/
 ---
 ## PinChangeRequest class
 
-ユーザーパスワード変更要求クラス.
+User password change request class.
 
 ```csharp
 public class PinChangeRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PinChangeRequest](pinchangerequest/)() | の新しいインスタンスを初期化します`PinChangeRequest`class. |
+| [PinChangeRequest](pinchangerequest)() | 新しい [`PinChangeRequest`](../pinchangerequest) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [NewUserPassword](../../aspose.finance.ofx.signon/pinchangerequest/newuserpassword/) { get; set; } | 新しいユーザー パスワードを取得または設定します。 |
-| [UserId](../../aspose.finance.ofx.signon/pinchangerequest/userid/) { get; set; } | ユーザー識別文字列を取得または設定します。 |
+| [NewUserPassword](../../aspose.finance.ofx.signon/pinchangerequest/newuserpassword) { get; set; } | 取得または設定: 新しいユーザーパスワード。 |
+| [UserId](../../aspose.finance.ofx.signon/pinchangerequest/userid) { get; set; } | ユーザー識別文字列を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.TransactionUniqueId
-second_title: Aspose.Finance for .NET API リファレンス
-description: AbstractTransactionRequest 財産. このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します
+title: "TransactionUniqueId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/
 ---
 ## AbstractTransactionRequest.TransactionUniqueId property
 
-このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します
+このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。
 
 ```csharp
 public string TransactionUniqueId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../)
-* 名前空間 [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

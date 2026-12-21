@@ -1,39 +1,39 @@
 ---
-title: Class LoanRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.LoanRequestMessageSetV1 クラス. ローン要求メッセージ セット バージョン 1 クラス.
+title: "LoanRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ローン要求メッセージセット バージョン1 クラス。"
 type: docs
 weight: 4130
 url: /ja/net/aspose.finance.ofx/loanrequestmessagesetv1/
 ---
 ## LoanRequestMessageSetV1 class
 
-ローン要求メッセージ セット バージョン 1 クラス.
+ローン要求メッセージセット バージョン1 クラス。
 
 ```csharp
 public class LoanRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LoanRequestMessageSetV1](loanrequestmessagesetv1/)() | の新しいインスタンスを初期化します`LoanRequestMessageSetV1`class. |
+| [LoanRequestMessageSetV1](loanrequestmessagesetv1)() | 新しい [`LoanRequestMessageSetV1`](../loanrequestmessagesetv1) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AmortizationTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/amortizationtransactionrequests/) { get; set; } | のコレクションを取得または設定します[`AmortizationTransactionRequest`](../../aspose.finance.ofx.loan/amortizationtransactionrequest/). |
-| [LoanMailSyncRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanmailsyncrequests/) { get; set; } | のコレクションを取得または設定します[`LoanMailSyncRequest`](../../aspose.finance.ofx.loan/loanmailsyncrequest/). |
-| [LoanMailTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanmailtransactionrequests/) { get; set; } | のコレクションを取得または設定します[`LoanMailTransactionRequest`](../../aspose.finance.ofx.loan/loanmailtransactionrequest/). |
-| [LoanStatementEndTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementendtransactionrequests/) { get; set; } | のコレクションを取得または設定します[`LoanStatementEndTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest/). |
-| [LoanStatementTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementtransactionrequests/) { get; set; } | のコレクションを取得または設定します[`LoanStatementTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementtransactionrequest/). |
+| [AmortizationTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/amortizationtransactionrequests) { get; set; } | [`AmortizationTransactionRequest`](../../aspose.finance.ofx.loan/amortizationtransactionrequest) のコレクションを取得または設定します。 |
+| [LoanMailSyncRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanmailsyncrequests) { get; set; } | [`LoanMailSyncRequest`](../../aspose.finance.ofx.loan/loanmailsyncrequest) のコレクションを取得または設定します。 |
+| [LoanMailTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanmailtransactionrequests) { get; set; } | [`LoanMailTransactionRequest`](../../aspose.finance.ofx.loan/loanmailtransactionrequest) のコレクションを取得または設定します。 |
+| [LoanStatementEndTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementendtransactionrequests) { get; set; } | [`LoanStatementEndTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementendtransactionrequest) のコレクションを取得または設定します。 |
+| [LoanStatementTransactionRequests](../../aspose.finance.ofx/loanrequestmessagesetv1/loanstatementtransactionrequests) { get; set; } | [`LoanStatementTransactionRequest`](../../aspose.finance.ofx.loan/loanstatementtransactionrequest) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

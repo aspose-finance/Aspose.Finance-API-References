@@ -1,24 +1,24 @@
 ---
-title: OfxResponseDocument.ProfileResponseMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxResponseDocument 財産. を取得または設定しますProfileResponseMessageSetV1.
+title: "ProfileResponseMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ProfileResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/profileresponsemessagesetv1 を取得または設定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx/ofxresponsedocument/profileresponsemessagesetv1/
 ---
 ## OfxResponseDocument.ProfileResponseMessageSetV1 property
 
-を取得または設定します`ProfileResponseMessageSetV1`.
+`ProfileResponseMessageSetV1` を取得または設定します。
 
 ```csharp
 public ProfileResponseMessageSetV1 ProfileResponseMessageSetV1 { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* 組み立て [Aspose.Finance](../../../)
+* class [ProfileResponseMessageSetV1](../../profileresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

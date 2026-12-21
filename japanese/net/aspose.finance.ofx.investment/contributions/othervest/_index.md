@@ -1,23 +1,23 @@
 ---
-title: Contributions.OtherVest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Contributions 財産. 他の権利確定拠出を取得または設定します
+title: "OtherVest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "その他のベスト拠出金を取得または設定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.finance.ofx.investment/contributions/othervest/
 ---
 ## Contributions.OtherVest property
 
-他の権利確定拠出を取得または設定します。
+その他のベスト拠出金を取得または設定します。
 
 ```csharp
 public string OtherVest { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Contributions](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../contributions/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Contributions](../../contributions)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

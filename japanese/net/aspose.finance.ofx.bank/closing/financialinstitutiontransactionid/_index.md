@@ -1,7 +1,7 @@
 ---
-title: Closing.FinancialInstitutionTransactionId
-second_title: Aspose.Finance for .NET API リファレンス
-description: Closing 財産. このステートメントの一意の識別子を取得または設定します
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "このステートメントの一意の識別子を取得または設定します。"
 type: docs
 weight: 100
 url: /ja/net/aspose.finance.ofx.bank/closing/financialinstitutiontransactionid/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.bank/closing/financialinstitutiontransactionid/
 public string FinancialInstitutionTransactionId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [Closing](../)
-* 名前空間 [Aspose.Finance.Ofx.Bank](../../closing/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

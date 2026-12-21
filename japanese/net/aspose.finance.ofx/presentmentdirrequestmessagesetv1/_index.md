@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentDirRequestMessageSetV1
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.PresentmentDirRequestMessageSetV1 クラス. Biller ディレクトリ要求メッセージ セット バージョン 1 クラス.
+title: "PresentmentDirRequestMessageSetV1"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者ディレクトリリクエストメッセージセット バージョン1 クラス。"
 type: docs
 weight: 4330
 url: /ja/net/aspose.finance.ofx/presentmentdirrequestmessagesetv1/
 ---
 ## PresentmentDirRequestMessageSetV1 class
 
-Biller ディレクトリ要求メッセージ セット バージョン 1 クラス.
+請求者ディレクトリリクエストメッセージセット バージョン1 クラス。
 
 ```csharp
 public class PresentmentDirRequestMessageSetV1 : AbstractRequestMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDirRequestMessageSetV1](presentmentdirrequestmessagesetv1/)() | の新しいインスタンスを初期化します`PresentmentDirRequestMessageSetV1`class. |
+| [PresentmentDirRequestMessageSetV1](presentmentdirrequestmessagesetv1)() | [`PresentmentDirRequestMessageSetV1`](../presentmentdirrequestmessagesetv1) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FindBillerTransactionRequests](../../aspose.finance.ofx/presentmentdirrequestmessagesetv1/findbillertransactionrequests/) { get; set; } | のコレクションを取得または設定します[`FindBillerTransactionRequest`](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest/). |
+| [FindBillerTransactionRequests](../../aspose.finance.ofx/presentmentdirrequestmessagesetv1/findbillertransactionrequests) { get; set; } | [`FindBillerTransactionRequest`](../../aspose.finance.ofx.billerdirectory/findbillertransactionrequest) のコレクションを取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

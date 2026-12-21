@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentDlvMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.PresentmentDlvMessageSet クラス. ビラー配信メッセージ セット.
+title: "PresentmentDlvMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "請求者配信メッセージセット。"
 type: docs
 weight: 4670
 url: /ja/net/aspose.finance.ofx.profile/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet class
 
-ビラー配信メッセージ セット.
+請求者配信メッセージセット。
 
 ```csharp
 public class PresentmentDlvMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDlvMessageSet](presentmentdlvmessageset/)() | の新しいインスタンスを初期化します`PresentmentDlvMessageSet`class. |
+| [PresentmentDlvMessageSet](presentmentdlvmessageset)() | 新しいインスタンスを初期化します [`PresentmentDlvMessageSet`](../presentmentdlvmessageset) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [PresentmentDlvMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s/) { get; set; } | のコレクションを取得または設定します[`PresentmentDlvMessageSetV1`](../presentmentdlvmessagesetv1/). |
+| [PresentmentDlvMessageSetV1s](../../aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s) { get; set; } | 取得または設定できる [`PresentmentDlvMessageSetV1`](../presentmentdlvmessagesetv1) のコレクション。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

@@ -1,35 +1,35 @@
 ---
-title: Class EmailMessageSet
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Profile.EmailMessageSet クラス. メール メッセージ セット.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "メールメッセージセットです。"
 type: docs
 weight: 4490
 url: /ja/net/aspose.finance.ofx.profile/emailmessageset/
 ---
 ## EmailMessageSet class
 
-メール メッセージ セット.
+メールメッセージセットです。
 
 ```csharp
 public class EmailMessageSet : AbstractMessageSet
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EmailMessageSet](emailmessageset/)() | の新しいインスタンスを初期化します`EmailMessageSet`class. |
+| [EmailMessageSet](emailmessageset)() | 新しいインスタンスを初期化します [`EmailMessageSet`](../emailmessageset) クラス。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1/) { get; set; } | を取得または設定します[`EmailMessageSetV1`](./emailmessagesetv1/). |
+| [EmailMessageSetV1](../../aspose.finance.ofx.profile/emailmessageset/emailmessagesetv1) { get; set; } | 取得または設定します [`EmailMessageSetV1`](./emailmessagesetv1)。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* 名前空間 [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

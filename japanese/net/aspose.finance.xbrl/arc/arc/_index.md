@@ -1,23 +1,23 @@
 ---
-title: Arc.Arc
-second_title: Aspose.Finance for .NET API リファレンス
-description: Arc コンストラクタ. の新しいインスタンスを初期化しますArcclass.
+title: "Arc"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Arcaspose.finance.xbrl/arc クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.xbrl/arc/arc/
 ---
 ## Arc constructor
 
-の新しいインスタンスを初期化します[`Arc`](../)class.
+[`Arc`](../../arc) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Arc()
 ```
 
-### 関連項目
+### 参照
 
-* class [Arc](../)
-* 名前空間 [Aspose.Finance.Xbrl](../../arc/)
-* 組み立て [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

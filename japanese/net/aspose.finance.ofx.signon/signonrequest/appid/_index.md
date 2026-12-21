@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AppId
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequest 財産. クライアント アプリケーションの ID を取得または設定します
+title: "AppId"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "クライアントアプリケーションの ID を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.signon/signonrequest/appid/
 ---
 ## SignonRequest.AppId property
 
-クライアント アプリケーションの ID を取得または設定します
+クライアントアプリケーションの ID を取得または設定します。
 
 ```csharp
 public string AppId { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

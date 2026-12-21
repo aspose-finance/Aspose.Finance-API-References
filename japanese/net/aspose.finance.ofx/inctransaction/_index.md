@@ -1,36 +1,36 @@
 ---
-title: Class IncTransaction
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.IncTransaction クラス. トランザクションを含める class
+title: "IncTransaction"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "Include transactions クラス"
 type: docs
 weight: 2350
 url: /ja/net/aspose.finance.ofx/inctransaction/
 ---
 ## IncTransaction class
 
-トランザクションを含める class
+Include transactions クラス
 
 ```csharp
 public class IncTransaction
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [IncTransaction](inctransaction/)() | の新しいインスタンスを初期化します`IncTransaction`class. |
+| [IncTransaction](inctransaction)() | 新しい [`IncTransaction`](../inctransaction) クラスのインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/inctransaction/enddate/) { get; set; } | 要求されたステートメントの終了日を取得または設定します |
-| [Include](../../aspose.finance.ofx/inctransaction/include/) { get; set; } | トランザクションフラグを含めるかどうかを取得または設定します |
-| [StartDate](../../aspose.finance.ofx/inctransaction/startdate/) { get; set; } | 要求されたステートメントの開始日を取得または設定します |
+| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | 要求されたステートメントの終了日を取得または設定します |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | 取引を含めるかどうかのフラグを取得または設定します |
+| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | 要求されたステートメントの開始日を取得または設定します |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

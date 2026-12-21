@@ -1,39 +1,39 @@
 ---
-title: Class ChangeUserInfoTransactionRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.Signup.ChangeUserInfoTransactionRequest クラス. ユーザー情報トランザクション要求クラスを変更します
+title: "ChangeUserInfoTransactionRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "ユーザー情報変更取引リクエストクラスです。"
 type: docs
 weight: 5610
 url: /ja/net/aspose.finance.ofx.signup/changeuserinfotransactionrequest/
 ---
 ## ChangeUserInfoTransactionRequest class
 
-ユーザー情報トランザクション要求クラスを変更します。
+ユーザー情報変更取引リクエストクラスです。
 
 ```csharp
 public class ChangeUserInfoTransactionRequest : AbstractTransactionRequest
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ChangeUserInfoTransactionRequest](changeuserinfotransactionrequest/)() | の新しいインスタンスを初期化します`ChangeUserInfoTransactionRequest`class. |
+| [ChangeUserInfoTransactionRequest](changeuserinfotransactionrequest)() | [`ChangeUserInfoTransactionRequest`](../changeuserinfotransactionrequest) クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ChangeUserInfoRequest](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest/) { get; set; } | を取得または設定します[`ChangeUserInfoRequest`](./changeuserinforequest/). |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | トランザクションでエコーされるデータを取得または設定する |
-| [OfxExtension](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/ofxextension/) { get; set; } | を取得または設定します[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/). |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | トランザクション承認番号を取得または設定します。 |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意の ID を取得または設定します |
+| [ChangeUserInfoRequest](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/changeuserinforequest) { get; set; } | [`ChangeUserInfoRequest`](./changeuserinforequest) を取得または設定します。 |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | トランザクションレスポンスでエコーされるデータを取得または設定します。 |
+| [OfxExtension](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/ofxextension) { get; set; } | [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) を取得または設定します。 |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | トランザクション認可番号を取得または設定します。 |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | このトランザクションに対してクライアントが割り当てたグローバルに一意な ID を取得または設定します。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* 名前空間 [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../aspose.finance.ofx.signup)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

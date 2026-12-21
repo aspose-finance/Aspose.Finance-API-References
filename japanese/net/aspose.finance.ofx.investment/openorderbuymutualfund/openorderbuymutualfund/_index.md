@@ -1,23 +1,23 @@
 ---
-title: OpenOrderBuyMutualFund.OpenOrderBuyMutualFund
-second_title: Aspose.Finance for .NET API リファレンス
-description: OpenOrderBuyMutualFund コンストラクタ. の新しいインスタンスを初期化しますOpenOrderBuyMutualFundclass.
+title: "OpenOrderBuyMutualFund"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します。OpenOrderBuyMutualFundaspose.finance.ofx.investment/openorderbuymutualfund クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.investment/openorderbuymutualfund/openorderbuymutualfund/
 ---
 ## OpenOrderBuyMutualFund constructor
 
-の新しいインスタンスを初期化します[`OpenOrderBuyMutualFund`](../)class.
+新しいインスタンスを初期化します。[`OpenOrderBuyMutualFund`](../../openorderbuymutualfund) クラス。
 
 ```csharp
 public OpenOrderBuyMutualFund()
 ```
 
-### 関連項目
+### 参照
 
-* class [OpenOrderBuyMutualFund](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OpenOrderBuyMutualFund](../../openorderbuymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

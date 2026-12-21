@@ -1,23 +1,23 @@
 ---
-title: PayeeDeleteRequest.PayeeDeleteRequest
-second_title: Aspose.Finance for .NET API リファレンス
-description: PayeeDeleteRequest コンストラクタ. の新しいインスタンスを初期化しますPayeeDeleteRequestclass.
+title: "PayeeDeleteRequest"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/payeedeleterequest/payeedeleterequest/
 ---
 ## PayeeDeleteRequest constructor
 
-の新しいインスタンスを初期化します[`PayeeDeleteRequest`](../)class.
+新しいインスタンスを初期化します [`PayeeDeleteRequest`](../../payeedeleterequest) クラス。
 
 ```csharp
 public PayeeDeleteRequest()
 ```
 
-### 関連項目
+### 参照
 
-* class [PayeeDeleteRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PayeeDeleteRequest](../../payeedeleterequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

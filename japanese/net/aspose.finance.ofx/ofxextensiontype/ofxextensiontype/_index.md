@@ -1,23 +1,23 @@
 ---
-title: OfxExtensionType.OfxExtensionType
-second_title: Aspose.Finance for .NET API リファレンス
-description: OfxExtensionType コンストラクタ. の新しいインスタンスを初期化しますOfxExtensionTypeclass.
+title: "OfxExtensionType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "新しいインスタンスを初期化します OfxExtensionTypeaspose.finance.ofx/ofxextensiontype クラス。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx/ofxextensiontype/ofxextensiontype/
 ---
 ## OfxExtensionType constructor
 
-の新しいインスタンスを初期化します[`OfxExtensionType`](../)class.
+新しいインスタンスを初期化します [`OfxExtensionType`](../../ofxextensiontype) クラス。
 
 ```csharp
 public OfxExtensionType()
 ```
 
-### 関連項目
+### 参照
 
-* class [OfxExtensionType](../)
-* 名前空間 [Aspose.Finance.Ofx](../../ofxextensiontype/)
-* 組み立て [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../ofxextensiontype)
+* namespace [Aspose.Finance.Ofx](../../ofxextensiontype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

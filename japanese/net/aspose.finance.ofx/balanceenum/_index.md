@@ -1,14 +1,14 @@
 ---
-title: Enum BalanceEnum
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.BalanceEnum 列挙. 残高タイプ enum
+title: "BalanceEnum"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "残高タイプ列挙体"
 type: docs
 weight: 240
 url: /ja/net/aspose.finance.ofx/balanceenum/
 ---
 ## BalanceEnum enumeration
 
-残高タイプ enum
+残高タイプ列挙体
 
 ```csharp
 public enum BalanceEnum
@@ -16,15 +16,15 @@ public enum BalanceEnum
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| DOLLAR | `0` | ドル (DDDD.cc 形式の値) |
-| PERCENT | `1` | パーセンテージ (XXXX.YYYY 形式の値) |
-| NUMBER | `2` | 数値 (そのままフォーマットされた値) |
+| DOLLAR | `0` | ドル（値は DDDD.cc 形式） |
+| PERCENT | `1` | パーセンテージ（値は XXXX.YYYY 形式） |
+| NUMBER | `2` | 数値（値はそのままの形式） |
 
-### 関連項目
+### 参照
 
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

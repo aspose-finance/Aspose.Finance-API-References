@@ -1,7 +1,7 @@
 ---
-title: InvestmentSell.Fees
-second_title: Aspose.Finance for .NET API リファレンス
-description: InvestmentSell 財産. 取引に適用される手数料を取得または設定します
+title: "Fees"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取引に適用される手数料を取得または設定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.finance.ofx.investment/investmentsell/fees/
@@ -14,10 +14,10 @@ url: /ja/net/aspose.finance.ofx.investment/investmentsell/fees/
 public string Fees { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [InvestmentSell](../)
-* 名前空間 [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* 組み立て [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

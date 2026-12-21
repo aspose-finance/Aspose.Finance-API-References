@@ -1,40 +1,40 @@
 ---
-title: Class CreditCardAccountInfo
-second_title: Aspose.Finance for .NET API リファレンス
-description: Aspose.Finance.Ofx.CreditCardAccountInfo クラス. OFX はクレジット カード アカウント情報の集計を使用してFI. からアカウント情報をダウンロードします
+title: "CreditCardAccountInfo"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "OFX は credit card account information アグリゲートを使用して、金融機関（FI）から口座情報をダウンロードします。"
 type: docs
 weight: 2050
 url: /ja/net/aspose.finance.ofx/creditcardaccountinfo/
 ---
 ## CreditCardAccountInfo class
 
-OFX は、クレジット カード アカウント情報の集計を使用して、FI. からアカウント情報をダウンロードします。
+OFX は credit card account information アグリゲートを使用して、金融機関（FI）から口座情報をダウンロードします。
 
 ```csharp
 public class CreditCardAccountInfo : AbstractAccountInfo
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CreditCardAccountInfo](creditcardaccountinfo/)() | の新しいインスタンスを初期化します`CreditCardAccountInfo`class. |
+| [CreditCardAccountInfo](creditcardaccountinfo)() | `[`CreditCardAccountInfo`](../creditcardaccountinfo)` の新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AccountClassification](../../aspose.finance.ofx/creditcardaccountinfo/accountclassification/) { get; set; } | アカウントの分類を取得または設定します。 |
-| [CreditCardAccountFrom](../../aspose.finance.ofx/creditcardaccountinfo/creditcardaccountfrom/) { get; set; } | の from を取得または設定します[`BankAccount`](../bankaccount/). |
-| [ServiceStatus](../../aspose.finance.ofx/creditcardaccountinfo/servicestatus/) { get; set; } | アカウントのステータスを取得または設定します。 |
-| [SupportTransactionDetailDownload](../../aspose.finance.ofx/creditcardaccountinfo/supporttransactiondetaildownload/) { get; set; } | アカウントが取引詳細のダウンロードをサポートしている場合ははい、残高のみの場合はいいえ. |
-| [TransferDestination](../../aspose.finance.ofx/creditcardaccountinfo/transferdestination/) { get; set; } | アカウントが銀行内または銀行間送金の宛先として有効になっている場合、はい、それ以外の場合はいいえ. |
-| [TransferSource](../../aspose.finance.ofx/creditcardaccountinfo/transfersource/) { get; set; } | アカウントが銀行内または銀行間送金のソースとして有効になっている場合ははい、そうでない場合はいいえ. |
+| [AccountClassification](../../aspose.finance.ofx/creditcardaccountinfo/accountclassification) { get; set; } | 口座分類を取得または設定します。 |
+| [CreditCardAccountFrom](../../aspose.finance.ofx/creditcardaccountinfo/creditcardaccountfrom) { get; set; } | 取得または設定します [`BankAccount`](../bankaccount) の from。 |
+| [ServiceStatus](../../aspose.finance.ofx/creditcardaccountinfo/servicestatus) { get; set; } | 取得または設定します アカウントのステータス。 |
+| [SupportTransactionDetailDownload](../../aspose.finance.ofx/creditcardaccountinfo/supporttransactiondetaildownload) { get; set; } | アカウントが取引詳細のダウンロードをサポートしている場合ははい、残高のみの場合はいいえ。 |
+| [TransferDestination](../../aspose.finance.ofx/creditcardaccountinfo/transferdestination) { get; set; } | アカウントが銀行内または銀行間送金の宛先として有効な場合ははい、そうでなければいいえ。 |
+| [TransferSource](../../aspose.finance.ofx/creditcardaccountinfo/transfersource) { get; set; } | アカウントが銀行内または銀行間送金の送信元として有効な場合ははい、そうでなければいいえ。 |
 
-### 関連項目
+### 参照
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* 名前空間 [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* 組み立て [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

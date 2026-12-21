@@ -1,23 +1,23 @@
 ---
-title: PaymentMailResponse.PaymentMailResponse
-second_title: Aspose.Finance for .NET API リファレンス
-description: PaymentMailResponse コンストラクタ. の新しいインスタンスを初期化しますPaymentMailResponseclass.
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "PaymentMailResponseaspose.finance.ofx.billpay/paymentmailresponse クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.finance.ofx.billpay/paymentmailresponse/paymentmailresponse/
 ---
 ## PaymentMailResponse constructor
 
-の新しいインスタンスを初期化します[`PaymentMailResponse`](../)class.
+[`PaymentMailResponse`](../../paymentmailresponse) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public PaymentMailResponse()
 ```
 
-### 関連項目
+### 参照
 
-* class [PaymentMailResponse](../)
-* 名前空間 [Aspose.Finance.Ofx.BillPay](../../paymentmailresponse/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PaymentMailResponse](../../paymentmailresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

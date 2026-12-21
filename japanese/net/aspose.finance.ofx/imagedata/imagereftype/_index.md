@@ -1,7 +1,7 @@
 ---
-title: ImageData.ImageRefType
-second_title: Aspose.Finance for .NET API リファレンス
-description: ImageData 財産. 参照のタイプを取得または設定します
+title: "ImageRefType"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "参照のタイプを取得または設定します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.finance.ofx/imagedata/imagereftype/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.finance.ofx/imagedata/imagereftype/
 public ImageRefTypeEnum ImageRefType { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* enum [ImageRefTypeEnum](../../imagereftypeenum/)
-* class [ImageData](../)
-* 名前空間 [Aspose.Finance.Ofx](../../imagedata/)
-* 組み立て [Aspose.Finance](../../../)
+* enum [ImageRefTypeEnum](../../imagereftypeenum)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

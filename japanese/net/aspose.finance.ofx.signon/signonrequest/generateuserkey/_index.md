@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.GenerateUserKey
-second_title: Aspose.Finance for .NET API リファレンス
-description: SignonRequest 財産. リクエスト サーバーが将来の使用のために USERKEY を返すかどうかを取得または設定します
+title: "GenerateUserKey"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "取得または設定します。将来の使用のためにサーバーが USERKEY を返すかどうか。"
 type: docs
 weight: 110
 url: /ja/net/aspose.finance.ofx.signon/signonrequest/generateuserkey/
 ---
 ## SignonRequest.GenerateUserKey property
 
-リクエスト サーバーが将来の使用のために USERKEY を返すかどうかを取得または設定します。
+取得または設定: 将来の使用のためにサーバーが USERKEY を返すかどうか、
 
 ```csharp
 public bool GenerateUserKey { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [SignonRequest](../)
-* 名前空間 [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* 組み立て [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->

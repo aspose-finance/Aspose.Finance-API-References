@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.ServiceProviderName
-second_title: Aspose.Finance for .NET API リファレンス
-description: PresentmentAccount 財産. サービス プロバイダー名を取得または設定します
+title: "ServiceProviderName"
+second_title: "Aspose.Finance (.NET 用) API リファレンス"
+description: "サービスプロバイダー名を取得または設定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.finance.ofx/presentmentaccount/serviceprovidername/
 ---
 ## PresentmentAccount.ServiceProviderName property
 
-サービス プロバイダー名を取得または設定します。
+サービスプロバイダー名を取得または設定します。
 
 ```csharp
 public string ServiceProviderName { get; set; }
 ```
 
-### 関連項目
+### 参照
 
-* class [PresentmentAccount](../)
-* 名前空間 [Aspose.Finance.Ofx](../../presentmentaccount/)
-* 組み立て [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- 編集しないでください: xmldocmd によって Aspose.Finance.dll 用に生成されました -->
