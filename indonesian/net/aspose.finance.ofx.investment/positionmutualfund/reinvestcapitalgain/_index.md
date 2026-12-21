@@ -1,23 +1,23 @@
 ---
-title: PositionMutualFund.ReinvestCapitalGain
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PositionMutualFund Properti. Mendapat atau menetapkan apakah menginvestasikan kembali capital gain.
+title: "ReinvestCapitalGain"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah menginvestasikan kembali keuntungan modal."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain/
 ---
 ## PositionMutualFund.ReinvestCapitalGain property
 
-Mendapat atau menetapkan apakah menginvestasikan kembali capital gain.
+Mendapatkan atau mengatur apakah menginvestasikan kembali keuntungan modal.
 
 ```csharp
 public bool ReinvestCapitalGain { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PositionMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../positionmutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* class [PositionMutualFund](../../positionmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

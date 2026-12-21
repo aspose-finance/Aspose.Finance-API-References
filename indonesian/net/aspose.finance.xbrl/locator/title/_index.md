@@ -1,23 +1,23 @@
 ---
-title: Locator.Title
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Locator Properti. Mendapat atau mengatur judul locator.
+title: "Title"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur judul dari locator."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl/locator/title/
 ---
 ## Locator.Title property
 
-Mendapat atau mengatur judul locator.
+Mendapatkan atau mengatur judul dari locator.
 
 ```csharp
 public string Title { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Locator](../)
-* ruang nama [Aspose.Finance.Xbrl](../../locator/)
-* perakitan [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

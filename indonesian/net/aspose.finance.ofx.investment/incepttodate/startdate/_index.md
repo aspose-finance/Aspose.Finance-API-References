@@ -1,23 +1,23 @@
 ---
-title: InceptToDate.StartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InceptToDate Properti. Mendapat atau menyetel tanggal mulai dimulainya akun ini.
+title: "StartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai pembentukan akun ini."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/incepttodate/startdate/
 ---
 ## InceptToDate.StartDate property
 
-Mendapat atau menyetel tanggal mulai dimulainya akun ini.
+Mendapatkan atau mengatur tanggal mulai pembentukan akun ini.
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InceptToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

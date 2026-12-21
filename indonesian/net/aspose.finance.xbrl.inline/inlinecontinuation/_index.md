@@ -1,14 +1,14 @@
 ---
-title: Class InlineContinuation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Inline.InlineContinuation kelas. Kelas ini untuk kelanjutan dalam dokumen XBRL sebaris.
+title: "InlineContinuation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini untuk kelanjutan dalam dokumen XBRL inline."
 type: docs
 weight: 7700
 url: /id/net/aspose.finance.xbrl.inline/inlinecontinuation/
 ---
 ## InlineContinuation class
 
-Kelas ini untuk kelanjutan dalam dokumen XBRL sebaris.
+Kelas ini untuk kelanjutan dalam dokumen XBRL inline.
 
 ```csharp
 public class InlineContinuation
@@ -16,15 +16,15 @@ public class InlineContinuation
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinecontinuation/continuedat/) { get; set; } | Mendapat atau menyetel id referensi kelanjutan dari`InlineContinuation` . |
-| [Id](../../aspose.finance.xbrl.inline/inlinecontinuation/id/) { get; set; } | Mendapat atau mengatur id dari`InlineContinuation` . |
-| [Value](../../aspose.finance.xbrl.inline/inlinecontinuation/value/) { get; set; } | Mendapat atau menetapkan nilai dari`InlineContinuation` . |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinecontinuation/continuedat) { get; set; } | Mendapatkan atau mengatur id referensi lanjutan dari [`InlineContinuation`](../inlinecontinuation). |
+| [Id](../../aspose.finance.xbrl.inline/inlinecontinuation/id) { get; set; } | Mendapatkan atau mengatur id dari [`InlineContinuation`](../inlinecontinuation). |
+| [Value](../../aspose.finance.xbrl.inline/inlinecontinuation/value) { get; set; } | Mendapatkan atau mengatur nilai dari [`InlineContinuation`](../inlinecontinuation). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

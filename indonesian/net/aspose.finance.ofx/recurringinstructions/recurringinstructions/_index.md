@@ -1,23 +1,23 @@
 ---
-title: RecurringInstructions.RecurringInstructions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringInstructions konstruktor. Menginisialisasi instance baru dariRecurringInstructions kelas.
+title: "RecurringInstructions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari RecurringInstructionsaspose.finance.ofx/recurringinstructions class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/recurringinstructions/recurringinstructions/
 ---
 ## RecurringInstructions constructor
 
-Menginisialisasi instance baru dari[`RecurringInstructions`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`RecurringInstructions`](../../recurringinstructions) class.
 
 ```csharp
 public RecurringInstructions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringInstructions](../)
-* ruang nama [Aspose.Finance.Ofx](../../recurringinstructions/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../recurringinstructions)
+* namespace [Aspose.Finance.Ofx](../../recurringinstructions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

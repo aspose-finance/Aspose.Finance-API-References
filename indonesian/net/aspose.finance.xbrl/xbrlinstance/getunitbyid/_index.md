@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetUnitById
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat unit yang memiliki id yang ditentukan.
+title: "GetUnitById"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan unit yang memiliki id yang ditentukan."
 type: docs
 weight: 230
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getunitbyid/
 ---
 ## XbrlInstance.GetUnitById method
 
-Mendapat unit yang memiliki id yang ditentukan.
+Mendapatkan unit yang memiliki id yang ditentukan.
 
 ```csharp
 public Unit GetUnitById(string id)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| id | String | Nomor unit |
+| id | String | ID unit |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Unit.
+Unit tersebut.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Unit](../../unit/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

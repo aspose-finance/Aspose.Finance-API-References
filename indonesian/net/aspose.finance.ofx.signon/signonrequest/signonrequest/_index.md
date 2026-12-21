@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.SignonRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest konstruktor. Menginisialisasi instance baru dariSignonRequest kelas.
+title: "SignonRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas SignonRequestaspose.finance.ofx.signon/signonrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signon/signonrequest/signonrequest/
 ---
 ## SignonRequest constructor
 
-Menginisialisasi instance baru dari[`SignonRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SignonRequest`](../../signonrequest).
 
 ```csharp
 public SignonRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

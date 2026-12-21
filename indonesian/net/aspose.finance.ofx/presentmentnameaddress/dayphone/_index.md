@@ -1,23 +1,23 @@
 ---
-title: PresentmentNameAddress.DayPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNameAddress Properti. Mendapat atau menyetel nomor telepon siang hari pelanggan.
+title: "TeleponSiang"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon siang hari pelanggan."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/presentmentnameaddress/dayphone/
 ---
 ## PresentmentNameAddress.DayPhone property
 
-Mendapat atau menyetel nomor telepon siang hari pelanggan.
+Mendapatkan atau mengatur nomor telepon siang hari pelanggan.
 
 ```csharp
 public string DayPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNameAddress](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

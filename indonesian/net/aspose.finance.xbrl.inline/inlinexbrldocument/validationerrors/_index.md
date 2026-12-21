@@ -1,24 +1,24 @@
 ---
-title: InlineXbrlDocument.ValidationErrors
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument Properti. Mendapat koleksiValidationError dalam dokumen XBRL sebaris.
+title: "ValidationErrors"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ValidationErroraspose.finance.xbrl.validator/validationerror di dokumen XBRL inline."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/validationerrors/
 ---
 ## InlineXbrlDocument.ValidationErrors property
 
-Mendapat koleksi[`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror/) dalam dokumen XBRL sebaris.
+Mendapatkan koleksi [`ValidationError`](../../../aspose.finance.xbrl.validator/validationerror) di dokumen XBRL inline.
 
 ```csharp
 public List<ValidationError> ValidationErrors { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [ValidationError](../../../aspose.finance.xbrl.validator/validationerror)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription Properti. Mendapat atau menetapkan singkatan nama bank.
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama singkat bank."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/name/
 ---
 ## ExtBankDescription.Name property
 
-Mendapat atau menetapkan singkatan nama bank.
+Mendapatkan atau mengatur nama singkat bank.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.IsValid
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Memeriksa apakah instance XBRL ini valid.
+title: "IsValid"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Memeriksa apakah instance XBRL ini valid."
 type: docs
 weight: 240
 url: /id/net/aspose.finance.xbrl/xbrlinstance/isvalid/
@@ -14,14 +14,14 @@ Memeriksa apakah instance XBRL ini valid.
 public bool IsValid()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jika valid, kembalikan benar, jika tidak salah.
+Jika valid, mengembalikan true, jika tidak false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

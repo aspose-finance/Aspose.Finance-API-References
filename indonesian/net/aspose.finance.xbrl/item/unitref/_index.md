@@ -1,24 +1,24 @@
 ---
-title: Item.UnitRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Item Properti. Mendapat atau mengatur referensi keUnit .
+title: "UnitRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur referensi ke Unitaspose.finance.xbrl/unit."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.xbrl/item/unitref/
 ---
 ## Item.UnitRef property
 
-Mendapat atau mengatur referensi ke[`Unit`](../../unit/) .
+Mendapatkan atau mengatur referensi ke [`Unit`](../../unit).
 
 ```csharp
 public Unit UnitRef { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Unit](../../unit/)
-* class [Item](../)
-* ruang nama [Aspose.Finance.Xbrl](../../item/)
-* perakitan [Aspose.Finance](../../../)
+* class [Unit](../../unit)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

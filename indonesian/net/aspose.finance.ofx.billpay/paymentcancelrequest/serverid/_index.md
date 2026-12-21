@@ -1,23 +1,23 @@
 ---
-title: PaymentCancelRequest.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentCancelRequest Properti. Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang dibatalkan.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID yang diberikan oleh server untuk pembayaran yang dibatalkan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/paymentcancelrequest/serverid/
 ---
 ## PaymentCancelRequest.ServerId property
 
-Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang dibatalkan.
+Mendapatkan atau mengatur ID yang diberikan oleh server untuk pembayaran yang dibatalkan.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentCancelRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentCancelRequest](../../paymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

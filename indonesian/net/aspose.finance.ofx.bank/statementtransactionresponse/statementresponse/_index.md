@@ -1,24 +1,24 @@
 ---
-title: StatementTransactionResponse.StatementResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransactionResponse Properti. Mendapat atau menyetelStatementResponse .
+title: "StatementResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur StatementResponseaspose.finance.ofx.bank/statementtransactionresponse/statementresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/statementtransactionresponse/statementresponse/
 ---
 ## StatementTransactionResponse.StatementResponse property
 
-Mendapat atau menyetel`StatementResponse` .
+Mendapatkan atau mengatur `StatementResponse`.
 
 ```csharp
 public StatementResponse StatementResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementResponse](../../statementresponse/)
-* class [StatementTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementResponse](../../statementresponse)
+* class [StatementTransactionResponse](../../statementtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

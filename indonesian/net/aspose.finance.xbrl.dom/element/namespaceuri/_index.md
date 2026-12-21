@@ -1,23 +1,23 @@
 ---
-title: Element.NamespaceURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element Properti. Mendapat URI namespace dari elemen.
+title: "NamespaceURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI namespace elemen."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.dom/element/namespaceuri/
 ---
 ## Element.NamespaceURI property
 
-Mendapat URI namespace dari elemen.
+Mendapatkan URI namespace elemen.
 
 ```csharp
 public override string NamespaceURI { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

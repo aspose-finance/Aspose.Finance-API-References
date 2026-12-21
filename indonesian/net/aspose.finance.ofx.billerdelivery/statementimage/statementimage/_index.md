@@ -1,23 +1,23 @@
 ---
-title: StatementImage.StatementImage
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementImage konstruktor. Menginisialisasi instance baru dariStatementImage kelas.
+title: "StatementImage"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas StatementImageaspose.finance.ofx.billerdelivery/statementimage."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/statementimage/statementimage/
 ---
 ## StatementImage constructor
 
-Menginisialisasi instance baru dari[`StatementImage`](../) kelas.
+Menginisialisasi instance baru dari kelas [`StatementImage`](../../statementimage).
 
 ```csharp
 public StatementImage()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementImage](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../statementimage/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../statementimage)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

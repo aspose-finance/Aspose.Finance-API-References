@@ -1,24 +1,24 @@
 ---
-title: PeriodToDate.Earnings
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PeriodToDate Properti. Mendapat atau menyetelEarnings .
+title: "Earnings"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Earningsaspose.finance.ofx.investment/periodtodate/earnings."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/periodtodate/earnings/
 ---
 ## PeriodToDate.Earnings property
 
-Mendapat atau menyetel`Earnings` .
+Mendapatkan atau mengatur `Earnings`.
 
 ```csharp
 public Earnings Earnings { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../../earnings/)
-* class [PeriodToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

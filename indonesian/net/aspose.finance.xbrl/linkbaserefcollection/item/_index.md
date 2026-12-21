@@ -1,32 +1,32 @@
 ---
-title: LinkbaseRefCollection.Item
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection Properti. MendapatLinkbaseRef item pada indeks yang ditentukan dalam koleksi.
+title: "Item"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan item LinkbaseRefaspose.finance.xbrl/linkbaseref pada indeks yang ditentukan dalam koleksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/item/
 ---
 ## LinkbaseRefCollection indexer
 
-Mendapat[`LinkbaseRef`](../../linkbaseref/) item pada indeks yang ditentukan dalam koleksi.
+Mendapatkan item [`LinkbaseRef`](../../linkbaseref) pada indeks yang ditentukan dalam koleksi.
 
 ```csharp
 public LinkbaseRef this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks elemen berbasis nol. |
+| indeks | Indeks berbasis nol dari elemen. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Elemen pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRef](../../linkbaseref/)
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.Address2
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollRequest Properti. Mendapat atau menyetel baris alamat 2.
+title: "Alamat2"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat 2."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.signup/enrollrequest/address2/
 ---
 ## EnrollRequest.Address2 property
 
-Mendapat atau menyetel baris alamat 2.
+Mendapatkan atau mengatur baris alamat 2.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: WireResponse.ConfirmationMessage
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau menyetel pesan konfirmasi.
+title: "PesanKonfirmasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pesan konfirmasi."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/confirmationmessage/
 ---
 ## WireResponse.ConfirmationMessage property
 
-Mendapat atau menyetel pesan konfirmasi.
+Mendapatkan atau mengatur pesan konfirmasi.
 
 ```csharp
 public string ConfirmationMessage { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

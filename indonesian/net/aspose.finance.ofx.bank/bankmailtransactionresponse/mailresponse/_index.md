@@ -1,24 +1,24 @@
 ---
-title: BankMailTransactionResponse.MailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankMailTransactionResponse Properti. Mendapat atau menyetelBankMailResponse atauCheckMailResponse atauDepositMailResponse .
+title: "MailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur BankMailResponseaspose.finance.ofx.bank/bankmailresponse atau CheckMailResponseaspose.finance.ofx.bank/checkmailresponse atau DepositMailResponseaspose.finance.ofx.bank/depositmailresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.bank/bankmailtransactionresponse/mailresponse/
 ---
 ## BankMailTransactionResponse.MailResponse property
 
-Mendapat atau menyetel[`BankMailResponse`](../../bankmailresponse/) atau[`CheckMailResponse`](../../checkmailresponse/) atau[`DepositMailResponse`](../../depositmailresponse/) .
+Mendapatkan atau mengatur [`BankMailResponse`](../../bankmailresponse) atau [`CheckMailResponse`](../../checkmailresponse) atau [`DepositMailResponse`](../../depositmailresponse).
 
 ```csharp
 public AbstractMailResponse MailResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMailResponse](../../abstractmailresponse/)
-* class [BankMailTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../bankmailtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractMailResponse](../../abstractmailresponse)
+* class [BankMailTransactionResponse](../../bankmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

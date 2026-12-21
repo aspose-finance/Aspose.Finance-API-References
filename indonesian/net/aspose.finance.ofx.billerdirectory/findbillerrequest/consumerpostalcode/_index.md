@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.ConsumerPostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapat atau mengatur kode pos pelanggan untuk memungkinkan server memfilter biller yang tidak melakukan bisnis di area pelanggan
+title: "ConsumerPostalCode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos pelanggan untuk memungkinkan server menyaring penagih yang tidak berbisnis di area pelanggan"
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/consumerpostalcode/
 ---
 ## FindBillerRequest.ConsumerPostalCode property
 
-Mendapat atau mengatur kode pos pelanggan, untuk memungkinkan server memfilter biller yang tidak melakukan bisnis di area pelanggan
+Mendapatkan atau mengatur kode pos pelanggan, untuk memungkinkan server menyaring penagih yang tidak berbisnis di area pelanggan.
 
 ```csharp
 public string ConsumerPostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

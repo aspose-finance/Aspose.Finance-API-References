@@ -1,14 +1,14 @@
 ---
-title: Class PositionOption
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.PositionOption kelas. Kelas opsi posisi investasi.
+title: "PositionOption"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas posisi investasi opsi."
 type: docs
 weight: 3400
 url: /id/net/aspose.finance.ofx.investment/positionoption/
 ---
 ## PositionOption class
 
-Kelas opsi posisi investasi.
+Kelas posisi investasi opsi.
 
 ```csharp
 public class PositionOption : AbstractPositionBase
@@ -16,21 +16,21 @@ public class PositionOption : AbstractPositionBase
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PositionOption](positionoption/)() | Menginisialisasi instance baru dari`PositionOption` kelas. |
+| [PositionOption](positionoption)() | Menginisialisasi instance baru dari kelas [`PositionOption`](../positionoption). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Mendapat atau menyetel[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [Secured](../../aspose.finance.ofx.investment/positionoption/secured/) { get; set; } | Mendapat atau menyetel bagaimana opsi diamankan. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Mendapatkan atau mengatur [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [Secured](../../aspose.finance.ofx.investment/positionoption/secured) { get; set; } | Mendapatkan atau mengatur cara opsi diamankan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

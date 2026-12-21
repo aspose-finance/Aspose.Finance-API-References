@@ -1,23 +1,23 @@
 ---
-title: WireTransferMessageSet.WireTransferMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireTransferMessageSet konstruktor. Menginisialisasi instance baru dariWireTransferMessageSet kelas.
+title: "WireTransferMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari WireTransferMessageSetaspose.finance.ofx.profile/wiretransfermessageset class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessageset/
 ---
 ## WireTransferMessageSet constructor
 
-Menginisialisasi instance baru dari[`WireTransferMessageSet`](../) kelas.
+Menginisialisasi instance baru dari [`WireTransferMessageSet`](../../wiretransfermessageset) class.
 
 ```csharp
 public WireTransferMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireTransferMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireTransferMessageSet](../../wiretransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

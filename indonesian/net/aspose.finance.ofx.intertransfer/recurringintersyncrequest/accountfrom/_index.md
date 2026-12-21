@@ -1,24 +1,24 @@
 ---
-title: RecurringInterSyncRequest.AccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringInterSyncRequest Properti. Mendapat atau mengatur dariBankAccount atauCreditCardAccount atauLoanAccount .
+title: "AkunDari"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur sumber dari BankAccountaspose.finance.ofx/bankaccount atau CreditCardAccountaspose.finance.ofx/creditcardaccount atau LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintersyncrequest/accountfrom/
 ---
 ## RecurringInterSyncRequest.AccountFrom property
 
-Mendapat atau mengatur dari[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) atau[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Mendapatkan atau mengatur sumber dari [`BankAccount`](../../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) atau [`LoanAccount`](../../../aspose.finance.ofx/loanaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [RecurringInterSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [RecurringInterSyncRequest](../../recurringintersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

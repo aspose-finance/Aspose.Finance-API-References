@@ -1,107 +1,65 @@
 ---
-title: OfxRequestDocument.OfxRequestDocument
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxRequestDocument konstruktor. Menginisialisasi instance baru dariOfxRequestDocument kelas.
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-Menginisialisasi instance baru dari[`OfxRequestDocument`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string) {#constructor_3}
+## OfxRequestDocument(string) {#constructor_1}
 
-Menginisialisasi instance baru dari[`OfxRequestDocument`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file ofx. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
-
----
-
-## OfxRequestDocument(Stream) {#constructor_1}
-
-Menginisialisasi instance baru dari[`OfxRequestDocument`](../) kelas.
-
-```csharp
-public OfxRequestDocument(Stream stream)
-```
-
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| stream | Stream | Aliran file ofx. |
-
-### Lihat juga
-
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string, LoadOptions) {#constructor_4}
+## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-Menginisialisasi instance baru dari[`OfxRequestDocument`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`OfxRequestDocument`](../../ofxrequestdocument).
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | fileName | String | Nama file ofx. |
-| options | LoadOptions | Opsi beban. |
+| options | LoadOptions | Opsi pemuatan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxRequestDocument(Stream, LoadOptions) {#constructor_2}
-
-Menginisialisasi instance baru dari[`OfxRequestDocument`](../) kelas.
-
-```csharp
-public OfxRequestDocument(Stream stream, LoadOptions options)
-```
-
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| stream | Stream | Aliran file. |
-| options | LoadOptions | Opsi beban. |
-
-### Lihat juga
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
-
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

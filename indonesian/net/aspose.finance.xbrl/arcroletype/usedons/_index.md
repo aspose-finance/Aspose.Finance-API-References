@@ -1,23 +1,23 @@
 ---
-title: ArcroleType.UsedOns
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ArcroleType Properti. Mendapat koleksi dari referensi yang digunakan diArcroleType .
+title: "UsedOns"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi from yang digunakan pada referensi dalam ArcroleTypeaspose.finance.xbrl/arcroletype."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/arcroletype/usedons/
 ---
 ## ArcroleType.UsedOns property
 
-Mendapat koleksi dari referensi yang digunakan di[`ArcroleType`](../) .
+Mendapatkan koleksi from yang digunakan pada referensi dalam [`ArcroleType`](../../arcroletype).
 
 ```csharp
 public List<string> UsedOns { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arcroletype/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* namespace [Aspose.Finance.Xbrl](../../arcroletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

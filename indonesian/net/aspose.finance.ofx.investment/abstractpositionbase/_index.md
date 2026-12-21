@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPositionBase
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.AbstractPositionBase kelas. Kelas dasar abstrak dari kelas terkait posisi investasi.
+title: "AbstractPositionBase"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk kelas yang terkait dengan posisi investasi."
 type: docs
 weight: 2670
 url: /id/net/aspose.finance.ofx.investment/abstractpositionbase/
 ---
 ## AbstractPositionBase class
 
-Kelas dasar abstrak dari kelas terkait posisi investasi.
+Kelas dasar abstrak untuk kelas yang terkait dengan posisi investasi.
 
 ```csharp
 public abstract class AbstractPositionBase
@@ -16,13 +16,13 @@ public abstract class AbstractPositionBase
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Mendapat atau menyetel[`InvestmentPosition`](./investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Mendapatkan atau mengatur [`InvestmentPosition`](./investmentposition). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

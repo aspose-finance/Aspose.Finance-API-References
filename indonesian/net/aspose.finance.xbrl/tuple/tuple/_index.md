@@ -1,28 +1,28 @@
 ---
-title: Tuple.Tuple
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tuple konstruktor. Menginisialisasi instance baru dariTuple kelas.
+title: "Tuple"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Tupleaspose.finance.xbrl/tuple."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/tuple/tuple/
 ---
 ## Tuple constructor
 
-Menginisialisasi instance baru dari[`Tuple`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Tuple`](../../tuple).
 
 ```csharp
 public Tuple(Concept concept)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| concept | Concept | Konsep yang didefinisikan di[`SchemaRef`](../../schemaref/) |
+| concept | Concept | Konsep didefinisikan dalam [`SchemaRef`](../../schemaref). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [Tuple](../)
-* ruang nama [Aspose.Finance.Xbrl](../../tuple/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Tuple](../../tuple)
+* namespace [Aspose.Finance.Xbrl](../../tuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

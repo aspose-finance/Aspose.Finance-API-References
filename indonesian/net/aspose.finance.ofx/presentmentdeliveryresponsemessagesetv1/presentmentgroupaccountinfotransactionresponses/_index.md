@@ -1,25 +1,25 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentGroupAccountInfoTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDeliveryResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariPresentmentGroupAccountInfoTransactionResponse .
+title: "PresentmentGroupAccountInfoTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PresentmentGroupAccountInfoTransactionResponseaspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentgroupaccountinfotransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentGroupAccountInfoTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`PresentmentGroupAccountInfoTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse).
 
 ```csharp
 public List<PresentmentGroupAccountInfoTransactionResponse> 
     PresentmentGroupAccountInfoTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentGroupAccountInfoTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentGroupAccountInfoTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

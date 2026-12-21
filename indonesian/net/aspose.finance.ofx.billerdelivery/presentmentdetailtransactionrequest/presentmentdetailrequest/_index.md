@@ -1,24 +1,24 @@
 ---
-title: PresentmentDetailTransactionRequest.PresentmentDetailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetailTransactionRequest Properti. Mendapat atau menyetelPresentmentDetailRequest .
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentDetailRequestaspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetailtransactionrequest/presentmentdetailrequest/
 ---
 ## PresentmentDetailTransactionRequest.PresentmentDetailRequest property
 
-Mendapat atau menyetel`PresentmentDetailRequest` .
+Mendapatkan atau mengatur `PresentmentDetailRequest`.
 
 ```csharp
 public PresentmentDetailRequest PresentmentDetailRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDetailRequest](../../presentmentdetailrequest/)
-* class [PresentmentDetailTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* class [PresentmentDetailTransactionRequest](../../presentmentdetailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

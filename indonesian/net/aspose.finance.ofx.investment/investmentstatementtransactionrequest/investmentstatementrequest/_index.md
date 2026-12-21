@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementTransactionRequest.InvestmentStatementRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementTransactionRequest Properti. Mendapat atau menyetelInvestmentStatementRequest .
+title: "InvestmentStatementRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InvestmentStatementRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest/investmentstatementrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentstatementtransactionrequest/investmentstatementrequest/
 ---
 ## InvestmentStatementTransactionRequest.InvestmentStatementRequest property
 
-Mendapat atau menyetel`InvestmentStatementRequest` .
+Mendapatkan atau mengatur `InvestmentStatementRequest`.
 
 ```csharp
 public InvestmentStatementRequest InvestmentStatementRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementRequest](../../investmentstatementrequest/)
-* class [InvestmentStatementTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementRequest](../../investmentstatementrequest)
+* class [InvestmentStatementTransactionRequest](../../investmentstatementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

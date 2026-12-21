@@ -1,24 +1,24 @@
 ---
-title: MFAChallengeTransactionRequest.MFAChallengeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallengeTransactionRequest Properti. Mendapat atau menyetelMFAChallengeRequest .
+title: "MFAChallengeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur MFAChallengeRequestaspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/mfachallengetransactionrequest/mfachallengerequest/
 ---
 ## MFAChallengeTransactionRequest.MFAChallengeRequest property
 
-Mendapat atau menyetel`MFAChallengeRequest` .
+Mendapatkan atau mengatur `MFAChallengeRequest`.
 
 ```csharp
 public MFAChallengeRequest MFAChallengeRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallengeRequest](../../mfachallengerequest/)
-* class [MFAChallengeTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* class [MFAChallengeTransactionRequest](../../mfachallengetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ImageRequest.ImageRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageRequest Properti. Mendapat atau menyetel pengidentifikasi gambar.
+title: "ImageRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi gambar."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.image/imagerequest/imageref/
 ---
 ## ImageRequest.ImageRef property
 
-Mendapat atau menyetel pengidentifikasi gambar.
+Mendapatkan atau mengatur pengidentifikasi gambar.
 
 ```csharp
 public string ImageRef { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

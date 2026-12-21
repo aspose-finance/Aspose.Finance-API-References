@@ -1,23 +1,23 @@
 ---
-title: FindBillerTransactionRequest.FindBillerTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerTransactionRequest konstruktor. Menginisialisasi instance baru dariFindBillerTransactionRequest kelas.
+title: "FindBillerTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas FindBillerTransactionRequestaspose.finance.ofx.billerdirectory/findbillertransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillertransactionrequest/findbillertransactionrequest/
 ---
 ## FindBillerTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`FindBillerTransactionRequest`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`FindBillerTransactionRequest`](../../findbillertransactionrequest).
 
 ```csharp
 public FindBillerTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerTransactionRequest](../../findbillertransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

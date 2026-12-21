@@ -1,23 +1,23 @@
 ---
-title: BuyMutualFund.RelateFITransactionID
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BuyMutualFund Properti. Mendapat atau mengatur transaksi terkait yang terkait dengan pertukaran reksa dana.
+title: "RelateFITransactionID"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur transaksi terkait yang berhubungan dengan pertukaran reksa dana."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/buymutualfund/relatefitransactionid/
 ---
 ## BuyMutualFund.RelateFITransactionID property
 
-Mendapat atau mengatur transaksi terkait yang terkait dengan pertukaran reksa dana.
+Mendapatkan atau mengatur transaksi terkait yang berhubungan dengan pertukaran reksa dana.
 
 ```csharp
 public string RelateFITransactionID { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BuyMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../buymutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* class [BuyMutualFund](../../buymutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../buymutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

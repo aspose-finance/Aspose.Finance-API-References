@@ -1,14 +1,14 @@
 ---
-title: Class LabelLink
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.LabelLink kelas. Kelas ini dimaksudkan untuk memuat hubungan antara Konsep dan dokumentasi tekstual serta label untuk konsep tersebut.
+title: "LabelLink"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini dimaksudkan untuk berisi hubungan antara Konsep serta dokumentasi tekstual dan label untuk konsep-konsep tersebut."
 type: docs
 weight: 7830
 url: /id/net/aspose.finance.xbrl/labellink/
 ---
 ## LabelLink class
 
-Kelas ini dimaksudkan untuk memuat hubungan antara Konsep dan dokumentasi tekstual serta label untuk konsep tersebut.
+Kelas ini dimaksudkan untuk berisi hubungan antara Konsep serta dokumentasi tekstual dan label untuk konsep-konsep tersebut.
 
 ```csharp
 public class LabelLink
@@ -16,16 +16,16 @@ public class LabelLink
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs/) { get; } | Mendapat koleksi[`LabelArc`](../labelarc/) . |
-| [Labels](../../aspose.finance.xbrl/labellink/labels/) { get; } | Mendapat koleksi[`Label`](../label/) . |
-| [Locators](../../aspose.finance.xbrl/labellink/locators/) { get; } | Mendapat koleksi[`Loc`](../loc/) . |
-| [Role](../../aspose.finance.xbrl/labellink/role/) { get; set; } | Mendapat atau menetapkan peran. |
+| [LabelArcs](../../aspose.finance.xbrl/labellink/labelarcs) { get; } | Mendapatkan koleksi [`LabelArc`](../labelarc). |
+| [Labels](../../aspose.finance.xbrl/labellink/labels) { get; } | Mendapatkan koleksi [`Label`](../label). |
+| [Locators](../../aspose.finance.xbrl/labellink/locators) { get; } | Mendapatkan koleksi [`Loc`](../loc). |
+| [Role](../../aspose.finance.xbrl/labellink/role) { get; set; } | Mendapatkan atau mengatur peran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

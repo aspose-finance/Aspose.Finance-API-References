@@ -1,23 +1,23 @@
 ---
-title: InvestmentPosition.DatePriceAsOf
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentPosition Properti. Mendapat atau menetapkan tanggal dan waktu harga satuan dan nilai pasar serta basis biaya.
+title: "DatePriceAsOf"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu harga satuan serta nilai pasar dan basis biaya."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/investmentposition/datepriceasof/
 ---
 ## InvestmentPosition.DatePriceAsOf property
 
-Mendapat atau menetapkan tanggal dan waktu harga satuan dan nilai pasar, serta basis biaya.
+Mendapatkan atau mengatur tanggal dan waktu harga satuan serta nilai pasar, dan basis biaya.
 
 ```csharp
 public string DatePriceAsOf { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentPosition](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

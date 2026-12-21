@@ -1,14 +1,14 @@
 ---
-title: Enum UsProductEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.UsProductEnum enum. mengelompokkan akun menurut jenis akunnya.
+title: "UsProductEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "klasifikasikan akun berdasarkan tipe akun mereka."
 type: docs
 weight: 6330
 url: /id/net/aspose.finance.ofx/usproductenum/
 ---
 ## UsProductEnum enumeration
 
-mengelompokkan akun menurut jenis akunnya.
+klasifikasikan akun berdasarkan tipe akun mereka.
 
 ```csharp
 public enum UsProductEnum
@@ -16,23 +16,23 @@ public enum UsProductEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Item401K | `0` | Akun 401(K) |
-| Item403B | `1` | Akun 403(B) |
-| IRA | `2` | Akun IRA |
-| KEOGH | `3` | Keogh (Pembelian Uang/Bagi Hasil) |
-| OTHER | `4` | Jenis akun lainnya |
-| SARSEP | `5` | Pengurangan Gaji Rencana Pensiun Majikan yang Disederhanakan |
-| SIMPLE | `6` | Rencana Pencocokan Insentif Tabungan untuk karyawan |
-| NORMAL | `7` | Akun biasa |
-| TDA | `8` | Anuitas Pajak Tangguhan |
+| Item401K | `0` | Sebuah akun 401(K) |
+| Item403B | `1` | Sebuah akun 403(B) |
+| IRA | `2` | Sebuah akun IRA |
+| KEOGH | `3` | Keogh (Pembelian Uang/Bagian Keuntungan) |
+| OTHER | `4` | Jenis akun lain |
+| SARSEP | `5` | Rencana Pensiun Majikan Sederhana dengan Pengurangan Gaji |
+| SIMPLE | `6` | Rencana Pencocokan Insentif Tabungan bagi karyawan |
+| NORMAL | `7` | Akun reguler |
+| TDA | `8` | Anuitas Ditangguhkan Pajak |
 | TRUST | `9` | Kepercayaan (termasuk UTMA) |
 | UGMA | `10` | Akun kustodian |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Tax1099OID_V100.StateTaxWithheld
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099OID_V100 Properti. Mendapat atau menetapkan pemotongan pajak pendapatan negara.
+title: "StateTaxWithheld"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pajak penghasilan negara yang dipotong."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx.tax1099/tax1099oid_v100/statetaxwithheld/
 ---
 ## Tax1099OID_V100.StateTaxWithheld property
 
-Mendapat atau menetapkan pemotongan pajak pendapatan negara.
+Mendapatkan atau mengatur pajak penghasilan negara yang dipotong.
 
 ```csharp
 public string StateTaxWithheld { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099OID_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

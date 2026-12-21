@@ -1,23 +1,23 @@
 ---
-title: IntraResponse.ReferenceServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraResponse Properti. Mendapat atau menetapkan ID server referensi. Jika respons dihasilkan oleh model transfer berulang ID ini mereferensikannya.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID server referensi. Jika respons dihasilkan oleh model transfer berulang, ID ini merujuk kepadanya."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.bank/intraresponse/referenceserverid/
 ---
 ## IntraResponse.ReferenceServerId property
 
-Mendapat atau menetapkan ID server referensi. Jika respons dihasilkan oleh model transfer berulang, ID ini mereferensikannya.
+Mendapatkan atau mengatur ID server referensi. Jika respons dihasilkan oleh model transfer berulang, ID ini merujuk padanya.
 
 ```csharp
 public string ReferenceServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

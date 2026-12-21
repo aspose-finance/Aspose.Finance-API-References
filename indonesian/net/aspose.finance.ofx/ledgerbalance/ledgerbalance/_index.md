@@ -1,23 +1,23 @@
 ---
-title: LedgerBalance.LedgerBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LedgerBalance konstruktor. Menginisialisasi instance baru dariLedgerBalance kelas.
+title: "LedgerBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas LedgerBalanceaspose.finance.ofx/ledgerbalance."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/ledgerbalance/ledgerbalance/
 ---
 ## LedgerBalance constructor
 
-Menginisialisasi instance baru dari[`LedgerBalance`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LedgerBalance`](../../ledgerbalance).
 
 ```csharp
 public LedgerBalance()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LedgerBalance](../)
-* ruang nama [Aspose.Finance.Ofx](../../ledgerbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [LedgerBalance](../../ledgerbalance)
+* namespace [Aspose.Finance.Ofx](../../ledgerbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

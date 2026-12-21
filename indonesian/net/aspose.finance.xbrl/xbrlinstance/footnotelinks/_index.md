@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.FootnoteLinks
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance Properti. Mendapat atau menyetel koleksi dariFootnoteLink objek dalam instance XBRL.
+title: "FootnoteLinks"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi objek FootnoteLinkaspose.finance.xbrl/footnotelink dalam instance XBRL."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/xbrlinstance/footnotelinks/
 ---
 ## XbrlInstance.FootnoteLinks property
 
-Mendapat atau menyetel koleksi dari[`FootnoteLink`](../../footnotelink/) objek dalam instance XBRL.
+Mendapatkan atau mengatur koleksi objek [`FootnoteLink`](../../footnotelink) dalam instance XBRL.
 
 ```csharp
 public List<FootnoteLink> FootnoteLinks { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FootnoteLink](../../footnotelink/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

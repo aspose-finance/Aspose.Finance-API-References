@@ -1,7 +1,7 @@
 ---
-title: Class License
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.License kelas. Menyediakan metode untuk melisensikan komponen.
+title: "Lisensi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menyediakan metode untuk melisensikan komponen."
 type: docs
 weight: 10
 url: /id/net/aspose.finance/license/
@@ -16,20 +16,20 @@ public class License
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [License](license/)() | Menginisialisasi instance baru dari kelas ini. |
+| [License](license)() | Menginisialisasi instance baru dari kelas ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SetLicense](../../aspose.finance/license/setlicense/#setlicense)(Stream) | Lisensi komponen. |
-| [SetLicense](../../aspose.finance/license/setlicense/#setlicense_1)(string) | Lisensi komponen. |
+| [SetLicense](../../aspose.finance/license/setlicense#setlicense)(Stream) | Memberi lisensi pada komponen. |
+| [SetLicense](../../aspose.finance/license/setlicense#setlicense_1)(string) | Memberi lisensi pada komponen. |
 
 ### Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi  komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri, lalu di sumber daya tertanam rakitan pemanggil.
+Dalam contoh ini, akan dicoba untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -51,9 +51,9 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance](../../aspose.finance/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance](../../aspose.finance)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

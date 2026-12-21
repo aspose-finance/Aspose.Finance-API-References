@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDeliveryId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDeliveryId kelas. Kelas ini mengidentifikasi contoh pengiriman tagihan dan menyarankan saat tagihan terlihat.
+title: "PresentmentDeliveryId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini mengidentifikasi contoh pengiriman tagihan dan menunjukkan kapan tagihan tersebut dilihat."
 type: docs
 weight: 1610
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/
 ---
 ## PresentmentDeliveryId class
 
-Kelas ini mengidentifikasi contoh pengiriman tagihan dan menyarankan saat tagihan terlihat.
+Kelas ini mengidentifikasi contoh pengiriman tagihan dan menunjukkan kapan tagihan tersebut dilihat.
 
 ```csharp
 public class PresentmentDeliveryId
@@ -16,21 +16,21 @@ public class PresentmentDeliveryId
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDeliveryId](presentmentdeliveryid/)() | Menginisialisasi instance baru dari`PresentmentDeliveryId` kelas. |
+| [PresentmentDeliveryId](presentmentdeliveryid)() | Menginisialisasi instance baru dari kelas [`PresentmentDeliveryId`](../presentmentdeliveryid). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/) { get; set; } | Mendapat atau menetapkan tagihan dari biller yang diberikan |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
-| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate/) { get; set; } | Mendapat atau mengatur tanggal dan waktu di mana tagihan dibuat tersedia untuk klien pemohon. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid) { get; set; } | Mendapatkan atau mengatur tagihan dari penagih yang diberikan. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/presentmentaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount). |
+| [SeenDate](../../aspose.finance.ofx.billerdelivery/presentmentdeliveryid/seendate) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu ketika tagihan tersedia bagi klien peminta. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

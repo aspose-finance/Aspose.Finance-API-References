@@ -1,33 +1,33 @@
 ---
-title: XbrlInstance.GetConceptByLoc
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat konsep dari locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep berdasarkan penentu."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getconceptbyloc/
 ---
 ## XbrlInstance.GetConceptByLoc method
 
-Mendapat konsep dari locator.
+Mendapatkan konsep berdasarkan penentu.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| loc | Loc | Pencari lokasi |
+| loc | Loc | Penunjuk |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

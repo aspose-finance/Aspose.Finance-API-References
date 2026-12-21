@@ -1,23 +1,23 @@
 ---
-title: Earnings.Rollover
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan penghasilan rollover.
+title: "Rollover"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pendapatan rollover."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.investment/earnings/rollover/
 ---
 ## Earnings.Rollover property
 
-Mendapat atau menetapkan penghasilan rollover.
+Mendapatkan atau mengatur pendapatan rollover.
 
 ```csharp
 public string Rollover { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

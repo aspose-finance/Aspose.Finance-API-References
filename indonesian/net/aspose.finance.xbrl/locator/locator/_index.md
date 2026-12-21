@@ -1,23 +1,23 @@
 ---
-title: Locator.Locator
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Locator konstruktor. Menginisialisasi instance baru dariLocator kelas.
+title: "Locator"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas Locatoraspose.finance.xbrl/locator."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/locator/locator/
 ---
 ## Locator constructor
 
-Menginisialisasi instance baru dari[`Locator`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Locator`](../../locator).
 
 ```csharp
 public Locator()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Locator](../)
-* ruang nama [Aspose.Finance.Xbrl](../../locator/)
-* perakitan [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

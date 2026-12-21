@@ -1,7 +1,7 @@
 ---
-title: Enum AssetClassEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.AssetClassEnum enum. Enum kelas aset.
+title: "AssetClassEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum kelas aset."
 type: docs
 weight: 5020
 url: /id/net/aspose.finance.ofx.securitieslist/assetclassenum/
@@ -16,19 +16,19 @@ public enum AssetClassEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| DOMESTICBOND | `0` | Kelas aset Obligasi Domestik terdiri dari obligasi pemerintah atau korporasi yang diterbitkan di Amerika Serikat |
-| INTLBOND | `1` | Kelas aset Obligasi Internasional terdiri dari obligasi pemerintah atau korporasi yang diterbitkan di luar negeri atau Amerika Serikat. |
-| LARGESTOCK | `2` | Kelas aset Saham Kapitalisasi Besar terdiri dari saham untuk perusahaan AS dengan kapitalisasi pasar $2 miliar atau lebih. |
-| SMALLSTOCK | `3` | Kelas aset Saham Kapitalisasi Kecil terdiri dari saham untuk perusahaan AS dengan kapitalisasi pasar sekitar $100 juta hingga $2 miliar. |
-| INTLSTOCK | `4` | Kelas aset Saham Internasional terdiri dari saham yang diperdagangkan secara publik untuk perusahaan yang berbasis di luar negeri. |
-| MONEYMRKT | `5` | Kelas aset Pasar Uang terdiri dari investasi jangka pendek yang stabil yang memberikan pendapatan yang naik dan turun dengan suku bunga jangka pendek. |
-| OTHER | `6` | Kelas aset lainnya terdiri dari investasi yang tidak sesuai dengan kelas aset lainnya. |
+| DOMESTICBOND | `0` | Kelas aset Domestic Bonds terdiri dari obligasi pemerintah atau korporasi yang diterbitkan di Amerika Serikat |
+| INTLBOND | `1` | Kelas aset International Bonds terdiri dari obligasi pemerintah atau korporasi yang diterbitkan di negara asing atau Amerika Serikat. |
+| LARGESTOCK | `2` | Kelas aset Large Cap Stocks terdiri dari saham untuk perusahaan AS dengan kapitalisasi pasar sebesar $2 miliar atau lebih. |
+| SMALLSTOCK | `3` | Kelas aset Small Cap Stocks terdiri dari saham untuk perusahaan AS dengan kapitalisasi pasar sekitar $100 juta hingga $2 miliar. |
+| INTLSTOCK | `4` | Kelas aset International Stocks terdiri dari saham yang diperdagangkan secara publik untuk perusahaan yang berbasis di negara asing. |
+| MONEYMRKT | `5` | Kelas aset Money Market terdiri dari investasi jangka pendek yang stabil, yang memberikan pendapatan yang naik turun seiring suku bunga jangka pendek. |
+| OTHER | `6` | Kelas aset Other terdiri dari investasi yang tidak termasuk dalam kelas aset lainnya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

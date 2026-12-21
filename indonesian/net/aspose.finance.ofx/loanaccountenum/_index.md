@@ -1,14 +1,14 @@
 ---
-title: Enum LoanAccountEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanAccountEnum enum. Jenis akun pinjaman enum
+title: "LoanAccountEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe akun pinjaman"
 type: docs
 weight: 4040
 url: /id/net/aspose.finance.ofx/loanaccountenum/
 ---
 ## LoanAccountEnum enumeration
 
-Jenis akun pinjaman enum
+Enum tipe akun pinjaman
 
 ```csharp
 public enum LoanAccountEnum
@@ -16,7 +16,7 @@ public enum LoanAccountEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | AUTO | `0` | Pinjaman Mobil |
 | CONSUMER | `1` | Pinjaman Konsumen |
@@ -28,9 +28,9 @@ public enum LoanAccountEnum
 | CONSTR | `7` | Pinjaman Konstruksi |
 | HOMEEQUITY | `8` | Pinjaman Ekuitas Rumah |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

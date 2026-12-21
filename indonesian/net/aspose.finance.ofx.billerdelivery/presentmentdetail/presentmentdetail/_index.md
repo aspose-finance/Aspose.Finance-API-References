@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetail.PresentmentDetail
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetail konstruktor. Menginisialisasi instance baru dariPresentmentDetail kelas.
+title: "PresentmentDetail"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari PresentmentDetailaspose.finance.ofx.billerdelivery/presentmentdetail kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentdetail/
 ---
 ## PresentmentDetail constructor
 
-Menginisialisasi instance baru dari[`PresentmentDetail`](../) kelas.
+Menginisialisasi instance baru dari [`PresentmentDetail`](../../presentmentdetail) kelas.
 
 ```csharp
 public PresentmentDetail()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDetail](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDetail](../../presentmentdetail)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

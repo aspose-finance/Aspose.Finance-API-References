@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellDebt.OpenOrderSellDebt
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellDebt konstruktor. Menginisialisasi instance baru dariOpenOrderSellDebt kelas.
+title: "OpenOrderSellDebt"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari OpenOrderSellDebtaspose.finance.ofx.investment/openorderselldebt class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/openorderselldebt/openorderselldebt/
 ---
 ## OpenOrderSellDebt constructor
 
-Menginisialisasi instance baru dari[`OpenOrderSellDebt`](../) kelas.
+Menginisialisasi instance baru dari [`OpenOrderSellDebt`](../../openorderselldebt) class.
 
 ```csharp
 public OpenOrderSellDebt()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OpenOrderSellDebt](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openorderselldebt/)
-* perakitan [Aspose.Finance](../../../)
+* class [OpenOrderSellDebt](../../openorderselldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderselldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

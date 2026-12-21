@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.Memo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau menyetel informasi tambahan.
+title: "Memo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi tambahan."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/memo/
 ---
 ## LoanStatementTransaction.Memo property
 
-Mendapat atau menyetel informasi tambahan.
+Mendapatkan atau mengatur informasi tambahan.
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

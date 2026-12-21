@@ -1,24 +1,24 @@
 ---
-title: ImageTransactionRequest.ImageRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageTransactionRequest Properti. Mendapat atau menyetelImageRequest .
+title: "ImageRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ImageRequestaspose.finance.ofx.image/imagetransactionrequest/imagerequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.image/imagetransactionrequest/imagerequest/
 ---
 ## ImageTransactionRequest.ImageRequest property
 
-Mendapat atau menyetel`ImageRequest` .
+Mendapatkan atau mengatur `ImageRequest`.
 
 ```csharp
 public ImageRequest ImageRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageRequest](../../imagerequest/)
-* class [ImageTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Image](../../imagetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* class [ImageTransactionRequest](../../imagetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

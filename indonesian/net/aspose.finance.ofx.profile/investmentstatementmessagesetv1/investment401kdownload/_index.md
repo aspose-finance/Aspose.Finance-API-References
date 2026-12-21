@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementMessageSetV1.Investment401KDownload
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementMessageSetV1 Properti. Mendapatkan atau menyetel apakah server FI mengunduh informasi akun 401k.
+title: "Investment401KDownload"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah server FI mengunduh informasi akun 401k."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investment401kdownload/
 ---
 ## InvestmentStatementMessageSetV1.Investment401KDownload property
 
-Mendapatkan atau menyetel apakah server FI mengunduh informasi akun 401(k).
+Mendapatkan atau mengatur apakah server FI mengunduh informasi akun 401(k).
 
 ```csharp
 public bool Investment401KDownload { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

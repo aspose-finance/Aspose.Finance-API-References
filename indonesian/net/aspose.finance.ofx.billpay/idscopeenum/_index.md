@@ -1,14 +1,14 @@
 ---
-title: Enum IdScopeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.IdScopeEnum enum. jenis cakupan ID penerima pembayaran enum.
+title: "IdScopeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe ruang lingkup payee ID."
 type: docs
 weight: 940
 url: /id/net/aspose.finance.ofx.billpay/idscopeenum/
 ---
 ## IdScopeEnum enumeration
 
-jenis cakupan ID penerima pembayaran enum.
+Enum tipe ruang lingkup payee ID.
 
 ```csharp
 public enum IdScopeEnum
@@ -16,14 +16,14 @@ public enum IdScopeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| GLOBAL | `0` | ID Penerima Pembayaran berlaku di seluruh sistem pembayaran. |
-| USER | `1` | ID penerima pembayaran valid dengan semua akun FI yang disiapkan untuk akun pembayaran pengguna. |
+| GLOBAL | `0` | ID Penerima valid di seluruh sistem pembayaran. |
+| USER | `1` | ID penerima valid dengan semua akun FI yang disiapkan untuk akun pembayaran pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

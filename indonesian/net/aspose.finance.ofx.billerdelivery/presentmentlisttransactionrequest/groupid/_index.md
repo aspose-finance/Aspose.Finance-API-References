@@ -1,23 +1,23 @@
 ---
-title: PresentmentListTransactionRequest.GroupId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListTransactionRequest Properti. Mendapat atau menyetel id grup.
+title: "GroupId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID grup."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/groupid/
 ---
 ## PresentmentListTransactionRequest.GroupId property
 
-Mendapat atau menyetel id grup.
+Mendapatkan atau mengatur ID grup.
 
 ```csharp
 public string GroupId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

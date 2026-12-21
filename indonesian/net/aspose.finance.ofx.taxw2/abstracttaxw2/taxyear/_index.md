@@ -1,23 +1,23 @@
 ---
-title: AbstractTaxW2.TaxYear
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractTaxW2 Properti. Mendapat atau menetapkan tahun pajak formulir ini dalam format YYYY.
+title: "TaxYear"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tahun pajak dari formulir ini dalam format YYYY."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.taxw2/abstracttaxw2/taxyear/
 ---
 ## AbstractTaxW2.TaxYear property
 
-Mendapat atau menetapkan tahun pajak formulir ini, dalam format “YYYY”.
+Mendapatkan atau mengatur tahun pajak formulir ini, dalam format “YYYY”.
 
 ```csharp
 public string TaxYear { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTaxW2](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../abstracttaxw2/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractTaxW2](../../abstracttaxw2)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../abstracttaxw2)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

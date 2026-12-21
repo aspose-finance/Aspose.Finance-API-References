@@ -1,24 +1,24 @@
 ---
-title: Split.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Split Properti. Mendapat atau menyetelCurrency .
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Currencyaspose.finance.ofx.investment/split/currency."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/split/currency/
 ---
 ## Split.Currency property
 
-Mendapat atau menyetel`Currency` .
+Mendapatkan atau mengatur `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Split](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../split/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

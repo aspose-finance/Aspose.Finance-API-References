@@ -1,27 +1,27 @@
 ---
-title: InlineXbrlDocument.IsValid
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mengecek apakah dokumen inlince XBRL ini valid.
+title: "IsValid"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Memeriksa apakah dokumen XBRL inline ini valid."
 type: docs
 weight: 250
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/isvalid/
 ---
 ## InlineXbrlDocument.IsValid method
 
-Mengecek apakah dokumen inlince XBRL ini valid.
+Memeriksa apakah dokumen XBRL inline ini valid.
 
 ```csharp
 public bool IsValid()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jika valid, kembalikan benar, jika tidak salah.
+Jika valid, mengembalikan true, jika tidak false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

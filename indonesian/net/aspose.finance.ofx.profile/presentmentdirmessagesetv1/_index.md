@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentDirMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.PresentmentDirMessageSetV1 kelas. Versi 1 set pesan direktori biller.
+title: "PresentmentDirMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan direktori penagih."
 type: docs
 weight: 4650
 url: /id/net/aspose.finance.ofx.profile/presentmentdirmessagesetv1/
 ---
 ## PresentmentDirMessageSetV1 class
 
-Versi 1 set pesan direktori biller.
+Versi 1 dari set pesan direktori penagih.
 
 ```csharp
 public class PresentmentDirMessageSetV1 : AbstractMessageSetVersion
@@ -16,21 +16,21 @@ public class PresentmentDirMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1/)() | Menginisialisasi instance baru dari`PresentmentDirMessageSetV1` kelas. |
+| [PresentmentDirMessageSetV1](presentmentdirmessagesetv1)() | Menginisialisasi instance baru dari kelas [`PresentmentDirMessageSetV1`](../presentmentdirmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile/) { get; set; } | Mendapat atau menyetel[`PresentmentDirProfile`](./presentmentdirprofile/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [PresentmentDirProfile](../../aspose.finance.ofx.profile/presentmentdirmessagesetv1/presentmentdirprofile) { get; set; } | Mendapatkan atau mengatur [`PresentmentDirProfile`](./presentmentdirprofile). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

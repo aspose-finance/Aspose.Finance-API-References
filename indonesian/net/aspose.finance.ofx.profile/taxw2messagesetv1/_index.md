@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2MessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.TaxW2MessageSetV1 kelas. Versi 1 set pesan pajak W2.
+title: "TaxW2MessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan pajak W2."
 type: docs
 weight: 4910
 url: /id/net/aspose.finance.ofx.profile/taxw2messagesetv1/
 ---
 ## TaxW2MessageSetV1 class
 
-Versi 1 set pesan pajak W2.
+Versi 1 dari set pesan pajak W2.
 
 ```csharp
 public class TaxW2MessageSetV1 : AbstractMessageSetVersion
@@ -16,22 +16,22 @@ public class TaxW2MessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TaxW2MessageSetV1](taxw2messagesetv1/)() | Menginisialisasi instance baru dari`TaxW2MessageSetV1` kelas. |
+| [TaxW2MessageSetV1](taxw2messagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`TaxW2MessageSetV1`](../taxw2messagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [TaxW2Download](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download/) { get; set; } | Mendapat atau menyetel apakah server mendukung pengunduhan formulir pajak W2. |
-| [TaxYearSupporteds](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds/) { get; set; } | Mendapatkan atau menyetel tahun yang didukung untuk unduhan W2 untuk server ini. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [TaxW2Download](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxw2download) { get; set; } | Mendapatkan atau mengatur apakah server mendukung pengunduhan formulir pajak W2. |
+| [TaxYearSupporteds](../../aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds) { get; set; } | Mendapatkan atau mengatur tahun-tahun yang didukung untuk pengunduhan W2 pada server ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class RecurringPaymentResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentResponse kelas. Kelas respons pembayaran berulang.
+title: "RecurringPaymentResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pembayaran berulang."
 type: docs
 weight: 1330
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/
@@ -16,27 +16,27 @@ public class RecurringPaymentResponse : AbstractRecurringPaymentResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringPaymentResponse](recurringpaymentresponse/)() | Menginisialisasi instance baru dari`RecurringPaymentResponse` kelas. |
+| [RecurringPaymentResponse](recurringpaymentresponse)() | Menginisialisasi sebuah instance baru dari kelas [`RecurringPaymentResponse`](../recurringpaymentresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.billpay/recurringpaymentresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default untuk Respons Pembayaran Berulang. |
-| [ExtendedPayee](../../aspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee/) { get; set; } | Mendapat atau menyetel[`ExtendedPayee`](./extendedpayee/) . |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentresponse/finalamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran akhir. |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentresponse/initialamount/) { get; set; } | Mendapat atau menetapkan jumlah pembayaran awal. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/recurringpaymentresponse/payeelistid/) { get; set; } | Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentresponse/paymentinfo/) { get; set; } | Mendapat atau menyetel[`PaymentInfo`](./paymentinfo/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentresponse/recurringinstructions/) { get; set; } | Mendapat atau menyetel[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan server untuk transaksi ini. |
+| [Currency](../../aspose.finance.ofx.billpay/recurringpaymentresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default untuk Recurring Payment Response. |
+| [ExtendedPayee](../../aspose.finance.ofx.billpay/recurringpaymentresponse/extendedpayee) { get; set; } | Mendapatkan atau mengatur [`ExtendedPayee`](./extendedpayee). |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentresponse/finalamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran akhir. |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentresponse/initialamount) { get; set; } | Mendapatkan atau mengatur jumlah pembayaran awal. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/recurringpaymentresponse/payeelistid) { get; set; } | Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentresponse/paymentinfo) { get; set; } | Mendapatkan atau mengatur [`PaymentInfo`](./paymentinfo). |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentresponse/recurringinstructions) { get; set; } | Mendapatkan atau mengatur [`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentResponse](../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

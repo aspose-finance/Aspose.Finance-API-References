@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.PaymentDueDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanPaymentAmount Properti. Mendapat atau menetapkan tanggal jatuh tempo pembayaran berikutnya
+title: "PaymentDueDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal jatuh tempo pembayaran berikutnya"
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/loanpaymentamount/paymentduedate/
 ---
 ## LoanPaymentAmount.PaymentDueDate property
 
-Mendapat atau menetapkan tanggal jatuh tempo pembayaran berikutnya
+Mendapatkan atau mengatur tanggal jatuh tempo pembayaran berikutnya
 
 ```csharp
 public string PaymentDueDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanPaymentAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

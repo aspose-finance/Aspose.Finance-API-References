@@ -1,23 +1,23 @@
 ---
-title: Tax1099R_V100.GrossDistribution
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099R_V100 Properti. Mendapat atau mengatur distribusi kotor.
+title: "GrossDistribution"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur distribusi bruto."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.tax1099/tax1099r_v100/grossdistribution/
 ---
 ## Tax1099R_V100.GrossDistribution property
 
-Mendapat atau mengatur distribusi kotor.
+Mendapatkan atau mengatur distribusi bruto.
 
 ```csharp
 public string GrossDistribution { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099R_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

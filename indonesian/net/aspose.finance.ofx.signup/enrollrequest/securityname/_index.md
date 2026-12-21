@@ -1,23 +1,23 @@
 ---
-title: EnrollRequest.SecurityName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollRequest Properti. Mendapat atau menetapkan nama gadis ibu atau yang setara.
+title: "SecurityName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama gadis ibu atau setara."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.signup/enrollrequest/securityname/
 ---
 ## EnrollRequest.SecurityName property
 
-Mendapat atau menetapkan nama gadis ibu atau yang setara.
+Mendapatkan atau mengatur nama gadis ibu atau setara.
 
 ```csharp
 public string SecurityName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EnrollRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

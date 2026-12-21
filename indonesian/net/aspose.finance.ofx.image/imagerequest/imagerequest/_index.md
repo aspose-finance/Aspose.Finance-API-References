@@ -1,23 +1,23 @@
 ---
-title: ImageRequest.ImageRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageRequest konstruktor. Menginisialisasi instance baru dariImageRequest kelas.
+title: "ImageRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ImageRequestaspose.finance.ofx.image/imagerequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.image/imagerequest/imagerequest/
 ---
 ## ImageRequest constructor
 
-Menginisialisasi instance baru dari[`ImageRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ImageRequest`](../../imagerequest).
 
 ```csharp
 public ImageRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Image](../../imagerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageRequest](../../imagerequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

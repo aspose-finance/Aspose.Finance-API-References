@@ -1,7 +1,7 @@
 ---
-title: Class BillTableStructureResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureResponse kelas. Kelas respons struktur tabel.
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons struktur tabel."
 type: docs
 weight: 1540
 url: /id/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/
@@ -16,21 +16,21 @@ public class BillTableStructureResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillTableStructureResponse](billtablestructureresponse/)() | Menginisialisasi instance baru dari`BillTableStructureResponse` kelas. |
+| [BillTableStructureResponse](billtablestructureresponse)() | Menginisialisasi instance baru dari kelas [`BillTableStructureResponse`](../billtablestructureresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype/) { get; set; } | Mendapat atau menyetel tipe tabel. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid/) { get; set; } | Mendapat atau menetapkan pengidentifikasi pernyataan. |
-| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions/) { get; set; } | Mendapat atau menyetel koleksi dari[`ColumnDefinition`](../columndefinition/) . |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billdetailtabletype) { get; set; } | Mendapatkan atau mengatur tipe tabel. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid) { get; set; } | Mendapatkan atau mengatur pengidentifikasi pernyataan. |
+| [ColumnDefinitions](../../aspose.finance.ofx.billerdelivery/billtablestructureresponse/columndefinitions) { get; set; } | Mendapatkan atau mengatur koleksi [`ColumnDefinition`](../columndefinition). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

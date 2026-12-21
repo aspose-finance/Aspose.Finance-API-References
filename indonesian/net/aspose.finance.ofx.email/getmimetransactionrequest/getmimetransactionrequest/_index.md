@@ -1,23 +1,23 @@
 ---
-title: GetMimeTransactionRequest.GetMimeTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GetMimeTransactionRequest konstruktor. Menginisialisasi instance baru dariGetMimeTransactionRequest kelas.
+title: "GetMimeTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas GetMimeTransactionRequestaspose.finance.ofx.email/getmimetransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.email/getmimetransactionrequest/getmimetransactionrequest/
 ---
 ## GetMimeTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`GetMimeTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`GetMimeTransactionRequest`](../../getmimetransactionrequest).
 
 ```csharp
 public GetMimeTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GetMimeTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../getmimetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [GetMimeTransactionRequest](../../getmimetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class LoanRateType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanRateType kelas. Kelas tingkat pinjaman.
+title: "LoanRateType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas suku bunga pinjaman."
 type: docs
 weight: 4120
 url: /id/net/aspose.finance.ofx/loanratetype/
 ---
 ## LoanRateType class
 
-Kelas tingkat pinjaman.
+Kelas suku bunga pinjaman.
 
 ```csharp
 public class LoanRateType
@@ -16,21 +16,21 @@ public class LoanRateType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanRateType](loanratetype/)() | Menginisialisasi instance baru dari`LoanRateType` kelas. |
+| [LoanRateType](loanratetype)() | Menginisialisasi sebuah instance baru dari kelas [`LoanRateType`](../loanratetype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof/) { get; set; } | Mendapat atau menetapkan tanggal dan waktu suku bunga saat ini. |
-| [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate/) { get; set; } | Mendapat atau menetapkan suku bunga pinjaman saat ini. |
-| [RateType](../../aspose.finance.ofx/loanratetype/ratetype/) { get; set; } | Mendapat atau menetapkan jenis tarif. |
+| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu suku bunga saat ini. |
+| [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate) { get; set; } | Mendapatkan atau mengatur suku bunga pinjaman saat ini. |
+| [RateType](../../aspose.finance.ofx/loanratetype/ratetype) { get; set; } | Mendapatkan atau mengatur jenis suku bunga. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

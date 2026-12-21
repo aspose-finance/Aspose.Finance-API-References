@@ -1,7 +1,7 @@
 ---
-title: Class PinChangeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.PinChangeRequest kelas. Kelas permintaan perubahan kata sandi pengguna.
+title: "PinChangeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan perubahan kata sandi pengguna."
 type: docs
 weight: 5400
 url: /id/net/aspose.finance.ofx.signon/pinchangerequest/
@@ -16,20 +16,20 @@ public class PinChangeRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PinChangeRequest](pinchangerequest/)() | Menginisialisasi instance baru dari`PinChangeRequest` kelas. |
+| [PinChangeRequest](pinchangerequest)() | Menginisialisasi instance baru dari kelas [`PinChangeRequest`](../pinchangerequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [NewUserPassword](../../aspose.finance.ofx.signon/pinchangerequest/newuserpassword/) { get; set; } | Mendapat atau menyetel kata sandi pengguna baru. |
-| [UserId](../../aspose.finance.ofx.signon/pinchangerequest/userid/) { get; set; } | Mendapat atau menetapkan string identifikasi pengguna. |
+| [NewUserPassword](../../aspose.finance.ofx.signon/pinchangerequest/newuserpassword) { get; set; } | Mendapatkan atau mengatur kata sandi pengguna baru. |
+| [UserId](../../aspose.finance.ofx.signon/pinchangerequest/userid) { get; set; } | Mendapatkan atau mengatur string identifikasi pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

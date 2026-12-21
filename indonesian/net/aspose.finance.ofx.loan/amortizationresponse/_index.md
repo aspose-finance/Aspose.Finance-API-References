@@ -1,7 +1,7 @@
 ---
-title: Class AmortizationResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.AmortizationResponse kelas. Kelas respons pernyataan amortisasi.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan amortisasi."
 type: docs
 weight: 3770
 url: /id/net/aspose.finance.ofx.loan/amortizationresponse/
@@ -16,22 +16,22 @@ public class AmortizationResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AmortizationResponse](amortizationresponse/)() | Menginisialisasi instance baru dari`AmortizationResponse` kelas. |
+| [AmortizationResponse](amortizationresponse)() | Menginisialisasi instance baru dari kelas [`AmortizationResponse`](../amortizationresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AmortizationTransactionList](../../aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist/) { get; set; } | Mendapat atau menyetel[`AmortizationTransactionList`](./amortizationtransactionlist/) . |
-| [Currency](../../aspose.finance.ofx.loan/amortizationresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default untuk pernyataan |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [MarketingInformation](../../aspose.finance.ofx.loan/amortizationresponse/marketinginformation/) { get; set; } | Mendapat atau menetapkan informasi pemasaran. |
+| [AmortizationTransactionList](../../aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist) { get; set; } | Mendapatkan atau mengatur [`AmortizationTransactionList`](./amortizationtransactionlist). |
+| [Currency](../../aspose.finance.ofx.loan/amortizationresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default untuk pernyataan |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [MarketingInformation](../../aspose.finance.ofx.loan/amortizationresponse/marketinginformation) { get; set; } | Mendapatkan atau mengatur informasi pemasaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

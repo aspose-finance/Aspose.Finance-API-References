@@ -1,23 +1,23 @@
 ---
-title: EscrowBalance.EscrowFeesBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EscrowBalance Properti. Mendapat atau menetapkan saldo biaya yang disimpan di escrow.
+title: "EscrowFeesBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo biaya yang disimpan dalam escrow."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.loan/escrowbalance/escrowfeesbalance/
 ---
 ## EscrowBalance.EscrowFeesBalance property
 
-Mendapat atau menetapkan saldo biaya yang disimpan di escrow.
+Mendapatkan atau mengatur saldo biaya yang disimpan dalam escrow.
 
 ```csharp
 public string EscrowFeesBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EscrowBalance](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

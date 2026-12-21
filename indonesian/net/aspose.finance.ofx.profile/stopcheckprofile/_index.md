@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.StopCheckProfile kelas. Berhenti memeriksa kelas profil.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas profil pemeriksaan berhenti."
 type: docs
 weight: 4840
 url: /id/net/aspose.finance.ofx.profile/stopcheckprofile/
 ---
 ## StopCheckProfile class
 
-Berhenti memeriksa kelas profil.
+Kelas profil pemeriksaan berhenti.
 
 ```csharp
 public class StopCheckProfile
@@ -16,23 +16,23 @@ public class StopCheckProfile
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StopCheckProfile](stopcheckprofile/)() | Menginisialisasi instance baru dari`StopCheckProfile` kelas. |
+| [StopCheckProfile](stopcheckprofile)() | Menginisialisasi sebuah instance baru dari kelas [`StopCheckProfile`](../stopcheckprofile). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CanUseDescription](../../aspose.finance.ofx.profile/stopcheckprofile/canusedescription/) { get; set; } | Mendapat atau menyetel apakah dapat berhenti dengan deskripsi. |
-| [CanUseRange](../../aspose.finance.ofx.profile/stopcheckprofile/canuserange/) { get; set; } | Mendapat atau menyetel apakah dapat menghentikan serangkaian pemeriksaan. |
-| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/stopcheckprofile/processingdaysoffs/) { get; set; } | Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan. |
-| [ProcessingEndTime](../../aspose.finance.ofx.profile/stopcheckprofile/processingendtime/) { get; set; } | Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir. |
-| [StopCheckFee](../../aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee/) { get; set; } | Mendapat atau menyetel biaya pemeriksaan penghentian default |
+| [CanUseDescription](../../aspose.finance.ofx.profile/stopcheckprofile/canusedescription) { get; set; } | Mendapatkan atau mengatur apakah dapat menghentikan berdasarkan deskripsi. |
+| [CanUseRange](../../aspose.finance.ofx.profile/stopcheckprofile/canuserange) { get; set; } | Mendapatkan atau mengatur apakah dapat menghentikan rentang cek. |
+| [ProcessingDaysOffs](../../aspose.finance.ofx.profile/stopcheckprofile/processingdaysoffs) { get; set; } | Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan. |
+| [ProcessingEndTime](../../aspose.finance.ofx.profile/stopcheckprofile/processingendtime) { get; set; } | Mendapatkan atau mengatur waktu pada hari tersebut ketika pemrosesan berakhir. |
+| [StopCheckFee](../../aspose.finance.ofx.profile/stopcheckprofile/stopcheckfee) { get; set; } | Mendapatkan atau mengatur biaya penghentian cek default |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

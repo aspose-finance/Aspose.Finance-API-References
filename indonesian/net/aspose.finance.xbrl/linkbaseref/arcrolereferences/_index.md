@@ -1,24 +1,24 @@
 ---
-title: LinkbaseRef.ArcroleReferences
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRef Properti. Mendapat atau menyetel koleksi dariArcroleReference objek di linkbase.
+title: "ArcroleReferences"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi objek ArcroleReferenceaspose.finance.xbrl/arcrolereference dalam linkbase."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/linkbaseref/arcrolereferences/
 ---
 ## LinkbaseRef.ArcroleReferences property
 
-Mendapat atau menyetel koleksi dari[`ArcroleReference`](../../arcrolereference/) objek di linkbase.
+Mendapatkan atau mengatur koleksi objek [`ArcroleReference`](../../arcrolereference) dalam linkbase.
 
 ```csharp
 public List<ArcroleReference> ArcroleReferences { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleReference](../../arcrolereference/)
-* class [LinkbaseRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaseref/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* class [LinkbaseRef](../../linkbaseref)
+* namespace [Aspose.Finance.Xbrl](../../linkbaseref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

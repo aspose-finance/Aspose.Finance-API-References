@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.ServerTransactionId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menyetel ID transaksi yang ditetapkan server.
+title: "ServerTransactionId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi yang diberikan oleh server."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.ofx/statementtransaction/servertransactionid/
 ---
 ## StatementTransaction.ServerTransactionId property
 
-Mendapat atau menyetel ID transaksi yang ditetapkan server.
+Mendapatkan atau mengatur ID transaksi yang diberikan oleh server.
 
 ```csharp
 public string ServerTransactionId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

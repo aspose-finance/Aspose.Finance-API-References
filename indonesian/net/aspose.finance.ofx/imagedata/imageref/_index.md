@@ -1,23 +1,23 @@
 ---
-title: ImageData.ImageRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageData Properti. Mendapat atau menyetel pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar.
+title: "ImageRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/imagedata/imageref/
 ---
 ## ImageData.ImageRef property
 
-Mendapat atau menyetel pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar.
+Mendapatkan atau mengatur pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar.
 
 ```csharp
 public string ImageRef { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageData](../)
-* ruang nama [Aspose.Finance.Ofx](../../imagedata/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageData](../../imagedata)
+* namespace [Aspose.Finance.Ofx](../../imagedata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

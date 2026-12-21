@@ -1,24 +1,24 @@
 ---
-title: WireResponse.WireBeneficiary
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau menyetelWireBeneficiary .
+title: "WireBeneficiary"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur WireBeneficiaryaspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/wirebeneficiary/
 ---
 ## WireResponse.WireBeneficiary property
 
-Mendapat atau menyetel`WireBeneficiary` .
+Mendapatkan atau mengatur `WireBeneficiary`.
 
 ```csharp
 public WireBeneficiary WireBeneficiary { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireBeneficiary](../../wirebeneficiary/)
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireBeneficiary](../../wirebeneficiary)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

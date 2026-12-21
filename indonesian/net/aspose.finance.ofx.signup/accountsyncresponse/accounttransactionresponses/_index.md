@@ -1,24 +1,24 @@
 ---
-title: AccountSyncResponse.AccountTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountSyncResponse Properti. Mendapat atau menyetel koleksi dariAccountTransactionResponse .
+title: "AccountTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari AccountTransactionResponseaspose.finance.ofx.signup/accounttransactionresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signup/accountsyncresponse/accounttransactionresponses/
 ---
 ## AccountSyncResponse.AccountTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`AccountTransactionResponse`](../../accounttransactionresponse/) .
+Mendapatkan atau mengatur koleksi dari [`AccountTransactionResponse`](../../accounttransactionresponse).
 
 ```csharp
 public List<AccountTransactionResponse> AccountTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountTransactionResponse](../../accounttransactionresponse/)
-* class [AccountSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../accountsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountTransactionResponse](../../accounttransactionresponse)
+* class [AccountSyncResponse](../../accountsyncresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

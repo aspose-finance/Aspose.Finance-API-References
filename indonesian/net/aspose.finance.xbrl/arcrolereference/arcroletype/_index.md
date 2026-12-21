@@ -1,24 +1,24 @@
 ---
-title: ArcroleReference.ArcroleType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ArcroleReference Properti. Mendapat atau menyetel jenis peran arc.
+title: "ArcroleType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe peran busur."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/arcrolereference/arcroletype/
 ---
 ## ArcroleReference.ArcroleType property
 
-Mendapat atau menyetel jenis peran arc.
+Mendapatkan atau mengatur tipe peran busur.
 
 ```csharp
 public ArcroleType ArcroleType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../../arcroletype/)
-* class [ArcroleReference](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arcrolereference/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

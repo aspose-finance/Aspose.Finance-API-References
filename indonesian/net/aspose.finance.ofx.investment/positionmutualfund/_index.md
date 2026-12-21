@@ -1,14 +1,14 @@
 ---
-title: Class PositionMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.PositionMutualFund kelas. Kelas utang posisi investasi.
+title: "PositionMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas posisi investasi utang."
 type: docs
 weight: 3390
 url: /id/net/aspose.finance.ofx.investment/positionmutualfund/
 ---
 ## PositionMutualFund class
 
-Kelas utang posisi investasi.
+Kelas posisi investasi utang.
 
 ```csharp
 public class PositionMutualFund : AbstractPositionBase
@@ -16,24 +16,24 @@ public class PositionMutualFund : AbstractPositionBase
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PositionMutualFund](positionmutualfund/)() | Menginisialisasi instance baru dari`PositionMutualFund` kelas. |
+| [PositionMutualFund](positionmutualfund)() | Menginisialisasi instance baru dari kelas [`PositionMutualFund`](../positionmutualfund). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Mendapat atau menyetel[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain/) { get; set; } | Mendapat atau menetapkan apakah menginvestasikan kembali capital gain. |
-| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend/) { get; set; } | Mendapat atau menetapkan apakah menginvestasikan kembali dividen. |
-| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet/) { get; set; } | Mendapat atau menetapkan unit di nama jalan FI. |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser/) { get; set; } | Mendapat atau menyetel unit dalam nama pengguna secara langsung. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Mendapatkan atau mengatur [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [ReinvestCapitalGain](../../aspose.finance.ofx.investment/positionmutualfund/reinvestcapitalgain) { get; set; } | Mendapatkan atau mengatur apakah menginvestasikan kembali keuntungan modal. |
+| [ReinvestDividend](../../aspose.finance.ofx.investment/positionmutualfund/reinvestdividend) { get; set; } | Mendapatkan atau mengatur apakah menginvestasikan kembali dividen. |
+| [UnitsStreet](../../aspose.finance.ofx.investment/positionmutualfund/unitsstreet) { get; set; } | Mendapatkan atau mengatur unit dalam nama jalan FI. |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionmutualfund/unitsuser) { get; set; } | Mendapatkan atau mengatur unit secara langsung dalam nama pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

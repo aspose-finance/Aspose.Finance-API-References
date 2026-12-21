@@ -1,7 +1,7 @@
 ---
-title: LinkbaseRefCollection.Count
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection Properti. Jumlah referensi linkbase dalam koleksi ini.
+title: "Jumlah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jumlah referensi linkbase dalam koleksi ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/count/
@@ -14,10 +14,10 @@ Jumlah referensi linkbase dalam koleksi ini.
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

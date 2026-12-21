@@ -1,23 +1,23 @@
 ---
-title: MFAChallenge.MFAPhraseLabel
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallenge Properti. Mendapat atau menyetel pertanyaan tantangan tekstual. Ini harus sesuai mungkin untuk ditampilkan kepada pengguna.
+title: "MFAPhraseLabel"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pertanyaan tantangan teks. Ini harus sesua mungkin untuk ditampilkan kepada pengguna."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
 ---
 ## MFAChallenge.MFAPhraseLabel property
 
-Mendapat atau menyetel pertanyaan tantangan tekstual. Ini harus sesuai mungkin untuk ditampilkan kepada pengguna.
+Mendapatkan atau mengatur pertanyaan tantangan teks. Ini harus sesua mungkin untuk ditampilkan kepada pengguna.
 
 ```csharp
 public string MFAPhraseLabel { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallenge](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

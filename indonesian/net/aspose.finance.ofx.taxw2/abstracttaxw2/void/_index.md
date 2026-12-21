@@ -1,23 +1,23 @@
 ---
-title: AbstractTaxW2.Void
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractTaxW2 Properti. Mendapat atau mengatur apakah W2 ini batal dan W2 baru akan disediakan.
+title: "Void"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah W2 ini batal dan W2 baru akan disediakan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.taxw2/abstracttaxw2/void/
 ---
 ## AbstractTaxW2.Void property
 
-Mendapat atau mengatur apakah W2 ini batal dan W2 baru akan disediakan.
+Mendapatkan atau mengatur apakah W2 ini batal dan W2 baru akan disediakan.
 
 ```csharp
 public bool Void { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTaxW2](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../abstracttaxw2/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractTaxW2](../../abstracttaxw2)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../abstracttaxw2)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InlineTuple.Order
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineTuple Properti. Mendapat atau menetapkan urutanInlineTuple .
+title: "Order"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur urutan dari InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinetuple/order/
 ---
 ## InlineTuple.Order property
 
-Mendapat atau menetapkan urutan[`InlineTuple`](../) .
+Mendapatkan atau mengatur urutan dari [`InlineTuple`](../../inlinetuple).
 
 ```csharp
 public decimal Order { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineTuple](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetArcroleTypeByURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat ArcroleType yang memiliki uri. yang ditentukan
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan ArcroleType yang memiliki uri yang ditentukan."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri/
 ---
 ## XbrlInstance.GetArcroleTypeByURI method
 
-Mendapat ArcroleType yang memiliki uri. yang ditentukan
+Mendapatkan ArcroleType yang memiliki uri yang ditentukan.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| arcroleTypeUri | String | Jenis peran busur uri. |
+| arcroleTypeUri | String | URI tipe peran busur. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Jenis Arcrole.
+Tipe ArcroleType.
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleType](../../arcroletype/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

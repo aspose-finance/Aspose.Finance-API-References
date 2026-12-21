@@ -1,14 +1,14 @@
 ---
-title: Class WireTransferResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.WireTransferResponseMessageSetV1 kelas. Pesan respons transfer kawat menetapkan kelas versi 1.
+title: "WireTransferResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan respons wire transfer versi 1."
 type: docs
 weight: 6480
 url: /id/net/aspose.finance.ofx/wiretransferresponsemessagesetv1/
 ---
 ## WireTransferResponseMessageSetV1 class
 
-Pesan respons transfer kawat menetapkan kelas versi 1.
+Kelas set pesan respons wire transfer versi 1.
 
 ```csharp
 public class WireTransferResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,21 +16,21 @@ public class WireTransferResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireTransferResponseMessageSetV1](wiretransferresponsemessagesetv1/)() | Menginisialisasi instance baru dari`WireTransferResponseMessageSetV1` kelas. |
+| [WireTransferResponseMessageSetV1](wiretransferresponsemessagesetv1)() | Menginisialisasi instance baru dari kelas [`WireTransferResponseMessageSetV1`](../wiretransferresponsemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireSyncResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`WireSyncResponse`](../../aspose.finance.ofx.wiretransfer/wiresyncresponse/) . |
-| [WireTransactionResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`WireTransactionResponse`](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse/) . |
+| [WireSyncResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiresyncresponses) { get; set; } | Mendapatkan atau mengatur koleksi [`WireSyncResponse`](../../aspose.finance.ofx.wiretransfer/wiresyncresponse). |
+| [WireTransactionResponses](../../aspose.finance.ofx/wiretransferresponsemessagesetv1/wiretransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi [`WireTransactionResponse`](../../aspose.finance.ofx.wiretransfer/wiretransactionresponse). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

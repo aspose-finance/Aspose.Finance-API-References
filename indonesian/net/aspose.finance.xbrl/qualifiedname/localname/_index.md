@@ -1,23 +1,23 @@
 ---
-title: QualifiedName.LocalName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: QualifiedName Properti. Mendapat atau menetapkan nama lokal dari nama yang memenuhi syarat.
+title: "NamaLokal"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama lokal dari nama yang memenuhi syarat."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/qualifiedname/localname/
 ---
 ## QualifiedName.LocalName property
 
-Mendapat atau menetapkan nama lokal dari nama yang memenuhi syarat.
+Mendapatkan atau mengatur nama lokal dari nama yang memenuhi syarat.
 
 ```csharp
 public string LocalName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [QualifiedName](../)
-* ruang nama [Aspose.Finance.Xbrl](../../qualifiedname/)
-* perakitan [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

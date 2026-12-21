@@ -1,14 +1,14 @@
 ---
-title: Class OtherEnroll
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.OtherEnroll kelas. Beberapa proses pendaftaran lainnya
+title: "OtherEnroll"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Beberapa proses pendaftaran lain"
 type: docs
 weight: 4630
 url: /id/net/aspose.finance.ofx.profile/otherenroll/
 ---
 ## OtherEnroll class
 
-Beberapa proses pendaftaran lainnya
+Beberapa proses pendaftaran lain
 
 ```csharp
 public class OtherEnroll
@@ -16,19 +16,19 @@ public class OtherEnroll
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OtherEnroll](otherenroll/)() | Menginisialisasi instance baru dari`OtherEnroll` kelas. |
+| [OtherEnroll](otherenroll)() | Menginisialisasi instance baru dari kelas [`OtherEnroll`](../otherenroll). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message/) { get; set; } | Mendapat atau menyetel pesan ke konsumen tentang apa yang harus dilakukan selanjutnya. |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | Mendapatkan atau mengatur pesan kepada konsumen tentang apa yang harus dilakukan selanjutnya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InceptToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InceptToDate kelas. Total kontribusi hingga saat ini sejak awal
+title: "InceptToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Total kontribusi hingga saat ini sejak awal pembentukan"
 type: docs
 weight: 2870
 url: /id/net/aspose.finance.ofx.investment/incepttodate/
 ---
 ## InceptToDate class
 
-Total kontribusi hingga saat ini (sejak awal)
+Total kontribusi hingga saat ini (sejak awal).
 
 ```csharp
 public class InceptToDate
@@ -16,23 +16,23 @@ public class InceptToDate
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InceptToDate](incepttodate/)() | Menginisialisasi instance baru dari`InceptToDate` kelas. |
+| [InceptToDate](incepttodate)() | Menginisialisasi instance baru dari kelas [`InceptToDate`](../incepttodate). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Contributions](../../aspose.finance.ofx.investment/incepttodate/contributions/) { get; set; } | Mendapat atau menyetel[`Contributions`](./contributions/) . |
-| [Earnings](../../aspose.finance.ofx.investment/incepttodate/earnings/) { get; set; } | Mendapat atau menyetel[`Earnings`](./earnings/) . |
-| [EndDate](../../aspose.finance.ofx.investment/incepttodate/enddate/) { get; set; } | Mendapat atau menyetel tanggal akhir untuk informasi awal hingga saat ini. |
-| [StartDate](../../aspose.finance.ofx.investment/incepttodate/startdate/) { get; set; } | Mendapat atau menyetel tanggal mulai dimulainya akun ini. |
-| [Withdrawals](../../aspose.finance.ofx.investment/incepttodate/withdrawals/) { get; set; } | Mendapat atau menyetel[`Withdrawals`](./withdrawals/) . |
+| [Contributions](../../aspose.finance.ofx.investment/incepttodate/contributions) { get; set; } | Mendapatkan atau mengatur [`Contributions`](./contributions). |
+| [Earnings](../../aspose.finance.ofx.investment/incepttodate/earnings) { get; set; } | Mendapatkan atau mengatur [`Earnings`](./earnings). |
+| [EndDate](../../aspose.finance.ofx.investment/incepttodate/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir untuk informasi sejak pembentukan hingga tanggal. |
+| [StartDate](../../aspose.finance.ofx.investment/incepttodate/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai pembentukan akun ini. |
+| [Withdrawals](../../aspose.finance.ofx.investment/incepttodate/withdrawals) { get; set; } | Mendapatkan atau mengatur [`Withdrawals`](./withdrawals). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

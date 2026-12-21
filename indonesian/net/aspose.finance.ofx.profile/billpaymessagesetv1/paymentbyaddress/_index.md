@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.PaymentByAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayMessageSetV1 Properti. Mendapatkan atau menetapkan apakah mendukung pembayaran kepada penerima pembayaran yang diidentifikasi berdasarkan alamat penagihan yaituPayee .
+title: "PaymentByAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mendukung pembayaran kepada penerima yang diidentifikasi oleh alamat penagihan yang merupakan Payeeaspose.finance.ofx/payee."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbyaddress/
 ---
 ## BillPayMessageSetV1.PaymentByAddress property
 
-Mendapatkan atau menetapkan apakah mendukung pembayaran kepada penerima pembayaran yang diidentifikasi berdasarkan alamat penagihan, yaitu,[`Payee`](../../../aspose.finance.ofx/payee/) .
+Mendapatkan atau mengatur apakah mendukung pembayaran kepada penerima yang diidentifikasi oleh alamat penagihan, yaitu, [`Payee`](../../../aspose.finance.ofx/payee).
 
 ```csharp
 public bool PaymentByAddress { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPayMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

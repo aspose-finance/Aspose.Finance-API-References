@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription Properti. Mendapat atau menetapkan negara bagian atau provinsi bank.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian atau provinsi bank."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/state/
 ---
 ## ExtBankDescription.State property
 
-Mendapat atau menetapkan negara bagian atau provinsi bank.
+Mendapatkan atau mengatur negara bagian atau provinsi bank.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

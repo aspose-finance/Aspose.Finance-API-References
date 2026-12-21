@@ -1,23 +1,23 @@
 ---
-title: RoleType.Definition
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RoleType Properti. Mendapat definisi diRoleType .
+title: "Definisi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan definisi dalam RoleTypeaspose.finance.xbrl/roletype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/roletype/definition/
 ---
 ## RoleType.Definition property
 
-Mendapat definisi di[`RoleType`](../) .
+Mendapatkan definisi dalam [`RoleType`](../../roletype).
 
 ```csharp
 public string Definition { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RoleType](../)
-* ruang nama [Aspose.Finance.Xbrl](../../roletype/)
-* perakitan [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

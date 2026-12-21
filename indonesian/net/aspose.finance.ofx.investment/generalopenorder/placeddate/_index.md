@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.PlacedDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralOpenOrder Properti. Mendapat atau menetapkan tanggalwaktu pemesanan dilakukan.
+title: "PlacedDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal-waktu pesanan dibuat."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.investment/generalopenorder/placeddate/
 ---
 ## GeneralOpenOrder.PlacedDate property
 
-Mendapat atau menetapkan tanggal-waktu pemesanan dilakukan.
+Mendapatkan atau mengatur tanggal-waktu pesanan dibuat.
 
 ```csharp
 public string PlacedDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralOpenOrder](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

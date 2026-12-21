@@ -1,14 +1,14 @@
 ---
-title: Class RewardInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.RewardInfoType kelas. Membuka agregat untuk informasi terkini program hadiah/poin.
+title: "RewardInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Agregat pembukaan untuk informasi terkini program hadiah/poin."
 type: docs
 weight: 4990
 url: /id/net/aspose.finance.ofx/rewardinfotype/
 ---
 ## RewardInfoType class
 
-Membuka agregat untuk informasi terkini program hadiah/poin.
+Agregat pembukaan untuk informasi terkini program hadiah/poin.
 
 ```csharp
 public class RewardInfoType
@@ -16,21 +16,21 @@ public class RewardInfoType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RewardInfoType](rewardinfotype/)() | Menginisialisasi instance baru dari`RewardInfoType` kelas. |
+| [RewardInfoType](rewardinfotype)() | Menginisialisasi instance baru dari kelas [`RewardInfoType`](../rewardinfotype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Name](../../aspose.finance.ofx/rewardinfotype/name/) { get; set; } | Mendapat atau menetapkan nama program hadiah. |
-| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance/) { get; set; } | Mendapat atau menyetel saldo hadiah saat ini pada saat pengunduhan. |
-| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned/) { get; set; } | Mendapat atau menetapkan jumlah hadiah YTD yang diperoleh pada saat pengunduhan. |
+| [Name](../../aspose.finance.ofx/rewardinfotype/name) { get; set; } | Mendapatkan atau mengatur nama program hadiah. |
+| [RewardBalance](../../aspose.finance.ofx/rewardinfotype/rewardbalance) { get; set; } | Mendapatkan atau mengatur saldo hadiah saat ini pada saat unduhan. |
+| [RewardEarned](../../aspose.finance.ofx/rewardinfotype/rewardearned) { get; set; } | Mendapatkan atau mengatur jumlah hadiah yang diperoleh YTD pada saat unduhan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

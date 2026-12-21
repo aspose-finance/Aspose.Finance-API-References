@@ -1,7 +1,7 @@
 ---
-title: Class LoanStatementRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanStatementRequest kelas. Kelas permintaan unduhan pinjaman.
+title: "LoanStatementRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan unduhan pinjaman."
 type: docs
 weight: 3960
 url: /id/net/aspose.finance.ofx.loan/loanstatementrequest/
@@ -16,21 +16,21 @@ public class LoanStatementRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanStatementRequest](loanstatementrequest/)() | Menginisialisasi instance baru dari`LoanStatementRequest` kelas. |
+| [LoanStatementRequest](loanstatementrequest)() | Menginisialisasi instance baru dari kelas [`LoanStatementRequest`](../loanstatementrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/) { get; set; } | Mendapat atau menyetel apakah menyertakan data untuk gambar transaksi |
-| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction/) { get; set; } | Mendapat atau menyetel[`IncTransaction`](./inctransaction/) . |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
+| [IncludeTransactionImage](../../aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage) { get; set; } | Mendapatkan atau mengatur apakah menyertakan data untuk gambar transaksi |
+| [IncTransaction](../../aspose.finance.ofx.loan/loanstatementrequest/inctransaction) { get; set; } | Mendapatkan atau mengatur [`IncTransaction`](./inctransaction). |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementrequest/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

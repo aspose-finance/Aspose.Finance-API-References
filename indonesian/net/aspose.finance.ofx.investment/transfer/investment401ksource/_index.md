@@ -1,24 +1,24 @@
 ---
-title: Transfer.Investment401kSource
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Transfer Properti. Mendapat atau menetapkan sumber uang untuk keamanan ini di posisi ini.
+title: "Investment401kSource"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur sumber uang untuk sekuritas ini dalam posisi ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/transfer/investment401ksource/
 ---
 ## Transfer.Investment401kSource property
 
-Mendapat atau menetapkan sumber uang untuk keamanan ini di posisi ini.
+Mendapatkan atau mengatur sumber uang untuk sekuritas ini dalam posisi ini.
 
 ```csharp
 public Investment401kSourceEnum Investment401kSource { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum/)
-* class [Transfer](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../transfer/)
-* perakitan [Aspose.Finance](../../../)
+* enum [Investment401kSourceEnum](../../../aspose.finance.ofx/investment401ksourceenum)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

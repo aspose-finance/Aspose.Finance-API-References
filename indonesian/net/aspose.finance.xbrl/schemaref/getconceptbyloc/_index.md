@@ -1,33 +1,33 @@
 ---
-title: SchemaRef.GetConceptByLoc
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef metode. Mendapat konsep dari locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep berdasarkan penentu."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.xbrl/schemaref/getconceptbyloc/
 ---
 ## SchemaRef.GetConceptByLoc method
 
-Mendapat konsep dari locator.
+Mendapatkan konsep berdasarkan penentu.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| loc | Loc | Pencari lokasi |
+| loc | Loc | Penunjuk |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

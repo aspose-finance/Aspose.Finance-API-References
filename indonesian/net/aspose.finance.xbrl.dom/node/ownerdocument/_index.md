@@ -1,7 +1,7 @@
 ---
-title: Node.OwnerDocument
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapatkan objek dokumen yang terkait dengan node ini.
+title: "OwnerDocument"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan objek dokumen yang terkait dengan node ini."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.xbrl.dom/node/ownerdocument/
@@ -14,11 +14,11 @@ Mendapatkan objek dokumen yang terkait dengan node ini.
 public Document OwnerDocument { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Document](../../document/)
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Document](../../document)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

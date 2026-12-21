@@ -1,7 +1,7 @@
 ---
-title: Class WebEnroll
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.WebEnroll kelas. Pendaftaran berbasis web didukung.
+title: "WebEnroll"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Pendaftaran berbasis web didukung."
 type: docs
 weight: 4930
 url: /id/net/aspose.finance.ofx.profile/webenroll/
@@ -16,19 +16,19 @@ public class WebEnroll
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WebEnroll](webenroll/)() | Menginisialisasi instance baru dari`WebEnroll` kelas. |
+| [WebEnroll](webenroll)() | Menginisialisasi instance baru dari kelas [`WebEnroll`](../webenroll) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Url](../../aspose.finance.ofx.profile/webenroll/url/) { get; set; } | Mendapatkan atau menyetel URL untuk memulai proses pendaftaran. |
+| [Url](../../aspose.finance.ofx.profile/webenroll/url) { get; set; } | Mendapatkan atau mengatur URL untuk memulai proses pendaftaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

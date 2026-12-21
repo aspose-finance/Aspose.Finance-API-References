@@ -1,14 +1,14 @@
 ---
-title: Class OpenOrderSellMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellMutualFund kelas. Open order jual kelas reksa dana.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas order jual reksa dana terbuka."
 type: docs
 weight: 3290
 url: /id/net/aspose.finance.ofx.investment/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund class
 
-Open order jual kelas reksa dana.
+Kelas order jual reksa dana terbuka.
 
 ```csharp
 public class OpenOrderSellMutualFund : AbstractOpenOrder
@@ -16,23 +16,23 @@ public class OpenOrderSellMutualFund : AbstractOpenOrder
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrderSellMutualFund](openordersellmutualfund/)() | Menginisialisasi instance baru dari`OpenOrderSellMutualFund` kelas. |
+| [OpenOrderSellMutualFund](openordersellmutualfund)() | Menginisialisasi instance baru dari kelas [`OpenOrderSellMutualFund`](../openordersellmutualfund). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Mendapat atau menyetel[`GeneralOpenOrder`](../generalopenorder/) . |
-| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall/) { get; set; } | Mendapat atau menetapkan apakah menjual seluruh holding. |
-| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype/) { get; set; } | Mendapat atau menetapkan jenis penjualan. |
-| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype/) { get; set; } | Mendapat atau menetapkan apa yang diwakili oleh unit. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Mendapatkan atau mengatur [`GeneralOpenOrder`](../generalopenorder). |
+| [SellAll](../../aspose.finance.ofx.investment/openordersellmutualfund/sellall) { get; set; } | Mendapatkan atau mengatur apakah menjual seluruh kepemilikan. |
+| [SellType](../../aspose.finance.ofx.investment/openordersellmutualfund/selltype) { get; set; } | Mendapatkan atau mengatur tipe penjualan. |
+| [UnitType](../../aspose.finance.ofx.investment/openordersellmutualfund/unittype) { get; set; } | Mendapatkan atau mengatur apa yang diwakili oleh unit. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

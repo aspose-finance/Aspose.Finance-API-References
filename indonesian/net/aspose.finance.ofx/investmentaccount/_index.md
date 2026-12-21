@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentAccount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InvestmentAccount kelas. Kelas akun investasi.
+title: "InvestmentAccount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas akun investasi."
 type: docs
 weight: 3640
 url: /id/net/aspose.finance.ofx/investmentaccount/
@@ -16,21 +16,21 @@ public class InvestmentAccount : AbstractAccount
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentAccount](investmentaccount/)() | Menginisialisasi instance baru dari`InvestmentAccount` kelas. |
+| [InvestmentAccount](investmentaccount)() | Menginisialisasi instance baru dari kelas [`InvestmentAccount`](../investmentaccount). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountId](../../aspose.finance.ofx/investmentaccount/accountid/) { get; set; } | Mendapat atau menetapkan nomor rekening di FI. |
-| [BrokerId](../../aspose.finance.ofx/investmentaccount/brokerid/) { get; set; } | Mendapat atau menyetel pengidentifikasi unik untuk FI. |
+| [AccountId](../../aspose.finance.ofx/investmentaccount/accountid) { get; set; } | Mendapatkan atau mengatur nomor akun di FI. |
+| [BrokerId](../../aspose.finance.ofx/investmentaccount/brokerid) { get; set; } | Mendapatkan atau mengatur pengidentifikasi unik untuk FI. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccount](../abstractaccount/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

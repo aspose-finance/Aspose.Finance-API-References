@@ -1,32 +1,32 @@
 ---
-title: SchemaRef.GetConceptByName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef metode. Mendapat konsep yang memiliki nama tertentu.
+title: "GetConceptByName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep yang memiliki nama yang ditentukan."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.xbrl/schemaref/getconceptbyname/
 ---
 ## SchemaRef.GetConceptByName method
 
-Mendapat konsep yang memiliki nama tertentu.
+Mendapatkan konsep yang memiliki nama yang ditentukan.
 
 ```csharp
 public Concept GetConceptByName(string conceptName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | conceptName | String | Nama konsep. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

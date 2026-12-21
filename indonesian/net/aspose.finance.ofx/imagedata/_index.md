@@ -1,7 +1,7 @@
 ---
-title: Class ImageData
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.ImageData kelas. Kelas informasi gambar.
+title: "ImageData"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas informasi gambar."
 type: docs
 weight: 2310
 url: /id/net/aspose.finance.ofx/imagedata/
@@ -16,25 +16,25 @@ public class ImageData
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ImageData](imagedata/)() | Menginisialisasi instance baru dari`ImageData` kelas. |
+| [ImageData](imagedata)() | Menginisialisasi sebuah instance baru dari kelas [`ImageData`](../imagedata). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckSupport](../../aspose.finance.ofx/imagedata/checksupport/) { get; set; } | Mendapat atau menyetel informasi gambar cek. |
-| [ImageAvailDate](../../aspose.finance.ofx/imagedata/imageavaildate/) { get; set; } | Mendapat atau menyetel tanggal ketersediaan gambar. |
-| [ImageDelay](../../aspose.finance.ofx/imagedata/imagedelay/) { get; set; } | Mendapat atau mengatur jumlah hari kalender dari ServerDate (untuk gambar pernyataan) atau PostedDate (untuk gambar transaksi) saat gambar akan tersedia. |
-| [ImageRef](../../aspose.finance.ofx/imagedata/imageref/) { get; set; } | Mendapat atau menyetel pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar. |
-| [ImageRefType](../../aspose.finance.ofx/imagedata/imagereftype/) { get; set; } | Mendapat atau menetapkan jenis referensi. |
-| [ImageTtl](../../aspose.finance.ofx/imagedata/imagettl/) { get; set; } | Mendapatkan atau menyetel jumlah hari kalender gambar akan tetap tersedia di host setelah gambar tersedia. |
-| [ImageType](../../aspose.finance.ofx/imagedata/imagetype/) { get; set; } | Mendapat atau menyetel jenis gambar. |
+| [CheckSupport](../../aspose.finance.ofx/imagedata/checksupport) { get; set; } | Mendapatkan atau mengatur informasi gambar cek. |
+| [ImageAvailDate](../../aspose.finance.ofx/imagedata/imageavaildate) { get; set; } | Mendapatkan atau mengatur tanggal ketersediaan gambar. |
+| [ImageDelay](../../aspose.finance.ofx/imagedata/imagedelay) { get; set; } | Mendapatkan atau mengatur jumlah hari kalender sejak ServerDate (untuk gambar pernyataan) atau PostedDate (untuk gambar transaksi) ketika gambar akan tersedia. |
+| [ImageRef](../../aspose.finance.ofx/imagedata/imageref) { get; set; } | Mendapatkan atau mengatur pengidentifikasi unik yang ditentukan server untuk gambar yang akan digunakan selama permintaan gambar. |
+| [ImageRefType](../../aspose.finance.ofx/imagedata/imagereftype) { get; set; } | Mendapatkan atau mengatur tipe referensi. |
+| [ImageTtl](../../aspose.finance.ofx/imagedata/imagettl) { get; set; } | Mendapatkan atau mengatur jumlah hari kalender gambar akan tetap tersedia di host setelah gambar tersedia. |
+| [ImageType](../../aspose.finance.ofx/imagedata/imagetype) { get; set; } | Mendapatkan atau mengatur tipe gambar. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

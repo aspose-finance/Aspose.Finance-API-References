@@ -1,7 +1,7 @@
 ---
-title: Class SaveOptions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.SaveOptions kelas. Mewakili opsi penyimpanan.
+title: "SaveOptions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mewakili opsi penyimpanan."
 type: docs
 weight: 8050
 url: /id/net/aspose.finance.xbrl/saveoptions/
@@ -16,22 +16,22 @@ public class SaveOptions : IOConfig
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SaveOptions](saveoptions/)() | Konstruktor default. |
+| [SaveOptions](saveoptions)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat/) { get; set; } | Mendapat dan mengatur format file penyimpanan. |
-| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder/) { get; set; } | Mendapat atau mengatur apakah menyalin file linkbase lokal untuk menyimpan folder. |
-| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/) { get; set; } | Mendapat atau menyetel apakah menyalin file skema lokal untuk menyimpan folder. |
+| [SaveFormat](../../aspose.finance.xbrl/saveoptions/saveformat) { get; set; } | Mendapatkan dan mengatur format file penyimpanan. |
+| [SaveLinkbasesToDesticationFolder](../../aspose.finance.xbrl/saveoptions/savelinkbasestodesticationfolder) { get; set; } | Mendapatkan atau mengatur apakah menyalin file linkbase lokal ke folder penyimpanan. |
+| [SaveSchemasToDesticationFolder](../../aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder) { get; set; } | Mendapatkan atau mengatur apakah menyalin file skema lokal ke folder penyimpanan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [IOConfig](../ioconfig/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [IOConfig](../ioconfig)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

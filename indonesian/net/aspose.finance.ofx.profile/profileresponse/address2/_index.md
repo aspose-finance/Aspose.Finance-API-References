@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.Address2
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapat atau menyetel alamat FI baris 2.
+title: "Alamat2"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat FI 2."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/profileresponse/address2/
 ---
 ## ProfileResponse.Address2 property
 
-Mendapat atau menyetel alamat FI, baris 2.
+Mendapatkan atau mengatur alamat FI, baris 2.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

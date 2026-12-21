@@ -1,24 +1,24 @@
 ---
-title: PayeeSyncRequest.PayeeTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeSyncRequest Properti. Mendapat atau menyetel koleksi dariPayeeTransactionRequest .
+title: "PayeeTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/payeesyncrequest/payeetransactionrequests/
 ---
 ## PayeeSyncRequest.PayeeTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`PayeeTransactionRequest`](../../payeetransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`PayeeTransactionRequest`](../../payeetransactionrequest).
 
 ```csharp
 public List<PayeeTransactionRequest> PayeeTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeTransactionRequest](../../payeetransactionrequest/)
-* class [PayeeSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeesyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* class [PayeeSyncRequest](../../payeesyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeesyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraRequest.RecurringIntraRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraRequest konstruktor. Menginisialisasi instance baru dariRecurringIntraRequest kelas.
+title: "RecurringIntraRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari RecurringIntraRequestaspose.finance.ofx.bank/recurringintrarequest kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/recurringintrarequest/recurringintrarequest/
 ---
 ## RecurringIntraRequest constructor
 
-Menginisialisasi instance baru dari[`RecurringIntraRequest`](../) kelas.
+Menginisialisasi instance baru dari [`RecurringIntraRequest`](../../recurringintrarequest) kelas.
 
 ```csharp
 public RecurringIntraRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintrarequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraRequest](../../recurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrarequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

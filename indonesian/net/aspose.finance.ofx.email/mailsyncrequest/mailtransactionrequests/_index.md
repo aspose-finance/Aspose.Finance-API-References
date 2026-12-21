@@ -1,24 +1,24 @@
 ---
-title: MailSyncRequest.MailTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MailSyncRequest Properti. Mendapat atau menyetel koleksi dariMailTransactionRequest .
+title: "MailTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.email/mailsyncrequest/mailtransactionrequests/
 ---
 ## MailSyncRequest.MailTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`MailTransactionRequest`](../../mailtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`MailTransactionRequest`](../../mailtransactionrequest).
 
 ```csharp
 public List<MailTransactionRequest> MailTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MailTransactionRequest](../../mailtransactionrequest/)
-* class [MailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../mailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [MailTransactionRequest](../../mailtransactionrequest)
+* class [MailSyncRequest](../../mailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Email](../../mailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

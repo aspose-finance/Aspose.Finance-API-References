@@ -1,24 +1,24 @@
 ---
-title: PaymentMailTransactionResponse.PaymentMailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailTransactionResponse Properti. Mendapat atau menyetelPaymentMailResponse .
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PaymentMailResponseaspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/paymentmailtransactionresponse/paymentmailresponse/
 ---
 ## PaymentMailTransactionResponse.PaymentMailResponse property
 
-Mendapat atau menyetel`PaymentMailResponse` .
+Mendapatkan atau mengatur `PaymentMailResponse`.
 
 ```csharp
 public PaymentMailResponse PaymentMailResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentMailResponse](../../paymentmailresponse/)
-* class [PaymentMailTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentMailResponse](../../paymentmailresponse)
+* class [PaymentMailTransactionResponse](../../paymentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

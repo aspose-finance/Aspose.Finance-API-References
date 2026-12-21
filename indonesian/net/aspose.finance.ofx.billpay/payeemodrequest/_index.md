@@ -1,7 +1,7 @@
 ---
-title: Class PayeeModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PayeeModRequest kelas. Kelas permintaan modifikasi penerima pembayaran.
+title: "PayeeModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan modifikasi penerima pembayaran."
 type: docs
 weight: 970
 url: /id/net/aspose.finance.ofx.billpay/payeemodrequest/
@@ -16,23 +16,23 @@ public class PayeeModRequest : AbstractPayeeRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PayeeModRequest](payeemodrequest/)() | Menginisialisasi instance baru dari`PayeeModRequest` kelas. |
+| [PayeeModRequest](payeemodrequest)() | Menginisialisasi instance baru dari kelas [`PayeeModRequest`](../payeemodrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto/) { get; set; } | Mendapat atau menetapkan tujuan[`BankAccount`](../../aspose.finance.ofx/bankaccount/) untuk negara yang membayar menggunakan transfer. |
-| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee/) { get; set; } | Mendapat atau menyetel[`Payee`](./payee/) informasi untuk dimodifikasi. |
-| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts/) { get; set; } | Mendapat atau menetapkan nomor akun pengguna koleksi dengan penerima pembayaran. |
-| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid/) { get; set; } | Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini. |
+| [BankAccountTo](../../aspose.finance.ofx.billpay/payeemodrequest/bankaccountto) { get; set; } | Mendapatkan atau mengatur tujuan [`BankAccount`](../../aspose.finance.ofx/bankaccount) untuk negara yang membayar menggunakan transfer. |
+| [Payee](../../aspose.finance.ofx.billpay/payeemodrequest/payee) { get; set; } | Mendapatkan atau mengatur informasi [`Payee`](./payee) untuk diubah. |
+| [PayeeAccounts](../../aspose.finance.ofx.billpay/payeemodrequest/payeeaccounts) { get; set; } | Mendapatkan atau mengatur nomor akun koleksi pengguna dengan payee. |
+| [PayeeListId](../../aspose.finance.ofx.billpay/payeemodrequest/payeelistid) { get; set; } | Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPayeeRequest](../abstractpayeerequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPayeeRequest](../abstractpayeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

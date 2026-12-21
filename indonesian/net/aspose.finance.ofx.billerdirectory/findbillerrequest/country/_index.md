@@ -1,23 +1,23 @@
 ---
-title: FindBillerRequest.Country
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerRequest Properti. Mendapat atau menyetel kode negara penagih. Standar kode negara 3 huruf ISO/DIS3166.
+title: "Negara"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode negara penagih. Standar kode negara 3 huruf ISO/DIS-3166."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillerrequest/country/
 ---
 ## FindBillerRequest.Country property
 
-Mendapat atau menyetel kode negara penagih. Standar kode negara 3 huruf ISO/DIS-3166.
+Mendapatkan atau mengatur kode negara penagih. Standar kode negara 3 huruf ISO/DIS-3166.
 
 ```csharp
 public string Country { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

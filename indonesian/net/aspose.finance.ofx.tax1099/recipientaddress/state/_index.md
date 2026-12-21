@@ -1,23 +1,23 @@
 ---
-title: RecipientAddress.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecipientAddress Properti. Mendapat atau menyetel status penerima.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian penerima."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.tax1099/recipientaddress/state/
 ---
 ## RecipientAddress.State property
 
-Mendapat atau menyetel status penerima.
+Mendapatkan atau mengatur negara bagian penerima.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

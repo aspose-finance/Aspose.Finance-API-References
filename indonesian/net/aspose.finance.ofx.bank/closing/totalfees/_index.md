@@ -1,23 +1,23 @@
 ---
-title: Closing.TotalFees
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan total semua biaya.
+title: "TotalFees"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total semua biaya."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx.bank/closing/totalfees/
 ---
 ## Closing.TotalFees property
 
-Mendapat atau menetapkan total semua biaya.
+Mendapatkan atau mengatur total semua biaya.
 
 ```csharp
 public string TotalFees { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

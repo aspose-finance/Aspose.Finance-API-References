@@ -1,23 +1,23 @@
 ---
-title: InterTransactionResponse.InterTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterTransactionResponse konstruktor. Menginisialisasi instance baru dariInterTransactionResponse kelas.
+title: "InterTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas InterTransactionResponseaspose.finance.ofx.intertransfer/intertransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.intertransfer/intertransactionresponse/intertransactionresponse/
 ---
 ## InterTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`InterTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`InterTransactionResponse`](../../intertransactionresponse).
 
 ```csharp
 public InterTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intertransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterTransactionResponse](../../intertransactionresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

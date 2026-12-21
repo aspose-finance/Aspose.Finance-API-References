@@ -1,24 +1,24 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentListTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDeliveryResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariPresentmentListTransactionResponse .
+title: "PresentmentListTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PresentmentListTransactionResponseaspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentListTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`PresentmentListTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`PresentmentListTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse).
 
 ```csharp
 public List<PresentmentListTransactionResponse> PresentmentListTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentListTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentListTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

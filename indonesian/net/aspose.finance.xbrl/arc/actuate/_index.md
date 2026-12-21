@@ -1,23 +1,23 @@
 ---
-title: Arc.Actuate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Arc Properti. Mendapat atau menyetel penggerak busur.
+title: "Actuate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur actuate dari arc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/arc/actuate/
 ---
 ## Arc.Actuate property
 
-Mendapat atau menyetel penggerak busur.
+Mendapatkan atau mengatur actuate dari arc.
 
 ```csharp
 public string Actuate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Arc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

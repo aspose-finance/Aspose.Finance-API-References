@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.LocalTaxWithheld
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalInfo Properti. Mendapat atau menetapkan pemotongan pajak lokal.
+title: "LocalTaxWithheld"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pajak lokal yang dipotong."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.taxw2/localinfo/localtaxwithheld/
 ---
 ## LocalInfo.LocalTaxWithheld property
 
-Mendapat atau menetapkan pemotongan pajak lokal.
+Mendapatkan atau mengatur pajak lokal yang dipotong.
 
 ```csharp
 public string LocalTaxWithheld { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: StatementEndRequest.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementEndRequest Properti. Mendapat atau menetapkan tanggal akhir informasi penutupan pernyataan.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir informasi penutupan pernyataan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/statementendrequest/enddate/
 ---
 ## StatementEndRequest.EndDate property
 
-Mendapat atau menetapkan tanggal akhir informasi penutupan pernyataan.
+Mendapatkan atau mengatur tanggal akhir informasi penutupan pernyataan.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementEndRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

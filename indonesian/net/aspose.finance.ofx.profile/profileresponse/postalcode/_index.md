@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapat atau menyetel kode pos alamat FI.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos alamat FI."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.profile/profileresponse/postalcode/
 ---
 ## ProfileResponse.PostalCode property
 
-Mendapat atau menyetel kode pos alamat FI.
+Mendapatkan atau mengatur kode pos alamat FI.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

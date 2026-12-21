@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraModResponse.RecurringServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraModResponse Properti. Mendapat atau menyetel ID yang ditetapkan oleh server ke model yang sedang dimodifikasi.
+title: "RecurringServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID yang diberikan oleh server kepada model yang sedang dimodifikasi."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.bank/recurringintramodresponse/recurringserverid/
 ---
 ## RecurringIntraModResponse.RecurringServerId property
 
-Mendapat atau menyetel ID yang ditetapkan oleh server ke model yang sedang dimodifikasi.
+Mendapatkan atau mengatur ID yang diberikan oleh server kepada model yang sedang dimodifikasi.
 
 ```csharp
 public string RecurringServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraModResponse](../../recurringintramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class IncTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.IncTransaction kelas. Sertakan kelas transaksi
+title: "IncTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas sertakan transaksi"
 type: docs
 weight: 2350
 url: /id/net/aspose.finance.ofx/inctransaction/
 ---
 ## IncTransaction class
 
-Sertakan kelas transaksi
+Kelas sertakan transaksi
 
 ```csharp
 public class IncTransaction
@@ -16,21 +16,21 @@ public class IncTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IncTransaction](inctransaction/)() | Menginisialisasi instance baru dari`IncTransaction` kelas. |
+| [IncTransaction](inctransaction)() | Menginisialisasi instance baru dari kelas [`IncTransaction`](../inctransaction). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx/inctransaction/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir dari pernyataan yang diminta |
-| [Include](../../aspose.finance.ofx/inctransaction/include/) { get; set; } | Mendapat atau mengatur apakah termasuk transaksi flag |
-| [StartDate](../../aspose.finance.ofx/inctransaction/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai pernyataan yang diminta |
+| [EndDate](../../aspose.finance.ofx/inctransaction/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir dari pernyataan yang diminta |
+| [Include](../../aspose.finance.ofx/inctransaction/include) { get; set; } | Mendapatkan atau mengatur apakah menyertakan flag transaksi |
+| [StartDate](../../aspose.finance.ofx/inctransaction/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai dari pernyataan yang diminta |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

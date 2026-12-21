@@ -1,24 +1,24 @@
 ---
-title: AbstractMessageSetVersion.MessageSetCore
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractMessageSetVersion Properti. Mendapat atau menyetelMessageSetCore .
+title: "MessageSetCore"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur MessageSetCoreaspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/
 ---
 ## AbstractMessageSetVersion.MessageSetCore property
 
-Mendapat atau menyetel`MessageSetCore` .
+Mendapatkan atau mengatur `MessageSetCore`.
 
 ```csharp
 public MessageSetCore MessageSetCore { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../../messagesetcore/)
-* class [AbstractMessageSetVersion](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* class [AbstractMessageSetVersion](../../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../abstractmessagesetversion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

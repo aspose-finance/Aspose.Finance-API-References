@@ -1,24 +1,24 @@
 ---
-title: DebtInfo.DebtType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DebtInfo Properti. Mendapat atau menetapkan jenis hutang.
+title: "DebtType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe utang."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.securitieslist/debtinfo/debttype/
 ---
 ## DebtInfo.DebtType property
 
-Mendapat atau menetapkan jenis hutang.
+Mendapatkan atau mengatur tipe utang.
 
 ```csharp
 public DebtEnum DebtType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [DebtEnum](../../debtenum/)
-* class [DebtInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [DebtEnum](../../debtenum)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

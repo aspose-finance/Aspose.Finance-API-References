@@ -1,14 +1,14 @@
 ---
-title: Enum ElementPeriodType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ElementPeriodType enum. Concept jenis periode enum.
+title: "ElementPeriodType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe periode Concept./concept."
 type: docs
 weight: 7630
 url: /id/net/aspose.finance.xbrl/elementperiodtype/
 ---
 ## ElementPeriodType enumeration
 
-[`Concept`](../concept/) jenis periode enum.
+[`Concept`](../concept) period type enum.
 
 ```csharp
 public enum ElementPeriodType
@@ -16,15 +16,15 @@ public enum ElementPeriodType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unknown | `0` | Jenis periode yang tidak diketahui. |
-| Instant | `1` | Jenis haid instan. |
-| Duration | `2` | Jenis periode durasi. |
+| Unknown | `0` | Tipe periode yang tidak diketahui. |
+| Instant | `1` | Tipe periode instan. |
+| Duration | `2` | Tipe periode durasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

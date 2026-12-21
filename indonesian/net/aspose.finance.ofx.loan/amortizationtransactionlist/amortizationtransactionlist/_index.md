@@ -1,23 +1,23 @@
 ---
-title: AmortizationTransactionList.AmortizationTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationTransactionList konstruktor. Menginisialisasi instance baru dariAmortizationTransactionList kelas.
+title: "AmortizationTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari AmortizationTransactionListaspose.finance.ofx.loan/amortizationtransactionlist kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/amortizationtransactionlist/amortizationtransactionlist/
 ---
 ## AmortizationTransactionList constructor
 
-Menginisialisasi instance baru dari[`AmortizationTransactionList`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`AmortizationTransactionList`](../../amortizationtransactionlist) kelas.
 
 ```csharp
 public AmortizationTransactionList()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AmortizationTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationtransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [AmortizationTransactionList](../../amortizationtransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

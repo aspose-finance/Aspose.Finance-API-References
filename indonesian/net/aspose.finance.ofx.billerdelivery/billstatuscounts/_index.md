@@ -1,14 +1,14 @@
 ---
-title: Class BillStatusCounts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusCounts kelas. Status tagihan menghitung kelas.
+title: "BillStatusCounts"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas hitungan status tagihan."
 type: docs
 weight: 1480
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatuscounts/
 ---
 ## BillStatusCounts class
 
-Status tagihan menghitung kelas.
+Kelas hitungan status tagihan.
 
 ```csharp
 public class BillStatusCounts
@@ -16,20 +16,20 @@ public class BillStatusCounts
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusCounts](billstatuscounts/)() | Menginisialisasi instance baru dari`BillStatusCounts` kelas. |
+| [BillStatusCounts](billstatuscounts)() | Menginisialisasi instance baru dari kelas [`BillStatusCounts`](../billstatuscounts). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode/) { get; set; } | Mendapat atau menetapkan kode status tagihan. |
-| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count/) { get; set; } | Mendapat atau menetapkan jumlah tagihan dengan kode status tagihan yang diberikan. |
+| [BillStatusCode](../../aspose.finance.ofx.billerdelivery/billstatuscounts/billstatuscode) { get; set; } | Mendapatkan atau mengatur kode status tagihan. |
+| [Count](../../aspose.finance.ofx.billerdelivery/billstatuscounts/count) { get; set; } | Mendapatkan atau mengatur jumlah tagihan dengan kode status tagihan yang diberikan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

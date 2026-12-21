@@ -1,14 +1,14 @@
 ---
-title: Class DefinitionArc
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.DefinitionArc kelas. Kelas ini adalah aXlink dengan tipe Arc. Mendefinisikan berbagai jenis hubungan antar Konsep.
+title: "DefinitionArc"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini adalah Xlink./xlink dengan tipe Arc. Ini mendefinisikan berbagai jenis hubungan antara Konsep."
 type: docs
 weight: 6620
 url: /id/net/aspose.finance.xbrl/definitionarc/
 ---
 ## DefinitionArc class
 
-Kelas ini adalah a[`Xlink`](../xlink/) dengan tipe Arc. Mendefinisikan berbagai jenis hubungan antar Konsep.
+Kelas ini adalah [`Xlink`](../xlink) dengan tipe Arc. Ini mendefinisikan berbagai jenis hubungan antara Konsep.
 
 ```csharp
 public class DefinitionArc : Arc
@@ -16,30 +16,30 @@ public class DefinitionArc : Arc
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/arc/actuate/) { get; set; } | Mendapat atau menyetel penggerak busur. |
-| [Arcrole](../../aspose.finance.xbrl/arc/arcrole/) { get; set; } | Mendapat atau mengatur arcrole dari arc. |
-| [From](../../aspose.finance.xbrl/arc/from/) { get; set; } | Mendapat atau menetapkan dari label busur. |
-| [Order](../../aspose.finance.xbrl/arc/order/) { get; set; } | Mendapat atau mengatur urutan arc. |
-| [Priority](../../aspose.finance.xbrl/arc/priority/) { get; set; } | Mendapat atau menetapkan prioritas busur. |
-| [Show](../../aspose.finance.xbrl/arc/show/) { get; set; } | Mendapat atau menyetel tampilan arc. |
-| [Title](../../aspose.finance.xbrl/arc/title/) { get; set; } | Mendapat atau menetapkan judul arc. |
-| [To](../../aspose.finance.xbrl/arc/to/) { get; set; } | Mendapat atau menyetel label ke busur. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Mendapatkan jenis tautan. |
-| [Use](../../aspose.finance.xbrl/arc/use/) { get; set; } | Mendapat atau menyetel penggunaan busur dari busur. |
+| [Actuate](../../aspose.finance.xbrl/arc/actuate) { get; set; } | Mendapatkan atau mengatur actuate dari arc. |
+| [Arcrole](../../aspose.finance.xbrl/arc/arcrole) { get; set; } | Mendapatkan atau mengatur arcrole dari arc. |
+| [From](../../aspose.finance.xbrl/arc/from) { get; set; } | Mendapatkan atau mengatur label from dari arc. |
+| [Order](../../aspose.finance.xbrl/arc/order) { get; set; } | Mendapatkan atau mengatur urutan dari arc. |
+| [Priority](../../aspose.finance.xbrl/arc/priority) { get; set; } | Mendapatkan atau mengatur prioritas dari arc. |
+| [Show](../../aspose.finance.xbrl/arc/show) { get; set; } | Mendapatkan atau mengatur show dari arc. |
+| [Title](../../aspose.finance.xbrl/arc/title) { get; set; } | Mendapatkan atau mengatur judul dari arc. |
+| [To](../../aspose.finance.xbrl/arc/to) { get; set; } | Mendapatkan atau mengatur label to dari arc. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Mendapatkan tipe tautan. |
+| [Use](../../aspose.finance.xbrl/arc/use) { get; set; } | Mendapatkan atau mengatur arc use dari arc. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetFromLocs](../../aspose.finance.xbrl/definitionarc/getfromlocs/)() | Mendapat koleksi dari[`Loc`](../loc/) dalam`DefinitionArc` . |
-| [GetToLocs](../../aspose.finance.xbrl/definitionarc/gettolocs/)() | Mendapat koleksi dari to[`Loc`](../loc/) dalam`DefinitionArc` . |
+| [GetFromLocs](../../aspose.finance.xbrl/definitionarc/getfromlocs)() | Mendapatkan koleksi dari [`Loc`](../loc) dalam [`DefinitionArc`](../definitionarc). |
+| [GetToLocs](../../aspose.finance.xbrl/definitionarc/gettolocs)() | Mendapatkan koleksi ke [`Loc`](../loc) dalam [`DefinitionArc`](../definitionarc). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Arc](../arc/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [Arc](../arc)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

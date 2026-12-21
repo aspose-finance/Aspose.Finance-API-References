@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.PreTax
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Withdrawals Properti. Mendapat atau menyetel penarikan sebelum pajak.
+title: "PreTax"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur penarikan sebelum pajak."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/withdrawals/pretax/
 ---
 ## Withdrawals.PreTax property
 
-Mendapat atau menyetel penarikan sebelum pajak.
+Mendapatkan atau mengatur penarikan sebelum pajak.
 
 ```csharp
 public string PreTax { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

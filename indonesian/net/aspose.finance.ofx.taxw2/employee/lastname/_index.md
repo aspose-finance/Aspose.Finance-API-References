@@ -1,23 +1,23 @@
 ---
-title: Employee.LastName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Employee Properti. Mendapat atau menetapkan nama belakang karyawan.
+title: "LastName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama belakang karyawan."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.taxw2/employee/lastname/
 ---
 ## Employee.LastName property
 
-Mendapat atau menetapkan nama belakang karyawan.
+Mendapatkan atau mengatur nama belakang karyawan.
 
 ```csharp
 public string LastName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Employee](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* perakitan [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

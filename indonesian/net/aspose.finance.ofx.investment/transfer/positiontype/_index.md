@@ -1,24 +1,24 @@
 ---
-title: Transfer.PositionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Transfer Properti. Mendapat atau mengatur tipe posisi.
+title: "PositionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe posisi."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/transfer/positiontype/
 ---
 ## Transfer.PositionType property
 
-Mendapat atau mengatur tipe posisi.
+Mendapatkan atau mengatur tipe posisi.
 
 ```csharp
 public PositionTypeEnum PositionType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [PositionTypeEnum](../../positiontypeenum/)
-* class [Transfer](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../transfer/)
-* perakitan [Aspose.Finance](../../../)
+* enum [PositionTypeEnum](../../positiontypeenum)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

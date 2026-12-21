@@ -1,14 +1,14 @@
 ---
-title: Enum ContextPeriodType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ContextPeriodType enum. ContextPeriod ketik enum.
+title: "ContextPeriodType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "ContextPeriod./contextperiod enum tipe."
 type: docs
 weight: 6600
 url: /id/net/aspose.finance.xbrl/contextperiodtype/
 ---
 ## ContextPeriodType enumeration
 
-[`ContextPeriod`](../contextperiod/) ketik enum.
+[`ContextPeriod`](../contextperiod) type enum.
 
 ```csharp
 public enum ContextPeriodType
@@ -16,15 +16,15 @@ public enum ContextPeriodType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Duration | `0` | Jenis periode durasi. |
-| Instant | `1` | Jenis haid instan. |
-| Forever | `2` | Jenis periode selamanya. |
+| Duration | `0` | Tipe periode durasi. |
+| Instant | `1` | Tipe periode instan. |
+| Forever | `2` | Tipe periode selamanya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

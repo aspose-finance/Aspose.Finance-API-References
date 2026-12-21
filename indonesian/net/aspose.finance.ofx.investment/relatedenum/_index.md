@@ -1,14 +1,14 @@
 ---
-title: Enum RelatedEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.RelatedEnum enum. Jenis transaksi opsi terkait enum.
+title: "RelatedEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe transaksi opsi terkait."
 type: docs
 weight: 3450
 url: /id/net/aspose.finance.ofx.investment/relatedenum/
 ---
 ## RelatedEnum enumeration
 
-Jenis transaksi opsi terkait enum.
+Enum tipe transaksi opsi terkait.
 
 ```csharp
 public enum RelatedEnum
@@ -16,16 +16,16 @@ public enum RelatedEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| SPREAD | `0` | Penyebaran |
-| STRADDLE | `1` | Kangkang |
-| NONE | `2` | Tidak Ada |
+| SPREAD | `0` | Spread |
+| STRADDLE | `1` | Straddle |
+| NONE | `2` | None |
 | OTHER | `3` | Lainnya |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

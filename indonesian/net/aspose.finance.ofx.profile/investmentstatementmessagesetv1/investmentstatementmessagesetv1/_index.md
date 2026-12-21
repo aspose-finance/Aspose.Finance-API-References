@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementMessageSetV1.InvestmentStatementMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementMessageSetV1 konstruktor. Menginisialisasi instance baru dariInvestmentStatementMessageSetV1 kelas.
+title: "InvestmentStatementMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari InvestmentStatementMessageSetV1aspose.finance.ofx.profile/investmentstatementmessagesetv1 kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/investmentstatementmessagesetv1/
 ---
 ## InvestmentStatementMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`InvestmentStatementMessageSetV1`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`InvestmentStatementMessageSetV1`](../../investmentstatementmessagesetv1) kelas.
 
 ```csharp
 public InvestmentStatementMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

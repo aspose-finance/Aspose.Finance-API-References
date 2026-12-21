@@ -1,23 +1,23 @@
 ---
-title: Node.COMMENT_NODE
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node bidang. Jenis simpul komentar.
+title: "COMMENT_NODE"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tipe node komentar."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.xbrl.dom/node/comment_node/
 ---
 ## Node.COMMENT_NODE field
 
-Jenis simpul komentar.
+Tipe node komentar.
 
 ```csharp
 public const ushort COMMENT_NODE;
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

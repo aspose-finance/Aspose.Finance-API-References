@@ -1,23 +1,23 @@
 ---
-title: WireRequest.WireRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireRequest konstruktor. Menginisialisasi instance baru dariWireRequest kelas.
+title: "WireRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari WireRequestaspose.finance.ofx.wiretransfer/wirerequest kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.wiretransfer/wirerequest/wirerequest/
 ---
 ## WireRequest constructor
 
-Menginisialisasi instance baru dari[`WireRequest`](../) kelas.
+Menginisialisasi instance baru dari [`WireRequest`](../../wirerequest) kelas.
 
 ```csharp
 public WireRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireRequest](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

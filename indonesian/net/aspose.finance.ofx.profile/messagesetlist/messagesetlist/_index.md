@@ -1,23 +1,23 @@
 ---
-title: MessageSetList.MessageSetList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetList konstruktor. Menginisialisasi instance baru dariMessageSetList kelas.
+title: "MessageSetList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas MessageSetListaspose.finance.ofx.profile/messagesetlist."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/messagesetlist/messagesetlist/
 ---
 ## MessageSetList constructor
 
-Menginisialisasi instance baru dari[`MessageSetList`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MessageSetList`](../../messagesetlist).
 
 ```csharp
 public MessageSetList()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetList](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

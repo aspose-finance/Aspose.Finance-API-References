@@ -1,7 +1,7 @@
 ---
-title: Class AbstractPaymentResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.AbstractPaymentResponse kelas. Kelas dasar abstrak untuk semua kelas terkait respons penerima pembayaran.
+title: "AbstractPaymentResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas terkait respons penerima pembayaran."
 type: docs
 weight: 860
 url: /id/net/aspose.finance.ofx.billpay/abstractpaymentresponse/
@@ -16,13 +16,13 @@ public abstract class AbstractPaymentResponse
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran. |
+| [ServerId](../../aspose.finance.ofx.billpay/abstractpaymentresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server kepada pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

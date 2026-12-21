@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.ExtendedPayments
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menyetel koleksi dariExtendedPayment .
+title: "ExtendedPayments"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari ExtendedPaymentaspose.finance.ofx.billpay/extendedpayment."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/extendedpayments/
 ---
 ## PaymentInfo.ExtendedPayments property
 
-Mendapat atau menyetel koleksi dari[`ExtendedPayment`](../../extendedpayment/) .
+Mendapatkan atau mengatur koleksi dari [`ExtendedPayment`](../../extendedpayment).
 
 ```csharp
 public List<ExtendedPayment> ExtendedPayments { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtendedPayment](../../extendedpayment/)
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtendedPayment](../../extendedpayment)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

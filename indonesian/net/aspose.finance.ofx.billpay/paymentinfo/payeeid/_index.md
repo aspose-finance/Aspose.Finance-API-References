@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.PayeeId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menyetel pengidentifikasi penerima pembayaran server diperlukan jika ditetapkan.
+title: "PayeeId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi penerima pembayaran server yang diperlukan jika ditetapkan."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/payeeid/
 ---
 ## PaymentInfo.PayeeId property
 
-Mendapat atau menyetel pengidentifikasi penerima pembayaran server (diperlukan jika ditetapkan).
+Mendapatkan atau mengatur pengidentifikasi penerima server (wajib jika sudah ditetapkan).
 
 ```csharp
 public string PayeeId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

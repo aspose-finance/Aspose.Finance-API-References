@@ -1,7 +1,7 @@
 ---
-title: Class MessageType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.MessageType kelas. Kelas tipe string pesan.
+title: "MessageType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas tipe string pesan."
 type: docs
 weight: 4180
 url: /id/net/aspose.finance.ofx/messagetype/
@@ -16,20 +16,20 @@ public class MessageType : AbstractStringType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageType](messagetype/)() | Menginisialisasi instance baru dari`MessageType` kelas. |
+| [MessageType](messagetype)() | Menginisialisasi sebuah instance baru dari kelas [`MessageType`](../messagetype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Mendapat atau menetapkan nilai string. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Mendapatkan atau mengatur nilai string. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractStringType](../abstractstringtype/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

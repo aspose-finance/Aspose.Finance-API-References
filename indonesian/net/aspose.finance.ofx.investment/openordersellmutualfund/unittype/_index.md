@@ -1,24 +1,24 @@
 ---
-title: OpenOrderSellMutualFund.UnitType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellMutualFund Properti. Mendapat atau menetapkan apa yang diwakili oleh unit.
+title: "UnitType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apa yang diwakili oleh unit."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/openordersellmutualfund/unittype/
 ---
 ## OpenOrderSellMutualFund.UnitType property
 
-Mendapat atau menetapkan apa yang diwakili oleh unit.
+Mendapatkan atau mengatur apa yang diwakili oleh unit.
 
 ```csharp
 public UnitTypeEnum UnitType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [UnitTypeEnum](../../unittypeenum/)
-* class [OpenOrderSellMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* enum [UnitTypeEnum](../../unittypeenum)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

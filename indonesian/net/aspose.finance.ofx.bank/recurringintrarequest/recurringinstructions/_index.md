@@ -1,24 +1,24 @@
 ---
-title: RecurringIntraRequest.RecurringInstructions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraRequest Properti. Mendapat atau menyetelRecurringInstructions .
+title: "RecurringInstructions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur RecurringInstructionsaspose.finance.ofx.bank/recurringintrarequest/recurringinstructions."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/recurringintrarequest/recurringinstructions/
 ---
 ## RecurringIntraRequest.RecurringInstructions property
 
-Mendapat atau menyetel`RecurringInstructions` .
+Mendapatkan atau mengatur `RecurringInstructions`.
 
 ```csharp
 public RecurringInstructions RecurringInstructions { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions/)
-* class [RecurringIntraRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintrarequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringInstructions](../../../aspose.finance.ofx/recurringinstructions)
+* class [RecurringIntraRequest](../../recurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrarequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

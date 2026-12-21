@@ -1,24 +1,24 @@
 ---
-title: LoanMailSyncRequest.LoanMailTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMailSyncRequest Properti. Mendapat atau menyetel koleksi dariLoanMailTransactionRequest .
+title: "LoanMailTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari LoanMailTransactionRequestaspose.finance.ofx.loan/loanmailtransactionrequest."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequests/
 ---
 ## LoanMailSyncRequest.LoanMailTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`LoanMailTransactionRequest`](../../loanmailtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`LoanMailTransactionRequest`](../../loanmailtransactionrequest).
 
 ```csharp
 public List<LoanMailTransactionRequest> LoanMailTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMailTransactionRequest](../../loanmailtransactionrequest/)
-* class [LoanMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMailTransactionRequest](../../loanmailtransactionrequest)
+* class [LoanMailSyncRequest](../../loanmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

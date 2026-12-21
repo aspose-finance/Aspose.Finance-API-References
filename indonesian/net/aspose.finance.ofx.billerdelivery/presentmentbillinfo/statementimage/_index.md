@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.StatementImage
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau menyetelStatementImage .
+title: "StatementImage"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur StatementImageaspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage."
 type: docs
 weight: 220
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/statementimage/
 ---
 ## PresentmentBillInfo.StatementImage property
 
-Mendapat atau menyetel`StatementImage` .
+Mendapatkan atau mengatur `StatementImage`.
 
 ```csharp
 public StatementImage StatementImage { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementImage](../../statementimage/)
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementImage](../../statementimage)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

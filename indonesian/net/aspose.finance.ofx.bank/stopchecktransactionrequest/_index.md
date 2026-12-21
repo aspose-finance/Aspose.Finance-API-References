@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StopCheckTransactionRequest kelas. Hentikan pemeriksaan kelas permintaan transaksi.
+title: "StopCheckTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi pemeriksaan berhenti."
 type: docs
 weight: 760
 url: /id/net/aspose.finance.ofx.bank/stopchecktransactionrequest/
 ---
 ## StopCheckTransactionRequest class
 
-Hentikan pemeriksaan kelas permintaan transaksi.
+Kelas permintaan transaksi pemeriksaan berhenti.
 
 ```csharp
 public class StopCheckTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class StopCheckTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StopCheckTransactionRequest](stopchecktransactionrequest/)() | Menginisialisasi instance baru dari`StopCheckTransactionRequest` kelas. |
+| [StopCheckTransactionRequest](stopchecktransactionrequest)() | Menginisialisasi instance baru dari kelas [`StopCheckTransactionRequest`](../stopchecktransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [OfxExtension](../../aspose.finance.ofx.bank/stopchecktransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [StopCheckRequest](../../aspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest/) { get; set; } | Mendapat atau menyetel[`StopCheckRequest`](./stopcheckrequest/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [OfxExtension](../../aspose.finance.ofx.bank/stopchecktransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [StopCheckRequest](../../aspose.finance.ofx.bank/stopchecktransactionrequest/stopcheckrequest) { get; set; } | Mendapatkan atau mengatur [`StopCheckRequest`](./stopcheckrequest). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

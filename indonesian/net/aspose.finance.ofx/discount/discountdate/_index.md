@@ -1,23 +1,23 @@
 ---
-title: Discount.DiscountDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Discount Properti. Mendapatkan atau menetapkan tanggal berlakunya diskon
+title: "DiscountDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal untuk menerapkan diskon"
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/discount/discountdate/
 ---
 ## Discount.DiscountDate property
 
-Mendapatkan atau menetapkan tanggal berlakunya diskon
+Mendapatkan atau mengatur tanggal untuk menerapkan diskon
 
 ```csharp
 public string DiscountDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Discount](../)
-* ruang nama [Aspose.Finance.Ofx](../../discount/)
-* perakitan [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

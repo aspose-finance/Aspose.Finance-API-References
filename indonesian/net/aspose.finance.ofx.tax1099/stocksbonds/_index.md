@@ -1,7 +1,7 @@
 ---
-title: Class StocksBonds
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.StocksBonds kelas. Saham obligasi dll.
+title: "StocksBonds"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Saham, obligasi, dll."
 type: docs
 weight: 6010
 url: /id/net/aspose.finance.ofx.tax1099/stocksbonds/
@@ -16,21 +16,21 @@ public class StocksBonds
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StocksBonds](stocksbonds/)() | Menginisialisasi instance baru dari`StocksBonds` kelas. |
+| [StocksBonds](stocksbonds)() | Menginisialisasi instance baru dari kelas [`StocksBonds`](../stocksbonds). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/) { get; set; } | Mendapat atau mengatur jumlah saham, obligasi, dll. |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross/) { get; set; } | Mendapat atau menetapkan hasil kotor. |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/) { get; set; } | Mendapat atau menetapkan hasil kotor dikurangi komisi dan premi opsi. |
+| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | Mendapatkan atau mengatur jumlah saham, obligasi, dll. |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | Mendapatkan atau mengatur hasil bruto. |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | Mendapatkan atau mengatur hasil bruto dikurangi komisi dan premi opsi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Discount.DiscountRate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Discount Properti. Mendapatkan atau menetapkan tingkat diskonto.
+title: "DiscountRate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tingkat diskon."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/discount/discountrate/
 ---
 ## Discount.DiscountRate property
 
-Mendapatkan atau menetapkan tingkat diskonto.
+Mendapatkan atau mengatur tingkat diskon.
 
 ```csharp
 public string DiscountRate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Discount](../)
-* ruang nama [Aspose.Finance.Ofx](../../discount/)
-* perakitan [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: AbstractTaxForm1099.TaxYear
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractTaxForm1099 Properti. Mendapat atau menetapkan tahun pajak formulir ini.
+title: "TaxYear"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tahun pajak formulir ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear/
 ---
 ## AbstractTaxForm1099.TaxYear property
 
-Mendapat atau menetapkan tahun pajak formulir ini.
+Mendapatkan atau mengatur tahun pajak formulir ini.
 
 ```csharp
 public string TaxYear { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTaxForm1099](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractTaxForm1099](../../abstracttaxform1099)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../abstracttaxform1099)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

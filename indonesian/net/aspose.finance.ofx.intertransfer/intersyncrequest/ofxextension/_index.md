@@ -1,24 +1,24 @@
 ---
-title: InterSyncRequest.OfxExtension
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterSyncRequest Properti. Mendapat atau menyetelOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.intertransfer/intersyncrequest/ofxextension/
 ---
 ## InterSyncRequest.OfxExtension property
 
-Mendapat atau menyetel[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Mendapatkan atau mengatur [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [InterSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

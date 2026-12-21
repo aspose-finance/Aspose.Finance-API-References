@@ -1,23 +1,23 @@
 ---
-title: InlineContinuation.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineContinuation Properti. Mendapat atau mengatur id dariInlineContinuation .
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id dari InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinecontinuation/id/
 ---
 ## InlineContinuation.Id property
 
-Mendapat atau mengatur id dari[`InlineContinuation`](../) .
+Mendapatkan atau mengatur id dari [`InlineContinuation`](../../inlinecontinuation).
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineContinuation](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

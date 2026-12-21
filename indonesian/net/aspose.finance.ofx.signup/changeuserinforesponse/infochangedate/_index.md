@@ -1,23 +1,23 @@
 ---
-title: ChangeUserInfoResponse.InfoChangeDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChangeUserInfoResponse Properti. Mendapat atau mengatur tanggal dan waktu pembaruan.
+title: "TanggalPerubahanInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu pembaruan."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.signup/changeuserinforesponse/infochangedate/
 ---
 ## ChangeUserInfoResponse.InfoChangeDate property
 
-Mendapat atau mengatur tanggal dan waktu pembaruan.
+Mendapatkan atau mengatur tanggal dan waktu pembaruan.
 
 ```csharp
 public string InfoChangeDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChangeUserInfoResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.OptionLevel
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentAccountInfo Properti. Mendapat atau menyetel deskripsi teks hak istimewa perdagangan opsi.
+title: "OptionLevel"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur deskripsi teks hak perdagangan opsi."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/investmentaccountinfo/optionlevel/
 ---
 ## InvestmentAccountInfo.OptionLevel property
 
-Mendapat atau menyetel deskripsi teks hak istimewa perdagangan opsi.
+Mendapatkan atau mengatur deskripsi teks hak perdagangan opsi.
 
 ```csharp
 public string OptionLevel { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

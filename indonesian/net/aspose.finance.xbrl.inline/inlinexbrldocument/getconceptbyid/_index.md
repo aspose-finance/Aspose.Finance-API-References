@@ -1,32 +1,32 @@
 ---
-title: InlineXbrlDocument.GetConceptById
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineXbrlDocument metode. Mendapat konteks yang memiliki id yang ditentukan.
+title: "GetConceptById"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konteks yang memiliki id yang ditentukan."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.xbrl.inline/inlinexbrldocument/getconceptbyid/
 ---
 ## InlineXbrlDocument.GetConceptById method
 
-Mendapat konteks yang memiliki id yang ditentukan.
+Mendapatkan konteks yang memiliki id yang ditentukan.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| conceptId | String | ID konteks |
+| conceptId | String | Konteks id |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Isi.
+Konteks.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../../aspose.finance.xbrl/concept/)
-* class [InlineXbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../../aspose.finance.xbrl/concept)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

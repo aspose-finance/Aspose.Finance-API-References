@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.CanAddPayee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayMessageSetV1 Properti. Mendapat atau menyetel apakah pengguna dapat menambahkan penerima pembayaran. jika salah pengguna dibatasi untuk penerima pembayaran yang ditambahkan ke daftar penerima pembayaran pengguna oleh sistem pembayaran.
+title: "CanAddPayee"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah pengguna dapat menambahkan penerima pembayaran. Jika false, pengguna dibatasi pada penerima pembayaran yang ditambahkan ke daftar penerima pengguna oleh sistem pembayaran."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/billpaymessagesetv1/canaddpayee/
 ---
 ## BillPayMessageSetV1.CanAddPayee property
 
-Mendapat atau menyetel apakah pengguna dapat menambahkan penerima pembayaran. jika salah, pengguna dibatasi untuk penerima pembayaran yang ditambahkan ke daftar penerima pembayaran pengguna oleh sistem pembayaran.
+Mendapatkan atau mengatur apakah pengguna dapat menambahkan penerima pembayaran. Jika false, pengguna dibatasi pada penerima pembayaran yang ditambahkan ke daftar penerima pengguna oleh sistem pembayaran.
 
 ```csharp
 public bool CanAddPayee { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPayMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

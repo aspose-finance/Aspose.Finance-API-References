@@ -1,14 +1,14 @@
 ---
-title: Class InlineFact
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Inline.InlineFact kelas. Kelas abstrak ini jika kelas dasar fakta dalam dokumen sebaris termasukInlineFractionInlineNonfractionInlineNonnumericInlineTuple .
+title: "InlineFact"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas abstrak ini adalah kelas dasar fakta dalam dokumen inline termasuk InlineFraction./inlinefractionInlineNonfraction./inlinenonfractionInlineNonnumeric./inlinenonnumericInlineTuple./inlinetuple."
 type: docs
 weight: 7710
 url: /id/net/aspose.finance.xbrl.inline/inlinefact/
 ---
 ## InlineFact class
 
-Kelas abstrak ini jika kelas dasar fakta dalam dokumen sebaris, termasuk[`InlineFraction`](../inlinefraction/),[`InlineNonfraction`](../inlinenonfraction/),[`InlineNonnumeric`](../inlinenonnumeric/),[`InlineTuple`](../inlinetuple/) .
+Kelas abstrak ini adalah kelas dasar fakta dalam dokumen inline, termasuk [`InlineFraction`](../inlinefraction),[`InlineNonfraction`](../inlinenonfraction),[`InlineNonnumeric`](../inlinenonnumeric),[`InlineTuple`](../inlinetuple).
 
 ```csharp
 public abstract class InlineFact
@@ -16,15 +16,15 @@ public abstract class InlineFact
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | Mendapat atau menyetel apakah fakta ini disembunyikan. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | Mendapat atau menetapkan id dari fakta sebaris. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | Mendapat atau menetapkan nama yang memenuhi syarat dari fakta sebaris. |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Mendapatkan atau mengatur apakah fakta ini disembunyikan. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Mendapatkan atau mengatur id fakta inline. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Mendapatkan atau mengatur nama lengkap fakta inline. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

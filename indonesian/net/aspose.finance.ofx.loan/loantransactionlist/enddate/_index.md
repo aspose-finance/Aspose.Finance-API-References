@@ -1,23 +1,23 @@
 ---
-title: LoanTransactionList.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanTransactionList Properti. Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir untuk data transaksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/loantransactionlist/enddate/
 ---
 ## LoanTransactionList.EndDate property
 
-Mendapat atau menetapkan tanggal akhir untuk data transaksi.
+Mendapatkan atau mengatur tanggal akhir untuk data transaksi.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

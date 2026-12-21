@@ -1,14 +1,14 @@
 ---
-title: Class EmailRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.EmailRequestMessageSetV1 kelas. Pesan permintaan email menetapkan kelas versi 1.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan email versi 1."
 type: docs
 weight: 2220
 url: /id/net/aspose.finance.ofx/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 class
 
-Pesan permintaan email menetapkan kelas versi 1.
+Kelas set pesan permintaan email versi 1.
 
 ```csharp
 public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,22 +16,22 @@ public class EmailRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EmailRequestMessageSetV1](emailrequestmessagesetv1/)() | Menginisialisasi instance baru dari`EmailRequestMessageSetV1` kelas. |
+| [EmailRequestMessageSetV1](emailrequestmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`EmailRequestMessageSetV1`](../emailrequestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetMimeTransactionRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/getmimetransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`GetMimeTransactionRequest`](../../aspose.finance.ofx.email/getmimetransactionrequest/) . |
-| [MailSyncRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailsyncrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`MailSyncRequest`](../../aspose.finance.ofx.email/mailsyncrequest/) . |
-| [MailTransactionRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailtransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`MailTransactionRequest`](../../aspose.finance.ofx.email/mailtransactionrequest/) . |
+| [GetMimeTransactionRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/getmimetransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`GetMimeTransactionRequest`](../../aspose.finance.ofx.email/getmimetransactionrequest). |
+| [MailSyncRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailsyncrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`MailSyncRequest`](../../aspose.finance.ofx.email/mailsyncrequest). |
+| [MailTransactionRequests](../../aspose.finance.ofx/emailrequestmessagesetv1/mailtransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`MailTransactionRequest`](../../aspose.finance.ofx.email/mailtransactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

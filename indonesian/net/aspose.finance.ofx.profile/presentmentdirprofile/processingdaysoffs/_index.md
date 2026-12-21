@@ -1,24 +1,24 @@
 ---
-title: PresentmentDirProfile.ProcessingDaysOffs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDirProfile Properti. Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan.
+title: "ProcessingDaysOffs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/presentmentdirprofile/processingdaysoffs/
 ---
 ## PresentmentDirProfile.ProcessingDaysOffs property
 
-Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan.
+Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan.
 
 ```csharp
 public List<DaysEnum> ProcessingDaysOffs { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [DaysEnum](../../daysenum/)
-* class [PresentmentDirProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* perakitan [Aspose.Finance](../../../)
+* enum [DaysEnum](../../daysenum)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

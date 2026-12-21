@@ -1,14 +1,14 @@
 ---
-title: Class InvestmentStatementRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InvestmentStatementRequestMessageSetV1 kelas. Pesan permintaan pernyataan investasi menetapkan kelas versi 1.
+title: "InvestmentStatementRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan pernyataan investasi versi 1."
 type: docs
 weight: 3680
 url: /id/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/
 ---
 ## InvestmentStatementRequestMessageSetV1 class
 
-Pesan permintaan pernyataan investasi menetapkan kelas versi 1.
+Kelas set pesan permintaan pernyataan investasi versi 1.
 
 ```csharp
 public class InvestmentStatementRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,23 +16,23 @@ public class InvestmentStatementRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentStatementRequestMessageSetV1](investmentstatementrequestmessagesetv1/)() | Menginisialisasi instance baru dari`InvestmentStatementRequestMessageSetV1` kelas. |
+| [InvestmentStatementRequestMessageSetV1](investmentstatementrequestmessagesetv1)() | Menginisialisasi instance baru dari kelas [`InvestmentStatementRequestMessageSetV1`](../investmentstatementrequestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentMailSyncRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailsyncrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`InvestmentMailSyncRequest`](../../aspose.finance.ofx.investment/investmentmailsyncrequest/) . |
-| [InvestmentMailTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailtransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`InvestmentMailTransactionRequest`](../../aspose.finance.ofx.investment/investmentmailtransactionrequest/) . |
-| [InvestmentStatementEndTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`InvestmentStatementEndTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/) . |
-| [InvestmentStatementTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`InvestmentStatementTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/) . |
+| [InvestmentMailSyncRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailsyncrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`InvestmentMailSyncRequest`](../../aspose.finance.ofx.investment/investmentmailsyncrequest). |
+| [InvestmentMailTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentmailtransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi dari [`InvestmentMailTransactionRequest`](../../aspose.finance.ofx.investment/investmentmailtransactionrequest). |
+| [InvestmentStatementEndTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi dari [`InvestmentStatementEndTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest). |
+| [InvestmentStatementTransactionRequests](../../aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi dari [`InvestmentStatementTransactionRequest`](../../aspose.finance.ofx.investment/investmentstatementtransactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

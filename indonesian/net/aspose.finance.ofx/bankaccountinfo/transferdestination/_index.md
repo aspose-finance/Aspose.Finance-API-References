@@ -1,23 +1,23 @@
 ---
-title: BankAccountInfo.TransferDestination
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccountInfo Properti. jika rekening diaktifkan sebagai tujuan transfer antar bank atau antar bank ya jika tidak tidak.
+title: "TransferDestination"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jika akun diaktifkan sebagai tujuan untuk transfer intrabank atau interbank, ya; jika tidak, tidak."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx/bankaccountinfo/transferdestination/
 ---
 ## BankAccountInfo.TransferDestination property
 
-jika rekening diaktifkan sebagai tujuan transfer antar bank atau antar bank, ya, jika tidak, tidak.
+jika akun diaktifkan sebagai tujuan untuk transfer intrabank atau interbank, ya, jika tidak, tidak.
 
 ```csharp
 public bool TransferDestination { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

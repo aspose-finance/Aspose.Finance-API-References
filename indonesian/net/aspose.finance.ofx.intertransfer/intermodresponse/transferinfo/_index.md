@@ -1,24 +1,24 @@
 ---
-title: InterModResponse.TransferInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterModResponse Properti. Mendapat atau menyetelTransferInfo .
+title: "TransferInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur TransferInfoaspose.finance.ofx.intertransfer/intermodresponse/transferinfo."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.intertransfer/intermodresponse/transferinfo/
 ---
 ## InterModResponse.TransferInfo property
 
-Mendapat atau menyetel`TransferInfo` .
+Mendapatkan atau mengatur `TransferInfo`.
 
 ```csharp
 public TransferInfo TransferInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferInfo](../../../aspose.finance.ofx/transferinfo/)
-* class [InterModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferInfo](../../../aspose.finance.ofx/transferinfo)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

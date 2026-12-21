@@ -1,23 +1,23 @@
 ---
-title: Withdrawals.AfterTax
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Withdrawals Properti. Mendapat atau mengatur penarikan setelah pajak.
+title: "AfterTax"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur penarikan setelah pajak."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/withdrawals/aftertax/
 ---
 ## Withdrawals.AfterTax property
 
-Mendapat atau mengatur penarikan setelah pajak.
+Mendapatkan atau mengatur penarikan setelah pajak.
 
 ```csharp
 public string AfterTax { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../withdrawals/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* namespace [Aspose.Finance.Ofx.Investment](../../withdrawals)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentTransactionRequest.Request
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentTransactionRequest Properti. Mendapat atau menyetelRecurringPaymentRequest atauRecurringPaymentModRequest atauRecurringPaymentCancelRequest .
+title: "Request"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur RecurringPaymentRequestaspose.finance.ofx.billpay/recurringpaymentrequest atau RecurringPaymentModRequestaspose.finance.ofx.billpay/recurringpaymentmodrequest atau RecurringPaymentCancelRequestaspose.finance.ofx.billpay/recurringpaymentcancelrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymenttransactionrequest/request/
 ---
 ## RecurringPaymentTransactionRequest.Request property
 
-Mendapat atau menyetel[`RecurringPaymentRequest`](../../recurringpaymentrequest/) atau[`RecurringPaymentModRequest`](../../recurringpaymentmodrequest/) atau[`RecurringPaymentCancelRequest`](../../recurringpaymentcancelrequest/) .
+Mendapatkan atau mengatur [`RecurringPaymentRequest`](../../recurringpaymentrequest) atau [`RecurringPaymentModRequest`](../../recurringpaymentmodrequest) atau [`RecurringPaymentCancelRequest`](../../recurringpaymentcancelrequest).
 
 ```csharp
 public AbstractRecurringPaymentRequest Request { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringPaymentRequest](../../abstractrecurringpaymentrequest/)
-* class [RecurringPaymentTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentRequest](../../abstractrecurringpaymentrequest)
+* class [RecurringPaymentTransactionRequest](../../recurringpaymenttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

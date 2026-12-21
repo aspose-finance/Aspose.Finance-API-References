@@ -1,23 +1,23 @@
 ---
-title: ProfileRequestMessageSetV1.ProfileRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileRequestMessageSetV1 konstruktor. Menginisialisasi instance baru dariProfileRequestMessageSetV1 kelas.
+title: "ProfileRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ProfileRequestMessageSetV1aspose.finance.ofx/profilerequestmessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/profilerequestmessagesetv1/profilerequestmessagesetv1/
 ---
 ## ProfileRequestMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`ProfileRequestMessageSetV1`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ProfileRequestMessageSetV1`](../../profilerequestmessagesetv1).
 
 ```csharp
 public ProfileRequestMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../profilerequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileRequestMessageSetV1](../../profilerequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../profilerequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

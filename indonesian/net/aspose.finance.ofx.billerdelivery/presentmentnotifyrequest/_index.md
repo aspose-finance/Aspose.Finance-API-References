@@ -1,14 +1,14 @@
 ---
-title: Class PresentmentNotifyRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyRequest kelas. Kelas permintaan pemberitahuan pengiriman.
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan notifikasi pengiriman."
 type: docs
 weight: 1790
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyRequest class
 
-Kelas permintaan pemberitahuan pengiriman.
+Kelas permintaan notifikasi pengiriman.
 
 ```csharp
 public class PresentmentNotifyRequest
@@ -16,19 +16,19 @@ public class PresentmentNotifyRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest/)() | Menginisialisasi instance baru dari`PresentmentNotifyRequest` kelas. |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | Menginisialisasi instance baru dari kelas [`PresentmentNotifyRequest`](../presentmentnotifyrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/) { get; set; } | Mendapat atau menyetel[`PresentmentDeliveryId`](./presentmentdeliveryid/) . |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | Mendapatkan atau mengatur [`PresentmentDeliveryId`](./presentmentdeliveryid). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: YearToDate.Withdrawals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: YearToDate Properti. Mendapat atau menyetelWithdrawals .
+title: "Withdrawals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Withdrawalsaspose.finance.ofx.investment/yeartodate/withdrawals."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/yeartodate/withdrawals/
 ---
 ## YearToDate.Withdrawals property
 
-Mendapat atau menyetel`Withdrawals` .
+Mendapatkan atau mengatur `Withdrawals`.
 
 ```csharp
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../../withdrawals/)
-* class [YearToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

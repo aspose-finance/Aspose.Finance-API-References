@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureResponse.BillId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillTableStructureResponse Properti. Mendapat atau menetapkan pengidentifikasi pernyataan.
+title: "BillId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi pernyataan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billid/
 ---
 ## BillTableStructureResponse.BillId property
 
-Mendapat atau menetapkan pengidentifikasi pernyataan.
+Mendapatkan atau mengatur pengidentifikasi pernyataan.
 
 ```csharp
 public string BillId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillTableStructureResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

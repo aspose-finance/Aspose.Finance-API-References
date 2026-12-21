@@ -1,24 +1,24 @@
 ---
-title: StopCheckNumber.OriginCurrency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckNumber Properti. Mendapat atau menetapkan AsalCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Origin Currencyaspose.finance.ofx.bank/stopchecknumber/currency."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.bank/stopchecknumber/origincurrency/
 ---
 ## StopCheckNumber.OriginCurrency property
 
-Mendapat atau menetapkan Asal[`Currency`](../currency/) .
+Mendapatkan atau mengatur Origin [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [StopCheckNumber](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

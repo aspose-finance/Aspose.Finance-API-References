@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AppId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest Properti. Mendapat atau menyetel ID aplikasi klien
+title: "AppId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID aplikasi klien"
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.signon/signonrequest/appid/
 ---
 ## SignonRequest.AppId property
 
-Mendapat atau menyetel ID aplikasi klien
+Mendapatkan atau mengatur ID aplikasi klien
 
 ```csharp
 public string AppId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

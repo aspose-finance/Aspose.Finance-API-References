@@ -1,23 +1,23 @@
 ---
-title: FootnoteLink.Title
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FootnoteLink Properti. Mendapatkan atau menetapkan judul.
+title: "Title"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur judul."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl/footnotelink/title/
 ---
 ## FootnoteLink.Title property
 
-Mendapatkan atau menetapkan judul.
+Mendapatkan atau mengatur judul.
 
 ```csharp
 public string Title { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FootnoteLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../footnotelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

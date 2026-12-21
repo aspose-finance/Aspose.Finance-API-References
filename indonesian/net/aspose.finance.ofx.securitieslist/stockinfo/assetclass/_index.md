@@ -1,24 +1,24 @@
 ---
-title: StockInfo.AssetClass
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StockInfo Properti. Mendapat atau menyetel kelas aset.
+title: "AssetClass"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kelas aset."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.securitieslist/stockinfo/assetclass/
 ---
 ## StockInfo.AssetClass property
 
-Mendapat atau menyetel kelas aset.
+Mendapatkan atau mengatur kelas aset.
 
 ```csharp
 public AssetClassEnum AssetClass { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AssetClassEnum](../../assetclassenum/)
-* class [StockInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AssetClassEnum](../../assetclassenum)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

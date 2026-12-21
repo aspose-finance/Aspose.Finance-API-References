@@ -1,24 +1,24 @@
 ---
-title: AmortizationTransaction.LoanTransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationTransaction Properti. Mendapat atau menyetelLoanTransactionAmount .
+title: "LoanTransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur LoanTransactionAmountaspose.finance.ofx.loan/amortizationtransaction/loantransactionamount."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.loan/amortizationtransaction/loantransactionamount/
 ---
 ## AmortizationTransaction.LoanTransactionAmount property
 
-Mendapat atau menyetel`LoanTransactionAmount` .
+Mendapatkan atau mengatur `LoanTransactionAmount`.
 
 ```csharp
 public LoanTransactionAmount LoanTransactionAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount/)
-* class [AmortizationTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../../aspose.finance.ofx/loantransactionamount)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

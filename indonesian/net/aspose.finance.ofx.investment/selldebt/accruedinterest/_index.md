@@ -1,23 +1,23 @@
 ---
-title: SellDebt.AccruedInterest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SellDebt Properti. Mendapat atau menetapkan bunga akrual.
+title: "AccruedInterest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur bunga yang terakumulasi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/selldebt/accruedinterest/
 ---
 ## SellDebt.AccruedInterest property
 
-Mendapat atau menetapkan bunga akrual.
+Mendapatkan atau mengatur bunga yang terakumulasi.
 
 ```csharp
 public string AccruedInterest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SellDebt](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../selldebt/)
-* perakitan [Aspose.Finance](../../../)
+* class [SellDebt](../../selldebt)
+* namespace [Aspose.Finance.Ofx.Investment](../../selldebt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

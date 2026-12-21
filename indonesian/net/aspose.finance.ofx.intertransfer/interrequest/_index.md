@@ -1,14 +1,14 @@
 ---
-title: Class InterRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InterTransfer.InterRequest kelas. kelas permintaan transfer antar bank.
+title: "InterRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transfer antarbank."
 type: docs
 weight: 2440
 url: /id/net/aspose.finance.ofx.intertransfer/interrequest/
 ---
 ## InterRequest class
 
-kelas permintaan transfer antar bank.
+Kelas permintaan transfer antarbank.
 
 ```csharp
 public class InterRequest : AbstractInterRequest
@@ -16,20 +16,20 @@ public class InterRequest : AbstractInterRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InterRequest](interrequest/)() | Menginisialisasi instance baru dari`InterRequest` kelas. |
+| [InterRequest](interrequest)() | Menginisialisasi instance baru dari kelas [`InterRequest`](../interrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo/) { get; set; } | Mendapat atau menyetel[`TransferInfo`](./transferinfo/) . |
+| [TransferInfo](../../aspose.finance.ofx.intertransfer/interrequest/transferinfo) { get; set; } | Mendapatkan atau mengatur [`TransferInfo`](./transferinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInterRequest](../abstractinterrequest/)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInterRequest](../abstractinterrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

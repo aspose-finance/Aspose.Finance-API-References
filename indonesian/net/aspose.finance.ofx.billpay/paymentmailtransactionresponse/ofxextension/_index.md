@@ -1,24 +1,24 @@
 ---
-title: PaymentMailTransactionResponse.OfxExtension
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailTransactionResponse Properti. Mendapat atau menyetelOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/paymentmailtransactionresponse/ofxextension/
 ---
 ## PaymentMailTransactionResponse.OfxExtension property
 
-Mendapat atau menyetel[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Mendapatkan atau mengatur [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [PaymentMailTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [PaymentMailTransactionResponse](../../paymentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

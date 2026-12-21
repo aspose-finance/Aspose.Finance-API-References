@@ -1,14 +1,14 @@
 ---
-title: Class StopCheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.StopCheckNumber kelas. Hentikan pemeriksaan kelas item.
+title: "StopCheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas item pemeriksaan berhenti."
 type: docs
 weight: 710
 url: /id/net/aspose.finance.ofx.bank/stopchecknumber/
 ---
 ## StopCheckNumber class
 
-Hentikan pemeriksaan kelas item.
+Kelas item pemeriksaan berhenti.
 
 ```csharp
 public class StopCheckNumber
@@ -16,26 +16,26 @@ public class StopCheckNumber
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StopCheckNumber](stopchecknumber/)() | Menginisialisasi instance baru dari`StopCheckNumber` kelas. |
+| [StopCheckNumber](stopchecknumber)() | Menginisialisasi sebuah instance baru dari kelas [`StopCheckNumber`](../stopchecknumber). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CheckError](../../aspose.finance.ofx.bank/stopchecknumber/checkerror/) { get; set; } | Mendapat atau menyetel penjelasan tekstual lebih lanjut. |
-| [CheckNumber](../../aspose.finance.ofx.bank/stopchecknumber/checknumber/) { get; set; } | Mendapat atau mengatur nomor cek. |
-| [CheckStatus](../../aspose.finance.ofx.bank/stopchecknumber/checkstatus/) { get; set; } | Mendapat atau menyetel kode status untuk permintaan pemeriksaan berhenti individual. |
-| [Currency](../../aspose.finance.ofx.bank/stopchecknumber/currency/) { get; set; } | Mendapat atau menyetel[`Currency`](./currency/) . |
-| [Name](../../aspose.finance.ofx.bank/stopchecknumber/name/) { get; set; } | Mendapat atau menetapkan nama atau deskripsi penerima pembayaran |
-| [OriginCurrency](../../aspose.finance.ofx.bank/stopchecknumber/origincurrency/) { get; set; } | Mendapat atau menetapkan Asal[`Currency`](./currency/) . |
-| [TransactionAmount](../../aspose.finance.ofx.bank/stopchecknumber/transactionamount/) { get; set; } | Mendapat atau menetapkan jumlah transaksi. |
-| [UserDate](../../aspose.finance.ofx.bank/stopchecknumber/userdate/) { get; set; } | Mendapat atau menyetel tanggal pada cek. |
+| [CheckError](../../aspose.finance.ofx.bank/stopchecknumber/checkerror) { get; set; } | Mendapatkan atau mengatur penjelasan tekstual lebih lanjut. |
+| [CheckNumber](../../aspose.finance.ofx.bank/stopchecknumber/checknumber) { get; set; } | Mendapatkan atau mengatur nomor cek. |
+| [CheckStatus](../../aspose.finance.ofx.bank/stopchecknumber/checkstatus) { get; set; } | Mendapatkan atau mengatur kode status untuk permintaan penghentian cek individu. |
+| [Currency](../../aspose.finance.ofx.bank/stopchecknumber/currency) { get; set; } | Mendapatkan atau mengatur [`Currency`](./currency). |
+| [Name](../../aspose.finance.ofx.bank/stopchecknumber/name) { get; set; } | Mendapatkan atau mengatur nama penerima atau deskripsi |
+| [OriginCurrency](../../aspose.finance.ofx.bank/stopchecknumber/origincurrency) { get; set; } | Mendapatkan atau mengatur Asal [`Currency`](./currency). |
+| [TransactionAmount](../../aspose.finance.ofx.bank/stopchecknumber/transactionamount) { get; set; } | Mendapatkan atau mengatur jumlah transaksi. |
+| [UserDate](../../aspose.finance.ofx.bank/stopchecknumber/userdate) { get; set; } | Mendapatkan atau mengatur tanggal pada cek. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

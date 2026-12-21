@@ -1,14 +1,14 @@
 ---
-title: Class SchemaRefCollection
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.SchemaRefCollection kelas. Kumpulan referensi skema.
+title: "SchemaRefCollection"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Koleksi referensi skema."
 type: docs
 weight: 8070
 url: /id/net/aspose.finance.xbrl/schemarefcollection/
 ---
 ## SchemaRefCollection class
 
-Kumpulan referensi skema.
+Koleksi referensi skema.
 
 ```csharp
 public class SchemaRefCollection : IEnumerable<SchemaRef>
@@ -16,23 +16,23 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/schemarefcollection/count/) { get; } | Jumlah referensi skema dalam koleksi ini. |
-| [Item](../../aspose.finance.xbrl/schemarefcollection/item/) { get; } | Mendapatkan[`SchemaRef`](../schemaref/) item pada indeks yang ditentukan dalam koleksi. |
+| [Count](../../aspose.finance.xbrl/schemarefcollection/count) { get; } | Jumlah referensi skema dalam koleksi ini. |
+| [Item](../../aspose.finance.xbrl/schemarefcollection/item) { get; } | Mendapatkan item [`SchemaRef`](../schemaref) pada indeks yang ditentukan dalam koleksi. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add)(string, string) | Tambahkan a[`SchemaRef`](../schemaref/)ke koleksi. |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add_1)(string, string, string) | Tambahkan a[`SchemaRef`](../schemaref/)ke koleksi. |
-| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator/)() | Mengembalikan pencacah yang mengulang melalui koleksi. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add)(string, string) | Tambahkan [`SchemaRef`](../schemaref) ke dalam koleksi. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | Tambahkan [`SchemaRef`](../schemaref) ke dalam koleksi. |
+| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator)() | Mengembalikan enumerator yang mengiterasi koleksi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRef](../schemaref/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [SchemaRef](../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

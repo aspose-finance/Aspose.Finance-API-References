@@ -1,23 +1,23 @@
 ---
-title: AmortizationResponse.MarketingInformation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AmortizationResponse Properti. Mendapat atau menetapkan informasi pemasaran.
+title: "MarketingInformation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi pemasaran."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.loan/amortizationresponse/marketinginformation/
 ---
 ## AmortizationResponse.MarketingInformation property
 
-Mendapat atau menetapkan informasi pemasaran.
+Mendapatkan atau mengatur informasi pemasaran.
 
 ```csharp
 public string MarketingInformation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AmortizationResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../amortizationresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AmortizationResponse](../../amortizationresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

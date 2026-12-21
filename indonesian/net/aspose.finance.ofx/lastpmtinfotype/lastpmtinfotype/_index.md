@@ -1,23 +1,23 @@
 ---
-title: LastPmtInfoType.LastPmtInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LastPmtInfoType konstruktor. Menginisialisasi instance baru dariLastPmtInfoType kelas.
+title: "LastPmtInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari LastPmtInfoTypeaspose.finance.ofx/lastpmtinfotype class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/lastpmtinfotype/lastpmtinfotype/
 ---
 ## LastPmtInfoType constructor
 
-Menginisialisasi instance baru dari[`LastPmtInfoType`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`LastPmtInfoType`](../../lastpmtinfotype) class.
 
 ```csharp
 public LastPmtInfoType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LastPmtInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

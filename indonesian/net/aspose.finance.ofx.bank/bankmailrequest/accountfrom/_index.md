@@ -1,24 +1,24 @@
 ---
-title: BankMailRequest.AccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankMailRequest Properti. Mendapat atau mengatur dariBankAccount atauCreditCardAccount .
+title: "AkunDari"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur sumber dari BankAccountaspose.finance.ofx/bankaccount atau CreditCardAccountaspose.finance.ofx/creditcardaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.bank/bankmailrequest/accountfrom/
 ---
 ## BankMailRequest.AccountFrom property
 
-Mendapat atau mengatur dari[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) .
+Mendapatkan atau mengatur sumber dari [`BankAccount`](../../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [BankMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../bankmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [BankMailRequest](../../bankmailrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

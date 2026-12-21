@@ -1,24 +1,24 @@
 ---
-title: TransferProcessingStatus.TransferProcessingCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProcessingStatus Properti. Mendapat atau menyetel kode pemrosesan transfer.
+title: "TransferProcessingCode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pemrosesan transfer."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/transferprocessingstatus/transferprocessingcode/
 ---
 ## TransferProcessingStatus.TransferProcessingCode property
 
-Mendapat atau menyetel kode pemrosesan transfer.
+Mendapatkan atau mengatur kode pemrosesan transfer.
 
 ```csharp
 public TransferStatusEnum TransferProcessingCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [TransferStatusEnum](../../transferstatusenum/)
-* class [TransferProcessingStatus](../)
-* ruang nama [Aspose.Finance.Ofx](../../transferprocessingstatus/)
-* perakitan [Aspose.Finance](../../../)
+* enum [TransferStatusEnum](../../transferstatusenum)
+* class [TransferProcessingStatus](../../transferprocessingstatus)
+* namespace [Aspose.Finance.Ofx](../../transferprocessingstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

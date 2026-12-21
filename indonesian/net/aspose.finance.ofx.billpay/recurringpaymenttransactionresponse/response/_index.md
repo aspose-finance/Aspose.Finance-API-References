@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentTransactionResponse.Response
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentTransactionResponse Properti. Mendapat atau menyetelRecurringPaymentResponse atauRecurringPaymentModResponse atauRecurringPaymentCancelResponse .
+title: "Response"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse atau RecurringPaymentModResponseaspose.finance.ofx.billpay/recurringpaymentmodresponse atau RecurringPaymentCancelResponseaspose.finance.ofx.billpay/recurringpaymentcancelresponse."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymenttransactionresponse/response/
 ---
 ## RecurringPaymentTransactionResponse.Response property
 
-Mendapat atau menyetel[`RecurringPaymentResponse`](../../recurringpaymentresponse/) atau[`RecurringPaymentModResponse`](../../recurringpaymentmodresponse/) atau[`RecurringPaymentCancelResponse`](../../recurringpaymentcancelresponse/) .
+Mendapatkan atau mengatur [`RecurringPaymentResponse`](../../recurringpaymentresponse) atau [`RecurringPaymentModResponse`](../../recurringpaymentmodresponse) atau [`RecurringPaymentCancelResponse`](../../recurringpaymentcancelresponse).
 
 ```csharp
 public AbstractRecurringPaymentResponse Response { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse/)
-* class [RecurringPaymentTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
+* class [RecurringPaymentTransactionResponse](../../recurringpaymenttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymenttransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

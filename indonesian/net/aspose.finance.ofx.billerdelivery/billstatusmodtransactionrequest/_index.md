@@ -1,14 +1,14 @@
 ---
-title: Class BillStatusModTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusModTransactionRequest kelas. kelas permintaan transaksi modifikasi status tagihan.
+title: "BillStatusModTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi modifikasi status tagihan."
 type: docs
 weight: 1510
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/
 ---
 ## BillStatusModTransactionRequest class
 
-kelas permintaan transaksi modifikasi status tagihan.
+Kelas permintaan transaksi modifikasi status tagihan.
 
 ```csharp
 public class BillStatusModTransactionRequest : AbstractTransactionRequest
@@ -16,24 +16,24 @@ public class BillStatusModTransactionRequest : AbstractTransactionRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusModTransactionRequest](billstatusmodtransactionrequest/)() | Menginisialisasi instance baru dari`BillStatusModTransactionRequest` kelas. |
+| [BillStatusModTransactionRequest](billstatusmodtransactionrequest)() | Menginisialisasi instance baru dari kelas [`BillStatusModTransactionRequest`](../billstatusmodtransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusModRequest](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodrequest/) { get; set; } | Mendapat atau menyetel[`BillStatusModRequest`](./billstatusmodrequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
+| [BillStatusModRequest](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodrequest) { get; set; } | Mendapatkan atau mengatur [`BillStatusModRequest`](./billstatusmodrequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

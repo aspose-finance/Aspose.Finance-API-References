@@ -1,32 +1,32 @@
 ---
-title: XbrlInstance.GetConceptById
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Mendapat konsep yang memiliki id yang ditentukan.
+title: "GetConceptById"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan konsep yang memiliki id yang ditentukan."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getconceptbyid/
 ---
 ## XbrlInstance.GetConceptById method
 
-Mendapat konsep yang memiliki id yang ditentukan.
+Mendapatkan konsep yang memiliki id yang ditentukan.
 
 ```csharp
 public Concept GetConceptById(string conceptId)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| conceptId | String | Identitas konsep. |
+| conceptId | String | ID konsep. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Konsep.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

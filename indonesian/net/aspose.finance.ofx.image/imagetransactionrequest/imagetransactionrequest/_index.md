@@ -1,23 +1,23 @@
 ---
-title: ImageTransactionRequest.ImageTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageTransactionRequest konstruktor. Menginisialisasi instance baru dariImageTransactionRequest kelas.
+title: "ImageTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ImageTransactionRequestaspose.finance.ofx.image/imagetransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.image/imagetransactionrequest/imagetransactionrequest/
 ---
 ## ImageTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`ImageTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ImageTransactionRequest`](../../imagetransactionrequest).
 
 ```csharp
 public ImageTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Image](../../imagetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageTransactionRequest](../../imagetransactionrequest)
+* namespace [Aspose.Finance.Ofx.Image](../../imagetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

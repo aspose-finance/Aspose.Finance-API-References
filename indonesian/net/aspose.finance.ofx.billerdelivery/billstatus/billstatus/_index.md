@@ -1,23 +1,23 @@
 ---
-title: BillStatus.BillStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillStatus konstruktor. Menginisialisasi instance baru dariBillStatus kelas.
+title: "BillStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas BillStatusaspose.finance.ofx.billerdelivery/billstatus."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatus/billstatus/
 ---
 ## BillStatus constructor
 
-Menginisialisasi instance baru dari[`BillStatus`](../) kelas.
+Menginisialisasi instance baru dari kelas [`BillStatus`](../../billstatus).
 
 ```csharp
 public BillStatus()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillStatus](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billstatus/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillStatus](../../billstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.InterestRateTransfer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardClosing Properti. Mendapat atau menetapkan suku bunga efektif untuk transfer saldo dengan mempertimbangkan setiap perubahan suku bunga yang berlaku selama periode laporan ini.
+title: "InterestRateTransfer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur suku bunga efektif untuk transfer saldo dengan mempertimbangkan setiap perubahan suku bunga yang diterapkan selama periode pernyataan ini."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx.creditcard/creditcardclosing/interestratetransfer/
 ---
 ## CreditCardClosing.InterestRateTransfer property
 
-Mendapat atau menetapkan suku bunga efektif untuk transfer saldo, dengan mempertimbangkan setiap perubahan suku bunga yang berlaku selama periode laporan ini.
+Mendapatkan atau mengatur suku bunga efektif untuk transfer saldo, dengan mempertimbangkan setiap perubahan suku bunga yang berlaku selama periode pernyataan ini.
 
 ```csharp
 public string InterestRateTransfer { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardClosing](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

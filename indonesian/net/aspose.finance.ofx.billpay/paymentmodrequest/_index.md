@@ -1,7 +1,7 @@
 ---
-title: Class PaymentModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentModRequest kelas. Kelas permintaan modifikasi pembayaran.
+title: "PaymentModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan modifikasi pembayaran."
 type: docs
 weight: 1180
 url: /id/net/aspose.finance.ofx.billpay/paymentmodrequest/
@@ -16,21 +16,21 @@ public class PaymentModRequest : AbstractPaymentRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentModRequest](paymentmodrequest/)() | Menginisialisasi instance baru dari`PaymentModRequest` kelas. |
+| [PaymentModRequest](paymentmodrequest)() | Menginisialisasi instance baru dari kelas [`PaymentModRequest`](../paymentmodrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo/) { get; set; } | Mendapat atau menyetel[`PaymentInfo`](./paymentinfo/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid/) { get; set; } | Mendapat atau menyetel ID yang diberikan oleh server ke pembayaran yang sedang diubah. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmodrequest/paymentinfo) { get; set; } | Mendapatkan atau mengatur [`PaymentInfo`](./paymentinfo). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmodrequest/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan server kepada pembayaran yang sedang diubah. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPaymentRequest](../abstractpaymentrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPaymentRequest](../abstractpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDirectory
-second_title: Aspose.Finance untuk Referensi .NET API
+title: "Aspose.Finance.Ofx.BillerDirectory"
+second_title: "Aspose.Finance untuk .NET Referensi API"
 description: 
 type: docs
 weight: 50
@@ -10,18 +10,18 @@ url: /id/net/aspose.finance.ofx.billerdirectory/
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [BillerInfo](./billerinfo/) | Kelas ini mencakup informasi tentang satu biller. |
-| [FindBillerRequest](./findbillerrequest/) | Temukan kelas permintaan tagihan. |
-| [FindBillerResponse](./findbillerresponse/) | Temukan kelas respons penagih. |
-| [FindBillerTransactionRequest](./findbillertransactionrequest/) | Temukan kelas permintaan transaksi biller. |
-| [FindBillerTransactionResponse](./findbillertransactionresponse/) | Temukan kelas respons transaksi penagih. |
-| [PaymentInstrument](./paymentinstrument/) | Kelas alat pembayaran. |
-## Pencacahan
+| [BillerInfo](./billerinfo) | Kelas ini mencakup informasi tentang satu penagih. |
+| [FindBillerRequest](./findbillerrequest) | Kelas permintaan pencarian penagih. |
+| [FindBillerResponse](./findbillerresponse) | Kelas respons pencarian penagih. |
+| [FindBillerTransactionRequest](./findbillertransactionrequest) | Kelas permintaan transaksi pencarian penagih. |
+| [FindBillerTransactionResponse](./findbillertransactionresponse) | Kelas respons transaksi pencarian penagih. |
+| [PaymentInstrument](./paymentinstrument) | Kelas instrumen pembayaran. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [PaymentInstrumentEnum](./paymentinstrumentenum/) | Jenis instrumen pembayaran enum. |
+| [PaymentInstrumentEnum](./paymentinstrumentenum) | Enum tipe instrumen pembayaran. |
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: LoanClosing.PostEndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanClosing Properti. Mendapat atau menetapkan tanggal akhir data transaksi untuk laporan ini.
+title: "PostEndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir data transaksi untuk pernyataan ini."
 type: docs
 weight: 210
 url: /id/net/aspose.finance.ofx.loan/loanclosing/postenddate/
 ---
 ## LoanClosing.PostEndDate property
 
-Mendapat atau menetapkan tanggal akhir data transaksi untuk laporan ini.
+Mendapatkan atau mengatur tanggal akhir data transaksi untuk pernyataan ini.
 
 ```csharp
 public string PostEndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanClosing](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanClosing](../../loanclosing)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

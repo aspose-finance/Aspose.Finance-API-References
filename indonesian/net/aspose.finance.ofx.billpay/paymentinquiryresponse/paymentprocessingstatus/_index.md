@@ -1,24 +1,24 @@
 ---
-title: PaymentInquiryResponse.PaymentProcessingStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInquiryResponse Properti. Mendapat atau menyetelPaymentProcessingStatus .
+title: "PaymentProcessingStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PaymentProcessingStatusaspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus/
 ---
 ## PaymentInquiryResponse.PaymentProcessingStatus property
 
-Mendapat atau menyetel`PaymentProcessingStatus` .
+Mendapatkan atau mengatur `PaymentProcessingStatus`.
 
 ```csharp
 public PaymentProcessingStatus PaymentProcessingStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentProcessingStatus](../../paymentprocessingstatus/)
-* class [PaymentInquiryResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentProcessingStatus](../../paymentprocessingstatus)
+* class [PaymentInquiryResponse](../../paymentinquiryresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

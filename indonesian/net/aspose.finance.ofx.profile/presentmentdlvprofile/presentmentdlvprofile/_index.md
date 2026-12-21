@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvProfile.PresentmentDlvProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDlvProfile konstruktor. Menginisialisasi instance baru dariPresentmentDlvProfile kelas.
+title: "PresentmentDlvProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari PresentmentDlvProfileaspose.finance.ofx.profile/presentmentdlvprofile kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/presentmentdlvprofile/presentmentdlvprofile/
 ---
 ## PresentmentDlvProfile constructor
 
-Menginisialisasi instance baru dari[`PresentmentDlvProfile`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`PresentmentDlvProfile`](../../presentmentdlvprofile) kelas.
 
 ```csharp
 public PresentmentDlvProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDlvProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDlvProfile](../../presentmentdlvprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

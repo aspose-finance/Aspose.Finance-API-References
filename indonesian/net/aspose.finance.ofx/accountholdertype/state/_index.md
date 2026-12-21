@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType Properti. Mendapat atau menyetel status.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur negara bagian."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.ofx/accountholdertype/state/
 ---
 ## AccountHolderType.State property
 
-Mendapat atau menyetel status.
+Mendapatkan atau mengatur negara bagian.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

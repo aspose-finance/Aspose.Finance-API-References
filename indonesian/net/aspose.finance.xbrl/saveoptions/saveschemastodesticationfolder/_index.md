@@ -1,23 +1,23 @@
 ---
-title: SaveOptions.SaveSchemasToDesticationFolder
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SaveOptions Properti. Mendapat atau menyetel apakah menyalin file skema lokal untuk menyimpan folder.
+title: "SaveSchemasToDesticationFolder"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah menyalin file skema lokal ke folder penyimpanan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/saveoptions/saveschemastodesticationfolder/
 ---
 ## SaveOptions.SaveSchemasToDesticationFolder property
 
-Mendapat atau menyetel apakah menyalin file skema lokal untuk menyimpan folder.
+Mendapatkan atau mengatur apakah menyalin file skema lokal ke folder penyimpanan.
 
 ```csharp
 public bool SaveSchemasToDesticationFolder { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SaveOptions](../)
-* ruang nama [Aspose.Finance.Xbrl](../../saveoptions/)
-* perakitan [Aspose.Finance](../../../)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

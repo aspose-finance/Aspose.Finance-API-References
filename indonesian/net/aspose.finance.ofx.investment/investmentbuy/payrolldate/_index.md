@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.PayrollDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBuy Properti. Mendapatkan atau menetapkan tanggal dana untuk transaksi ini diperoleh melalui pemotongan gaji untuk 401k akun.
+title: "PayrollDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dana untuk transaksi ini diperoleh melalui pemotongan gaji untuk akun 401k."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx.investment/investmentbuy/payrolldate/
 ---
 ## InvestmentBuy.PayrollDate property
 
-Mendapatkan atau menetapkan tanggal dana untuk transaksi ini diperoleh melalui pemotongan gaji untuk 401(k) akun.
+Mendapatkan atau mengatur tanggal dana untuk transaksi ini diperoleh melalui pemotongan gaji untuk akun 401(k).
 
 ```csharp
 public string PayrollDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class LoanResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanResponseMessageSetV1 kelas. Pesan respons pinjaman menetapkan kelas versi 1.
+title: "LoanResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan respons pinjaman versi 1."
 type: docs
 weight: 4140
 url: /id/net/aspose.finance.ofx/loanresponsemessagesetv1/
 ---
 ## LoanResponseMessageSetV1 class
 
-Pesan respons pinjaman menetapkan kelas versi 1.
+Kelas set pesan respons pinjaman versi 1.
 
 ```csharp
 public class LoanResponseMessageSetV1 : AbstractResponseMessageSet
@@ -16,24 +16,24 @@ public class LoanResponseMessageSetV1 : AbstractResponseMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanResponseMessageSetV1](loanresponsemessagesetv1/)() | Menginisialisasi instance baru dari`LoanResponseMessageSetV1` kelas. |
+| [LoanResponseMessageSetV1](loanresponsemessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`LoanResponseMessageSetV1`](../loanresponsemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AmortizationTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`AmortizationTransactionResponse`](../../aspose.finance.ofx.loan/amortizationtransactionresponse/) . |
-| [LoanMailSyncResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanMailSyncResponse`](../../aspose.finance.ofx.loan/loanmailsyncresponse/) . |
-| [LoanMailTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailtransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanMailTransactionResponse`](../../aspose.finance.ofx.loan/loanmailtransactionresponse/) . |
-| [LoanStatementEndTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanStatementEndTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementendtransactionresponse/) . |
-| [LoanStatementTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementtransactionresponses/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanStatementTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementtransactionresponse/) . |
+| [AmortizationTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/amortizationtransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`AmortizationTransactionResponse`](../../aspose.finance.ofx.loan/amortizationtransactionresponse). |
+| [LoanMailSyncResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailsyncresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`LoanMailSyncResponse`](../../aspose.finance.ofx.loan/loanmailsyncresponse). |
+| [LoanMailTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanmailtransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`LoanMailTransactionResponse`](../../aspose.finance.ofx.loan/loanmailtransactionresponse). |
+| [LoanStatementEndTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementendtransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`LoanStatementEndTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementendtransactionresponse). |
+| [LoanStatementTransactionResponses](../../aspose.finance.ofx/loanresponsemessagesetv1/loanstatementtransactionresponses) { get; set; } | Mendapatkan atau mengatur koleksi dari [`LoanStatementTransactionResponse`](../../aspose.finance.ofx.loan/loanstatementtransactionresponse). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../abstractresponsemessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractResponseMessageSet](../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

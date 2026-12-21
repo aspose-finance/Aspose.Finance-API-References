@@ -1,23 +1,23 @@
 ---
-title: Arc.Arcrole
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Arc Properti. Mendapat atau mengatur arcrole dari arc.
+title: "Arcrole"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur arcrole dari arc."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/arc/arcrole/
 ---
 ## Arc.Arcrole property
 
-Mendapat atau mengatur arcrole dari arc.
+Mendapatkan atau mengatur arcrole dari arc.
 
 ```csharp
 public string Arcrole { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Arc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

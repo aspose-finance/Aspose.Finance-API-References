@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.AccountTo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau menyetel ke akunBankAccount atauLoanAccount .
+title: "AkunKe"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur akun tujuan BankAccountaspose.finance.ofx/bankaccount atau LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/accountto/
 ---
 ## LoanStatementTransaction.AccountTo property
 
-Mendapat atau menyetel ke akun,[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) atau[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Mendapatkan atau mengatur akun tujuan, [`BankAccount`](../../../aspose.finance.ofx/bankaccount) atau [`LoanAccount`](../../../aspose.finance.ofx/loanaccount).
 
 ```csharp
 public AbstractAccount AccountTo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

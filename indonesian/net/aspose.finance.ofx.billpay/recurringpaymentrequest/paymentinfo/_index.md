@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentRequest.PaymentInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentRequest Properti. Mendapat atau menyetelPaymentInfo .
+title: "PaymentInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PaymentInfoaspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo/
 ---
 ## RecurringPaymentRequest.PaymentInfo property
 
-Mendapat atau menyetel`PaymentInfo` .
+Mendapatkan atau mengatur `PaymentInfo`.
 
 ```csharp
 public PaymentInfo PaymentInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../../paymentinfo/)
-* class [RecurringPaymentRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* class [RecurringPaymentRequest](../../recurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

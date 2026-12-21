@@ -1,24 +1,24 @@
 ---
-title: WireTransferRequestMessageSetV1.WireTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireTransferRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariWireTransactionRequest .
+title: "WireTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi WireTransactionRequestaspose.finance.ofx.wiretransfer/wiretransactionrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/wiretransferrequestmessagesetv1/wiretransactionrequests/
 ---
 ## WireTransferRequestMessageSetV1.WireTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`WireTransactionRequest`](../../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`WireTransactionRequest`](../../../aspose.finance.ofx.wiretransfer/wiretransactionrequest).
 
 ```csharp
 public List<WireTransactionRequest> WireTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireTransactionRequest](../../../aspose.finance.ofx.wiretransfer/wiretransactionrequest/)
-* class [WireTransferRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireTransactionRequest](../../../aspose.finance.ofx.wiretransfer/wiretransactionrequest)
+* class [WireTransferRequestMessageSetV1](../../wiretransferrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../wiretransferrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

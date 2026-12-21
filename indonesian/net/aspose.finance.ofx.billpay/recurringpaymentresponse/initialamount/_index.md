@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.InitialAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentResponse Properti. Mendapat atau menetapkan jumlah pembayaran awal.
+title: "InitialAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pembayaran awal."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/initialamount/
 ---
 ## RecurringPaymentResponse.InitialAmount property
 
-Mendapat atau menetapkan jumlah pembayaran awal.
+Mendapatkan atau mengatur jumlah pembayaran awal.
 
 ```csharp
 public string InitialAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

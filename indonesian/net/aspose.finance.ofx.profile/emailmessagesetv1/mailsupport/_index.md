@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSetV1.MailSupport
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EmailMessageSetV1 Properti. Benar jika server mendukungMailRequest meminta. Salah jika server hanya mendukungMailSyncRequest permintaan.
+title: "MailSupport"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "True jika server mendukung permintaan MailRequestaspose.finance.ofx.email/mailrequest. False jika server hanya mendukung permintaan MailSyncRequestaspose.finance.ofx.email/mailsyncrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/emailmessagesetv1/mailsupport/
 ---
 ## EmailMessageSetV1.MailSupport property
 
-Benar jika server mendukung[`MailRequest`](../../../aspose.finance.ofx.email/mailrequest/) meminta. Salah jika server hanya mendukung[`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest/) permintaan.
+True jika server mendukung permintaan [`MailRequest`](../../../aspose.finance.ofx.email/mailrequest). False jika server hanya mendukung permintaan [`MailSyncRequest`](../../../aspose.finance.ofx.email/mailsyncrequest).
 
 ```csharp
 public bool MailSupport { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EmailMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [EmailMessageSetV1](../../emailmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

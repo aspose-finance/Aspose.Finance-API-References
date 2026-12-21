@@ -1,24 +1,24 @@
 ---
-title: InvestmentTransactionList.InvestmentBankTransactions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransactionList Properti. Mendapat atau menyetel koleksi dariInvestmentBankTransaction .
+title: "InvestmentBankTransactions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi dari InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/investmenttransactionlist/investmentbanktransactions/
 ---
 ## InvestmentTransactionList.InvestmentBankTransactions property
 
-Mendapat atau menyetel koleksi dari[`InvestmentBankTransaction`](../../investmentbanktransaction/) .
+Mendapatkan atau mengatur koleksi dari [`InvestmentBankTransaction`](../../investmentbanktransaction).
 
 ```csharp
 public List<InvestmentBankTransaction> InvestmentBankTransactions { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBankTransaction](../../investmentbanktransaction/)
-* class [InvestmentTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* class [InvestmentTransactionList](../../investmenttransactionlist)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

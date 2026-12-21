@@ -1,24 +1,24 @@
 ---
-title: BillPaymentAccountInfo.BankAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPaymentAccountInfo Properti. Mendapat atau mengatur dariBankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur from dari BankAccountaspose.finance.ofx/bankaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/billpaymentaccountinfo/bankaccountfrom/
 ---
 ## BillPaymentAccountInfo.BankAccountFrom property
 
-Mendapat atau mengatur dari[`BankAccount`](../../bankaccount/) .
+Mendapatkan atau mengatur nilai dari [`BankAccount`](../../bankaccount).
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccount](../../bankaccount/)
-* class [BillPaymentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../billpaymentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccount](../../bankaccount)
+* class [BillPaymentAccountInfo](../../billpaymentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../billpaymentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Enum LoanTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanTypeEnum enum. Enum jenis pinjaman.
+title: "LoanTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe pinjaman."
 type: docs
 weight: 4160
 url: /id/net/aspose.finance.ofx/loantypeenum/
 ---
 ## LoanTypeEnum enumeration
 
-Enum jenis pinjaman.
+Enum tipe pinjaman.
 
 ```csharp
 public enum LoanTypeEnum
@@ -16,16 +16,16 @@ public enum LoanTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| FIXED | `0` | Pembayaran dilakukan dengan interval tetap, juga dikenal sebagai "cicilan" |
-| REVOLVE | `1` | Istilah bergulir |
+| FIXED | `0` | Pembayaran yang dilakukan pada interval tetap, juga dikenal sebagai "installment" |
+| REVOLVE | `1` | Istilah revolving |
 | OPEN | `2` | Pinjaman terbuka seperti jalur kredit, jalur kredit ekuitas rumah, dll. |
-| COMBO | `3` | Kombinasi di atas |
+| COMBO | `3` | Kombinasi dari atas |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Employee.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Employee Properti. Mendapat atau menyetel kode pos karyawan.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos karyawan."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.taxw2/employee/postalcode/
 ---
 ## Employee.PostalCode property
 
-Mendapat atau menyetel kode pos karyawan.
+Mendapatkan atau mengatur kode pos karyawan.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Employee](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* perakitan [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

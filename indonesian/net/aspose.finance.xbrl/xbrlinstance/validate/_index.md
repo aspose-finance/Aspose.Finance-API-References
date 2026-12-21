@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.Validate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Memvalidasi instance XBRL ini.
+title: "Validasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Memvalidasi instance XBRL ini."
 type: docs
 weight: 250
 url: /id/net/aspose.finance.xbrl/xbrlinstance/validate/
@@ -14,10 +14,10 @@ Memvalidasi instance XBRL ini.
 public void Validate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

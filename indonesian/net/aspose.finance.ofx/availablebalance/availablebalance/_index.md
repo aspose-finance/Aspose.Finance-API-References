@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.AvailableBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AvailableBalance konstruktor. Menginisialisasi instance baru dariAvailableBalance kelas.
+title: "AvailableBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas AvailableBalanceaspose.finance.ofx/availablebalance."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/availablebalance/availablebalance/
 ---
 ## AvailableBalance constructor
 
-Menginisialisasi instance baru dari[`AvailableBalance`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AvailableBalance`](../../availablebalance).
 
 ```csharp
 public AvailableBalance()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AvailableBalance](../)
-* ruang nama [Aspose.Finance.Ofx](../../availablebalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class Tuple
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Tuple kelas. Tuple adalah elemen dalam grup substitusi untuk elemen tuple XBRL. Tuple digunakan untuk menyatukan bagianbagian dari fakta majemuk. Bagianbagian penyusun itu sendiri fakta tetapi harus ditafsirkan satu sama lain. Misalnya nama umur dan kompensasi direktur suatu perusahaan perlu dikelompokkan bersama agar dapat dipahami dengan benar.
+title: "Tuple"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tuple adalah elemen dalam grup substitusi untuk elemen tuple XBRL. Tuple digunakan untuk menggabungkan bagian-bagian dari fakta majemuk. Bagian-bagian konstituen tersebut sendiri merupakan fakta, tetapi harus ditafsirkan dengan memperhatikan satu sama lain. Misalnya nama, usia, dan kompensasi seorang direktur perusahaan perlu dikelompokkan bersama agar dipahami dengan benar."
 type: docs
 weight: 8100
 url: /id/net/aspose.finance.xbrl/tuple/
 ---
 ## Tuple class
 
-Tuple adalah elemen dalam grup substitusi untuk elemen tuple XBRL. Tuple digunakan untuk menyatukan bagian-bagian dari fakta majemuk. Bagian-bagian penyusun itu sendiri, fakta tetapi harus ditafsirkan satu sama lain. Misalnya, nama, umur, dan kompensasi direktur suatu perusahaan perlu dikelompokkan bersama agar dapat dipahami dengan benar.
+Tuple adalah elemen dalam grup substitusi untuk elemen tuple XBRL. Tuple digunakan untuk menggabungkan bagian-bagian fakta majemuk. Bagian-bagian konstituen tersebut sendiri adalah fakta, tetapi harus ditafsirkan dengan memperhatikan satu sama lain. Misalnya, nama, usia, dan kompensasi seorang direktur perusahaan perlu dikelompokkan bersama agar dipahami dengan benar.
 
 ```csharp
 public class Tuple : Fact
@@ -16,22 +16,22 @@ public class Tuple : Fact
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tuple](tuple/)(Concept) | Menginisialisasi instance baru dari`Tuple` kelas. |
+| [Tuple](tuple)(Concept) | Menginisialisasi sebuah instance baru dari kelas [`Tuple`](../tuple). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Facts](../../aspose.finance.xbrl/tuple/facts/) { get; } | Mendapat koleksi[`Fact`](../fact/) objek di tuple. |
-| [Id](../../aspose.finance.xbrl/fact/id/) { get; set; } | Mendapat atau menyetel id dari fakta. |
-| [Name](../../aspose.finance.xbrl/fact/name/) { get; set; } | Mendapatkan atau menetapkan nama fakta yang memenuhi syarat. |
+| [Facts](../../aspose.finance.xbrl/tuple/facts) { get; } | Mendapatkan koleksi objek [`Fact`](../fact) dalam tuple. |
+| [Id](../../aspose.finance.xbrl/fact/id) { get; set; } | Mendapatkan atau mengatur id fakta. |
+| [Name](../../aspose.finance.xbrl/fact/name) { get; set; } | Mendapatkan atau mengatur nama yang memenuhi syarat dari fakta. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Fact](../fact/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [Fact](../fact)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

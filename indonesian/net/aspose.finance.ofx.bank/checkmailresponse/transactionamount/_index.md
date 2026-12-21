@@ -1,23 +1,23 @@
 ---
-title: CheckMailResponse.TransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CheckMailResponse Properti. Mendapat atau menetapkan jumlah cek.
+title: "TransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah cek."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.bank/checkmailresponse/transactionamount/
 ---
 ## CheckMailResponse.TransactionAmount property
 
-Mendapat atau menetapkan jumlah cek.
+Mendapatkan atau mengatur jumlah cek.
 
 ```csharp
 public string TransactionAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CheckMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../checkmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [CheckMailResponse](../../checkmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

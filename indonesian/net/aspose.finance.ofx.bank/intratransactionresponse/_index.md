@@ -1,7 +1,7 @@
 ---
-title: Class IntraTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.IntraTransactionResponse kelas. Kelas respons transaksi transfer intrabank.
+title: "IntraTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons transaksi transfer intrabank."
 type: docs
 weight: 520
 url: /id/net/aspose.finance.ofx.bank/intratransactionresponse/
@@ -16,24 +16,24 @@ public class IntraTransactionResponse : AbstractTransactionResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IntraTransactionResponse](intratransactionresponse/)() | Menginisialisasi instance baru dari`IntraTransactionResponse` kelas. |
+| [IntraTransactionResponse](intratransactionresponse)() | Menginisialisasi sebuah instance baru dari kelas [`IntraTransactionResponse`](../intratransactionresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [OfxExtension](../../aspose.finance.ofx.bank/intratransactionresponse/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Response](../../aspose.finance.ofx.bank/intratransactionresponse/response/) { get; set; } | Mendapat atau menyetel[`IntraResponse`](../intraresponse/) atau[`IntraModResponse`](../intramodresponse/) atau[`IntraCancellationResponse`](../intracancellationresponse/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Mendapat atau menyetel[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Mendapatkan atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [OfxExtension](../../aspose.finance.ofx.bank/intratransactionresponse/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Response](../../aspose.finance.ofx.bank/intratransactionresponse/response) { get; set; } | Mendapatkan atau mengatur [`IntraResponse`](../intraresponse) atau [`IntraModResponse`](../intramodresponse) atau [`IntraCancellationResponse`](../intracancellationresponse). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Mendapatkan atau mengatur [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

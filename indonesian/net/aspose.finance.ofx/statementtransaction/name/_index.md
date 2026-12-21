@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan nama penerima pembayaran atau deskripsi transaksi.
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama penerima atau deskripsi transaksi."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx/statementtransaction/name/
 ---
 ## StatementTransaction.Name property
 
-Mendapat atau menetapkan nama penerima pembayaran atau deskripsi transaksi.
+Mendapatkan atau mengatur nama penerima atau deskripsi transaksi.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

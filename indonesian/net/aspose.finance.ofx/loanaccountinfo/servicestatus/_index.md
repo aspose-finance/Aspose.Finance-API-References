@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.ServiceStatus
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Mendapat atau menyetel status akun.
+title: "ServiceStatus"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur status akun."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx/loanaccountinfo/servicestatus/
 ---
 ## LoanAccountInfo.ServiceStatus property
 
-Mendapat atau menyetel status akun.
+Mendapatkan atau mengatur status akun.
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

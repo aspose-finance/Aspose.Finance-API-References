@@ -1,14 +1,14 @@
 ---
-title: Class LoanMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.LoanMessageSet kelas. Kumpulan pesan pinjaman.
+title: "LoanMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan pinjaman."
 type: docs
 weight: 4590
 url: /id/net/aspose.finance.ofx.profile/loanmessageset/
 ---
 ## LoanMessageSet class
 
-Kumpulan pesan pinjaman.
+Set pesan pinjaman.
 
 ```csharp
 public class LoanMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class LoanMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanMessageSet](loanmessageset/)() | Menginisialisasi instance baru dari`LoanMessageSet` kelas. |
+| [LoanMessageSet](loanmessageset)() | Menginisialisasi sebuah instance baru dari kelas [`LoanMessageSet`](../loanmessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanMessageSetV1](../../aspose.finance.ofx.profile/loanmessageset/loanmessagesetv1/) { get; set; } | Mendapat atau menyetel[`LoanMessageSetV1`](./loanmessagesetv1/) . |
+| [LoanMessageSetV1](../../aspose.finance.ofx.profile/loanmessageset/loanmessagesetv1) { get; set; } | Mendapatkan atau mengatur [`LoanMessageSetV1`](./loanmessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

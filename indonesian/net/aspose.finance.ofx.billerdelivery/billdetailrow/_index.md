@@ -1,7 +1,7 @@
 ---
-title: Class BillDetailRow
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillDetailRow kelas. Kelas baris detail tagihan.
+title: "BillDetailRow"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas baris detail tagihan."
 type: docs
 weight: 1410
 url: /id/net/aspose.finance.ofx.billerdelivery/billdetailrow/
@@ -16,19 +16,19 @@ public class BillDetailRow
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillDetailRow](billdetailrow/)() | Menginisialisasi instance baru dari`BillDetailRow` kelas. |
+| [BillDetailRow](billdetailrow)() | Menginisialisasi instance baru dari kelas [`BillDetailRow`](../billdetailrow) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Types](../../aspose.finance.ofx.billerdelivery/billdetailrow/types/) { get; set; } | Mendapat atau menyetel koleksi dari[`MessageType`](../../aspose.finance.ofx/messagetype/) atau[`CharType`](../../aspose.finance.ofx/chartype/) . |
+| [Types](../../aspose.finance.ofx.billerdelivery/billdetailrow/types) { get; set; } | Mendapatkan atau mengatur koleksi [`MessageType`](../../aspose.finance.ofx/messagetype) atau [`CharType`](../../aspose.finance.ofx/chartype). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

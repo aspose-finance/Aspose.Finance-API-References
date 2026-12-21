@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.AccountHolderType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType konstruktor. Menginisialisasi instance baru dariAccountHolderType kelas.
+title: "AccountHolderType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas AccountHolderTypeaspose.finance.ofx/accountholdertype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/accountholdertype/accountholdertype/
 ---
 ## AccountHolderType constructor
 
-Menginisialisasi instance baru dari[`AccountHolderType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AccountHolderType`](../../accountholdertype).
 
 ```csharp
 public AccountHolderType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

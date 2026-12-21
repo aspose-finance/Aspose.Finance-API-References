@@ -1,23 +1,23 @@
 ---
-title: RecipientAddress.Address1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecipientAddress Properti. Mendapat atau menetapkan alamat penerima baris 1.
+title: "Address1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat penerima 1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/recipientaddress/address1/
 ---
 ## RecipientAddress.Address1 property
 
-Mendapat atau menetapkan alamat penerima, baris 1.
+Mendapatkan atau mengatur alamat penerima, baris 1.
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

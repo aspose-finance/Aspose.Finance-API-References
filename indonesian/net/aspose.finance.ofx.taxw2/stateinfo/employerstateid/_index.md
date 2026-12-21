@@ -1,23 +1,23 @@
 ---
-title: StateInfo.EmployerStateId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StateInfo Properti. Mendapat atau menyetel ID negara pemberi kerja.
+title: "EmployerStateId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID negara bagian pemberi kerja."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.taxw2/stateinfo/employerstateid/
 ---
 ## StateInfo.EmployerStateId property
 
-Mendapat atau menyetel ID negara pemberi kerja.
+Mendapatkan atau mengatur ID negara bagian pemberi kerja.
 
 ```csharp
 public string EmployerStateId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StateInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

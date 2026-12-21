@@ -1,23 +1,23 @@
 ---
-title: StocksBonds.StockBondAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StocksBonds Properti. Mendapat atau mengatur jumlah saham obligasi dll.
+title: "StockBondAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah saham obligasi dll."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/
 ---
 ## StocksBonds.StockBondAmount property
 
-Mendapat atau mengatur jumlah saham, obligasi, dll.
+Mendapatkan atau mengatur jumlah saham, obligasi, dll.
 
 ```csharp
 public string StockBondAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StocksBonds](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../stocksbonds/)
-* perakitan [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

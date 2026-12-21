@@ -1,24 +1,24 @@
 ---
-title: MessageSetCore.SyncMode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapat atau menyetel mode sinkronisasi.
+title: "SyncMode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur mode sinkronisasi."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/syncmode/
 ---
 ## MessageSetCore.SyncMode property
 
-Mendapat atau menyetel mode sinkronisasi.
+Mendapatkan atau mengatur mode sinkronisasi.
 
 ```csharp
 public SyncEnum SyncMode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SyncEnum](../../syncenum/)
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SyncEnum](../../syncenum)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

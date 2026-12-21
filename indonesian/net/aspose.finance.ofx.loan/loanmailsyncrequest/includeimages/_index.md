@@ -1,23 +1,23 @@
 ---
-title: LoanMailSyncRequest.IncludeImages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMailSyncRequest Properti. Ya jika klien menerima email dengan gambar di badan pesan. Tidak jika klien tidak menerima email dengan gambar di badan pesan.
+title: "IncludeImages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Ya jika klien menerima email dengan gambar dalam isi pesan. Tidak jika klien tidak menerima email dengan gambar dalam isi pesan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/loanmailsyncrequest/includeimages/
 ---
 ## LoanMailSyncRequest.IncludeImages property
 
-Ya jika klien menerima email dengan gambar di badan pesan. Tidak jika klien tidak menerima email dengan gambar di badan pesan.
+Ya jika klien menerima email dengan gambar dalam isi pesan. Tidak jika klien tidak menerima email dengan gambar dalam isi pesan.
 
 ```csharp
 public bool IncludeImages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMailSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMailSyncRequest](../../loanmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: StatementTransaction.CheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementTransaction Properti. Mendapat atau menetapkan nomor cek.
+title: "CheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor cek."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/statementtransaction/checknumber/
 ---
 ## StatementTransaction.CheckNumber property
 
-Mendapat atau menetapkan nomor cek.
+Mendapatkan atau mengatur nomor cek.
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../statementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

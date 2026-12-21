@@ -1,14 +1,14 @@
 ---
-title: Class AbstractInvestmentBuyTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.AbstractInvestmentBuyTransaction kelas. Kelas dasar abstrak dari kelas terkait transaksi pembelian investasi.
+title: "AbstractInvestmentBuyTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk kelas yang terkait dengan transaksi pembelian investasi."
 type: docs
 weight: 2620
 url: /id/net/aspose.finance.ofx.investment/abstractinvestmentbuytransaction/
 ---
 ## AbstractInvestmentBuyTransaction class
 
-Kelas dasar abstrak dari kelas terkait transaksi pembelian investasi.
+Kelas dasar abstrak untuk kelas yang terkait dengan transaksi pembelian investasi.
 
 ```csharp
 public abstract class AbstractInvestmentBuyTransaction : AbstractInvestmentTransactionBase
@@ -16,14 +16,14 @@ public abstract class AbstractInvestmentBuyTransaction : AbstractInvestmentTrans
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Mendapat atau menyetel[`InvestmentBuy`](./investmentbuy/) . |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Mendapatkan atau mengatur [`InvestmentBuy`](./investmentbuy). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractInvestmentTransactionBase](../abstractinvestmenttransactionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

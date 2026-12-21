@@ -1,14 +1,14 @@
 ---
-title: Class SecurityListMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SecurityListMessageSetV1 kelas. Kumpulan pesan informasi keamanan Versi 1.
+title: "SecurityListMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan informasi keamanan."
 type: docs
 weight: 4780
 url: /id/net/aspose.finance.ofx.profile/securitylistmessagesetv1/
 ---
 ## SecurityListMessageSetV1 class
 
-Kumpulan pesan informasi keamanan Versi 1.
+Versi 1 dari set pesan informasi keamanan.
 
 ```csharp
 public class SecurityListMessageSetV1 : AbstractMessageSetVersion
@@ -16,21 +16,21 @@ public class SecurityListMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityListMessageSetV1](securitylistmessagesetv1/)() | Menginisialisasi instance baru dari`SecurityListMessageSetV1` kelas. |
+| [SecurityListMessageSetV1](securitylistmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`SecurityListMessageSetV1`](../securitylistmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [SecurityListRequestDownload](../../aspose.finance.ofx.profile/securitylistmessagesetv1/securitylistrequestdownload/) { get; set; } | Mendapat atau menyetel apakah server FI merespons permintaan daftar keamanan. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [SecurityListRequestDownload](../../aspose.finance.ofx.profile/securitylistmessagesetv1/securitylistrequestdownload) { get; set; } | Mendapatkan atau mengatur apakah server FI merespons permintaan daftar sekuritas. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

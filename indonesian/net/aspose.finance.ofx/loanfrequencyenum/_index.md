@@ -1,14 +1,14 @@
 ---
-title: Enum LoanFrequencyEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LoanFrequencyEnum enum. Jumlah frekuensi pinjaman.
+title: "LoanFrequencyEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum frekuensi pinjaman."
 type: docs
 weight: 4070
 url: /id/net/aspose.finance.ofx/loanfrequencyenum/
 ---
 ## LoanFrequencyEnum enumeration
 
-Jumlah frekuensi pinjaman.
+Enum frekuensi pinjaman.
 
 ```csharp
 public enum LoanFrequencyEnum
@@ -16,22 +16,22 @@ public enum LoanFrequencyEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | WEEKLY | `0` | Mingguan |
-| BIWEEKLY | `1` | Dwimingguan |
+| BIWEEKLY | `1` | Dua mingguan |
 | TWICEMONTHLY | `2` | Dua kali sebulan |
 | MONTHLY | `3` | Bulanan |
 | FOURWEEKS | `4` | Setiap empat minggu |
-| BIMONTHLY | `5` | Dwibulanan |
-| QUARTERLY | `6` | Kuartalan |
-| SEMIANNUALLY | `7` | Semesteran |
+| BIMONTHLY | `5` | Setiap dua bulan |
+| QUARTERLY | `6` | Triwulanan |
+| SEMIANNUALLY | `7` | Setiap enam bulan |
 | ANNUALLY | `8` | Tahunan |
-| MATURITY | `9` | Pembayaran hanya jatuh tempo pada saat jatuh tempo pinjaman |
+| MATURITY | `9` | Pembayaran hanya jatuh tempo pada saat pinjaman matang |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

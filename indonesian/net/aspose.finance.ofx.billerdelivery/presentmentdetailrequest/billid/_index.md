@@ -1,23 +1,23 @@
 ---
-title: PresentmentDetailRequest.BillId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDetailRequest Properti. Mendapat atau menetapkan pengidentifikasi pernyataan.
+title: "BillId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi pernyataan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid/
 ---
 ## PresentmentDetailRequest.BillId property
 
-Mendapat atau menetapkan pengidentifikasi pernyataan.
+Mendapatkan atau mengatur pengidentifikasi pernyataan.
 
 ```csharp
 public string BillId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDetailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDetailRequest](../../presentmentdetailrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdetailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

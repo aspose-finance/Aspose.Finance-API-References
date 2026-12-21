@@ -1,7 +1,7 @@
 ---
-title: CharacterData.InsertData
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CharacterData metode. Menyisipkan string pada offset yang ditentukan.
+title: "InsertData"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menyisipkan string pada offset yang ditentukan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.dom/characterdata/insertdata/
@@ -14,15 +14,15 @@ Menyisipkan string pada offset yang ditentukan.
 public virtual void InsertData(int offset, string data)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | offset | Int32 | Offset. |
 | data | String | Data konten. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [CharacterData](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* perakitan [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

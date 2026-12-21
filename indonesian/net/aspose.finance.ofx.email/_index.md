@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Email
-second_title: Aspose.Finance untuk Referensi .NET API
+title: "Aspose.Finance.Ofx.Email"
+second_title: "Aspose.Finance untuk .NET Referensi API"
 description: 
 type: docs
 weight: 80
@@ -10,17 +10,17 @@ url: /id/net/aspose.finance.ofx.email/
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [GetMimeRequest](./getmimerequest/) | MIME dapatkan kelas permintaan. |
-| [GetMimeResponse](./getmimeresponse/) | MIME dapatkan kelas respons. |
-| [GetMimeTransactionRequest](./getmimetransactionrequest/) | MIME dapatkan kelas permintaan transaksi. |
-| [GetMimeTransactionResponse](./getmimetransactionresponse/) | MIME dapatkan kelas respons transaksi. |
-| [MailRequest](./mailrequest/) | kelas permintaan pesan email. |
-| [MailResponse](./mailresponse/) | Kelas respons pesan email. |
-| [MailSyncRequest](./mailsyncrequest/) | Kelas permintaan sinkronisasi email. |
-| [MailSyncResponse](./mailsyncresponse/) | Kelas respons sinkronisasi email. |
-| [MailTransactionRequest](./mailtransactionrequest/) | kelas permintaan transaksi pesan email. |
-| [MailTransactionResponse](./mailtransactionresponse/) | Kelas respons transaksi pesan email. |
+| [GetMimeRequest](./getmimerequest) | Kelas permintaan get MIME. |
+| [GetMimeResponse](./getmimeresponse) | Kelas respons get MIME. |
+| [GetMimeTransactionRequest](./getmimetransactionrequest) | Kelas permintaan transaksi get MIME. |
+| [GetMimeTransactionResponse](./getmimetransactionresponse) | Kelas respons transaksi get MIME. |
+| [MailRequest](./mailrequest) | Kelas permintaan pesan email. |
+| [MailResponse](./mailresponse) | Kelas respons pesan email. |
+| [MailSyncRequest](./mailsyncrequest) | Kelas permintaan sinkronisasi email. |
+| [MailSyncResponse](./mailsyncresponse) | Kelas respons sinkronisasi email. |
+| [MailTransactionRequest](./mailtransactionrequest) | Kelas permintaan transaksi pesan email. |
+| [MailTransactionResponse](./mailtransactionresponse) | Kelas respons transaksi pesan email. |
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

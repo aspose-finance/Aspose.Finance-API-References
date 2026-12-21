@@ -1,14 +1,14 @@
 ---
-title: Enum InvestmentAccountEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.InvestmentAccountEnum enum. Jenis akun investasi enum.
+title: "InvestmentAccountEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe akun investasi."
 type: docs
 weight: 3650
 url: /id/net/aspose.finance.ofx/investmentaccountenum/
 ---
 ## InvestmentAccountEnum enumeration
 
-Jenis akun investasi enum.
+Enum tipe akun investasi.
 
 ```csharp
 public enum InvestmentAccountEnum
@@ -16,16 +16,16 @@ public enum InvestmentAccountEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | INDIVIDUAL | `0` | Akun individu. |
-| JOINT | `1` | Rekening bersama. |
-| TRUST | `2` | Akun kepercayaan. |
-| CORPORATE | `3` | Akun perusahaan. |
+| JOINT | `1` | Akun bersama. |
+| TRUST | `2` | Akun trust. |
+| CORPORATE | `3` | Akun korporasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

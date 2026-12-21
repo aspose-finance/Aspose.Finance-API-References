@@ -1,24 +1,24 @@
 ---
-title: SaveOptions.SaveFormat
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SaveOptions Properti. Mendapat dan mengatur format file penyimpanan.
+title: "SaveFormat"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan dan mengatur format file penyimpanan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/saveoptions/saveformat/
 ---
 ## SaveOptions.SaveFormat property
 
-Mendapat dan mengatur format file penyimpanan.
+Mendapatkan dan mengatur format file penyimpanan.
 
 ```csharp
 public SaveFormat SaveFormat { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SaveFormat](../../saveformat/)
-* class [SaveOptions](../)
-* ruang nama [Aspose.Finance.Xbrl](../../saveoptions/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SaveFormat](../../saveformat)
+* class [SaveOptions](../../saveoptions)
+* namespace [Aspose.Finance.Xbrl](../../saveoptions)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

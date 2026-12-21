@@ -1,14 +1,14 @@
 ---
-title: Enum SecurityEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SecurityEnum enum. Tingkat keamanan enum.
+title: "SecurityEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tingkat keamanan."
 type: docs
 weight: 4760
 url: /id/net/aspose.finance.ofx.profile/securityenum/
 ---
 ## SecurityEnum enumeration
 
-Tingkat keamanan enum.
+Enum tingkat keamanan.
 
 ```csharp
 public enum SecurityEnum
@@ -16,14 +16,14 @@ public enum SecurityEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | NONE | `0` | Jangan gunakan keamanan tingkat aplikasi apa pun. |
 | TYPE1 | `1` | Gunakan keamanan tingkat aplikasi Tipe 1. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

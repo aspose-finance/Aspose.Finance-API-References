@@ -1,7 +1,7 @@
 ---
-title: Class LedgerBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.LedgerBalance kelas. Kelas saldo buku besar.
+title: "LedgerBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas saldo buku besar."
 type: docs
 weight: 3730
 url: /id/net/aspose.finance.ofx/ledgerbalance/
@@ -16,20 +16,20 @@ public class LedgerBalance
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LedgerBalance](ledgerbalance/)() | Menginisialisasi instance baru dari`LedgerBalance` kelas. |
+| [LedgerBalance](ledgerbalance)() | Menginisialisasi instance baru dari kelas [`LedgerBalance`](../ledgerbalance). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount/) { get; set; } | Mendapat atau menetapkan jumlah saldo buku besar. |
-| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof/) { get; set; } | Mendapat atau menetapkan tanggal saldo. |
+| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount) { get; set; } | Mendapatkan atau mengatur jumlah saldo buku besar. |
+| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal saldo. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

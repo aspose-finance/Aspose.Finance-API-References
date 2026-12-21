@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.CustomerServicePhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapat atau menyetel nomor telepon layanan pelanggan.
+title: "CustomerServicePhone"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon layanan pelanggan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.profile/profileresponse/customerservicephone/
 ---
 ## ProfileResponse.CustomerServicePhone property
 
-Mendapat atau menyetel nomor telepon layanan pelanggan.
+Mendapatkan atau mengatur nomor telepon layanan pelanggan.
 
 ```csharp
 public string CustomerServicePhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: BuyOther.BuyOther
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BuyOther konstruktor. Menginisialisasi instance baru dariBuyOther kelas.
+title: "BuyOther"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BuyOtheraspose.finance.ofx.investment/buyother kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/buyother/buyother/
 ---
 ## BuyOther constructor
 
-Menginisialisasi instance baru dari[`BuyOther`](../) kelas.
+Menginisialisasi instance baru dari [`BuyOther`](../../buyother) kelas.
 
 ```csharp
 public BuyOther()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BuyOther](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../buyother/)
-* perakitan [Aspose.Finance](../../../)
+* class [BuyOther](../../buyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../buyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

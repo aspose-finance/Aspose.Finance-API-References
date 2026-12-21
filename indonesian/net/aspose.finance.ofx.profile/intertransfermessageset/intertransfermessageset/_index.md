@@ -1,23 +1,23 @@
 ---
-title: InterTransferMessageSet.InterTransferMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterTransferMessageSet konstruktor. Menginisialisasi instance baru dariInterTransferMessageSet kelas.
+title: "InterTransferMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas InterTransferMessageSetaspose.finance.ofx.profile/intertransfermessageset."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/intertransfermessageset/intertransfermessageset/
 ---
 ## InterTransferMessageSet constructor
 
-Menginisialisasi instance baru dari[`InterTransferMessageSet`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`InterTransferMessageSet`](../../intertransfermessageset).
 
 ```csharp
 public InterTransferMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterTransferMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../intertransfermessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterTransferMessageSet](../../intertransfermessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

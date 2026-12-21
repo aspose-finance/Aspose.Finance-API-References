@@ -1,14 +1,14 @@
 ---
-title: Enum OfxVersionEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.OfxVersionEnum enum. Enum versi ofx.
+title: "OfxVersionEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum versi Ofx."
 type: docs
 weight: 4250
 url: /id/net/aspose.finance.ofx/ofxversionenum/
 ---
 ## OfxVersionEnum enumeration
 
-Enum versi ofx.
+Enum versi Ofx.
 
 ```csharp
 public enum OfxVersionEnum
@@ -16,15 +16,15 @@ public enum OfxVersionEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unkown | `0` | Versi tidak dikenal. |
-| V1x | `1` | versi 1.x, format file sgml. |
-| V2x | `2` | versi 2.x, format file xml. |
+| Unkown | `0` | Versi tidak diketahui. |
+| V1x | `1` | Versi 1.x, format file sgml. |
+| V2x | `2` | Versi 2.x, format file xml. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

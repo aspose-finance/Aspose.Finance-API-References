@@ -1,14 +1,14 @@
 ---
-title: Class Context
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Context kelas. Kelas ini berisi entitas periode dan skenario yang secara kolektif memberikan konteks yang sesuai untuk memahami nilai item.
+title: "Context"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini berisi entitas, periode, dan skenario yang secara kolektif memberikan konteks yang tepat untuk memahami nilai-nilai item."
 type: docs
 weight: 6570
 url: /id/net/aspose.finance.xbrl/context/
 ---
 ## Context class
 
-Kelas ini berisi entitas, periode, dan skenario yang secara kolektif memberikan konteks yang sesuai untuk memahami nilai item.
+Kelas ini berisi entitas, periode, dan skenario yang secara bersama-sama memberikan konteks yang tepat untuk memahami nilai-nilai item.
 
 ```csharp
 public class Context
@@ -16,22 +16,22 @@ public class Context
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Context](context/)(ContextPeriod, ContextEntity) | Menginisialisasi instance baru dari`Context` kelas. |
+| [Context](context)(ContextPeriod, ContextEntity) | Menginisialisasi instance baru dari kelas [`Context`](../context). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Entity](../../aspose.finance.xbrl/context/entity/) { get; set; } | Mendapat atau menetapkan entitas konteks. |
-| [Id](../../aspose.finance.xbrl/context/id/) { get; set; } | Mendapat atau menyetel id dari konteks. |
-| [Period](../../aspose.finance.xbrl/context/period/) { get; set; } | Mendapat atau mengatur periode konteks. |
-| [Scenario](../../aspose.finance.xbrl/context/scenario/) { get; set; } | Mendapat atau menyetel skenario konteks. |
+| [Entity](../../aspose.finance.xbrl/context/entity) { get; set; } | Mendapatkan atau mengatur entitas konteks. |
+| [Id](../../aspose.finance.xbrl/context/id) { get; set; } | Mendapatkan atau mengatur id konteks. |
+| [Period](../../aspose.finance.xbrl/context/period) { get; set; } | Mendapatkan atau mengatur periode konteks. |
+| [Scenario](../../aspose.finance.xbrl/context/scenario) { get; set; } | Mendapatkan atau mengatur skenario konteks. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

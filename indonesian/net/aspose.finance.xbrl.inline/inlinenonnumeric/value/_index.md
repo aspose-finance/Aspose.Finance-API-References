@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.Value
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonnumeric Properti. Mendapat atau menetapkan nilai dariInlineNonnumeric .
+title: "Nilai"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.xbrl.inline/inlinenonnumeric/value/
 ---
 ## InlineNonnumeric.Value property
 
-Mendapat atau menetapkan nilai dari[`InlineNonnumeric`](../) .
+Mendapatkan atau mengatur nilai [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonnumeric](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: RecurringInterSyncResponse.RecurringInterTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringInterSyncResponse Properti. Mendapat atau menyetel koleksi dariRecurringInterTransactionResponse .
+title: "RecurringInterTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi RecurringInterTransactionResponseaspose.finance.ofx.intertransfer/recurringintertransactionresponse."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintersyncresponse/recurringintertransactionresponses/
 ---
 ## RecurringInterSyncResponse.RecurringInterTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`RecurringInterTransactionResponse`](../../recurringintertransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`RecurringInterTransactionResponse`](../../recurringintertransactionresponse).
 
 ```csharp
 public List<RecurringInterTransactionResponse> RecurringInterTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse/)
-* class [RecurringInterSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringInterTransactionResponse](../../recurringintertransactionresponse)
+* class [RecurringInterSyncResponse](../../recurringintersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

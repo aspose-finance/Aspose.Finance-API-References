@@ -1,23 +1,23 @@
 ---
-title: Resource.Title
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Resource Properti. Mendapat atau menetapkan judul sumber daya.
+title: "Title"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur judul sumber daya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl/resource/title/
 ---
 ## Resource.Title property
 
-Mendapat atau menetapkan judul sumber daya.
+Mendapatkan atau mengatur judul sumber daya.
 
 ```csharp
 public string Title { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Resource](../)
-* ruang nama [Aspose.Finance.Xbrl](../../resource/)
-* perakitan [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

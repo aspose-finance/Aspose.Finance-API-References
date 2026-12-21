@@ -1,14 +1,14 @@
 ---
-title: Class CharType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CharType kelas. Kelas tipe string char.
+title: "CharType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas tipe string karakter."
 type: docs
 weight: 1920
 url: /id/net/aspose.finance.ofx/chartype/
 ---
 ## CharType class
 
-Kelas tipe string char.
+Kelas tipe string karakter.
 
 ```csharp
 public class CharType : AbstractStringType
@@ -16,20 +16,20 @@ public class CharType : AbstractStringType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CharType](chartype/)() | Menginisialisasi instance baru dari`CharType` kelas. |
+| [CharType](chartype)() | Menginisialisasi instance baru dari kelas [`CharType`](../chartype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Mendapat atau menetapkan nilai string. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Mendapatkan atau mengatur nilai string. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractStringType](../abstractstringtype/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

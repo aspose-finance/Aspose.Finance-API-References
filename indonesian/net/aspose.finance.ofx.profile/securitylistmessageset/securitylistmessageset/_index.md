@@ -1,23 +1,23 @@
 ---
-title: SecurityListMessageSet.SecurityListMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityListMessageSet konstruktor. Menginisialisasi instance baru dariSecurityListMessageSet kelas.
+title: "SecurityListMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas SecurityListMessageSetaspose.finance.ofx.profile/securitylistmessageset."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/securitylistmessageset/securitylistmessageset/
 ---
 ## SecurityListMessageSet constructor
 
-Menginisialisasi instance baru dari[`SecurityListMessageSet`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SecurityListMessageSet`](../../securitylistmessageset).
 
 ```csharp
 public SecurityListMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityListMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../securitylistmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityListMessageSet](../../securitylistmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../securitylistmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

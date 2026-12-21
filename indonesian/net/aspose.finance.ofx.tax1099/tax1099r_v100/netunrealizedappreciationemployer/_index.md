@@ -1,23 +1,23 @@
 ---
-title: Tax1099R_V100.NetUnrealizedAppreciationEmployer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099R_V100 Properti. Mendapat atau menetapkan apresiasi bersih yang belum direalisasi dalam sekuritas pemberi kerja.
+title: "NetUnrealizedAppreciationEmployer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apresiasi tidak terealisasi bersih dalam sekuritas pemberi kerja."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx.tax1099/tax1099r_v100/netunrealizedappreciationemployer/
 ---
 ## Tax1099R_V100.NetUnrealizedAppreciationEmployer property
 
-Mendapat atau menetapkan apresiasi bersih yang belum direalisasi dalam sekuritas pemberi kerja.
+Mendapatkan atau mengatur apresiasi bersih yang belum direalisasikan pada sekuritas pemberi kerja.
 
 ```csharp
 public string NetUnrealizedAppreciationEmployer { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099R_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

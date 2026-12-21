@@ -1,23 +1,23 @@
 ---
-title: PaymentMailRequest.ServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailRequest Properti. Mendapat atau menetapkan ID transaksi pembayaran yang menjadi subjek korespondensi.
+title: "ServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID transaksi pembayaran yang menjadi subjek korespondensi."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/paymentmailrequest/serverid/
 ---
 ## PaymentMailRequest.ServerId property
 
-Mendapat atau menetapkan ID transaksi pembayaran yang menjadi subjek korespondensi.
+Mendapatkan atau mengatur ID transaksi pembayaran yang menjadi subjek korespondensi.
 
 ```csharp
 public string ServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentMailRequest](../../paymentmailrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

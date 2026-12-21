@@ -1,14 +1,14 @@
 ---
-title: Enum OptionActionEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OptionActionEnum enum. Jenis tindakan opsi enum.
+title: "OptionActionEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe aksi opsi."
 type: docs
 weight: 3340
 url: /id/net/aspose.finance.ofx.investment/optionactionenum/
 ---
 ## OptionActionEnum enumeration
 
-Jenis tindakan opsi enum.
+Enum tipe aksi opsi.
 
 ```csharp
 public enum OptionActionEnum
@@ -16,15 +16,15 @@ public enum OptionActionEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| EXERCISE | `0` | Latihan |
-| ASSIGN | `1` | Tetapkan |
-| EXPIRE | `2` | Kedaluwarsa |
+| EXERCISE | `0` | Exercise |
+| ASSIGN | `1` | Assign |
+| EXPIRE | `2` | Expire |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: LoanResponseMessageSetV1.LoanStatementTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariLoanStatementTransactionResponse .
+title: "LoanStatementTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi LoanStatementTransactionResponseaspose.finance.ofx.loan/loanstatementtransactionresponse."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/loanresponsemessagesetv1/loanstatementtransactionresponses/
 ---
 ## LoanResponseMessageSetV1.LoanStatementTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`LoanStatementTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementtransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`LoanStatementTransactionResponse`](../../../aspose.finance.ofx.loan/loanstatementtransactionresponse).
 
 ```csharp
 public List<LoanStatementTransactionResponse> LoanStatementTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementtransactionresponse/)
-* class [LoanResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransactionResponse](../../../aspose.finance.ofx.loan/loanstatementtransactionresponse)
+* class [LoanResponseMessageSetV1](../../loanresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../loanresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

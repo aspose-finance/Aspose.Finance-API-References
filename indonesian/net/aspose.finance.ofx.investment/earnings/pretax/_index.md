@@ -1,23 +1,23 @@
 ---
-title: Earnings.PreTax
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan penghasilan sebelum pajak.
+title: "PreTax"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pendapatan sebelum pajak."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/earnings/pretax/
 ---
 ## Earnings.PreTax property
 
-Mendapat atau menetapkan penghasilan sebelum pajak.
+Mendapatkan atau mengatur pendapatan sebelum pajak.
 
 ```csharp
 public string PreTax { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

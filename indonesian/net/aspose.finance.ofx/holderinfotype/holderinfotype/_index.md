@@ -1,23 +1,23 @@
 ---
-title: HolderInfoType.HolderInfoType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: HolderInfoType konstruktor. Menginisialisasi instance baru dariHolderInfoType kelas.
+title: "HolderInfoType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas HolderInfoTypeaspose.finance.ofx/holderinfotype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/holderinfotype/holderinfotype/
 ---
 ## HolderInfoType constructor
 
-Menginisialisasi instance baru dari[`HolderInfoType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`HolderInfoType`](../../holderinfotype).
 
 ```csharp
 public HolderInfoType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [HolderInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../holderinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [HolderInfoType](../../holderinfotype)
+* namespace [Aspose.Finance.Ofx](../../holderinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

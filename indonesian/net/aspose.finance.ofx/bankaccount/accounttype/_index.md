@@ -1,24 +1,24 @@
 ---
-title: BankAccount.AccountType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccount Properti. Mendapat atau menyetel jenis akun
+title: "AccountType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe akun"
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/bankaccount/accounttype/
 ---
 ## BankAccount.AccountType property
 
-Mendapat atau menyetel jenis akun
+Mendapatkan atau mengatur tipe akun
 
 ```csharp
 public AccountEnum AccountType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [AccountEnum](../../accountenum/)
-* class [BankAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccount/)
-* perakitan [Aspose.Finance](../../../)
+* enum [AccountEnum](../../accountenum)
+* class [BankAccount](../../bankaccount)
+* namespace [Aspose.Finance.Ofx](../../bankaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentStatementMessageSetV1.PositionDownload
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementMessageSetV1 Properti. Mendapat atau menyetel apakah server FI mengunduh posisi pernyataan investasi.
+title: "PositionDownload"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah server FI mengunduh posisi pernyataan investasi."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/positiondownload/
 ---
 ## InvestmentStatementMessageSetV1.PositionDownload property
 
-Mendapat atau menyetel apakah server FI mengunduh posisi pernyataan investasi.
+Mendapatkan atau mengatur apakah server FI mengunduh posisi pernyataan investasi.
 
 ```csharp
 public bool PositionDownload { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

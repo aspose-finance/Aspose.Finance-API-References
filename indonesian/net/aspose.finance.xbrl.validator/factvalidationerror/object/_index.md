@@ -1,24 +1,24 @@
 ---
-title: FactValidationError.Object
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FactValidationError Properti. MendapatkanFactobjek yang memiliki kesalahan validasi.
+title: "Object"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan objek Factaspose.finance.xbrl/fact yang memiliki kesalahan validasi."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.validator/factvalidationerror/object/
 ---
 ## FactValidationError.Object property
 
-Mendapatkan[`Fact`](../../../aspose.finance.xbrl/fact/)objek yang memiliki kesalahan validasi.
+Mendapatkan objek [`Fact`](../../../aspose.finance.xbrl/fact) yang memiliki kesalahan validasi.
 
 ```csharp
 public Fact Object { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Fact](../../../aspose.finance.xbrl/fact/)
-* class [FactValidationError](../)
-* ruang nama [Aspose.Finance.Xbrl.Validator](../../factvalidationerror/)
-* perakitan [Aspose.Finance](../../../)
+* class [Fact](../../../aspose.finance.xbrl/fact)
+* class [FactValidationError](../../factvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../factvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

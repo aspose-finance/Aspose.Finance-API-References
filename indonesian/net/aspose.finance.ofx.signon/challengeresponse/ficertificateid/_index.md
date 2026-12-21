@@ -1,23 +1,23 @@
 ---
-title: ChallengeResponse.FICertificateId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ChallengeResponse Properti. Mendapat atau menyetel ID sertifikat server yang digunakan untuk mengenkripsi.
+title: "FICertificateId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID sertifikat server yang digunakan untuk enkripsi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/challengeresponse/ficertificateid/
 ---
 ## ChallengeResponse.FICertificateId property
 
-Mendapat atau menyetel ID sertifikat server yang digunakan untuk mengenkripsi.
+Mendapatkan atau mengatur ID sertifikat server yang digunakan untuk enkripsi.
 
 ```csharp
 public string FICertificateId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChallengeResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../challengeresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChallengeResponse](../../challengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: SchemaRef.Concepts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef Properti. Mendapat koleksiConcept didefinisikan dalam schema.
+title: "Konsep"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi Conceptaspose.finance.xbrl/concept yang didefinisikan dalam skema."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/schemaref/concepts/
 ---
 ## SchemaRef.Concepts property
 
-Mendapat koleksi[`Concept`](../../concept/) didefinisikan dalam schema.
+Mendapatkan koleksi [`Concept`](../../concept) yang didefinisikan dalam skema.
 
 ```csharp
 public List<Concept> Concepts { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

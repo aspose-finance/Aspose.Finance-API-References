@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentPositionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentPositionList kelas. Kelas daftar posisi investasi.
+title: "InvestmentPositionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas daftar posisi investasi."
 type: docs
 weight: 3060
 url: /id/net/aspose.finance.ofx.investment/investmentpositionlist/
@@ -16,19 +16,19 @@ public class InvestmentPositionList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPositionList](investmentpositionlist/)() | Menginisialisasi instance baru dari`InvestmentPositionList` kelas. |
+| [InvestmentPositionList](investmentpositionlist)() | Menginisialisasi instance baru dari kelas [`InvestmentPositionList`](../investmentpositionlist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions/) { get; set; } | Mendapat atau menyetel koleksi dari[`PositionMutualFund`](../positionmutualfund/) atau[`PositionStock`](../positionstock/) atau[`PositionDebt`](../positiondebt/) atau[`PositionOption`](../positionoption/) atau[`PositionOther`](../positionother/) . |
+| [InvestmentPositions](../../aspose.finance.ofx.investment/investmentpositionlist/investmentpositions) { get; set; } | Mendapatkan atau mengatur koleksi [`PositionMutualFund`](../positionmutualfund) atau [`PositionStock`](../positionstock) atau [`PositionDebt`](../positiondebt) atau [`PositionOption`](../positionoption) atau [`PositionOther`](../positionother). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

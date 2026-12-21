@@ -1,7 +1,7 @@
 ---
-title: LocalCacheService.EnableService
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalCacheService metode. Mengaktifkan layanan.
+title: "EnableService"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengaktifkan layanan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/localcacheservice/enableservice/
@@ -14,14 +14,14 @@ Mengaktifkan layanan.
 public static void EnableService(string cacheDir)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | cacheDir | String | Jalur direktori cache. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalCacheService](../)
-* ruang nama [Aspose.Finance.Xbrl](../../localcacheservice/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

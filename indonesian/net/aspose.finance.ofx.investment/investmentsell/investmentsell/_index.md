@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.InvestmentSell
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell konstruktor. Menginisialisasi instance baru dariInvestmentSell kelas.
+title: "InvestmentSell"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari InvestmentSellaspose.finance.ofx.investment/investmentsell class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/investmentsell/investmentsell/
 ---
 ## InvestmentSell constructor
 
-Menginisialisasi instance baru dari[`InvestmentSell`](../) kelas.
+Menginisialisasi instance baru dari [`InvestmentSell`](../../investmentsell) class.
 
 ```csharp
 public InvestmentSell()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

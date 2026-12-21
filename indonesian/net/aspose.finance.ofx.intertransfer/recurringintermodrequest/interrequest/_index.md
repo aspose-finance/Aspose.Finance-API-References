@@ -1,24 +1,24 @@
 ---
-title: RecurringInterModRequest.InterRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringInterModRequest Properti. Mendapat atau menyetelInterRequest .
+title: "InterRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InterRequestaspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.intertransfer/recurringintermodrequest/interrequest/
 ---
 ## RecurringInterModRequest.InterRequest property
 
-Mendapat atau menyetel`InterRequest` .
+Mendapatkan atau mengatur `InterRequest`.
 
 ```csharp
 public InterRequest InterRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterRequest](../../interrequest/)
-* class [RecurringInterModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterRequest](../../interrequest)
+* class [RecurringInterModRequest](../../recurringintermodrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../recurringintermodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

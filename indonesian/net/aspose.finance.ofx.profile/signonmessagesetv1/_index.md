@@ -1,14 +1,14 @@
 ---
-title: Class SignonMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SignonMessageSetV1 kelas. Versi 1 kumpulan pesan masuk.
+title: "SignonMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan masuk."
 type: docs
 weight: 4810
 url: /id/net/aspose.finance.ofx.profile/signonmessagesetv1/
 ---
 ## SignonMessageSetV1 class
 
-Versi 1 kumpulan pesan masuk.
+Versi 1 dari set pesan masuk.
 
 ```csharp
 public class SignonMessageSetV1 : AbstractMessageSetVersion
@@ -16,20 +16,20 @@ public class SignonMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SignonMessageSetV1](signonmessagesetv1/)() | Menginisialisasi instance baru dari`SignonMessageSetV1` kelas. |
+| [SignonMessageSetV1](signonmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`SignonMessageSetV1`](../signonmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

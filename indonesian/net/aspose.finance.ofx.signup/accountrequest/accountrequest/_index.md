@@ -1,23 +1,23 @@
 ---
-title: AccountRequest.AccountRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountRequest konstruktor. Menginisialisasi instance baru dariAccountRequest kelas.
+title: "AccountRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas AccountRequestaspose.finance.ofx.signup/accountrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signup/accountrequest/accountrequest/
 ---
 ## AccountRequest constructor
 
-Menginisialisasi instance baru dari[`AccountRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`AccountRequest`](../../accountrequest).
 
 ```csharp
 public AccountRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../accountrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

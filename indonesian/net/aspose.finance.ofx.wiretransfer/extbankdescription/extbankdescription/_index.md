@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.ExtBankDescription
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription konstruktor. Menginisialisasi instance baru dariExtBankDescription kelas.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-Menginisialisasi instance baru dari[`ExtBankDescription`](../) kelas.
+Menginisialisasi instance baru dari [`ExtBankDescription`](../../extbankdescription) kelas.
 
 ```csharp
 public ExtBankDescription()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

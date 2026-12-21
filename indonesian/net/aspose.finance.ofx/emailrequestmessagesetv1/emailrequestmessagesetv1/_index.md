@@ -1,23 +1,23 @@
 ---
-title: EmailRequestMessageSetV1.EmailRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EmailRequestMessageSetV1 konstruktor. Menginisialisasi instance baru dariEmailRequestMessageSetV1 kelas.
+title: "EmailRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas EmailRequestMessageSetV1aspose.finance.ofx/emailrequestmessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/emailrequestmessagesetv1/emailrequestmessagesetv1/
 ---
 ## EmailRequestMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`EmailRequestMessageSetV1`](../) kelas.
+Menginisialisasi instance baru dari kelas [`EmailRequestMessageSetV1`](../../emailrequestmessagesetv1).
 
 ```csharp
 public EmailRequestMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EmailRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../emailrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: PeriodToDate.Withdrawals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PeriodToDate Properti. 
+title: "Withdrawals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: 
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
@@ -12,11 +12,11 @@ url: /id/net/aspose.finance.ofx.investment/periodtodate/withdrawals/
 public Withdrawals Withdrawals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Withdrawals](../../withdrawals/)
-* class [PeriodToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

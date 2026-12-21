@@ -1,23 +1,23 @@
 ---
-title: AvailableBalance.BalanceAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AvailableBalance Properti. Mendapat atau menetapkan jumlah saldo yang tersedia.
+title: "BalanceAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah saldo tersedia."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/availablebalance/balanceamount/
 ---
 ## AvailableBalance.BalanceAmount property
 
-Mendapat atau menetapkan jumlah saldo yang tersedia.
+Mendapatkan atau mengatur jumlah saldo tersedia.
 
 ```csharp
 public string BalanceAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AvailableBalance](../)
-* ruang nama [Aspose.Finance.Ofx](../../availablebalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

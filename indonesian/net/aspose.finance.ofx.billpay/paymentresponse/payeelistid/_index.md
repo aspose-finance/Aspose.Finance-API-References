@@ -1,23 +1,23 @@
 ---
-title: PaymentResponse.PayeeListId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentResponse Properti. Mendapat atau menyetel ID catatan daftar penerima pembayaran yang ditetapkan server untuk penerima pembayaran ini.
+title: "PayeeListId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID catatan daftar penerima yang ditetapkan server untuk penerima ini."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billpay/paymentresponse/payeelistid/
 ---
 ## PaymentResponse.PayeeListId property
 
-Mendapat atau menyetel ID catatan daftar penerima pembayaran yang ditetapkan server untuk penerima pembayaran ini.
+Mendapatkan atau mengatur ID catatan daftar penerima yang ditetapkan server untuk penerima ini.
 
 ```csharp
 public string PayeeListId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentResponse](../../paymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

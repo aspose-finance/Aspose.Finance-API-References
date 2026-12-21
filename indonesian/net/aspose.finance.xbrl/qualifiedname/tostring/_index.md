@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.ToString
-second_title: Aspose.Finance untuk Referensi .NET API
-description: QualifiedName metode. Dapatkan objek sebagai string.
+title: "ToString"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Dapatkan objek sebagai string."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.xbrl/qualifiedname/tostring/
@@ -14,14 +14,14 @@ Dapatkan objek sebagai string.
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 String sebagai namespace:localname.
 
-### Lihat juga
+### Lihat Juga
 
-* class [QualifiedName](../)
-* ruang nama [Aspose.Finance.Xbrl](../../qualifiedname/)
-* perakitan [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

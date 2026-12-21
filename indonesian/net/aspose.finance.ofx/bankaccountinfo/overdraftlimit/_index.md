@@ -1,23 +1,23 @@
 ---
-title: BankAccountInfo.OverdraftLimit
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccountInfo Properti. Mendapat atau menyetel batas cerukan saat ini aktif di akun
+title: "OverdraftLimit"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur batas overdraft saat ini yang aktif pada akun."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/bankaccountinfo/overdraftlimit/
 ---
 ## BankAccountInfo.OverdraftLimit property
 
-Mendapat atau menyetel batas cerukan saat ini aktif di akun
+Mendapatkan atau mengatur batas overdraft saat ini yang aktif pada akun.
 
 ```csharp
 public string OverdraftLimit { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

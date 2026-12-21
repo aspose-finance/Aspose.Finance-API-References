@@ -1,7 +1,7 @@
 ---
-title: Class Discount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Discount kelas. Kelas diskon.
+title: "Discount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas diskon."
 type: docs
 weight: 2110
 url: /id/net/aspose.finance.ofx/discount/
@@ -16,22 +16,22 @@ public class Discount
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Discount](discount/)() | Menginisialisasi instance baru dari`Discount` kelas. |
+| [Discount](discount)() | Menginisialisasi sebuah instance baru dari kelas [`Discount`](../discount) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DiscountAmount](../../aspose.finance.ofx/discount/discountamount/) { get; set; } | Mendapat atau menetapkan jumlah diskon. |
-| [DiscountDate](../../aspose.finance.ofx/discount/discountdate/) { get; set; } | Mendapatkan atau menetapkan tanggal berlakunya diskon |
-| [DiscountDescription](../../aspose.finance.ofx/discount/discountdescription/) { get; set; } | Mendapat atau menetapkan deskripsi diskon. |
-| [DiscountRate](../../aspose.finance.ofx/discount/discountrate/) { get; set; } | Mendapatkan atau menetapkan tingkat diskonto. |
+| [DiscountAmount](../../aspose.finance.ofx/discount/discountamount) { get; set; } | Mendapatkan atau mengatur jumlah diskon. |
+| [DiscountDate](../../aspose.finance.ofx/discount/discountdate) { get; set; } | Mendapatkan atau mengatur tanggal untuk menerapkan diskon |
+| [DiscountDescription](../../aspose.finance.ofx/discount/discountdescription) { get; set; } | Mendapatkan atau mengatur deskripsi diskon. |
+| [DiscountRate](../../aspose.finance.ofx/discount/discountrate) { get; set; } | Mendapatkan atau mengatur tingkat diskon. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.BillPublisher
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapat atau menetapkan nama standar resmi penerbit tagihan.
+title: "BillPublisher"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama standar resmi penerbit tagihan."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/billpublisher/
 ---
 ## BillerInfo.BillPublisher property
 
-Mendapat atau menetapkan nama standar resmi penerbit tagihan.
+Mendapatkan atau mengatur nama standar resmi penerbit tagihan.
 
 ```csharp
 public string BillPublisher { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

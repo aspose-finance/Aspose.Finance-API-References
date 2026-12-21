@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.LoanInterestType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanInterestType konstruktor. Menginisialisasi instance baru dariLoanInterestType kelas.
+title: "LoanInterestType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas LoanInterestTypeaspose.finance.ofx/loaninteresttype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/loaninteresttype/loaninteresttype/
 ---
 ## LoanInterestType constructor
 
-Menginisialisasi instance baru dari[`LoanInterestType`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`LoanInterestType`](../../loaninteresttype).
 
 ```csharp
 public LoanInterestType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanInterestType](../)
-* ruang nama [Aspose.Finance.Ofx](../../loaninteresttype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

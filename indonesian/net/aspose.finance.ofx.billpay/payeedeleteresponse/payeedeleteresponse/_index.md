@@ -1,23 +1,23 @@
 ---
-title: PayeeDeleteResponse.PayeeDeleteResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeDeleteResponse konstruktor. Menginisialisasi instance baru dariPayeeDeleteResponse kelas.
+title: "PayeeDeleteResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PayeeDeleteResponseaspose.finance.ofx.billpay/payeedeleteresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/payeedeleteresponse/payeedeleteresponse/
 ---
 ## PayeeDeleteResponse constructor
 
-Menginisialisasi instance baru dari[`PayeeDeleteResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PayeeDeleteResponse`](../../payeedeleteresponse).
 
 ```csharp
 public PayeeDeleteResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeDeleteResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeedeleteresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeDeleteResponse](../../payeedeleteresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleteresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

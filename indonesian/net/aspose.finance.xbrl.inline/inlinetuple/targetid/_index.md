@@ -1,23 +1,23 @@
 ---
-title: InlineTuple.TargetId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineTuple Properti. Mendapat atau menetapkan id target dariInlineTuple .
+title: "TargetId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id target dari InlineTupleaspose.finance.xbrl.inline/inlinetuple."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.inline/inlinetuple/targetid/
 ---
 ## InlineTuple.TargetId property
 
-Mendapat atau menetapkan id target dari[`InlineTuple`](../) .
+Mendapatkan atau mengatur id target dari [`InlineTuple`](../../inlinetuple).
 
 ```csharp
 public string TargetId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineTuple](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinetuple/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineTuple](../../inlinetuple)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinetuple)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

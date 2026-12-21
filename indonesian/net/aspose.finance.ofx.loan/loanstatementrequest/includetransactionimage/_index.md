@@ -1,23 +1,23 @@
 ---
-title: LoanStatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementRequest Properti. Mendapat atau menyetel apakah menyertakan data untuk gambar transaksi
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah menyertakan data untuk gambar transaksi"
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/
 ---
 ## LoanStatementRequest.IncludeTransactionImage property
 
-Mendapat atau menyetel apakah menyertakan data untuk gambar transaksi
+Mendapatkan atau mengatur apakah menyertakan data untuk gambar transaksi
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

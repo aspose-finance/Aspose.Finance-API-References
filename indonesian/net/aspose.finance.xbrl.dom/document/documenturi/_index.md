@@ -1,23 +1,23 @@
 ---
-title: Document.DocumentURI
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Document Properti. Mendapat URI dokumen.
+title: "DocumentURI"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI dokumen."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl.dom/document/documenturi/
 ---
 ## Document.DocumentURI property
 
-Mendapat URI dokumen.
+Mendapatkan URI dokumen.
 
 ```csharp
 public string DocumentURI { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Document](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../document/)
-* perakitan [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

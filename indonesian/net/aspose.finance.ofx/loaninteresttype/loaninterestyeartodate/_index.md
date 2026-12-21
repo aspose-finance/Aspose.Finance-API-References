@@ -1,23 +1,23 @@
 ---
-title: LoanInterestType.LoanInterestYearToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanInterestType Properti. Mendapatkan atau menetapkan total bunga yang dibayarkan tahun ini.
+title: "LoanInterestYearToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total bunga yang dibayar tahun ini hingga tanggal saat ini."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/
 ---
 ## LoanInterestType.LoanInterestYearToDate property
 
-Mendapatkan atau menetapkan total bunga yang dibayarkan tahun ini.
+Mendapatkan atau mengatur total bunga yang dibayar tahun ini hingga tanggal saat ini.
 
 ```csharp
 public string LoanInterestYearToDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanInterestType](../)
-* ruang nama [Aspose.Finance.Ofx](../../loaninteresttype/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

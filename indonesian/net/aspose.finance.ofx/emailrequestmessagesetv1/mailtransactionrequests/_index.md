@@ -1,24 +1,24 @@
 ---
-title: EmailRequestMessageSetV1.MailTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EmailRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariMailTransactionRequest .
+title: "MailTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi MailTransactionRequestaspose.finance.ofx.email/mailtransactionrequest."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/emailrequestmessagesetv1/mailtransactionrequests/
 ---
 ## EmailRequestMessageSetV1.MailTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`MailTransactionRequest`](../../../aspose.finance.ofx.email/mailtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`MailTransactionRequest`](../../../aspose.finance.ofx.email/mailtransactionrequest).
 
 ```csharp
 public List<MailTransactionRequest> MailTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MailTransactionRequest](../../../aspose.finance.ofx.email/mailtransactionrequest/)
-* class [EmailRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../emailrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [MailTransactionRequest](../../../aspose.finance.ofx.email/mailtransactionrequest)
+* class [EmailRequestMessageSetV1](../../emailrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../emailrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

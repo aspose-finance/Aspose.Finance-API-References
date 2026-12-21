@@ -1,14 +1,14 @@
 ---
-title: Class LoadOptions
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.LoadOptions kelas. Kelas dasar untuk mengonfigurasi opsi dalam pemuatan file untuk berbagai jenis
+title: "LoadOptions"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar untuk mengkonfigurasi opsi dalam pemuatan file untuk berbagai tipe"
 type: docs
 weight: 7870
 url: /id/net/aspose.finance.xbrl/loadoptions/
 ---
 ## LoadOptions class
 
-Kelas dasar untuk mengonfigurasi opsi dalam pemuatan file untuk berbagai jenis
+Kelas dasar untuk mengkonfigurasi opsi dalam pemuatan file untuk berbagai tipe
 
 ```csharp
 public class LoadOptions : IOConfig
@@ -16,14 +16,14 @@ public class LoadOptions : IOConfig
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoadOptions](loadoptions/)() | Konstruktor default. |
+| [LoadOptions](loadoptions)() | Konstruktor default. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [IOConfig](../ioconfig/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [IOConfig](../ioconfig)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

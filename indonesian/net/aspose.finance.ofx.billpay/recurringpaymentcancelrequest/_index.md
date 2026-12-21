@@ -1,7 +1,7 @@
 ---
-title: Class RecurringPaymentCancelRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentCancelRequest kelas. Kelas permintaan pembatalan pembayaran berulang.
+title: "RecurringPaymentCancelRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pembatalan pembayaran berulang."
 type: docs
 weight: 1280
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/
@@ -16,21 +16,21 @@ public class RecurringPaymentCancelRequest : AbstractRecurringPaymentRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest/)() | Menginisialisasi instance baru dari`RecurringPaymentCancelRequest` kelas. |
+| [RecurringPaymentCancelRequest](recurringpaymentcancelrequest)() | Menginisialisasi instance baru dari kelas [`RecurringPaymentCancelRequest`](../recurringpaymentcancelrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending/) { get; set; } | Mendapat atau menyetel bendera Cancel pending. Jika benar, server harus membatalkan semua pembayaran yang tertunda dan tidak muncul. Jika salah, server harus membatalkan hanya model (dan pembayaran yang tidak muncul). |
-| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server untuk pembayaran yang dibatalkan. |
+| [CancelPending](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/cancelpending) { get; set; } | Mendapatkan atau mengatur flag Cancel pending. Jika true, server harus membatalkan semua pembayaran yang tertunda dan belum dibuat. Jika false, server harus membatalkan hanya model (dan pembayaran yang belum dibuat). |
+| [ReferenceServerId](../../aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server kepada pembayaran yang dibatalkan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

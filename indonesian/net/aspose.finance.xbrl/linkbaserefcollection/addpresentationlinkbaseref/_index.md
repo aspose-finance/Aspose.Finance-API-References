@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddPresentationLinkbaseRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection metode. Tambahkan aPresentationLinkbaseRefke koleksi.
+title: "AddPresentationLinkbaseRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tambahkan sebuah PresentationLinkbaseRefaspose.finance.xbrl/presentationlinkbaseref ke koleksi."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/addpresentationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddPresentationLinkbaseRef method
 
-Tambahkan a[`PresentationLinkbaseRef`](../../presentationlinkbaseref/)ke koleksi.
+Tambahkan sebuah [`PresentationLinkbaseRef`](../../presentationlinkbaseref) ke koleksi.
 
 ```csharp
 public void AddPresentationLinkbaseRef(string href)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| href | String | Presentasi linkbase href. |
+| href | String | Href linkbase presentasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

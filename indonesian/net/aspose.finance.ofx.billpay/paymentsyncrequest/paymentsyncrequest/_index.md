@@ -1,23 +1,23 @@
 ---
-title: PaymentSyncRequest.PaymentSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentSyncRequest konstruktor. Menginisialisasi instance baru dariPaymentSyncRequest kelas.
+title: "PaymentSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PaymentSyncRequestaspose.finance.ofx.billpay/paymentsyncrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/paymentsyncrequest/paymentsyncrequest/
 ---
 ## PaymentSyncRequest constructor
 
-Menginisialisasi instance baru dari[`PaymentSyncRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PaymentSyncRequest`](../../paymentsyncrequest).
 
 ```csharp
 public PaymentSyncRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentSyncRequest](../../paymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

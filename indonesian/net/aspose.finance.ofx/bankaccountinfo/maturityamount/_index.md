@@ -1,23 +1,23 @@
 ---
-title: BankAccountInfo.MaturityAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccountInfo Properti. Mendapat atau menetapkan jumlah saat jatuh tempo untuk CD hanya berlaku untuk akun CD.
+title: "MaturityAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pada saat jatuh tempo untuk CD, hanya berlaku untuk akun CD."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/bankaccountinfo/maturityamount/
 ---
 ## BankAccountInfo.MaturityAmount property
 
-Mendapat atau menetapkan jumlah saat jatuh tempo untuk CD, hanya berlaku untuk akun CD.
+Mendapatkan atau mengatur jumlah pada jatuh tempo untuk CD, hanya berlaku untuk akun CD.
 
 ```csharp
 public string MaturityAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Earnings.Earnings
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings konstruktor. Menginisialisasi instance baru dariEarnings kelas.
+title: "Earnings"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari Earningsaspose.finance.ofx.investment/earnings kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/earnings/earnings/
 ---
 ## Earnings constructor
 
-Menginisialisasi instance baru dari[`Earnings`](../) kelas.
+Menginisialisasi instance baru dari [`Earnings`](../../earnings) kelas.
 
 ```csharp
 public Earnings()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

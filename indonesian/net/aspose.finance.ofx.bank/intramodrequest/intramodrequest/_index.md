@@ -1,23 +1,23 @@
 ---
-title: IntraModRequest.IntraModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraModRequest konstruktor. Menginisialisasi instance baru dariIntraModRequest kelas.
+title: "IntraModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IntraModRequestaspose.finance.ofx.bank/intramodrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/intramodrequest/intramodrequest/
 ---
 ## IntraModRequest constructor
 
-Menginisialisasi instance baru dari[`IntraModRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IntraModRequest`](../../intramodrequest).
 
 ```csharp
 public IntraModRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intramodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraModRequest](../../intramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

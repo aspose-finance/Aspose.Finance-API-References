@@ -1,23 +1,23 @@
 ---
-title: AbstractStringType.Value
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractStringType Properti. Mendapat atau menetapkan nilai string.
+title: "Nilai"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai string."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/abstractstringtype/value/
 ---
 ## AbstractStringType.Value property
 
-Mendapat atau menetapkan nilai string.
+Mendapatkan atau mengatur nilai string.
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractStringType](../)
-* ruang nama [Aspose.Finance.Ofx](../../abstractstringtype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractStringType](../../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../abstractstringtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

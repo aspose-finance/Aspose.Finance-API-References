@@ -1,23 +1,23 @@
 ---
-title: LoanMessageSetV1.CanEmail
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanMessageSetV1 Properti. Mendapatkan atau menetapkan apakah mendukung email pinjaman umum.
+title: "CanEmail"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mendukung email pinjaman umum."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/loanmessagesetv1/canemail/
 ---
 ## LoanMessageSetV1.CanEmail property
 
-Mendapatkan atau menetapkan apakah mendukung email pinjaman umum.
+Mendapatkan atau mengatur apakah mendukung email pinjaman umum.
 
 ```csharp
 public bool CanEmail { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanMessageSetV1](../../loanmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../loanmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

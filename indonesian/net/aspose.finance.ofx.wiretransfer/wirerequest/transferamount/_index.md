@@ -1,23 +1,23 @@
 ---
-title: WireRequest.TransferAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireRequest Properti. Mendapat atau menetapkan jumlah transfer.
+title: "TransferAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah transfer."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.wiretransfer/wirerequest/transferamount/
 ---
 ## WireRequest.TransferAmount property
 
-Mendapat atau menetapkan jumlah transfer.
+Mendapatkan atau mengatur jumlah transfer.
 
 ```csharp
 public string TransferAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireRequest](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wirerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireRequest](../../wirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wirerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

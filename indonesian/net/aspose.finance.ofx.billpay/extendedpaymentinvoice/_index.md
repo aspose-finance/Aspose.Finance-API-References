@@ -1,14 +1,14 @@
 ---
-title: Class ExtendedPaymentInvoice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.ExtendedPaymentInvoice kelas. Kelas faktur pembayaran yang diperpanjang.
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas faktur pembayaran yang diperluas."
 type: docs
 weight: 930
 url: /id/net/aspose.finance.ofx.billpay/extendedpaymentinvoice/
 ---
 ## ExtendedPaymentInvoice class
 
-Kelas faktur pembayaran yang diperpanjang.
+Kelas faktur pembayaran yang diperluas.
 
 ```csharp
 public class ExtendedPaymentInvoice
@@ -16,19 +16,19 @@ public class ExtendedPaymentInvoice
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ExtendedPaymentInvoice](extendedpaymentinvoice/)() | Menginisialisasi instance baru dari`ExtendedPaymentInvoice` kelas. |
+| [ExtendedPaymentInvoice](extendedpaymentinvoice)() | Menginisialisasi instance baru dari kelas [`ExtendedPaymentInvoice`](../extendedpaymentinvoice). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices/) { get; set; } | Mendapat atau menyetel koleksi dari[`Invoice`](../../aspose.finance.ofx/invoice/) . |
+| [Invoices](../../aspose.finance.ofx.billpay/extendedpaymentinvoice/invoices) { get; set; } | Mendapatkan atau mengatur koleksi [`Invoice`](../../aspose.finance.ofx/invoice). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

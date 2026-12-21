@@ -1,24 +1,24 @@
 ---
-title: PresentmentDlvMessageSet.PresentmentDlvMessageSetV1s
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDlvMessageSet Properti. Mendapat atau menyetel koleksi dariPresentmentDlvMessageSetV1 .
+title: "PresentmentDlvMessageSetV1s"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessagesetv1s/
 ---
 ## PresentmentDlvMessageSet.PresentmentDlvMessageSetV1s property
 
-Mendapat atau menyetel koleksi dari[`PresentmentDlvMessageSetV1`](../../presentmentdlvmessagesetv1/) .
+Mendapatkan atau mengatur koleksi [`PresentmentDlvMessageSetV1`](../../presentmentdlvmessagesetv1).
 
 ```csharp
 public List<PresentmentDlvMessageSetV1> PresentmentDlvMessageSetV1s { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1/)
-* class [PresentmentDlvMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)
+* class [PresentmentDlvMessageSet](../../presentmentdlvmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.InfiniteDecimals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonfraction Properti. Mendapat atau menyetel apakah memiliki desimal tak terbatas.
+title: "InfiniteDecimals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah memiliki desimal tak terbatas."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.inline/inlinenonfraction/infinitedecimals/
 ---
 ## InlineNonfraction.InfiniteDecimals property
 
-Mendapat atau menyetel apakah memiliki desimal tak terbatas.
+Mendapatkan atau mengatur apakah memiliki desimal tak terbatas.
 
 ```csharp
 public bool InfiniteDecimals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonfraction](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

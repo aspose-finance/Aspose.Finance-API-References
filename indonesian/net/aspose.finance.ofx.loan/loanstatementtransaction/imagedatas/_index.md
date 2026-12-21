@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.ImageDatas
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau menyetel koleksi dariImageData .
+title: "ImageDatas"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi ImageDataaspose.finance.ofx/imagedata."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/imagedatas/
 ---
 ## LoanStatementTransaction.ImageDatas property
 
-Mendapat atau menyetel koleksi dari[`ImageData`](../../../aspose.finance.ofx/imagedata/) .
+Mendapatkan atau mengatur koleksi [`ImageData`](../../../aspose.finance.ofx/imagedata).
 
 ```csharp
 public List<ImageData> ImageDatas { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

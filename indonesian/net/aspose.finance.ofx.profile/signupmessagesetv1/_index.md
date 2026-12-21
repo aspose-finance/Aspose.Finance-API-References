@@ -1,14 +1,14 @@
 ---
-title: Class SignupMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SignupMessageSetV1 kelas. Versi 1 kumpulan pesan pendaftaran.
+title: "SignupMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan pendaftaran."
 type: docs
 weight: 4830
 url: /id/net/aspose.finance.ofx.profile/signupmessagesetv1/
 ---
 ## SignupMessageSetV1 class
 
-Versi 1 kumpulan pesan pendaftaran.
+Versi 1 dari set pesan pendaftaran.
 
 ```csharp
 public class SignupMessageSetV1 : AbstractMessageSetVersion
@@ -16,26 +16,26 @@ public class SignupMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SignupMessageSetV1](signupmessagesetv1/)() | Menginisialisasi instance baru dari`SignupMessageSetV1` kelas. |
+| [SignupMessageSetV1](signupmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`SignupMessageSetV1`](../signupmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AvailableAccountStatus](../../aspose.finance.ofx.profile/signupmessagesetv1/availableaccountstatus/) { get; set; } | Benar jika server dapat memberikan informasi tentang akun dengan SVVCSTATUS tersedia, Salah berarti klien harus meminta informasi akun tertentu kepada pengguna. |
-| [ChangeUserInfo](../../aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo/) { get; set; } | Mendapat atau menyetel apakah server mendukung perubahan informasi pengguna berbasis klien. |
-| [ClientActivationRequest](../../aspose.finance.ofx.profile/signupmessagesetv1/clientactivationrequest/) { get; set; } | Benar jika server mengizinkan klien membuat permintaan aktivasi layanan, Salah jika server hanya akan menyarankan klien melalui sinkronisasi penambahan, perubahan, atau penghapusan layanan. |
-| [ClientEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/clientenroll/) { get; set; } | Mendapat atau menyetel[`ClientEnroll`](./clientenroll/) . |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [OtherEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/otherenroll/) { get; set; } | Mendapat atau menyetel[`OtherEnroll`](./otherenroll/) . |
-| [WebEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/webenroll/) { get; set; } | Mendapat atau menyetel[`WebEnroll`](./webenroll/) . |
+| [AvailableAccountStatus](../../aspose.finance.ofx.profile/signupmessagesetv1/availableaccountstatus) { get; set; } | True jika server dapat menyediakan informasi tentang akun dengan SVCSTATUS yang tersedia, False berarti klien harus mengharapkan untuk meminta pengguna memberikan informasi akun tertentu. |
+| [ChangeUserInfo](../../aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo) { get; set; } | Mendapatkan atau mengatur apakah server mendukung perubahan informasi pengguna berbasis klien. |
+| [ClientActivationRequest](../../aspose.finance.ofx.profile/signupmessagesetv1/clientactivationrequest) { get; set; } | True jika server mengizinkan klien membuat permintaan aktivasi layanan, False jika server hanya akan memberi saran kepada klien melalui sinkronisasi penambahan, perubahan, atau penghapusan layanan. |
+| [ClientEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/clientenroll) { get; set; } | Mendapatkan atau mengatur [`ClientEnroll`](./clientenroll). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [OtherEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/otherenroll) { get; set; } | Mendapatkan atau mengatur [`OtherEnroll`](./otherenroll). |
+| [WebEnroll](../../aspose.finance.ofx.profile/signupmessagesetv1/webenroll) { get; set; } | Mendapatkan atau mengatur [`WebEnroll`](./webenroll). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

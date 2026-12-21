@@ -1,23 +1,23 @@
 ---
-title: Payee.State
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Payee Properti. Mendapat atau menyetel status penerima pembayaran.
+title: "State"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur provinsi penerima."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx/payee/state/
 ---
 ## Payee.State property
 
-Mendapat atau menyetel status penerima pembayaran.
+Mendapatkan atau mengatur negara bagian penerima pembayaran.
 
 ```csharp
 public string State { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Payee](../)
-* ruang nama [Aspose.Finance.Ofx](../../payee/)
-* perakitan [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

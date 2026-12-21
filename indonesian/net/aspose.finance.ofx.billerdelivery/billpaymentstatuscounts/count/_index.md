@@ -1,23 +1,23 @@
 ---
-title: BillPaymentStatusCounts.Count
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPaymentStatusCounts Properti. Mendapat atau menetapkan jumlah Tagihan dengan kode status pembayaran tagihan yang diberikan.
+title: "Jumlah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah Tagihan dengan kode status pembayaran tagihan yang diberikan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/count/
 ---
 ## BillPaymentStatusCounts.Count property
 
-Mendapat atau menetapkan jumlah Tagihan dengan kode status pembayaran tagihan yang diberikan.
+Mendapatkan atau mengatur jumlah Tagihan dengan kode status pembayaran tagihan yang diberikan.
 
 ```csharp
 public string Count { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPaymentStatusCounts](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatuscounts/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPaymentStatusCounts](../../billpaymentstatuscounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatuscounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

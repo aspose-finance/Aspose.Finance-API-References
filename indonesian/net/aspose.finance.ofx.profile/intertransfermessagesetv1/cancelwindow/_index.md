@@ -1,23 +1,23 @@
 ---
-title: InterTransferMessageSetV1.CancelWindow
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterTransferMessageSetV1 Properti. Mendapat atau mengatur jumlah hari setelah transfer antar bank terjadi yang dapat dibatalkan.
+title: "CancelWindow"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah hari setelah transfer antarbank terjadi yang dapat dibatalkan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/intertransfermessagesetv1/cancelwindow/
 ---
 ## InterTransferMessageSetV1.CancelWindow property
 
-Mendapat atau mengatur jumlah hari setelah transfer antar bank terjadi yang dapat dibatalkan.
+Mendapatkan atau mengatur jumlah hari setelah transfer antarbank terjadi yang dapat dibatalkan.
 
 ```csharp
 public string CancelWindow { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterTransferMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterTransferMessageSetV1](../../intertransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../intertransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

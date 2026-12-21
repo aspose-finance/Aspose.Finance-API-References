@@ -1,23 +1,23 @@
 ---
-title: BillTableStructureResponse.BillTableStructureResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillTableStructureResponse konstruktor. Menginisialisasi instance baru dariBillTableStructureResponse kelas.
+title: "BillTableStructureResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BillTableStructureResponseaspose.finance.ofx.billerdelivery/billtablestructureresponse class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/billtablestructureresponse/billtablestructureresponse/
 ---
 ## BillTableStructureResponse constructor
 
-Menginisialisasi instance baru dari[`BillTableStructureResponse`](../) kelas.
+Menginisialisasi instance baru dari [`BillTableStructureResponse`](../../billtablestructureresponse) class.
 
 ```csharp
 public BillTableStructureResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillTableStructureResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillTableStructureResponse](../../billtablestructureresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructureresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

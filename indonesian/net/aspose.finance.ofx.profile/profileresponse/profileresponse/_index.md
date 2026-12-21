@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.ProfileResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse konstruktor. Menginisialisasi instance baru dariProfileResponse kelas.
+title: "ProfileResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas ProfileResponseaspose.finance.ofx.profile/profileresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/profileresponse/profileresponse/
 ---
 ## ProfileResponse constructor
 
-Menginisialisasi instance baru dari[`ProfileResponse`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`ProfileResponse`](../../profileresponse).
 
 ```csharp
 public ProfileResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

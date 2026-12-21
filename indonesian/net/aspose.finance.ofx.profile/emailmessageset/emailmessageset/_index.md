@@ -1,23 +1,23 @@
 ---
-title: EmailMessageSet.EmailMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EmailMessageSet konstruktor. Menginisialisasi instance baru dariEmailMessageSet kelas.
+title: "EmailMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas EmailMessageSetaspose.finance.ofx.profile/emailmessageset."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/emailmessageset/emailmessageset/
 ---
 ## EmailMessageSet constructor
 
-Menginisialisasi instance baru dari[`EmailMessageSet`](../) kelas.
+Menginisialisasi instance baru dari kelas [`EmailMessageSet`](../../emailmessageset).
 
 ```csharp
 public EmailMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EmailMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../emailmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [EmailMessageSet](../../emailmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

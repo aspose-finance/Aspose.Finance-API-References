@@ -1,23 +1,23 @@
 ---
-title: Tax1099B_V100.Profit
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099B_V100 Properti. Mendapat atau menetapkan realisasi keuntungan atau kerugian.
+title: "Profit"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur keuntungan atau kerugian yang direalisasikan."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.tax1099/tax1099b_v100/profit/
 ---
 ## Tax1099B_V100.Profit property
 
-Mendapat atau menetapkan realisasi keuntungan atau kerugian.
+Mendapatkan atau mengatur keuntungan atau kerugian yang direalisasikan.
 
 ```csharp
 public string Profit { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099B_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099B_V100](../../tax1099b_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099b_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

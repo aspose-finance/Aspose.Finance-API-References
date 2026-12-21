@@ -1,14 +1,14 @@
 ---
-title: Class LocalTaxWithheldAggregate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.LocalTaxWithheldAggregate kelas. kelas pemotongan pajak lokal.
+title: "LocalTaxWithheldAggregate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas pemotongan pajak lokal."
 type: docs
 weight: 5940
 url: /id/net/aspose.finance.ofx.tax1099/localtaxwithheldaggregate/
 ---
 ## LocalTaxWithheldAggregate class
 
-kelas pemotongan pajak lokal.
+Kelas pemotongan pajak lokal.
 
 ```csharp
 public class LocalTaxWithheldAggregate
@@ -16,21 +16,21 @@ public class LocalTaxWithheldAggregate
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LocalTaxWithheldAggregate](localtaxwithheldaggregate/)() | Menginisialisasi instance baru dari`LocalTaxWithheldAggregate` kelas. |
+| [LocalTaxWithheldAggregate](localtaxwithheldaggregate)() | Menginisialisasi instance baru dari kelas [`LocalTaxWithheldAggregate`](../localtaxwithheldaggregate). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Amount](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/amount/) { get; set; } | Mendapat atau menetapkan jumlah yang ditahan. |
-| [LocalDistribution](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution/) { get; set; } | Mendapat atau menyetel distribusi lokal. |
-| [NameLocality](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/namelocality/) { get; set; } | Mendapat atau menetapkan nama lokalitas. |
+| [Amount](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/amount) { get; set; } | Mendapatkan atau mengatur jumlah yang dipotong. |
+| [LocalDistribution](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/localdistribution) { get; set; } | Mendapatkan atau mengatur distribusi lokal. |
+| [NameLocality](../../aspose.finance.ofx.tax1099/localtaxwithheldaggregate/namelocality) { get; set; } | Mendapatkan atau mengatur nama wilayah. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

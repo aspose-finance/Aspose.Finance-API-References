@@ -1,27 +1,27 @@
 ---
-title: LinkbaseRefCollection.AddReferenceLinkbaseRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection metode. Tambahkan aReferenceLinkbaseRefke koleksi.
+title: "AddReferenceLinkbaseRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tambahkan ReferenceLinkbaseRefaspose.finance.xbrl/referencelinkbaseref ke koleksi."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/addreferencelinkbaseref/
 ---
 ## LinkbaseRefCollection.AddReferenceLinkbaseRef method
 
-Tambahkan a[`ReferenceLinkbaseRef`](../../referencelinkbaseref/)ke koleksi.
+Tambahkan sebuah [`ReferenceLinkbaseRef`](../../referencelinkbaseref) ke koleksi.
 
 ```csharp
 public void AddReferenceLinkbaseRef(string href)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| href | String | Referensi linkbase href. |
+| href | String | Href linkbase referensi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

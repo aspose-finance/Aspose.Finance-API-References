@@ -1,23 +1,23 @@
 ---
-title: Split.NewUnits
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Split Properti. Mendapat atau menetapkan jumlah saham setelah pemecahan untuk pemecahan saham.
+title: "NewUnits"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah saham setelah pemisahan untuk pemisahan saham."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/split/newunits/
 ---
 ## Split.NewUnits property
 
-Mendapat atau menetapkan jumlah saham setelah pemecahan untuk pemecahan saham.
+Mendapatkan atau mengatur jumlah saham setelah pemisahan untuk pemisahan saham.
 
 ```csharp
 public string NewUnits { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Split](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../split/)
-* perakitan [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: StopCheckResponse.FeeMessage
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckResponse Properti. Mendapat atau menetapkan deskripsi biaya.
+title: "FeeMessage"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur deskripsi biaya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.bank/stopcheckresponse/feemessage/
 ---
 ## StopCheckResponse.FeeMessage property
 
-Mendapat atau menetapkan deskripsi biaya.
+Mendapatkan atau mengatur deskripsi biaya.
 
 ```csharp
 public string FeeMessage { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopcheckresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckResponse](../../stopcheckresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

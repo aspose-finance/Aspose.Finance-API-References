@@ -1,23 +1,23 @@
 ---
-title: IntraModResponse.IntraModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IntraModResponse konstruktor. Menginisialisasi instance baru dariIntraModResponse kelas.
+title: "IntraModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas IntraModResponseaspose.finance.ofx.bank/intramodresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/intramodresponse/intramodresponse/
 ---
 ## IntraModResponse constructor
 
-Menginisialisasi instance baru dari[`IntraModResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`IntraModResponse`](../../intramodresponse).
 
 ```csharp
 public IntraModResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IntraModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../intramodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [IntraModResponse](../../intramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

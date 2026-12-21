@@ -1,24 +1,24 @@
 ---
-title: FootnoteLink.FootnoteArcs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FootnoteLink Properti. Mendapat koleksiFootnoteArc .
+title: "FootnoteArcs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/footnotelink/footnotearcs/
 ---
 ## FootnoteLink.FootnoteArcs property
 
-Mendapat koleksi[`FootnoteArc`](../../footnotearc/) .
+Mendapatkan koleksi [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public List<FootnoteArc> FootnoteArcs { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FootnoteArc](../../footnotearc/)
-* class [FootnoteLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../footnotelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [FootnoteArc](../../footnotearc)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

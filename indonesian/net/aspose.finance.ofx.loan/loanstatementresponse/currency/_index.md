@@ -1,24 +1,24 @@
 ---
-title: LoanStatementResponse.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementResponse Properti. Mendapat atau menetapkan mata uang default untuk pernyataan tersebut.
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur mata uang default untuk pernyataan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.loan/loanstatementresponse/currency/
 ---
 ## LoanStatementResponse.Currency property
 
-Mendapat atau menetapkan mata uang default untuk pernyataan tersebut.
+Mendapatkan atau mengatur mata uang default untuk pernyataan.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [LoanStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

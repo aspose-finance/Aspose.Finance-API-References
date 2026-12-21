@@ -1,7 +1,7 @@
 ---
-title: Class Tax1099R_V100
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.Tax1099R_V100 kelas. Kelas formulir pajak 1099R V100.
+title: "Tax1099R_V100"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas formulir pajak 1099R V100."
 type: docs
 weight: 6070
 url: /id/net/aspose.finance.ofx.tax1099/tax1099r_v100/
@@ -16,46 +16,46 @@ public class Tax1099R_V100 : AbstractTaxForm1099
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1099R_V100](tax1099r_v100/)() | Menginisialisasi instance baru dari`Tax1099R_V100` kelas. |
+| [Tax1099R_V100](tax1099r_v100)() | Menginisialisasi instance baru dari kelas [`Tax1099R_V100`](../tax1099r_v100). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AmountAllocableIRR](../../aspose.finance.ofx.tax1099/tax1099r_v100/amountallocableirr/) { get; set; } | Mendapat atau menetapkan jumlah yang dialokasikan ke IRR. |
-| [AnnualContractDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/annualcontractdistribution/) { get; set; } | Mendapat atau menetapkan distribusi kontrak tahunan. |
-| [AnnualContractPercentage](../../aspose.finance.ofx.tax1099/tax1099r_v100/annualcontractpercentage/) { get; set; } | Mendapat atau menetapkan persentase kontrak tahunan. |
-| [CapitalGain](../../aspose.finance.ofx.tax1099/tax1099r_v100/capitalgain/) { get; set; } | Mendapat atau menetapkan capital gain. |
-| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected/) { get; set; } | Mendapat atau menyetel apakah ini formulir yang dikoreksi. |
-| [DistributionCodes](../../aspose.finance.ofx.tax1099/tax1099r_v100/distributioncodes/) { get; set; } | Mendapat atau menetapkan kode distribusi. |
-| [EmployeeContribInsurance](../../aspose.finance.ofx.tax1099/tax1099r_v100/employeecontribinsurance/) { get; set; } | Mendapat atau menetapkan kontribusi karyawan/Roth yang ditunjuk, premi asuransi. |
-| [FederalTaxWithheld](../../aspose.finance.ofx.tax1099/tax1099r_v100/federaltaxwithheld/) { get; set; } | Mendapatkan atau menetapkan pemotongan pajak penghasilan federal. |
-| [FirstYearDesignRoth](../../aspose.finance.ofx.tax1099/tax1099r_v100/firstyeardesignroth/) { get; set; } | Mendapat atau menyetel ROTH tahun pertama yang ditunjuk, dalam format “YYYY”. |
-| [GrossDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/grossdistribution/) { get; set; } | Mendapat atau mengatur distribusi kotor. |
-| [IraSepSimp](../../aspose.finance.ofx.tax1099/tax1099r_v100/irasepsimp/) { get; set; } | Mendapat atau menyetel IRA/SEP/SIMPLE. |
-| [LocalTaxWithheldAggregates](../../aspose.finance.ofx.tax1099/tax1099r_v100/localtaxwithheldaggregates/) { get; set; } | Mendapat atau menyetel koleksi dari[`LocalTaxWithheldAggregate`](../localtaxwithheldaggregate/) . |
-| [NetUnrealizedAppreciationEmployer](../../aspose.finance.ofx.tax1099/tax1099r_v100/netunrealizedappreciationemployer/) { get; set; } | Mendapat atau menetapkan apresiasi bersih yang belum direalisasi dalam sekuritas pemberi kerja. |
-| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099r_v100/payeraddress/) { get; set; } | Mendapat atau menyetel[`PayerAddress`](./payeraddress/) . |
-| [PayerId](../../aspose.finance.ofx.tax1099/tax1099r_v100/payerid/) { get; set; } | Mendapat atau menetapkan nomor identifikasi federal pembayar. |
-| [PercentageTotalDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/percentagetotaldistribution/) { get; set; } | Mendapat atau menetapkan persentase distribusi total Anda. |
-| [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientaccount/) { get; set; } | Mendapat atau menetapkan nomor rekening penerima. |
-| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientaddress/) { get; set; } | Mendapat atau menyetel[`RecipientAddress`](./recipientaddress/) . |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientid/) { get; set; } | Mendapat atau menetapkan nomor identifikasi penerima. |
-| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server host ke formulir. |
-| [StateTaxWithheldAggregates](../../aspose.finance.ofx.tax1099/tax1099r_v100/statetaxwithheldaggregates/) { get; set; } | Mendapat atau menyetel koleksi dari[`StateTaxWithheldAggregate`](../statetaxwithheldaggregate/) . |
-| [TaxableAmount](../../aspose.finance.ofx.tax1099/tax1099r_v100/taxableamount/) { get; set; } | Mendapat atau menetapkan jumlah kena pajak. |
-| [TaxableAmountNotDetermined](../../aspose.finance.ofx.tax1099/tax1099r_v100/taxableamountnotdetermined/) { get; set; } | Mendapat atau menetapkan jumlah kena pajak tidak ditentukan |
-| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear/) { get; set; } | Mendapat atau menetapkan tahun pajak formulir ini. |
-| [TotalDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/totaldistribution/) { get; set; } | Mendapat atau mengatur distribusi total. |
-| [TotalEmployeeContribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/totalemployeecontribution/) { get; set; } | Mendapat atau menetapkan total kontribusi karyawan. |
-| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void/) { get; set; } | Mendapat atau menyetel apakah form kosong. |
+| [AmountAllocableIRR](../../aspose.finance.ofx.tax1099/tax1099r_v100/amountallocableirr) { get; set; } | Mendapatkan atau mengatur jumlah yang dapat dialokasikan ke IRR. |
+| [AnnualContractDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/annualcontractdistribution) { get; set; } | Mendapatkan atau mengatur distribusi kontrak tahunan. |
+| [AnnualContractPercentage](../../aspose.finance.ofx.tax1099/tax1099r_v100/annualcontractpercentage) { get; set; } | Mendapatkan atau mengatur persentase kontrak tahunan. |
+| [CapitalGain](../../aspose.finance.ofx.tax1099/tax1099r_v100/capitalgain) { get; set; } | Mendapatkan atau mengatur keuntungan modal. |
+| [Corrected](../../aspose.finance.ofx.tax1099/abstracttaxform1099/corrected) { get; set; } | Mendapatkan atau mengatur apakah ini adalah formulir yang dikoreksi. |
+| [DistributionCodes](../../aspose.finance.ofx.tax1099/tax1099r_v100/distributioncodes) { get; set; } | Mendapatkan atau mengatur kode distribusi. |
+| [EmployeeContribInsurance](../../aspose.finance.ofx.tax1099/tax1099r_v100/employeecontribinsurance) { get; set; } | Mendapatkan atau mengatur kontribusi Roth karyawan/ditunjuk, premi asuransi. |
+| [FederalTaxWithheld](../../aspose.finance.ofx.tax1099/tax1099r_v100/federaltaxwithheld) { get; set; } | Mendapatkan atau mengatur pajak penghasilan federal yang dipotong. |
+| [FirstYearDesignRoth](../../aspose.finance.ofx.tax1099/tax1099r_v100/firstyeardesignroth) { get; set; } | Mendapatkan atau mengatur tahun pertama yang ditunjuk ROTH, dalam format “YYYY”. |
+| [GrossDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/grossdistribution) { get; set; } | Mendapatkan atau mengatur distribusi bruto. |
+| [IraSepSimp](../../aspose.finance.ofx.tax1099/tax1099r_v100/irasepsimp) { get; set; } | Mendapatkan atau mengatur IRA/SEP/SIMPLE. |
+| [LocalTaxWithheldAggregates](../../aspose.finance.ofx.tax1099/tax1099r_v100/localtaxwithheldaggregates) { get; set; } | Mendapatkan atau mengatur koleksi dari [`LocalTaxWithheldAggregate`](../localtaxwithheldaggregate). |
+| [NetUnrealizedAppreciationEmployer](../../aspose.finance.ofx.tax1099/tax1099r_v100/netunrealizedappreciationemployer) { get; set; } | Mendapatkan atau mengatur apresiasi bersih yang belum direalisasikan pada sekuritas pemberi kerja. |
+| [PayerAddress](../../aspose.finance.ofx.tax1099/tax1099r_v100/payeraddress) { get; set; } | Mendapatkan atau mengatur [`PayerAddress`](./payeraddress). |
+| [PayerId](../../aspose.finance.ofx.tax1099/tax1099r_v100/payerid) { get; set; } | Mendapatkan atau mengatur nomor identifikasi federal pembayar. |
+| [PercentageTotalDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/percentagetotaldistribution) { get; set; } | Mendapatkan atau mengatur persentase Anda dari total distribusi. |
+| [RecipientAccount](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientaccount) { get; set; } | Mendapatkan atau mengatur nomor akun penerima. |
+| [RecipientAddress](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientaddress) { get; set; } | Mendapatkan atau mengatur [`RecipientAddress`](./recipientaddress). |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099r_v100/recipientid) { get; set; } | Mendapatkan atau mengatur nomor identifikasi penerima. |
+| [ServerId](../../aspose.finance.ofx.tax1099/abstracttaxform1099/serverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server host ke formulir. |
+| [StateTaxWithheldAggregates](../../aspose.finance.ofx.tax1099/tax1099r_v100/statetaxwithheldaggregates) { get; set; } | Mendapatkan atau mengatur koleksi dari [`StateTaxWithheldAggregate`](../statetaxwithheldaggregate). |
+| [TaxableAmount](../../aspose.finance.ofx.tax1099/tax1099r_v100/taxableamount) { get; set; } | Mendapatkan atau mengatur jumlah yang dapat dikenakan pajak. |
+| [TaxableAmountNotDetermined](../../aspose.finance.ofx.tax1099/tax1099r_v100/taxableamountnotdetermined) { get; set; } | Mendapatkan atau mengatur jumlah yang dapat dikenakan pajak yang belum ditentukan |
+| [TaxYear](../../aspose.finance.ofx.tax1099/abstracttaxform1099/taxyear) { get; set; } | Mendapatkan atau mengatur tahun pajak formulir ini. |
+| [TotalDistribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/totaldistribution) { get; set; } | Mendapatkan atau mengatur total distribusi. |
+| [TotalEmployeeContribution](../../aspose.finance.ofx.tax1099/tax1099r_v100/totalemployeecontribution) { get; set; } | Mendapatkan atau mengatur total kontribusi karyawan. |
+| [Void](../../aspose.finance.ofx.tax1099/abstracttaxform1099/void) { get; set; } | Mendapatkan atau mengatur apakah formulir ini batal. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTaxForm1099](../abstracttaxform1099/)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTaxForm1099](../abstracttaxform1099)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.BankTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementResponse Properti. Mendapat atau mengatur dariBankTransactionList .
+title: "BankTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur from dari BankTransactionListaspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/banktransactionlist/
 ---
 ## CreditCardStatementResponse.BankTransactionList property
 
-Mendapat atau mengatur dari`BankTransactionList` .
+Mendapatkan atau mengatur from dari `BankTransactionList`.
 
 ```csharp
 public BankTransactionList BankTransactionList { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist/)
-* class [CreditCardStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankTransactionList](../../../aspose.finance.ofx/banktransactionlist)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

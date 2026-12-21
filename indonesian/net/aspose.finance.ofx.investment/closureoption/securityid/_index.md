@@ -1,24 +1,24 @@
 ---
-title: ClosureOption.SecurityId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ClosureOption Properti. Mendapat atau menyetelSecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur SecurityIdaspose.finance.ofx.investment/closureoption/securityid."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/closureoption/securityid/
 ---
 ## ClosureOption.SecurityId property
 
-Mendapat atau menyetel`SecurityId` .
+Mendapatkan atau mengatur `SecurityId`.
 
 ```csharp
 public SecurityId SecurityId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [ClosureOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

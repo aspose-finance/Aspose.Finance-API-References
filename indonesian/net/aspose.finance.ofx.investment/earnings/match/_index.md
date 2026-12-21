@@ -1,23 +1,23 @@
 ---
-title: Earnings.Match
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan penghasilan yang sesuai dengan pemberi kerja.
+title: "Match"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pendapatan pencocokan pemberi kerja."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/earnings/match/
 ---
 ## Earnings.Match property
 
-Mendapat atau menetapkan penghasilan yang sesuai dengan pemberi kerja.
+Mendapatkan atau mengatur pendapatan pencocokan pemberi kerja.
 
 ```csharp
 public string Match { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

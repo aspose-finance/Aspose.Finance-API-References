@@ -1,23 +1,23 @@
 ---
-title: AbstractTransactionRequest.TransactionUniqueId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractTransactionRequest Properti. Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini
+title: "TransactionUniqueId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini"
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/
 ---
 ## AbstractTransactionRequest.TransactionUniqueId property
 
-Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini
+Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini
 
 ```csharp
 public string TransactionUniqueId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx](../../abstracttransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractTransactionRequest](../../abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx](../../abstracttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

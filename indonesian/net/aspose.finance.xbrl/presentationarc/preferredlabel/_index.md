@@ -1,23 +1,23 @@
 ---
-title: PresentationArc.PreferredLabel
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentationArc Properti. Mendapat atau menyetel URI label pilihan.
+title: "PreferredLabel"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URI label yang disukai."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/presentationarc/preferredlabel/
 ---
 ## PresentationArc.PreferredLabel property
 
-Mendapat atau menyetel URI label pilihan.
+Mendapatkan atau mengatur URI label yang disukai.
 
 ```csharp
 public Uri PreferredLabel { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentationArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../presentationarc/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentationArc](../../presentationarc)
+* namespace [Aspose.Finance.Xbrl](../../presentationarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

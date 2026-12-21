@@ -1,23 +1,23 @@
 ---
-title: Closing.TotalInterest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan total semua bunga.
+title: "TotalInterest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total semua bunga."
 type: docs
 weight: 210
 url: /id/net/aspose.finance.ofx.bank/closing/totalinterest/
 ---
 ## Closing.TotalInterest property
 
-Mendapat atau menetapkan total semua bunga.
+Mendapatkan atau mengatur total semua bunga.
 
 ```csharp
 public string TotalInterest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class ReferenceLink
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.ReferenceLink kelas. Kelas ini dimaksudkan untuk memuat hubungan antara Konsep dan referensi ke pernyataan otoritatif dalam literatur bisnis keuangan dan akuntansi yang diterbitkan yang memberi makna pada konsep.
+title: "ReferenceLink"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini dimaksudkan untuk berisi hubungan antara Concepts dan referensi ke pernyataan otoritatif dalam literatur bisnis, keuangan, dan akuntansi yang dipublikasikan yang memberikan makna pada Concepts."
 type: docs
 weight: 7970
 url: /id/net/aspose.finance.xbrl/referencelink/
 ---
 ## ReferenceLink class
 
-Kelas ini dimaksudkan untuk memuat hubungan antara Konsep dan referensi ke pernyataan otoritatif dalam literatur bisnis, keuangan, dan akuntansi yang diterbitkan yang memberi makna pada konsep.
+Kelas ini dimaksudkan untuk berisi hubungan antara Konsep dan referensi ke pernyataan otoritatif dalam literatur bisnis, keuangan, dan akuntansi yang dipublikasikan yang memberikan makna pada konsep-konsep tersebut.
 
 ```csharp
 public class ReferenceLink
@@ -16,16 +16,16 @@ public class ReferenceLink
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Locators](../../aspose.finance.xbrl/referencelink/locators/) { get; } | Mendapat koleksi[`Loc`](../loc/) . |
-| [ReferenceArcs](../../aspose.finance.xbrl/referencelink/referencearcs/) { get; } | Mendapat koleksi[`ReferenceArc`](../referencearc/) . |
-| [References](../../aspose.finance.xbrl/referencelink/references/) { get; } | Mendapat koleksi[`Reference`](../reference/) . |
-| [Role](../../aspose.finance.xbrl/referencelink/role/) { get; set; } | Mendapat atau menetapkan peran. |
+| [Locators](../../aspose.finance.xbrl/referencelink/locators) { get; } | Mendapatkan koleksi [`Loc`](../loc). |
+| [ReferenceArcs](../../aspose.finance.xbrl/referencelink/referencearcs) { get; } | Mendapatkan koleksi [`ReferenceArc`](../referencearc). |
+| [References](../../aspose.finance.xbrl/referencelink/references) { get; } | Mendapatkan koleksi [`Reference`](../reference). |
+| [Role](../../aspose.finance.xbrl/referencelink/role) { get; set; } | Mendapatkan atau mengatur peran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

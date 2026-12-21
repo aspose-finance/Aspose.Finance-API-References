@@ -1,23 +1,23 @@
 ---
-title: Employee.Address2
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Employee Properti. Mendapat atau menetapkan alamat karyawan baris 2.
+title: "Alamat2"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat karyawan 2."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.taxw2/employee/address2/
 ---
 ## Employee.Address2 property
 
-Mendapat atau menetapkan alamat karyawan, baris 2.
+Mendapatkan atau mengatur alamat karyawan, baris 2.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Employee](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../employee/)
-* perakitan [Aspose.Finance](../../../)
+* class [Employee](../../employee)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

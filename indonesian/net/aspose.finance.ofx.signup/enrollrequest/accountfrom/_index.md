@@ -1,24 +1,24 @@
 ---
-title: EnrollRequest.AccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EnrollRequest Properti. Mendapat atau mengatur dariBankAccount atauCreditCardAccount atauInvestmentAccount atauPresentmentAccount .
+title: "AkunDari"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai from dari BankAccountaspose.finance.ofx/bankaccount atau CreditCardAccountaspose.finance.ofx/creditcardaccount atau InvestmentAccountaspose.finance.ofx/investmentaccount atau PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signup/enrollrequest/accountfrom/
 ---
 ## EnrollRequest.AccountFrom property
 
-Mendapat atau mengatur dari[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) atau[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount/) atau[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/) .
+Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) atau [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) atau [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [EnrollRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../enrollrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [EnrollRequest](../../enrollrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

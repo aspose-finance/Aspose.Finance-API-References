@@ -1,24 +1,24 @@
 ---
-title: LoanStatementTransaction.OriginCurrency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau menetapkan AsalCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Mata uang Asalaspose.finance.ofx.loan/loanstatementtransaction/currency."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/origincurrency/
 ---
 ## LoanStatementTransaction.OriginCurrency property
 
-Mendapat atau menetapkan Asal[`Currency`](../currency/) .
+Mendapatkan atau mengatur Origin [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

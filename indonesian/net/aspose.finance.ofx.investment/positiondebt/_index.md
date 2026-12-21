@@ -1,14 +1,14 @@
 ---
-title: Class PositionDebt
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.PositionDebt kelas. Kelas utang posisi investasi.
+title: "PositionDebt"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas posisi investasi utang."
 type: docs
 weight: 3380
 url: /id/net/aspose.finance.ofx.investment/positiondebt/
 ---
 ## PositionDebt class
 
-Kelas utang posisi investasi.
+Kelas posisi investasi utang.
 
 ```csharp
 public class PositionDebt : AbstractPositionBase
@@ -16,20 +16,20 @@ public class PositionDebt : AbstractPositionBase
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PositionDebt](positiondebt/)() | Menginisialisasi instance baru dari`PositionDebt` kelas. |
+| [PositionDebt](positiondebt)() | Menginisialisasi sebuah instance baru dari kelas [`PositionDebt`](../positiondebt). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Mendapat atau menyetel[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Mendapatkan atau mengatur [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

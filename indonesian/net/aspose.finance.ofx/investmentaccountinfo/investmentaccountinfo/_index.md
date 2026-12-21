@@ -1,23 +1,23 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentAccountInfo konstruktor. Menginisialisasi instance baru dariInvestmentAccountInfo kelas.
+title: "InvestmentAccountInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas InvestmentAccountInfoaspose.finance.ofx/investmentaccountinfo."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/investmentaccountinfo/investmentaccountinfo/
 ---
 ## InvestmentAccountInfo constructor
 
-Menginisialisasi instance baru dari[`InvestmentAccountInfo`](../) kelas.
+Menginisialisasi instance baru dari kelas [`InvestmentAccountInfo`](../../investmentaccountinfo).
 
 ```csharp
 public InvestmentAccountInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

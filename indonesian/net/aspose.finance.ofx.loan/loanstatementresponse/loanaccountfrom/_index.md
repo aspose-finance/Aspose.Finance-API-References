@@ -1,24 +1,24 @@
 ---
-title: LoanStatementResponse.LoanAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementResponse Properti. Mendapat atau mengatur dariLoanAccount .
+title: "LoanAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai from dari LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.loan/loanstatementresponse/loanaccountfrom/
 ---
 ## LoanStatementResponse.LoanAccountFrom property
 
-Mendapat atau mengatur dari[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Mendapatkan atau mengatur nilai from dari [`LoanAccount`](../../../aspose.finance.ofx/loanaccount).
 
 ```csharp
 public LoanAccount LoanAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanAccount](../../../aspose.finance.ofx/loanaccount/)
-* class [LoanStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanAccount](../../../aspose.finance.ofx/loanaccount)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.ProfileUpdateDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapat atau menyetel waktu ini diperbarui di server.
+title: "ProfileUpdateDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur waktu pembaruan ini pada server."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.ofx.profile/profileresponse/profileupdatedate/
 ---
 ## ProfileResponse.ProfileUpdateDate property
 
-Mendapat atau menyetel waktu ini diperbarui di server.
+Mendapatkan atau mengatur waktu pembaruan ini pada server.
 
 ```csharp
 public string ProfileUpdateDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

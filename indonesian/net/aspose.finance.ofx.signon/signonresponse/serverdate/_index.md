@@ -1,23 +1,23 @@
 ---
-title: SignonResponse.ServerDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonResponse Properti. Mendapat atau menyetel tanggal dan waktu respons server.
+title: "ServerDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu respons server."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.signon/signonresponse/serverdate/
 ---
 ## SignonResponse.ServerDate property
 
-Mendapat atau menyetel tanggal dan waktu respons server.
+Mendapatkan atau mengatur tanggal dan waktu respons server.
 
 ```csharp
 public string ServerDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

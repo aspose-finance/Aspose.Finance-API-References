@@ -1,7 +1,7 @@
 ---
-title: Class BillPubInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.BillPubInfo kelas. Informasi penerbit tagihan untuk pembayaran.
+title: "BillPubInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Informasi penerbit tagihan untuk pembayaran."
 type: docs
 weight: 890
 url: /id/net/aspose.finance.ofx.billpay/billpubinfo/
@@ -16,20 +16,20 @@ public class BillPubInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillPubInfo](billpubinfo/)() | Menginisialisasi instance baru dari`BillPubInfo` kelas. |
+| [BillPubInfo](billpubinfo)() | Menginisialisasi instance baru dari kelas [`BillPubInfo`](../billpubinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid/) { get; set; } | Mendapat atau menyetel ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan tempat pembayaran ini diterapkan. |
-| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher/) { get; set; } | Mendapatkan atau menetapkan nama penerbit tagihan yang terkait dengan penerima pembayaran ini untuk pembayaran ini di penyedia layanan. |
+| [BillId](../../aspose.finance.ofx.billpay/billpubinfo/billid) { get; set; } | Mendapatkan atau mengatur ID tagihan yang diberikan oleh penyedia layanan penyajian tagihan yang akan diterapkan pada pembayaran ini. |
+| [BillPublisher](../../aspose.finance.ofx.billpay/billpubinfo/billpublisher) { get; set; } | Mendapatkan atau mengatur nama penerbit tagihan yang terkait dengan penerima ini untuk pembayaran ini di penyedia layanan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

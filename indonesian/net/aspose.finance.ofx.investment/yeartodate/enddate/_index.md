@@ -1,23 +1,23 @@
 ---
-title: YearToDate.EndDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: YearToDate Properti. Mendapat atau menyetel tanggal akhir untuk informasi tahunketanggal ini.
+title: "EndDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal akhir untuk informasi year-to-date ini."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/yeartodate/enddate/
 ---
 ## YearToDate.EndDate property
 
-Mendapat atau menyetel tanggal akhir untuk informasi tahun-ke-tanggal ini.
+Mendapatkan atau mengatur tanggal akhir untuk informasi year-to-date ini.
 
 ```csharp
 public string EndDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [YearToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

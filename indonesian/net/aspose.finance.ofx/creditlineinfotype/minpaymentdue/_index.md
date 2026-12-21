@@ -1,23 +1,23 @@
 ---
-title: CreditLineInfoType.MinPaymentDue
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditLineInfoType Properti. Mendapat atau menetapkan jumlah minimum jatuh tempo.
+title: "MinPaymentDue"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah minimum yang harus dibayar."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/creditlineinfotype/minpaymentdue/
 ---
 ## CreditLineInfoType.MinPaymentDue property
 
-Mendapat atau menetapkan jumlah minimum jatuh tempo.
+Mendapatkan atau mengatur jumlah minimum yang harus dibayar.
 
 ```csharp
 public string MinPaymentDue { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditLineInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../creditlineinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditLineInfoType](../../creditlineinfotype)
+* namespace [Aspose.Finance.Ofx](../../creditlineinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

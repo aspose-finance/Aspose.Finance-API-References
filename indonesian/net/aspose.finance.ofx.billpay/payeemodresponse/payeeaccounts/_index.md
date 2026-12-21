@@ -1,23 +1,23 @@
 ---
-title: PayeeModResponse.PayeeAccounts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeModResponse Properti. Mendapat atau menetapkan nomor akun pengguna koleksi dengan penerima pembayaran.
+title: "PayeeAccounts"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi nomor akun pengguna dengan penerima."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billpay/payeemodresponse/payeeaccounts/
 ---
 ## PayeeModResponse.PayeeAccounts property
 
-Mendapat atau menetapkan nomor akun pengguna koleksi dengan penerima pembayaran.
+Mendapatkan atau mengatur nomor akun koleksi pengguna dengan payee.
 
 ```csharp
 public List<string> PayeeAccounts { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeModResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeemodresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeModResponse](../../payeemodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

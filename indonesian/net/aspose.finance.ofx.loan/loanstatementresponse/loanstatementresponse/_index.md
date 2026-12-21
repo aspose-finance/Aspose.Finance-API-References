@@ -1,23 +1,23 @@
 ---
-title: LoanStatementResponse.LoanStatementResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementResponse konstruktor. Menginisialisasi instance baru dariLoanStatementResponse kelas.
+title: "LoanStatementResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari LoanStatementResponseaspose.finance.ofx.loan/loanstatementresponse kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/loanstatementresponse/loanstatementresponse/
 ---
 ## LoanStatementResponse constructor
 
-Menginisialisasi instance baru dari[`LoanStatementResponse`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`LoanStatementResponse`](../../loanstatementresponse) kelas.
 
 ```csharp
 public LoanStatementResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

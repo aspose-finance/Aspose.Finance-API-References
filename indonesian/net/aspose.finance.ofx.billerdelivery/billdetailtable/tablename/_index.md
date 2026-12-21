@@ -1,23 +1,23 @@
 ---
-title: BillDetailTable.TableName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillDetailTable Properti. Mendapat atau menetapkan nama tabel detail tagihan.
+title: "TableName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama tabel detail tagihan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billerdelivery/billdetailtable/tablename/
 ---
 ## BillDetailTable.TableName property
 
-Mendapat atau menetapkan nama tabel detail tagihan.
+Mendapatkan atau mengatur nama tabel detail tagihan.
 
 ```csharp
 public string TableName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillDetailTable](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

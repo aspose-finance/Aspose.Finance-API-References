@@ -1,23 +1,23 @@
 ---
-title: LineItem.LineItem
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LineItem konstruktor. Menginisialisasi instance baru dariLineItem kelas.
+title: "LineItem"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas LineItemaspose.finance.ofx/lineitem."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/lineitem/lineitem/
 ---
 ## LineItem constructor
 
-Menginisialisasi instance baru dari[`LineItem`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LineItem`](../../lineitem).
 
 ```csharp
 public LineItem()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LineItem](../)
-* ruang nama [Aspose.Finance.Ofx](../../lineitem/)
-* perakitan [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

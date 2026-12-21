@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.LoanStatementTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction konstruktor. Menginisialisasi instance baru dariLoanStatementTransaction kelas.
+title: "LoanStatementTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas LoanStatementTransactionaspose.finance.ofx.loan/loanstatementtransaction."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/loanstatementtransaction/
 ---
 ## LoanStatementTransaction constructor
 
-Menginisialisasi instance baru dari[`LoanStatementTransaction`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LoanStatementTransaction`](../../loanstatementtransaction).
 
 ```csharp
 public LoanStatementTransaction()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

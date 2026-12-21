@@ -1,14 +1,14 @@
 ---
-title: Class LoanTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanTransactionList kelas. Kelas pengumpulan data transaksi laporan pinjaman.
+title: "LoanTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas koleksi data transaksi pernyataan pinjaman."
 type: docs
 weight: 4020
 url: /id/net/aspose.finance.ofx.loan/loantransactionlist/
 ---
 ## LoanTransactionList class
 
-Kelas pengumpulan data transaksi laporan pinjaman.
+Kelas koleksi data transaksi pernyataan pinjaman.
 
 ```csharp
 public class LoanTransactionList
@@ -16,21 +16,21 @@ public class LoanTransactionList
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanTransactionList](loantransactionlist/)() | Menginisialisasi instance baru dari`LoanTransactionList` kelas. |
+| [LoanTransactionList](loantransactionlist)() | Menginisialisasi instance baru dari kelas [`LoanTransactionList`](../loantransactionlist). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loantransactionlist/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir untuk data transaksi. |
-| [LoanStatementTransactions](../../aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanStatementTransaction`](../loanstatementtransaction/) . |
-| [StartDate](../../aspose.finance.ofx.loan/loantransactionlist/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai untuk data transaksi. |
+| [EndDate](../../aspose.finance.ofx.loan/loantransactionlist/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir untuk data transaksi. |
+| [LoanStatementTransactions](../../aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions) { get; set; } | Mendapatkan atau mengatur koleksi [`LoanStatementTransaction`](../loanstatementtransaction). |
+| [StartDate](../../aspose.finance.ofx.loan/loantransactionlist/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk data transaksi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

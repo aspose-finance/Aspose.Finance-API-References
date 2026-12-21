@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.BaseMatchAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MatchInfo Properti. Mendapat atau menetapkan jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana tersebut.
+title: "BaseMatchAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana sama sekali."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/matchinfo/basematchamount/
 ---
 ## MatchInfo.BaseMatchAmount property
 
-Mendapat atau menetapkan jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana tersebut.
+Mendapatkan atau mengatur jumlah dolar tetap yang disumbangkan oleh pemberi kerja jika karyawan berpartisipasi dalam rencana sama sekali.
 
 ```csharp
 public string BaseMatchAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MatchInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

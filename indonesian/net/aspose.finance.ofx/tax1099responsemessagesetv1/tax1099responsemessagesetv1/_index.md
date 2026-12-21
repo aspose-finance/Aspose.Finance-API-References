@@ -1,23 +1,23 @@
 ---
-title: Tax1099ResponseMessageSetV1.Tax1099ResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099ResponseMessageSetV1 konstruktor. Menginisialisasi instance baru dariTax1099ResponseMessageSetV1 kelas.
+title: "Tax1099ResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Tax1099ResponseMessageSetV1aspose.finance.ofx/tax1099responsemessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/tax1099responsemessagesetv1/tax1099responsemessagesetv1/
 ---
 ## Tax1099ResponseMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`Tax1099ResponseMessageSetV1`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Tax1099ResponseMessageSetV1`](../../tax1099responsemessagesetv1).
 
 ```csharp
 public Tax1099ResponseMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099ResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../tax1099responsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099ResponseMessageSetV1](../../tax1099responsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../tax1099responsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

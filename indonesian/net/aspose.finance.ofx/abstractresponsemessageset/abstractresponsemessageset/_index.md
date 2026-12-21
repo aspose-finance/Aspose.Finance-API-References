@@ -1,7 +1,7 @@
 ---
-title: AbstractResponseMessageSet.AbstractResponseMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractResponseMessageSet konstruktor. Konstruktor default.
+title: "AbstractResponseMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/abstractresponsemessageset/abstractresponsemessageset/
@@ -14,10 +14,10 @@ Konstruktor default.
 public AbstractResponseMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractResponseMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx](../../abstractresponsemessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractResponseMessageSet](../../abstractresponsemessageset)
+* namespace [Aspose.Finance.Ofx](../../abstractresponsemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

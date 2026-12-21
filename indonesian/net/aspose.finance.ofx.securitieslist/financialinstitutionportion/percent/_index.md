@@ -1,23 +1,23 @@
 ---
-title: FinancialInstitutionPortion.Percent
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FinancialInstitutionPortion Properti. Mendapat atau menetapkan persentase dana yang termasuk dalam kelas aset ini.
+title: "Persen"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur persentase dana yang termasuk dalam kelas aset ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/percent/
 ---
 ## FinancialInstitutionPortion.Percent property
 
-Mendapat atau menetapkan persentase dana yang termasuk dalam kelas aset ini.
+Mendapatkan atau mengatur persentase dana yang termasuk dalam kelas aset ini.
 
 ```csharp
 public string Percent { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FinancialInstitutionPortion](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* perakitan [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: LoanPaymentAmount.LoanPaymentType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanPaymentAmount Properti. Mendapat atau menetapkan jenis pembayaran.
+title: "LoanPaymentType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe pembayaran."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/loanpaymentamount/loanpaymenttype/
 ---
 ## LoanPaymentAmount.LoanPaymentType property
 
-Mendapat atau menetapkan jenis pembayaran.
+Mendapatkan atau mengatur tipe pembayaran.
 
 ```csharp
 public LoanPaymentEnum LoanPaymentType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [LoanPaymentEnum](../../loanpaymentenum/)
-* class [LoanPaymentAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* perakitan [Aspose.Finance](../../../)
+* enum [LoanPaymentEnum](../../loanpaymentenum)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

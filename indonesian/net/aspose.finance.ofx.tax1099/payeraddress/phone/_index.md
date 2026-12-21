@@ -1,23 +1,23 @@
 ---
-title: PayerAddress.Phone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayerAddress Properti. Mendapat atau menetapkan nomor telepon pembayar.
+title: "Phone"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon pembayar."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.tax1099/payeraddress/phone/
 ---
 ## PayerAddress.Phone property
 
-Mendapat atau menetapkan nomor telepon pembayar.
+Mendapatkan atau mengatur nomor telepon pembayar.
 
 ```csharp
 public string Phone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

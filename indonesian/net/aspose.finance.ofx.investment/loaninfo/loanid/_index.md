@@ -1,23 +1,23 @@
 ---
-title: LoanInfo.LoanId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanInfo Properti. Mendapat atau menetapkan pengenal pinjaman ini.
+title: "LoanId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi pinjaman ini."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/loaninfo/loanid/
 ---
 ## LoanInfo.LoanId property
 
-Mendapat atau menetapkan pengenal pinjaman ini.
+Mendapatkan atau mengatur pengidentifikasi pinjaman ini.
 
 ```csharp
 public string LoanId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

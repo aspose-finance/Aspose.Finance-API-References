@@ -1,14 +1,14 @@
 ---
-title: Class FinancialInstitution
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Signon.FinancialInstitution kelas. Kelas lembaga keuangan.
+title: "FinancialInstitution"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas institusi keuangan."
 type: docs
 weight: 5330
 url: /id/net/aspose.finance.ofx.signon/financialinstitution/
 ---
 ## FinancialInstitution class
 
-Kelas lembaga keuangan.
+Kelas institusi keuangan.
 
 ```csharp
 public class FinancialInstitution
@@ -16,20 +16,20 @@ public class FinancialInstitution
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FinancialInstitution](financialinstitution/)() | Menginisialisasi instance baru dari`FinancialInstitution` kelas. |
+| [FinancialInstitution](financialinstitution)() | Menginisialisasi sebuah instance baru dari kelas [`FinancialInstitution`](../financialinstitution). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/) { get; set; } | Mendapatkan atau menetapkan ID Lembaga Keuangan (unik dalam Organisasi) |
-| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization/) { get; set; } | Mendapatkan atau menyetel organisasi yang menentukan ruang nama FI ini. |
+| [FinancialInstitutionId](../../aspose.finance.ofx.signon/financialinstitution/financialinstitutionid) { get; set; } | Mendapatkan atau mengatur Financial Institution ID (unik dalam Organization) |
+| [Organization](../../aspose.finance.ofx.signon/financialinstitution/organization) { get; set; } | Mendapatkan atau mengatur organisasi yang mendefinisikan ruang nama FI ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Signon](../../aspose.finance.ofx.signon)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

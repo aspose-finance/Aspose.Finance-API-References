@@ -1,24 +1,24 @@
 ---
-title: TaxW2_V100.Employer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TaxW2_V100 Properti. Mendapat atau menyetelEmployer .
+title: "Employer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Employeraspose.finance.ofx.taxw2/taxw2_v100/employer."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.taxw2/taxw2_v100/employer/
 ---
 ## TaxW2_V100.Employer property
 
-Mendapat atau menyetel`Employer` .
+Mendapatkan atau mengatur `Employer`.
 
 ```csharp
 public Employer Employer { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Employer](../../employer/)
-* class [TaxW2_V100](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* class [TaxW2_V100](../../taxw2_v100)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../taxw2_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

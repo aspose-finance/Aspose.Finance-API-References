@@ -1,24 +1,24 @@
 ---
-title: RecurringPaymentSyncResponse.OfxExtension
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentSyncResponse Properti. Mendapat atau menyetelOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentsyncresponse/ofxextension/
 ---
 ## RecurringPaymentSyncResponse.OfxExtension property
 
-Mendapat atau menyetel[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Mendapatkan atau mengatur [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype).
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [RecurringPaymentSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [RecurringPaymentSyncResponse](../../recurringpaymentsyncresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

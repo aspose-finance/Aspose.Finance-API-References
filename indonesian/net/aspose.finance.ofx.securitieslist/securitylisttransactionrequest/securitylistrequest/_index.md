@@ -1,24 +1,24 @@
 ---
-title: SecurityListTransactionRequest.SecurityListRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityListTransactionRequest Properti. Mendapat atau menyetelSecurityListRequest .
+title: "SecurityListRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur SecurityListRequestaspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.securitieslist/securitylisttransactionrequest/securitylistrequest/
 ---
 ## SecurityListTransactionRequest.SecurityListRequest property
 
-Mendapat atau menyetel`SecurityListRequest` .
+Mendapatkan atau mengatur `SecurityListRequest`.
 
 ```csharp
 public SecurityListRequest SecurityListRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityListRequest](../../securitylistrequest/)
-* class [SecurityListTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityListRequest](../../securitylistrequest)
+* class [SecurityListTransactionRequest](../../securitylisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

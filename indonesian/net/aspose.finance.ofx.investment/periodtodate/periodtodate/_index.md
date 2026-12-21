@@ -1,23 +1,23 @@
 ---
-title: PeriodToDate.PeriodToDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PeriodToDate konstruktor. Menginisialisasi instance baru dariPeriodToDate kelas.
+title: "PeriodToDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari PeriodToDateaspose.finance.ofx.investment/periodtodate class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/periodtodate/periodtodate/
 ---
 ## PeriodToDate constructor
 
-Menginisialisasi instance baru dari[`PeriodToDate`](../) kelas.
+Menginisialisasi instance baru dari [`PeriodToDate`](../../periodtodate) class.
 
 ```csharp
 public PeriodToDate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PeriodToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../periodtodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [PeriodToDate](../../periodtodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../periodtodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: InvestmentBalance.BuyPower
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBalance Properti. Mendapatkan atau menetapkan daya beli.
+title: "BuyPower"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur daya beli."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/investmentbalance/buypower/
 ---
 ## InvestmentBalance.BuyPower property
 
-Mendapatkan atau menetapkan daya beli.
+Mendapatkan atau mengatur daya beli.
 
 ```csharp
 public string BuyPower { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBalance](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBalance](../../investmentbalance)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

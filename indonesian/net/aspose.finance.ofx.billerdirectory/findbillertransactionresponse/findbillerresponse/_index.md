@@ -1,24 +1,24 @@
 ---
-title: FindBillerTransactionResponse.FindBillerResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FindBillerTransactionResponse Properti. Mendapat atau menyetelFindBillerResponse .
+title: "FindBillerResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur FindBillerResponseaspose.finance.ofx.billerdirectory/findbillertransactionresponse/findbillerresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdirectory/findbillertransactionresponse/findbillerresponse/
 ---
 ## FindBillerTransactionResponse.FindBillerResponse property
 
-Mendapat atau menyetel`FindBillerResponse` .
+Mendapatkan atau mengatur `FindBillerResponse`.
 
 ```csharp
 public FindBillerResponse FindBillerResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FindBillerResponse](../../findbillerresponse/)
-* class [FindBillerTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [FindBillerResponse](../../findbillerresponse)
+* class [FindBillerTransactionResponse](../../findbillertransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillertransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

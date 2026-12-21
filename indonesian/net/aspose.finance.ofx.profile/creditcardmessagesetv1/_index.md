@@ -1,14 +1,14 @@
 ---
-title: Class CreditcardMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.CreditcardMessageSetV1 kelas. Set pesan kartu kredit versi 1
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan kartu kredit"
 type: docs
 weight: 4470
 url: /id/net/aspose.finance.ofx.profile/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSetV1 class
 
-Set pesan kartu kredit versi 1
+Versi 1 dari set pesan kartu kredit
 
 ```csharp
 public class CreditcardMessageSetV1 : AbstractMessageSetVersion
@@ -16,23 +16,23 @@ public class CreditcardMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CreditcardMessageSetV1](creditcardmessagesetv1/)() | Menginisialisasi instance baru dari`CreditcardMessageSetV1` kelas. |
+| [CreditcardMessageSetV1](creditcardmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`CreditcardMessageSetV1`](../creditcardmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/) { get; set; } | Mendapat atau mengatur apakah informasi pernyataan penutup tersedia. |
-| [ImageProfile](../../aspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile/) { get; set; } | Mendapat atau menyetel[`ImageProfile`](./imageprofile/) . |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PendingAvailable](../../aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable/) { get; set; } | Mendapat atau menyetel flag yang didukung unduhan transaksi yang tertunda, defaultnya adalah false. |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable) { get; set; } | Mendapatkan atau mengatur apakah informasi pernyataan penutupan tersedia. |
+| [ImageProfile](../../aspose.finance.ofx.profile/creditcardmessagesetv1/imageprofile) { get; set; } | Mendapatkan atau mengatur [`ImageProfile`](./imageprofile). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
+| [PendingAvailable](../../aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable) { get; set; } | Mendapatkan atau mengatur flag dukungan unduhan transaksi tertunda, defaultnya false. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

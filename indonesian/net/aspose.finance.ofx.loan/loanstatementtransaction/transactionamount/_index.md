@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.TransactionAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau mengatur jumlah transaksi.
+title: "TransactionAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah transaksi."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/transactionamount/
 ---
 ## LoanStatementTransaction.TransactionAmount property
 
-Mendapat atau mengatur jumlah transaksi.
+Mendapatkan atau mengatur jumlah transaksi.
 
 ```csharp
 public string TransactionAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

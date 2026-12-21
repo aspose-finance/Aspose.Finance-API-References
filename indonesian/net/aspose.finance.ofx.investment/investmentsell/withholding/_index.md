@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Withholding
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau menetapkan pemotongan Pajak federal.
+title: "Pemotongan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pemotongan pajak federal."
 type: docs
 weight: 210
 url: /id/net/aspose.finance.ofx.investment/investmentsell/withholding/
 ---
 ## InvestmentSell.Withholding property
 
-Mendapat atau menetapkan pemotongan Pajak federal.
+Mendapatkan atau mengatur pemotongan pajak federal.
 
 ```csharp
 public string Withholding { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

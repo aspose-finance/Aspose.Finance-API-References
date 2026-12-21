@@ -1,24 +1,24 @@
 ---
-title: Document.DocumentElement
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Document Properti. Ini adalah atribut kenyamanan yang memungkinkan akses langsung ke simpul anak yang merupakan elemen dokumen dari dokumen.
+title: "DocumentElement"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Ini adalah atribut kemudahan yang memungkinkan akses langsung ke node anak yang merupakan elemen dokumen dari dokumen."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.dom/document/documentelement/
 ---
 ## Document.DocumentElement property
 
-Ini adalah atribut kenyamanan yang memungkinkan akses langsung ke simpul anak yang merupakan elemen dokumen dari dokumen.
+Ini adalah atribut kemudahan yang memungkinkan akses langsung ke node anak yang merupakan elemen dokumen dari dokumen.
 
 ```csharp
 public Element DocumentElement { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../../element/)
-* class [Document](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../document/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

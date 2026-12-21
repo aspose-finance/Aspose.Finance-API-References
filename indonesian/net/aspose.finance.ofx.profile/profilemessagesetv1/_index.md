@@ -1,7 +1,7 @@
 ---
-title: Class ProfileMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSetV1 kelas. 
+title: "ProfileMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: 
 type: docs
 weight: 4710
 url: /id/net/aspose.finance.ofx.profile/profilemessagesetv1/
@@ -14,20 +14,20 @@ public class ProfileMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileMessageSetV1](profilemessagesetv1/)() | Menginisialisasi instance baru dari`ProfileMessageSetV1` kelas. |
+| [ProfileMessageSetV1](profilemessagesetv1)() | Menginisialisasi instance baru dari kelas [`ProfileMessageSetV1`](../profilemessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

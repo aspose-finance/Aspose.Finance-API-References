@@ -1,24 +1,24 @@
 ---
-title: CreditCardStatementResponse.CreditCardAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementResponse Properti. Mendapat atau mengatur dariCreditCardAccount .
+title: "CreditCardAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai from dari CreditCardAccountaspose.finance.ofx/creditcardaccount."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/creditcardaccountfrom/
 ---
 ## CreditCardStatementResponse.CreditCardAccountFrom property
 
-Mendapat atau mengatur dari[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) .
+Mendapatkan atau mengatur nilai from dari [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount).
 
 ```csharp
 public CreditCardAccount CreditCardAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount/)
-* class [CreditCardStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardAccount](../../../aspose.finance.ofx/creditcardaccount)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Node.PreviousSibling
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapat simpul tepat sebelum simpul ini. Jika tidak ada simpul seperti itu ini mengembalikan nol.
+title: "PreviousSibling"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan node yang langsung mendahului node ini. Jika tidak ada node semacam itu, mengembalikan null."
 type: docs
 weight: 150
 url: /id/net/aspose.finance.xbrl.dom/node/previoussibling/
 ---
 ## Node.PreviousSibling property
 
-Mendapat simpul tepat sebelum simpul ini. Jika tidak ada simpul seperti itu, ini mengembalikan nol.
+Mendapatkan node yang langsung mendahului node ini. Jika tidak ada node semacam itu, ini mengembalikan null.
 
 ```csharp
 public Node PreviousSibling { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

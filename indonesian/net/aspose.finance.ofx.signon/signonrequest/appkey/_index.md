@@ -1,23 +1,23 @@
 ---
-title: SignonRequest.AppKey
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequest Properti. Mendapat atau menyetel kunci/pengidentifikasi aplikasi diatur dari band antara server dan klien.
+title: "AppKey"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kunci/identifier aplikasi yang diatur di luar jalur antara server dan klien."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.signon/signonrequest/appkey/
 ---
 ## SignonRequest.AppKey property
 
-Mendapat atau menyetel kunci/pengidentifikasi aplikasi; diatur dari band antara server dan klien.
+Mendapatkan atau mengatur kunci/identifier aplikasi; diatur out of band antara server dan klien.
 
 ```csharp
 public string AppKey { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

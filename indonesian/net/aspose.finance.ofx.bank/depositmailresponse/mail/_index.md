@@ -1,24 +1,24 @@
 ---
-title: DepositMailResponse.Mail
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DepositMailResponse Properti. Mendapat atau menyetelMail .
+title: "Mail"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Mailaspose.finance.ofx.bank/depositmailresponse/mail."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.bank/depositmailresponse/mail/
 ---
 ## DepositMailResponse.Mail property
 
-Mendapat atau menyetel`Mail` .
+Mendapatkan atau mengatur `Mail`.
 
 ```csharp
 public Mail Mail { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Mail](../../../aspose.finance.ofx/mail/)
-* class [DepositMailResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [Mail](../../../aspose.finance.ofx/mail)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

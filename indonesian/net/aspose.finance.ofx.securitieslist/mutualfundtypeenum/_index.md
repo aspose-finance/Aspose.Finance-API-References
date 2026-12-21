@@ -1,14 +1,14 @@
 ---
-title: Enum MutualFundTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.MutualFundTypeEnum enum. Enum jenis reksa dana.
+title: "MutualFundTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe reksa dana."
 type: docs
 weight: 5110
 url: /id/net/aspose.finance.ofx.securitieslist/mutualfundtypeenum/
 ---
 ## MutualFundTypeEnum enumeration
 
-Enum jenis reksa dana.
+Enum tipe reksa dana.
 
 ```csharp
 public enum MutualFundTypeEnum
@@ -16,15 +16,15 @@ public enum MutualFundTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| OPENEND | `0` | Ujung Terbuka |
-| CLOSEEND | `1` | Tutup Akhir |
+| OPENEND | `0` | Open End |
+| CLOSEEND | `1` | Close End |
 | OTHER | `2` | Lainnya |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

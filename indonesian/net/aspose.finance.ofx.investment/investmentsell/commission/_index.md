@@ -1,23 +1,23 @@
 ---
-title: InvestmentSell.Commission
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau menetapkan komisi transaksi.
+title: "Commission"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur komisi transaksi."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentsell/commission/
 ---
 ## InvestmentSell.Commission property
 
-Mendapat atau menetapkan komisi transaksi.
+Mendapatkan atau mengatur komisi transaksi.
 
 ```csharp
 public string Commission { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

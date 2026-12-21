@@ -1,24 +1,24 @@
 ---
-title: PresentmentListRequest.BillTypes
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListRequest Properti. Mendapat atau menetapkan jenis tagihan.
+title: "BillTypes"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe tagihan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/billtypes/
 ---
 ## PresentmentListRequest.BillTypes property
 
-Mendapat atau menetapkan jenis tagihan.
+Mendapatkan atau mengatur tipe tagihan.
 
 ```csharp
 public List<BillTypeEnum> BillTypes { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [BillTypeEnum](../../billtypeenum/)
-* class [PresentmentListRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* perakitan [Aspose.Finance](../../../)
+* enum [BillTypeEnum](../../billtypeenum)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

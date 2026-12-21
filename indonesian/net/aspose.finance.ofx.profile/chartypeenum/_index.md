@@ -1,14 +1,14 @@
 ---
-title: Enum CharTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.CharTypeEnum enum. Ketik enum karakter yang diperbolehkan dalam kata sandi.
+title: "CharTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe karakter yang diizinkan dalam kata sandi."
 type: docs
 weight: 4430
 url: /id/net/aspose.finance.ofx.profile/chartypeenum/
 ---
 ## CharTypeEnum enumeration
 
-Ketik enum karakter yang diperbolehkan dalam kata sandi.
+Enum tipe karakter yang diizinkan dalam kata sandi.
 
 ```csharp
 public enum CharTypeEnum
@@ -16,16 +16,16 @@ public enum CharTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| ALPHAONLY | `0` | Kata sandi tidak boleh berisi karakter numerik. |
-| NUMERICONLY | `1` | Kata sandi tidak boleh berisi karakter alfabet. |
-| ALPHAORNUMERIC | `2` | Kata sandi dapat berisi karakter alfabet atau numerik (atau keduanya). |
-| ALPHAANDNUMERIC | `3` | Kata sandi harus berisi karakter alfabet dan numerik. |
+| ALPHAONLY | `0` | Password tidak boleh mengandung karakter numerik. |
+| NUMERICONLY | `1` | Password tidak boleh mengandung karakter alfabetik. |
+| ALPHAORNUMERIC | `2` | Password dapat mengandung karakter alfabetik atau numerik (atau keduanya). |
+| ALPHAANDNUMERIC | `3` | Password harus mengandung karakter alfabetik dan numerik. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

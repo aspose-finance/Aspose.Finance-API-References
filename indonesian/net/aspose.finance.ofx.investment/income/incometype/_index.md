@@ -1,24 +1,24 @@
 ---
-title: Income.IncomeType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Income Properti. Mendapat atau menetapkan jenis pendapatan investasi.
+title: "IncomeType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe pendapatan investasi."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/income/incometype/
 ---
 ## Income.IncomeType property
 
-Mendapat atau menetapkan jenis pendapatan investasi.
+Mendapatkan atau mengatur tipe pendapatan investasi.
 
 ```csharp
 public IncomeEnum IncomeType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [IncomeEnum](../../incomeenum/)
-* class [Income](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../income/)
-* perakitan [Aspose.Finance](../../../)
+* enum [IncomeEnum](../../incomeenum)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

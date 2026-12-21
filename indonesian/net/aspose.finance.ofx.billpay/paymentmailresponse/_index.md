@@ -1,7 +1,7 @@
 ---
-title: Class PaymentMailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentMailResponse kelas. Kelas respons email pembayaran.
+title: "PaymentMailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons email pembayaran."
 type: docs
 weight: 1130
 url: /id/net/aspose.finance.ofx.billpay/paymentmailresponse/
@@ -16,21 +16,21 @@ public class PaymentMailResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentMailResponse](paymentmailresponse/)() | Menginisialisasi instance baru dari`PaymentMailResponse` kelas. |
+| [PaymentMailResponse](paymentmailresponse)() | Menginisialisasi instance baru dari kelas [`PaymentMailResponse`](../paymentmailresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo/) { get; set; } | Mendapat atau menyetel[`PaymentInfo`](./paymentinfo/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid/) { get; set; } | Mendapat atau menetapkan ID transaksi pembayaran yang menjadi subjek korespondensi. |
+| [Mail](../../aspose.finance.ofx.billpay/paymentmailresponse/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentmailresponse/paymentinfo) { get; set; } | Mendapatkan atau mengatur [`PaymentInfo`](./paymentinfo). |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentmailresponse/serverid) { get; set; } | Mendapatkan atau mengatur ID transaksi pembayaran yang menjadi subjek korespondensi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

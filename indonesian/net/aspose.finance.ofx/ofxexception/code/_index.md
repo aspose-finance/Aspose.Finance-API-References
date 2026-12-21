@@ -1,7 +1,7 @@
 ---
-title: OfxException.Code
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxException Properti. Mewakili kode pengecualian khusus.
+title: "Code"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mewakili kode pengecualian khusus."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/ofxexception/code/
@@ -14,11 +14,11 @@ Mewakili kode pengecualian khusus.
 public OfxExceptionType Code { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [OfxExceptionType](../../ofxexceptiontype/)
-* class [OfxException](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxexception/)
-* perakitan [Aspose.Finance](../../../)
+* enum [OfxExceptionType](../../ofxexceptiontype)
+* class [OfxException](../../ofxexception)
+* namespace [Aspose.Finance.Ofx](../../ofxexception)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

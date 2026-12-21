@@ -1,24 +1,24 @@
 ---
-title: XbrlInstance.Facts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance Properti. Mendapat koleksiFact objek dalam instance XBRL.
+title: "Fakta"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi objek Factaspose.finance.xbrl/fact dalam instance XBRL."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/xbrlinstance/facts/
 ---
 ## XbrlInstance.Facts property
 
-Mendapat koleksi[`Fact`](../../fact/) objek dalam instance XBRL.
+Mendapatkan koleksi objek [`Fact`](../../fact) dalam instance XBRL.
 
 ```csharp
 public List<Fact> Facts { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Fact](../../fact/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Fact](../../fact)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

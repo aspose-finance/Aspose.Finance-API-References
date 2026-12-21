@@ -1,7 +1,7 @@
 ---
-title: Class BankMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.BankMailRequest kelas. Kelas permintaan email bank.
+title: "BankMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan email bank."
 type: docs
 weight: 310
 url: /id/net/aspose.finance.ofx.bank/bankmailrequest/
@@ -16,20 +16,20 @@ public class BankMailRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankMailRequest](bankmailrequest/)() | Menginisialisasi instance baru dari`BankMailRequest` kelas. |
+| [BankMailRequest](bankmailrequest)() | Menginisialisasi instance baru dari kelas [`BankMailRequest`](../bankmailrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountFrom](../../aspose.finance.ofx.bank/bankmailrequest/accountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) atau[`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount/) . |
-| [Mail](../../aspose.finance.ofx.bank/bankmailrequest/mail/) { get; set; } | Mendapat atau menyetel[`Mail`](./mail/) . |
+| [AccountFrom](../../aspose.finance.ofx.bank/bankmailrequest/accountfrom) { get; set; } | Mendapatkan atau mengatur from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount) atau [`CreditCardAccount`](../../aspose.finance.ofx/creditcardaccount). |
+| [Mail](../../aspose.finance.ofx.bank/bankmailrequest/mail) { get; set; } | Mendapatkan atau mengatur [`Mail`](./mail). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

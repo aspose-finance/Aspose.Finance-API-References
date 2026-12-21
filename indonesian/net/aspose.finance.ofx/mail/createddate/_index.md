@@ -1,23 +1,23 @@
 ---
-title: Mail.CreatedDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Mail Properti. Mendapat atau menyetel kapan pesan dibuat.
+title: "CreatedDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kapan pesan dibuat."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/mail/createddate/
 ---
 ## Mail.CreatedDate property
 
-Mendapat atau menyetel kapan pesan dibuat.
+Mendapatkan atau mengatur kapan pesan dibuat.
 
 ```csharp
 public string CreatedDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Mail](../)
-* ruang nama [Aspose.Finance.Ofx](../../mail/)
-* perakitan [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

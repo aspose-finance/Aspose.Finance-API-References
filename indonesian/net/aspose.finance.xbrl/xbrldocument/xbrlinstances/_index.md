@@ -1,24 +1,24 @@
 ---
-title: XbrlDocument.XbrlInstances
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlDocument Properti. Mendapatkan koleksi instance XBRL
+title: "XbrlInstances"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi instance XBRL."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/xbrldocument/xbrlinstances/
 ---
 ## XbrlDocument.XbrlInstances property
 
-Mendapatkan koleksi instance XBRL
+Mendapatkan koleksi instance XBRL.
 
 ```csharp
 public XbrlInstanceCollection XbrlInstances { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstanceCollection](../../xbrlinstancecollection/)
-* class [XbrlDocument](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrldocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* class [XbrlDocument](../../xbrldocument)
+* namespace [Aspose.Finance.Xbrl](../../xbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

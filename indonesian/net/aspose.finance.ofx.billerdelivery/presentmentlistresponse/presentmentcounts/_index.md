@@ -1,24 +1,24 @@
 ---
-title: PresentmentListResponse.PresentmentCounts
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentListResponse Properti. Mendapat atau menyetelPresentmentCounts .
+title: "PresentmentCounts"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentlistresponse/presentmentcounts/
 ---
 ## PresentmentListResponse.PresentmentCounts property
 
-Mendapat atau menyetel`PresentmentCounts` .
+Mendapatkan atau mengatur `PresentmentCounts`.
 
 ```csharp
 public PresentmentCounts PresentmentCounts { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentCounts](../../presentmentcounts/)
-* class [PresentmentListResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentCounts](../../presentmentcounts)
+* class [PresentmentListResponse](../../presentmentlistresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ColumnDefinition.ColumnName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ColumnDefinition Properti. Mendapat atau menetapkan nama kolom.
+title: "ColumnName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama kolom."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/columndefinition/columnname/
 ---
 ## ColumnDefinition.ColumnName property
 
-Mendapat atau menetapkan nama kolom.
+Mendapatkan atau mengatur nama kolom.
 
 ```csharp
 public string ColumnName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ColumnDefinition](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition/)
-* perakitan [Aspose.Finance](../../../)
+* class [ColumnDefinition](../../columndefinition)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../columndefinition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

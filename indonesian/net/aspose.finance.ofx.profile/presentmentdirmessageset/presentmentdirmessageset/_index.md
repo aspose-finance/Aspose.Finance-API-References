@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirMessageSet.PresentmentDirMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDirMessageSet konstruktor. Menginisialisasi instance baru dariPresentmentDirMessageSet kelas.
+title: "PresentmentDirMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari PresentmentDirMessageSetaspose.finance.ofx.profile/presentmentdirmessageset class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/presentmentdirmessageset/presentmentdirmessageset/
 ---
 ## PresentmentDirMessageSet constructor
 
-Menginisialisasi instance baru dari[`PresentmentDirMessageSet`](../) kelas.
+Menginisialisasi instance baru dari [`PresentmentDirMessageSet`](../../presentmentdirmessageset) class.
 
 ```csharp
 public PresentmentDirMessageSet()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDirMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDirMessageSet](../../presentmentdirmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

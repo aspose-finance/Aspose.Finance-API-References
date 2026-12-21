@@ -1,23 +1,23 @@
 ---
-title: ImageProfile.ImageProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageProfile konstruktor. Menginisialisasi instance baru dariImageProfile kelas.
+title: "ImageProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari ImageProfileaspose.finance.ofx.profile/imageprofile kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/imageprofile/imageprofile/
 ---
 ## ImageProfile constructor
 
-Menginisialisasi instance baru dari[`ImageProfile`](../) kelas.
+Menginisialisasi instance baru dari [`ImageProfile`](../../imageprofile) kelas.
 
 ```csharp
 public ImageProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../imageprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageProfile](../../imageprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../imageprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

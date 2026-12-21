@@ -1,23 +1,23 @@
 ---
-title: QualifiedName.NamespaceUri
-second_title: Aspose.Finance untuk Referensi .NET API
-description: QualifiedName Properti. Mendapat atau menyetel URI namespace dari nama yang memenuhi syarat.
+title: "NamespaceUri"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URI namespace dari nama yang memenuhi syarat."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/qualifiedname/namespaceuri/
 ---
 ## QualifiedName.NamespaceUri property
 
-Mendapat atau menyetel URI namespace dari nama yang memenuhi syarat.
+Mendapatkan atau mengatur URI namespace dari nama yang memenuhi syarat.
 
 ```csharp
 public string NamespaceUri { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [QualifiedName](../)
-* ruang nama [Aspose.Finance.Xbrl](../../qualifiedname/)
-* perakitan [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

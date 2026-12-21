@@ -1,23 +1,23 @@
 ---
-title: LoanAccountInfo.LoanRemainingPayments
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Mendapat atau menetapkan jumlah sisa pembayaran pinjaman
+title: "LoanRemainingPayments"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah sisa pembayaran pinjaman"
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx/loanaccountinfo/loanremainingpayments/
 ---
 ## LoanAccountInfo.LoanRemainingPayments property
 
-Mendapat atau menetapkan jumlah sisa pembayaran pinjaman
+Mendapatkan atau mengatur jumlah sisa pembayaran pinjaman
 
 ```csharp
 public string LoanRemainingPayments { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

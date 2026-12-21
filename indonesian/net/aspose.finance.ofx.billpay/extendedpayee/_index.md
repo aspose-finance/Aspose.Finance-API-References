@@ -1,14 +1,14 @@
 ---
-title: Class ExtendedPayee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.ExtendedPayee kelas. Kelas mengkomunikasikan pengidentifikasi penerima pembayaran ke klien. Ini juga berisi parameter hari pemrosesan untuk penerima pembayaran. Ini dapat dikirim ke klien untuk setiap penerima pembayaran yang parameter hari pemrosesannya berbeda dari nilai default prosesor bahkan untuk penerima pembayaran tanpa nomor pembayaran.
+title: "ExtendedPayee"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini mengkomunikasikan pengidentifikasi payee ke klien. Ia juga berisi parameter hari pemrosesan untuk sebuah payee. Itu dapat dikirim ke klien untuk payee mana pun yang parameter hari pemrosesannya berbeda dari nilai default pemroses bahkan untuk payee tanpa payeeid."
 type: docs
 weight: 900
 url: /id/net/aspose.finance.ofx.billpay/extendedpayee/
 ---
 ## ExtendedPayee class
 
-Kelas mengkomunikasikan pengidentifikasi penerima pembayaran ke klien. Ini juga berisi parameter hari pemrosesan untuk penerima pembayaran. Ini dapat dikirim ke klien untuk setiap penerima pembayaran yang parameter hari pemrosesannya berbeda dari nilai default prosesor, bahkan untuk penerima pembayaran tanpa nomor pembayaran.
+Kelas ini mengkomunikasikan pengidentifikasi penerima pembayaran ke klien. Ini juga berisi parameter hari pemrosesan untuk penerima pembayaran. Itu dapat dikirim ke klien untuk setiap penerima pembayaran yang parameter hari pemrosesannya berbeda dari nilai default pemroses, bahkan untuk penerima pembayaran tanpa payeeid.
 
 ```csharp
 public class ExtendedPayee
@@ -16,22 +16,22 @@ public class ExtendedPayee
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ExtendedPayee](extendedpayee/)() | Menginisialisasi instance baru dari`ExtendedPayee` kelas. |
+| [ExtendedPayee](extendedpayee)() | Menginisialisasi sebuah instance baru dari kelas [`ExtendedPayee`](../extendedpayee). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DaysToPay](../../aspose.finance.ofx.billpay/extendedpayee/daystopay/) { get; set; } | Mendapatkan atau menetapkan jumlah hari kerja minimum yang diperlukan untuk diproses. |
-| [IdScope](../../aspose.finance.ofx.billpay/extendedpayee/idscope/) { get; set; } | Mendapat atau menyetel cakupan ID penerima pembayaran. |
-| [Name](../../aspose.finance.ofx.billpay/extendedpayee/name/) { get; set; } | Mendapat atau menyetel nama penerima pembayaran standar. |
-| [PayeeId](../../aspose.finance.ofx.billpay/extendedpayee/payeeid/) { get; set; } | Mendapat atau menyetel ID penerima pembayaran yang ditetapkan server. |
+| [DaysToPay](../../aspose.finance.ofx.billpay/extendedpayee/daystopay) { get; set; } | Mendapatkan atau mengatur jumlah minimum hari kerja yang diperlukan untuk memproses. |
+| [IdScope](../../aspose.finance.ofx.billpay/extendedpayee/idscope) { get; set; } | Mendapatkan atau mengatur ruang lingkup ID payee. |
+| [Name](../../aspose.finance.ofx.billpay/extendedpayee/name) { get; set; } | Mendapatkan atau mengatur nama payee standar. |
+| [PayeeId](../../aspose.finance.ofx.billpay/extendedpayee/payeeid) { get; set; } | Mendapatkan atau mengatur ID payee yang ditetapkan oleh server. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

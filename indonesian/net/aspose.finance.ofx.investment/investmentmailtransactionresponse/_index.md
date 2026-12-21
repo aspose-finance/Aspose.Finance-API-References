@@ -1,7 +1,7 @@
 ---
-title: Class InvestmentMailTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.InvestmentMailTransactionResponse kelas. Kelas respons transaksi email investasi.
+title: "InvestmentMailTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons transaksi email investasi."
 type: docs
 weight: 3030
 url: /id/net/aspose.finance.ofx.investment/investmentmailtransactionresponse/
@@ -16,24 +16,24 @@ public class InvestmentMailTransactionResponse : AbstractTransactionResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentMailTransactionResponse](investmentmailtransactionresponse/)() | Menginisialisasi instance baru dari`InvestmentMailTransactionResponse` kelas. |
+| [InvestmentMailTransactionResponse](investmentmailtransactionresponse)() | Menginisialisasi instance baru dari kelas [`InvestmentMailTransactionResponse`](../investmentmailtransactionresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [InvestmentMailResponse](../../aspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailresponse/) { get; set; } | Mendapat atau menyetel[`InvestmentMailResponse`](./investmentmailresponse/) . |
-| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailtransactionresponse/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Mendapat atau menyetel[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Mendapatkan atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [InvestmentMailResponse](../../aspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailresponse) { get; set; } | Mendapatkan atau mengatur [`InvestmentMailResponse`](./investmentmailresponse). |
+| [OfxExtension](../../aspose.finance.ofx.investment/investmentmailtransactionresponse/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Mendapatkan atau mengatur [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status). |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

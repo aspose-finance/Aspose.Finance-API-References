@@ -1,23 +1,23 @@
 ---
-title: RecurringIntraCancellationResponse.RecurringIntraCancellationResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringIntraCancellationResponse konstruktor. Menginisialisasi instance baru dariRecurringIntraCancellationResponse kelas.
+title: "RecurringIntraCancellationResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari RecurringIntraCancellationResponseaspose.finance.ofx.bank/recurringintracancellationresponse kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.bank/recurringintracancellationresponse/recurringintracancellationresponse/
 ---
 ## RecurringIntraCancellationResponse constructor
 
-Menginisialisasi instance baru dari[`RecurringIntraCancellationResponse`](../) kelas.
+Menginisialisasi instance baru dari [`RecurringIntraCancellationResponse`](../../recurringintracancellationresponse) kelas.
 
 ```csharp
 public RecurringIntraCancellationResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringIntraCancellationResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringIntraCancellationResponse](../../recurringintracancellationresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintracancellationresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

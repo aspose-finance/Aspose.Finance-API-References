@@ -1,14 +1,14 @@
 ---
-title: Enum CallTypeEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.CallTypeEnum enum. Jenis panggilan enum.
+title: "CallTypeEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe panggilan."
 type: docs
 weight: 5030
 url: /id/net/aspose.finance.ofx.securitieslist/calltypeenum/
 ---
 ## CallTypeEnum enumeration
 
-Jenis panggilan enum.
+Enum tipe panggilan.
 
 ```csharp
 public enum CallTypeEnum
@@ -16,16 +16,16 @@ public enum CallTypeEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| CALL | `0` | Panggilan |
-| PUT | `1` | pasang |
+| CALL | `0` | Call |
+| PUT | `1` | Put |
 | PREFUND | `2` | Prefund |
-| MATURITY | `3` | Jatuh Tempo |
+| MATURITY | `3` | Maturity |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

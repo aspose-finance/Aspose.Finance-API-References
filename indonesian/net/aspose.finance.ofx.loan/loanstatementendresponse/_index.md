@@ -1,7 +1,7 @@
 ---
-title: Class LoanStatementEndResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndResponse kelas. Kelas respons pernyataan penutupan pinjaman.
+title: "LoanStatementEndResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons pernyataan penutupan pinjaman."
 type: docs
 weight: 3930
 url: /id/net/aspose.finance.ofx.loan/loanstatementendresponse/
@@ -16,21 +16,21 @@ public class LoanStatementEndResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanStatementEndResponse](loanstatementendresponse/)() | Menginisialisasi instance baru dari`LoanStatementEndResponse` kelas. |
+| [LoanStatementEndResponse](loanstatementendresponse)() | Menginisialisasi instance baru dari kelas [`LoanStatementEndResponse`](../loanstatementendresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency/) { get; set; } | Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanClosing`](../loanclosing/) . |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency) { get; set; } | Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | Mendapatkan atau mengatur koleksi [`LoanClosing`](../loanclosing). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.City
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapat atau menyetel kota alamat FI.
+title: "Kota"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kota alamat FI."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.profile/profileresponse/city/
 ---
 ## ProfileResponse.City property
 
-Mendapat atau menyetel kota alamat FI.
+Mendapatkan atau mengatur kota alamat FI.
 
 ```csharp
 public string City { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Enum OptionBuyEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.OptionBuyEnum enum. Jenis pembelian opsi enum.
+title: "OptionBuyEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe beli opsi."
 type: docs
 weight: 3350
 url: /id/net/aspose.finance.ofx.investment/optionbuyenum/
 ---
 ## OptionBuyEnum enumeration
 
-Jenis pembelian opsi enum.
+Enum tipe beli opsi.
 
 ```csharp
 public enum OptionBuyEnum
@@ -16,14 +16,14 @@ public enum OptionBuyEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| BUYTOOPEN | `0` | Beli Untuk Dibuka |
+| BUYTOOPEN | `0` | Beli Untuk Membuka |
 | BUYTOCLOSE | `1` | Beli Untuk Menutup |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

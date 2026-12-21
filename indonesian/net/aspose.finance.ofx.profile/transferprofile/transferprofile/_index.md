@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.TransferProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile konstruktor. Menginisialisasi instance baru dariTransferProfile kelas.
+title: "TransferProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas TransferProfileaspose.finance.ofx.profile/transferprofile."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/transferprofile/transferprofile/
 ---
 ## TransferProfile constructor
 
-Menginisialisasi instance baru dari[`TransferProfile`](../) kelas.
+Menginisialisasi instance baru dari kelas [`TransferProfile`](../../transferprofile).
 
 ```csharp
 public TransferProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class VestInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.VestInfo kelas. Tanggal ganti rompi. Memberikan persentase vesting pada tanggal tertentu di masa lalu saat ini atau masa depan.
+title: "VestInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Tanggal perubahan vesting. Menyediakan persentase vesting pada tanggal tertentu di masa lalu, sekarang, atau masa depan."
 type: docs
 weight: 3600
 url: /id/net/aspose.finance.ofx.investment/vestinfo/
 ---
 ## VestInfo class
 
-Tanggal ganti rompi. Memberikan persentase vesting pada tanggal tertentu di masa lalu, saat ini, atau masa depan.
+Tanggal perubahan vesting. Menyediakan persentase vesting pada tanggal tertentu di masa lalu, sekarang, atau masa depan.
 
 ```csharp
 public class VestInfo
@@ -16,20 +16,20 @@ public class VestInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [VestInfo](vestinfo/)() | Menginisialisasi instance baru dari`VestInfo` kelas. |
+| [VestInfo](vestinfo)() | Menginisialisasi instance baru dari kelas [`VestInfo`](../vestinfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate/) { get; set; } | Mendapat atau menetapkan tanggal di mana persentase vesting berubah. Defaultnya adalah persentase hak berlaku untuk tanggal saat ini. |
-| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent/) { get; set; } | Mendapat atau menetapkan estimasi persentase vested pada tanggal yang sesuai. |
+| [VestDate](../../aspose.finance.ofx.investment/vestinfo/vestdate) { get; set; } | Mendapatkan atau mengatur tanggal di mana persentase vesting berubah. Defaultnya adalah persentase yang telah vested berlaku untuk tanggal saat ini. |
+| [VestPercent](../../aspose.finance.ofx.investment/vestinfo/vestpercent) { get; set; } | Mendapatkan atau mengatur persentase vested perkiraan pada tanggal yang bersangkutan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

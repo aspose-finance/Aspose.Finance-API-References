@@ -1,23 +1,23 @@
 ---
-title: RewardInfoType.RewardEarned
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RewardInfoType Properti. Mendapat atau menetapkan jumlah hadiah YTD yang diperoleh pada saat pengunduhan.
+title: "RewardEarned"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah hadiah yang diperoleh YTD pada saat unduhan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/rewardinfotype/rewardearned/
 ---
 ## RewardInfoType.RewardEarned property
 
-Mendapat atau menetapkan jumlah hadiah YTD yang diperoleh pada saat pengunduhan.
+Mendapatkan atau mengatur jumlah hadiah yang diperoleh YTD pada saat unduhan.
 
 ```csharp
 public string RewardEarned { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RewardInfoType](../)
-* ruang nama [Aspose.Finance.Ofx](../../rewardinfotype/)
-* perakitan [Aspose.Finance](../../../)
+* class [RewardInfoType](../../rewardinfotype)
+* namespace [Aspose.Finance.Ofx](../../rewardinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

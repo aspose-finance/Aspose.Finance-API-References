@@ -1,23 +1,23 @@
 ---
-title: MessageSetCore.SignonRealm
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MessageSetCore Properti. Mendapatkan atau menyetel ranah signon untuk digunakan dengan kumpulan pesan ini.
+title: "SignonRealm"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur realm masuk yang akan digunakan dengan set pesan ini."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.profile/messagesetcore/signonrealm/
 ---
 ## MessageSetCore.SignonRealm property
 
-Mendapatkan atau menyetel ranah signon untuk digunakan dengan kumpulan pesan ini.
+Mendapatkan atau mengatur realm masuk yang akan digunakan dengan set pesan ini.
 
 ```csharp
 public string SignonRealm { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MessageSetCore](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../messagesetcore/)
-* perakitan [Aspose.Finance](../../../)
+* class [MessageSetCore](../../messagesetcore)
+* namespace [Aspose.Finance.Ofx.Profile](../../messagesetcore)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

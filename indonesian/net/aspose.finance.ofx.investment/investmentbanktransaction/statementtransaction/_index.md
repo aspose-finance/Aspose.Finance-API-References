@@ -1,24 +1,24 @@
 ---
-title: InvestmentBankTransaction.StatementTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBankTransaction Properti. Mendapat atau menyetelStatementTransaction .
+title: "StatementTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur StatementTransactionaspose.finance.ofx.investment/investmentbanktransaction/statementtransaction."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentbanktransaction/statementtransaction/
 ---
 ## InvestmentBankTransaction.StatementTransaction property
 
-Mendapat atau menyetel`StatementTransaction` .
+Mendapatkan atau mengatur `StatementTransaction`.
 
 ```csharp
 public StatementTransaction StatementTransaction { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementTransaction](../../../aspose.finance.ofx/statementtransaction/)
-* class [InvestmentBankTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementTransaction](../../../aspose.finance.ofx/statementtransaction)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

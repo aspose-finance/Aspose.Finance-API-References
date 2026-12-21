@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariInvestmentStatementEndTransactionRequest .
+title: "InvestmentStatementEndTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi InvestmentStatementEndTransactionRequestaspose.finance.ofx.investment/investmentstatementendtransactionrequest."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementendtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementEndTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`InvestmentStatementEndTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest).
 
 ```csharp
 public List<InvestmentStatementEndTransactionRequest> 
     InvestmentStatementEndTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementendtransactionrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

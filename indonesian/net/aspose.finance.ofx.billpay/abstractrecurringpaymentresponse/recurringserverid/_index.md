@@ -1,23 +1,23 @@
 ---
-title: AbstractRecurringPaymentResponse.RecurringServerId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractRecurringPaymentResponse Properti. Mendapat atau menyetel ID yang ditetapkan server untuk transaksi ini.
+title: "RecurringServerId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID yang diberikan server untuk transaksi ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/
 ---
 ## AbstractRecurringPaymentResponse.RecurringServerId property
 
-Mendapat atau menyetel ID yang ditetapkan server untuk transaksi ini.
+Mendapatkan atau mengatur ID yang diberikan server untuk transaksi ini.
 
 ```csharp
 public string RecurringServerId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractRecurringPaymentResponse](../../abstractrecurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractrecurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

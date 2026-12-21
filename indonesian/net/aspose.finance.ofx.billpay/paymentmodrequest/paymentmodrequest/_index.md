@@ -1,23 +1,23 @@
 ---
-title: PaymentModRequest.PaymentModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentModRequest konstruktor. Menginisialisasi instance baru dariPaymentModRequest kelas.
+title: "PaymentModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PaymentModRequestaspose.finance.ofx.billpay/paymentmodrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/paymentmodrequest/paymentmodrequest/
 ---
 ## PaymentModRequest constructor
 
-Menginisialisasi instance baru dari[`PaymentModRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PaymentModRequest`](../../paymentmodrequest).
 
 ```csharp
 public PaymentModRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentModRequest](../../paymentmodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

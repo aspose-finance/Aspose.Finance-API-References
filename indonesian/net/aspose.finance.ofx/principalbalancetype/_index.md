@@ -1,7 +1,7 @@
 ---
-title: Class PrincipalBalanceType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.PrincipalBalanceType kelas. Saldo pokok pinjaman.
+title: "PrincipalBalanceType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Saldo pokok pinjaman."
 type: docs
 weight: 4360
 url: /id/net/aspose.finance.ofx/principalbalancetype/
@@ -16,22 +16,22 @@ public class PrincipalBalanceType
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PrincipalBalanceType](principalbalancetype/)() | Menginisialisasi instance baru dari`PrincipalBalanceType` kelas. |
+| [PrincipalBalanceType](principalbalancetype)() | Menginisialisasi sebuah instance baru dari kelas [`PrincipalBalanceType`](../principalbalancetype). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/principalbalancetype/balanceamount/) { get; set; } | Mendapat atau menetapkan saldo pokok pinjaman saat ini |
-| [DateAsOf](../../aspose.finance.ofx/principalbalancetype/dateasof/) { get; set; } | Mendapat atau menetapkan tanggal dan waktu saldo pinjaman saat ini. |
-| [PrincipalLoanToDate](../../aspose.finance.ofx/principalbalancetype/principalloantodate/) { get; set; } | Mendapat atau menetapkan total pokok pinjaman yang dibayarkan hingga saat ini. |
-| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate/) { get; set; } | Mendapat atau menetapkan total pembayaran pokok tahun hingga saat ini. |
+| [BalanceAmount](../../aspose.finance.ofx/principalbalancetype/balanceamount) { get; set; } | Mendapatkan atau mengatur saldo pokok pinjaman saat ini |
+| [DateAsOf](../../aspose.finance.ofx/principalbalancetype/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal dan waktu saldo pinjaman saat ini. |
+| [PrincipalLoanToDate](../../aspose.finance.ofx/principalbalancetype/principalloantodate) { get; set; } | Mendapatkan atau mengatur total pokok yang telah dibayar hingga saat ini. |
+| [PrincipalYearToDate](../../aspose.finance.ofx/principalbalancetype/principalyeartodate) { get; set; } | Mendapatkan atau mengatur total pokok yang telah dibayar tahun ini hingga saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

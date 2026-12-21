@@ -1,24 +1,24 @@
 ---
-title: PaymentInfo.BillPubInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menyetelBillPubInfo .
+title: "BillPubInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur BillPubInfoaspose.finance.ofx.billpay/paymentinfo/billpubinfo."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/billpubinfo/
 ---
 ## PaymentInfo.BillPubInfo property
 
-Mendapat atau menyetel`BillPubInfo` .
+Mendapatkan atau mengatur `BillPubInfo`.
 
 ```csharp
 public BillPubInfo BillPubInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPubInfo](../../billpubinfo/)
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPubInfo](../../billpubinfo)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Enum SyncEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.SyncEnum enum. Enum mode sinkronisasi.
+title: "SyncEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum mode sinkronisasi."
 type: docs
 weight: 4850
 url: /id/net/aspose.finance.ofx.profile/syncenum/
@@ -16,14 +16,14 @@ public enum SyncEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | FULL | `0` | Kemampuan sinkronisasi penuh |
 | LITE | `1` | Kemampuan sinkronisasi ringan |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

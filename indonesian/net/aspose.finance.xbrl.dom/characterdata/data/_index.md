@@ -1,23 +1,23 @@
 ---
-title: CharacterData.Data
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CharacterData Properti. Mendapat atau menetapkan data karakter dari node yang mengimplementasikan antarmuka ini.
+title: "Data"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur data karakter dari node yang mengimplementasikan antarmuka ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/characterdata/data/
 ---
 ## CharacterData.Data property
 
-Mendapat atau menetapkan data karakter dari node yang mengimplementasikan antarmuka ini.
+Mendapatkan atau mengatur data karakter dari node yang mengimplementasikan antarmuka ini.
 
 ```csharp
 public string Data { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CharacterData](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../characterdata/)
-* perakitan [Aspose.Finance](../../../)
+* class [CharacterData](../../characterdata)
+* namespace [Aspose.Finance.Xbrl.Dom](../../characterdata)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

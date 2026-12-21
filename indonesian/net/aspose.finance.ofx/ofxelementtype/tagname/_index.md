@@ -1,23 +1,23 @@
 ---
-title: OfxElementType.TagName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxElementType Properti. Mendapat atau menyetel nama elemen khusus.
+title: "TagName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama elemen khusus."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/ofxelementtype/tagname/
 ---
 ## OfxElementType.TagName property
 
-Mendapat atau menyetel nama elemen khusus.
+Mendapatkan atau mengatur nama elemen khusus.
 
 ```csharp
 public string TagName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxElementType](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxelementtype/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxElementType](../../ofxelementtype)
+* namespace [Aspose.Finance.Ofx](../../ofxelementtype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

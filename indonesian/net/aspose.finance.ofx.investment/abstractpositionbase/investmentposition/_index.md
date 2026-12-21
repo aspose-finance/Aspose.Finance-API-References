@@ -1,24 +1,24 @@
 ---
-title: AbstractPositionBase.InvestmentPosition
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractPositionBase Properti. Mendapat atau menyetelInvestmentPosition .
+title: "InvestmentPosition"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InvestmentPositionaspose.finance.ofx.investment/abstractpositionbase/investmentposition."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/abstractpositionbase/investmentposition/
 ---
 ## AbstractPositionBase.InvestmentPosition property
 
-Mendapat atau menyetel`InvestmentPosition` .
+Mendapatkan atau mengatur `InvestmentPosition`.
 
 ```csharp
 public InvestmentPosition InvestmentPosition { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentPosition](../../investmentposition/)
-* class [AbstractPositionBase](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../abstractpositionbase/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentPosition](../../investmentposition)
+* class [AbstractPositionBase](../../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractpositionbase)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

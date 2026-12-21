@@ -1,14 +1,14 @@
 ---
-title: Enum TransferStatusEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TransferStatusEnum enum. Mentransfer nilai status pemrosesan enum.
+title: "TransferStatusEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum nilai status pemrosesan transfer."
 type: docs
 weight: 6320
 url: /id/net/aspose.finance.ofx/transferstatusenum/
 ---
 ## TransferStatusEnum enumeration
 
-Mentransfer nilai status pemrosesan enum.
+Enum nilai status pemrosesan transfer.
 
 ```csharp
 public enum TransferStatusEnum
@@ -16,7 +16,7 @@ public enum TransferStatusEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | WILLPROCESSON | `0` | Akan diproses |
 | POSTEDON | `1` | Diposting |
@@ -24,9 +24,9 @@ public enum TransferStatusEnum
 | CANCELEDON | `3` | Pengguna membatalkan pembayaran |
 | FAILEDON | `4` | Tidak dapat melakukan transfer karena alasan yang tidak ditentukan |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

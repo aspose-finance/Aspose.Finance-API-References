@@ -1,23 +1,23 @@
 ---
-title: PresentmentDirProfile.ProcessingEndTime
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDirProfile Properti. Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir.
+title: "ProcessingEndTime"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur waktu hari ketika pemrosesan hari berakhir."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.profile/presentmentdirprofile/processingendtime/
 ---
 ## PresentmentDirProfile.ProcessingEndTime property
 
-Mendapat atau menyetel waktu hari pemrosesan hari itu berakhir.
+Mendapatkan atau mengatur waktu pada hari tersebut ketika pemrosesan berakhir.
 
 ```csharp
 public string ProcessingEndTime { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDirProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDirProfile](../../presentmentdirprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdirprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

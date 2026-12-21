@@ -1,23 +1,23 @@
 ---
-title: ExtendedPayee.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtendedPayee Properti. Mendapat atau menyetel nama penerima pembayaran standar.
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama payee standar."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billpay/extendedpayee/name/
 ---
 ## ExtendedPayee.Name property
 
-Mendapat atau menyetel nama penerima pembayaran standar.
+Mendapatkan atau mengatur nama payee standar.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtendedPayee](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

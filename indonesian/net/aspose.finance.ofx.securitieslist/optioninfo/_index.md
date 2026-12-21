@@ -1,7 +1,7 @@
 ---
-title: Class OptionInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.OptionInfo kelas. Kelas informasi opsi.
+title: "OptionInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas informasi opsi."
 type: docs
 weight: 5120
 url: /id/net/aspose.finance.ofx.securitieslist/optioninfo/
@@ -16,27 +16,27 @@ public class OptionInfo : AbstractSecurityInfo
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [OptionInfo](optioninfo/)() | Menginisialisasi instance baru dari`OptionInfo` kelas. |
+| [OptionInfo](optioninfo)() | Menginisialisasi instance baru dari kelas [`OptionInfo`](../optioninfo). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/assetclass/) { get; set; } | Mendapat atau menyetel kelas aset. |
-| [ExpireDate](../../aspose.finance.ofx.securitieslist/optioninfo/expiredate/) { get; set; } | Mendapat atau menetapkan tanggal kedaluwarsa. |
-| [FIAssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/fiassetclass/) { get; set; } | Mendapat atau menyetel string teks yang berisi kelas aset yang ditentukan FI. |
-| [OptionType](../../aspose.finance.ofx.securitieslist/optioninfo/optiontype/) { get; set; } | Mendapat atau menyetel jenis opsi. |
-| [SecurityId](../../aspose.finance.ofx.securitieslist/optioninfo/securityid/) { get; set; } | Mendapat atau menyetel[`SecurityId`](./securityid/) . |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/) { get; set; } | Mendapat atau menyetel[`GeneralSecurityInfo`](../generalsecurityinfo/) . |
-| [SharePerContract](../../aspose.finance.ofx.securitieslist/optioninfo/sharepercontract/) { get; set; } | Mendapat atau menetapkan saham per kontrak. |
-| [StrikePrice](../../aspose.finance.ofx.securitieslist/optioninfo/strikeprice/) { get; set; } | Mendapatkan atau menetapkan harga kesepakatan. |
+| [AssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/assetclass) { get; set; } | Mendapatkan atau mengatur kelas aset. |
+| [ExpireDate](../../aspose.finance.ofx.securitieslist/optioninfo/expiredate) { get; set; } | Mendapatkan atau mengatur tanggal kedaluwarsa. |
+| [FIAssetClass](../../aspose.finance.ofx.securitieslist/optioninfo/fiassetclass) { get; set; } | Mendapatkan atau mengatur string teks yang berisi kelas aset yang didefinisikan FI. |
+| [OptionType](../../aspose.finance.ofx.securitieslist/optioninfo/optiontype) { get; set; } | Mendapatkan atau mengatur tipe opsi. |
+| [SecurityId](../../aspose.finance.ofx.securitieslist/optioninfo/securityid) { get; set; } | Mendapatkan atau mengatur [`SecurityId`](./securityid). |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Mendapatkan atau mengatur [`GeneralSecurityInfo`](../generalsecurityinfo). |
+| [SharePerContract](../../aspose.finance.ofx.securitieslist/optioninfo/sharepercontract) { get; set; } | Mendapatkan atau mengatur saham per kontrak. |
+| [StrikePrice](../../aspose.finance.ofx.securitieslist/optioninfo/strikeprice) { get; set; } | Mendapatkan atau mengatur harga strike. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSecurityInfo](../abstractsecurityinfo/)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractSecurityInfo](../abstractsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

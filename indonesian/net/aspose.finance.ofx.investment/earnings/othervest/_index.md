@@ -1,23 +1,23 @@
 ---
-title: Earnings.OtherVest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Earnings Properti. Mendapat atau menetapkan penghasilan vesting lainnya.
+title: "OtherVest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pendapatan vesting lainnya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.investment/earnings/othervest/
 ---
 ## Earnings.OtherVest property
 
-Mendapat atau menetapkan penghasilan vesting lainnya.
+Mendapatkan atau mengatur pendapatan vesting lainnya.
 
 ```csharp
 public string OtherVest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../earnings/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

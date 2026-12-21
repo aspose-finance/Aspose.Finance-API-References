@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.SignonInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonInfo konstruktor. Menginisialisasi instance baru dariSignonInfo kelas.
+title: "SignonInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari SignonInfoaspose.finance.ofx.profile/signoninfo class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/signoninfo/signoninfo/
 ---
 ## SignonInfo constructor
 
-Menginisialisasi instance baru dari[`SignonInfo`](../) kelas.
+Menginisialisasi instance baru dari [`SignonInfo`](../../signoninfo) class.
 
 ```csharp
 public SignonInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

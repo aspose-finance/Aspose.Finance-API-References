@@ -1,24 +1,24 @@
 ---
-title: BillPaymentStatus.BillPaymentStatusCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPaymentStatus Properti. Mendapat atau menetapkan kode status pembayaran tagihan.
+title: "BillPaymentStatusCode"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode status pembayaran tagihan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/billpaymentstatus/billpaymentstatuscode/
 ---
 ## BillPaymentStatus.BillPaymentStatusCode property
 
-Mendapat atau menetapkan kode status pembayaran tagihan.
+Mendapatkan atau mengatur kode status pembayaran tagihan.
 
 ```csharp
 public BillPaymentStatusCodeEnum BillPaymentStatusCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [BillPaymentStatusCodeEnum](../../billpaymentstatuscodeenum/)
-* class [BillPaymentStatus](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus/)
-* perakitan [Aspose.Finance](../../../)
+* enum [BillPaymentStatusCodeEnum](../../billpaymentstatuscodeenum)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatus)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

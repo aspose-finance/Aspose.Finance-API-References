@@ -1,23 +1,23 @@
 ---
-title: CreditCardStatementRequest.IncludePending
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardStatementRequest Properti. Mendapat atau menyetel apakah menyertakan bendera transaksi yang tertunda
+title: "IncludePending"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah menyertakan flag transaksi tertunda"
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.creditcard/creditcardstatementrequest/includepending/
 ---
 ## CreditCardStatementRequest.IncludePending property
 
-Mendapat atau menyetel apakah menyertakan bendera transaksi yang tertunda;
+Mendapatkan atau mengatur apakah menyertakan flag transaksi tertunda;
 
 ```csharp
 public bool IncludePending { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardStatementRequest](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardStatementRequest](../../creditcardstatementrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

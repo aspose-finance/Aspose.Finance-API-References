@@ -1,23 +1,23 @@
 ---
-title: ClientEnroll.AccountRequired
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ClientEnroll Properti. Mendapatkan atau menetapkan apakah nomor akun diperlukan sebagai bagian dari pendaftaran.
+title: "AccountRequired"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah nomor akun diperlukan sebagai bagian dari pendaftaran."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/clientenroll/accountrequired/
 ---
 ## ClientEnroll.AccountRequired property
 
-Mendapatkan atau menetapkan apakah nomor akun diperlukan sebagai bagian dari pendaftaran.
+Mendapatkan atau mengatur apakah nomor akun diperlukan sebagai bagian dari pendaftaran.
 
 ```csharp
 public bool AccountRequired { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ClientEnroll](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../clientenroll/)
-* perakitan [Aspose.Finance](../../../)
+* class [ClientEnroll](../../clientenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../clientenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

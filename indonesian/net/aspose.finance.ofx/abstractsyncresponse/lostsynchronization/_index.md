@@ -1,23 +1,23 @@
 ---
-title: AbstractSyncResponse.LostSynchronization
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractSyncResponse Properti. Ya jika token dalam permintaan sinkronisasi lebih tua dari entri paling awal di tabel riwayat server. Dalam hal ini beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token di server tabel sejarah.
+title: "LostSynchronization"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Ya jika token dalam permintaan sinkronisasi lebih lama daripada entri pertama dalam tabel riwayat server. Dalam kasus ini beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token dalam tabel riwayat server."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/abstractsyncresponse/lostsynchronization/
 ---
 ## AbstractSyncResponse.LostSynchronization property
 
-Ya jika token dalam permintaan sinkronisasi lebih tua dari entri paling awal di tabel riwayat server. Dalam hal ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token di server tabel sejarah.
+Ya jika token dalam permintaan sinkronisasi lebih lama daripada entri pertama dalam tabel riwayat server. Dalam kasus ini, beberapa respons telah hilang. Tidak jika token dalam permintaan sinkronisasi lebih baru atau cocok dengan token dalam tabel riwayat server.
 
 ```csharp
 public bool LostSynchronization { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSyncResponse](../)
-* ruang nama [Aspose.Finance.Ofx](../../abstractsyncresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractSyncResponse](../../abstractsyncresponse)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.Restrict
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapat atau menyetel deskripsi yang dapat dibaca manusia tentang batasan siapa pun yang dapat mendaftar dengan biller ini.
+title: "Batasi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur deskripsi yang dapat dibaca manusia tentang batasan siapa yang dapat mendaftar dengan penagih ini."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/restrict/
 ---
 ## BillerInfo.Restrict property
 
-Mendapat atau menyetel deskripsi yang dapat dibaca manusia tentang batasan siapa pun yang dapat mendaftar dengan biller ini.
+Mendapatkan atau mengatur deskripsi yang dapat dibaca manusia tentang batasan siapa yang dapat mendaftar dengan penagih ini.
 
 ```csharp
 public string Restrict { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

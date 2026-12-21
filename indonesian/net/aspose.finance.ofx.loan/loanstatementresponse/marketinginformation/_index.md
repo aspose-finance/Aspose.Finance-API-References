@@ -1,23 +1,23 @@
 ---
-title: LoanStatementResponse.MarketingInformation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementResponse Properti. Mendapat atau menetapkan informasi pemasaran.
+title: "MarketingInformation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi pemasaran."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.loan/loanstatementresponse/marketinginformation/
 ---
 ## LoanStatementResponse.MarketingInformation property
 
-Mendapat atau menetapkan informasi pemasaran.
+Mendapatkan atau mengatur informasi pemasaran.
 
 ```csharp
 public string MarketingInformation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementResponse](../../loanstatementresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

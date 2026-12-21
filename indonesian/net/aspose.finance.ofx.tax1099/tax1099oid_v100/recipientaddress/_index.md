@@ -1,24 +1,24 @@
 ---
-title: Tax1099OID_V100.RecipientAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099OID_V100 Properti. Mendapat atau menyetelRecipientAddress .
+title: "RecipientAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur RecipientAddressaspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.tax1099/tax1099oid_v100/recipientaddress/
 ---
 ## Tax1099OID_V100.RecipientAddress property
 
-Mendapat atau menyetel`RecipientAddress` .
+Mendapatkan atau mengatur `RecipientAddress`.
 
 ```csharp
 public RecipientAddress RecipientAddress { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../../recipientaddress/)
-* class [Tax1099OID_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* class [Tax1099OID_V100](../../tax1099oid_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099oid_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.LocalWages
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalInfo Properti. Mendapat atau menetapkan upah lokal tip dll.
+title: "LocalWages"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur upah lokal, tip, dll."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.taxw2/localinfo/localwages/
 ---
 ## LocalInfo.LocalWages property
 
-Mendapat atau menetapkan upah lokal, tip, dll.
+Mendapatkan atau mengatur upah lokal, tip, dll.
 
 ```csharp
 public string LocalWages { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

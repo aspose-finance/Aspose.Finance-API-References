@@ -1,7 +1,7 @@
 ---
-title: Class AbstractPayeeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.AbstractPayeeRequest kelas. Kelas dasar abstrak untuk semua kelas terkait permintaan penerima pembayaran.
+title: "AbstractPayeeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas dasar abstrak untuk semua kelas terkait permintaan penerima pembayaran."
 type: docs
 weight: 830
 url: /id/net/aspose.finance.ofx.billpay/abstractpayeerequest/
@@ -14,9 +14,9 @@ Kelas dasar abstrak untuk semua kelas terkait permintaan penerima pembayaran.
 public abstract class AbstractPayeeRequest
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

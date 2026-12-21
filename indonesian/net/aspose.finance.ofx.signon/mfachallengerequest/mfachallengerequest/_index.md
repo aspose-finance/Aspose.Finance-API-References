@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeRequest.MFAChallengeRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallengeRequest konstruktor. Menginisialisasi instance baru dariMFAChallengeRequest kelas.
+title: "MFAChallengeRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas MFAChallengeRequestaspose.finance.ofx.signon/mfachallengerequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signon/mfachallengerequest/mfachallengerequest/
 ---
 ## MFAChallengeRequest constructor
 
-Menginisialisasi instance baru dari[`MFAChallengeRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MFAChallengeRequest`](../../mfachallengerequest).
 
 ```csharp
 public MFAChallengeRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallengeRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallengerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallengeRequest](../../mfachallengerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

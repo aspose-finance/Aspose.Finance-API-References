@@ -1,7 +1,7 @@
 ---
-title: Class Tax1099Request
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1099.Tax1099Request kelas. Kelas permintaan pajak 1099. Ini meminta semua jenis formulir pajak 1099 dari server.
+title: "Tax1099Request"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pajak 1099. Ini meminta semua jenis formulir pajak 1099 dari server."
 type: docs
 weight: 6080
 url: /id/net/aspose.finance.ofx.tax1099/tax1099request/
@@ -16,21 +16,21 @@ public class Tax1099Request
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1099Request](tax1099request/)() | Menginisialisasi instance baru dari`Tax1099Request` kelas. |
+| [Tax1099Request](tax1099request)() | Menginisialisasi instance baru dari kelas [`Tax1099Request`](../tax1099request). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1099/tax1099request/accountnumber/) { get; set; } | Mendapat atau menetapkan nomor rekening penerima. |
-| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099request/recipientid/) { get; set; } | Mendapat atau menetapkan ID penerima. |
-| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears/) { get; set; } | Mendapat atau menetapkan tahun pajak dari formulir yang diminta. |
+| [AccountNumber](../../aspose.finance.ofx.tax1099/tax1099request/accountnumber) { get; set; } | Mendapatkan atau mengatur nomor akun penerima. |
+| [RecipientId](../../aspose.finance.ofx.tax1099/tax1099request/recipientid) { get; set; } | Mendapatkan atau mengatur ID penerima. |
+| [TaxYears](../../aspose.finance.ofx.tax1099/tax1099request/taxyears) { get; set; } | Mendapatkan atau mengatur tahun pajak dari formulir yang diminta. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

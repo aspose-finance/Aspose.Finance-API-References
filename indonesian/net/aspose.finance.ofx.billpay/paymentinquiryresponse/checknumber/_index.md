@@ -1,23 +1,23 @@
 ---
-title: PaymentInquiryResponse.CheckNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInquiryResponse Properti. Mendapat atau menyetel nomor cek yang ditetapkan oleh server untuk pembayaran ini.
+title: "CheckNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor cek yang diberikan oleh server untuk pembayaran ini."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber/
 ---
 ## PaymentInquiryResponse.CheckNumber property
 
-Mendapat atau menyetel nomor cek yang ditetapkan oleh server untuk pembayaran ini.
+Mendapatkan atau mengatur nomor cek yang diberikan oleh server untuk pembayaran ini.
 
 ```csharp
 public string CheckNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInquiryResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInquiryResponse](../../paymentinquiryresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquiryresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

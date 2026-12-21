@@ -1,7 +1,7 @@
 ---
-title: Class WireTransferMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.WireTransferMessageSet kelas. Set pesan transfer kawat.
+title: "WireTransferMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan transfer kawat."
 type: docs
 weight: 4940
 url: /id/net/aspose.finance.ofx.profile/wiretransfermessageset/
@@ -16,20 +16,20 @@ public class WireTransferMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireTransferMessageSet](wiretransfermessageset/)() | Menginisialisasi instance baru dari`WireTransferMessageSet` kelas. |
+| [WireTransferMessageSet](wiretransfermessageset)() | Menginisialisasi sebuah instance baru dari kelas [`WireTransferMessageSet`](../wiretransfermessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireTransferMessageSetV1](../../aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1/) { get; set; } | Mendapat atau menyetel[`WireTransferMessageSetV1`](./wiretransfermessagesetv1/) . |
+| [WireTransferMessageSetV1](../../aspose.finance.ofx.profile/wiretransfermessageset/wiretransfermessagesetv1) { get; set; } | Mendapatkan atau mengatur [`WireTransferMessageSetV1`](./wiretransfermessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

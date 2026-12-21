@@ -1,23 +1,23 @@
 ---
-title: FIDirectDepositInfo.FINameDirectDeposit
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FIDirectDepositInfo Properti. Mendapatkan atau menetapkan nama lembaga keuangan.
+title: "FINameDirectDeposit"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama institusi keuangan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit/
 ---
 ## FIDirectDepositInfo.FINameDirectDeposit property
 
-Mendapatkan atau menetapkan nama lembaga keuangan.
+Mendapatkan atau mengatur nama institusi keuangan.
 
 ```csharp
 public string FINameDirectDeposit { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FIDirectDepositInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

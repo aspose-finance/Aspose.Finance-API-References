@@ -1,23 +1,23 @@
 ---
-title: PrincipalBalanceType.DateAsOf
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PrincipalBalanceType Properti. Mendapat atau menetapkan tanggal dan waktu saldo pinjaman saat ini.
+title: "DateAsOf"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal dan waktu saldo pinjaman saat ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/principalbalancetype/dateasof/
 ---
 ## PrincipalBalanceType.DateAsOf property
 
-Mendapat atau menetapkan tanggal dan waktu saldo pinjaman saat ini.
+Mendapatkan atau mengatur tanggal dan waktu saldo pinjaman saat ini.
 
 ```csharp
 public string DateAsOf { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PrincipalBalanceType](../)
-* ruang nama [Aspose.Finance.Ofx](../../principalbalancetype/)
-* perakitan [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

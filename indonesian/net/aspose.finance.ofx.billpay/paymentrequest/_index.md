@@ -1,7 +1,7 @@
 ---
-title: Class PaymentRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillPay.PaymentRequest kelas. Kelas permintaan pembayaran.
+title: "PaymentRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pembayaran."
 type: docs
 weight: 1220
 url: /id/net/aspose.finance.ofx.billpay/paymentrequest/
@@ -16,20 +16,20 @@ public class PaymentRequest : AbstractPaymentRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentRequest](paymentrequest/)() | Menginisialisasi instance baru dari`PaymentRequest` kelas. |
+| [PaymentRequest](paymentrequest)() | Menginisialisasi instance baru dari kelas [`PaymentRequest`](../paymentrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo/) { get; set; } | Mendapat atau menyetel[`PaymentInfo`](./paymentinfo/) . |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/paymentrequest/paymentinfo) { get; set; } | Mendapatkan atau mengatur [`PaymentInfo`](./paymentinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPaymentRequest](../abstractpaymentrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPaymentRequest](../abstractpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

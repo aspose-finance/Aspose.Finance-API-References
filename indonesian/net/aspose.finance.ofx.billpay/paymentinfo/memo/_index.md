@@ -1,23 +1,23 @@
 ---
-title: PaymentInfo.Memo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentInfo Properti. Mendapat atau menyetel memo dari pengguna ke penerima pembayaran.
+title: "Memo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur memo dari pengguna ke penerima."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.billpay/paymentinfo/memo/
 ---
 ## PaymentInfo.Memo property
 
-Mendapat atau menyetel memo dari pengguna ke penerima pembayaran.
+Mendapatkan atau mengatur memo dari pengguna ke penerima.
 
 ```csharp
 public string Memo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

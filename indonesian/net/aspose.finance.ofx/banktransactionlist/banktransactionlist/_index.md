@@ -1,23 +1,23 @@
 ---
-title: BankTransactionList.BankTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankTransactionList konstruktor. Menginisialisasi instance baru dariBankTransactionList kelas.
+title: "BankTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BankTransactionListaspose.finance.ofx/banktransactionlist class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/banktransactionlist/banktransactionlist/
 ---
 ## BankTransactionList constructor
 
-Menginisialisasi instance baru dari[`BankTransactionList`](../) kelas.
+Menginisialisasi instance baru dari [`BankTransactionList`](../../banktransactionlist) class.
 
 ```csharp
 public BankTransactionList()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx](../../banktransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankTransactionList](../../banktransactionlist)
+* namespace [Aspose.Finance.Ofx](../../banktransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

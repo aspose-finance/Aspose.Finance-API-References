@@ -1,24 +1,24 @@
 ---
-title: InvestmentSell.SubAccountFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentSell Properti. Mendapat atau menetapkan dari mana uang untuk transaksi berasal atau pergi ke.
+title: "SubAccountFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur dari mana uang untuk transaksi berasal atau pergi ke."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.ofx.investment/investmentsell/subaccountfund/
 ---
 ## InvestmentSell.SubAccountFund property
 
-Mendapat atau menetapkan dari mana uang untuk transaksi berasal atau pergi ke.
+Mendapatkan atau mengatur dari mana uang untuk transaksi berasal atau pergi ke.
 
 ```csharp
 public SubAccountEnum SubAccountFund { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [SubAccountEnum](../../subaccountenum/)
-* class [InvestmentSell](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* perakitan [Aspose.Finance](../../../)
+* enum [SubAccountEnum](../../subaccountenum)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

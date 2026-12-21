@@ -1,7 +1,7 @@
 ---
-title: License.License
-second_title: Aspose.Finance untuk Referensi .NET API
-description: License konstruktor. Menginisialisasi instance baru dari kelas ini.
+title: "Lisensi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance/license/license/
@@ -16,7 +16,7 @@ public License()
 
 ### Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi  komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri, lalu di sumber daya tertanam rakitan pemanggil.
+Dalam contoh ini, akan dicoba untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -38,10 +38,10 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [License](../)
-* ruang nama [Aspose.Finance](../../license/)
-* perakitan [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

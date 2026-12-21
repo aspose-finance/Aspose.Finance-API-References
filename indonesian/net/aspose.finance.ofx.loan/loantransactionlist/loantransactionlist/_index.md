@@ -1,23 +1,23 @@
 ---
-title: LoanTransactionList.LoanTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanTransactionList konstruktor. Menginisialisasi instance baru dariLoanTransactionList kelas.
+title: "LoanTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari LoanTransactionListaspose.finance.ofx.loan/loantransactionlist kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.loan/loantransactionlist/loantransactionlist/
 ---
 ## LoanTransactionList constructor
 
-Menginisialisasi instance baru dari[`LoanTransactionList`](../) kelas.
+Menginisialisasi instance baru dari [`LoanTransactionList`](../../loantransactionlist) kelas.
 
 ```csharp
 public LoanTransactionList()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanTransactionList](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loantransactionlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanTransactionList](../../loantransactionlist)
+* namespace [Aspose.Finance.Ofx.Loan](../../loantransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

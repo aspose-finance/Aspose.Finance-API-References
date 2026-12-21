@@ -1,7 +1,7 @@
 ---
-title: Class Adjustment
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Adjustment kelas. Kelas penyesuaian.
+title: "Penyesuaian"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas penyesuaian."
 type: docs
 weight: 210
 url: /id/net/aspose.finance.ofx/adjustment/
@@ -16,22 +16,22 @@ public class Adjustment
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Adjustment](adjustment/)() | Menginisialisasi instance baru dari`Adjustment` kelas. |
+| [Adjustment](adjustment)() | Menginisialisasi sebuah instance baru dari kelas [`Adjustment`](../adjustment). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AdjustmentAmount](../../aspose.finance.ofx/adjustment/adjustmentamount/) { get; set; } | Mendapat atau menetapkan jumlah penyesuaian. |
-| [AdjustmentDate](../../aspose.finance.ofx/adjustment/adjustmentdate/) { get; set; } | Mendapat atau menetapkan tanggal penyesuaian. |
-| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription/) { get; set; } | Mendapat atau menyetel deskripsi penyesuaian. |
-| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber/) { get; set; } | Mendapat atau menetapkan nomor penyesuaian yang terkait dengan pembayaran |
+| [AdjustmentAmount](../../aspose.finance.ofx/adjustment/adjustmentamount) { get; set; } | Mendapatkan atau mengatur jumlah penyesuaian. |
+| [AdjustmentDate](../../aspose.finance.ofx/adjustment/adjustmentdate) { get; set; } | Mendapatkan atau mengatur tanggal penyesuaian. |
+| [AdjustmentDescription](../../aspose.finance.ofx/adjustment/adjustmentdescription) { get; set; } | Mendapatkan atau mengatur deskripsi penyesuaian. |
+| [AdjustmentNumber](../../aspose.finance.ofx/adjustment/adjustmentnumber) { get; set; } | Mendapatkan atau mengatur nomor penyesuaian yang terkait dengan pembayaran |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

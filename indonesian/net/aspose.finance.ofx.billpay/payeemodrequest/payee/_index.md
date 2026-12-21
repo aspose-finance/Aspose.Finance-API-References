@@ -1,24 +1,24 @@
 ---
-title: PayeeModRequest.Payee
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeModRequest Properti. Mendapat atau menyetelPayee informasi untuk dimodifikasi.
+title: "Penerima"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Payeeaspose.finance.ofx.billpay/payeemodrequest/payee informasi untuk diubah."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/payeemodrequest/payee/
 ---
 ## PayeeModRequest.Payee property
 
-Mendapat atau menyetel`Payee` informasi untuk dimodifikasi.
+Mendapatkan atau mengatur informasi `Payee` untuk diubah.
 
 ```csharp
 public Payee Payee { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Payee](../../../aspose.finance.ofx/payee/)
-* class [PayeeModRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeemodrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Payee](../../../aspose.finance.ofx/payee)
+* class [PayeeModRequest](../../payeemodrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeemodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class Label
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Label kelas. Kelas ini adalah aXlink dengan jenis Sumber Daya. Meskipun setiap taksonomi mendefinisikan satu set elemen yang mewakili satu set Konsep pelaporan bisnis dokumentasi XBRL yang dapat dibaca manusia untuk konsep tersebut termasuk label string digunakan sebagai nama yang dapat dibaca manusia untuk setiap konsep dan penjelasan lainnya dokumentasi terkandung dalam elemen sumber daya di label Linkbase.
+title: "Label"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini adalah Xlink./xlink dengan tipe Resource. Meskipun setiap taksonomi mendefinisikan satu set elemen yang mewakili sekumpulan Concepts pelaporan bisnis, dokumentasi XBRL yang dapat dibaca manusia untuk konsep‑konsep tersebut, termasuk label (string yang digunakan sebagai nama yang dapat dibaca manusia untuk setiap konsep) dan dokumentasi penjelas lainnya, terkandung dalam elemen resource di label Linkbase."
 type: docs
 weight: 7810
 url: /id/net/aspose.finance.xbrl/label/
 ---
 ## Label class
 
-Kelas ini adalah a[`Xlink`](../xlink/) dengan jenis Sumber Daya. Meskipun setiap taksonomi mendefinisikan satu set elemen yang mewakili satu set Konsep pelaporan bisnis, dokumentasi XBRL yang dapat dibaca manusia untuk konsep tersebut, termasuk label (string digunakan sebagai nama yang dapat dibaca manusia untuk setiap konsep) dan penjelasan lainnya dokumentasi, terkandung dalam elemen sumber daya di label Linkbase.
+Kelas ini adalah [`Xlink`](../xlink) dengan tipe Resource. Meskipun setiap taksonomi mendefinisikan satu set elemen yang mewakili sekumpulan Concepts pelaporan bisnis, dokumentasi XBRL yang dapat dibaca manusia untuk konsep‑konsep tersebut, termasuk label (string yang digunakan sebagai nama yang dapat dibaca manusia untuk setiap konsep) dan dokumentasi penjelas lainnya, terkandung dalam elemen resource di label Linkbase.
 
 ```csharp
 public class Label : Resource
@@ -16,19 +16,19 @@ public class Label : Resource
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Id](../../aspose.finance.xbrl/resource/id/) { get; set; } | Mendapat atau menyetel id sumber daya. |
-| [Label](../../aspose.finance.xbrl/resource/label/) { get; set; } | Mendapat atau menyetel label sumber daya. |
-| [Role](../../aspose.finance.xbrl/resource/role/) { get; set; } | Mendapat atau menetapkan peran sumber daya. |
-| [Text](../../aspose.finance.xbrl/label/text/) { get; set; } | Mendapat atau menyetel teks label. |
-| [Title](../../aspose.finance.xbrl/resource/title/) { get; set; } | Mendapat atau menetapkan judul sumber daya. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Mendapatkan jenis tautan. |
+| [Id](../../aspose.finance.xbrl/resource/id) { get; set; } | Mendapatkan atau mengatur id sumber daya. |
+| [Label](../../aspose.finance.xbrl/resource/label) { get; set; } | Mendapatkan atau mengatur label sumber daya. |
+| [Role](../../aspose.finance.xbrl/resource/role) { get; set; } | Mendapatkan atau mengatur peran sumber daya. |
+| [Text](../../aspose.finance.xbrl/label/text) { get; set; } | Mendapatkan atau mengatur teks label. |
+| [Title](../../aspose.finance.xbrl/resource/title) { get; set; } | Mendapatkan atau mengatur judul sumber daya. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Mendapatkan tipe tautan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Resource](../resource/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [Resource](../resource)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

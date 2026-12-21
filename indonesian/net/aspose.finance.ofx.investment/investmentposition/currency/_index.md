@@ -1,24 +1,24 @@
 ---
-title: InvestmentPosition.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentPosition Properti. Mendapat atau menyetelCurrency .
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Currencyaspose.finance.ofx.investment/investmentposition/currency."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/investmentposition/currency/
 ---
 ## InvestmentPosition.Currency property
 
-Mendapat atau menyetel`Currency` .
+Mendapatkan atau mengatur `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [InvestmentPosition](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

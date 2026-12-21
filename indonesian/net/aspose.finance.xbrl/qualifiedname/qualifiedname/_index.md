@@ -1,29 +1,29 @@
 ---
-title: QualifiedName.QualifiedName
-second_title: Aspose.Finance untuk Referensi .NET API
-description: QualifiedName konstruktor. Menginisialisasi instance baru dariQualifiedName kelas.
+title: "QualifiedName"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas QualifiedNameaspose.finance.xbrl/qualifiedname."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/qualifiedname/qualifiedname/
 ---
 ## QualifiedName constructor
 
-Menginisialisasi instance baru dari[`QualifiedName`](../) kelas.
+Menginisialisasi instance baru dari kelas [`QualifiedName`](../../qualifiedname).
 
 ```csharp
 public QualifiedName(string localName, string ns, string namespaceUri)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | localName | String | Nama lokal. |
-| ns | String | Ruang nama. |
-| namespaceUri | String | URI ruang nama. |
+| ns | String | Namespace. |
+| namespaceUri | String | URI namespace. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [QualifiedName](../)
-* ruang nama [Aspose.Finance.Xbrl](../../qualifiedname/)
-* perakitan [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

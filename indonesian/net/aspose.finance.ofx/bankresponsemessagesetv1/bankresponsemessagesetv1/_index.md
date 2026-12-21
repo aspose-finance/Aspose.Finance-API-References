@@ -1,23 +1,23 @@
 ---
-title: BankResponseMessageSetV1.BankResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankResponseMessageSetV1 konstruktor. Menginisialisasi instance baru dariBankResponseMessageSetV1 kelas.
+title: "BankResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari BankResponseMessageSetV1aspose.finance.ofx/bankresponsemessagesetv1 kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/bankresponsemessagesetv1/bankresponsemessagesetv1/
 ---
 ## BankResponseMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`BankResponseMessageSetV1`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`BankResponseMessageSetV1`](../../bankresponsemessagesetv1) kelas.
 
 ```csharp
 public BankResponseMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

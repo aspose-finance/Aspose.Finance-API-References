@@ -1,23 +1,23 @@
 ---
-title: LoanStatementTransaction.ReferenceNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanStatementTransaction Properti. Mendapat atau menetapkan nomor referensi yang mengidentifikasi transaksi secara unik.
+title: "ReferenceNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor referensi yang secara unik mengidentifikasi transaksi."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.loan/loanstatementtransaction/referencenumber/
 ---
 ## LoanStatementTransaction.ReferenceNumber property
 
-Mendapat atau menetapkan nomor referensi yang mengidentifikasi transaksi secara unik.
+Mendapatkan atau mengatur nomor referensi yang secara unik mengidentifikasi transaksi.
 
 ```csharp
 public string ReferenceNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanStatementTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

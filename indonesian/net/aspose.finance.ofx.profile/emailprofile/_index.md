@@ -1,7 +1,7 @@
 ---
-title: Class EmailProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.EmailProfile kelas. Kelas profil email.
+title: "EmailProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas profil email."
 type: docs
 weight: 4510
 url: /id/net/aspose.finance.ofx.profile/emailprofile/
@@ -16,20 +16,20 @@ public class EmailProfile
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EmailProfile](emailprofile/)() | Menginisialisasi instance baru dari`EmailProfile` kelas. |
+| [EmailProfile](emailprofile)() | Menginisialisasi instance baru dari kelas [`EmailProfile`](../emailprofile) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail/) { get; set; } | Mendapat atau menyetel apakah mendukung email perbankan umum |
-| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify/) { get; set; } | Mendapatkan atau menyetel apakah server mengembalikan DepositMailResponse atau CheckMailResponse dalam respons sinkronisasi. |
+| [CanEmail](../../aspose.finance.ofx.profile/emailprofile/canemail) { get; set; } | Mendapatkan atau mengatur apakah mendukung email perbankan umum |
+| [CanNotify](../../aspose.finance.ofx.profile/emailprofile/cannotify) { get; set; } | Mendapatkan atau mengatur apakah server mengembalikan !:DepositMailResponse atau !:CheckMailResponse dalam respons sinkronisasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

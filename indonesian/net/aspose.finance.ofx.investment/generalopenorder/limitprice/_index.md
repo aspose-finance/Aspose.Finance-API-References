@@ -1,23 +1,23 @@
 ---
-title: GeneralOpenOrder.LimitPrice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralOpenOrder Properti. Mendapat atau menetapkan batas harga.
+title: "LimitPrice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur harga batas."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.investment/generalopenorder/limitprice/
 ---
 ## GeneralOpenOrder.LimitPrice property
 
-Mendapat atau menetapkan batas harga.
+Mendapatkan atau mengatur harga batas.
 
 ```csharp
 public string LimitPrice { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralOpenOrder](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../generalopenorder/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralOpenOrder](../../generalopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../generalopenorder)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

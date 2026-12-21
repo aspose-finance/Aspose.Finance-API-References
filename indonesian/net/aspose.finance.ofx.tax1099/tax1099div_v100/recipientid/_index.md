@@ -1,23 +1,23 @@
 ---
-title: Tax1099DIV_V100.RecipientId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099DIV_V100 Properti. Mendapat atau menetapkan nomor identifikasi penerima.
+title: "RecipientId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor identifikasi penerima."
 type: docs
 weight: 190
 url: /id/net/aspose.finance.ofx.tax1099/tax1099div_v100/recipientid/
 ---
 ## Tax1099DIV_V100.RecipientId property
 
-Mendapat atau menetapkan nomor identifikasi penerima.
+Mendapatkan atau mengatur nomor identifikasi penerima.
 
 ```csharp
 public string RecipientId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099DIV_V100](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099DIV_V100](../../tax1099div_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099div_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

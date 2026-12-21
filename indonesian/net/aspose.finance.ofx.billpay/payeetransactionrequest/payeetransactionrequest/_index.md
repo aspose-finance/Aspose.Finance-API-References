@@ -1,23 +1,23 @@
 ---
-title: PayeeTransactionRequest.PayeeTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeTransactionRequest konstruktor. Menginisialisasi instance baru dariPayeeTransactionRequest kelas.
+title: "PayeeTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas PayeeTransactionRequestaspose.finance.ofx.billpay/payeetransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/payeetransactionrequest/payeetransactionrequest/
 ---
 ## PayeeTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`PayeeTransactionRequest`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`PayeeTransactionRequest`](../../payeetransactionrequest).
 
 ```csharp
 public PayeeTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

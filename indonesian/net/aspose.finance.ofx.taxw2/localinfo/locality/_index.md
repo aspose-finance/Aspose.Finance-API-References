@@ -1,23 +1,23 @@
 ---
-title: LocalInfo.Locality
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LocalInfo Properti. Mendapat atau menyetel nama lokalitas.
+title: "Locality"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama lokalitas."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.taxw2/localinfo/locality/
 ---
 ## LocalInfo.Locality property
 
-Mendapat atau menyetel nama lokalitas.
+Mendapatkan atau mengatur nama lokalitas.
 
 ```csharp
 public string Locality { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LocalInfo](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

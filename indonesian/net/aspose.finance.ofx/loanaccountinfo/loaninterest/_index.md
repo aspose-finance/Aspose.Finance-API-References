@@ -1,24 +1,24 @@
 ---
-title: LoanAccountInfo.LoanInterest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanAccountInfo Properti. Mendapat atau menetapkan Bunga pinjaman.
+title: "LoanInterest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Bunga pinjaman."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/loanaccountinfo/loaninterest/
 ---
 ## LoanAccountInfo.LoanInterest property
 
-Mendapat atau menetapkan Bunga pinjaman.
+Mendapatkan atau mengatur Bunga pinjaman.
 
 ```csharp
 public LoanInterestType LoanInterest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanInterestType](../../loaninteresttype/)
-* class [LoanAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

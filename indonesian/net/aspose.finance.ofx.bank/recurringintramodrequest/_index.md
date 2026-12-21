@@ -1,7 +1,7 @@
 ---
-title: Class RecurringIntraModRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.RecurringIntraModRequest kelas. Kelas permintaan modifikasi intrabank berulang.
+title: "RecurringIntraModRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan modifikasi intrabank berulang."
 type: docs
 weight: 550
 url: /id/net/aspose.finance.ofx.bank/recurringintramodrequest/
@@ -16,23 +16,23 @@ public class RecurringIntraModRequest : AbstractRecurringIntraRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringIntraModRequest](recurringintramodrequest/)() | Menginisialisasi instance baru dari`RecurringIntraModRequest` kelas. |
+| [RecurringIntraModRequest](recurringintramodrequest)() | Menginisialisasi instance baru dari kelas [`RecurringIntraModRequest`](../recurringintramodrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IntraRequest](../../aspose.finance.ofx.bank/recurringintramodrequest/intrarequest/) { get; set; } | Mendapat atau menyetel[`IntraRequest`](./intrarequest/) . |
-| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending/) { get; set; } | Mendapat atau menyetel flag pending modifikasi. |
-| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions/) { get; set; } | Mendapat atau menyetel[`RecurringInstructions`](./recurringinstructions/) . |
-| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid/) { get; set; } | Mendapat atau menyetel ID yang ditetapkan oleh server ke model yang sedang dimodifikasi. |
+| [IntraRequest](../../aspose.finance.ofx.bank/recurringintramodrequest/intrarequest) { get; set; } | Mendapatkan atau mengatur [`IntraRequest`](./intrarequest). |
+| [ModifyPending](../../aspose.finance.ofx.bank/recurringintramodrequest/modifypending) { get; set; } | Mendapatkan atau mengatur flag modifikasi tertunda. |
+| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringinstructions) { get; set; } | Mendapatkan atau mengatur [`RecurringInstructions`](./recurringinstructions). |
+| [RecurringServerId](../../aspose.finance.ofx.bank/recurringintramodrequest/recurringserverid) { get; set; } | Mendapatkan atau mengatur ID yang diberikan oleh server ke model yang sedang dimodifikasi. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

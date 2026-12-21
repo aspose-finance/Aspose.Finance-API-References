@@ -1,23 +1,23 @@
 ---
-title: AccountHolderType.Address2
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountHolderType Properti. Mendapat atau menyetel baris alamat 2.
+title: "Alamat2"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat 2."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/accountholdertype/address2/
 ---
 ## AccountHolderType.Address2 property
 
-Mendapat atau menyetel baris alamat 2.
+Mendapatkan atau mengatur baris alamat 2.
 
 ```csharp
 public string Address2 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountHolderType](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountholdertype/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

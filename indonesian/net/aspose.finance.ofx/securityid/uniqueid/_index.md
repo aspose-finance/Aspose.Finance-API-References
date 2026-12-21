@@ -1,23 +1,23 @@
 ---
-title: SecurityId.UniqueId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SecurityId Properti. Mendapat atau menetapkan pengidentifikasi unik untuk keamanan. CUSIP untuk FI AS.
+title: "UniqueId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengenal unik untuk sekuritas. CUSIP untuk FI di AS."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/securityid/uniqueid/
 ---
 ## SecurityId.UniqueId property
 
-Mendapat atau menetapkan pengidentifikasi unik untuk keamanan. CUSIP untuk FI AS.
+Mendapatkan atau mengatur pengenal unik untuk sekuritas. CUSIP untuk FI di AS.
 
 ```csharp
 public string UniqueId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SecurityId](../)
-* ruang nama [Aspose.Finance.Ofx](../../securityid/)
-* perakitan [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

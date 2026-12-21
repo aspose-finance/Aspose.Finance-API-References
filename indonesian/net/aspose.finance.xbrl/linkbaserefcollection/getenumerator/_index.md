@@ -1,28 +1,28 @@
 ---
-title: LinkbaseRefCollection.GetEnumerator
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LinkbaseRefCollection metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "GetEnumerator"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengembalikan enumerator yang mengiterasi koleksi."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.xbrl/linkbaserefcollection/getenumerator/
 ---
 ## LinkbaseRefCollection.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<LinkbaseRef> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRef](../../linkbaseref/)
-* class [LinkbaseRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRef](../../linkbaseref)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

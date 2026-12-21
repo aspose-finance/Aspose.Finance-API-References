@@ -1,24 +1,24 @@
 ---
-title: StopCheckRequest.CheckInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckRequest Properti. Mendapat atau menyetel informasi cekCheckRange atauCheckDescription .
+title: "CheckInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur informasi cek CheckRangeaspose.finance.ofx.bank/checkrange atau CheckDescriptionaspose.finance.ofx.bank/checkdescription."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/stopcheckrequest/checkinfo/
 ---
 ## StopCheckRequest.CheckInfo property
 
-Mendapat atau menyetel informasi cek,[`CheckRange`](../../checkrange/) atau[`CheckDescription`](../../checkdescription/) .
+Mendapatkan atau mengatur informasi cek, [`CheckRange`](../../checkrange) atau [`CheckDescription`](../../checkdescription).
 
 ```csharp
 public AbstractCheckInfo CheckInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractCheckInfo](../../abstractcheckinfo/)
-* class [StopCheckRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [AbstractCheckInfo](../../abstractcheckinfo)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

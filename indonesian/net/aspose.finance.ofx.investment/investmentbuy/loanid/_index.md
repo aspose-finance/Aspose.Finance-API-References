@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.LoanId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBuy Properti. Mendapat atau menetapkan transaksi karena pinjaman atau pelunasan pinjaman dan pinjaman yang mana. Hanya untuk 401k akun.
+title: "LoanId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur transaksi yang disebabkan oleh pinjaman atau pembayaran kembali pinjaman dan pinjaman mana itu. Hanya untuk akun 401k."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.investment/investmentbuy/loanid/
 ---
 ## InvestmentBuy.LoanId property
 
-Mendapat atau menetapkan transaksi karena pinjaman atau pelunasan pinjaman, dan pinjaman yang mana. Hanya untuk 401(k) akun.
+Mendapatkan atau mengatur transaksi yang disebabkan oleh pinjaman atau pembayaran kembali pinjaman, serta pinjaman mana yang dimaksud. Hanya untuk akun 401(k).
 
 ```csharp
 public string LoanId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

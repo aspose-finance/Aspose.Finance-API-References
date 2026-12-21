@@ -1,23 +1,23 @@
 ---
-title: InlineRelationship.ToRefsId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineRelationship Properti. Mendapat atau menyetel id referensi keInlineRelationship .
+title: "ToRefsId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id referensi ke dari InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.inline/inlinerelationship/torefsid/
 ---
 ## InlineRelationship.ToRefsId property
 
-Mendapat atau menyetel id referensi ke[`InlineRelationship`](../) .
+Mendapatkan atau mengatur id referensi ke dari [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string ToRefsId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineRelationship](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinerelationship/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineRelationship](../../inlinerelationship)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

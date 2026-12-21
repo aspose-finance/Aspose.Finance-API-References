@@ -1,24 +1,24 @@
 ---
-title: ContextEntity.DimensionMemberList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextEntity Properti. Mendapat daftar anggota dimensi yang ditentukan dalam segmen.
+title: "DimensionMemberList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan daftar anggota dimensi yang didefinisikan dalam segmen."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/contextentity/dimensionmemberlist/
 ---
 ## ContextEntity.DimensionMemberList property
 
-Mendapat daftar anggota dimensi yang ditentukan dalam segmen.
+Mendapatkan daftar anggota dimensi yang didefinisikan dalam segmen.
 
 ```csharp
 public List<DimensionMember> DimensionMemberList { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DimensionMember](../../dimensionmember/)
-* class [ContextEntity](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextentity/)
-* perakitan [Aspose.Finance](../../../)
+* class [DimensionMember](../../dimensionmember)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

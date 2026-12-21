@@ -1,7 +1,7 @@
 ---
-title: Document.Document
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Document konstruktor. Konstruktor default.
+title: "Document"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl.dom/document/document/
@@ -14,10 +14,10 @@ Konstruktor default.
 public Document()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Document](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../document/)
-* perakitan [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

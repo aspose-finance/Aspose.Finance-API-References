@@ -1,23 +1,23 @@
 ---
-title: PositionStock.UnitsStreet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PositionStock Properti. Mendapat atau menetapkan unit di nama jalan FI.
+title: "UnitsStreet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur unit dalam nama jalan FI."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/positionstock/unitsstreet/
 ---
 ## PositionStock.UnitsStreet property
 
-Mendapat atau menetapkan unit di nama jalan FI.
+Mendapatkan atau mengatur unit dalam nama jalan FI.
 
 ```csharp
 public string UnitsStreet { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PositionStock](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* perakitan [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

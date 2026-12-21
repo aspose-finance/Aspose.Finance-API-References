@@ -1,24 +1,24 @@
 ---
-title: Investment401k.ContributionInformation
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Investment401k Properti. Mendapat atau menyetel koleksi dariContributionSecurity .
+title: "ContributionInformation"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi ContributionSecurityaspose.finance.ofx.investment/contributionsecurity."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/investment401k/contributioninformation/
 ---
 ## Investment401k.ContributionInformation property
 
-Mendapat atau menyetel koleksi dari[`ContributionSecurity`](../../contributionsecurity/) .
+Mendapatkan atau mengatur koleksi [`ContributionSecurity`](../../contributionsecurity).
 
 ```csharp
 public List<ContributionSecurity> ContributionInformation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContributionSecurity](../../contributionsecurity/)
-* class [Investment401k](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investment401k/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContributionSecurity](../../contributionsecurity)
+* class [Investment401k](../../investment401k)
+* namespace [Aspose.Finance.Ofx.Investment](../../investment401k)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: SchemaRefCollection.Count
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRefCollection Properti. Jumlah referensi skema dalam koleksi ini.
+title: "Jumlah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jumlah referensi skema dalam koleksi ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/schemarefcollection/count/
@@ -14,10 +14,10 @@ Jumlah referensi skema dalam koleksi ini.
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRefCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemarefcollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [SchemaRefCollection](../../schemarefcollection)
+* namespace [Aspose.Finance.Xbrl](../../schemarefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

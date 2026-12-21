@@ -1,23 +1,23 @@
 ---
-title: AccountInfo.Phone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountInfo Properti. Mendapat atau menyetel nomor telepon untuk akun tersebut.
+title: "Phone"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon untuk akun."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/accountinfo/phone/
 ---
 ## AccountInfo.Phone property
 
-Mendapat atau menyetel nomor telepon untuk akun tersebut.
+Mendapatkan atau mengatur nomor telepon untuk akun.
 
 ```csharp
 public string Phone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../accountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountInfo](../../accountinfo)
+* namespace [Aspose.Finance.Ofx](../../accountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

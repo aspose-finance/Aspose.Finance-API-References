@@ -1,23 +1,23 @@
 ---
-title: InlineNonfraction.Decimals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonfraction Properti. Mendapat atau menetapkan desimal dariInlineNonfraction .
+title: "Decimals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur desimal dari InlineNonfractionaspose.finance.xbrl.inline/inlinenonfraction."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl.inline/inlinenonfraction/decimals/
 ---
 ## InlineNonfraction.Decimals property
 
-Mendapat atau menetapkan desimal dari[`InlineNonfraction`](../) .
+Mendapatkan atau mengatur desimal dari [`InlineNonfraction`](../../inlinenonfraction).
 
 ```csharp
 public int Decimals { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonfraction](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonfraction](../../inlinenonfraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonfraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

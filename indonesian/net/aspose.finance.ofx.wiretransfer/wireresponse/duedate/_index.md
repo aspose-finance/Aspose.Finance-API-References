@@ -1,23 +1,23 @@
 ---
-title: WireResponse.DueDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau menyetel tanggal terjadinya.
+title: "DueDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal terjadinya."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/duedate/
 ---
 ## WireResponse.DueDate property
 
-Mendapat atau menyetel tanggal terjadinya.
+Mendapatkan atau mengatur tanggal terjadinya.
 
 ```csharp
 public string DueDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

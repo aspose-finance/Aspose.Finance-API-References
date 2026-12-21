@@ -1,14 +1,14 @@
 ---
-title: Class PendingTransaction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.PendingTransaction kelas. Kelas ini menjelaskan satu transaksi yang tertunda. Ini mengidentifikasi jenis transaksi dan tanggal dimulainya. Kelas juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi nomor cek nama penerima pembayaran dan memo.
+title: "PendingTransaction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini menggambarkan satu transaksi tertunda. Ini mengidentifikasi jenis transaksi dan tanggal transaksi dimulai. Kelas ini juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi, nomor cek, nama penerima, dan memo."
 type: docs
 weight: 4270
 url: /id/net/aspose.finance.ofx/pendingtransaction/
 ---
 ## PendingTransaction class
 
-Kelas ini menjelaskan satu transaksi yang tertunda. Ini mengidentifikasi jenis transaksi dan tanggal dimulainya. Kelas juga dapat memberikan informasi tambahan untuk membantu pelanggan mengenali transaksi: nomor cek, nama penerima pembayaran, dan memo.
+Kelas ini menggambarkan satu transaksi tertunda. Ini mengidentifikasi jenis transaksi dan tanggal transaksi dimulai. Kelas ini juga dapat menyediakan informasi tambahan untuk membantu pelanggan mengenali transaksi: nomor cek, nama penerima pembayaran, dan memo.
 
 ```csharp
 public class PendingTransaction
@@ -16,29 +16,29 @@ public class PendingTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PendingTransaction](pendingtransaction/)() | Menginisialisasi instance baru dari`PendingTransaction` kelas. |
+| [PendingTransaction](pendingtransaction)() | Menginisialisasi instance baru dari kelas [`PendingTransaction`](../pendingtransaction). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx/pendingtransaction/currency/) { get; set; } | Mendapat atau menyetel[`Currency`](./currency/) . |
-| [ExpireDate](../../aspose.finance.ofx/pendingtransaction/expiredate/) { get; set; } | Mendapatkan atau menetapkan tanggal berakhirnya penangguhan transaksi ini. Hanya valid untuk Jenis Transaksi adalah HOLD. |
-| [ExtendedName](../../aspose.finance.ofx/pendingtransaction/extendedname/) { get; set; } | Mendapatkan atau menetapkan nama panjang penerima pembayaran atau deskripsi transaksi. |
-| [ImageDatas](../../aspose.finance.ofx/pendingtransaction/imagedatas/) { get; set; } | Mendapat atau menyetel koleksi dari[`ImageData`](../imagedata/) . |
-| [Memo](../../aspose.finance.ofx/pendingtransaction/memo/) { get; set; } | Mendapat atau menyetel informasi tambahan |
-| [Name](../../aspose.finance.ofx/pendingtransaction/name/) { get; set; } | Mendapat atau menetapkan nama penerima pembayaran atau deskripsi transaksi. |
-| [OriginCurrency](../../aspose.finance.ofx/pendingtransaction/origincurrency/) { get; set; } | Mendapat atau menetapkan Asal[`Currency`](./currency/) . |
-| [ReferenceNumber](../../aspose.finance.ofx/pendingtransaction/referencenumber/) { get; set; } | Mendapat atau menetapkan nomor referensi, jika ada, untuk transaksi. |
-| [TransactionAmount](../../aspose.finance.ofx/pendingtransaction/transactionamount/) { get; set; } | Mendapat atau mengatur jumlah transaksi. |
-| [TransactionDate](../../aspose.finance.ofx/pendingtransaction/transactiondate/) { get; set; } | Mendapat atau menetapkan tanggal dimulainya transaksi. |
-| [TransactionType](../../aspose.finance.ofx/pendingtransaction/transactiontype/) { get; set; } | Mendapat atau mengatur jenis transaksi. |
+| [Currency](../../aspose.finance.ofx/pendingtransaction/currency) { get; set; } | Mendapatkan atau mengatur [`Currency`](./currency). |
+| [ExpireDate](../../aspose.finance.ofx/pendingtransaction/expiredate) { get; set; } | Mendapatkan atau mengatur tanggal hold pada transaksi ini akan kedaluwarsa. Hanya berlaku untuk TransactionType yang bernilai HOLD. |
+| [ExtendedName](../../aspose.finance.ofx/pendingtransaction/extendedname) { get; set; } | Mendapatkan atau mengatur nama lengkap penerima atau deskripsi transaksi. |
+| [ImageDatas](../../aspose.finance.ofx/pendingtransaction/imagedatas) { get; set; } | Mendapatkan atau mengatur koleksi [`ImageData`](../imagedata). |
+| [Memo](../../aspose.finance.ofx/pendingtransaction/memo) { get; set; } | Mendapatkan atau mengatur informasi tambahan |
+| [Name](../../aspose.finance.ofx/pendingtransaction/name) { get; set; } | Mendapatkan atau mengatur nama penerima atau deskripsi transaksi. |
+| [OriginCurrency](../../aspose.finance.ofx/pendingtransaction/origincurrency) { get; set; } | Mendapatkan atau mengatur Asal [`Currency`](./currency). |
+| [ReferenceNumber](../../aspose.finance.ofx/pendingtransaction/referencenumber) { get; set; } | Mendapatkan atau mengatur nomor referensi, jika ada, untuk transaksi. |
+| [TransactionAmount](../../aspose.finance.ofx/pendingtransaction/transactionamount) { get; set; } | Mendapatkan atau mengatur jumlah transaksi. |
+| [TransactionDate](../../aspose.finance.ofx/pendingtransaction/transactiondate) { get; set; } | Mendapatkan atau mengatur tanggal transaksi dimulai. |
+| [TransactionType](../../aspose.finance.ofx/pendingtransaction/transactiontype) { get; set; } | Mendapatkan atau mengatur jenis transaksi. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

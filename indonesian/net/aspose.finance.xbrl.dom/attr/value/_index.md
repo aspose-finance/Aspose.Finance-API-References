@@ -1,23 +1,23 @@
 ---
-title: Attr.Value
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Attr Properti. Mendapat nilai atribut.
+title: "Nilai"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nilai atribut."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.xbrl.dom/attr/value/
 ---
 ## Attr.Value property
 
-Mendapat nilai atribut.
+Mendapatkan nilai atribut.
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Attr](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../attr/)
-* perakitan [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

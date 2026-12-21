@@ -1,23 +1,23 @@
 ---
-title: InvestmentBuy.Markup
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentBuy Properti. Mendapat atau menetapkan porsi harga unit yang dikaitkan dengan markup dealer.
+title: "Markup"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur bagian dari harga satuan yang diatribusikan ke markup dealer."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.investment/investmentbuy/markup/
 ---
 ## InvestmentBuy.Markup property
 
-Mendapat atau menetapkan porsi harga unit yang dikaitkan dengan markup dealer.
+Mendapatkan atau mengatur bagian dari harga satuan yang diatribusikan ke markup dealer.
 
 ```csharp
 public string Markup { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentbuy/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbuy)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

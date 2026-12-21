@@ -1,23 +1,23 @@
 ---
-title: MatchInfo.MatchInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MatchInfo konstruktor. Menginisialisasi instance baru dariMatchInfo kelas.
+title: "MatchInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari MatchInfoaspose.finance.ofx.investment/matchinfo kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/matchinfo/matchinfo/
 ---
 ## MatchInfo constructor
 
-Menginisialisasi instance baru dari[`MatchInfo`](../) kelas.
+Menginisialisasi instance baru dari [`MatchInfo`](../../matchinfo) kelas.
 
 ```csharp
 public MatchInfo()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MatchInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../matchinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [MatchInfo](../../matchinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../matchinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

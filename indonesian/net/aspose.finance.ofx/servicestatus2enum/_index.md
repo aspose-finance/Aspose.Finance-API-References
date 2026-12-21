@@ -1,14 +1,14 @@
 ---
-title: Enum ServiceStatus2Enum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.ServiceStatus2Enum enum. Status enum layanan Presentasi Tagihan.
+title: "ServiceStatus2Enum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum status layanan Penyajian Tagihan."
 type: docs
 weight: 5260
 url: /id/net/aspose.finance.ofx/servicestatus2enum/
 ---
 ## ServiceStatus2Enum enumeration
 
-Status enum layanan Presentasi Tagihan.
+Enum status layanan Penyajian Tagihan.
 
 ```csharp
 public enum ServiceStatus2Enum
@@ -16,16 +16,16 @@ public enum ServiceStatus2Enum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | AVAIL | `0` | Tersedia |
-| PEND | `1` | Tertunda |
+| PEND | `1` | Menunggu |
 | ACTIVE | `2` | Aktif |
 | REJECTED | `3` | Ditolak |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

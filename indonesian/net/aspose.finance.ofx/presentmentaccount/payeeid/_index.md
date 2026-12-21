@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.PayeeId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccount Properti. Mendapat atau menetapkan pengenal penerima pembayaran. Mengidentifikasi Penagih ini di penyedia Pembayaran pengguna.
+title: "PayeeId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pengidentifikasi penerima pembayaran. Mengidentifikasi Biller ini di penyedia Pembayaran pengguna."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/presentmentaccount/payeeid/
 ---
 ## PresentmentAccount.PayeeId property
 
-Mendapat atau menetapkan pengenal penerima pembayaran. Mengidentifikasi Penagih ini di penyedia Pembayaran pengguna.
+Mendapatkan atau mengatur pengidentifikasi penerima pembayaran. Mengidentifikasi Biller ini pada penyedia Pembayaran pengguna.
 
 ```csharp
 public string PayeeId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

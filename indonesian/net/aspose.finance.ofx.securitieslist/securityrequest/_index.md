@@ -1,14 +1,14 @@
 ---
-title: Class SecurityRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityRequest kelas. Kelas permintaan daftar keamanan.
+title: "SecurityRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan daftar sekuritas."
 type: docs
 weight: 5200
 url: /id/net/aspose.finance.ofx.securitieslist/securityrequest/
 ---
 ## SecurityRequest class
 
-Kelas permintaan daftar keamanan.
+Kelas permintaan daftar sekuritas.
 
 ```csharp
 public class SecurityRequest
@@ -16,21 +16,21 @@ public class SecurityRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SecurityRequest](securityrequest/)() | Menginisialisasi instance baru dari`SecurityRequest` kelas. |
+| [SecurityRequest](securityrequest)() | Menginisialisasi sebuah instance baru dari kelas [`SecurityRequest`](../securityrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid/) { get; set; } | Mendapat atau menyetel ID khusus FI untuk keamanan. |
-| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid/) { get; set; } | Mendapat atau menyetel[`SecurityId`](./securityid/) . |
-| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker/) { get; set; } | Mendapat atau menyetel simbol ticker. |
+| [FIID](../../aspose.finance.ofx.securitieslist/securityrequest/fiid) { get; set; } | Mendapatkan atau mengatur ID spesifik FI untuk sekuritas. |
+| [SecurityId](../../aspose.finance.ofx.securitieslist/securityrequest/securityid) { get; set; } | Mendapatkan atau mengatur [`SecurityId`](./securityid). |
+| [Ticker](../../aspose.finance.ofx.securitieslist/securityrequest/ticker) { get; set; } | Mendapatkan atau mengatur simbol ticker. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

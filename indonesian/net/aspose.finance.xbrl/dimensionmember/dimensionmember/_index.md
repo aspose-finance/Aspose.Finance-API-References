@@ -1,52 +1,52 @@
 ---
-title: DimensionMember.DimensionMember
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DimensionMember konstruktor. Menginisialisasi instance baru yang diketikDimensionMember kelas.
+title: "DimensionMember"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas bertipe DimensionMemberaspose.finance.xbrl/dimensionmember."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/dimensionmember/dimensionmember/
 ---
 ## DimensionMember(Concept, Element) {#constructor_1}
 
-Menginisialisasi instance baru yang diketik[`DimensionMember`](../) kelas.
+Menginisialisasi instance baru bertipe kelas [`DimensionMember`](../../dimensionmember).
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Element typeMember)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dimensionConcept | Concept | Konsep dimensi. |
-| typeMember | Element | Elemen anggota yang diketik. |
+| dimensionConcept | Konsep | Konsep dimensi. |
+| typeMember | Element | Elemen anggota bertipe. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [Element](../../../aspose.finance.xbrl.dom/element/)
-* class [DimensionMember](../)
-* ruang nama [Aspose.Finance.Xbrl](../../dimensionmember/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Element](../../../aspose.finance.xbrl.dom/element)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## DimensionMember(Concept, Concept) {#constructor}
 
-Menginisialisasi instance baru dari eksplisit[`DimensionMember`](../) kelas.
+Menginisialisasi instance baru dari kelas eksplisit [`DimensionMember`](../../dimensionmember).
 
 ```csharp
 public DimensionMember(Concept dimensionConcept, Concept explicitMemberConcept)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dimensionConcept | Concept | Konsep dimensi. |
-| explicitMemberConcept | Concept | Konsep anggota eksplisit. |
+| dimensionConcept | Konsep | Konsep dimensi. |
+| explicitMemberConcept | Konsep | Konsep anggota eksplisit. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Concept](../../concept/)
-* class [DimensionMember](../)
-* ruang nama [Aspose.Finance.Xbrl](../../dimensionmember/)
-* perakitan [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [DimensionMember](../../dimensionmember)
+* namespace [Aspose.Finance.Xbrl](../../dimensionmember)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

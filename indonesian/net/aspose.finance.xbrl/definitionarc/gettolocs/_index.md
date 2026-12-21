@@ -1,28 +1,28 @@
 ---
-title: DefinitionArc.GetToLocs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DefinitionArc metode. Mendapat koleksi dari toLoc dalamDefinitionArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ke Locaspose.finance.xbrl/loc dalam DefinitionArcaspose.finance.xbrl/definitionarc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/definitionarc/gettolocs/
 ---
 ## DefinitionArc.GetToLocs method
 
-Mendapat koleksi dari to[`Loc`](../../loc/) dalam[`DefinitionArc`](../) .
+Mendapatkan koleksi ke [`Loc`](../../loc) dalam [`DefinitionArc`](../../definitionarc).
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi ke[`Loc`](../../loc/).
+Koleksi ke [`Loc`](../../loc).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [DefinitionArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../definitionarc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionArc](../../definitionarc)
+* namespace [Aspose.Finance.Xbrl](../../definitionarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

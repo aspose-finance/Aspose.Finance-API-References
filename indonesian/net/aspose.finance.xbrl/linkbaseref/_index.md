@@ -1,7 +1,7 @@
 ---
-title: Class LinkbaseRef
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.LinkbaseRef kelas. Kelas ini digunakan untuk referensi linkbase.
+title: "LinkbaseRef"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini digunakan untuk referensi linkbase."
 type: docs
 weight: 7850
 url: /id/net/aspose.finance.xbrl/linkbaseref/
@@ -16,28 +16,28 @@ public abstract class LinkbaseRef : SimpleLink
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LinkbaseRef](linkbaseref/)() | Menginisialisasi instance baru dari`LinkbaseRef` kelas. |
+| [LinkbaseRef](linkbaseref)() | Menginisialisasi sebuah instance baru dari kelas [`LinkbaseRef`](../linkbaseref). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate/) { get; set; } | Mendapat atau menyetel atribut simple link actuate. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole/) { get; set; } | Mendapat atau menyetel arcrole tautan sederhana. |
-| [ArcroleReferences](../../aspose.finance.xbrl/linkbaseref/arcrolereferences/) { get; set; } | Mendapat atau menyetel koleksi dari[`ArcroleReference`](../arcrolereference/) objek di linkbase. |
-| [Href](../../aspose.finance.xbrl/simplelink/href/) { get; set; } | Mendapat atau menyetel tautan sederhana href URI. |
-| [Role](../../aspose.finance.xbrl/simplelink/role/) { get; set; } | Mendapatkan atau menyetel peran tautan sederhana. |
-| [RoleReferences](../../aspose.finance.xbrl/linkbaseref/rolereferences/) { get; set; } | Mendapat atau menyetel koleksi dari[`RoleReference`](../rolereference/) objek di linkbase. |
-| [Show](../../aspose.finance.xbrl/simplelink/show/) { get; set; } | Mendapat atau menyetel atribut acara tautan sederhana. |
-| [Title](../../aspose.finance.xbrl/simplelink/title/) { get; set; } | Mendapat atau menyetel judul tautan sederhana. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Mendapatkan jenis tautan. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Mendapatkan atau mengatur atribut actuate pada tautan sederhana. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Mendapatkan atau mengatur arcrole pada tautan sederhana. |
+| [ArcroleReferences](../../aspose.finance.xbrl/linkbaseref/arcrolereferences) { get; set; } | Mendapatkan atau mengatur koleksi objek [`ArcroleReference`](../arcrolereference) dalam linkbase. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Mendapatkan atau mengatur URI href pada tautan sederhana. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Mendapatkan atau mengatur peran pada tautan sederhana. |
+| [RoleReferences](../../aspose.finance.xbrl/linkbaseref/rolereferences) { get; set; } | Mendapatkan atau mengatur koleksi objek [`RoleReference`](../rolereference) dalam linkbase. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Mendapatkan atau mengatur atribut show pada tautan sederhana. |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Mendapatkan atau mengatur judul tautan sederhana. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Mendapatkan tipe tautan. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [SimpleLink](../simplelink/)
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* class [SimpleLink](../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

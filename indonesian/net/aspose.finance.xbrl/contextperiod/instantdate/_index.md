@@ -1,23 +1,23 @@
 ---
-title: ContextPeriod.InstantDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextPeriod Properti. Mendapat atau menetapkan tanggal instan periode.
+title: "InstantDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal instant periode."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/contextperiod/instantdate/
 ---
 ## ContextPeriod.InstantDate property
 
-Mendapat atau menetapkan tanggal instan periode.
+Mendapatkan atau mengatur tanggal instant periode.
 
 ```csharp
 public DateTime InstantDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContextPeriod](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextperiod/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

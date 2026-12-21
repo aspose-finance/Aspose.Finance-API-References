@@ -1,24 +1,24 @@
 ---
-title: StopCheckProfile.ProcessingDaysOffs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckProfile Properti. Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan.
+title: "ProcessingDaysOffs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.profile/stopcheckprofile/processingdaysoffs/
 ---
 ## StopCheckProfile.ProcessingDaysOffs property
 
-Mendapat atau menetapkan hari dalam seminggu saat tidak ada pemrosesan.
+Mendapatkan atau mengatur hari dalam seminggu ketika tidak ada pemrosesan.
 
 ```csharp
 public List<DaysEnum> ProcessingDaysOffs { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [DaysEnum](../../daysenum/)
-* class [StopCheckProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* perakitan [Aspose.Finance](../../../)
+* enum [DaysEnum](../../daysenum)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

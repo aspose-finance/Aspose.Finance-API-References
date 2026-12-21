@@ -1,23 +1,23 @@
 ---
-title: Mail.Mail
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Mail konstruktor. Menginisialisasi instance baru dariMail kelas.
+title: "Mail"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Mailaspose.finance.ofx/mail."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/mail/mail/
 ---
 ## Mail constructor
 
-Menginisialisasi instance baru dari[`Mail`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Mail`](../../mail).
 
 ```csharp
 public Mail()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Mail](../)
-* ruang nama [Aspose.Finance.Ofx](../../mail/)
-* perakitan [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

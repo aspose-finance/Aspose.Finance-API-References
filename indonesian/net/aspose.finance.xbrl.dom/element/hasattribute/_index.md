@@ -1,31 +1,31 @@
 ---
-title: Element.HasAttribute
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Mengembalikan nilai benar ketika atribut dengan nama tertentu ditentukan pada elemen ini atau memiliki nilai default salah jika sebaliknya.
+title: "HasAttribute"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengembalikan true ketika sebuah atribut dengan nama tertentu ditentukan pada elemen ini atau memiliki nilai default, jika tidak false."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.xbrl.dom/element/hasattribute/
 ---
 ## Element.HasAttribute method
 
-Mengembalikan nilai benar ketika atribut dengan nama tertentu ditentukan pada elemen ini atau memiliki nilai default, salah jika sebaliknya.
+Mengembalikan true ketika atribut dengan nama tertentu ditentukan pada elemen ini atau memiliki nilai default, false sebaliknya.
 
 ```csharp
 public bool HasAttribute(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika memiliki atribut dengan nama; jika tidak, salah.
+True jika memiliki atribut dengan nama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

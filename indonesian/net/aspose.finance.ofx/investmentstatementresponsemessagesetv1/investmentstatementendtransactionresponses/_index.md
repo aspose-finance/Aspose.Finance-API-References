@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementResponseMessageSetV1.InvestmentStatementEndTransactionResponses
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementResponseMessageSetV1 Properti. Mendapat atau menyetel koleksi dariInvestmentStatementEndTransactionResponse .
+title: "InvestmentStatementEndTransactionResponses"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi InvestmentStatementEndTransactionResponseaspose.finance.ofx.investment/investmentstatementendtransactionresponse."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/investmentstatementresponsemessagesetv1/investmentstatementendtransactionresponses/
 ---
 ## InvestmentStatementResponseMessageSetV1.InvestmentStatementEndTransactionResponses property
 
-Mendapat atau menyetel koleksi dari[`InvestmentStatementEndTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse/) .
+Mendapatkan atau mengatur koleksi [`InvestmentStatementEndTransactionResponse`](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse).
 
 ```csharp
 public List<InvestmentStatementEndTransactionResponse> 
     InvestmentStatementEndTransactionResponses { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementEndTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse/)
-* class [InvestmentStatementResponseMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementEndTransactionResponse](../../../aspose.finance.ofx.investment/investmentstatementendtransactionresponse)
+* class [InvestmentStatementResponseMessageSetV1](../../investmentstatementresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

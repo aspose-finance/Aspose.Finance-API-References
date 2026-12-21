@@ -1,23 +1,23 @@
 ---
-title: IncTransaction.StartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: IncTransaction Properti. Mendapat atau menetapkan tanggal mulai pernyataan yang diminta
+title: "StartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai dari pernyataan yang diminta"
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/inctransaction/startdate/
 ---
 ## IncTransaction.StartDate property
 
-Mendapat atau menetapkan tanggal mulai pernyataan yang diminta
+Mendapatkan atau mengatur tanggal mulai dari pernyataan yang diminta
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [IncTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../inctransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [IncTransaction](../../inctransaction)
+* namespace [Aspose.Finance.Ofx](../../inctransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

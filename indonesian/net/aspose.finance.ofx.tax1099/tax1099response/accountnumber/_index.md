@@ -1,23 +1,23 @@
 ---
-title: Tax1099Response.AccountNumber
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Tax1099Response Properti. Mendapat atau menetapkan nomor rekening penerima.
+title: "AccountNumber"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor akun penerima."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.tax1099/tax1099response/accountnumber/
 ---
 ## Tax1099Response.AccountNumber property
 
-Mendapat atau menetapkan nomor rekening penerima.
+Mendapatkan atau mengatur nomor akun penerima.
 
 ```csharp
 public string AccountNumber { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Tax1099Response](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../tax1099response/)
-* perakitan [Aspose.Finance](../../../)
+* class [Tax1099Response](../../tax1099response)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099response)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

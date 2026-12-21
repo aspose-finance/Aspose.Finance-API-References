@@ -1,23 +1,23 @@
 ---
-title: PinChangeRequest.NewUserPassword
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PinChangeRequest Properti. Mendapat atau menyetel kata sandi pengguna baru.
+title: "NewUserPassword"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kata sandi pengguna baru."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/pinchangerequest/newuserpassword/
 ---
 ## PinChangeRequest.NewUserPassword property
 
-Mendapat atau menyetel kata sandi pengguna baru.
+Mendapatkan atau mengatur kata sandi pengguna baru.
 
 ```csharp
 public string NewUserPassword { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PinChangeRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../pinchangerequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PinChangeRequest](../../pinchangerequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../pinchangerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

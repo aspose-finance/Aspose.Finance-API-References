@@ -1,32 +1,32 @@
 ---
-title: Element.HasAttributeNS
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Mengembalikan nilai true ketika atribut dengan nama lokal tertentu dan URI namespace ditentukan pada elemen ini atau memiliki nilai default false sebaliknya.
+title: "HasAttributeNS"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengembalikan true ketika sebuah atribut dengan nama lokal dan namespace URI tertentu ditentukan pada elemen ini atau memiliki nilai default, jika tidak false."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.xbrl.dom/element/hasattributens/
 ---
 ## Element.HasAttributeNS method
 
-Mengembalikan nilai true ketika atribut dengan nama lokal tertentu dan URI namespace ditentukan pada elemen ini atau memiliki nilai default, false sebaliknya.
+Mengembalikan true ketika atribut dengan nama lokal dan namespace URI tertentu ditentukan pada elemen ini atau memiliki nilai default, false sebaliknya.
 
 ```csharp
 public bool HasAttributeNS(string namespaceURI, string localName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| namespaceURI | String | URI namespace atribut. |
+| namespaceURI | String | URI ruang nama atribut. |
 | localName | String | Nama lokal atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika memiliki atribut dengan namespace URI dan nama lokal; jika tidak, salah.
+True jika memiliki atribut dengan namespace URI dan nama lokal; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

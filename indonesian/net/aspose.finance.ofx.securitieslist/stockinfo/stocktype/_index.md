@@ -1,24 +1,24 @@
 ---
-title: StockInfo.StockType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StockInfo Properti. Mendapat atau menyetel jenis stok
+title: "StockType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe saham"
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.securitieslist/stockinfo/stocktype/
 ---
 ## StockInfo.StockType property
 
-Mendapat atau menyetel jenis stok
+Mendapatkan atau mengatur tipe saham
 
 ```csharp
 public StockEnum StockType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [StockEnum](../../stockenum/)
-* class [StockInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* perakitan [Aspose.Finance](../../../)
+* enum [StockEnum](../../stockenum)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

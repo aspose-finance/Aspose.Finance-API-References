@@ -1,23 +1,23 @@
 ---
-title: Adjustment.AdjustmentDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Adjustment Properti. Mendapat atau menetapkan tanggal penyesuaian.
+title: "AdjustmentDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal penyesuaian."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/adjustment/adjustmentdate/
 ---
 ## Adjustment.AdjustmentDate property
 
-Mendapat atau menetapkan tanggal penyesuaian.
+Mendapatkan atau mengatur tanggal penyesuaian.
 
 ```csharp
 public string AdjustmentDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Adjustment](../)
-* ruang nama [Aspose.Finance.Ofx](../../adjustment/)
-* perakitan [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

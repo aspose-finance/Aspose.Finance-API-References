@@ -1,24 +1,24 @@
 ---
-title: InvestmentPosition.PositionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentPosition Properti. Mendapat atau mengatur tipe posisi.
+title: "PositionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe posisi."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx.investment/investmentposition/positiontype/
 ---
 ## InvestmentPosition.PositionType property
 
-Mendapat atau mengatur tipe posisi.
+Mendapatkan atau mengatur tipe posisi.
 
 ```csharp
 public PositionTypeEnum PositionType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [PositionTypeEnum](../../positiontypeenum/)
-* class [InvestmentPosition](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* perakitan [Aspose.Finance](../../../)
+* enum [PositionTypeEnum](../../positiontypeenum)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

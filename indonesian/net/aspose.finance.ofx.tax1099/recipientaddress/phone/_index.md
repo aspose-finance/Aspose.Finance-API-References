@@ -1,23 +1,23 @@
 ---
-title: RecipientAddress.PHONE
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecipientAddress Properti. Mendapat atau menetapkan nomor telepon penerima.
+title: "PHONE"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon penerima."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.tax1099/recipientaddress/phone/
 ---
 ## RecipientAddress.PHONE property
 
-Mendapat atau menetapkan nomor telepon penerima.
+Mendapatkan atau mengatur nomor telepon penerima.
 
 ```csharp
 public string PHONE { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecipientAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../recipientaddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecipientAddress](../../recipientaddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../recipientaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

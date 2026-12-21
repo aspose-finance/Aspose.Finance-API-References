@@ -1,23 +1,23 @@
 ---
-title: Split.Split
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Split konstruktor. Menginisialisasi instance baru dariSplit kelas.
+title: "Split"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Splitaspose.finance.ofx.investment/split."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/split/split/
 ---
 ## Split constructor
 
-Menginisialisasi instance baru dari[`Split`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Split`](../../split).
 
 ```csharp
 public Split()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Split](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../split/)
-* perakitan [Aspose.Finance](../../../)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

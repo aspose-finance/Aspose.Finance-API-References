@@ -1,7 +1,7 @@
 ---
-title: Class Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Currency kelas. Kelas mata uang.
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas mata uang."
 type: docs
 weight: 2090
 url: /id/net/aspose.finance.ofx/currency/
@@ -16,20 +16,20 @@ public class Currency
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Currency](currency/)() | Menginisialisasi instance baru dari`Currency` kelas. |
+| [Currency](currency)() | Menginisialisasi instance baru dari kelas [`Currency`](../currency). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate/) { get; set; } | Mendapatkan atau mengatur rasio, dalam notasi desimal. |
-| [CurSym](../../aspose.finance.ofx/currency/cursym/) { get; set; } | Mendapat atau menyetel pengenal mata uang. |
+| [CurrencyRate](../../aspose.finance.ofx/currency/currencyrate) { get; set; } | Mendapatkan atau mengatur rasio, dalam notasi desimal. |
+| [CurSym](../../aspose.finance.ofx/currency/cursym) { get; set; } | Mendapatkan atau mengatur pengidentifikasi mata uang. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class Tax1098RequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1098RequestMessageSetV1 kelas. Pesan permintaan pajak 1098 menetapkan kelas versi 1.
+title: "Tax1098RequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan Tax 1098 versi 1."
 type: docs
 weight: 5870
 url: /id/net/aspose.finance.ofx/tax1098requestmessagesetv1/
 ---
 ## Tax1098RequestMessageSetV1 class
 
-Pesan permintaan pajak 1098 menetapkan kelas versi 1.
+Kelas set pesan permintaan Tax 1098 versi 1.
 
 ```csharp
 public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class Tax1098RequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1/)() | Menginisialisasi instance baru dari`Tax1098RequestMessageSetV1` kelas. |
+| [Tax1098RequestMessageSetV1](tax1098requestmessagesetv1)() | Menginisialisasi instance baru dari kelas [`Tax1098RequestMessageSetV1`](../tax1098requestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest/) . |
+| [Tax1098TransactionRequests](../../aspose.finance.ofx/tax1098requestmessagesetv1/tax1098transactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`Tax1098TransactionRequest`](../../aspose.finance.ofx.tax1098/tax1098transactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

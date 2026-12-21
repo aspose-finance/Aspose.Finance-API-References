@@ -1,24 +1,24 @@
 ---
-title: MFAChallengeResponse.MFAChallenges
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallengeResponse Properti. Mendapat atau menyetel koleksi dariMFAChallenge .
+title: "MFAChallenges"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi MFAChallengeaspose.finance.ofx.signon/mfachallenge."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.signon/mfachallengeresponse/mfachallenges/
 ---
 ## MFAChallengeResponse.MFAChallenges property
 
-Mendapat atau menyetel koleksi dari[`MFAChallenge`](../../mfachallenge/) .
+Mendapatkan atau mengatur koleksi [`MFAChallenge`](../../mfachallenge).
 
 ```csharp
 public List<MFAChallenge> MFAChallenges { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallenge](../../mfachallenge/)
-* class [MFAChallengeResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallengeresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* class [MFAChallengeResponse](../../mfachallengeresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

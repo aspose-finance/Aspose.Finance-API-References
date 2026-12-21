@@ -1,14 +1,14 @@
 ---
-title: Class CalculationLink
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.CalculationLink kelas. Kelas ini menjelaskan hubungan perhitungan antar Konsep dalam taksonomi.
+title: "CalculationLink"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini menjelaskan hubungan perhitungan antara Concepts dalam taksonomi."
 type: docs
 weight: 6540
 url: /id/net/aspose.finance.xbrl/calculationlink/
 ---
 ## CalculationLink class
 
-Kelas ini menjelaskan hubungan perhitungan antar Konsep dalam taksonomi.
+Kelas ini menjelaskan hubungan perhitungan antara Concepts dalam taksonomi.
 
 ```csharp
 public class CalculationLink
@@ -16,14 +16,14 @@ public class CalculationLink
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs/) { get; set; } | Mendapat koleksi[`CalculationArc`](../calculationarc/) . |
-| [Locators](../../aspose.finance.xbrl/calculationlink/locators/) { get; } | Mendapat koleksi[`Loc`](../loc/) . |
+| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | Mendapatkan koleksi [`CalculationArc`](../calculationarc). |
+| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | Mendapatkan koleksi [`Loc`](../loc). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

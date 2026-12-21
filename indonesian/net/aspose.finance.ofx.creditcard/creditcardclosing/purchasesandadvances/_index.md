@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.PurchasesAndAdvances
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardClosing Properti. Mendapat atau menetapkan total pembelian dan penarikan tunai.
+title: "PurchasesAndAdvances"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total pembelian dan uang muka tunai."
 type: docs
 weight: 290
 url: /id/net/aspose.finance.ofx.creditcard/creditcardclosing/purchasesandadvances/
 ---
 ## CreditCardClosing.PurchasesAndAdvances property
 
-Mendapat atau menetapkan total pembelian dan penarikan tunai.
+Mendapatkan atau mengatur total pembelian dan uang muka tunai.
 
 ```csharp
 public string PurchasesAndAdvances { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardClosing](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

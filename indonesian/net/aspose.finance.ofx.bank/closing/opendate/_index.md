@@ -1,23 +1,23 @@
 ---
-title: Closing.OpenDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan tanggal pernyataan pembukaan.
+title: "OpenDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal pernyataan pembuka."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.bank/closing/opendate/
 ---
 ## Closing.OpenDate property
 
-Mendapat atau menetapkan tanggal pernyataan pembukaan.
+Mendapatkan atau mengatur tanggal pernyataan pembuka.
 
 ```csharp
 public string OpenDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

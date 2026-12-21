@@ -1,24 +1,24 @@
 ---
-title: PaymentMailRequest.PaymentInfo
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PaymentMailRequest Properti. Mendapat atau menyetelPaymentInfo .
+title: "PaymentInfo"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PaymentInfoaspose.finance.ofx.billpay/paymentmailrequest/paymentinfo."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billpay/paymentmailrequest/paymentinfo/
 ---
 ## PaymentMailRequest.PaymentInfo property
 
-Mendapat atau menyetel`PaymentInfo` .
+Mendapatkan atau mengatur `PaymentInfo`.
 
 ```csharp
 public PaymentInfo PaymentInfo { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PaymentInfo](../../paymentinfo/)
-* class [PaymentMailRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PaymentInfo](../../paymentinfo)
+* class [PaymentMailRequest](../../paymentmailrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

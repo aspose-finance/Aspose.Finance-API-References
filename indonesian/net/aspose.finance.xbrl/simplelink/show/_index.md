@@ -1,23 +1,23 @@
 ---
-title: SimpleLink.Show
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SimpleLink Properti. Mendapat atau menyetel atribut acara tautan sederhana.
+title: "Show"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur atribut show pada tautan sederhana."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.xbrl/simplelink/show/
 ---
 ## SimpleLink.Show property
 
-Mendapat atau menyetel atribut acara tautan sederhana.
+Mendapatkan atau mengatur atribut show pada tautan sederhana.
 
 ```csharp
 public string Show { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SimpleLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../simplelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [SimpleLink](../../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../simplelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

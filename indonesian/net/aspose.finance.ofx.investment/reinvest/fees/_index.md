@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Fees
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest Properti. Mendapatkan atau menetapkan biaya yang diterapkan untuk berdagang.
+title: "Fees"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur biaya yang diterapkan pada perdagangan."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/reinvest/fees/
 ---
 ## Reinvest.Fees property
 
-Mendapatkan atau menetapkan biaya yang diterapkan untuk berdagang.
+Mendapatkan atau mengatur biaya yang diterapkan pada perdagangan.
 
 ```csharp
 public string Fees { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2RequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TaxW2RequestMessageSetV1 kelas. Pesan permintaan Pajak W2 menyetel kelas versi 1.
+title: "TaxW2RequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan Tax W2 versi 1."
 type: docs
 weight: 6270
 url: /id/net/aspose.finance.ofx/taxw2requestmessagesetv1/
 ---
 ## TaxW2RequestMessageSetV1 class
 
-Pesan permintaan Pajak W2 menyetel kelas versi 1.
+Kelas set pesan permintaan Tax W2 versi 1.
 
 ```csharp
 public class TaxW2RequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,20 +16,20 @@ public class TaxW2RequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TaxW2RequestMessageSetV1](taxw2requestmessagesetv1/)() | Menginisialisasi instance baru dari`TaxW2RequestMessageSetV1` kelas. |
+| [TaxW2RequestMessageSetV1](taxw2requestmessagesetv1)() | Menginisialisasi instance baru dari kelas [`TaxW2RequestMessageSetV1`](../taxw2requestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TaxW2TransactionRequests](../../aspose.finance.ofx/taxw2requestmessagesetv1/taxw2transactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`TaxW2TransactionRequest`](../../aspose.finance.ofx.taxw2/taxw2transactionrequest/) . |
+| [TaxW2TransactionRequests](../../aspose.finance.ofx/taxw2requestmessagesetv1/taxw2transactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`TaxW2TransactionRequest`](../../aspose.finance.ofx.taxw2/taxw2transactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InlineRelationship
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Inline.InlineRelationship kelas. Kelas ini untuk hubungan dalam dokumen XBRL sebaris.
+title: "InlineRelationship"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini untuk hubungan dalam dokumen XBRL inline."
 type: docs
 weight: 7770
 url: /id/net/aspose.finance.xbrl.inline/inlinerelationship/
 ---
 ## InlineRelationship class
 
-Kelas ini untuk hubungan dalam dokumen XBRL sebaris.
+Kelas ini untuk hubungan dalam dokumen XBRL inline.
 
 ```csharp
 public class InlineRelationship
@@ -16,17 +16,17 @@ public class InlineRelationship
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole/) { get; set; } | Mendapat atau mengatur arcrole dari`InlineRelationship` . |
-| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid/) { get; set; } | Mendapat atau mengatur dari referensi id dari`InlineRelationship` . |
-| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole/) { get; set; } | Mendapat atau menyetel peran tautan dari`InlineRelationship` . |
-| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order/) { get; set; } | Mendapat atau menetapkan urutan`InlineRelationship` . |
-| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid/) { get; set; } | Mendapat atau menyetel id referensi ke`InlineRelationship` . |
+| [Arcrole](../../aspose.finance.xbrl.inline/inlinerelationship/arcrole) { get; set; } | Mendapatkan atau mengatur arcrole dari [`InlineRelationship`](../inlinerelationship). |
+| [FromRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/fromrefsid) { get; set; } | Mendapatkan atau mengatur id referensi from dari [`InlineRelationship`](../inlinerelationship). |
+| [LinkRole](../../aspose.finance.xbrl.inline/inlinerelationship/linkrole) { get; set; } | Mendapatkan atau mengatur link role dari [`InlineRelationship`](../inlinerelationship). |
+| [Order](../../aspose.finance.xbrl.inline/inlinerelationship/order) { get; set; } | Mendapatkan atau mengatur urutan dari [`InlineRelationship`](../inlinerelationship). |
+| [ToRefsId](../../aspose.finance.xbrl.inline/inlinerelationship/torefsid) { get; set; } | Mendapatkan atau mengatur id referensi to dari [`InlineRelationship`](../inlinerelationship). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

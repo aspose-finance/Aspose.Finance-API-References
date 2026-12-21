@@ -1,14 +1,14 @@
 ---
-title: Class Withdrawals
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.Withdrawals kelas. 401k kelas penarikan ini termasuk penarikan pinjaman.
+title: "Withdrawals"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas penarikan 401k, ini mencakup penarikan pinjaman."
 type: docs
 weight: 3610
 url: /id/net/aspose.finance.ofx.investment/withdrawals/
 ---
 ## Withdrawals class
 
-401(k) kelas penarikan, ini termasuk penarikan pinjaman.
+Kelas penarikan 401(k), termasuk penarikan pinjaman.
 
 ```csharp
 public class Withdrawals
@@ -16,26 +16,26 @@ public class Withdrawals
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Withdrawals](withdrawals/)() | Menginisialisasi instance baru dari`Withdrawals` kelas. |
+| [Withdrawals](withdrawals)() | Menginisialisasi instance baru dari kelas [`Withdrawals`](../withdrawals). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AfterTax](../../aspose.finance.ofx.investment/withdrawals/aftertax/) { get; set; } | Mendapat atau mengatur penarikan setelah pajak. |
-| [Match](../../aspose.finance.ofx.investment/withdrawals/match/) { get; set; } | Mendapat atau menyetel penarikan yang cocok dengan pemberi kerja. |
-| [OtherNonvest](../../aspose.finance.ofx.investment/withdrawals/othernonvest/) { get; set; } | Mendapat atau menetapkan penarikan non-vesting lainnya. |
-| [OtherVest](../../aspose.finance.ofx.investment/withdrawals/othervest/) { get; set; } | Mendapat atau menetapkan penarikan vesting lainnya. |
-| [PreTax](../../aspose.finance.ofx.investment/withdrawals/pretax/) { get; set; } | Mendapat atau menyetel penarikan sebelum pajak. |
-| [ProfitSharing](../../aspose.finance.ofx.investment/withdrawals/profitsharing/) { get; set; } | Mendapat atau menetapkan penarikan bagi hasil. |
-| [Rollover](../../aspose.finance.ofx.investment/withdrawals/rollover/) { get; set; } | Mendapat atau mengatur penarikan rollover. |
-| [Total](../../aspose.finance.ofx.investment/withdrawals/total/) { get; set; } | Mendapat atau menetapkan jumlah penarikan dari semua sumber dana. |
+| [AfterTax](../../aspose.finance.ofx.investment/withdrawals/aftertax) { get; set; } | Mendapatkan atau mengatur penarikan setelah pajak. |
+| [Match](../../aspose.finance.ofx.investment/withdrawals/match) { get; set; } | Mendapatkan atau mengatur penarikan pencocokan pemberi kerja. |
+| [OtherNonvest](../../aspose.finance.ofx.investment/withdrawals/othernonvest) { get; set; } | Mendapatkan atau mengatur penarikan non-vesting lainnya. |
+| [OtherVest](../../aspose.finance.ofx.investment/withdrawals/othervest) { get; set; } | Mendapatkan atau mengatur penarikan vesting lainnya. |
+| [PreTax](../../aspose.finance.ofx.investment/withdrawals/pretax) { get; set; } | Mendapatkan atau mengatur penarikan sebelum pajak. |
+| [ProfitSharing](../../aspose.finance.ofx.investment/withdrawals/profitsharing) { get; set; } | Mendapatkan atau mengatur penarikan pembagian keuntungan. |
+| [Rollover](../../aspose.finance.ofx.investment/withdrawals/rollover) { get; set; } | Mendapatkan atau mengatur penarikan rollover. |
+| [Total](../../aspose.finance.ofx.investment/withdrawals/total) { get; set; } | Mendapatkan atau mengatur jumlah penarikan dari semua sumber dana. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

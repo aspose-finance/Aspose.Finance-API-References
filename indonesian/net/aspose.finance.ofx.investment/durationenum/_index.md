@@ -1,14 +1,14 @@
 ---
-title: Enum DurationEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.DurationEnum enum. Durasi enum.
+title: "DurationEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum durasi."
 type: docs
 weight: 2820
 url: /id/net/aspose.finance.ofx.investment/durationenum/
 ---
 ## DurationEnum enumeration
 
-Durasi enum.
+Enum durasi.
 
 ```csharp
 public enum DurationEnum
@@ -16,15 +16,15 @@ public enum DurationEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | DAY | `0` | Hari |
 | GOODTILCANCEL | `1` | Baik Sampai Batal |
 | IMMEDIATE | `2` | Segera |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

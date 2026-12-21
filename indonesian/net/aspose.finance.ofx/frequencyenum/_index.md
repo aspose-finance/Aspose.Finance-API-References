@@ -1,14 +1,14 @@
 ---
-title: Enum FrequencyEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.FrequencyEnum enum. Jenis frekuensi enum.
+title: "FrequencyEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe frekuensi."
 type: docs
 weight: 2250
 url: /id/net/aspose.finance.ofx/frequencyenum/
 ---
 ## FrequencyEnum enumeration
 
-Jenis frekuensi enum.
+Enum tipe frekuensi.
 
 ```csharp
 public enum FrequencyEnum
@@ -16,21 +16,21 @@ public enum FrequencyEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | WEEKLY | `0` | Mingguan |
-| BIWEEKLY | `1` | Dwimingguan |
+| BIWEEKLY | `1` | Dua mingguan |
 | TWICEMONTHLY | `2` | Dua kali sebulan |
 | MONTHLY | `3` | Bulanan |
 | FOURWEEKS | `4` | Setiap empat minggu |
-| BIMONTHLY | `5` | Dwibulanan |
-| QUARTERLY | `6` | Kuartalan |
-| SEMIANNUALLY | `7` | Semesteran |
+| BIMONTHLY | `5` | Setiap dua bulan |
+| QUARTERLY | `6` | Triwulanan |
+| SEMIANNUALLY | `7` | Setiap enam bulan |
 | ANNUALLY | `8` | Tahunan |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

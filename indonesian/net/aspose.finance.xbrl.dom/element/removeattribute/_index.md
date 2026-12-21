@@ -1,7 +1,7 @@
 ---
-title: Element.RemoveAttribute
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Menghapus atribut berdasarkan nama.
+title: "RemoveAttribute"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menghapus atribut berdasarkan nama."
 type: docs
 weight: 130
 url: /id/net/aspose.finance.xbrl.dom/element/removeattribute/
@@ -14,18 +14,18 @@ Menghapus atribut berdasarkan nama.
 public bool RemoveAttribute(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika menemukan dan menghapus atribut, jika tidak salah.
+True jika menemukan dan menghapus atribut, jika tidak false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

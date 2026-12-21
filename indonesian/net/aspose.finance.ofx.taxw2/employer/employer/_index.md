@@ -1,23 +1,23 @@
 ---
-title: Employer.Employer
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Employer konstruktor. Menginisialisasi instance baru dariEmployer kelas.
+title: "Employer"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas Employeraspose.finance.ofx.taxw2/employer."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.taxw2/employer/employer/
 ---
 ## Employer constructor
 
-Menginisialisasi instance baru dari[`Employer`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Employer`](../../employer).
 
 ```csharp
 public Employer()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Employer](../)
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../employer/)
-* perakitan [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

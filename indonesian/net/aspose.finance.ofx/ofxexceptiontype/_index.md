@@ -1,14 +1,14 @@
 ---
-title: Enum OfxExceptionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.OfxExceptionType enum. Jenis pengecualian ofx enum.
+title: "OfxExceptionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe pengecualian Ofx."
 type: docs
 weight: 4210
 url: /id/net/aspose.finance.ofx/ofxexceptiontype/
 ---
 ## OfxExceptionType enumeration
 
-Jenis pengecualian ofx enum.
+Enum tipe pengecualian Ofx.
 
 ```csharp
 public enum OfxExceptionType
@@ -16,13 +16,13 @@ public enum OfxExceptionType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | FileFormat | `0` | Pengecualian terkait format file. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

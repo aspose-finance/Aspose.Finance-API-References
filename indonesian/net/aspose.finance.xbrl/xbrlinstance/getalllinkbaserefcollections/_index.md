@@ -1,7 +1,7 @@
 ---
-title: XbrlInstance.GetAllLinkbaseRefCollections
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstance metode. Dapatkan semua koleksi referensi linkbase dalam instance xbrl dan referensi skema.
+title: "GetAllLinkbaseRefCollections"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Dapatkan semua koleksi referensi linkbase dalam instance xbrl dan referensi skema."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
@@ -14,15 +14,15 @@ Dapatkan semua koleksi referensi linkbase dalam instance xbrl dan referensi skem
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Semua koleksi referensi linkbase dalam contoh xbrl dan referensi skema.
+Semua koleksi referensi linkbase dalam instance xbrl dan referensi skema.
 
-### Lihat juga
+### Lihat Juga
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* perakitan [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

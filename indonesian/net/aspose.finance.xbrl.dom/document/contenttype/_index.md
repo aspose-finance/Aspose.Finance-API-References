@@ -1,23 +1,23 @@
 ---
-title: Document.ContentType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Document Properti. Mendapat jenis konten dokumen.
+title: "ContentType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan tipe konten dokumen."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.dom/document/contenttype/
 ---
 ## Document.ContentType property
 
-Mendapat jenis konten dokumen.
+Mendapatkan tipe konten dokumen.
 
 ```csharp
 public string ContentType { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Document](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../document/)
-* perakitan [Aspose.Finance](../../../)
+* class [Document](../../document)
+* namespace [Aspose.Finance.Xbrl.Dom](../../document)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

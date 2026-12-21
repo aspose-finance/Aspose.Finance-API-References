@@ -1,14 +1,14 @@
 ---
-title: Class TaxW2Response
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.TaxW2.TaxW2Response kelas. Kelas respons Pajak W2.
+title: "TaxW2Response"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons Tax W2."
 type: docs
 weight: 6220
 url: /id/net/aspose.finance.ofx.taxw2/taxw2response/
 ---
 ## TaxW2Response class
 
-Kelas respons Pajak W2.
+Kelas respons Tax W2.
 
 ```csharp
 public class TaxW2Response
@@ -16,20 +16,20 @@ public class TaxW2Response
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TaxW2Response](taxw2response/)() | Menginisialisasi instance baru dari`TaxW2Response` kelas. |
+| [TaxW2Response](taxw2response)() | Menginisialisasi sebuah instance baru dari kelas [`TaxW2Response`](../taxw2response) class. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SSN](../../aspose.finance.ofx.taxw2/taxw2response/ssn/) { get; set; } | Mendapat atau menyetel Nomor Jaminan sosial karyawan. |
-| [TAXW2s](../../aspose.finance.ofx.taxw2/taxw2response/taxw2s/) { get; set; } | Mendapat atau menyetel koleksi dari[`TaxW2_V100`](../taxw2_v100/) atau[`TaxW2_V200`](../taxw2_v200/) . |
+| [SSN](../../aspose.finance.ofx.taxw2/taxw2response/ssn) { get; set; } | Mendapatkan atau mengatur Nomor Jaminan Sosial karyawan. |
+| [TAXW2s](../../aspose.finance.ofx.taxw2/taxw2response/taxw2s) { get; set; } | Mendapatkan atau mengatur koleksi dari [`TaxW2_V100`](../taxw2_v100) atau [`TaxW2_V200`](../taxw2_v200). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

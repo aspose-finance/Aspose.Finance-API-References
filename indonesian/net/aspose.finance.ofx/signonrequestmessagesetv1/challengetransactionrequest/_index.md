@@ -1,24 +1,24 @@
 ---
-title: SignonRequestMessageSetV1.ChallengeTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonRequestMessageSetV1 Properti. Mendapat atau menyetelChallengeTransactionRequest .
+title: "ChallengeTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ChallengeTransactionRequestaspose.finance.ofx.signon/challengetransactionrequest."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/signonrequestmessagesetv1/challengetransactionrequest/
 ---
 ## SignonRequestMessageSetV1.ChallengeTransactionRequest property
 
-Mendapat atau menyetel[`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest/) .
+Mendapatkan atau mengatur [`ChallengeTransactionRequest`](../../../aspose.finance.ofx.signon/challengetransactionrequest).
 
 ```csharp
 public ChallengeTransactionRequest ChallengeTransactionRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ChallengeTransactionRequest](../../../aspose.finance.ofx.signon/challengetransactionrequest/)
-* class [SignonRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../signonrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ChallengeTransactionRequest](../../../aspose.finance.ofx.signon/challengetransactionrequest)
+* class [SignonRequestMessageSetV1](../../signonrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../signonrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: PayerAddress.PayerAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayerAddress konstruktor. Menginisialisasi instance baru dariPayerAddress kelas.
+title: "PayerAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas PayerAddressaspose.finance.ofx.tax1099/payeraddress."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.tax1099/payeraddress/payeraddress/
 ---
 ## PayerAddress constructor
 
-Menginisialisasi instance baru dari[`PayerAddress`](../) kelas.
+Menginisialisasi instance baru dari kelas [`PayerAddress`](../../payeraddress).
 
 ```csharp
 public PayerAddress()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayerAddress](../)
-* ruang nama [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

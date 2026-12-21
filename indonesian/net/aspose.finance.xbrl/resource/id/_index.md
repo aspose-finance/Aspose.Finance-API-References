@@ -1,23 +1,23 @@
 ---
-title: Resource.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Resource Properti. Mendapat atau menyetel id sumber daya.
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id sumber daya."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/resource/id/
 ---
 ## Resource.Id property
 
-Mendapat atau menyetel id sumber daya.
+Mendapatkan atau mengatur id sumber daya.
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Resource](../)
-* ruang nama [Aspose.Finance.Xbrl](../../resource/)
-* perakitan [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

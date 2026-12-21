@@ -1,24 +1,24 @@
 ---
-title: Invoice.LineItems
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Invoice Properti. Mendapat atau menyetel koleksi dariLineItem .
+title: "LineItems"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi LineItemaspose.finance.ofx/lineitem."
 type: docs
 weight: 90
 url: /id/net/aspose.finance.ofx/invoice/lineitems/
 ---
 ## Invoice.LineItems property
 
-Mendapat atau menyetel koleksi dari[`LineItem`](../../lineitem/) .
+Mendapatkan atau mengatur koleksi [`LineItem`](../../lineitem).
 
 ```csharp
 public List<LineItem> LineItems { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LineItem](../../lineitem/)
-* class [Invoice](../)
-* ruang nama [Aspose.Finance.Ofx](../../invoice/)
-* perakitan [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

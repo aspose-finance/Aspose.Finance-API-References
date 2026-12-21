@@ -1,23 +1,23 @@
 ---
-title: BillStatusModTransactionRequest.BillStatusModTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillStatusModTransactionRequest konstruktor. Menginisialisasi instance baru dariBillStatusModTransactionRequest kelas.
+title: "BillStatusModTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas BillStatusModTransactionRequestaspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionrequest/billstatusmodtransactionrequest/
 ---
 ## BillStatusModTransactionRequest constructor
 
-Menginisialisasi instance baru dari[`BillStatusModTransactionRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`BillStatusModTransactionRequest`](../../billstatusmodtransactionrequest).
 
 ```csharp
 public BillStatusModTransactionRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillStatusModTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillStatusModTransactionRequest](../../billstatusmodtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: TaxW2MessageSetV1.TaxYearSupporteds
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TaxW2MessageSetV1 Properti. Mendapatkan atau menyetel tahun yang didukung untuk unduhan W2 untuk server ini.
+title: "TaxYearSupporteds"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tahun-tahun yang didukung untuk pengunduhan W2 pada server ini."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/taxw2messagesetv1/taxyearsupporteds/
 ---
 ## TaxW2MessageSetV1.TaxYearSupporteds property
 
-Mendapatkan atau menyetel tahun yang didukung untuk unduhan W2 untuk server ini.
+Mendapatkan atau mengatur tahun-tahun yang didukung untuk pengunduhan W2 pada server ini.
 
 ```csharp
 public List<string> TaxYearSupporteds { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TaxW2MessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [TaxW2MessageSetV1](../../taxw2messagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../taxw2messagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

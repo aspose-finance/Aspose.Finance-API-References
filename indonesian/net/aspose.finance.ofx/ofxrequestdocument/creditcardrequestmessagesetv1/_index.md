@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.CreditcardRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxRequestDocument Properti. Mendapat atau menyetelCreditcardRequestMessageSetV1 .
+title: "CreditcardRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur CreditcardRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx/ofxrequestdocument/creditcardrequestmessagesetv1/
 ---
 ## OfxRequestDocument.CreditcardRequestMessageSetV1 property
 
-Mendapat atau menyetel`CreditcardRequestMessageSetV1` .
+Mendapatkan atau mengatur `CreditcardRequestMessageSetV1`.
 
 ```csharp
 public CreditcardRequestMessageSetV1 CreditcardRequestMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditcardRequestMessageSetV1](../../creditcardrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

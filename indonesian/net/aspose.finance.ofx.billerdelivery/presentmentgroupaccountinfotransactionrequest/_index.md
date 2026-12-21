@@ -1,7 +1,7 @@
 ---
-title: Class PresentmentGroupAccountInfoTransactionRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentGroupAccountInfoTransactionRequest kelas. Kelas permintaan transaksi informasi akun grup. Kelas ini menentukan apakah klien meminta informasi akun untuk satu pengguna atau sekelompok pengguna.
+title: "PresentmentGroupAccountInfoTransactionRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transaksi informasi akun grup. Kelas ini menentukan apakah klien meminta informasi akun untuk satu pengguna atau sekelompok pengguna."
 type: docs
 weight: 1670
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/
@@ -16,26 +16,26 @@ public class PresentmentGroupAccountInfoTransactionRequest : AbstractTransaction
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PresentmentGroupAccountInfoTransactionRequest](presentmentgroupaccountinfotransactionrequest/)() | Menginisialisasi instance baru dari`PresentmentGroupAccountInfoTransactionRequest` kelas. |
+| [PresentmentGroupAccountInfoTransactionRequest](presentmentgroupaccountinfotransactionrequest)() | Menginisialisasi instance baru dari kelas [`PresentmentGroupAccountInfoTransactionRequest`](../presentmentgroupaccountinfotransactionrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfoRequest](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest/) { get; set; } | Mendapat atau menyetel[`AccountInfoRequest`](./accountinforequest/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie/) { get; set; } | Mendapat atau menyetel data yang akan di-echo dalam respons transaksi |
-| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/groupid/) { get; set; } | Mendapat atau menyetel permintaan informasi akun untuk pengguna dalam grup. |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber/) { get; set; } | Mendapat atau menetapkan nomor otorisasi transaksi. |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid/) { get; set; } | Mendapat atau menyetel ID unik global yang ditetapkan klien untuk transaksi ini |
-| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid/) { get; set; } | Mendapat atau menyetel permintaan informasi akun untuk pengguna tertentu |
+| [AccountInfoRequest](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/accountinforequest) { get; set; } | Mendapatkan atau mengatur [`AccountInfoRequest`](./accountinforequest). |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionrequest/clientcookie) { get; set; } | Mendapatkan atau mengatur data yang akan diulang dalam respons transaksi |
+| [GroupId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/groupid) { get; set; } | Mendapatkan atau mengatur informasi akun permintaan untuk pengguna dalam grup. |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [TransactionAuthorizationNumber](../../aspose.finance.ofx/abstracttransactionrequest/transactionauthorizationnumber) { get; set; } | Mendapatkan atau mengatur nomor otorisasi transaksi. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionrequest/transactionuniqueid) { get; set; } | Mendapatkan atau mengatur ID unik global yang ditetapkan klien untuk transaksi ini |
+| [UserId](../../aspose.finance.ofx.billerdelivery/presentmentgroupaccountinfotransactionrequest/userid) { get; set; } | Mendapatkan atau mengatur informasi akun permintaan untuk pengguna yang ditentukan |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest/)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractTransactionRequest](../../aspose.finance.ofx/abstracttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class RecurringIntraRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.RecurringIntraRequest kelas. Kelas permintaan transfer intrabank berulang.
+title: "RecurringIntraRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transfer intrabank berulang."
 type: docs
 weight: 570
 url: /id/net/aspose.finance.ofx.bank/recurringintrarequest/
@@ -16,21 +16,21 @@ public class RecurringIntraRequest : AbstractRecurringIntraRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RecurringIntraRequest](recurringintrarequest/)() | Menginisialisasi instance baru dari`RecurringIntraRequest` kelas. |
+| [RecurringIntraRequest](recurringintrarequest)() | Menginisialisasi sebuah instance baru dari kelas [`RecurringIntraRequest`](../recurringintrarequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IntraRequest](../../aspose.finance.ofx.bank/recurringintrarequest/intrarequest/) { get; set; } | Mendapat atau menyetel[`IntraRequest`](./intrarequest/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintrarequest/recurringinstructions/) { get; set; } | Mendapat atau menyetel[`RecurringInstructions`](./recurringinstructions/) . |
+| [IntraRequest](../../aspose.finance.ofx.bank/recurringintrarequest/intrarequest) { get; set; } | Mendapatkan atau mengatur [`IntraRequest`](./intrarequest). |
+| [RecurringInstructions](../../aspose.finance.ofx.bank/recurringintrarequest/recurringinstructions) { get; set; } | Mendapatkan atau mengatur [`RecurringInstructions`](./recurringinstructions). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRecurringIntraRequest](../abstractrecurringintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

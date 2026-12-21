@@ -1,14 +1,14 @@
 ---
-title: Class FilerAddress
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Tax1098.FilerAddress kelas. Kelas alamat filer.
+title: "FilerAddress"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas alamat pelapor."
 type: docs
 weight: 5770
 url: /id/net/aspose.finance.ofx.tax1098/fileraddress/
 ---
 ## FilerAddress class
 
-Kelas alamat filer.
+Kelas alamat pelapor.
 
 ```csharp
 public class FilerAddress
@@ -16,27 +16,27 @@ public class FilerAddress
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FilerAddress](fileraddress/)() | Menginisialisasi instance baru dari`FilerAddress` kelas. |
+| [FilerAddress](fileraddress)() | Menginisialisasi instance baru dari kelas [`FilerAddress`](../fileraddress). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.tax1098/fileraddress/address1/) { get; set; } | Mendapat atau menetapkan alamat filer, baris 1. |
-| [Address2](../../aspose.finance.ofx.tax1098/fileraddress/address2/) { get; set; } | Mendapat atau menetapkan alamat filer, baris 2. |
-| [Address3](../../aspose.finance.ofx.tax1098/fileraddress/address3/) { get; set; } | Mendapat atau menetapkan alamat filer, baris 3. |
-| [City](../../aspose.finance.ofx.tax1098/fileraddress/city/) { get; set; } | Mendapat atau mengatur kota alamat filer. |
-| [CountryString](../../aspose.finance.ofx.tax1098/fileraddress/countrystring/) { get; set; } | Mendapat atau menyetel negara alamat filer. |
-| [FilerName](../../aspose.finance.ofx.tax1098/fileraddress/filername/) { get; set; } | Mendapat atau menetapkan nama filer. |
-| [Phone](../../aspose.finance.ofx.tax1098/fileraddress/phone/) { get; set; } | Mendapat atau mengatur nomor telepon alamat filer. |
-| [PostalCode](../../aspose.finance.ofx.tax1098/fileraddress/postalcode/) { get; set; } | Mendapat atau menyetel kode pos alamat filer. |
-| [State](../../aspose.finance.ofx.tax1098/fileraddress/state/) { get; set; } | Mendapat atau menyetel status alamat filer. |
+| [Address1](../../aspose.finance.ofx.tax1098/fileraddress/address1) { get; set; } | Mendapatkan atau mengatur alamat pengaju, baris 1. |
+| [Address2](../../aspose.finance.ofx.tax1098/fileraddress/address2) { get; set; } | Mendapatkan atau mengatur alamat pengaju, baris 2. |
+| [Address3](../../aspose.finance.ofx.tax1098/fileraddress/address3) { get; set; } | Mendapatkan atau mengatur alamat pengaju, baris 3. |
+| [City](../../aspose.finance.ofx.tax1098/fileraddress/city) { get; set; } | Mendapatkan atau mengatur kota alamat pengaju. |
+| [CountryString](../../aspose.finance.ofx.tax1098/fileraddress/countrystring) { get; set; } | Mendapatkan atau mengatur negara alamat pengaju. |
+| [FilerName](../../aspose.finance.ofx.tax1098/fileraddress/filername) { get; set; } | Mendapatkan atau mengatur nama pengaju. |
+| [Phone](../../aspose.finance.ofx.tax1098/fileraddress/phone) { get; set; } | Mendapatkan atau mengatur nomor telepon alamat pengaju. |
+| [PostalCode](../../aspose.finance.ofx.tax1098/fileraddress/postalcode) { get; set; } | Mendapatkan atau mengatur kode pos alamat pengaju. |
+| [State](../../aspose.finance.ofx.tax1098/fileraddress/state) { get; set; } | Mendapatkan atau mengatur negara bagian alamat pengaju. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

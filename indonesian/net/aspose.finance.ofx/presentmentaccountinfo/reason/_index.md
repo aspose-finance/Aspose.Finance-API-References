@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccountInfo.Reason
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccountInfo Properti. Mendapat atau menyetel alasan penolakan.
+title: "Alasan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur alasan penolakan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx/presentmentaccountinfo/reason/
 ---
 ## PresentmentAccountInfo.Reason property
 
-Mendapat atau menyetel alasan penolakan.
+Mendapatkan atau mengatur alasan penolakan.
 
 ```csharp
 public string Reason { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccountInfo](../../presentmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

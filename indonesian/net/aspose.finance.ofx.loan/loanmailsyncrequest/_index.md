@@ -1,7 +1,7 @@
 ---
-title: Class LoanMailSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanMailSyncRequest kelas. Kelas permintaan sinkronisasi surat pinjaman.
+title: "LoanMailSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan sinkronisasi surat pinjaman."
 type: docs
 weight: 3880
 url: /id/net/aspose.finance.ofx.loan/loanmailsyncrequest/
@@ -16,28 +16,28 @@ public class LoanMailSyncRequest : AbstractSyncRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanMailSyncRequest](loanmailsyncrequest/)() | Menginisialisasi instance baru dari`LoanMailSyncRequest` kelas. |
+| [LoanMailSyncRequest](loanmailsyncrequest)() | Menginisialisasi sebuah instance baru dari kelas [`LoanMailSyncRequest`](../loanmailsyncrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IncludeImages](../../aspose.finance.ofx.loan/loanmailsyncrequest/includeimages/) { get; set; } | Ya jika klien menerima email dengan gambar di badan pesan. Tidak jika klien tidak menerima email dengan gambar di badan pesan. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanMailTransactionRequests](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`LoanMailTransactionRequest`](../loanmailtransactionrequest/) . |
-| [OfxExtension](../../aspose.finance.ofx.loan/loanmailsyncrequest/ofxextension/) { get; set; } | Mendapat atau menyetel[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh/) { get; set; } | Mendapat atau menyetel apakah meminta penyegaran status saat ini. |
-| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/) { get; set; } | Jika ya, jangan proses permintaan jika token klien kedaluwarsa. |
-| [Token](../../aspose.finance.ofx/abstractsyncrequest/token/) { get; set; } | Mendapat atau menyetel token. |
-| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly/) { get; set; } | Mendapat atau menyetel apakah permintaan hanya untuk token saat ini tanpa riwayat. |
-| [UseHtml](../../aspose.finance.ofx.loan/loanmailsyncrequest/usehtml/) { get; set; } | Ya jika klien menginginkan respons HTML, Tidak jika klien menginginkan teks biasa. |
+| [IncludeImages](../../aspose.finance.ofx.loan/loanmailsyncrequest/includeimages) { get; set; } | Ya jika klien menerima email dengan gambar dalam isi pesan. Tidak jika klien tidak menerima email dengan gambar dalam isi pesan. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [LoanMailTransactionRequests](../../aspose.finance.ofx.loan/loanmailsyncrequest/loanmailtransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`LoanMailTransactionRequest`](../loanmailtransactionrequest). |
+| [OfxExtension](../../aspose.finance.ofx.loan/loanmailsyncrequest/ofxextension) { get; set; } | Mendapatkan atau mengatur [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype). |
+| [Refresh](../../aspose.finance.ofx/abstractsyncrequest/refresh) { get; set; } | Mendapatkan atau mengatur apakah permintaan untuk menyegarkan keadaan saat ini. |
+| [RejectIfMisssing](../../aspose.finance.ofx/abstractsyncrequest/rejectifmisssing) { get; set; } | Jika ya, jangan memproses permintaan jika token klien kedaluwarsa. |
+| [Token](../../aspose.finance.ofx/abstractsyncrequest/token) { get; set; } | Mendapatkan atau mengatur token. |
+| [TokenOnly](../../aspose.finance.ofx/abstractsyncrequest/tokenonly) { get; set; } | Mendapatkan atau mengatur apakah permintaan hanya untuk token saat ini tanpa riwayat. |
+| [UseHtml](../../aspose.finance.ofx.loan/loanmailsyncrequest/usehtml) { get; set; } | Ya jika klien menginginkan respons HTML, Tidak jika klien menginginkan teks biasa. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest/)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractSyncRequest](../../aspose.finance.ofx/abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

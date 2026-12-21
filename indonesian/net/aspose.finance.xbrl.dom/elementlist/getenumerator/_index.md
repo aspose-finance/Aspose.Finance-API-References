@@ -1,28 +1,28 @@
 ---
-title: ElementList.GetEnumerator
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ElementList metode. Mengembalikan pencacah yang mengulang melalui daftar.
+title: "GetEnumerator"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mengembalikan enumerator yang mengiterasi melalui daftar."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl.dom/elementlist/getenumerator/
 ---
 ## ElementList.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui daftar.
+Mengembalikan enumerator yang mengiterasi melalui daftar.
 
 ```csharp
 public IEnumerator<Element> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Enumerator yang dapat digunakan untuk mengulangi daftar.
+Enumerator yang dapat digunakan untuk mengiterasi daftar.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../../element/)
-* class [ElementList](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

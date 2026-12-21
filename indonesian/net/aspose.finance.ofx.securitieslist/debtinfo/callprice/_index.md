@@ -1,23 +1,23 @@
 ---
-title: DebtInfo.CallPrice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: DebtInfo Properti. Mendapat atau menetapkan harga bond call.
+title: "CallPrice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur harga panggilan obligasi."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.securitieslist/debtinfo/callprice/
 ---
 ## DebtInfo.CallPrice property
 
-Mendapat atau menetapkan harga bond call.
+Mendapatkan atau mengatur harga panggilan obligasi.
 
 ```csharp
 public string CallPrice { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [DebtInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [DebtInfo](../../debtinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../debtinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

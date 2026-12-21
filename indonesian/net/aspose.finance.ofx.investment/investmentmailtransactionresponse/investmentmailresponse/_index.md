@@ -1,24 +1,24 @@
 ---
-title: InvestmentMailTransactionResponse.InvestmentMailResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentMailTransactionResponse Properti. Mendapat atau menyetelInvestmentMailResponse .
+title: "InvestmentMailResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InvestmentMailResponseaspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentmailtransactionresponse/investmentmailresponse/
 ---
 ## InvestmentMailTransactionResponse.InvestmentMailResponse property
 
-Mendapat atau menyetel`InvestmentMailResponse` .
+Mendapatkan atau mengatur `InvestmentMailResponse`.
 
 ```csharp
 public InvestmentMailResponse InvestmentMailResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentMailResponse](../../investmentmailresponse/)
-* class [InvestmentMailTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentMailResponse](../../investmentmailresponse)
+* class [InvestmentMailTransactionResponse](../../investmentmailtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: RecurringPaymentResponse.RecurringPaymentResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: RecurringPaymentResponse konstruktor. Menginisialisasi instance baru dariRecurringPaymentResponse kelas.
+title: "RecurringPaymentResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas RecurringPaymentResponseaspose.finance.ofx.billpay/recurringpaymentresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billpay/recurringpaymentresponse/recurringpaymentresponse/
 ---
 ## RecurringPaymentResponse constructor
 
-Menginisialisasi instance baru dari[`RecurringPaymentResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`RecurringPaymentResponse`](../../recurringpaymentresponse).
 
 ```csharp
 public RecurringPaymentResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [RecurringPaymentResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [RecurringPaymentResponse](../../recurringpaymentresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

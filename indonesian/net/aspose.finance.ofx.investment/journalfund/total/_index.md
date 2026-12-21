@@ -1,23 +1,23 @@
 ---
-title: JournalFund.Total
-second_title: Aspose.Finance untuk Referensi .NET API
-description: JournalFund Properti. Mendapat atau menetapkan total transaksi.
+title: "Total"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total transaksi."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.investment/journalfund/total/
 ---
 ## JournalFund.Total property
 
-Mendapat atau menetapkan total transaksi.
+Mendapatkan atau mengatur total transaksi.
 
 ```csharp
 public string Total { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [JournalFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../journalfund/)
-* perakitan [Aspose.Finance](../../../)
+* class [JournalFund](../../journalfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

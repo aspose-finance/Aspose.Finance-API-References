@@ -1,23 +1,23 @@
 ---
-title: OfxExtensionType.OfxExtensionType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxExtensionType konstruktor. Menginisialisasi instance baru dariOfxExtensionType kelas.
+title: "OfxExtensionType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas OfxExtensionTypeaspose.finance.ofx/ofxextensiontype."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/ofxextensiontype/ofxextensiontype/
 ---
 ## OfxExtensionType constructor
 
-Menginisialisasi instance baru dari[`OfxExtensionType`](../) kelas.
+Menginisialisasi instance baru dari kelas [`OfxExtensionType`](../../ofxextensiontype).
 
 ```csharp
 public OfxExtensionType()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OfxExtensionType](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxextensiontype/)
-* perakitan [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../ofxextensiontype)
+* namespace [Aspose.Finance.Ofx](../../ofxextensiontype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

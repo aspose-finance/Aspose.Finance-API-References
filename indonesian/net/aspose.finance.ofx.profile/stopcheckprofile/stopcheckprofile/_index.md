@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.StopCheckProfile
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckProfile konstruktor. Menginisialisasi instance baru dariStopCheckProfile kelas.
+title: "StopCheckProfile"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari StopCheckProfileaspose.finance.ofx.profile/stopcheckprofile kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/stopcheckprofile/stopcheckprofile/
 ---
 ## StopCheckProfile constructor
 
-Menginisialisasi instance baru dari[`StopCheckProfile`](../) kelas.
+Menginisialisasi instance baru dari [`StopCheckProfile`](../../stopcheckprofile) kelas.
 
 ```csharp
 public StopCheckProfile()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

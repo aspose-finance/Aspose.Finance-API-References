@@ -1,24 +1,24 @@
 ---
-title: AbstractInvestmentBuyTransaction.InvestmentBuy
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AbstractInvestmentBuyTransaction Properti. Mendapat atau menyetelInvestmentBuy .
+title: "InvestmentBuy"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InvestmentBuyaspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/
 ---
 ## AbstractInvestmentBuyTransaction.InvestmentBuy property
 
-Mendapat atau menyetel`InvestmentBuy` .
+Mendapatkan atau mengatur `InvestmentBuy`.
 
 ```csharp
 public InvestmentBuy InvestmentBuy { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentBuy](../../investmentbuy/)
-* class [AbstractInvestmentBuyTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../abstractinvestmentbuytransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentBuy](../../investmentbuy)
+* class [AbstractInvestmentBuyTransaction](../../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../abstractinvestmentbuytransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

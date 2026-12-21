@@ -1,32 +1,32 @@
 ---
-title: Element.GetAttributeNS
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Mendapat nilai atribut dengan nama lokal dan namespace URI.
+title: "GetAttributeNS"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan nilai atribut berdasarkan nama lokal dan namespace URI."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.xbrl.dom/element/getattributens/
 ---
 ## Element.GetAttributeNS method
 
-Mendapat nilai atribut dengan nama lokal dan namespace URI.
+Mendapatkan nilai atribut berdasarkan nama lokal dan namespace URI.
 
 ```csharp
 public string GetAttributeNS(string namespaceURI, string localName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| namespaceURI | String | URI namespace atribut. |
+| namespaceURI | String | URI ruang nama atribut. |
 | localName | String | Nama lokal atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
 Nilai atribut.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

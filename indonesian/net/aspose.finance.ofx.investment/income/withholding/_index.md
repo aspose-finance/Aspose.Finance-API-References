@@ -1,23 +1,23 @@
 ---
-title: Income.Withholding
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Income Properti. Mendapat atau menetapkan pemotongan Pajak federal.
+title: "Pemotongan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur pemotongan pajak federal."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.investment/income/withholding/
 ---
 ## Income.Withholding property
 
-Mendapat atau menetapkan pemotongan Pajak federal.
+Mendapatkan atau mengatur pemotongan pajak federal.
 
 ```csharp
 public string Withholding { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Income](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../income/)
-* perakitan [Aspose.Finance](../../../)
+* class [Income](../../income)
+* namespace [Aspose.Finance.Ofx.Investment](../../income)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

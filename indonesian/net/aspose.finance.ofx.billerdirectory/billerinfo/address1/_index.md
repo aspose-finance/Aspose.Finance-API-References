@@ -1,23 +1,23 @@
 ---
-title: BillerInfo.Address1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillerInfo Properti. Mendapat atau menyetel baris alamat penagih 1.
+title: "Address1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur baris alamat 1 penagih."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billerdirectory/billerinfo/address1/
 ---
 ## BillerInfo.Address1 property
 
-Mendapat atau menyetel baris alamat penagih 1.
+Mendapatkan atau mengatur baris alamat penagih 1.
 
 ```csharp
 public string Address1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillerInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

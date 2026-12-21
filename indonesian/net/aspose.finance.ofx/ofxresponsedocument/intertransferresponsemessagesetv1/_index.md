@@ -1,24 +1,24 @@
 ---
-title: OfxResponseDocument.InterTransferResponseMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxResponseDocument Properti. Mendapat atau menyetelInterTransferResponseMessageSetV1 .
+title: "InterTransferResponseMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur InterTransferResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/intertransferresponsemessagesetv1."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/ofxresponsedocument/intertransferresponsemessagesetv1/
 ---
 ## OfxResponseDocument.InterTransferResponseMessageSetV1 property
 
-Mendapat atau menyetel`InterTransferResponseMessageSetV1` .
+Mendapatkan atau mengatur `InterTransferResponseMessageSetV1`.
 
 ```csharp
 public InterTransferResponseMessageSetV1 InterTransferResponseMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

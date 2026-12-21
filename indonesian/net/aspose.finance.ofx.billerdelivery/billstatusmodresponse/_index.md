@@ -1,14 +1,14 @@
 ---
-title: Class BillStatusModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDelivery.BillStatusModResponse kelas. Kelas tanggapan modifikasi status tagihan.
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas respons modifikasi status tagihan."
 type: docs
 weight: 1500
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatusmodresponse/
 ---
 ## BillStatusModResponse class
 
-Kelas tanggapan modifikasi status tagihan.
+Kelas respons modifikasi status tagihan.
 
 ```csharp
 public class BillStatusModResponse
@@ -16,21 +16,21 @@ public class BillStatusModResponse
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillStatusModResponse](billstatusmodresponse/)() | Menginisialisasi instance baru dari`BillStatusModResponse` kelas. |
+| [BillStatusModResponse](billstatusmodresponse)() | Menginisialisasi instance baru dari kelas [`BillStatusModResponse`](../billstatusmodresponse). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid/) { get; set; } | Mendapat atau menetapkan id tagihan. |
-| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billpaymentstatus/) { get; set; } | Mendapat atau menyetel[`BillPaymentstatus`](./billpaymentstatus/) . |
-| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus/) { get; set; } | Mendapat atau menyetel[`BillStatus`](./billstatus/) . |
+| [BillId](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billid) { get; set; } | Mendapatkan atau mengatur ID tagihan. |
+| [BillPaymentstatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billpaymentstatus) { get; set; } | Mendapatkan atau mengatur [`BillPaymentstatus`](./billpaymentstatus). |
+| [BillStatus](../../aspose.finance.ofx.billerdelivery/billstatusmodresponse/billstatus) { get; set; } | Mendapatkan atau mengatur [`BillStatus`](./billstatus). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

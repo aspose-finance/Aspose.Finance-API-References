@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.PresentmentDirRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxRequestDocument Properti. Mendapat atau menyetelPresentmentDirRequestMessageSetV1 .
+title: "PresentmentDirRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentDirRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx/ofxrequestdocument/presentmentdirrequestmessagesetv1/
 ---
 ## OfxRequestDocument.PresentmentDirRequestMessageSetV1 property
 
-Mendapat atau menyetel`PresentmentDirRequestMessageSetV1` .
+Mendapatkan atau mengatur `PresentmentDirRequestMessageSetV1`.
 
 ```csharp
 public PresentmentDirRequestMessageSetV1 PresentmentDirRequestMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDirRequestMessageSetV1](../../presentmentdirrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

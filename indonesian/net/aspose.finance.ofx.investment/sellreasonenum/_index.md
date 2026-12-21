@@ -1,14 +1,14 @@
 ---
-title: Enum SellReasonEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.SellReasonEnum enum. Alasan jual enum.
+title: "SellReasonEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum alasan penjualan."
 type: docs
 weight: 3530
 url: /id/net/aspose.finance.ofx.investment/sellreasonenum/
 ---
 ## SellReasonEnum enumeration
 
-Alasan jual enum.
+Enum alasan penjualan.
 
 ```csharp
 public enum SellReasonEnum
@@ -16,15 +16,15 @@ public enum SellReasonEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| CALL | `0` | Hutangnya disebut. |
-| MATURITY | `1` | Hutang sudah jatuh tempo. |
-| SELL | `2` | Hutang telah terjual. |
+| CALL | `0` | Utang tersebut dipanggil. |
+| MATURITY | `1` | Utang tersebut mencapai jatuh tempo. |
+| SELL | `2` | Utang tersebut dijual. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

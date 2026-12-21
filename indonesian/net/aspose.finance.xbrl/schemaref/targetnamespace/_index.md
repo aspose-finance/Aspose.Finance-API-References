@@ -1,23 +1,23 @@
 ---
-title: SchemaRef.TargetNamespace
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SchemaRef Properti. Mendapat atau menyetel ruang nama target skema.
+title: "TargetNamespace"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur namespace target skema."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.xbrl/schemaref/targetnamespace/
 ---
 ## SchemaRef.TargetNamespace property
 
-Mendapat atau menyetel ruang nama target skema.
+Mendapatkan atau mengatur namespace target skema.
 
 ```csharp
 public string TargetNamespace { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SchemaRef](../)
-* ruang nama [Aspose.Finance.Xbrl](../../schemaref/)
-* perakitan [Aspose.Finance](../../../)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.AccessTokenRequire
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonInfo Properti. Mendapat atau menyetel apakah server memerlukan ACCESSTOKEN untuk semua permintaan kecuali profil.
+title: "AksesTokenDiperlukan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah server memerlukan ACCESSTOKEN untuk semua permintaan kecuali profil."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/signoninfo/accesstokenrequire/
 ---
 ## SignonInfo.AccessTokenRequire property
 
-Mendapat atau menyetel apakah server memerlukan ACCESSTOKEN untuk semua permintaan kecuali profil.
+Mendapatkan atau mengatur apakah server memerlukan ACCESSTOKEN untuk semua permintaan kecuali profil.
 
 ```csharp
 public bool AccessTokenRequire { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

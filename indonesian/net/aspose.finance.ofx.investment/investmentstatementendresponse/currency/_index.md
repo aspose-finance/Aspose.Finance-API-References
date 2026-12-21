@@ -1,24 +1,24 @@
 ---
-title: InvestmentStatementEndResponse.Currency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementEndResponse Properti. Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi.
+title: "Currency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.investment/investmentstatementendresponse/currency/
 ---
 ## InvestmentStatementEndResponse.Currency property
 
-Mendapat atau menyetel mata uang default yang digunakan untuk menutup informasi.
+Mendapatkan atau mengatur mata uang default yang digunakan untuk informasi penutupan.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [InvestmentStatementEndResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse/)
-* perakitan [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [InvestmentStatementEndResponse](../../investmentstatementendresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentstatementendresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

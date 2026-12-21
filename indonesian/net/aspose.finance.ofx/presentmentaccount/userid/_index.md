@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.UserId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccount Properti. Mendapat atau menetapkan ID pengguna pelanggan.
+title: "UserId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID pengguna pelanggan."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx/presentmentaccount/userid/
 ---
 ## PresentmentAccount.UserId property
 
-Mendapat atau menetapkan ID pengguna pelanggan.
+Mendapatkan atau mengatur ID pengguna pelanggan.
 
 ```csharp
 public string UserId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

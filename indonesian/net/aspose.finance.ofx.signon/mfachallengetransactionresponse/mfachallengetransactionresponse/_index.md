@@ -1,23 +1,23 @@
 ---
-title: MFAChallengeTransactionResponse.MFAChallengeTransactionResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: MFAChallengeTransactionResponse konstruktor. Menginisialisasi instance baru dariMFAChallengeTransactionResponse kelas.
+title: "MFAChallengeTransactionResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas MFAChallengeTransactionResponseaspose.finance.ofx.signon/mfachallengetransactionresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signon/mfachallengetransactionresponse/mfachallengetransactionresponse/
 ---
 ## MFAChallengeTransactionResponse constructor
 
-Menginisialisasi instance baru dari[`MFAChallengeTransactionResponse`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MFAChallengeTransactionResponse`](../../mfachallengetransactionresponse).
 
 ```csharp
 public MFAChallengeTransactionResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [MFAChallengeTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [MFAChallengeTransactionResponse](../../mfachallengetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallengetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

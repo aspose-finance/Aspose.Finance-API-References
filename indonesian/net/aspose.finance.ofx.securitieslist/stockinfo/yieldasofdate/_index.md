@@ -1,23 +1,23 @@
 ---
-title: StockInfo.YieldAsOfDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StockInfo Properti. Mendapat atau menyetel tanggal per tanggal untuk nilai hasil.
+title: "YieldAsOfDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal perhitungan untuk nilai hasil."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.securitieslist/stockinfo/yieldasofdate/
 ---
 ## StockInfo.YieldAsOfDate property
 
-Mendapat atau menyetel tanggal per tanggal untuk nilai hasil.
+Mendapatkan atau mengatur tanggal perhitungan untuk nilai hasil.
 
 ```csharp
 public string YieldAsOfDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StockInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [StockInfo](../../stockinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../stockinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

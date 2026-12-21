@@ -1,23 +1,23 @@
 ---
-title: ProfileResponse.TechnicalSupportPhone
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ProfileResponse Properti. Mendapatkan atau menyetel nomor telepon dukungan teknis.
+title: "TechnicalSupportPhone"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor telepon dukungan teknis."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx.profile/profileresponse/technicalsupportphone/
 ---
 ## ProfileResponse.TechnicalSupportPhone property
 
-Mendapatkan atau menyetel nomor telepon dukungan teknis.
+Mendapatkan atau mengatur nomor telepon dukungan teknis.
 
 ```csharp
 public string TechnicalSupportPhone { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

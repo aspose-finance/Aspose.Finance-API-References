@@ -1,14 +1,14 @@
 ---
-title: Class InlineNonnumeric
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Xbrl.Inline.InlineNonnumeric kelas. Kelas ini untuk item nonnumerik XBRL dalam dokumen XBRL sebaris.
+title: "InlineNonnumeric"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas ini untuk item non-numerik XBRL dalam dokumen XBRL inline."
 type: docs
 weight: 7750
 url: /id/net/aspose.finance.xbrl.inline/inlinenonnumeric/
 ---
 ## InlineNonnumeric class
 
-Kelas ini untuk item non-numerik XBRL dalam dokumen XBRL sebaris.
+Kelas ini untuk item non-numerik XBRL dalam dokumen XBRL inline.
 
 ```csharp
 public class InlineNonnumeric : InlineFact
@@ -16,26 +16,26 @@ public class InlineNonnumeric : InlineFact
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref/) { get; set; } | Mendapat atau mengatur referensi ke[`Context`](../../aspose.finance.xbrl/context/) dari`InlineNonnumeric` . |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat/) { get; set; } | Mendapat atau menyetel id referensi kelanjutan dari`InlineNonnumeric` . |
-| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape/) { get; set; } | Mendapat atau menyetel apakah lolos. |
-| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format/) { get; set; } | Mendapat atau mengatur format dari`InlineNonnumeric` . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | Mendapat atau menyetel apakah fakta ini disembunyikan. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | Mendapat atau menetapkan id dari fakta sebaris. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | Mendapat atau menetapkan nama yang memenuhi syarat dari fakta sebaris. |
-| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order/) { get; set; } | Mendapat atau menetapkan urutan`InlineNonnumeric` . |
-| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept/) { get; } | Mendapat konsep dari`InlineNonnumeric` . |
-| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement/) { get; } | Mendapat konsep dari`InlineNonnumeric` . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid/) { get; set; } | Mendapat atau menetapkan id target dari`InlineNonnumeric` . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/) { get; set; } | Mendapat atau menetapkan id referensi tuple dari`InlineNonnumeric` . |
-| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value/) { get; set; } | Mendapat atau menetapkan nilai dari`InlineNonnumeric` . |
+| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref) { get; set; } | Mendapatkan atau mengatur referensi ke [`Context`](../../aspose.finance.xbrl/context) dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | Mendapatkan atau mengatur id referensi kelanjutan dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape) { get; set; } | Mendapatkan atau mengatur apakah ia di-escape. |
+| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format) { get; set; } | Mendapatkan atau mengatur format dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Mendapatkan atau mengatur apakah fakta ini disembunyikan. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Mendapatkan atau mengatur id fakta inline. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Mendapatkan atau mengatur nama lengkap fakta inline. |
+| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order) { get; set; } | Mendapatkan atau mengatur urutan dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept) { get; } | Mendapatkan konsep dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement) { get; } | Mendapatkan konsep dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid) { get; set; } | Mendapatkan atau mengatur id target dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid) { get; set; } | Mendapatkan atau mengatur id referensi tuple dari [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value) { get; set; } | Mendapatkan atau mengatur nilai dari [`InlineNonnumeric`](../inlinenonnumeric). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFact](../inlinefact/)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* perakitan [Aspose.Finance](../../)
+* class [InlineFact](../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

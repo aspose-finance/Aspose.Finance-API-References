@@ -1,14 +1,14 @@
 ---
-title: Class PaymentInstrument
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrument kelas. Kelas alat pembayaran.
+title: "PaymentInstrument"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas instrumen pembayaran."
 type: docs
 weight: 1900
 url: /id/net/aspose.finance.ofx.billerdirectory/paymentinstrument/
 ---
 ## PaymentInstrument class
 
-Kelas alat pembayaran.
+Kelas instrumen pembayaran.
 
 ```csharp
 public class PaymentInstrument
@@ -16,20 +16,20 @@ public class PaymentInstrument
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PaymentInstrument](paymentinstrument/)() | Menginisialisasi instance baru dari`PaymentInstrument` kelas. |
+| [PaymentInstrument](paymentinstrument)() | Menginisialisasi instance baru dari kelas [`PaymentInstrument`](../paymentinstrument). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand/) { get; set; } | Mendapat atau menetapkan merek yang diterima untuk jenis pembayaran tertentu. |
-| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype/) { get; set; } | Mendapat atau menetapkan jenis pembayaran. |
+| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand) { get; set; } | Mendapatkan atau mengatur merek yang diterima untuk tipe pembayaran yang diberikan. |
+| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype) { get; set; } | Mendapatkan atau mengatur tipe pembayaran. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

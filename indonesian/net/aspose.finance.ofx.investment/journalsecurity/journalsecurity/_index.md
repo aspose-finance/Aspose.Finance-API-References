@@ -1,23 +1,23 @@
 ---
-title: JournalSecurity.JournalSecurity
-second_title: Aspose.Finance untuk Referensi .NET API
-description: JournalSecurity konstruktor. Menginisialisasi instance baru dariJournalSecurity kelas.
+title: "JournalSecurity"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari JournalSecurityaspose.finance.ofx.investment/journalsecurity class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/journalsecurity/journalsecurity/
 ---
 ## JournalSecurity constructor
 
-Menginisialisasi instance baru dari[`JournalSecurity`](../) kelas.
+Menginisialisasi instance baru dari [`JournalSecurity`](../../journalsecurity) class.
 
 ```csharp
 public JournalSecurity()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [JournalSecurity](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* perakitan [Aspose.Finance](../../../)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

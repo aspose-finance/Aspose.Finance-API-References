@@ -1,23 +1,23 @@
 ---
-title: PresentmentAccount.AccountId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentAccount Properti. Mendapat atau menetapkan nomor akun.
+title: "AccountId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nomor akun."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx/presentmentaccount/accountid/
 ---
 ## PresentmentAccount.AccountId property
 
-Mendapat atau menetapkan nomor akun.
+Mendapatkan atau mengatur nomor akun.
 
 ```csharp
 public string AccountId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccount](../)
-* ruang nama [Aspose.Finance.Ofx](../../presentmentaccount/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

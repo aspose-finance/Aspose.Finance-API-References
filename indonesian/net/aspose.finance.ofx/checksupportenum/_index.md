@@ -1,14 +1,14 @@
 ---
-title: Enum CheckSupportEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.CheckSupportEnum enum. Periksa enum dukungan.
+title: "CheckSupportEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum dukungan cek."
 type: docs
 weight: 1930
 url: /id/net/aspose.finance.ofx/checksupportenum/
 ---
 ## CheckSupportEnum enumeration
 
-Periksa enum dukungan.
+Enum dukungan cek.
 
 ```csharp
 public enum CheckSupportEnum
@@ -16,15 +16,15 @@ public enum CheckSupportEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| FRONTONLY | `0` | Gambar berisi cek bagian depan. |
+| FRONTONLY | `0` | Gambar berisi bagian depan cek. |
 | BACKONLY | `1` | Gambar berisi bagian belakang cek. |
-| FRONTANDBACK | `2` | Gambar berisi cek bagian depan dan belakang. |
+| FRONTANDBACK | `2` | Gambar tersebut berisi bagian depan dan belakang cek. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

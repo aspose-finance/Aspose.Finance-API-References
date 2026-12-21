@@ -1,23 +1,23 @@
 ---
-title: OpenOrderSellMutualFund.OpenOrderSellMutualFund
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OpenOrderSellMutualFund konstruktor. Menginisialisasi instance baru dariOpenOrderSellMutualFund kelas.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund kelas."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.investment/openordersellmutualfund/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund constructor
 
-Menginisialisasi instance baru dari[`OpenOrderSellMutualFund`](../) kelas.
+Menginisialisasi sebuah instance baru dari [`OpenOrderSellMutualFund`](../../openordersellmutualfund) kelas.
 
 ```csharp
 public OpenOrderSellMutualFund()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OpenOrderSellMutualFund](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* perakitan [Aspose.Finance](../../../)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

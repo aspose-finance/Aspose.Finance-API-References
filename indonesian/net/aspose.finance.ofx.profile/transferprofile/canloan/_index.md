@@ -1,23 +1,23 @@
 ---
-title: TransferProfile.CanLoan
-second_title: Aspose.Finance untuk Referensi .NET API
-description: TransferProfile Properti. Mendapatkan atau menetapkan apakah mendukung transfer pinjaman.
+title: "CanLoan"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah mendukung transfer pinjaman."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/transferprofile/canloan/
 ---
 ## TransferProfile.CanLoan property
 
-Mendapatkan atau menetapkan apakah mendukung transfer pinjaman.
+Mendapatkan atau mengatur apakah mendukung transfer pinjaman.
 
 ```csharp
 public bool CanLoan { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [TransferProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

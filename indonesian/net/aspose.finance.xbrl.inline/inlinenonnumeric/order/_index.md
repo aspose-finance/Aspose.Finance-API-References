@@ -1,23 +1,23 @@
 ---
-title: InlineNonnumeric.Order
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineNonnumeric Properti. Mendapat atau menetapkan urutanInlineNonnumeric .
+title: "Order"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur urutan dari InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl.inline/inlinenonnumeric/order/
 ---
 ## InlineNonnumeric.Order property
 
-Mendapat atau menetapkan urutan[`InlineNonnumeric`](../) .
+Mendapatkan atau mengatur urutan dari [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public decimal Order { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineNonnumeric](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

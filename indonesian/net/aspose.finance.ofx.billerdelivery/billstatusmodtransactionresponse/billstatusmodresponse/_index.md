@@ -1,24 +1,24 @@
 ---
-title: BillStatusModTransactionResponse.BillStatusModResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillStatusModTransactionResponse Properti. Mendapat atau menyetelBillStatusModResponse .
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur BillStatusModResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse/
 ---
 ## BillStatusModTransactionResponse.BillStatusModResponse property
 
-Mendapat atau menyetel`BillStatusModResponse` .
+Mendapatkan atau mengatur `BillStatusModResponse`.
 
 ```csharp
 public BillStatusModResponse BillStatusModResponse { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillStatusModResponse](../../billstatusmodresponse/)
-* class [BillStatusModTransactionResponse](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* class [BillStatusModTransactionResponse](../../billstatusmodtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

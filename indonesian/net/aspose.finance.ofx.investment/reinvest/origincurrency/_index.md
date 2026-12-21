@@ -1,24 +1,24 @@
 ---
-title: Reinvest.OriginCurrency
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest Properti. Mendapat atau menetapkan asalCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur asal Currencyaspose.finance.ofx.investment/reinvest/currency."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.investment/reinvest/origincurrency/
 ---
 ## Reinvest.OriginCurrency property
 
-Mendapat atau menetapkan asal[`Currency`](../currency/) .
+Mendapatkan atau mengatur asal [`Currency`](../currency).
 
 ```csharp
 public Currency OriginCurrency { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

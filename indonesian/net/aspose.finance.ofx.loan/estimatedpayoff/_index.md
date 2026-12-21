@@ -1,14 +1,14 @@
 ---
-title: Class EstimatedPayoff
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.EstimatedPayoff kelas. Estimasi kelas saldo hasil.
+title: "EstimatedPayoff"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas perkiraan saldo pelunasan."
 type: docs
 weight: 3840
 url: /id/net/aspose.finance.ofx.loan/estimatedpayoff/
 ---
 ## EstimatedPayoff class
 
-Estimasi kelas saldo hasil.
+Kelas perkiraan saldo pelunasan.
 
 ```csharp
 public class EstimatedPayoff
@@ -16,20 +16,20 @@ public class EstimatedPayoff
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EstimatedPayoff](estimatedpayoff/)() | Menginisialisasi instance baru dari`EstimatedPayoff` kelas. |
+| [EstimatedPayoff](estimatedpayoff)() | Menginisialisasi instance baru dari kelas [`EstimatedPayoff`](../estimatedpayoff). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx.loan/estimatedpayoff/dateasof/) { get; set; } | Mendapat atau menetapkan tanggal pembayaran |
-| [EstimatedPayoffBalance](../../aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoffbalance/) { get; set; } | Mendapat atau menetapkan perkiraan jumlah pembayaran. |
+| [DateAsOf](../../aspose.finance.ofx.loan/estimatedpayoff/dateasof) { get; set; } | Mendapatkan atau mengatur tanggal pelunasan |
+| [EstimatedPayoffBalance](../../aspose.finance.ofx.loan/estimatedpayoff/estimatedpayoffbalance) { get; set; } | Mendapatkan atau mengatur jumlah pelunasan perkiraan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

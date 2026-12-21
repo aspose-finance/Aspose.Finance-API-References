@@ -1,23 +1,23 @@
 ---
-title: CreditCardClosing.LateFeeAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditCardClosing Properti. Mendapat atau menetapkan jumlah MinPaymentDue jika ada yang mencerminkan biaya keterlambatan.
+title: "LateFeeAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah MinPaymentDue jika ada yang mencerminkan biaya keterlambatan."
 type: docs
 weight: 180
 url: /id/net/aspose.finance.ofx.creditcard/creditcardclosing/latefeeamount/
 ---
 ## CreditCardClosing.LateFeeAmount property
 
-Mendapat atau menetapkan jumlah MinPaymentDue, jika ada, yang mencerminkan biaya keterlambatan.
+Mendapatkan atau mengatur jumlah MinPaymentDue, jika ada, yang mencerminkan biaya keterlambatan.
 
 ```csharp
 public string LateFeeAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditCardClosing](../)
-* ruang nama [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class PositionStock
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Investment.PositionStock kelas. Kelas saham posisi investasi.
+title: "PositionStock"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas posisi investasi saham."
 type: docs
 weight: 3420
 url: /id/net/aspose.finance.ofx.investment/positionstock/
 ---
 ## PositionStock class
 
-Kelas saham posisi investasi.
+Kelas posisi investasi saham.
 
 ```csharp
 public class PositionStock : AbstractPositionBase
@@ -16,23 +16,23 @@ public class PositionStock : AbstractPositionBase
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [PositionStock](positionstock/)() | Menginisialisasi instance baru dari`PositionStock` kelas. |
+| [PositionStock](positionstock)() | Menginisialisasi instance baru dari kelas [`PositionStock`](../positionstock). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition/) { get; set; } | Mendapat atau menyetel[`InvestmentPosition`](../abstractpositionbase/investmentposition/) . |
-| [ReinvestDividend](../../aspose.finance.ofx.investment/positionstock/reinvestdividend/) { get; set; } | Mendapat atau menetapkan apakah menginvestasikan kembali dividen. |
-| [UnitsStreet](../../aspose.finance.ofx.investment/positionstock/unitsstreet/) { get; set; } | Mendapat atau menetapkan unit di nama jalan FI. |
-| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser/) { get; set; } | Mendapat atau menyetel unit dalam nama pengguna secara langsung. |
+| [InvestmentPosition](../../aspose.finance.ofx.investment/abstractpositionbase/investmentposition) { get; set; } | Mendapatkan atau mengatur [`InvestmentPosition`](../abstractpositionbase/investmentposition). |
+| [ReinvestDividend](../../aspose.finance.ofx.investment/positionstock/reinvestdividend) { get; set; } | Mendapatkan atau mengatur apakah menginvestasikan kembali dividen. |
+| [UnitsStreet](../../aspose.finance.ofx.investment/positionstock/unitsstreet) { get; set; } | Mendapatkan atau mengatur unit dalam nama jalan FI. |
+| [UnitsUser](../../aspose.finance.ofx.investment/positionstock/unitsuser) { get; set; } | Mendapatkan atau mengatur unit secara langsung dalam nama pengguna. |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractPositionBase](../abstractpositionbase/)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractPositionBase](../abstractpositionbase)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

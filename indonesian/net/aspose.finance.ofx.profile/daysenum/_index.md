@@ -1,14 +1,14 @@
 ---
-title: Enum DaysEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.DaysEnum enum. Jumlah hari dalam seminggu.
+title: "DaysEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum hari dalam minggu."
 type: docs
 weight: 4480
 url: /id/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-Jumlah hari dalam seminggu.
+Enum hari dalam minggu.
 
 ```csharp
 public enum DaysEnum
@@ -16,7 +16,7 @@ public enum DaysEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | MONDAY | `0` | Senin |
 | TUESDAY | `1` | Selasa |
@@ -26,9 +26,9 @@ public enum DaysEnum
 | SATURDAY | `5` | Sabtu |
 | SUNDAY | `6` | Minggu |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

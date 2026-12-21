@@ -1,23 +1,23 @@
 ---
-title: Closing.BalanceMin
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Closing Properti. Mendapat atau menetapkan saldo minimum dalam periode laporan.
+title: "BalanceMin"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo minimum dalam periode pernyataan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.bank/closing/balancemin/
 ---
 ## Closing.BalanceMin property
 
-Mendapat atau menetapkan saldo minimum dalam periode laporan.
+Mendapatkan atau mengatur saldo minimum dalam periode pernyataan.
 
 ```csharp
 public string BalanceMin { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Closing](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../closing/)
-* perakitan [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

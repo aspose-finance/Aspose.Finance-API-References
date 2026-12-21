@@ -1,14 +1,14 @@
 ---
-title: Enum AccountEnum
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.AccountEnum enum. Jenis akun enum.
+title: "AccountEnum"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Enum tipe akun."
 type: docs
 weight: 160
 url: /id/net/aspose.finance.ofx/accountenum/
 ---
 ## AccountEnum enumeration
 
-Jenis akun enum.
+Enum tipe akun.
 
 ```csharp
 public enum AccountEnum
@@ -16,17 +16,17 @@ public enum AccountEnum
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| CHECKING | `0` | Memeriksa jenis |
-| SAVINGS | `1` | Jenis Tabungan |
-| MONEYMRKT | `2` | Jenis Pasar Uang |
-| CREDITLINE | `3` | Batas Kredit Jenis |
-| CD | `4` | Jenis Sertifikat Deposito |
+| CHECKING | `0` | Tipe cek |
+| SAVINGS | `1` | Tipe tabungan |
+| MONEYMRKT | `2` | Tipe pasar uang |
+| CREDITLINE | `3` | Tipe jalur kredit |
+| CD | `4` | Tipe sertifikat deposito |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

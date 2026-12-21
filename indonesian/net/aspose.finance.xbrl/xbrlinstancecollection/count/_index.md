@@ -1,7 +1,7 @@
 ---
-title: XbrlInstanceCollection.Count
-second_title: Aspose.Finance untuk Referensi .NET API
-description: XbrlInstanceCollection Properti. Jumlah instance XBRL dalam koleksi ini.
+title: "Jumlah"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Jumlah instance XBRL dalam koleksi ini."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/xbrlinstancecollection/count/
@@ -14,10 +14,10 @@ Jumlah instance XBRL dalam koleksi ini.
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [XbrlInstanceCollection](../)
-* ruang nama [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* perakitan [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

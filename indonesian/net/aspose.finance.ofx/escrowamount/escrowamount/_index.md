@@ -1,23 +1,23 @@
 ---
-title: EscrowAmount.EscrowAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EscrowAmount konstruktor. Menginisialisasi instance baru dariEscrowAmount kelas.
+title: "EscrowAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas EscrowAmountaspose.finance.ofx/escrowamount."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/escrowamount/escrowamount/
 ---
 ## EscrowAmount constructor
 
-Menginisialisasi instance baru dari[`EscrowAmount`](../) kelas.
+Menginisialisasi instance baru dari kelas [`EscrowAmount`](../../escrowamount).
 
 ```csharp
 public EscrowAmount()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EscrowAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../escrowamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

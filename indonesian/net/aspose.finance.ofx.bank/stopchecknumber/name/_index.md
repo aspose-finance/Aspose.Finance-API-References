@@ -1,23 +1,23 @@
 ---
-title: StopCheckNumber.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckNumber Properti. Mendapat atau menetapkan nama atau deskripsi penerima pembayaran
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama penerima atau deskripsi"
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.bank/stopchecknumber/name/
 ---
 ## StopCheckNumber.Name property
 
-Mendapat atau menetapkan nama atau deskripsi penerima pembayaran
+Mendapatkan atau mengatur nama penerima atau deskripsi
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckNumber](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

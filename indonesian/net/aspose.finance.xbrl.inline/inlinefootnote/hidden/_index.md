@@ -1,23 +1,23 @@
 ---
-title: InlineFootnote.Hidden
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InlineFootnote Properti. Mendapatkan atau menyetel apakah catatan kaki ini disembunyikan.
+title: "Hidden"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah catatan kaki ini disembunyikan."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl.inline/inlinefootnote/hidden/
 ---
 ## InlineFootnote.Hidden property
 
-Mendapatkan atau menyetel apakah catatan kaki ini disembunyikan.
+Mendapatkan atau mengatur apakah catatan kaki ini disembunyikan.
 
 ```csharp
 public bool Hidden { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InlineFootnote](../)
-* ruang nama [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* perakitan [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

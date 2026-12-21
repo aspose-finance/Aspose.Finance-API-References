@@ -1,23 +1,23 @@
 ---
-title: AccountResponse.AccountResponse
-second_title: Aspose.Finance untuk Referensi .NET API
-description: AccountResponse konstruktor. Menginisialisasi instance baru dariAccountResponse kelas.
+title: "AccountResponse"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari AccountResponseaspose.finance.ofx.signup/accountresponse."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.signup/accountresponse/accountresponse/
 ---
 ## AccountResponse constructor
 
-Menginisialisasi instance baru dari[`AccountResponse`](../) kelas.
+Menginisialisasi instance baru dari [`AccountResponse`](../../accountresponse).
 
 ```csharp
 public AccountResponse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [AccountResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Signup](../../accountresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [AccountResponse](../../accountresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

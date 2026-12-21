@@ -1,23 +1,23 @@
 ---
-title: ImageMessageSetV1.DefaultImageDelay
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageMessageSetV1 Properti. Mendapat atau menyetel jumlah hari kalender default dari ServerDate untuk gambar laporan atau PostedDate untuk gambar transaksi saat gambar akan tersedia.
+title: "DefaultImageDelay"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah hari kalender default dari ServerDate untuk gambar pernyataan atau PostedDate untuk gambar transaksi ketika gambar akan tersedia."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/
 ---
 ## ImageMessageSetV1.DefaultImageDelay property
 
-Mendapat atau menyetel jumlah hari kalender default dari ServerDate (untuk gambar laporan) atau PostedDate (untuk gambar transaksi) saat gambar akan tersedia.
+Mendapatkan atau mengatur jumlah hari kalender default sejak ServerDate (untuk gambar pernyataan) atau PostedDate (untuk gambar transaksi) ketika gambar akan tersedia.
 
 ```csharp
 public string DefaultImageDelay { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageMessageSetV1](../../imagemessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

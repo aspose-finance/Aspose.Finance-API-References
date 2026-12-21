@@ -1,23 +1,23 @@
 ---
-title: InterSyncRequest.InterSyncRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InterSyncRequest konstruktor. Menginisialisasi instance baru dariInterSyncRequest kelas.
+title: "InterSyncRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari InterSyncRequestaspose.finance.ofx.intertransfer/intersyncrequest class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.intertransfer/intersyncrequest/intersyncrequest/
 ---
 ## InterSyncRequest constructor
 
-Menginisialisasi instance baru dari[`InterSyncRequest`](../) kelas.
+Menginisialisasi instance baru dari kelas [`InterSyncRequest`](../../intersyncrequest).
 
 ```csharp
 public InterSyncRequest()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InterSyncRequest](../)
-* ruang nama [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [InterSyncRequest](../../intersyncrequest)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

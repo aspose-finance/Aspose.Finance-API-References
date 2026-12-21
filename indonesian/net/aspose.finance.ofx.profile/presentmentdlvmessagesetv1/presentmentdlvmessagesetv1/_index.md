@@ -1,23 +1,23 @@
 ---
-title: PresentmentDlvMessageSetV1.PresentmentDlvMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentDlvMessageSetV1 konstruktor. Menginisialisasi instance baru dariPresentmentDlvMessageSetV1 kelas.
+title: "PresentmentDlvMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi sebuah instance baru dari kelas PresentmentDlvMessageSetV1aspose.finance.ofx.profile/presentmentdlvmessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/presentmentdlvmessagesetv1/presentmentdlvmessagesetv1/
 ---
 ## PresentmentDlvMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`PresentmentDlvMessageSetV1`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`PresentmentDlvMessageSetV1`](../../presentmentdlvmessagesetv1).
 
 ```csharp
 public PresentmentDlvMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentDlvMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSetV1](../../presentmentdlvmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

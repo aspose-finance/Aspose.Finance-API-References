@@ -1,7 +1,7 @@
 ---
-title: ArcroleReference.ArcroleUri
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ArcroleReference Properti. Mendapatkan URI arcrole.
+title: "ArcroleUri"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan URI arcrole."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.xbrl/arcrolereference/arcroleuri/
@@ -14,10 +14,10 @@ Mendapatkan URI arcrole.
 public Uri ArcroleUri { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ArcroleReference](../)
-* ruang nama [Aspose.Finance.Xbrl](../../arcrolereference/)
-* perakitan [Aspose.Finance](../../../)
+* class [ArcroleReference](../../arcrolereference)
+* namespace [Aspose.Finance.Xbrl](../../arcrolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

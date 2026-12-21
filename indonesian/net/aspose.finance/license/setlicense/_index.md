@@ -1,48 +1,48 @@
 ---
-title: License.SetLicense
-second_title: Aspose.Finance untuk Referensi .NET API
-description: License metode. Lisensi komponen.
+title: "SetLicense"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Memberi lisensi pada komponen."
 type: docs
 weight: 20
 url: /id/net/aspose.finance/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-Lisensi komponen.
+Memberi lisensi pada komponen.
 
 ```csharp
 public void SetLicense(string licenseName)
 ```
 
-### Perkataan
+### Catatan
 
 Mencoba menemukan lisensi di lokasi berikut:
 
 1. Jalur eksplisit.
 
-2. Folder yang berisi rakitan komponen Aspose.
+2. Folder yang berisi assembly komponen Aspose.
 
-3. Folder yang berisi rakitan panggilan klien.
+3. Folder yang berisi assembly pemanggil klien.
 
-4. Folder yang berisi rakitan entri (startup).
+4. Folder yang berisi assembly entri (startup).
 
-5. Sumber daya tertanam dalam perakitan panggilan klien.
+5. Sumber daya tersemat dalam assembly pemanggil klien.
 
-**Catatan:**Di .NET Compact Framework, mencoba menemukan lisensi hanya di lokasi berikut:
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Jalur eksplisit.
 
-2. Sumber daya tertanam dalam perakitan panggilan klien.
+2. Sumber daya tersemat dalam assembly pemanggil klien.
 
-2. Direktori kerja aplikasi java saat ini.
+2. Direktori kerja saat ini dari aplikasi java.
 
 3. Folder yang berisi file JAR komponen Aspose.
 
-4. Folder yang berisi file JAR panggilan klien.
+4. Folder yang berisi file JAR pemanggil klien.
 
 ### Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi  komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri, lalu di sumber daya tertanam rakitan pemanggil.
+Dalam contoh ini, akan dicoba untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -64,31 +64,31 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-Bisa berupa nama file lengkap atau pendek atau nama sumber daya tertanam. Gunakan string kosong untuk beralih ke mode evaluasi.
+Bisa berupa nama file lengkap atau singkat atau nama sumber daya tersemat. Gunakan string kosong untuk beralih ke mode evaluasi.
 
-### Lihat juga
+### Lihat Juga
 
-* class [License](../)
-* ruang nama [Aspose.Finance](../../license/)
-* perakitan [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-Lisensi komponen.
+Memberi lisensi pada komponen.
 
 ```csharp
 public void SetLicense(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| stream | Stream | Aliran yang berisi lisensi. |
+| stream | Stream | Sebuah stream yang berisi lisensi. |
 
-### Perkataan
+### Catatan
 
-Gunakan metode ini untuk memuat lisensi dari aliran.
+Gunakan metode ini untuk memuat lisensi dari sebuah stream.
 
 ### Contoh
 
@@ -108,10 +108,10 @@ License license = new License();
 license.setLicense(myStream);
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [License](../)
-* ruang nama [Aspose.Finance](../../license/)
-* perakitan [Aspose.Finance](../../../)
+* class [License](../../license)
+* namespace [Aspose.Finance](../../license)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

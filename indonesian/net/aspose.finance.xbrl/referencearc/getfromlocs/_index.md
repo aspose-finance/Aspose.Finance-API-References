@@ -1,28 +1,28 @@
 ---
-title: ReferenceArc.GetFromLocs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ReferenceArc metode. Mendapat koleksi dariLoc dalamReferenceArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi dari Locaspose.finance.xbrl/loc dalam ReferenceArcaspose.finance.xbrl/referencearc."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.xbrl/referencearc/getfromlocs/
 ---
 ## ReferenceArc.GetFromLocs method
 
-Mendapat koleksi dari[`Loc`](../../loc/) dalam[`ReferenceArc`](../) .
+Mendapatkan koleksi dari [`Loc`](../../loc) dalam [`ReferenceArc`](../../referencearc).
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Koleksi dari[`Loc`](../../loc/).
+Koleksi dari [`Loc`](../../loc).
 
-### Lihat juga
+### Lihat Juga
 
-* class [Loc](../../loc/)
-* class [ReferenceArc](../)
-* ruang nama [Aspose.Finance.Xbrl](../../referencearc/)
-* perakitan [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [ReferenceArc](../../referencearc)
+* namespace [Aspose.Finance.Xbrl](../../referencearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

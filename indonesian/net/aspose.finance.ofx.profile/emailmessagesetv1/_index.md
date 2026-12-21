@@ -1,14 +1,14 @@
 ---
-title: Class EmailMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.EmailMessageSetV1 kelas. Kumpulan pesan email versi 1.
+title: "EmailMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Versi 1 dari set pesan email."
 type: docs
 weight: 4500
 url: /id/net/aspose.finance.ofx.profile/emailmessagesetv1/
 ---
 ## EmailMessageSetV1 class
 
-Kumpulan pesan email versi 1.
+Versi 1 dari set pesan email.
 
 ```csharp
 public class EmailMessageSetV1 : AbstractMessageSetVersion
@@ -16,22 +16,22 @@ public class EmailMessageSetV1 : AbstractMessageSetVersion
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EmailMessageSetV1](emailmessagesetv1/)() | Menginisialisasi instance baru dari`EmailMessageSetV1` kelas. |
+| [EmailMessageSetV1](emailmessagesetv1)() | Menginisialisasi sebuah instance baru dari kelas [`EmailMessageSetV1`](../emailmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetMimeSupport](../../aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/) { get; set; } | Mendapat atau menyetel apakah mendukung[`GetMimeRequest`](../../aspose.finance.ofx.email/getmimerequest/) . |
-| [MailSupport](../../aspose.finance.ofx.profile/emailmessagesetv1/mailsupport/) { get; set; } | Benar jika server mendukung[`MailRequest`](../../aspose.finance.ofx.email/mailrequest/) meminta. Salah jika server hanya mendukung[`MailSyncRequest`](../../aspose.finance.ofx.email/mailsyncrequest/) permintaan. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Mendapat atau menyetel[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
+| [GetMimeSupport](../../aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport) { get; set; } | Mendapatkan atau mengatur apakah mendukung [`GetMimeRequest`](../../aspose.finance.ofx.email/getmimerequest). |
+| [MailSupport](../../aspose.finance.ofx.profile/emailmessagesetv1/mailsupport) { get; set; } | True jika server mendukung permintaan [`MailRequest`](../../aspose.finance.ofx.email/mailrequest). False jika server hanya mendukung permintaan [`MailSyncRequest`](../../aspose.finance.ofx.email/mailsyncrequest). |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Mendapatkan atau mengatur [`MessageSetCore`](../abstractmessagesetversion/messagesetcore). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

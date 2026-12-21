@@ -1,7 +1,7 @@
 ---
-title: Class LoanStatementEndRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndRequest kelas. Kelas permintaan pernyataan penutupan pinjaman.
+title: "LoanStatementEndRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan pernyataan penutupan pinjaman."
 type: docs
 weight: 3920
 url: /id/net/aspose.finance.ofx.loan/loanstatementendrequest/
@@ -16,21 +16,21 @@ public class LoanStatementEndRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoanStatementEndRequest](loanstatementendrequest/)() | Menginisialisasi instance baru dari`LoanStatementEndRequest` kelas. |
+| [LoanStatementEndRequest](loanstatementendrequest)() | Menginisialisasi instance baru dari kelas [`LoanStatementEndRequest`](../loanstatementendrequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate/) { get; set; } | Mendapat atau menetapkan tanggal akhir informasi penutupan pernyataan. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate/) { get; set; } | Mendapat atau menetapkan tanggal mulai untuk informasi penutupan pernyataan. |
+| [EndDate](../../aspose.finance.ofx.loan/loanstatementendrequest/enddate) { get; set; } | Mendapatkan atau mengatur tanggal akhir informasi penutupan pernyataan. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendrequest/loanaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai dari [`LoanAccount`](../../aspose.finance.ofx/loanaccount). |
+| [StartDate](../../aspose.finance.ofx.loan/loanstatementendrequest/startdate) { get; set; } | Mendapatkan atau mengatur tanggal mulai untuk informasi penutupan pernyataan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* perakitan [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class IntraRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Bank.IntraRequest kelas. Kelas permintaan transfer intrabank.
+title: "IntraRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transfer intrabank."
 type: docs
 weight: 470
 url: /id/net/aspose.finance.ofx.bank/intrarequest/
@@ -16,20 +16,20 @@ public class IntraRequest : AbstractIntraRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IntraRequest](intrarequest/)() | Menginisialisasi instance baru dari`IntraRequest` kelas. |
+| [IntraRequest](intrarequest)() | Menginisialisasi instance baru dari kelas [`IntraRequest`](../intrarequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo/) { get; set; } | Mendapat atau menyetel[`TransferInfo`](./transferinfo/) . |
+| [TransferInfo](../../aspose.finance.ofx.bank/intrarequest/transferinfo) { get; set; } | Mendapatkan atau mengatur [`TransferInfo`](./transferinfo). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractIntraRequest](../abstractintrarequest/)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractIntraRequest](../abstractintrarequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: EscrowBalance.EscrowPMIBalance
-second_title: Aspose.Finance untuk Referensi .NET API
-description: EscrowBalance Properti. Mendapat atau mengatur saldo PMI yang disimpan di escrow.
+title: "EscrowPMIBalance"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo PMI yang disimpan dalam escrow."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.loan/escrowbalance/escrowpmibalance/
 ---
 ## EscrowBalance.EscrowPMIBalance property
 
-Mendapat atau mengatur saldo PMI yang disimpan di escrow.
+Mendapatkan atau mengatur saldo PMI yang disimpan dalam escrow.
 
 ```csharp
 public string EscrowPMIBalance { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [EscrowBalance](../)
-* ruang nama [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* perakitan [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

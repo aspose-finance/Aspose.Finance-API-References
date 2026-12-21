@@ -1,23 +1,23 @@
 ---
-title: InvestmentTransaction.TradeDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentTransaction Properti. Mendapatkan atau menetapkan tanggal perdagangan untuk pemecahan saham hari pencatatan.
+title: "TradeDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal perdagangan untuk hari pencatatan pemisahan saham."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.investment/investmenttransaction/tradedate/
 ---
 ## InvestmentTransaction.TradeDate property
 
-Mendapatkan atau menetapkan tanggal perdagangan, untuk pemecahan saham, hari pencatatan.
+Mendapatkan atau mengatur tanggal perdagangan, untuk pemecahan saham, hari pencatatan.
 
 ```csharp
 public string TradeDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentTransaction](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

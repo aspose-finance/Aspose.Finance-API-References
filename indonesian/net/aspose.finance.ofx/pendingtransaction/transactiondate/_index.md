@@ -1,23 +1,23 @@
 ---
-title: PendingTransaction.TransactionDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PendingTransaction Properti. Mendapat atau menetapkan tanggal dimulainya transaksi.
+title: "TransactionDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal transaksi dimulai."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx/pendingtransaction/transactiondate/
 ---
 ## PendingTransaction.TransactionDate property
 
-Mendapat atau menetapkan tanggal dimulainya transaksi.
+Mendapatkan atau mengatur tanggal transaksi dimulai.
 
 ```csharp
 public string TransactionDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PendingTransaction](../)
-* ruang nama [Aspose.Finance.Ofx](../../pendingtransaction/)
-* perakitan [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

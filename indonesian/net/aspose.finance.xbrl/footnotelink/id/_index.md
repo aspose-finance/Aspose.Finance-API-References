@@ -1,23 +1,23 @@
 ---
-title: FootnoteLink.Id
-second_title: Aspose.Finance untuk Referensi .NET API
-description: FootnoteLink Properti. Mendapat atau mengatur id.
+title: "Id"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur id."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/footnotelink/id/
 ---
 ## FootnoteLink.Id property
 
-Mendapat atau mengatur id.
+Mendapatkan atau mengatur id.
 
 ```csharp
 public string Id { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [FootnoteLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../footnotelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [FootnoteLink](../../footnotelink)
+* namespace [Aspose.Finance.Xbrl](../../footnotelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

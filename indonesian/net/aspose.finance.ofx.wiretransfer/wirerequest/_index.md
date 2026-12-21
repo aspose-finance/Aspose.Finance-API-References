@@ -1,14 +1,14 @@
 ---
-title: Class WireRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.WireTransfer.WireRequest kelas. Kelas permintaan transfer kawat.
+title: "WireRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas permintaan transfer wire."
 type: docs
 weight: 6410
 url: /id/net/aspose.finance.ofx.wiretransfer/wirerequest/
 ---
 ## WireRequest class
 
-Kelas permintaan transfer kawat.
+Kelas permintaan transfer wire.
 
 ```csharp
 public class WireRequest : AbstractWireRequest
@@ -16,25 +16,25 @@ public class WireRequest : AbstractWireRequest
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [WireRequest](wirerequest/)() | Menginisialisasi instance baru dari`WireRequest` kelas. |
+| [WireRequest](wirerequest)() | Menginisialisasi instance baru dari kelas [`WireRequest`](../wirerequest). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wirerequest/bankaccountfrom/) { get; set; } | Mendapat atau mengatur dari[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [DueDate](../../aspose.finance.ofx.wiretransfer/wirerequest/duedate/) { get; set; } | Mendapat atau menetapkan Tanggal terjadi. |
-| [PaymentInstruction](../../aspose.finance.ofx.wiretransfer/wirerequest/paymentinstruction/) { get; set; } | Mendapat atau mengatur instruksi pembayaran. |
-| [TransferAmount](../../aspose.finance.ofx.wiretransfer/wirerequest/transferamount/) { get; set; } | Mendapat atau menetapkan jumlah transfer. |
-| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wirerequest/wirebeneficiary/) { get; set; } | Mendapat atau menyetel[`WireBeneficiary`](./wirebeneficiary/) . |
-| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wirerequest/wiredestinationbank/) { get; set; } | Mendapat atau menyetel[`WireDestinationBank`](./wiredestinationbank/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.wiretransfer/wirerequest/bankaccountfrom) { get; set; } | Mendapatkan atau mengatur nilai from dari [`BankAccount`](../../aspose.finance.ofx/bankaccount). |
+| [DueDate](../../aspose.finance.ofx.wiretransfer/wirerequest/duedate) { get; set; } | Mendapatkan atau mengatur Tanggal terjadinya. |
+| [PaymentInstruction](../../aspose.finance.ofx.wiretransfer/wirerequest/paymentinstruction) { get; set; } | Mendapatkan atau mengatur instruksi pembayaran. |
+| [TransferAmount](../../aspose.finance.ofx.wiretransfer/wirerequest/transferamount) { get; set; } | Mendapatkan atau mengatur jumlah transfer. |
+| [WireBeneficiary](../../aspose.finance.ofx.wiretransfer/wirerequest/wirebeneficiary) { get; set; } | Mendapatkan atau mengatur [`WireBeneficiary`](./wirebeneficiary). |
+| [WireDestinationBank](../../aspose.finance.ofx.wiretransfer/wirerequest/wiredestinationbank) { get; set; } | Mendapatkan atau mengatur [`WireDestinationBank`](./wiredestinationbank). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractWireRequest](../abstractwirerequest/)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractWireRequest](../abstractwirerequest)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../aspose.finance.ofx.wiretransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

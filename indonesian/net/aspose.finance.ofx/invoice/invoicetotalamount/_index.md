@@ -1,23 +1,23 @@
 ---
-title: Invoice.InvoiceTotalAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Invoice Properti. Mendapat atau menetapkan jumlah total tagihan.
+title: "InvoiceTotalAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur total jumlah faktur."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx/invoice/invoicetotalamount/
 ---
 ## Invoice.InvoiceTotalAmount property
 
-Mendapat atau menetapkan jumlah total tagihan.
+Mendapatkan atau mengatur total jumlah faktur.
 
 ```csharp
 public string InvoiceTotalAmount { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Invoice](../)
-* ruang nama [Aspose.Finance.Ofx](../../invoice/)
-* perakitan [Aspose.Finance](../../../)
+* class [Invoice](../../invoice)
+* namespace [Aspose.Finance.Ofx](../../invoice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

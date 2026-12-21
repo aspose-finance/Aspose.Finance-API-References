@@ -1,24 +1,24 @@
 ---
-title: PresentmentMailTransactionRequest.PresentmentMailRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentMailTransactionRequest Properti. Mendapat atau menyetelPresentmentMailRequest .
+title: "PresentmentMailRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentMailRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest/presentmentmailrequest/
 ---
 ## PresentmentMailTransactionRequest.PresentmentMailRequest property
 
-Mendapat atau menyetel`PresentmentMailRequest` .
+Mendapatkan atau mengatur `PresentmentMailRequest`.
 
 ```csharp
 public PresentmentMailRequest PresentmentMailRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentMailRequest](../../presentmentmailrequest/)
-* class [PresentmentMailTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentMailRequest](../../presentmentmailrequest)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

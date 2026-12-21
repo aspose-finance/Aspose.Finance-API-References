@@ -1,24 +1,24 @@
 ---
-title: OfxRequestDocument.ProfileRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OfxRequestDocument Properti. Mendapat atau menyetelProfileRequestMessageSetV1 .
+title: "ProfileRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ProfileRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1."
 type: docs
 weight: 120
 url: /id/net/aspose.finance.ofx/ofxrequestdocument/profilerequestmessagesetv1/
 ---
 ## OfxRequestDocument.ProfileRequestMessageSetV1 property
 
-Mendapat atau menyetel`ProfileRequestMessageSetV1` .
+Mendapatkan atau mengatur `ProfileRequestMessageSetV1`.
 
 ```csharp
 public ProfileRequestMessageSetV1 ProfileRequestMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ProfileRequestMessageSetV1](../../profilerequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* ruang nama [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* perakitan [Aspose.Finance](../../../)
+* class [ProfileRequestMessageSetV1](../../profilerequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

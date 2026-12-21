@@ -1,23 +1,23 @@
 ---
-title: PresentmentBillInfo.AmountDue
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau menetapkan jumlah pembayaran penuh yang jatuh tempo.
+title: "AmountDue"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah pembayaran penuh yang harus dibayar."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/amountdue/
 ---
 ## PresentmentBillInfo.AmountDue property
 
-Mendapat atau menetapkan jumlah pembayaran penuh yang jatuh tempo.
+Mendapatkan atau mengatur jumlah pembayaran penuh yang harus dibayar.
 
 ```csharp
 public string AmountDue { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

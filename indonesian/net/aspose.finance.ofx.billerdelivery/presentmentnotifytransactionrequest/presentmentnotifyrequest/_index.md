@@ -1,24 +1,24 @@
 ---
-title: PresentmentNotifyTransactionRequest.PresentmentNotifyRequest
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentNotifyTransactionRequest Properti. Mendapat atau menyetelPresentmentNotifyRequest .
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur PresentmentNotifyRequestaspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifyrequest."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionrequest/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyTransactionRequest.PresentmentNotifyRequest property
 
-Mendapat atau menyetel`PresentmentNotifyRequest` .
+Mendapatkan atau mengatur `PresentmentNotifyRequest`.
 
 ```csharp
 public PresentmentNotifyRequest PresentmentNotifyRequest { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentNotifyRequest](../../presentmentnotifyrequest/)
-* class [PresentmentNotifyTransactionRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentNotifyRequest](../../presentmentnotifyrequest)
+* class [PresentmentNotifyTransactionRequest](../../presentmentnotifytransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

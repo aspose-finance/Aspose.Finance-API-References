@@ -1,23 +1,23 @@
 ---
-title: ImageMessageSetV1.ImageMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ImageMessageSetV1 konstruktor. Menginisialisasi instance baru dariImageMessageSetV1 kelas.
+title: "ImageMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas ImageMessageSetV1aspose.finance.ofx.profile/imagemessagesetv1."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.profile/imagemessagesetv1/imagemessagesetv1/
 ---
 ## ImageMessageSetV1 constructor
 
-Menginisialisasi instance baru dari[`ImageMessageSetV1`](../) kelas.
+Menginisialisasi instance baru dari kelas [`ImageMessageSetV1`](../../imagemessagesetv1).
 
 ```csharp
 public ImageMessageSetV1()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ImageMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [ImageMessageSetV1](../../imagemessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

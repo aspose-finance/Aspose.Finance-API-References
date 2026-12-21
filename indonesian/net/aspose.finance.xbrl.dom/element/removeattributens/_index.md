@@ -1,32 +1,32 @@
 ---
-title: Element.RemoveAttributeNS
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Element metode. Menghapus atribut dengan nama lokal dan URI namespace.
+title: "RemoveAttributeNS"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menghapus atribut berdasarkan nama lokal dan namespace URI."
 type: docs
 weight: 140
 url: /id/net/aspose.finance.xbrl.dom/element/removeattributens/
 ---
 ## Element.RemoveAttributeNS method
 
-Menghapus atribut dengan nama lokal dan URI namespace.
+Menghapus atribut berdasarkan nama lokal dan namespace URI.
 
 ```csharp
 public bool RemoveAttributeNS(string namespaceURI, string localName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| namespaceURI | String | URI namespace atribut. |
+| namespaceURI | String | URI ruang nama atribut. |
 | localName | String | Nama lokal atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembalian
 
-Benar jika menemukan dan menghapus atribut, jika tidak salah.
+True jika menemukan dan menghapus atribut, jika tidak false.
 
-### Lihat juga
+### Lihat Juga
 
-* class [Element](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../element/)
-* perakitan [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

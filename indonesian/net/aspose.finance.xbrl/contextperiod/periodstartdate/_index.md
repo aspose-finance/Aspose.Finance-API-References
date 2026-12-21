@@ -1,23 +1,23 @@
 ---
-title: ContextPeriod.PeriodStartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextPeriod Properti. Mendapat atau menetapkan tanggal mulai periode.
+title: "PeriodStartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai periode."
 type: docs
 weight: 40
 url: /id/net/aspose.finance.xbrl/contextperiod/periodstartdate/
 ---
 ## ContextPeriod.PeriodStartDate property
 
-Mendapat atau menetapkan tanggal mulai periode.
+Mendapatkan atau mengatur tanggal mulai periode.
 
 ```csharp
 public DateTime PeriodStartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ContextPeriod](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextperiod/)
-* perakitan [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

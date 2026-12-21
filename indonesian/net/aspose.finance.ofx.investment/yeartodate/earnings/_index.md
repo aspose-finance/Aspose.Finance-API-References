@@ -1,24 +1,24 @@
 ---
-title: YearToDate.Earnings
-second_title: Aspose.Finance untuk Referensi .NET API
-description: YearToDate Properti. Mendapat atau menyetelEarnings .
+title: "Earnings"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur Earningsaspose.finance.ofx.investment/yeartodate/earnings."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/yeartodate/earnings/
 ---
 ## YearToDate.Earnings property
 
-Mendapat atau menyetel`Earnings` .
+Mendapatkan atau mengatur `Earnings`.
 
 ```csharp
 public Earnings Earnings { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Earnings](../../earnings/)
-* class [YearToDate](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* perakitan [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

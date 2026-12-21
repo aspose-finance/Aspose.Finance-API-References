@@ -1,24 +1,24 @@
 ---
-title: StatementResponse.PendingTransactionList
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementResponse Properti. Mendapat atau mengatur dariPendingTransactionList .
+title: "PendingTransactionList"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai from dari PendingTransactionListaspose.finance.ofx.bank/statementresponse/pendingtransactionlist."
 type: docs
 weight: 110
 url: /id/net/aspose.finance.ofx.bank/statementresponse/pendingtransactionlist/
 ---
 ## StatementResponse.PendingTransactionList property
 
-Mendapat atau mengatur dari`PendingTransactionList` .
+Mendapatkan atau mengatur from dari `PendingTransactionList`.
 
 ```csharp
 public PendingTransactionList PendingTransactionList { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PendingTransactionList](../../../aspose.finance.ofx/pendingtransactionlist/)
-* class [StatementResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [PendingTransactionList](../../../aspose.finance.ofx/pendingtransactionlist)
+* class [StatementResponse](../../statementresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

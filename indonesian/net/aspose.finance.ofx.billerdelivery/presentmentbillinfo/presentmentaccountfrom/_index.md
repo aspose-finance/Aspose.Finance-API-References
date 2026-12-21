@@ -1,24 +1,24 @@
 ---
-title: PresentmentBillInfo.PresentmentAccountFrom
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PresentmentBillInfo Properti. Mendapat atau mengatur dariPresentmentAccount .
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nilai from dari PresentmentAccountaspose.finance.ofx/presentmentaccount."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentaccountfrom/
 ---
 ## PresentmentBillInfo.PresentmentAccountFrom property
 
-Mendapat atau mengatur dari[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/) .
+Mendapatkan atau mengatur nilai from dari [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount/)
-* class [PresentmentBillInfo](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

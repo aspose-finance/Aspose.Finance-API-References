@@ -1,23 +1,23 @@
 ---
-title: GeneralSecurityInfo.Rating
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GeneralSecurityInfo Properti. Mendapat atau menetapkan peringkat.
+title: "Peringkat"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur peringkat."
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx.securitieslist/generalsecurityinfo/rating/
 ---
 ## GeneralSecurityInfo.Rating property
 
-Mendapat atau menetapkan peringkat.
+Mendapatkan atau mengatur peringkat.
 
 ```csharp
 public string Rating { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GeneralSecurityInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [GeneralSecurityInfo](../../generalsecurityinfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../generalsecurityinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,24 +1,24 @@
 ---
-title: ContextPeriod.PeriodType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ContextPeriod Properti. Mendapat atau menyetel jenis periode konteks.
+title: "PeriodType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe periode konteks."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.xbrl/contextperiod/periodtype/
 ---
 ## ContextPeriod.PeriodType property
 
-Mendapat atau menyetel jenis periode konteks.
+Mendapatkan atau mengatur tipe periode konteks.
 
 ```csharp
 public ContextPeriodType PeriodType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* ruang nama [Aspose.Finance.Xbrl](../../contextperiod/)
-* perakitan [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,23 +1,23 @@
 ---
-title: Node.NodeType
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Node Properti. Mendapat tipe node.
+title: "NodeType"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan tipe node."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.xbrl.dom/node/nodetype/
 ---
 ## Node.NodeType property
 
-Mendapat tipe node.
+Mendapatkan tipe node.
 
 ```csharp
 public ushort NodeType { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Node](../)
-* ruang nama [Aspose.Finance.Xbrl.Dom](../../node/)
-* perakitan [Aspose.Finance](../../../)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

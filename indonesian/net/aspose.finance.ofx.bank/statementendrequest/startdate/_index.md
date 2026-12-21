@@ -1,23 +1,23 @@
 ---
-title: StatementEndRequest.StartDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StatementEndRequest Properti. Mendapat atau menetapkan tanggal mulai untuk informasi penutupan pernyataan.
+title: "StartDate"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal mulai untuk informasi penutupan pernyataan."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx.bank/statementendrequest/startdate/
 ---
 ## StatementEndRequest.StartDate property
 
-Mendapat atau menetapkan tanggal mulai untuk informasi penutupan pernyataan.
+Mendapatkan atau mengatur tanggal mulai untuk informasi penutupan pernyataan.
 
 ```csharp
 public string StartDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StatementEndRequest](../)
-* ruang nama [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

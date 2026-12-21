@@ -1,23 +1,23 @@
 ---
-title: BillDetailTable.BillDetailTable
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillDetailTable konstruktor. Menginisialisasi instance baru dariBillDetailTable kelas.
+title: "BillDetailTable"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari BillDetailTableaspose.finance.ofx.billerdelivery/billdetailtable class."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtable/
 ---
 ## BillDetailTable constructor
 
-Menginisialisasi instance baru dari[`BillDetailTable`](../) kelas.
+Menginisialisasi instance baru dari [`BillDetailTable`](../../billdetailtable) class.
 
 ```csharp
 public BillDetailTable()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillDetailTable](../)
-* ruang nama [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillDetailTable](../../billdetailtable)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billdetailtable)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

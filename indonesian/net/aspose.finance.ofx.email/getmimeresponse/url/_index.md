@@ -1,23 +1,23 @@
 ---
-title: GetMimeResponse.Url
-second_title: Aspose.Finance untuk Referensi .NET API
-description: GetMimeResponse Properti. Mendapat atau menyetel URL.
+title: "Url"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur URL."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.email/getmimeresponse/url/
 ---
 ## GetMimeResponse.Url property
 
-Mendapat atau menyetel URL.
+Mendapatkan atau mengatur URL.
 
 ```csharp
 public string Url { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [GetMimeResponse](../)
-* ruang nama [Aspose.Finance.Ofx.Email](../../getmimeresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [GetMimeResponse](../../getmimeresponse)
+* namespace [Aspose.Finance.Ofx.Email](../../getmimeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

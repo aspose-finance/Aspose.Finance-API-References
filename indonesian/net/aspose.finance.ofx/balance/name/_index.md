@@ -1,23 +1,23 @@
 ---
-title: Balance.Name
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Balance Properti. Mendapat atau menetapkan nama saldo
+title: "Nama"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur nama saldo"
 type: docs
 weight: 60
 url: /id/net/aspose.finance.ofx/balance/name/
 ---
 ## Balance.Name property
 
-Mendapat atau menetapkan nama saldo
+Mendapatkan atau mengatur nama saldo
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Balance](../)
-* ruang nama [Aspose.Finance.Ofx](../../balance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

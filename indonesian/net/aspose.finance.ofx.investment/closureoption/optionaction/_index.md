@@ -1,24 +1,24 @@
 ---
-title: ClosureOption.OptionAction
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ClosureOption Properti. Mendapat atau menyetel jenis tindakan opsi.
+title: "OptionAction"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tipe aksi opsi."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.investment/closureoption/optionaction/
 ---
 ## ClosureOption.OptionAction property
 
-Mendapat atau menyetel jenis tindakan opsi.
+Mendapatkan atau mengatur tipe aksi opsi.
 
 ```csharp
 public OptionActionEnum OptionAction { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* enum [OptionActionEnum](../../optionactionenum/)
-* class [ClosureOption](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../closureoption/)
-* perakitan [Aspose.Finance](../../../)
+* enum [OptionActionEnum](../../optionactionenum)
+* class [ClosureOption](../../closureoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../closureoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

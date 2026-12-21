@@ -1,23 +1,23 @@
 ---
-title: BillPayMessageSetV1.TransferDefaultDaysToPay
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BillPayMessageSetV1 Properti. Mendapatkan atau menyetel jumlah hari default untuk membayar melalui transfer.
+title: "TransferDefaultDaysToPay"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur jumlah hari default untuk membayar melalui transfer."
 type: docs
 weight: 200
 url: /id/net/aspose.finance.ofx.profile/billpaymessagesetv1/transferdefaultdaystopay/
 ---
 ## BillPayMessageSetV1.TransferDefaultDaysToPay property
 
-Mendapatkan atau menyetel jumlah hari default untuk membayar melalui transfer.
+Mendapatkan atau mengatur jumlah hari default untuk membayar melalui transfer.
 
 ```csharp
 public string TransferDefaultDaysToPay { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BillPayMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

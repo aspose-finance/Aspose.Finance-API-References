@@ -1,23 +1,23 @@
 ---
-title: OptionInfo.StrikePrice
-second_title: Aspose.Finance untuk Referensi .NET API
-description: OptionInfo Properti. Mendapatkan atau menetapkan harga kesepakatan.
+title: "StrikePrice"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur harga strike."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.securitieslist/optioninfo/strikeprice/
 ---
 ## OptionInfo.StrikePrice property
 
-Mendapatkan atau menetapkan harga kesepakatan.
+Mendapatkan atau mengatur harga strike.
 
 ```csharp
 public string StrikePrice { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [OptionInfo](../)
-* ruang nama [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [OptionInfo](../../optioninfo)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../optioninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

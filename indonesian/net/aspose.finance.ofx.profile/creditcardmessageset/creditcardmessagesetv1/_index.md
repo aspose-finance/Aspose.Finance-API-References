@@ -1,24 +1,24 @@
 ---
-title: CreditcardMessageSet.CreditcardMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: CreditcardMessageSet Properti. Mendapat atau menyetelCreditcardMessageSetV1 .
+title: "CreditcardMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur CreditcardMessageSetV1aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.profile/creditcardmessageset/creditcardmessagesetv1/
 ---
 ## CreditcardMessageSet.CreditcardMessageSetV1 property
 
-Mendapat atau menyetel`CreditcardMessageSetV1` .
+Mendapatkan atau mengatur `CreditcardMessageSetV1`.
 
 ```csharp
 public CreditcardMessageSetV1 CreditcardMessageSetV1 { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [CreditcardMessageSetV1](../../creditcardmessagesetv1/)
-* class [CreditcardMessageSet](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../creditcardmessageset/)
-* perakitan [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* class [CreditcardMessageSet](../../creditcardmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

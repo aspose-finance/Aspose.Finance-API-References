@@ -1,23 +1,23 @@
 ---
-title: LoanPaymentAmount.LoanPaymentAmount
-second_title: Aspose.Finance untuk Referensi .NET API
-description: LoanPaymentAmount konstruktor. Menginisialisasi instance baru dariLoanPaymentAmount kelas.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Menginisialisasi instance baru dari kelas LoanPaymentAmountaspose.finance.ofx/loanpaymentamount."
 type: docs
 weight: 10
 url: /id/net/aspose.finance.ofx/loanpaymentamount/loanpaymentamount/
 ---
 ## LoanPaymentAmount constructor
 
-Menginisialisasi instance baru dari[`LoanPaymentAmount`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LoanPaymentAmount`](../../loanpaymentamount).
 
 ```csharp
 public LoanPaymentAmount()
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [LoanPaymentAmount](../)
-* ruang nama [Aspose.Finance.Ofx](../../loanpaymentamount/)
-* perakitan [Aspose.Finance](../../../)
+* class [LoanPaymentAmount](../../loanpaymentamount)
+* namespace [Aspose.Finance.Ofx](../../loanpaymentamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

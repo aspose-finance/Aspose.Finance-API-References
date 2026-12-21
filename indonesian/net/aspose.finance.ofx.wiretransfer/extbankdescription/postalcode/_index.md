@@ -1,23 +1,23 @@
 ---
-title: ExtBankDescription.PostalCode
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ExtBankDescription Properti. Mendapat atau menyetel kode pos bank.
+title: "KodePos"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur kode pos bank."
 type: docs
 weight: 100
 url: /id/net/aspose.finance.ofx.wiretransfer/extbankdescription/postalcode/
 ---
 ## ExtBankDescription.PostalCode property
 
-Mendapat atau menyetel kode pos bank.
+Mendapatkan atau mengatur kode pos bank.
 
 ```csharp
 public string PostalCode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ExtBankDescription](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* perakitan [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

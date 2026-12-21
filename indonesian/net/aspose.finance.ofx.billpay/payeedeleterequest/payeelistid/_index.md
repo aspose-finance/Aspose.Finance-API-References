@@ -1,23 +1,23 @@
 ---
-title: PayeeDeleteRequest.PayeeListId
-second_title: Aspose.Finance untuk Referensi .NET API
-description: PayeeDeleteRequest Properti. Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini.
+title: "PayeeListId"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.ofx.billpay/payeedeleterequest/payeelistid/
 ---
 ## PayeeDeleteRequest.PayeeListId property
 
-Mendapat atau menyetel ID catatan yang ditetapkan server untuk catatan penerima pembayaran ini.
+Mendapatkan atau mengatur ID catatan yang diberikan server untuk catatan penerima ini.
 
 ```csharp
 public string PayeeListId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [PayeeDeleteRequest](../)
-* ruang nama [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest/)
-* perakitan [Aspose.Finance](../../../)
+* class [PayeeDeleteRequest](../../payeedeleterequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeedeleterequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

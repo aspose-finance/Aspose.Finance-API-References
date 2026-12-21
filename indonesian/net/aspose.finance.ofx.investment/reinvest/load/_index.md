@@ -1,23 +1,23 @@
 ---
-title: Reinvest.Load
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Reinvest Properti. Mendapat atau menyetel beban pada transaksi.
+title: "Muat"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur beban pada transaksi."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx.investment/reinvest/load/
 ---
 ## Reinvest.Load property
 
-Mendapat atau menyetel beban pada transaksi.
+Mendapatkan atau mengatur beban pada transaksi.
 
 ```csharp
 public string Load { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Reinvest](../)
-* ruang nama [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* perakitan [Aspose.Finance](../../../)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

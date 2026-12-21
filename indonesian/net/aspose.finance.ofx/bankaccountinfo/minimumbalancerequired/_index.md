@@ -1,23 +1,23 @@
 ---
-title: BankAccountInfo.MinimumBalanceRequired
-second_title: Aspose.Finance untuk Referensi .NET API
-description: BankAccountInfo Properti. Mendapat atau menetapkan saldo minimum yang diperlukan untuk menghindari biaya layanan.
+title: "MinimumBalanceRequired"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur saldo minimum yang diperlukan untuk menghindari biaya layanan."
 type: docs
 weight: 70
 url: /id/net/aspose.finance.ofx/bankaccountinfo/minimumbalancerequired/
 ---
 ## BankAccountInfo.MinimumBalanceRequired property
 
-Mendapat atau menetapkan saldo minimum yang diperlukan untuk menghindari biaya layanan.
+Mendapatkan atau mengatur saldo minimum yang diperlukan untuk menghindari biaya layanan.
 
 ```csharp
 public string MinimumBalanceRequired { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [BankAccountInfo](../)
-* ruang nama [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

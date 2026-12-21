@@ -1,14 +1,14 @@
 ---
-title: Class SignupRequestMessageSetV1
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.SignupRequestMessageSetV1 kelas. Pesan permintaan pendaftaran menetapkan kelas versi 1.
+title: "SignupRequestMessageSetV1"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Kelas set pesan permintaan pendaftaran versi 1."
 type: docs
 weight: 5710
 url: /id/net/aspose.finance.ofx/signuprequestmessagesetv1/
 ---
 ## SignupRequestMessageSetV1 class
 
-Pesan permintaan pendaftaran menetapkan kelas versi 1.
+Kelas set pesan permintaan pendaftaran versi 1.
 
 ```csharp
 public class SignupRequestMessageSetV1 : AbstractRequestMessageSet
@@ -16,25 +16,25 @@ public class SignupRequestMessageSetV1 : AbstractRequestMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SignupRequestMessageSetV1](signuprequestmessagesetv1/)() | Menginisialisasi instance baru dari`SignupRequestMessageSetV1` kelas. |
+| [SignupRequestMessageSetV1](signuprequestmessagesetv1)() | Menginisialisasi instance baru dari kelas [`SignupRequestMessageSetV1`](../signuprequestmessagesetv1). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AccountInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`AccountInfoTransactionRequest`](../../aspose.finance.ofx.signup/accountinfotransactionrequest/) . |
-| [AccountSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`AccountSyncRequest`](../../aspose.finance.ofx.signup/accountsyncrequest/) . |
-| [AccountTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accounttransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`AccountTransactionRequest`](../../aspose.finance.ofx.signup/accounttransactionrequest/) . |
-| [ChangeUserInfoSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfosyncrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`ChangeUserInfoSyncRequest`](../../aspose.finance.ofx.signup/changeuserinfosyncrequest/) . |
-| [ChangeUserInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfotransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`ChangeUserInfoTransactionRequest`](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest/) . |
-| [EnrollTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/enrolltransactionrequests/) { get; set; } | Mendapat atau menyetel koleksi dari[`EnrollTransactionRequest`](../../aspose.finance.ofx.signup/enrolltransactionrequest/) . |
+| [AccountInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountinfotransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`AccountInfoTransactionRequest`](../../aspose.finance.ofx.signup/accountinfotransactionrequest). |
+| [AccountSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accountsyncrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`AccountSyncRequest`](../../aspose.finance.ofx.signup/accountsyncrequest). |
+| [AccountTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/accounttransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`AccountTransactionRequest`](../../aspose.finance.ofx.signup/accounttransactionrequest). |
+| [ChangeUserInfoSyncRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfosyncrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`ChangeUserInfoSyncRequest`](../../aspose.finance.ofx.signup/changeuserinfosyncrequest). |
+| [ChangeUserInfoTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/changeuserinfotransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`ChangeUserInfoTransactionRequest`](../../aspose.finance.ofx.signup/changeuserinfotransactionrequest). |
+| [EnrollTransactionRequests](../../aspose.finance.ofx/signuprequestmessagesetv1/enrolltransactionrequests) { get; set; } | Mendapatkan atau mengatur koleksi [`EnrollTransactionRequest`](../../aspose.finance.ofx.signup/enrolltransactionrequest). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractRequestMessageSet](../abstractrequestmessageset/)
-* ruang nama [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractRequestMessageSet](../abstractrequestmessageset)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

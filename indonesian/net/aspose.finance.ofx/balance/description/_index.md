@@ -1,23 +1,23 @@
 ---
-title: Balance.Description
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Balance Properti. Mendapat atau mengatur deskripsi saldo.
+title: "Deskripsi"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur deskripsi saldo."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/balance/description/
 ---
 ## Balance.Description property
 
-Mendapat atau mengatur deskripsi saldo.
+Mendapatkan atau mengatur deskripsi saldo.
 
 ```csharp
 public string Description { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [Balance](../)
-* ruang nama [Aspose.Finance.Ofx](../../balance/)
-* perakitan [Aspose.Finance](../../../)
+* class [Balance](../../balance)
+* namespace [Aspose.Finance.Ofx](../../balance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

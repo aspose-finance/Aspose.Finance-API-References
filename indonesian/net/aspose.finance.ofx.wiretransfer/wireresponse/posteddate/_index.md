@@ -1,23 +1,23 @@
 ---
-title: WireResponse.PostedDate
-second_title: Aspose.Finance untuk Referensi .NET API
-description: WireResponse Properti. Mendapat atau menetapkan tanggal sebenarnya dari transfer.
+title: "TanggalPosting"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur tanggal aktual transfer."
 type: docs
 weight: 80
 url: /id/net/aspose.finance.ofx.wiretransfer/wireresponse/posteddate/
 ---
 ## WireResponse.PostedDate property
 
-Mendapat atau menetapkan tanggal sebenarnya dari transfer.
+Mendapatkan atau mengatur tanggal aktual transfer.
 
 ```csharp
 public string PostedDate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [WireResponse](../)
-* ruang nama [Aspose.Finance.Ofx.WireTransfer](../../wireresponse/)
-* perakitan [Aspose.Finance](../../../)
+* class [WireResponse](../../wireresponse)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../wireresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

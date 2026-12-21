@@ -1,23 +1,23 @@
 ---
-title: StopCheckProfile.CanUseRange
-second_title: Aspose.Finance untuk Referensi .NET API
-description: StopCheckProfile Properti. Mendapat atau menyetel apakah dapat menghentikan serangkaian pemeriksaan.
+title: "CanUseRange"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah dapat menghentikan rentang cek."
 type: docs
 weight: 30
 url: /id/net/aspose.finance.ofx.profile/stopcheckprofile/canuserange/
 ---
 ## StopCheckProfile.CanUseRange property
 
-Mendapat atau menyetel apakah dapat menghentikan serangkaian pemeriksaan.
+Mendapatkan atau mengatur apakah dapat menghentikan rentang cek.
 
 ```csharp
 public bool CanUseRange { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [StopCheckProfile](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../stopcheckprofile/)
-* perakitan [Aspose.Finance](../../../)
+* class [StopCheckProfile](../../stopcheckprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../stopcheckprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

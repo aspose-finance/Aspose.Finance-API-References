@@ -1,14 +1,14 @@
 ---
-title: Class ProfileMessageSet
-second_title: Aspose.Finance untuk Referensi .NET API
-description: Aspose.Finance.Ofx.Profile.ProfileMessageSet kelas. Kumpulan pesan profil.
+title: "ProfileMessageSet"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Set pesan profil."
 type: docs
 weight: 4700
 url: /id/net/aspose.finance.ofx.profile/profilemessageset/
 ---
 ## ProfileMessageSet class
 
-Kumpulan pesan profil.
+Set pesan profil.
 
 ```csharp
 public class ProfileMessageSet : AbstractMessageSet
@@ -16,20 +16,20 @@ public class ProfileMessageSet : AbstractMessageSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileMessageSet](profilemessageset/)() | Menginisialisasi instance baru dari`ProfileMessageSet` kelas. |
+| [ProfileMessageSet](profilemessageset)() | Menginisialisasi sebuah instance baru dari kelas [`ProfileMessageSet`](../profilemessageset). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1/) { get; set; } | Mendapat atau menyetel koleksi dari[`ProfileMessageSetV1`](./profilemessagesetv1/) . |
+| [ProfileMessageSetV1](../../aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1) { get; set; } | Mendapatkan atau mengatur koleksi [`ProfileMessageSetV1`](./profilemessagesetv1). |
 
-### Lihat juga
+### Lihat Juga
 
-* class [AbstractMessageSet](../abstractmessageset/)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* perakitan [Aspose.Finance](../../)
+* class [AbstractMessageSet](../abstractmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

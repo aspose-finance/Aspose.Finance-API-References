@@ -1,24 +1,24 @@
 ---
-title: ReferenceLink.ReferenceArcs
-second_title: Aspose.Finance untuk Referensi .NET API
-description: ReferenceLink Properti. Mendapat koleksiReferenceArc .
+title: "ReferenceArcs"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan koleksi ReferenceArcaspose.finance.xbrl/referencearc."
 type: docs
 weight: 20
 url: /id/net/aspose.finance.xbrl/referencelink/referencearcs/
 ---
 ## ReferenceLink.ReferenceArcs property
 
-Mendapat koleksi[`ReferenceArc`](../../referencearc/) .
+Mendapatkan koleksi [`ReferenceArc`](../../referencearc).
 
 ```csharp
 public List<ReferenceArc> ReferenceArcs { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [ReferenceArc](../../referencearc/)
-* class [ReferenceLink](../)
-* ruang nama [Aspose.Finance.Xbrl](../../referencelink/)
-* perakitan [Aspose.Finance](../../../)
+* class [ReferenceArc](../../referencearc)
+* class [ReferenceLink](../../referencelink)
+* namespace [Aspose.Finance.Xbrl](../../referencelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

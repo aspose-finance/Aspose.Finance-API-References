@@ -1,23 +1,23 @@
 ---
-title: SignonInfo.Special
-second_title: Aspose.Finance untuk Referensi .NET API
-description: SignonInfo Properti. Mendapat atau mengatur apakah karakter khusus diperbolehkan di atas karakter tersebut.
+title: "Spesial"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur apakah karakter khusus diizinkan selain karakter tersebut."
 type: docs
 weight: 170
 url: /id/net/aspose.finance.ofx.profile/signoninfo/special/
 ---
 ## SignonInfo.Special property
 
-Mendapat atau mengatur apakah karakter khusus diperbolehkan di atas karakter tersebut.
+Mendapatkan atau mengatur apakah karakter khusus diizinkan selain karakter tersebut.
 
 ```csharp
 public bool Special { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [SignonInfo](../)
-* ruang nama [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* perakitan [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->

@@ -1,25 +1,25 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentStatementTransactionRequests
-second_title: Aspose.Finance untuk Referensi .NET API
-description: InvestmentStatementRequestMessageSetV1 Properti. Mendapat atau menyetel koleksi dariInvestmentStatementTransactionRequest .
+title: "InvestmentStatementTransactionRequests"
+second_title: "Aspose.Finance untuk .NET Referensi API"
+description: "Mendapatkan atau mengatur koleksi InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest."
 type: docs
 weight: 50
 url: /id/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementTransactionRequests property
 
-Mendapat atau menyetel koleksi dari[`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/) .
+Mendapatkan atau mengatur koleksi [`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest).
 
 ```csharp
 public List<InvestmentStatementTransactionRequest> 
     InvestmentStatementTransactionRequests { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* class [InvestmentStatementTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* ruang nama [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* perakitan [Aspose.Finance](../../../)
+* class [InvestmentStatementTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- JANGAN EDIT: dihasilkan oleh xmldocmd untuk Aspose.Finance.dll -->
