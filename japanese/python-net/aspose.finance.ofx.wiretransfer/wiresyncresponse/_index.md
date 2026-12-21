@@ -32,8 +32,7 @@ The WireSyncResponse type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [token](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/token) | Gets or sets the new synchronization token. |
-| [lost_synchronization](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.
-<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
+| [lost_synchronization](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/lost_synchronization) | Yes if the token in the synchronization request is older than the earliest entry in the server’s history table.In this case, some responses have been lost.<br/>No if the token in the synchronization request is newer than or matches a token in the server’s history table. |
 | [bank_account_from](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/bank_account_from) | Gets or sets the from of [BankAccount](/finance/python-net/aspose.finance.ofx/bankaccount). |
 | [ofx_extension](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/ofx_extension) | Gets or sets the [OfxExtensionType](/finance/python-net/aspose.finance.ofx/ofxextensiontype). |
 | [wire_transaction_responses](/finance/python-net/aspose.finance.ofx.wiretransfer/wiresyncresponse/wire_transaction_responses) | Gets or sets the collection of [WireTransactionResponse](/finance/python-net/aspose.finance.ofx.wiretransfer/wiretransactionresponse). |
