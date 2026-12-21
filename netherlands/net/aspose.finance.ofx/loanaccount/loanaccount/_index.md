@@ -1,14 +1,14 @@
 ---
-title: LoanAccount.LoanAccount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccount constructeur. Initialiseert een nieuw exemplaar vanLoanAccount klasse.
+title: "LoanAccount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van LoanAccountaspose.finance.ofx/loanaccount klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/loanaccount/loanaccount/
 ---
 ## LoanAccount constructor
 
-Initialiseert een nieuw exemplaar van[`LoanAccount`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LoanAccount`](../../loanaccount) klasse.
 
 ```csharp
 public LoanAccount()
@@ -16,8 +16,8 @@ public LoanAccount()
 
 ### Zie ook
 
-* class [LoanAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccount/)
-* montage [Aspose.Finance](../../../)
+* class [LoanAccount](../../loanaccount)
+* namespace [Aspose.Finance.Ofx](../../loanaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

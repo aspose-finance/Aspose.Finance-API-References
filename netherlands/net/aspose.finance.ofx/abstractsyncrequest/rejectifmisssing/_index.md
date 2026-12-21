@@ -1,14 +1,14 @@
 ---
-title: AbstractSyncRequest.RejectIfMisssing
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractSyncRequest eigendom. Zo ja verzoeken niet verwerken als clienttoken verouderd is.
+title: "RejectIfMisssing"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Indien ja, verwerk geen verzoeken als het clienttoken verouderd is."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/abstractsyncrequest/rejectifmisssing/
 ---
 ## AbstractSyncRequest.RejectIfMisssing property
 
-Zo ja, verzoeken niet verwerken als clienttoken verouderd is.
+Indien ja, verwerk geen verzoeken als het clienttoken verouderd is.
 
 ```csharp
 public bool RejectIfMisssing { get; set; }
@@ -16,8 +16,8 @@ public bool RejectIfMisssing { get; set; }
 
 ### Zie ook
 
-* class [AbstractSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx](../../abstractsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractSyncRequest](../../abstractsyncrequest)
+* namespace [Aspose.Finance.Ofx](../../abstractsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

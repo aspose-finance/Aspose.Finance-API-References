@@ -1,7 +1,7 @@
 ---
-title: Class OpenOrderBuyDebt
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyDebt klas. Open order koop schuldklasse.
+title: "OpenOrderBuyDebt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order koop schuldklasse."
 type: docs
 weight: 3230
 url: /nl/net/aspose.finance.ofx.investment/openorderbuydebt/
@@ -14,24 +14,24 @@ Open order koop schuldklasse.
 public class OpenOrderBuyDebt : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderBuyDebt](openorderbuydebt/)() | Initialiseert een nieuw exemplaar van`OpenOrderBuyDebt` klasse. |
+| [OpenOrderBuyDebt](openorderbuydebt)() | Initialiseert een nieuw exemplaar van de [`OpenOrderBuyDebt`](../openorderbuydebt) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction/) { get; set; } | Krijgt of stelt in of de schuld op de veiling moet worden gekocht. |
-| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate/) { get; set; } | Haalt of stelt de datum van de veiling in. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
+| [Auction](../../aspose.finance.ofx.investment/openorderbuydebt/auction) { get; set; } | Geeft of stelt in of de schuld moet worden gekocht tijdens de veiling. |
+| [AuctionDate](../../aspose.finance.ofx.investment/openorderbuydebt/auctiondate) { get; set; } | Geeft of stelt de datum van de veiling in. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

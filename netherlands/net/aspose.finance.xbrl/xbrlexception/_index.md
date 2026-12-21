@@ -1,14 +1,14 @@
 ---
-title: Class XbrlException
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.XbrlException klas. De uitzondering die optreedt wanneer de door Aspose.Finance.Xbrl opgegeven fout optreedt.
+title: "XbrlException"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De uitzondering die wordt gegooid wanneer een door Aspose.Finance.Xbrl gespecificeerde fout optreedt."
 type: docs
 weight: 8230
 url: /nl/net/aspose.finance.xbrl/xbrlexception/
 ---
 ## XbrlException class
 
-De uitzondering die optreedt wanneer de door Aspose.Finance.Xbrl opgegeven fout optreedt.
+De uitzondering die wordt gegooid wanneer een door Aspose.Finance.Xbrl gespecificeerde fout optreedt.
 
 ```csharp
 public class XbrlException : ApplicationException
@@ -18,11 +18,11 @@ public class XbrlException : ApplicationException
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl/xbrlexception/code/) { get; } | Vertegenwoordigt aangepaste uitzonderingscode. |
+| [Code](../../aspose.finance.xbrl/xbrlexception/code) { get; } | Vertegenwoordigt aangepaste exceptiecode. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,36 +1,36 @@
 ---
-title: Class LoanTransactionList
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanTransactionList klas. Transactiegegevensverzamelingsklasse leningoverzicht.
+title: "LoanTransactionList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leenverklaring transactiegegevensverzamelingsklasse."
 type: docs
 weight: 4020
 url: /nl/net/aspose.finance.ofx.loan/loantransactionlist/
 ---
 ## LoanTransactionList class
 
-Transactiegegevensverzamelingsklasse leningoverzicht.
+Leenverklaring transactiegegevensverzamelingsklasse.
 
 ```csharp
 public class LoanTransactionList
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanTransactionList](loantransactionlist/)() | Initialiseert een nieuw exemplaar van`LoanTransactionList` klasse. |
+| [LoanTransactionList](loantransactionlist)() | Initialiseert een nieuw exemplaar van de [`LoanTransactionList`](../loantransactionlist) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/loantransactionlist/enddate/) { get; set; } | Haalt de einddatum voor transactiegegevens op of stelt deze in. |
-| [LoanStatementTransactions](../../aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions/) { get; set; } | Haalt of stelt de collectie van[`LoanStatementTransaction`](../loanstatementtransaction/) . |
-| [StartDate](../../aspose.finance.ofx.loan/loantransactionlist/startdate/) { get; set; } | Haalt de startdatum voor transactiegegevens op of stelt deze in. |
+| [EndDate](../../aspose.finance.ofx.loan/loantransactionlist/enddate) { get; set; } | Haalt op of stelt de einddatum voor transactiedata in. |
+| [LoanStatementTransactions](../../aspose.finance.ofx.loan/loantransactionlist/loanstatementtransactions) { get; set; } | Haalt op of stelt de collectie van [`LoanStatementTransaction`](../loanstatementtransaction) in. |
+| [StartDate](../../aspose.finance.ofx.loan/loantransactionlist/startdate) { get; set; } | Haalt op of stelt de startdatum voor transactiedata in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

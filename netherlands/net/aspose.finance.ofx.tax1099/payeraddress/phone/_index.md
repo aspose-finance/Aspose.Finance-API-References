@@ -1,14 +1,14 @@
 ---
-title: PayerAddress.Phone
-second_title: Aspose.Finance voor .NET API-referentie
-description: PayerAddress eigendom. Krijgt of stelt het telefoonnummer van de betaler in.
+title: "Phone"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het telefoonnummer van de betaler in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.tax1099/payeraddress/phone/
 ---
 ## PayerAddress.Phone property
 
-Krijgt of stelt het telefoonnummer van de betaler in.
+Haalt op of stelt het telefoonnummer van de betaler in.
 
 ```csharp
 public string Phone { get; set; }
@@ -16,8 +16,8 @@ public string Phone { get; set; }
 
 ### Zie ook
 
-* class [PayerAddress](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../payeraddress/)
-* montage [Aspose.Finance](../../../)
+* class [PayerAddress](../../payeraddress)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../payeraddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

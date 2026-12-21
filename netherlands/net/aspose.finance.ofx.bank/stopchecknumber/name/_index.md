@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.Name
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckNumber eigendom. Krijgt of stelt de naam of beschrijving van de begunstigde in
+title: "Naam"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de begunstigde naam of beschrijving in"
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.bank/stopchecknumber/name/
 ---
 ## StopCheckNumber.Name property
 
-Krijgt of stelt de naam of beschrijving van de begunstigde in
+Haalt op of stelt de begunstigde naam of beschrijving in
 
 ```csharp
 public string Name { get; set; }
@@ -16,8 +16,8 @@ public string Name { get; set; }
 
 ### Zie ook
 
-* class [StopCheckNumber](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

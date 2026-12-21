@@ -1,14 +1,14 @@
 ---
-title: WebEnroll.WebEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: WebEnroll constructeur. Initialiseert een nieuw exemplaar vanWebEnroll klasse.
+title: "WebEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van WebEnrollaspose.finance.ofx.profile/webenroll klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/webenroll/webenroll/
 ---
 ## WebEnroll constructor
 
-Initialiseert een nieuw exemplaar van[`WebEnroll`](../) klasse.
+Initialiseert een nieuw exemplaar van [`WebEnroll`](../../webenroll) klasse.
 
 ```csharp
 public WebEnroll()
@@ -16,8 +16,8 @@ public WebEnroll()
 
 ### Zie ook
 
-* class [WebEnroll](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../webenroll/)
-* montage [Aspose.Finance](../../../)
+* class [WebEnroll](../../webenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../webenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

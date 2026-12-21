@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.Pinch
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo eigendom. Krijgt of stelt in of de server PINwijzigingsverzoeken ondersteunt.
+title: "Pinch"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt in of de server PIN-wijzigingsverzoeken ondersteunt."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/pinch/
 ---
 ## SignonInfo.Pinch property
 
-Krijgt of stelt in of de server PIN-wijzigingsverzoeken ondersteunt.
+Geeft of stelt in of de server PIN-wijzigingsverzoeken ondersteunt.
 
 ```csharp
 public bool Pinch { get; set; }
@@ -16,8 +16,8 @@ public bool Pinch { get; set; }
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

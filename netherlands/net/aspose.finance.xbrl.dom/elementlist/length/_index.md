@@ -1,14 +1,14 @@
 ---
-title: ElementList.Length
-second_title: Aspose.Finance voor .NET API-referentie
-description: ElementList eigendom. Krijgt het aantal elementen in de lijst.
+title: "Lengte"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het aantal elementen op in de lijst."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl.dom/elementlist/length/
 ---
 ## ElementList.Length property
 
-Krijgt het aantal elementen in de lijst.
+Haalt het aantal elementen op in de lijst.
 
 ```csharp
 public int Length { get; }
@@ -16,8 +16,8 @@ public int Length { get; }
 
 ### Zie ook
 
-* class [ElementList](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../elementlist/)
-* montage [Aspose.Finance](../../../)
+* class [ElementList](../../elementlist)
+* namespace [Aspose.Finance.Xbrl.Dom](../../elementlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

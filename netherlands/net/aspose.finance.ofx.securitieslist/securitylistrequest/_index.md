@@ -1,34 +1,34 @@
 ---
-title: Class SecurityListRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.SecurityListRequest klas. Verzoek beveiligingslijst class
+title: "SecurityListRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beveiligingslijstverzoekklasse"
 type: docs
 weight: 5170
 url: /nl/net/aspose.finance.ofx.securitieslist/securitylistrequest/
 ---
 ## SecurityListRequest class
 
-Verzoek beveiligingslijst class
+Beveiligingslijstverzoekklasse
 
 ```csharp
 public class SecurityListRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SecurityListRequest](securitylistrequest/)() | Initialiseert een nieuw exemplaar van`SecurityListRequest` klasse. |
+| [SecurityListRequest](securitylistrequest)() | Initialiseert een nieuw exemplaar van de [`SecurityListRequest`](../securitylistrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests/) { get; set; } | Haalt of stelt de collectie van[`SecurityRequest`](../securityrequest/) . |
+| [SecurityRequests](../../aspose.finance.ofx.securitieslist/securitylistrequest/securityrequests) { get; set; } | Haalt op of stelt de collectie van [`SecurityRequest`](../securityrequest) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

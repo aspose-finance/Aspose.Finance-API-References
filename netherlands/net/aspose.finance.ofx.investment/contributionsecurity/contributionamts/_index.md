@@ -1,14 +1,14 @@
 ---
-title: ContributionSecurity.ContributionAmts
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContributionSecurity eigendom. Haalt of stelt de collectie vanContributionAmt .
+title: "ContributionAmts"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van ContributionAmtaspose.finance.ofx.investment/contributionamt."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/contributionsecurity/contributionamts/
 ---
 ## ContributionSecurity.ContributionAmts property
 
-Haalt of stelt de collectie van[`ContributionAmt`](../../contributionamt/) .
+Geeft of stelt de collectie van [`ContributionAmt`](../../contributionamt).
 
 ```csharp
 public List<ContributionAmt> ContributionAmts { get; set; }
@@ -16,9 +16,9 @@ public List<ContributionAmt> ContributionAmts { get; set; }
 
 ### Zie ook
 
-* class [ContributionAmt](../../contributionamt/)
-* class [ContributionSecurity](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* montage [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

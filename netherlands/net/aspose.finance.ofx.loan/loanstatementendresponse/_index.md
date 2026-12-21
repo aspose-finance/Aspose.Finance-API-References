@@ -1,36 +1,36 @@
 ---
-title: Class LoanStatementEndResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanStatementEndResponse klas. Antwoordklasse leningafsluiting.
+title: "LoanStatementEndResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leenafsluitingsverklaring responsklasse."
 type: docs
 weight: 3930
 url: /nl/net/aspose.finance.ofx.loan/loanstatementendresponse/
 ---
 ## LoanStatementEndResponse class
 
-Antwoordklasse leningafsluiting.
+Leenafsluitingsverklaring responsklasse.
 
 ```csharp
 public class LoanStatementEndResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanStatementEndResponse](loanstatementendresponse/)() | Initialiseert een nieuw exemplaar van`LoanStatementEndResponse` klasse. |
+| [LoanStatementEndResponse](loanstatementendresponse)() | Initialiseert een nieuw exemplaar van de [`LoanStatementEndResponse`](../loanstatementendresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency/) { get; set; } | Haalt of stelt de standaardvaluta in die wordt gebruikt voor afsluitingsinformatie. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom/) { get; set; } | Haalt of stelt de from van in[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings/) { get; set; } | Haalt of stelt de collectie van[`LoanClosing`](../loanclosing/) . |
+| [Currency](../../aspose.finance.ofx.loan/loanstatementendresponse/currency) { get; set; } | Haalt of stelt de standaardvaluta die wordt gebruikt voor afsluitinformatie in. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanstatementendresponse/loanaccountfrom) { get; set; } | Krijgt of stelt de from van [`LoanAccount`](../../aspose.finance.ofx/loanaccount) in. |
+| [LoanClosings](../../aspose.finance.ofx.loan/loanstatementendresponse/loanclosings) { get; set; } | Haalt op of stelt de collectie van [`LoanClosing`](../loanclosing) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

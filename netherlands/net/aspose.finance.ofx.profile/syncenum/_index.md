@@ -1,29 +1,29 @@
 ---
-title: Enum SyncEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.SyncEnum opsomming. Synchronisatiemodus enum.
+title: "SyncEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Synchronisatiemodus‑enum."
 type: docs
 weight: 4850
 url: /nl/net/aspose.finance.ofx.profile/syncenum/
 ---
 ## SyncEnum enumeration
 
-Synchronisatiemodus enum.
+Synchronisatiemodus‑enum.
 
 ```csharp
 public enum SyncEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| FULL | `0` | Volledige synchronisatiemogelijkheid |
-| LITE | `1` | Lite-synchronisatiemogelijkheid |
+| FULL | `0` | Volledige synchronisatiecapaciteit |
+| LITE | `1` | Lichte synchronisatiecapaciteit |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OpenOrderBuyOption.OptionBuyType
-second_title: Aspose.Finance voor .NET API-referentie
-description: OpenOrderBuyOption eigendom. Ontvangt of stelt het type aankoop in.
+title: "OptionBuyType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het type aankoop in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/openorderbuyoption/optionbuytype/
 ---
 ## OpenOrderBuyOption.OptionBuyType property
 
-Ontvangt of stelt het type aankoop in.
+Haalt op of stelt het type aankoop in.
 
 ```csharp
 public OptionBuyEnum OptionBuyType { get; set; }
@@ -16,9 +16,9 @@ public OptionBuyEnum OptionBuyType { get; set; }
 
 ### Zie ook
 
-* enum [OptionBuyEnum](../../optionbuyenum/)
-* class [OpenOrderBuyOption](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../openorderbuyoption/)
-* montage [Aspose.Finance](../../../)
+* enum [OptionBuyEnum](../../optionbuyenum)
+* class [OpenOrderBuyOption](../../openorderbuyoption)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyoption)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

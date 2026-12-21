@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoResponse.EveningPhone
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoResponse eigendom. Krijgt of stelt het avondtelefoonnummer in.
+title: "Avondtelefoon"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het avonstelefoonnummer op of stelt dit in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.signup/changeuserinforesponse/eveningphone/
 ---
 ## ChangeUserInfoResponse.EveningPhone property
 
-Krijgt of stelt het avondtelefoonnummer in.
+Haalt het avonstelefoonnummer op of stelt dit in.
 
 ```csharp
 public string EveningPhone { get; set; }
@@ -16,8 +16,8 @@ public string EveningPhone { get; set; }
 
 ### Zie ook
 
-* class [ChangeUserInfoResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: InvestmentTransaction.FITransactionId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentTransaction eigendom. Haalt de unieke FItoegewezen transactieID op of stelt deze in
+title: "FITransactionId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de unieke door FI toegewezen transactie-ID in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/investmenttransaction/fitransactionid/
 ---
 ## InvestmentTransaction.FITransactionId property
 
-Haalt de unieke FI-toegewezen transactie-ID op of stelt deze in
+Haalt op of stelt de unieke door FI toegewezen transactie-ID in.
 
 ```csharp
 public string FITransactionId { get; set; }
@@ -16,8 +16,8 @@ public string FITransactionId { get; set; }
 
 ### Zie ook
 
-* class [InvestmentTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmenttransaction/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentTransaction](../../investmenttransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmenttransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class AbstractRecurringPaymentResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.AbstractRecurringPaymentResponse klas. Abstracte basisklasse voor alle terugkerende betalingsresponsgerelateerde klassen.
+title: "AbstractRecurringPaymentResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle terugkerende betalingsresponsgerelateerde klassen."
 type: docs
 weight: 880
 url: /nl/net/aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/
@@ -18,11 +18,11 @@ public abstract class AbstractRecurringPaymentResponse
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid/) { get; set; } | Haalt de door de server toegewezen ID voor deze transactie op of stelt deze in. |
+| [RecurringServerId](../../aspose.finance.ofx.billpay/abstractrecurringpaymentresponse/recurringserverid) { get; set; } | Haalt op of stelt de door de server toegewezen ID voor deze transactie in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

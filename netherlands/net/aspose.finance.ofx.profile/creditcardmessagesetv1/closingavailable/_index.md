@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSetV1.ClosingAvailable
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditcardMessageSetV1 eigendom. Krijgt of stelt in of informatie over afsluitende verklaring beschikbaar is.
+title: "ClosingAvailable"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of sluitingsafschriftinformatie beschikbaar is."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/creditcardmessagesetv1/closingavailable/
 ---
 ## CreditcardMessageSetV1.ClosingAvailable property
 
-Krijgt of stelt in of informatie over afsluitende verklaring beschikbaar is.
+Haalt op of stelt in of sluitingsafschriftinformatie beschikbaar is.
 
 ```csharp
 public bool ClosingAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool ClosingAvailable { get; set; }
 
 ### Zie ook
 
-* class [CreditcardMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

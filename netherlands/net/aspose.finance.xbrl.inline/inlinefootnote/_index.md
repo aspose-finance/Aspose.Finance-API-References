@@ -1,14 +1,14 @@
 ---
-title: Class InlineFootnote
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Inline.InlineFootnote klas. Deze klasse is voor voetnoten in inline XBRLdocumenten.
+title: "InlineFootnote"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is voor een voetnoot in een inline XBRL-document."
 type: docs
 weight: 7720
 url: /nl/net/aspose.finance.xbrl.inline/inlinefootnote/
 ---
 ## InlineFootnote class
 
-Deze klasse is voor voetnoten in inline XBRL-documenten.
+Deze klasse is voor een voetnoot in een inline XBRL-document.
 
 ```csharp
 public class InlineFootnote
@@ -18,17 +18,17 @@ public class InlineFootnote
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat/) { get; set; } | Haalt of stelt de voortzettingsreferentie-id van het`InlineFootnote` . |
-| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole/) { get; set; } | Haalt of stelt de voetnootrol in van het`InlineFootnote` . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden/) { get; set; } | Krijgt of stelt in of deze voetnoot verborgen is. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id/) { get; set; } | Haalt of stelt de id van de`InlineFootnote` . |
-| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language/) { get; set; } | Haalt of stelt de taal van het`InlineFootnote` . |
-| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text/) { get; set; } | Haalt of stelt de tekst van het`InlineFootnote` . |
-| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title/) { get; set; } | Haalt of stelt de titel van het`InlineFootnote` . |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinefootnote/continuedat) { get; set; } | Haalt de voortzettingsreferentie-id op of stelt deze in van de [`InlineFootnote`](../inlinefootnote). |
+| [FootnoteRole](../../aspose.finance.xbrl.inline/inlinefootnote/footnoterole) { get; set; } | Haalt op of stelt de voetnootrol in van de [`InlineFootnote`](../inlinefootnote). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefootnote/hidden) { get; set; } | Haalt op of stelt in of deze voetnoot verborgen is. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefootnote/id) { get; set; } | Haalt op of stelt de id in van de [`InlineFootnote`](../inlinefootnote). |
+| [Language](../../aspose.finance.xbrl.inline/inlinefootnote/language) { get; set; } | Haalt op of stelt de taal in van de [`InlineFootnote`](../inlinefootnote). |
+| [Text](../../aspose.finance.xbrl.inline/inlinefootnote/text) { get; set; } | Haalt op of stelt de tekst in van de [`InlineFootnote`](../inlinefootnote). |
+| [Title](../../aspose.finance.xbrl.inline/inlinefootnote/title) { get; set; } | Haalt op of stelt de titel in van de [`InlineFootnote`](../inlinefootnote). |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

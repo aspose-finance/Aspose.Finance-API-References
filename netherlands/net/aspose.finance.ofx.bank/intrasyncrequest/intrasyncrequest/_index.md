@@ -1,14 +1,14 @@
 ---
-title: IntraSyncRequest.IntraSyncRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraSyncRequest constructeur. Initialiseert een nieuw exemplaar vanIntraSyncRequest klasse.
+title: "IntraSyncRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van IntraSyncRequestaspose.finance.ofx.bank/intrasyncrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/intrasyncrequest/intrasyncrequest/
 ---
 ## IntraSyncRequest constructor
 
-Initialiseert een nieuw exemplaar van[`IntraSyncRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`IntraSyncRequest`](../../intrasyncrequest) klasse.
 
 ```csharp
 public IntraSyncRequest()
@@ -16,8 +16,8 @@ public IntraSyncRequest()
 
 ### Zie ook
 
-* class [IntraSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intrasyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [IntraSyncRequest](../../intrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

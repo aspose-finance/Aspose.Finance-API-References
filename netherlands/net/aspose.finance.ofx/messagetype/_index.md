@@ -1,35 +1,35 @@
 ---
-title: Class MessageType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.MessageType klas. Type berichtenreeks class.
+title: "MessageType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Bericht tekenreeks type klasse."
 type: docs
 weight: 4180
 url: /nl/net/aspose.finance.ofx/messagetype/
 ---
 ## MessageType class
 
-Type berichtenreeks class.
+Bericht tekenreeks type klasse.
 
 ```csharp
 public class MessageType : AbstractStringType
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MessageType](messagetype/)() | Initialiseert een nieuw exemplaar van`MessageType` klasse. |
+| [MessageType](messagetype)() | Initialiseert een nieuw exemplaar van [`MessageType`](../messagetype) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Value](../../aspose.finance.ofx/abstractstringtype/value/) { get; set; } | Haalt de tekenreekswaarde op of stelt deze in. |
+| [Value](../../aspose.finance.ofx/abstractstringtype/value) { get; set; } | Haalt op of stelt de tekenreekswaarde in. |
 
 ### Zie ook
 
-* class [AbstractStringType](../abstractstringtype/)
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* class [AbstractStringType](../abstractstringtype)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

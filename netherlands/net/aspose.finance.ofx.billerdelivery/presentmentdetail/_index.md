@@ -1,36 +1,36 @@
 ---
-title: Class PresentmentDetail
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetail klas. Presentatie detailklasse.
+title: "PresentmentDetail"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Presentatiedetailklasse."
 type: docs
 weight: 1620
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentdetail/
 ---
 ## PresentmentDetail class
 
-Presentatie detailklasse.
+Presentatiedetailklasse.
 
 ```csharp
 public class PresentmentDetail
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentDetail](presentmentdetail/)() | Initialiseert een nieuw exemplaar van`PresentmentDetail` klasse. |
+| [PresentmentDetail](presentmentdetail)() | Initialiseert een nieuw exemplaar van de klasse [`PresentmentDetail`](../presentmentdetail). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillDetailTables](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables/) { get; set; } | Haalt of stelt de collectie van[`BillDetailTable`](../billdetailtable/) . |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billid/) { get; set; } | Haalt de instructie-ID op of stelt deze in. |
-| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentaccountfrom/) { get; set; } | Haalt of stelt de from van in[`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount/) . |
+| [BillDetailTables](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billdetailtables) { get; set; } | Haalt op of stelt de collectie van [`BillDetailTable`](../billdetailtable) in. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetail/billid) { get; set; } | Haalt op of stelt de identificatie van het afschrift in. |
+| [PresentmentAccountFrom](../../aspose.finance.ofx.billerdelivery/presentmentdetail/presentmentaccountfrom) { get; set; } | Haalt op of stelt de bron van [`PresentmentAccount`](../../aspose.finance.ofx/presentmentaccount) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

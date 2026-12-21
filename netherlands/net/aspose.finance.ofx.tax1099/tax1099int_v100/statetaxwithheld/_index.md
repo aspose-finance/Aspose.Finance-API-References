@@ -1,14 +1,14 @@
 ---
-title: Tax1099INT_V100.StateTaxWithheld
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099INT_V100 eigendom. Ontvangt of stelt de ingehouden staatsbelasting in.
+title: "StateTaxWithheld"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ingehouden staatsinkomstenbelasting in."
 type: docs
 weight: 230
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099int_v100/statetaxwithheld/
 ---
 ## Tax1099INT_V100.StateTaxWithheld property
 
-Ontvangt of stelt de ingehouden staatsbelasting in.
+Haalt op of stelt de ingehouden staatsinkomstenbelasting in.
 
 ```csharp
 public string StateTaxWithheld { get; set; }
@@ -16,8 +16,8 @@ public string StateTaxWithheld { get; set; }
 
 ### Zie ook
 
-* class [Tax1099INT_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099INT_V100](../../tax1099int_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099int_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

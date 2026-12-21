@@ -1,14 +1,14 @@
 ---
-title: AbstractPayeeResponse.PayeeListId
-second_title: Aspose.Finance voor .NET API-referentie
-description: AbstractPayeeResponse eigendom. Haalt de door de server toegewezen recordID op of stelt deze in voor deze begunstigderecord.
+title: "PayeeListId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de door de server toegewezen record-ID voor dit begunstigde-record in."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/abstractpayeeresponse/payeelistid/
 ---
 ## AbstractPayeeResponse.PayeeListId property
 
-Haalt de door de server toegewezen record-ID op of stelt deze in voor deze begunstigderecord.
+Haalt op of stelt de door de server toegewezen record-ID voor dit begunstigde-record in.
 
 ```csharp
 public string PayeeListId { get; set; }
@@ -16,8 +16,8 @@ public string PayeeListId { get; set; }
 
 ### Zie ook
 
-* class [AbstractPayeeResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../abstractpayeeresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractPayeeResponse](../../abstractpayeeresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../abstractpayeeresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

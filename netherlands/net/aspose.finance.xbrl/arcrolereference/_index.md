@@ -1,43 +1,43 @@
 ---
-title: Class ArcroleReference
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ArcroleReference klas. Deze klasse wordt gebruikt om aangepaste arcrolewaarden op te lossen die worden gebruikt in een Linkbase of een XBRLinstantie.
+title: "ArcroleReference"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse wordt gebruikt om aangepaste arcrole-waarden op te lossen die worden gebruikt in een Linkbase of een XBRL-instance."
 type: docs
 weight: 6510
 url: /nl/net/aspose.finance.xbrl/arcrolereference/
 ---
 ## ArcroleReference class
 
-Deze klasse wordt gebruikt om aangepaste arcrole-waarden op te lossen die worden gebruikt in een Linkbase- of een XBRL-instantie.
+Deze klasse wordt gebruikt om aangepaste arcrole-waarden op te lossen die worden gebruikt in een Linkbase of een XBRL-instance.
 
 ```csharp
 public class ArcroleReference : SimpleLink
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ArcroleReference](arcrolereference/)(ArcroleType) | Initialiseert een nieuw exemplaar van`ArcroleReference` klasse. |
+| [ArcroleReference](arcrolereference)(ArcroleType) | Initialiseert een nieuw exemplaar van de klasse [`ArcroleReference`](../arcrolereference). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Actuate](../../aspose.finance.xbrl/simplelink/actuate/) { get; set; } | Haalt of stelt het eenvoudige koppelingsactiveringsattribuut in. |
-| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole/) { get; set; } | Haalt of stelt de eenvoudige link-arcrol in. |
-| [ArcroleType](../../aspose.finance.xbrl/arcrolereference/arcroletype/) { get; set; } | Haalt of stelt het boogroltype in. |
-| [ArcroleUri](../../aspose.finance.xbrl/arcrolereference/arcroleuri/) { get; } | Haalt de arcrole-URI op. |
-| [Href](../../aspose.finance.xbrl/simplelink/href/) { get; set; } | Haalt de eenvoudige link href URI op of stelt deze in. |
-| [Role](../../aspose.finance.xbrl/simplelink/role/) { get; set; } | Krijgt of stelt de eenvoudige linkrol in. |
-| [Show](../../aspose.finance.xbrl/simplelink/show/) { get; set; } | Haalt of stelt het eenvoudige link show attribuut in. |
-| [Title](../../aspose.finance.xbrl/simplelink/title/) { get; set; } | Haalt of stelt de titel van de eenvoudige link in. |
-| [Type](../../aspose.finance.xbrl/xlink/type/) { get; } | Haalt het linktype op. |
+| [Actuate](../../aspose.finance.xbrl/simplelink/actuate) { get; set; } | Haalt of stelt het eenvoudige link-actuate-attribuut in. |
+| [Arcrole](../../aspose.finance.xbrl/simplelink/arcrole) { get; set; } | Haalt of stelt de eenvoudige link-arcrole in. |
+| [ArcroleType](../../aspose.finance.xbrl/arcrolereference/arcroletype) { get; set; } | Haalt op of stelt het arc-roltype in. |
+| [ArcroleUri](../../aspose.finance.xbrl/arcrolereference/arcroleuri) { get; } | Haalt de arcrole-URI op. |
+| [Href](../../aspose.finance.xbrl/simplelink/href) { get; set; } | Haalt of stelt de eenvoudige link-href-URI in. |
+| [Role](../../aspose.finance.xbrl/simplelink/role) { get; set; } | Haalt of stelt de eenvoudige link-rol in. |
+| [Show](../../aspose.finance.xbrl/simplelink/show) { get; set; } | Haalt of stelt het eenvoudige link-show-attribuut in. |
+| [Title](../../aspose.finance.xbrl/simplelink/title) { get; set; } | Haalt of stelt de eenvoudige link-titel in. |
+| [Type](../../aspose.finance.xbrl/xlink/type) { get; } | Haalt het linktype op. |
 
 ### Zie ook
 
-* class [SimpleLink](../simplelink/)
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* class [SimpleLink](../simplelink)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

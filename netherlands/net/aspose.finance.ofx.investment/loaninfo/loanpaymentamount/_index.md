@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.LoanPaymentAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInfo eigendom. Krijgt of stelt het bedrag van de leningbetaling in.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het leningbetalingsbedrag op of stelt dit in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx.investment/loaninfo/loanpaymentamount/
 ---
 ## LoanInfo.LoanPaymentAmount property
 
-Krijgt of stelt het bedrag van de leningbetaling in.
+Haalt het leningbetalingsbedrag op of stelt dit in.
 
 ```csharp
 public string LoanPaymentAmount { get; set; }
@@ -16,8 +16,8 @@ public string LoanPaymentAmount { get; set; }
 
 ### Zie ook
 
-* class [LoanInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

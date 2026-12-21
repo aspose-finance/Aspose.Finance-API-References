@@ -1,14 +1,14 @@
 ---
-title: Concept.IsDimension
-second_title: Aspose.Finance voor .NET API-referentie
-description: Concept eigendom. Krijgt of het dimensieconcept is.
+title: "IsDimension"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of het een dimensieconcept is."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl/concept/isdimension/
 ---
 ## Concept.IsDimension property
 
-Krijgt of het dimensieconcept is.
+Haalt op of het een dimensieconcept is.
 
 ```csharp
 public bool IsDimension { get; }
@@ -16,8 +16,8 @@ public bool IsDimension { get; }
 
 ### Zie ook
 
-* class [Concept](../)
-* naamruimte [Aspose.Finance.Xbrl](../../concept/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

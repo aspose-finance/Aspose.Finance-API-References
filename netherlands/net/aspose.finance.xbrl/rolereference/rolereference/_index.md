@@ -1,14 +1,14 @@
 ---
-title: RoleReference.RoleReference
-second_title: Aspose.Finance voor .NET API-referentie
-description: RoleReference constructeur. Initialiseert een nieuw exemplaar vanRoleReference klasse.
+title: "RoleReference"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van RoleReferenceaspose.finance.xbrl/rolereference klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/rolereference/rolereference/
 ---
 ## RoleReference constructor
 
-Initialiseert een nieuw exemplaar van[`RoleReference`](../) klasse.
+Initialiseert een nieuw exemplaar van [`RoleReference`](../../rolereference) klasse.
 
 ```csharp
 public RoleReference(RoleType roleType)
@@ -21,9 +21,9 @@ public RoleReference(RoleType roleType)
 
 ### Zie ook
 
-* class [RoleType](../../roletype/)
-* class [RoleReference](../)
-* naamruimte [Aspose.Finance.Xbrl](../../rolereference/)
-* montage [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* class [RoleReference](../../rolereference)
+* namespace [Aspose.Finance.Xbrl](../../rolereference)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

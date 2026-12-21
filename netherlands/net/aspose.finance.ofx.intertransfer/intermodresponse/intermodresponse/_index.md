@@ -1,14 +1,14 @@
 ---
-title: InterModResponse.InterModResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterModResponse constructeur. Initialiseert een nieuw exemplaar vanInterModResponse klasse.
+title: "InterModResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van InterModResponseaspose.finance.ofx.intertransfer/intermodresponse class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.intertransfer/intermodresponse/intermodresponse/
 ---
 ## InterModResponse constructor
 
-Initialiseert een nieuw exemplaar van[`InterModResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`InterModResponse`](../../intermodresponse) class.
 
 ```csharp
 public InterModResponse()
@@ -16,8 +16,8 @@ public InterModResponse()
 
 ### Zie ook
 
-* class [InterModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [InterModResponse](../../intermodresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intermodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

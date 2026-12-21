@@ -1,14 +1,14 @@
 ---
-title: PositionOther.PositionOther
-second_title: Aspose.Finance voor .NET API-referentie
-description: PositionOther constructeur. Initialiseert een nieuw exemplaar vanPositionOther klasse.
+title: "PositionOther"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PositionOtheraspose.finance.ofx.investment/positionother klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/positionother/positionother/
 ---
 ## PositionOther constructor
 
-Initialiseert een nieuw exemplaar van[`PositionOther`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PositionOther`](../../positionother) klasse.
 
 ```csharp
 public PositionOther()
@@ -16,8 +16,8 @@ public PositionOther()
 
 ### Zie ook
 
-* class [PositionOther](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../positionother/)
-* montage [Aspose.Finance](../../../)
+* class [PositionOther](../../positionother)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,35 +1,35 @@
 ---
-title: Class LedgerBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LedgerBalance klas. Grootboeksaldo klasse.
+title: "LedgerBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Grootboekbalans klasse."
 type: docs
 weight: 3730
 url: /nl/net/aspose.finance.ofx/ledgerbalance/
 ---
 ## LedgerBalance class
 
-Grootboeksaldo klasse.
+Grootboekbalans klasse.
 
 ```csharp
 public class LedgerBalance
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LedgerBalance](ledgerbalance/)() | Initialiseert een nieuw exemplaar van`LedgerBalance` klasse. |
+| [LedgerBalance](ledgerbalance)() | Initialiseert een nieuw exemplaar van [`LedgerBalance`](../ledgerbalance) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount/) { get; set; } | Hiermee wordt het grootboeksaldobedrag opgehaald of ingesteld. |
-| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof/) { get; set; } | Haalt of stelt de balansdatum in. |
+| [BalanceAmount](../../aspose.finance.ofx/ledgerbalance/balanceamount) { get; set; } | Haalt op of stelt het bedrag van het grootboeksaldo in. |
+| [DateAsOf](../../aspose.finance.ofx/ledgerbalance/dateasof) { get; set; } | Haalt op of stelt de datum van het saldo in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

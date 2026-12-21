@@ -1,14 +1,14 @@
 ---
-title: CheckDescription.CheckDescription
-second_title: Aspose.Finance voor .NET API-referentie
-description: CheckDescription constructeur. Initialiseert een nieuw exemplaar vanCheckDescription klasse.
+title: "CheckDescription"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van CheckDescriptionaspose.finance.ofx.bank/checkdescription klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/checkdescription/checkdescription/
 ---
 ## CheckDescription constructor
 
-Initialiseert een nieuw exemplaar van[`CheckDescription`](../) klasse.
+Initialiseert een nieuw exemplaar van [`CheckDescription`](../../checkdescription) klasse.
 
 ```csharp
 public CheckDescription()
@@ -16,8 +16,8 @@ public CheckDescription()
 
 ### Zie ook
 
-* class [CheckDescription](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../checkdescription/)
-* montage [Aspose.Finance](../../../)
+* class [CheckDescription](../../checkdescription)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

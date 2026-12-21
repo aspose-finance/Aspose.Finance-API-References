@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.CreditCardClosing
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardClosing constructeur. Initialiseert een nieuw exemplaar vanCreditCardClosing klasse.
+title: "CreditCardClosing"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van CreditCardClosingaspose.finance.ofx.creditcard/creditcardclosing klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardclosing/creditcardclosing/
 ---
 ## CreditCardClosing constructor
 
-Initialiseert een nieuw exemplaar van[`CreditCardClosing`](../) klasse.
+Initialiseert een nieuw exemplaar van [`CreditCardClosing`](../../creditcardclosing) klasse.
 
 ```csharp
 public CreditCardClosing()
@@ -16,8 +16,8 @@ public CreditCardClosing()
 
 ### Zie ook
 
-* class [CreditCardClosing](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

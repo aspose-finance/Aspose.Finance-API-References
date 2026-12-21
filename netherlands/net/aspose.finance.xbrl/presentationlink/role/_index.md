@@ -1,14 +1,14 @@
 ---
-title: PresentationLink.Role
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentationLink eigendom. Krijgt of stelt de rol in.
+title: "Rol"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de rol in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/presentationlink/role/
 ---
 ## PresentationLink.Role property
 
-Krijgt of stelt de rol in.
+Haalt op of stelt de rol in.
 
 ```csharp
 public string Role { get; set; }
@@ -16,8 +16,8 @@ public string Role { get; set; }
 
 ### Zie ook
 
-* class [PresentationLink](../)
-* naamruimte [Aspose.Finance.Xbrl](../../presentationlink/)
-* montage [Aspose.Finance](../../../)
+* class [PresentationLink](../../presentationlink)
+* namespace [Aspose.Finance.Xbrl](../../presentationlink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

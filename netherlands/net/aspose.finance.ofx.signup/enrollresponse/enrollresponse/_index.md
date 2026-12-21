@@ -1,14 +1,14 @@
 ---
-title: EnrollResponse.EnrollResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollResponse constructeur. Initialiseert een nieuw exemplaar vanEnrollResponse klasse.
+title: "EnrollResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de EnrollResponseaspose.finance.ofx.signup/enrollresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signup/enrollresponse/enrollresponse/
 ---
 ## EnrollResponse constructor
 
-Initialiseert een nieuw exemplaar van[`EnrollResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`EnrollResponse`](../../enrollresponse) klasse.
 
 ```csharp
 public EnrollResponse()
@@ -16,8 +16,8 @@ public EnrollResponse()
 
 ### Zie ook
 
-* class [EnrollResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrollresponse/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollResponse](../../enrollresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrollresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

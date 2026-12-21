@@ -1,30 +1,30 @@
 ---
-title: Enum OfxVersionEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.OfxVersionEnum opsomming. Ofx versie opsomming.
+title: "OfxVersionEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Ofx-versie enum."
 type: docs
 weight: 4250
 url: /nl/net/aspose.finance.ofx/ofxversionenum/
 ---
 ## OfxVersionEnum enumeration
 
-Ofx versie opsomming.
+Ofx-versie enum.
 
 ```csharp
 public enum OfxVersionEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | Unkown | `0` | Onbekende versie. |
-| V1x | `1` | 1.x versie, sgml bestandsformaat. |
+| V1x | `1` | 1.x versie, sgml-bestandsformaat. |
 | V2x | `2` | 2.x versie, xml-bestandsformaat. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

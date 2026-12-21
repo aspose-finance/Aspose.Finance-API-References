@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.AccessToken
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonRequest eigendom. Haalt of stelt het outofband gearrangeerde token op dat moet worden gebruikt voor authenticatie.
+title: "AccessToken"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het out-of-band gearrangeerde token in dat voor authenticatie moet worden gebruikt."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.signon/signonrequest/accesstoken/
 ---
 ## SignonRequest.AccessToken property
 
-Haalt of stelt het out-of-band gearrangeerde token op dat moet worden gebruikt voor authenticatie.
+Haalt op of stelt het out-of-band gearrangeerde token in dat voor authenticatie moet worden gebruikt.
 
 ```csharp
 public string AccessToken { get; set; }
@@ -16,8 +16,8 @@ public string AccessToken { get; set; }
 
 ### Zie ook
 
-* class [SignonRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* montage [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

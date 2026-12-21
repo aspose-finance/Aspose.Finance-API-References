@@ -1,14 +1,14 @@
 ---
-title: OtherEnroll.OtherEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: OtherEnroll constructeur. Initialiseert een nieuw exemplaar vanOtherEnroll klasse.
+title: "OtherEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de OtherEnrollaspose.finance.ofx.profile/otherenroll klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/otherenroll/otherenroll/
 ---
 ## OtherEnroll constructor
 
-Initialiseert een nieuw exemplaar van[`OtherEnroll`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`OtherEnroll`](../../otherenroll) klasse.
 
 ```csharp
 public OtherEnroll()
@@ -16,8 +16,8 @@ public OtherEnroll()
 
 ### Zie ook
 
-* class [OtherEnroll](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../otherenroll/)
-* montage [Aspose.Finance](../../../)
+* class [OtherEnroll](../../otherenroll)
+* namespace [Aspose.Finance.Ofx.Profile](../../otherenroll)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

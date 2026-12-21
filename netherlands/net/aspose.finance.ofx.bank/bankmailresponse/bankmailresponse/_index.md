@@ -1,14 +1,14 @@
 ---
-title: BankMailResponse.BankMailResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankMailResponse constructeur. Initialiseert een nieuw exemplaar vanBankMailResponse klasse.
+title: "BankMailResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van BankMailResponseaspose.finance.ofx.bank/bankmailresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/bankmailresponse/bankmailresponse/
 ---
 ## BankMailResponse constructor
 
-Initialiseert een nieuw exemplaar van[`BankMailResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`BankMailResponse`](../../bankmailresponse) klasse.
 
 ```csharp
 public BankMailResponse()
@@ -16,8 +16,8 @@ public BankMailResponse()
 
 ### Zie ook
 
-* class [BankMailResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../bankmailresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BankMailResponse](../../bankmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

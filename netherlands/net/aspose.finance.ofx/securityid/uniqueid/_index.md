@@ -1,14 +1,14 @@
 ---
-title: SecurityId.UniqueId
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityId eigendom. Haalt of stelt de unieke identificatie voor de beveiliging in. CUSIP voor Amerikaanse FIs.
+title: "UniqueId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de unieke identifier voor het effect op of stelt deze in. CUSIP voor Amerikaanse financiële instellingen."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/securityid/uniqueid/
 ---
 ## SecurityId.UniqueId property
 
-Haalt of stelt de unieke identificatie voor de beveiliging in. CUSIP voor Amerikaanse FI's.
+Haalt de unieke identifier voor het effect op of stelt deze in. CUSIP voor Amerikaanse financiële instellingen.
 
 ```csharp
 public string UniqueId { get; set; }
@@ -16,8 +16,8 @@ public string UniqueId { get; set; }
 
 ### Zie ook
 
-* class [SecurityId](../)
-* naamruimte [Aspose.Finance.Ofx](../../securityid/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

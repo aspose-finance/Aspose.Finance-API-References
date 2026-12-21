@@ -1,14 +1,14 @@
 ---
-title: StateInfo.StateCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: StateInfo eigendom. Krijgt of stelt de staatscode in.
+title: "StateCode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de staatcode in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.taxw2/stateinfo/statecode/
 ---
 ## StateInfo.StateCode property
 
-Krijgt of stelt de staatscode in.
+Haalt op of stelt de staatcode in.
 
 ```csharp
 public string StateCode { get; set; }
@@ -16,8 +16,8 @@ public string StateCode { get; set; }
 
 ### Zie ook
 
-* class [StateInfo](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../stateinfo/)
-* montage [Aspose.Finance](../../../)
+* class [StateInfo](../../stateinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../stateinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

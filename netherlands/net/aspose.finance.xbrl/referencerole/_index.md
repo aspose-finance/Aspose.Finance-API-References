@@ -1,22 +1,22 @@
 ---
-title: Enum ReferenceRole
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.ReferenceRole opsomming. Referentierol enum.
+title: "ReferenceRole"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Referentie‑rol‑enum."
 type: docs
 weight: 8000
 url: /nl/net/aspose.finance.xbrl/referencerole/
 ---
 ## ReferenceRole enumeration
 
-Referentierol enum.
+Referentie‑rol‑enum.
 
 ```csharp
 public enum ReferenceRole
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | Standard | `0` | Een referentie met een rol-URI van http://www.xbrl.org/2003/role/reference. |
 | Definition | `1` | Een referentie met een rol-URI van http://www.xbrl.org/2003/role/definitionRef. |
@@ -31,7 +31,7 @@ public enum ReferenceRole
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

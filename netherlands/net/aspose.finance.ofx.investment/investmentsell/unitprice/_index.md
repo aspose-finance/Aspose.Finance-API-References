@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell.UnitPrice
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentSell eigendom. Krijgt of stelt de prijs in per algemeen genoteerde eenheid. Omvat geen markup/markdown. Aandelenprijs voor aandelen beleggingsfondsen en andere. Percentage van nominale waarde voor obligaties. Per aandeel geen contract voor opties.
+title: "UnitPrice"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de prijs per algemeen geciteerde eenheid op of stelt deze in. Inclusief geen markup/markdown. Aandelenkoers voor aandelen, beleggingsfondsen en andere. Percentage van nominale waarde voor obligaties. Per aandeel, niet per contract voor opties."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.ofx.investment/investmentsell/unitprice/
 ---
 ## InvestmentSell.UnitPrice property
 
-Krijgt of stelt de prijs in per algemeen genoteerde eenheid. Omvat geen markup/markdown. Aandelenprijs voor aandelen, beleggingsfondsen en andere. Percentage van nominale waarde voor obligaties. Per aandeel (geen contract) voor opties.
+Haalt op of stelt de prijs per algemeen geciteerde eenheid in. Bevat geen markup/markdown. Aandelenprijs voor aandelen, beleggingsfondsen en andere. Percentage van nominale waarde voor obligaties. Per aandeel (niet contract) voor opties.
 
 ```csharp
 public string UnitPrice { get; set; }
@@ -16,8 +16,8 @@ public string UnitPrice { get; set; }
 
 ### Zie ook
 
-* class [InvestmentSell](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

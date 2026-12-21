@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraSyncResponse.RecurringIntraSyncResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraSyncResponse constructeur. Initialiseert een nieuw exemplaar vanRecurringIntraSyncResponse klasse.
+title: "RecurringIntraSyncResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van RecurringIntraSyncResponseaspose.finance.ofx.bank/recurringintrasyncresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/recurringintrasyncresponse/recurringintrasyncresponse/
 ---
 ## RecurringIntraSyncResponse constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringIntraSyncResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`RecurringIntraSyncResponse`](../../recurringintrasyncresponse) klasse.
 
 ```csharp
 public RecurringIntraSyncResponse()
@@ -16,8 +16,8 @@ public RecurringIntraSyncResponse()
 
 ### Zie ook
 
-* class [RecurringIntraSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintrasyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraSyncResponse](../../recurringintrasyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

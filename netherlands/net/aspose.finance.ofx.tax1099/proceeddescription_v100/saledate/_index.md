@@ -1,14 +1,14 @@
 ---
-title: ProceedDescription_V100.SaleDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedDescription_V100 eigendom. Ontvangt of stelt de verkoopdatum in.
+title: "SaleDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de verkoopdatum in."
 type: docs
 weight: 120
 url: /nl/net/aspose.finance.ofx.tax1099/proceeddescription_v100/saledate/
 ---
 ## ProceedDescription_V100.SaleDate property
 
-Ontvangt of stelt de verkoopdatum in.
+Haalt op of stelt de verkoopdatum in.
 
 ```csharp
 public string SaleDate { get; set; }
@@ -16,8 +16,8 @@ public string SaleDate { get; set; }
 
 ### Zie ook
 
-* class [ProceedDescription_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedDescription_V100](../../proceeddescription_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceeddescription_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

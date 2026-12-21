@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.SupportTransactionDetailDownload
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccountInfo eigendom. Als account downloads van transactiegegevens ondersteunt ja als het alleen saldo is nee.
+title: "SupportTransactionDetailDownload"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Als de rekening transactiedetaildownloads ondersteunt ja, als het alleen saldo‑only is nee."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.ofx/loanaccountinfo/supporttransactiondetaildownload/
 ---
 ## LoanAccountInfo.SupportTransactionDetailDownload property
 
-Als account downloads van transactiegegevens ondersteunt, ja, als het alleen saldo is, nee.
+Als de rekening transactie‑detaildownloads ondersteunt, ja, als het alleen saldo‑only is, nee.
 
 ```csharp
 public bool SupportTransactionDetailDownload { get; set; }
@@ -16,8 +16,8 @@ public bool SupportTransactionDetailDownload { get; set; }
 
 ### Zie ook
 
-* class [LoanAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PaymentInquiryRequest.PaymentInquiryRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PaymentInquiryRequest constructeur. Initialiseert een nieuw exemplaar vanPaymentInquiryRequest klasse.
+title: "PaymentInquiryRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PaymentInquiryRequestaspose.finance.ofx.billpay/paymentinquiryrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billpay/paymentinquiryrequest/paymentinquiryrequest/
 ---
 ## PaymentInquiryRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PaymentInquiryRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PaymentInquiryRequest`](../../paymentinquiryrequest) klasse.
 
 ```csharp
 public PaymentInquiryRequest()
@@ -16,8 +16,8 @@ public PaymentInquiryRequest()
 
 ### Zie ook
 
-* class [PaymentInquiryRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../paymentinquiryrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentInquiryRequest](../../paymentinquiryrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../paymentinquiryrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

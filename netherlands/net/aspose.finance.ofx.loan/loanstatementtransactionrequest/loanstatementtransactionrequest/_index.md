@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransactionRequest.LoanStatementTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanLoanStatementTransactionRequest klasse.
+title: "LoanStatementTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van LoanStatementTransactionRequestaspose.finance.ofx.loan/loanstatementtransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/loanstatementtransactionrequest/loanstatementtransactionrequest/
 ---
 ## LoanStatementTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`LoanStatementTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LoanStatementTransactionRequest`](../../loanstatementtransactionrequest) klasse.
 
 ```csharp
 public LoanStatementTransactionRequest()
@@ -16,8 +16,8 @@ public LoanStatementTransactionRequest()
 
 ### Zie ook
 
-* class [LoanStatementTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementTransactionRequest](../../loanstatementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

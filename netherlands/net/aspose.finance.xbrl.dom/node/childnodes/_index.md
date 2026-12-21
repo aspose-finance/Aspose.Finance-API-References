@@ -1,7 +1,7 @@
 ---
-title: Node.ChildNodes
-second_title: Aspose.Finance voor .NET API-referentie
-description: Node eigendom. Haalt de onderliggende knooppunten op.
+title: "ChildNodes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de onderliggende knooppunten op."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl.dom/node/childnodes/
@@ -16,9 +16,9 @@ public NodeList ChildNodes { get; }
 
 ### Zie ook
 
-* class [NodeList](../../nodelist/)
-* class [Node](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../node/)
-* montage [Aspose.Finance](../../../)
+* class [NodeList](../../nodelist)
+* class [Node](../../node)
+* namespace [Aspose.Finance.Xbrl.Dom](../../node)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

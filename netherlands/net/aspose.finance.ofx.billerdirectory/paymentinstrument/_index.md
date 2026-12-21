@@ -1,35 +1,35 @@
 ---
-title: Class PaymentInstrument
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrument klas. Klasse betalingsinstrument.
+title: "PaymentInstrument"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor betaalinstrument."
 type: docs
 weight: 1900
 url: /nl/net/aspose.finance.ofx.billerdirectory/paymentinstrument/
 ---
 ## PaymentInstrument class
 
-Klasse betalingsinstrument.
+Klasse voor betaalinstrument.
 
 ```csharp
 public class PaymentInstrument
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PaymentInstrument](paymentinstrument/)() | Initialiseert een nieuw exemplaar van`PaymentInstrument` klasse. |
+| [PaymentInstrument](paymentinstrument)() | Initialiseert een nieuw exemplaar van de klasse [`PaymentInstrument`](../paymentinstrument). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand/) { get; set; } | Haalt of stelt het geaccepteerde merk in voor een bepaald betalingstype. |
-| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype/) { get; set; } | Ontvangt of stelt het betalingstype in. |
+| [Brand](../../aspose.finance.ofx.billerdirectory/paymentinstrument/brand) { get; set; } | Haalt het geaccepteerde merk op of stelt het in voor het opgegeven betaaltype. |
+| [PaymentInstrumentType](../../aspose.finance.ofx.billerdirectory/paymentinstrument/paymentinstrumenttype) { get; set; } | Haalt het betaaltype op of stelt het in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

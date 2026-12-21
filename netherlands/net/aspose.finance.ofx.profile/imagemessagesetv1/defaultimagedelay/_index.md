@@ -1,14 +1,14 @@
 ---
-title: ImageMessageSetV1.DefaultImageDelay
-second_title: Aspose.Finance voor .NET API-referentie
-description: ImageMessageSetV1 eigendom. Haalt of stelt het standaard aantal kalenderdagen in vanaf ServerDate voor overzichtsafbeeldingen of PostedDate voor transactieafbeeldingen wanneer afbeelding beschikbaar komt.
+title: "DefaultImageDelay"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het standaard aantal kalenderdagen vanaf ServerDate in voor afschriftenafbeeldingen of PostedDate voor transactie‑afbeeldingen wanneer de afbeelding beschikbaar wordt."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/imagemessagesetv1/defaultimagedelay/
 ---
 ## ImageMessageSetV1.DefaultImageDelay property
 
-Haalt of stelt het standaard aantal kalenderdagen in vanaf ServerDate (voor overzichtsafbeeldingen) of PostedDate (voor transactieafbeeldingen) wanneer afbeelding beschikbaar komt.
+Haalt op of stelt het standaard aantal kalenderdagen vanaf ServerDate (voor afschriftafbeeldingen) of PostedDate (voor transactie‑afbeeldingen) in wanneer de afbeelding beschikbaar wordt.
 
 ```csharp
 public string DefaultImageDelay { get; set; }
@@ -16,8 +16,8 @@ public string DefaultImageDelay { get; set; }
 
 ### Zie ook
 
-* class [ImageMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [ImageMessageSetV1](../../imagemessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../imagemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

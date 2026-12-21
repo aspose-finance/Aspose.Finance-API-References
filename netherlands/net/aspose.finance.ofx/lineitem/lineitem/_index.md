@@ -1,14 +1,14 @@
 ---
-title: LineItem.LineItem
-second_title: Aspose.Finance voor .NET API-referentie
-description: LineItem constructeur. Initialiseert een nieuw exemplaar vanLineItem klasse.
+title: "LineItem"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van LineItemaspose.finance.ofx/lineitem klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/lineitem/lineitem/
 ---
 ## LineItem constructor
 
-Initialiseert een nieuw exemplaar van[`LineItem`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LineItem`](../../lineitem) klasse.
 
 ```csharp
 public LineItem()
@@ -16,8 +16,8 @@ public LineItem()
 
 ### Zie ook
 
-* class [LineItem](../)
-* naamruimte [Aspose.Finance.Ofx](../../lineitem/)
-* montage [Aspose.Finance](../../../)
+* class [LineItem](../../lineitem)
+* namespace [Aspose.Finance.Ofx](../../lineitem)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

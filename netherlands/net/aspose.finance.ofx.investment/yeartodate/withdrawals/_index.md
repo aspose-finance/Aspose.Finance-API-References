@@ -1,14 +1,14 @@
 ---
-title: YearToDate.Withdrawals
-second_title: Aspose.Finance voor .NET API-referentie
-description: YearToDate eigendom. Haalt of stelt deWithdrawals .
+title: "Withdrawals"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de Withdrawalsaspose.finance.ofx.investment/yeartodate/withdrawals."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.investment/yeartodate/withdrawals/
 ---
 ## YearToDate.Withdrawals property
 
-Haalt of stelt de`Withdrawals` .
+Geeft of stelt de `Withdrawals`.
 
 ```csharp
 public Withdrawals Withdrawals { get; set; }
@@ -16,9 +16,9 @@ public Withdrawals Withdrawals { get; set; }
 
 ### Zie ook
 
-* class [Withdrawals](../../withdrawals/)
-* class [YearToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* montage [Aspose.Finance](../../../)
+* class [Withdrawals](../../withdrawals)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

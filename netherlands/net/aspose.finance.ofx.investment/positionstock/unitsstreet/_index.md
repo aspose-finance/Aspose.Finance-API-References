@@ -1,14 +1,14 @@
 ---
-title: PositionStock.UnitsStreet
-second_title: Aspose.Finance voor .NET API-referentie
-description: PositionStock eigendom. Haalt of stelt de eenheden in de straatnaam van de FI in.
+title: "UnitsStreet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de eenheden in de straatnaam van de FI terug of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/positionstock/unitsstreet/
 ---
 ## PositionStock.UnitsStreet property
 
-Haalt of stelt de eenheden in de straatnaam van de FI in.
+Haalt op of stelt de eenheden in de straatnaam van de FI in.
 
 ```csharp
 public string UnitsStreet { get; set; }
@@ -16,8 +16,8 @@ public string UnitsStreet { get; set; }
 
 ### Zie ook
 
-* class [PositionStock](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* montage [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

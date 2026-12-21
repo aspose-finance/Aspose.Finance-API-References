@@ -1,14 +1,14 @@
 ---
-title: InlineFraction.UnitRef
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineFraction eigendom. Haalt of stelt de verwijzing naar hetUnit van deInlineFraction .
+title: "UnitRef"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de referentie naar de Unitaspose.finance.xbrl/unit van de InlineFractionaspose.finance.xbrl.inline/inlinefraction in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl.inline/inlinefraction/unitref/
 ---
 ## InlineFraction.UnitRef property
 
-Haalt of stelt de verwijzing naar het[`Unit`](../../../aspose.finance.xbrl/unit/) van de[`InlineFraction`](../) .
+Krijgt of stelt de referentie naar de [`Unit`](../../../aspose.finance.xbrl/unit) van de [`InlineFraction`](../../inlinefraction) in.
 
 ```csharp
 public Unit UnitRef { get; set; }
@@ -16,9 +16,9 @@ public Unit UnitRef { get; set; }
 
 ### Zie ook
 
-* class [Unit](../../../aspose.finance.xbrl/unit/)
-* class [InlineFraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* montage [Aspose.Finance](../../../)
+* class [Unit](../../../aspose.finance.xbrl/unit)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

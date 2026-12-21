@@ -1,14 +1,14 @@
 ---
-title: AvailableBalance.BalanceAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: AvailableBalance eigendom. Haalt het beschikbare saldo op of stelt het in.
+title: "BalanceAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het beschikbare saldo op of stelt dit in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/availablebalance/balanceamount/
 ---
 ## AvailableBalance.BalanceAmount property
 
-Haalt het beschikbare saldo op of stelt het in.
+Haalt het beschikbare saldo op of stelt dit in.
 
 ```csharp
 public string BalanceAmount { get; set; }
@@ -16,8 +16,8 @@ public string BalanceAmount { get; set; }
 
 ### Zie ook
 
-* class [AvailableBalance](../)
-* naamruimte [Aspose.Finance.Ofx](../../availablebalance/)
-* montage [Aspose.Finance](../../../)
+* class [AvailableBalance](../../availablebalance)
+* namespace [Aspose.Finance.Ofx](../../availablebalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

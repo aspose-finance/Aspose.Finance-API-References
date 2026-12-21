@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.SignonInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo constructeur. Initialiseert een nieuw exemplaar vanSignonInfo klasse.
+title: "SignonInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van SignonInfoaspose.finance.ofx.profile/signoninfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/signoninfo/
 ---
 ## SignonInfo constructor
 
-Initialiseert een nieuw exemplaar van[`SignonInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`SignonInfo`](../../signoninfo) klasse.
 
 ```csharp
 public SignonInfo()
@@ -16,8 +16,8 @@ public SignonInfo()
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

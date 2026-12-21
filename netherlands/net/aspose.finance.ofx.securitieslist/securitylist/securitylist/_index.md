@@ -1,14 +1,14 @@
 ---
-title: SecurityList.SecurityList
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityList constructeur. Initialiseert een nieuw exemplaar vanSecurityList klasse.
+title: "SecurityList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van SecurityListaspose.finance.ofx.securitieslist/securitylist class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/securitylist/securitylist/
 ---
 ## SecurityList constructor
 
-Initialiseert een nieuw exemplaar van[`SecurityList`](../) klasse.
+Initialiseert een nieuw exemplaar van [`SecurityList`](../../securitylist) class.
 
 ```csharp
 public SecurityList()
@@ -16,8 +16,8 @@ public SecurityList()
 
 ### Zie ook
 
-* class [SecurityList](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../securitylist/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityList](../../securitylist)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../securitylist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

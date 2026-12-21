@@ -1,36 +1,36 @@
 ---
-title: Class AddlStateTaxWheldAggregate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Tax1099.AddlStateTaxWheldAggregate klas. Optionele bronbelastingklasse voor staat die belastingaangiften voor een of meer staten afhandelt.
+title: "AddlStateTaxWheldAggregate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Optionele staatbelastinginhoudingsklasse die belastinginhoudingsverklaringen voor één of meer staten afhandelt."
 type: docs
 weight: 5910
 url: /nl/net/aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/
 ---
 ## AddlStateTaxWheldAggregate class
 
-Optionele bronbelastingklasse voor staat die belastingaangiften voor een of meer staten afhandelt.
+Optionele staatbelastinginhoudingsklasse die belastinginhoudingsverklaringen voor één of meer staten afhandelt.
 
 ```csharp
 public class AddlStateTaxWheldAggregate
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AddlStateTaxWheldAggregate](addlstatetaxwheldaggregate/)() | Initialiseert een nieuw exemplaar van`AddlStateTaxWheldAggregate` klasse. |
+| [AddlStateTaxWheldAggregate](addlstatetaxwheldaggregate)() | Initialiseert een nieuw exemplaar van de klasse [`AddlStateTaxWheldAggregate`](../addlstatetaxwheldaggregate). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StateCode](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statecode/) { get; set; } | Krijgt of stelt de staatscode van de betaler in. |
-| [StateIdNumber](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/stateidnumber/) { get; set; } | Krijgt of stelt het staat-ID-nummer van de betaler in. |
-| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statetaxwithheld/) { get; set; } | Ontvangt of stelt de ingehouden staatsbelasting in. |
+| [StateCode](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statecode) { get; set; } | Haalt of stelt de staatcode van de betaler in. |
+| [StateIdNumber](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/stateidnumber) { get; set; } | Haalt op of stelt het staats-ID‑nummer van de betaler in. |
+| [StateTaxWithheld](../../aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/statetaxwithheld) { get; set; } | Haalt op of stelt de ingehouden staatsinkomstenbelasting in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: CreditcardResponseMessageSetV1.CreditcardResponseMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditcardResponseMessageSetV1 constructeur. Initialiseert een nieuw exemplaar vanCreditcardResponseMessageSetV1 klasse.
+title: "CreditcardResponseMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de CreditcardResponseMessageSetV1aspose.finance.ofx/creditcardresponsemessagesetv1 klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardresponsemessagesetv1/
 ---
 ## CreditcardResponseMessageSetV1 constructor
 
-Initialiseert een nieuw exemplaar van[`CreditcardResponseMessageSetV1`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`CreditcardResponseMessageSetV1`](../../creditcardresponsemessagesetv1) klasse.
 
 ```csharp
 public CreditcardResponseMessageSetV1()
@@ -16,8 +16,8 @@ public CreditcardResponseMessageSetV1()
 
 ### Zie ook
 
-* class [CreditcardResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [CreditcardResponseMessageSetV1](../../creditcardresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraResponse.IntraResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraResponse eigendom. Haalt of stelt deIntraResponse .
+title: "IntraResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de IntraResponseaspose.finance.ofx.bank/recurringintraresponse/intraresponse in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.bank/recurringintraresponse/intraresponse/
 ---
 ## RecurringIntraResponse.IntraResponse property
 
-Haalt of stelt de`IntraResponse` .
+Haalt op of stelt de `IntraResponse` in.
 
 ```csharp
 public IntraResponse IntraResponse { get; set; }
@@ -16,9 +16,9 @@ public IntraResponse IntraResponse { get; set; }
 
 ### Zie ook
 
-* class [IntraResponse](../../intraresponse/)
-* class [RecurringIntraResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintraresponse/)
-* montage [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* class [RecurringIntraResponse](../../recurringintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

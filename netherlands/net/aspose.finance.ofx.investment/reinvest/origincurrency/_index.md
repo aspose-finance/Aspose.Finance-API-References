@@ -1,14 +1,14 @@
 ---
-title: Reinvest.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: Reinvest eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de oorspronkelijke Currencyaspose.finance.ofx.investment/reinvest/currency op of stelt deze in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.investment/reinvest/origincurrency/
 ---
 ## Reinvest.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt de oorspronkelijke [`Currency`](../currency) op of stelt deze in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Reinvest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

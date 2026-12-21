@@ -1,14 +1,14 @@
 ---
-title: Adjustment.AdjustmentDescription
-second_title: Aspose.Finance voor .NET API-referentie
-description: Adjustment eigendom. Haalt de aanpassingsbeschrijving op of stelt deze in.
+title: "AdjustmentDescription"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de beschrijving van de aanpassing in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/adjustment/adjustmentdescription/
 ---
 ## Adjustment.AdjustmentDescription property
 
-Haalt de aanpassingsbeschrijving op of stelt deze in.
+Haalt of stelt de beschrijving van de aanpassing in.
 
 ```csharp
 public string AdjustmentDescription { get; set; }
@@ -16,8 +16,8 @@ public string AdjustmentDescription { get; set; }
 
 ### Zie ook
 
-* class [Adjustment](../)
-* naamruimte [Aspose.Finance.Ofx](../../adjustment/)
-* montage [Aspose.Finance](../../../)
+* class [Adjustment](../../adjustment)
+* namespace [Aspose.Finance.Ofx](../../adjustment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

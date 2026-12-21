@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.Bank
-second_title: Aspose.Finance voor .NET API-referentie
+title: "Aspose.Finance.Ofx.Bank"
+second_title: "Aspose.Finance voor .NET API-referentie"
 description: 
 type: docs
 weight: 30
@@ -10,64 +10,64 @@ url: /nl/net/aspose.finance.ofx.bank/
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [AbstractCheckInfo](./abstractcheckinfo/) | Abstracte basisklasse voor alle controle-informatie gerelateerde klassen. |
-| [AbstractIntraRequest](./abstractintrarequest/) | Abstracte basisklasse voor alle klassen die betrekking hebben op aanvragen voor intrabankoverschrijvingen. |
-| [AbstractIntraResponse](./abstractintraresponse/) | Abstracte basisklasse voor alle responsgerelateerde klassen binnen een bankoverboeking. |
-| [AbstractMailResponse](./abstractmailresponse/) | Abstracte basisklasse voor alle klassen die verband houden met bankmailrespons. |
-| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest/) | Abstracte basisklasse voor alle klassen die betrekking hebben op terugkerende intrabankoverboekingsverzoeken. |
-| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse/) | Abstracte basisklasse voor alle klassen die betrekking hebben op terugkerende intrabankoverboekingsreacties. |
-| [BankMailRequest](./bankmailrequest/) | E-mailverzoek klasse bank. |
-| [BankMailResponse](./bankmailresponse/) | Reactieklasse bank e-mail. |
-| [BankMailSyncRequest](./bankmailsyncrequest/) | Synchronisatieverzoek klasse bankmail. |
-| [BankMailSyncResponse](./bankmailsyncresponse/) | Reactieklasse bankmailsynchronisatie. |
-| [BankMailTransactionRequest](./bankmailtransactionrequest/) | Transactieverzoek per bankpost klasse. |
-| [BankMailTransactionResponse](./bankmailtransactionresponse/) | Reactieklasse bankposttransactie. |
-| [CheckDescription](./checkdescription/) | Een chequebeschrijving moet een naam of beschrijving van de begunstigde bevatten. Het kan ook een chequenummer bevatten, de datum waarop de gebruiker de cheque heeft geschreven en een transactiebedrag. |
-| [CheckMailResponse](./checkmailresponse/) | Controleer de reactieklasse van het e-mailbericht. De server retourneert dit antwoord (wanneer een cheque is teruggegeven), als hij een bank-e-mailsynchronisatiebericht ontvangt. |
-| [CheckRange](./checkrange/) | Bereik klasse controleren. |
-| [Closing](./closing/) | Een betaal-, spaar-, geldmarkt-, CD- of kredietlijnrekening gebruikt de klasse om informatie over het sluiten van afschriften te beschrijven. |
-| [DepositMailResponse](./depositmailresponse/) | Stortingsmail notificatiebericht antwoordklasse. De server retourneert dit antwoord (wanneer een aanbetaling is geretourneerd), als hij een bank-e-mailsynchronisatiebericht ontvangt. |
-| [IntraCancellationRequest](./intracancellationrequest/) | Annuleringsverzoek klasse intrabankoverschrijving |
-| [IntraCancellationResponse](./intracancellationresponse/) | Reactieklasse annulering intrabankoverschrijving. |
-| [IntraModRequest](./intramodrequest/) | Wijzigingsverzoek klasse intrabankoverschrijving |
-| [IntraModResponse](./intramodresponse/) | Reactieklasse wijziging intrabankoverboeking. |
-| [IntraRequest](./intrarequest/) | Aanvraag klasse intrabankoverschrijving. |
-| [IntraResponse](./intraresponse/) | Reactieklasse intrabankoverboeking. |
-| [IntraSyncRequest](./intrasyncrequest/) | Intrabancaire transactie synchronisatie aanvraag klasse. |
-| [IntraSyncResponse](./intrasyncresponse/) | Intrabancaire transactie synchronisatie antwoordklasse. |
-| [IntraTransactionRequest](./intratransactionrequest/) | Intrabancaire overboekingstransactie verzoek klasse. |
-| [IntraTransactionResponse](./intratransactionresponse/) | Reactieklasse intrabankoverboekingstransactie. |
-| [RecurringIntraCancellationRequest](./recurringintracancellationrequest/) | Terugkerende annuleringsverzoek voor intrabankoverschrijving klasse. |
-| [RecurringIntraCancellationResponse](./recurringintracancellationresponse/) | Terugkerende antwoordklasse voor annulering binnen een bankoverboeking. |
-| [RecurringIntraModRequest](./recurringintramodrequest/) | Terugkerende intrabank wijzigingsverzoek class. |
-| [RecurringIntraModResponse](./recurringintramodresponse/) | Terugkerende antwoordklasse voor intrabankwijzigingen. |
-| [RecurringIntraRequest](./recurringintrarequest/) | Terugkerende aanvraag voor intrabancaire overschrijving klasse. |
-| [RecurringIntraResponse](./recurringintraresponse/) | Terugkerende responsklasse voor intrabankoverboekingen. |
-| [RecurringIntraSyncRequest](./recurringintrasyncrequest/) | Terugkerende synchronisatieaanvraag voor intrabancaire transacties klasse. |
-| [RecurringIntraSyncResponse](./recurringintrasyncresponse/) | Terugkerende synchronisatieresponsklasse voor intrabanktransacties. |
-| [RecurringIntraTransactionRequest](./recurringintratransactionrequest/) | Terugkerende intrabancaire transactieverzoekklasse. |
-| [RecurringIntraTransactionResponse](./recurringintratransactionresponse/) | Terugkerende responsklasse intrabanktransactie. |
-| [StatementEndRequest](./statementendrequest/) | Aanvraag eindafschrift class. |
-| [StatementEndResponse](./statementendresponse/) | Antwoordklasse voor afsluitende instructie. |
-| [StatementEndTransactionRequest](./statementendtransactionrequest/) | Eindafrekening transactieaanvraag class. |
-| [StatementEndTransactionResponse](./statementendtransactionresponse/) | Eindverklaring transactie respons klasse. |
-| [StatementRequest](./statementrequest/) | Aanvraag verklaring klasse |
-| [StatementResponse](./statementresponse/) | Verklaring antwoordklasse. |
-| [StatementTransactionRequest](./statementtransactionrequest/) | Verzoek transactieoverzicht klasse. |
-| [StatementTransactionResponse](./statementtransactionresponse/) | Responsklasse afschrift transactie. |
-| [StopCheckNumber](./stopchecknumber/) | Stop controle artikelklasse. |
-| [StopCheckRequest](./stopcheckrequest/) | Stop controleverzoek class. |
-| [StopCheckResponse](./stopcheckresponse/) | Stop check antwoord klasse. |
-| [StopCheckSyncRequest](./stopchecksyncrequest/) | Stop check synchronisatie verzoek class. |
-| [StopCheckSyncResponse](./stopchecksyncresponse/) | Stop Check synchronisatie antwoordklasse. |
-| [StopCheckTransactionRequest](./stopchecktransactionrequest/) | Stop check transactie verzoek class. |
-| [StopCheckTransactionResponse](./stopchecktransactionresponse/) | Stop check transactie antwoordklasse. |
-## Opsomming
+| [AbstractCheckInfo](./abstractcheckinfo) | Abstracte basisklasse voor alle klassen die verband houden met cheque-informatie. |
+| [AbstractIntraRequest](./abstractintrarequest) | Abstracte basisklasse voor alle klassen die verband houden met intrabank transferverzoeken. |
+| [AbstractIntraResponse](./abstractintraresponse) | Abstracte basisklasse voor alle klassen die verband houden met intrabank transferantwoorden. |
+| [AbstractMailResponse](./abstractmailresponse) | Abstracte basisklasse voor alle klassen die verband houden met bankmailantwoorden. |
+| [AbstractRecurringIntraRequest](./abstractrecurringintrarequest) | Abstracte basisklasse voor alle klassen die verband houden met terugkerende intrabank transferverzoeken. |
+| [AbstractRecurringIntraResponse](./abstractrecurringintraresponse) | Abstracte basisklasse voor alle klassen die verband houden met terugkerende intrabank transferantwoorden. |
+| [BankMailRequest](./bankmailrequest) | Bank e-mail aanvraagklasse. |
+| [BankMailResponse](./bankmailresponse) | Bank e-mail responsklasse. |
+| [BankMailSyncRequest](./bankmailsyncrequest) | Bank e-mail synchronisatieaanvraagklasse. |
+| [BankMailSyncResponse](./bankmailsyncresponse) | Bank e-mail synchronisatieresponsklasse. |
+| [BankMailTransactionRequest](./bankmailtransactionrequest) | Bank e-mail transactieverzoekklasse. |
+| [BankMailTransactionResponse](./bankmailtransactionresponse) | Bank e-mail transactieresponsklasse. |
+| [CheckDescription](./checkdescription) | Een chequebeschrijving moet een begunstigde naam of beschrijving bevatten. Het kan ook een chequenummer, de datum waarop de gebruiker de cheque schreef, en een transactiebedrag bevatten. |
+| [CheckMailResponse](./checkmailresponse) | Cheque e-mail notificatiebericht responsklasse. De server retourneert deze respons (wanneer een cheque is geretourneerd), als hij een bank e-mail synchronisatiebericht ontvangt. |
+| [CheckRange](./checkrange) | Cheque bereikklasse. |
+| [Closing](./closing) | Een betaal-, spaar-, geldmarkt-, CD- of kredietlijnrekening gebruikt de klasse om afsluitingsinformatie van het afschrift te beschrijven. |
+| [DepositMailResponse](./depositmailresponse) | Stortings e-mail notificatiebericht responsklasse. De server retourneert deze respons (wanneer een storting is geretourneerd), als hij een bank e-mail synchronisatiebericht ontvangt. |
+| [IntraCancellationRequest](./intracancellationrequest) | Intrabankoverdracht annuleringsaanvraagklasse. |
+| [IntraCancellationResponse](./intracancellationresponse) | Intrabankoverdracht annuleringsresponsklasse. |
+| [IntraModRequest](./intramodrequest) | Intrabankoverdracht wijzigingsaanvraagklasse. |
+| [IntraModResponse](./intramodresponse) | Intrabankoverdracht wijzigingsresponsklasse. |
+| [IntraRequest](./intrarequest) | Intrabankoverdracht aanvraagklasse. |
+| [IntraResponse](./intraresponse) | Intrabankoverdracht responsklasse. |
+| [IntraSyncRequest](./intrasyncrequest) | Intrabanktransactie synchronisatieaanvraagklasse. |
+| [IntraSyncResponse](./intrasyncresponse) | Intrabanktransactie synchronisatieresponsklasse. |
+| [IntraTransactionRequest](./intratransactionrequest) | Intrabankoverdracht transactieaanvraagklasse. |
+| [IntraTransactionResponse](./intratransactionresponse) | Intrabankoverdracht transactieresponsklasse. |
+| [RecurringIntraCancellationRequest](./recurringintracancellationrequest) | Terugkerende intrabankoverdracht annuleringsaanvraagklasse. |
+| [RecurringIntraCancellationResponse](./recurringintracancellationresponse) | Terugkerende intrabankoverdracht annuleringsresponsklasse. |
+| [RecurringIntraModRequest](./recurringintramodrequest) | Terugkerende intrabank wijzigingsaanvraagklasse. |
+| [RecurringIntraModResponse](./recurringintramodresponse) | Terugkerende intrabank wijzigingsresponsklasse. |
+| [RecurringIntraRequest](./recurringintrarequest) | Terugkerende intrabankoverschrijving aanvraagklasse. |
+| [RecurringIntraResponse](./recurringintraresponse) | Terugkerende intrabankoverschrijving responsklasse. |
+| [RecurringIntraSyncRequest](./recurringintrasyncrequest) | Terugkerende intrabanktransactie synchronisatieaanvraagklasse. |
+| [RecurringIntraSyncResponse](./recurringintrasyncresponse) | Terugkerende intrabanktransactie synchronisatieresponsklasse. |
+| [RecurringIntraTransactionRequest](./recurringintratransactionrequest) | Terugkerende intrabanktransactie aanvraagklasse. |
+| [RecurringIntraTransactionResponse](./recurringintratransactionresponse) | Terugkerende intrabanktransactie responsklasse. |
+| [StatementEndRequest](./statementendrequest) | Afsluitende afschrift aanvraagklasse. |
+| [StatementEndResponse](./statementendresponse) | Afsluitende afschrift responsklasse. |
+| [StatementEndTransactionRequest](./statementendtransactionrequest) | Afsluitende afschrifttransactie aanvraagklasse. |
+| [StatementEndTransactionResponse](./statementendtransactionresponse) | Afsluitende afschrifttransactie responsklasse. |
+| [StatementRequest](./statementrequest) | Afschriftaanvraagklasse |
+| [StatementResponse](./statementresponse) | Afschrifresponsklasse. |
+| [StatementTransactionRequest](./statementtransactionrequest) | Afschriftransactie aanvraagklasse. |
+| [StatementTransactionResponse](./statementtransactionresponse) | Afschriftransactie responsklasse. |
+| [StopCheckNumber](./stopchecknumber) | Stopcontrole-itemklasse. |
+| [StopCheckRequest](./stopcheckrequest) | Stopcontrole aanvraagklasse. |
+| [StopCheckResponse](./stopcheckresponse) | Stopcontrole responsklasse. |
+| [StopCheckSyncRequest](./stopchecksyncrequest) | Stopcontrole synchronisatieaanvraagklasse. |
+| [StopCheckSyncResponse](./stopchecksyncresponse) | Stop Check synchronisatieresponsklasse. |
+| [StopCheckTransactionRequest](./stopchecktransactionrequest) | Stopcontrole transactie aanvraagklasse. |
+| [StopCheckTransactionResponse](./stopchecktransactionresponse) | Stopcontrole transactie responsklasse. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [CheckStatusEnum](./checkstatusenum/) | Controleer status enum. |
+| [CheckStatusEnum](./checkstatusenum) | Controle status enum. |
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

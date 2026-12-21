@@ -1,7 +1,7 @@
 ---
-title: Class OpenOrderBuyStock
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyStock klas. Open order koop aandelenklasse.
+title: "OpenOrderBuyStock"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order koop aandelenklasse."
 type: docs
 weight: 3270
 url: /nl/net/aspose.finance.ofx.investment/openorderbuystock/
@@ -14,23 +14,23 @@ Open order koop aandelenklasse.
 public class OpenOrderBuyStock : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderBuyStock](openorderbuystock/)() | Initialiseert een nieuw exemplaar van`OpenOrderBuyStock` klasse. |
+| [OpenOrderBuyStock](openorderbuystock)() | Initialiseert een nieuw exemplaar van de [`OpenOrderBuyStock`](../openorderbuystock) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype/) { get; set; } | Ontvangt of stelt het type aankoop in. |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
+| [BuyType](../../aspose.finance.ofx.investment/openorderbuystock/buytype) { get; set; } | Haalt op of stelt het type aankoop in. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,35 +1,35 @@
 ---
-title: Class StopCheckRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.StopCheckRequest klas. Stop controleverzoek class.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Stopcontrole aanvraagklasse."
 type: docs
 weight: 720
 url: /nl/net/aspose.finance.ofx.bank/stopcheckrequest/
 ---
 ## StopCheckRequest class
 
-Stop controleverzoek class.
+Stopcontrole aanvraagklasse.
 
 ```csharp
 public class StopCheckRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StopCheckRequest](stopcheckrequest/)() | Initialiseert een nieuw exemplaar van`StopCheckRequest` klasse. |
+| [StopCheckRequest](stopcheckrequest)() | Initialiseert een nieuw exemplaar van [`StopCheckRequest`](../stopcheckrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom/) { get; set; } | Haalt of stelt de from van in[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo/) { get; set; } | Haalt of stelt de cheque-informatie in,[`CheckRange`](../checkrange/) of[`CheckDescription`](../checkdescription/) . |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/stopcheckrequest/bankaccountfrom) { get; set; } | Haalt op of stelt de afzender van [`BankAccount`](../../aspose.finance.ofx/bankaccount) in. |
+| [CheckInfo](../../aspose.finance.ofx.bank/stopcheckrequest/checkinfo) { get; set; } | Haalt op of stelt de cheque‑informatie in, [`CheckRange`](../checkrange) of [`CheckDescription`](../checkdescription). |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

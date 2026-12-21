@@ -1,7 +1,7 @@
 ---
-title: Class OpenOrderSellStock
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderSellStock klas. Open order verkoop aandelenklasse.
+title: "OpenOrderSellStock"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order verkoop aandelenklasse."
 type: docs
 weight: 3320
 url: /nl/net/aspose.finance.ofx.investment/openordersellstock/
@@ -14,23 +14,23 @@ Open order verkoop aandelenklasse.
 public class OpenOrderSellStock : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderSellStock](openordersellstock/)() | Initialiseert een nieuw exemplaar van`OpenOrderSellStock` klasse. |
+| [OpenOrderSellStock](openordersellstock)() | Initialiseert een nieuw exemplaar van de klasse [`OpenOrderSellStock`](../openordersellstock). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
-| [SellType](../../aspose.finance.ofx.investment/openordersellstock/selltype/) { get; set; } | Ontvangt of stelt het type verkoop in. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
+| [SellType](../../aspose.finance.ofx.investment/openordersellstock/selltype) { get; set; } | Geeft het type verkoop terug of stelt dit in. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

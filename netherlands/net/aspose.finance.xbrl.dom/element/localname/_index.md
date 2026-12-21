@@ -1,7 +1,7 @@
 ---
-title: Element.LocalName
-second_title: Aspose.Finance voor .NET API-referentie
-description: Element eigendom. Haalt de lokale naam van het element op.
+title: "LocalName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de lokale naam van het element op."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.dom/element/localname/
@@ -16,8 +16,8 @@ public override string LocalName { get; }
 
 ### Zie ook
 
-* class [Element](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../element/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

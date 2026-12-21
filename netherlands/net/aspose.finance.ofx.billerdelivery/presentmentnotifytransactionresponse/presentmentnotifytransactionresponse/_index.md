@@ -1,14 +1,14 @@
 ---
-title: PresentmentNotifyTransactionResponse.PresentmentNotifyTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentNotifyTransactionResponse constructeur. Initialiseert een nieuw exemplaar vanPresentmentNotifyTransactionResponse klasse.
+title: "PresentmentNotifyTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PresentmentNotifyTransactionResponseaspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentnotifytransactionresponse/presentmentnotifytransactionresponse/
 ---
 ## PresentmentNotifyTransactionResponse constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentNotifyTransactionResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentNotifyTransactionResponse`](../../presentmentnotifytransactionresponse) klasse.
 
 ```csharp
 public PresentmentNotifyTransactionResponse()
@@ -16,8 +16,8 @@ public PresentmentNotifyTransactionResponse()
 
 ### Zie ook
 
-* class [PresentmentNotifyTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentNotifyTransactionResponse](../../presentmentnotifytransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentnotifytransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

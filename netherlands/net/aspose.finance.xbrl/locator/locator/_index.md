@@ -1,14 +1,14 @@
 ---
-title: Locator.Locator
-second_title: Aspose.Finance voor .NET API-referentie
-description: Locator constructeur. Initialiseert een nieuw exemplaar vanLocator klasse.
+title: "Locator"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Locatoraspose.finance.xbrl/locator klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/locator/locator/
 ---
 ## Locator constructor
 
-Initialiseert een nieuw exemplaar van[`Locator`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Locator`](../../locator) klasse.
 
 ```csharp
 public Locator()
@@ -16,8 +16,8 @@ public Locator()
 
 ### Zie ook
 
-* class [Locator](../)
-* naamruimte [Aspose.Finance.Xbrl](../../locator/)
-* montage [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

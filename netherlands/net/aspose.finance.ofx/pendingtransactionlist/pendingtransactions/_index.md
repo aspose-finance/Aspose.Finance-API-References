@@ -1,14 +1,14 @@
 ---
-title: PendingTransactionList.PendingTransactions
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransactionList eigendom. Haalt of stelt de collectie vanPendingTransaction .
+title: "PendingTransactions"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de collectie van PendingTransactionaspose.finance.ofx/pendingtransaction in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/pendingtransactionlist/pendingtransactions/
 ---
 ## PendingTransactionList.PendingTransactions property
 
-Haalt of stelt de collectie van[`PendingTransaction`](../../pendingtransaction/) .
+Haalt of stelt de collectie van [`PendingTransaction`](../../pendingtransaction) in.
 
 ```csharp
 public List<PendingTransaction> PendingTransactions { get; set; }
@@ -16,9 +16,9 @@ public List<PendingTransaction> PendingTransactions { get; set; }
 
 ### Zie ook
 
-* class [PendingTransaction](../../pendingtransaction/)
-* class [PendingTransactionList](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransactionlist/)
-* montage [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* class [PendingTransactionList](../../pendingtransactionlist)
+* namespace [Aspose.Finance.Ofx](../../pendingtransactionlist)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OpenOrderBuyOther.UnitType
-second_title: Aspose.Finance voor .NET API-referentie
-description: OpenOrderBuyOther eigendom. Krijgt of stelt in wat de eenheden vertegenwoordigen.
+title: "UnitType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt wat de eenheden vertegenwoordigen."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/openorderbuyother/unittype/
 ---
 ## OpenOrderBuyOther.UnitType property
 
-Krijgt of stelt in wat de eenheden vertegenwoordigen.
+Haalt op of stelt wat de eenheden vertegenwoordigen.
 
 ```csharp
 public UnitTypeEnum UnitType { get; set; }
@@ -16,9 +16,9 @@ public UnitTypeEnum UnitType { get; set; }
 
 ### Zie ook
 
-* enum [UnitTypeEnum](../../unittypeenum/)
-* class [OpenOrderBuyOther](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../openorderbuyother/)
-* montage [Aspose.Finance](../../../)
+* enum [UnitTypeEnum](../../unittypeenum)
+* class [OpenOrderBuyOther](../../openorderbuyother)
+* namespace [Aspose.Finance.Ofx.Investment](../../openorderbuyother)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

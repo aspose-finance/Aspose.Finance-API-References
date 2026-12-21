@@ -1,38 +1,38 @@
 ---
-title: Class RecurringPaymentRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.RecurringPaymentRequest klas. Terugkerende betalingsverzoekklasse.
+title: "RecurringPaymentRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor terugkerende betalingsaanvraag."
 type: docs
 weight: 1320
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentrequest/
 ---
 ## RecurringPaymentRequest class
 
-Terugkerende betalingsverzoekklasse.
+Klasse voor terugkerende betalingsaanvraag.
 
 ```csharp
 public class RecurringPaymentRequest : AbstractRecurringPaymentRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringPaymentRequest](recurringpaymentrequest/)() | Initialiseert een nieuw exemplaar van`RecurringPaymentRequest` klasse. |
+| [RecurringPaymentRequest](recurringpaymentrequest)() | Initialiseert een nieuw exemplaar van de [`RecurringPaymentRequest`](../recurringpaymentrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount/) { get; set; } | Ontvangt of stelt het bedrag van de laatste betaling in. |
-| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount/) { get; set; } | Ontvangt of stelt het bedrag van de eerste betaling in. |
-| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo/) { get; set; } | Haalt of stelt de[`PaymentInfo`](./paymentinfo/) . |
-| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions/) { get; set; } | Haalt of stelt de[`RecurringInstructions`](./recurringinstructions/) . |
+| [FinalAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/finalamount) { get; set; } | Haalt op of stelt het bedrag van de laatste betaling in. |
+| [InitialAmount](../../aspose.finance.ofx.billpay/recurringpaymentrequest/initialamount) { get; set; } | Haalt op of stelt het bedrag van de eerste betaling in. |
+| [PaymentInfo](../../aspose.finance.ofx.billpay/recurringpaymentrequest/paymentinfo) { get; set; } | Haalt op of stelt de [`PaymentInfo`](./paymentinfo) in. |
+| [RecurringInstructions](../../aspose.finance.ofx.billpay/recurringpaymentrequest/recurringinstructions) { get; set; } | Haalt op of stelt de [`RecurringInstructions`](./recurringinstructions) in. |
 
 ### Zie ook
 
-* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest/)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* class [AbstractRecurringPaymentRequest](../abstractrecurringpaymentrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

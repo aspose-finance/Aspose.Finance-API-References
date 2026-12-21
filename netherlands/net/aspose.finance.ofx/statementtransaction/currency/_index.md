@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementTransaction eigendom. Haalt of stelt deCurrency .
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de Currencyaspose.finance.ofx/statementtransaction/currency in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx/statementtransaction/currency/
 ---
 ## StatementTransaction.Currency property
 
-Haalt of stelt de`Currency` .
+Geeft of stelt de `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../currency/)
-* class [StatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../statementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../currency)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

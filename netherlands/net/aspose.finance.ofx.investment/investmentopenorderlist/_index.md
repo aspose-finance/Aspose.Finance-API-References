@@ -1,34 +1,34 @@
 ---
-title: Class InvestmentOpenOrderList
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.InvestmentOpenOrderList klas. Openstaande orderlijst investeringsklasse.
+title: "InvestmentOpenOrderList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor lijst met open beleggingsorders."
 type: docs
 weight: 3040
 url: /nl/net/aspose.finance.ofx.investment/investmentopenorderlist/
 ---
 ## InvestmentOpenOrderList class
 
-Openstaande orderlijst investeringsklasse.
+Klasse voor lijst met open beleggingsorders.
 
 ```csharp
 public class InvestmentOpenOrderList
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentOpenOrderList](investmentopenorderlist/)() | Initialiseert een nieuw exemplaar van`InvestmentOpenOrderList` klasse. |
+| [InvestmentOpenOrderList](investmentopenorderlist)() | Initialiseert een nieuw exemplaar van de [`InvestmentOpenOrderList`](../investmentopenorderlist) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders/) { get; set; } | Haalt of stelt de collectie van[`OpenOrderBuyDebt`](../openorderbuydebt/) of[`OpenOrderBuyMutualFund`](../openorderbuymutualfund/) of[`OpenOrderBuyOption`](../openorderbuyoption/) of[`OpenOrderBuyOther`](../openorderbuyother/) of[`OpenOrderBuyStock`](../openorderbuystock/) of[`OpenOrderSellDebt`](../openorderselldebt/) of[`OpenOrderSellMutualFund`](../openordersellmutualfund/) of[`OpenOrderSellOption`](../openorderselloption/) of[`OpenOrderSellOther`](../openordersellother/) of[`OpenOrderSellStock`](../openordersellstock/) of[`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund/) . |
+| [OpenOrders](../../aspose.finance.ofx.investment/investmentopenorderlist/openorders) { get; set; } | Geeft de verzameling van [`OpenOrderBuyDebt`](../openorderbuydebt) of [`OpenOrderBuyMutualFund`](../openorderbuymutualfund) of [`OpenOrderBuyOption`](../openorderbuyoption) of [`OpenOrderBuyOther`](../openorderbuyother) of [`OpenOrderBuyStock`](../openorderbuystock) of [`OpenOrderSellDebt`](../openorderselldebt) of [`OpenOrderSellMutualFund`](../openordersellmutualfund) of [`OpenOrderSellOption`](../openorderselloption) of [`OpenOrderSellOther`](../openordersellother) of [`OpenOrderSellStock`](../openordersellstock) of [`OpenOrderSwitchMutualFund`](../openorderswitchmutualfund) terug of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

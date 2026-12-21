@@ -1,14 +1,14 @@
 ---
-title: Class ValidationError
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Validator.ValidationError klas. deze klasse is voor de basisklasse van validatiegerelateerde fouten.
+title: "ValidationError"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is voor de basisklasse van validatiegerelateerde fouten."
 type: docs
 weight: 8200
 url: /nl/net/aspose.finance.xbrl.validator/validationerror/
 ---
 ## ValidationError class
 
-deze klasse is voor de basisklasse van validatiegerelateerde fouten.
+Deze klasse is voor de basisklasse van validatiegerelateerde fouten.
 
 ```csharp
 public abstract class ValidationError
@@ -18,12 +18,12 @@ public abstract class ValidationError
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Code](../../aspose.finance.xbrl.validator/validationerror/code/) { get; } | Krijgt de validatiefoutcode. |
-| [Message](../../aspose.finance.xbrl.validator/validationerror/message/) { get; } | Krijgt de foutmelding. |
+| [Code](../../aspose.finance.xbrl.validator/validationerror/code) { get; } | Haalt de validatiefoutcode op. |
+| [Message](../../aspose.finance.xbrl.validator/validationerror/message) { get; } | Haalt het foutbericht op. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl.Validator](../../aspose.finance.xbrl.validator)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Enum ContributionAmtTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.ContributionAmtTypeEnum opsomming. 
+title: "ContributionAmtTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: 
 type: docs
 weight: 2760
 url: /nl/net/aspose.finance.ofx.investment/contributionamttypeenum/
@@ -12,21 +12,21 @@ url: /nl/net/aspose.finance.ofx.investment/contributionamttypeenum/
 public enum ContributionAmtTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| PRETAXCONTRIBAMT | `0` | Vast bedrag van elke nieuwe werknemersbijdrage vóór belastingen toegewezen aan dit effect. |
-| AFTERTAXCONTRIBAMT | `1` | Vast bedrag van elke nieuwe werknemersbijdrage vóór belastingen toegewezen aan dit effect. |
-| MATCHCONTRIBAMT | `2` | Vast bedrag van elke nieuwe werkgeversbijdrage toegewezen aan dit effect. |
-| PROFITSHARINGCONTRIBAMT | `3` | Vast bedrag van elke nieuwe werkgeversbijdrage voor winstdeling toegewezen aan dit effect. |
-| ROLLOVERCONTRIBAMT | `4` | Vast bedrag aan nieuwe rollover-bijdragen toegewezen aan dit effect. |
-| OTHERVESTAMT | `5` | Vast bedrag van elke nieuwe andere werkgeversbijdrage toegewezen aan deze zekerheid. |
-| OTHERNONVESTAMT | `6` | Vast bedrag van elke nieuwe andere werknemersbijdrage toegewezen aan dit effect. |
+| PRETAXCONTRIBAMT | `0` | Vast bedrag van elke nieuwe werknemer vóór-belastingbijdrage dat aan dit effect wordt toegewezen. |
+| AFTERTAXCONTRIBAMT | `1` | Vast bedrag van elke nieuwe werknemer vóór-belastingbijdrage dat aan dit effect wordt toegewezen. |
+| MATCHCONTRIBAMT | `2` | Vast bedrag van elke nieuwe werkgeversmatchingbijdrage dat aan dit effect wordt toegewezen. |
+| PROFITSHARINGCONTRIBAMT | `3` | Vast bedrag van elke nieuwe winstdelingsbijdrage van de werkgever dat aan dit effect wordt toegewezen. |
+| ROLLOVERCONTRIBAMT | `4` | Vast bedrag van nieuwe rolloverbijdragen dat aan dit effect wordt toegewezen. |
+| OTHERVESTAMT | `5` | Vast bedrag van elke nieuwe andere werkgeversbijdrage dat aan dit effect wordt toegewezen. |
+| OTHERNONVESTAMT | `6` | Vast bedrag van elke nieuwe andere werknemerbijdrage dat aan dit effect wordt toegewezen. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

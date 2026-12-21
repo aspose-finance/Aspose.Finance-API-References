@@ -1,14 +1,14 @@
 ---
-title: ProfileTransactionRequest.OfxExtension
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileTransactionRequest eigendom. Haalt of stelt deOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de OfxExtensionTypeaspose.finance.ofx/ofxextensiontype in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/profiletransactionrequest/ofxextension/
 ---
 ## ProfileTransactionRequest.OfxExtension property
 
-Haalt of stelt de[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Haalt op of stelt de [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype) in.
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -16,9 +16,9 @@ public OfxExtensionType OfxExtension { get; set; }
 
 ### Zie ook
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [ProfileTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [ProfileTransactionRequest](../../profiletransactionrequest)
+* namespace [Aspose.Finance.Ofx.Profile](../../profiletransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

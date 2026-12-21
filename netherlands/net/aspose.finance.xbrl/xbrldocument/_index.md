@@ -1,46 +1,44 @@
 ---
-title: Class XbrlDocument
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.XbrlDocument klas. Een XBRLdocument dat een of meer XBRLinstanties bevat.
+title: "XbrlDocument"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Een XBRL‑document dat één of meer XBRL‑instanties bevat."
 type: docs
 weight: 8220
 url: /nl/net/aspose.finance.xbrl/xbrldocument/
 ---
 ## XbrlDocument class
 
-Een XBRL-document dat een of meer XBRL-instanties bevat.
+Een XBRL‑document dat één of meer XBRL‑instanties bevat.
 
 ```csharp
 public class XbrlDocument
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [XbrlDocument](xbrldocument/#constructor)() | Initialiseert een nieuw exemplaar van XbrlDocument class |
-| [XbrlDocument](xbrldocument/#constructor_1)(Stream) | Initialiseert een nieuwe instantie van de klasse XbrlDocument en opent deze met een stream.. |
-| [XbrlDocument](xbrldocument/#constructor_3)(string) | Initialiseert een nieuwe instantie van de klasse XbrlDocument en opent een bestand. |
-| [XbrlDocument](xbrldocument/#constructor_2)(Stream, LoadOptions) | Initialiseert een nieuwe instantie van de klasse XbrlDocument en opent deze met een stream.. |
-| [XbrlDocument](xbrldocument/#constructor_4)(string, LoadOptions) | Initialiseert een nieuwe instantie van de klasse XbrlDocument en opent een bestand. |
+| [XbrlDocument](xbrldocument#constructor)() | Initialiseert een nieuw exemplaar van de XbrlDocument-klasse. |
+| [XbrlDocument](xbrldocument#constructor_1)(string) | Initialiseert een nieuw exemplaar van de XbrlDocument-klasse en opent een bestand. |
+| [XbrlDocument](xbrldocument#constructor_2)(string, LoadOptions) | Initialiseert een nieuw exemplaar van de XbrlDocument-klasse en opent een bestand. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances/) { get; } | Haalt verzameling XBRL-instantie op |
+| [XbrlInstances](../../aspose.finance.xbrl/xbrldocument/xbrlinstances) { get; } | Haalt de XBRL-instantiecollectie op. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_1)(string) | Creëert en bewaart het XBRL-bestand op de schijf. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save)(Stream, SaveOptions) | Sla het XbrlDocument op in de stream. |
-| [Save](../../aspose.finance.xbrl/xbrldocument/save/#save_2)(string, SaveOptions) | Bewaar het XbrlDocument op de schijf. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_1)(string) | Maakt en slaat het XBRL‑bestand op de schijf op. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save)(Stream, SaveOptions) | Sla het XbrlDocument op in de stream. |
+| [Save](../../aspose.finance.xbrl/xbrldocument/save#save_2)(string, SaveOptions) | Sla het XbrlDocument op op de schijf. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

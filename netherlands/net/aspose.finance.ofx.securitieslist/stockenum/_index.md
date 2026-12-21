@@ -1,31 +1,31 @@
 ---
-title: Enum StockEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.StockEnum opsomming. Voorraadtype opsomming.
+title: "StockEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Aandelen type-enum."
 type: docs
 weight: 5210
 url: /nl/net/aspose.finance.ofx.securitieslist/stockenum/
 ---
 ## StockEnum enumeration
 
-Voorraadtype opsomming.
+Aandelen type-enum.
 
 ```csharp
 public enum StockEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| COMMON | `0` | Algemeen |
-| PREFERRED | `1` | Voorkeur |
+| COMMON | `0` | Common |
+| PREFERRED | `1` | Preferred |
 | CONVERTIBLE | `2` | Convertible |
-| OTHER | `3` | Andere |
+| OTHER | `3` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

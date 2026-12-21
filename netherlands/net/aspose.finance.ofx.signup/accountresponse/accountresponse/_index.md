@@ -1,14 +1,14 @@
 ---
-title: AccountResponse.AccountResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountResponse constructeur. Initialiseert een nieuw exemplaar vanAccountResponse klasse.
+title: "AccountResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van AccountResponseaspose.finance.ofx.signup/accountresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signup/accountresponse/accountresponse/
 ---
 ## AccountResponse constructor
 
-Initialiseert een nieuw exemplaar van[`AccountResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`AccountResponse`](../../accountresponse) klasse.
 
 ```csharp
 public AccountResponse()
@@ -16,8 +16,8 @@ public AccountResponse()
 
 ### Zie ook
 
-* class [AccountResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../accountresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AccountResponse](../../accountresponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PositionMutualFund.PositionMutualFund
-second_title: Aspose.Finance voor .NET API-referentie
-description: PositionMutualFund constructeur. Initialiseert een nieuw exemplaar vanPositionMutualFund klasse.
+title: "PositionMutualFund"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PositionMutualFundaspose.finance.ofx.investment/positionmutualfund klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/positionmutualfund/positionmutualfund/
 ---
 ## PositionMutualFund constructor
 
-Initialiseert een nieuw exemplaar van[`PositionMutualFund`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PositionMutualFund`](../../positionmutualfund) klasse.
 
 ```csharp
 public PositionMutualFund()
@@ -16,8 +16,8 @@ public PositionMutualFund()
 
 ### Zie ook
 
-* class [PositionMutualFund](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../positionmutualfund/)
-* montage [Aspose.Finance](../../../)
+* class [PositionMutualFund](../../positionmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

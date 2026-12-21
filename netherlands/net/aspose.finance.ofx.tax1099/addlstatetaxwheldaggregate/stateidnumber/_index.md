@@ -1,14 +1,14 @@
 ---
-title: AddlStateTaxWheldAggregate.StateIdNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: AddlStateTaxWheldAggregate eigendom. Krijgt of stelt het staatIDnummer van de betaler in.
+title: "StateIdNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het staats-ID-nummer van de betaler in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.tax1099/addlstatetaxwheldaggregate/stateidnumber/
 ---
 ## AddlStateTaxWheldAggregate.StateIdNumber property
 
-Krijgt of stelt het staat-ID-nummer van de betaler in.
+Haalt op of stelt het staats-ID‑nummer van de betaler in.
 
 ```csharp
 public string StateIdNumber { get; set; }
@@ -16,8 +16,8 @@ public string StateIdNumber { get; set; }
 
 ### Zie ook
 
-* class [AddlStateTaxWheldAggregate](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../addlstatetaxwheldaggregate/)
-* montage [Aspose.Finance](../../../)
+* class [AddlStateTaxWheldAggregate](../../addlstatetaxwheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../addlstatetaxwheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

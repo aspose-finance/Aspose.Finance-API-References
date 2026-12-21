@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentCancelRequest.ReferenceServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentCancelRequest eigendom. Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt geannuleerd.
+title: "ReferenceServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ID in die door de server aan de te annuleren betaling is toegewezen."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentcancelrequest/referenceserverid/
 ---
 ## RecurringPaymentCancelRequest.ReferenceServerId property
 
-Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt geannuleerd.
+Haalt op of stelt de ID in die door de server aan de te annuleren betaling is toegewezen.
 
 ```csharp
 public string ReferenceServerId { get; set; }
@@ -16,8 +16,8 @@ public string ReferenceServerId { get; set; }
 
 ### Zie ook
 
-* class [RecurringPaymentCancelRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringPaymentCancelRequest](../../recurringpaymentcancelrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentcancelrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

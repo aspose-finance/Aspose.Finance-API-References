@@ -1,14 +1,14 @@
 ---
-title: ExtBankDescription.ExtBankDescription
-second_title: Aspose.Finance voor .NET API-referentie
-description: ExtBankDescription constructeur. Initialiseert een nieuw exemplaar vanExtBankDescription klasse.
+title: "ExtBankDescription"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ExtBankDescriptionaspose.finance.ofx.wiretransfer/extbankdescription klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.wiretransfer/extbankdescription/extbankdescription/
 ---
 ## ExtBankDescription constructor
 
-Initialiseert een nieuw exemplaar van[`ExtBankDescription`](../) klasse.
+Initialiseert een nieuw exemplaar van [`ExtBankDescription`](../../extbankdescription) klasse.
 
 ```csharp
 public ExtBankDescription()
@@ -16,8 +16,8 @@ public ExtBankDescription()
 
 ### Zie ook
 
-* class [ExtBankDescription](../)
-* naamruimte [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription/)
-* montage [Aspose.Finance](../../../)
+* class [ExtBankDescription](../../extbankdescription)
+* namespace [Aspose.Finance.Ofx.WireTransfer](../../extbankdescription)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

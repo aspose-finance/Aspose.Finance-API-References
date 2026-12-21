@@ -1,29 +1,29 @@
 ---
-title: Enum SecurityEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.SecurityEnum opsomming. Opsomming beveiligingsniveau.
+title: "SecurityEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beveiligingsniveau‑enum."
 type: docs
 weight: 4760
 url: /nl/net/aspose.finance.ofx.profile/securityenum/
 ---
 ## SecurityEnum enumeration
 
-Opsomming beveiligingsniveau.
+Beveiligingsniveau‑enum.
 
 ```csharp
 public enum SecurityEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| NONE | `0` | Gebruik geen beveiliging op applicatieniveau. |
-| TYPE1 | `1` | Gebruik Type 1 beveiliging op applicatieniveau. |
+| NONE | `0` | Gebruik geen enkele beveiliging op toepassingsniveau. |
+| TYPE1 | `1` | Gebruik Type 1 beveiliging op toepassingsniveau. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

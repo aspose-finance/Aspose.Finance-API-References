@@ -1,14 +1,14 @@
 ---
-title: Tax1098E_V100.AccountNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1098E_V100 eigendom. Krijgt of stelt het rekeningnummer in.
+title: "AccountNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het rekeningnummer op of stelt het in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098e_v100/accountnumber/
 ---
 ## Tax1098E_V100.AccountNumber property
 
-Krijgt of stelt het rekeningnummer in.
+Haalt het rekeningnummer op of stelt het in.
 
 ```csharp
 public string AccountNumber { get; set; }
@@ -16,8 +16,8 @@ public string AccountNumber { get; set; }
 
 ### Zie ook
 
-* class [Tax1098E_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1098E_V100](../../tax1098e_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098e_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Portion.Percent
-second_title: Aspose.Finance voor .NET API-referentie
-description: Portion eigendom. Bepaalt of bepaalt het percentage van het fonds dat onder deze activaklasse valt.
+title: "Percentage"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het percentage van het fonds in dat onder deze activaklasse valt."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.securitieslist/portion/percent/
 ---
 ## Portion.Percent property
 
-Bepaalt of bepaalt het percentage van het fonds dat onder deze activaklasse valt.
+Haalt of stelt het percentage van het fonds in dat onder deze activaklasse valt.
 
 ```csharp
 public string Percent { get; set; }
@@ -16,8 +16,8 @@ public string Percent { get; set; }
 
 ### Zie ook
 
-* class [Portion](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../portion/)
-* montage [Aspose.Finance](../../../)
+* class [Portion](../../portion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../portion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

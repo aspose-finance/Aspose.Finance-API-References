@@ -1,7 +1,7 @@
 ---
-title: LocalCacheService.EnableService
-second_title: Aspose.Finance voor .NET API-referentie
-description: LocalCacheService methode. Schakelt de service in.
+title: "EnableService"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Schakelt de service in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/localcacheservice/enableservice/
@@ -16,12 +16,12 @@ public static void EnableService(string cacheDir)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| cacheDir | String | Het cache dir-pad. |
+| cacheDir | String | Het pad van de cachemap. |
 
 ### Zie ook
 
-* class [LocalCacheService](../)
-* naamruimte [Aspose.Finance.Xbrl](../../localcacheservice/)
-* montage [Aspose.Finance](../../../)
+* class [LocalCacheService](../../localcacheservice)
+* namespace [Aspose.Finance.Xbrl](../../localcacheservice)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

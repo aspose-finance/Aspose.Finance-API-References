@@ -1,14 +1,14 @@
 ---
-title: Footnote.Footnote
-second_title: Aspose.Finance voor .NET API-referentie
-description: Footnote constructeur. Initialiseert een nieuw exemplaar vanFootnote klasse.
+title: "Footnote"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Footnoteaspose.finance.xbrl/footnote-klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/footnote/footnote/
 ---
 ## Footnote constructor
 
-Initialiseert een nieuw exemplaar van[`Footnote`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Footnote`](../../footnote)-klasse.
 
 ```csharp
 public Footnote(string label)
@@ -20,8 +20,8 @@ public Footnote(string label)
 
 ### Zie ook
 
-* class [Footnote](../)
-* naamruimte [Aspose.Finance.Xbrl](../../footnote/)
-* montage [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

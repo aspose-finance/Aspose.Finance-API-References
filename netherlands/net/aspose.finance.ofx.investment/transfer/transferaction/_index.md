@@ -1,14 +1,14 @@
 ---
-title: Transfer.TransferAction
-second_title: Aspose.Finance voor .NET API-referentie
-description: Transfer eigendom. Krijgt of stelt de actie voor transfers in.
+title: "TransferAction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de actie voor overschrijvingen in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.investment/transfer/transferaction/
 ---
 ## Transfer.TransferAction property
 
-Krijgt of stelt de actie voor transfers in.
+Haalt op of stelt de actie voor overschrijvingen in.
 
 ```csharp
 public InOutEnum TransferAction { get; set; }
@@ -16,9 +16,9 @@ public InOutEnum TransferAction { get; set; }
 
 ### Zie ook
 
-* enum [InOutEnum](../../inoutenum/)
-* class [Transfer](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../transfer/)
-* montage [Aspose.Finance](../../../)
+* enum [InOutEnum](../../inoutenum)
+* class [Transfer](../../transfer)
+* namespace [Aspose.Finance.Ofx.Investment](../../transfer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

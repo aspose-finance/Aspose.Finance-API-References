@@ -1,14 +1,14 @@
 ---
-title: Class AbstractOpenOrder
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.AbstractOpenOrder klas. Abstracte basisklasse voor alle open ordergerelateerde klassen.
+title: "AbstractOpenOrder"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle gerelateerde klassen van open orders."
 type: docs
 weight: 2660
 url: /nl/net/aspose.finance.ofx.investment/abstractopenorder/
 ---
 ## AbstractOpenOrder class
 
-Abstracte basisklasse voor alle open ordergerelateerde klassen.
+Abstracte basisklasse voor alle gerelateerde klassen van open orders.
 
 ```csharp
 public abstract class AbstractOpenOrder
@@ -18,11 +18,11 @@ public abstract class AbstractOpenOrder
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

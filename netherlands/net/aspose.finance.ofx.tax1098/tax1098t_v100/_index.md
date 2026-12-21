@@ -1,51 +1,51 @@
 ---
-title: Class Tax1098T_V100
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Tax1098.Tax1098T_V100 klas. Belasting 1098T V100 formulier klasse collegegeld verklaring.
+title: "Tax1098T_V100"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Tax 1098T V100 formulierklasse collegegeldverklaring."
 type: docs
 weight: 5830
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098t_v100/
 ---
 ## Tax1098T_V100 class
 
-Belasting 1098T V100 formulier klasse, collegegeld verklaring.
+Tax 1098T V100 form class, collegegeldverklaring.
 
 ```csharp
 public class Tax1098T_V100 : AbstractTax1098
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Tax1098T_V100](tax1098t_v100/)() | Initialiseert een nieuw exemplaar van`Tax1098T_V100` klasse. |
+| [Tax1098T_V100](tax1098t_v100)() | Initialiseert een nieuw exemplaar van de [`Tax1098T_V100`](../tax1098t_v100) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber/) { get; set; } | Krijgt of stelt het rekeningnummer in. |
-| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear/) { get; set; } | Haalt of stelt de aanpassingen voor vorig jaar in. |
-| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship/) { get; set; } | Krijgt of stelt de aanpassingen aan beurzen of beurzen in. |
-| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense/) { get; set; } | Krijgt of bepaalt het bedrag dat in rekening wordt gebracht voor collegegeld en onkosten. |
-| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod/) { get; set; } | Krijgt of stelt in of wijziging van rapportagemethode |
-| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress/) { get; set; } | Haalt of stelt de[`FilerAddress`](./fileraddress/) . |
-| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid/) { get; set; } | Haalt het federale identificatienummer van de indiener op of stelt het in. |
-| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate/) { get; set; } | Krijgt of stelt in of afgestudeerde student. |
-| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime/) { get; set; } | Krijgt of stelt in of minstens halftijdse student. |
-| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch/) { get; set; } | Ontvangt of stelt in of inclusief bedragen januari en maart. |
-| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement/) { get; set; } | Krijgt of stelt de vergoeding/terugbetaling van de verzekering in. |
-| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition/) { get; set; } | Ontvangt of bepaalt de ontvangen betaling voor gekwalificeerd collegegeld en onkosten. |
-| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships/) { get; set; } | Krijgt of bepaalt de beurzen of beurzen. |
-| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid/) { get; set; } | Haalt of stelt de ID in die door de hostserver aan het formulier is toegewezen. |
-| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress/) { get; set; } | Haalt of stelt de[`StudentAddress`](./studentaddress/) . |
-| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber/) { get; set; } | Krijgt of stelt het burgerservicenummer van de student in. |
-| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear/) { get; set; } | Hiermee wordt het belastingjaar van dit formulier opgehaald of ingesteld, in de indeling "JJJJ". |
+| [AccountNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/accountnumber) { get; set; } | Haalt het rekeningnummer op of stelt het in. |
+| [AdjustmentPriorYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentprioryear) { get; set; } | Haalt of stelt de aanpassingen voor het voorgaande jaar in. |
+| [AdjustmentsScholarship](../../aspose.finance.ofx.tax1098/tax1098t_v100/adjustmentsscholarship) { get; set; } | Haalt of stelt de aanpassingen aan beurzen of subsidies in. |
+| [BilledExpense](../../aspose.finance.ofx.tax1098/tax1098t_v100/billedexpense) { get; set; } | Haalt of stelt het gefactureerde bedrag voor collegegeld en kosten in. |
+| [ChangeMethod](../../aspose.finance.ofx.tax1098/tax1098t_v100/changemethod) { get; set; } | Haalt of stelt of er een wijziging van rapportagemethode is in. |
+| [FilerAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/fileraddress) { get; set; } | Haalt of stelt het [`FilerAddress`](./fileraddress) in. |
+| [FilerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/filerid) { get; set; } | Haalt of stelt het federale identificatienummer van de indiener in. |
+| [Graduate](../../aspose.finance.ofx.tax1098/tax1098t_v100/graduate) { get; set; } | Haalt of stelt of het een graduate student is. |
+| [HalfTime](../../aspose.finance.ofx.tax1098/tax1098t_v100/halftime) { get; set; } | Haalt of stelt of het ten minste een deeltijdstudent is. |
+| [IncludeJanuaryMarch](../../aspose.finance.ofx.tax1098/tax1098t_v100/includejanuarymarch) { get; set; } | Haalt of stelt of bedragen voor januari en maart zijn inbegrepen. |
+| [InsuranceReimbursement](../../aspose.finance.ofx.tax1098/tax1098t_v100/insurancereimbursement) { get; set; } | Haalt of stelt de verzekeringsvergoeding/terugbetaling in. |
+| [QualifiedTuition](../../aspose.finance.ofx.tax1098/tax1098t_v100/qualifiedtuition) { get; set; } | Haalt of stelt de ontvangen betaling voor gekwalificeerd collegegeld en kosten in. |
+| [Scholarships](../../aspose.finance.ofx.tax1098/tax1098t_v100/scholarships) { get; set; } | Haalt of stelt de beurzen of subsidies in. |
+| [ServerId](../../aspose.finance.ofx.tax1098/tax1098t_v100/serverid) { get; set; } | Haalt op of stelt de ID toegekend door de hostserver aan het formulier in. |
+| [StudentAddress](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentaddress) { get; set; } | Haalt of stelt het [`StudentAddress`](./studentaddress) in. |
+| [StudentSocialSecurityNumber](../../aspose.finance.ofx.tax1098/tax1098t_v100/studentsocialsecuritynumber) { get; set; } | Haalt of stelt het Burgerservicenummer van de student in. |
+| [TaxYear](../../aspose.finance.ofx.tax1098/tax1098t_v100/taxyear) { get; set; } | Haalt op of stelt het belastingjaar van dit formulier in, in het formaat “YYYY”. |
 
 ### Zie ook
 
-* class [AbstractTax1098](../abstracttax1098/)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTax1098](../abstracttax1098)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

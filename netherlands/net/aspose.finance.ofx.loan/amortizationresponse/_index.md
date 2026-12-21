@@ -1,37 +1,37 @@
 ---
-title: Class AmortizationResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.AmortizationResponse klas. Reactieklasse afschrijvingsoverzicht.
+title: "AmortizationResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afschrijvingsverklaring responsklasse."
 type: docs
 weight: 3770
 url: /nl/net/aspose.finance.ofx.loan/amortizationresponse/
 ---
 ## AmortizationResponse class
 
-Reactieklasse afschrijvingsoverzicht.
+Afschrijvingsverklaring responsklasse.
 
 ```csharp
 public class AmortizationResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AmortizationResponse](amortizationresponse/)() | Initialiseert een nieuw exemplaar van`AmortizationResponse` klasse. |
+| [AmortizationResponse](amortizationresponse)() | Initialiseert een nieuw exemplaar van de klasse [`AmortizationResponse`](../amortizationresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AmortizationTransactionList](../../aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist/) { get; set; } | Haalt of stelt de[`AmortizationTransactionList`](./amortizationtransactionlist/) . |
-| [Currency](../../aspose.finance.ofx.loan/amortizationresponse/currency/) { get; set; } | Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom/) { get; set; } | Haalt of stelt de from van in[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [MarketingInformation](../../aspose.finance.ofx.loan/amortizationresponse/marketinginformation/) { get; set; } | Ontvangt of stelt de marketinginformatie in. |
+| [AmortizationTransactionList](../../aspose.finance.ofx.loan/amortizationresponse/amortizationtransactionlist) { get; set; } | Haalt op of stelt de [`AmortizationTransactionList`](./amortizationtransactionlist) in. |
+| [Currency](../../aspose.finance.ofx.loan/amortizationresponse/currency) { get; set; } | Haalt op of stelt de standaardvaluta voor het afschrift in |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationresponse/loanaccountfrom) { get; set; } | Krijgt of stelt de from van [`LoanAccount`](../../aspose.finance.ofx/loanaccount) in. |
+| [MarketingInformation](../../aspose.finance.ofx.loan/amortizationresponse/marketinginformation) { get; set; } | Haalt op of stelt de marketinginformatie in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

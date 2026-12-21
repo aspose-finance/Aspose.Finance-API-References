@@ -1,14 +1,14 @@
 ---
-title: StopCheckTransactionResponse.StopCheckResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckTransactionResponse eigendom. Haalt of stelt deStopCheckResponse .
+title: "StopCheckResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de StopCheckResponseaspose.finance.ofx.bank/stopchecktransactionresponse/stopcheckresponse terug of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/stopchecktransactionresponse/stopcheckresponse/
 ---
 ## StopCheckTransactionResponse.StopCheckResponse property
 
-Haalt of stelt de`StopCheckResponse` .
+Geeft de `StopCheckResponse` terug of stelt deze in.
 
 ```csharp
 public StopCheckResponse StopCheckResponse { get; set; }
@@ -16,9 +16,9 @@ public StopCheckResponse StopCheckResponse { get; set; }
 
 ### Zie ook
 
-* class [StopCheckResponse](../../stopcheckresponse/)
-* class [StopCheckTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckResponse](../../stopcheckresponse)
+* class [StopCheckTransactionResponse](../../stopchecktransactionresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecktransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

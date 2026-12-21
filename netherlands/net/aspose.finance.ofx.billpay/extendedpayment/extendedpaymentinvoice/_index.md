@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayment.ExtendedPaymentInvoice
-second_title: Aspose.Finance voor .NET API-referentie
-description: ExtendedPayment eigendom. Haalt of stelt deExtendedPaymentInvoice .
+title: "ExtendedPaymentInvoice"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de ExtendedPaymentInvoiceaspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billpay/extendedpayment/extendedpaymentinvoice/
 ---
 ## ExtendedPayment.ExtendedPaymentInvoice property
 
-Haalt of stelt de`ExtendedPaymentInvoice` .
+Krijgt of stelt de `ExtendedPaymentInvoice`.
 
 ```csharp
 public ExtendedPaymentInvoice ExtendedPaymentInvoice { get; set; }
@@ -16,9 +16,9 @@ public ExtendedPaymentInvoice ExtendedPaymentInvoice { get; set; }
 
 ### Zie ook
 
-* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice/)
-* class [ExtendedPayment](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../extendedpayment/)
-* montage [Aspose.Finance](../../../)
+* class [ExtendedPaymentInvoice](../../extendedpaymentinvoice)
+* class [ExtendedPayment](../../extendedpayment)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayment)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

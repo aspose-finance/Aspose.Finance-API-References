@@ -1,29 +1,29 @@
 ---
-title: Enum ContributionTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.ContributionTypeEnum opsomming. Toeslagtype bijdrage.
+title: "ContributionTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Bijdrage‑allocatietype."
 type: docs
 weight: 2800
 url: /nl/net/aspose.finance.ofx.investment/contributiontypeenum/
 ---
 ## ContributionTypeEnum enumeration
 
-Toeslagtype bijdrage.
+Bijdrage‑allocatietype.
 
 ```csharp
 public enum ContributionTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | PCT | `0` | Percentage |
 | AMT | `1` | Bedrag |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

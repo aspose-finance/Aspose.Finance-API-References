@@ -1,14 +1,14 @@
 ---
-title: JournalSecurity.JournalSecurity
-second_title: Aspose.Finance voor .NET API-referentie
-description: JournalSecurity constructeur. Initialiseert een nieuw exemplaar vanJournalSecurity klasse.
+title: "JournalSecurity"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van JournalSecurityaspose.finance.ofx.investment/journalsecurity klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/journalsecurity/journalsecurity/
 ---
 ## JournalSecurity constructor
 
-Initialiseert een nieuw exemplaar van[`JournalSecurity`](../) klasse.
+Initialiseert een nieuw exemplaar van [`JournalSecurity`](../../journalsecurity) klasse.
 
 ```csharp
 public JournalSecurity()
@@ -16,8 +16,8 @@ public JournalSecurity()
 
 ### Zie ook
 
-* class [JournalSecurity](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../journalsecurity/)
-* montage [Aspose.Finance](../../../)
+* class [JournalSecurity](../../journalsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../journalsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.SchemaLocation
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance eigendom. Haalt of stelt de schemalocatie in
+title: "SchemaLocation"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de schemalocatie in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/schemalocation/
 ---
 ## XbrlInstance.SchemaLocation property
 
-Haalt of stelt de schemalocatie in
+Haalt op of stelt de schemalocatie in.
 
 ```csharp
 public string SchemaLocation { get; set; }
@@ -16,8 +16,8 @@ public string SchemaLocation { get; set; }
 
 ### Zie ook
 
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

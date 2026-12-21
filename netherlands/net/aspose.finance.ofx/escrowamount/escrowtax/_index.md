@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowTax
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowAmount eigendom. Krijgt of stelt het bedrag aan belasting in dat opzij is gezet in Escrow.
+title: "EscrowTax"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het bedrag aan belasting in dat in escrow wordt gereserveerd."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/escrowamount/escrowtax/
 ---
 ## EscrowAmount.EscrowTax property
 
-Krijgt of stelt het bedrag aan belasting in dat opzij is gezet in Escrow.
+Haalt op of stelt het bedrag aan belasting in dat in escrow wordt gereserveerd.
 
 ```csharp
 public string EscrowTax { get; set; }
@@ -16,8 +16,8 @@ public string EscrowTax { get; set; }
 
 ### Zie ook
 
-* class [EscrowAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../escrowamount/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,34 +1,34 @@
 ---
-title: Class AccountInfoRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.AccountInfoRequest klas. De client gebruikt deze klasse om informatie op te vragen over accounts waarvan de status is gewijzigd sinds de laatste keer dat het verzoek is gedaan. Dit verzoek wordt meestal gebruikt om een lijst met accounts op te halen waarvan de status is gewijzigd van PEND in ACTIVE.
+title: "AccountInfoRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De client gebruikt deze klasse om informatie op te vragen over rekeningen waarvan de status is gewijzigd sinds de vorige aanvraag. Deze aanvraag wordt doorgaans gebruikt om een lijst op te halen van rekeningen waarvan de status is veranderd van PEND naar ACTIVE."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.ofx/accountinforequest/
 ---
 ## AccountInfoRequest class
 
-De client gebruikt deze klasse om informatie op te vragen over accounts waarvan de status is gewijzigd sinds de laatste keer dat het verzoek is gedaan. Dit verzoek wordt meestal gebruikt om een lijst met accounts op te halen waarvan de status is gewijzigd van PEND in ACTIVE.
+De client gebruikt deze klasse om informatie op te vragen over rekeningen waarvan de status is gewijzigd sinds de vorige aanvraag. Deze aanvraag wordt doorgaans gebruikt om een lijst op te halen van rekeningen waarvan de status is veranderd van PEND naar ACTIVE.
 
 ```csharp
 public class AccountInfoRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountInfoRequest](accountinforequest/)() | Initialiseert een nieuw exemplaar van`AccountInfoRequest` klasse. |
+| [AccountInfoRequest](accountinforequest)() | Initialiseert een nieuw exemplaar van de klasse [`AccountInfoRequest`](../accountinforequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate/) { get; set; } | Haalt of stelt de datum en tijd in van de laatste update van accountinformatie op de server. |
+| [AccountUpdateDate](../../aspose.finance.ofx/accountinforequest/accountupdatedate) { get; set; } | Haalt de datum en tijd van de laatste update van de rekeninginformatie op de server op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

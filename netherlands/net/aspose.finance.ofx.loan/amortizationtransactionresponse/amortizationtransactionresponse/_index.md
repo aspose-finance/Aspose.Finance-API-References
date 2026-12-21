@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransactionResponse.AmortizationTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: AmortizationTransactionResponse constructeur. Initialiseert een nieuw exemplaar vanAmortizationTransactionResponse klasse.
+title: "AmortizationTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van AmortizationTransactionResponseaspose.finance.ofx.loan/amortizationtransactionresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/amortizationtransactionresponse/amortizationtransactionresponse/
 ---
 ## AmortizationTransactionResponse constructor
 
-Initialiseert een nieuw exemplaar van[`AmortizationTransactionResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`AmortizationTransactionResponse`](../../amortizationtransactionresponse) klasse.
 
 ```csharp
 public AmortizationTransactionResponse()
@@ -16,8 +16,8 @@ public AmortizationTransactionResponse()
 
 ### Zie ook
 
-* class [AmortizationTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AmortizationTransactionResponse](../../amortizationtransactionresponse)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SignupMessageSetV1.ChangeUserInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignupMessageSetV1 eigendom. Krijgt of stelt in of de server cliëntgebaseerde gebruikersinformatiewijzigingen ondersteunt.
+title: "ChangeUserInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of de server clientgebaseerde wijzigingen in gebruikersinformatie ondersteunt."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.profile/signupmessagesetv1/changeuserinfo/
 ---
 ## SignupMessageSetV1.ChangeUserInfo property
 
-Krijgt of stelt in of de server cliëntgebaseerde gebruikersinformatiewijzigingen ondersteunt.
+Haalt op of stelt in of de server clientgebaseerde wijzigingen in gebruikersinformatie ondersteunt.
 
 ```csharp
 public bool ChangeUserInfo { get; set; }
@@ -16,8 +16,8 @@ public bool ChangeUserInfo { get; set; }
 
 ### Zie ook
 
-* class [SignupMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [SignupMessageSetV1](../../signupmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../signupmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

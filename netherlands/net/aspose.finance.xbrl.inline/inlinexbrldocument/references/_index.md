@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.References
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument eigendom. Krijgt deInlineReferences in het inline XBRLdocument.
+title: "Referenties"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de InlineReferencesaspose.finance.xbrl.inline/inlinereferences op in het inline XBRL-document."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/references/
 ---
 ## InlineXbrlDocument.References property
 
-Krijgt de[`InlineReferences`](../../inlinereferences/) in het inline XBRL-document.
+Haalt de [`InlineReferences`](../../inlinereferences) op in het inline XBRL-document.
 
 ```csharp
 public InlineReferences References { get; }
@@ -16,9 +16,9 @@ public InlineReferences References { get; }
 
 ### Zie ook
 
-* class [InlineReferences](../../inlinereferences/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [InlineReferences](../../inlinereferences)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

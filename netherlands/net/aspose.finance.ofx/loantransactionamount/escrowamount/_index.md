@@ -1,14 +1,14 @@
 ---
-title: LoanTransactionAmount.EscrowAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanTransactionAmount eigendom. Haalt of stelt deEscrowAmount voor hypotheken.
+title: "EscrowAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de Common.EscrowAmount voor hypotheken in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/loantransactionamount/escrowamount/
 ---
 ## LoanTransactionAmount.EscrowAmount property
 
-Haalt of stelt de`EscrowAmount` voor hypotheken.
+Haalt op of stelt in de !:Common.EscrowAmount voor hypotheken.
 
 ```csharp
 public EscrowAmount EscrowAmount { get; set; }
@@ -16,9 +16,9 @@ public EscrowAmount EscrowAmount { get; set; }
 
 ### Zie ook
 
-* class [EscrowAmount](../../escrowamount/)
-* class [LoanTransactionAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../loantransactionamount/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* namespace [Aspose.Finance.Ofx](../../loantransactionamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

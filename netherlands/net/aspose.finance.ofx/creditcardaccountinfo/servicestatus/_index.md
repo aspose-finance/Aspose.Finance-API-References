@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.ServiceStatus
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardAccountInfo eigendom. Krijgt of stelt de status van het account in.
+title: "ServiceStatus"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de status van de rekening in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/creditcardaccountinfo/servicestatus/
 ---
 ## CreditCardAccountInfo.ServiceStatus property
 
-Krijgt of stelt de status van het account in.
+Haalt op of stelt de status van de rekening in.
 
 ```csharp
 public ServiceStatusEnum ServiceStatus { get; set; }
@@ -16,9 +16,9 @@ public ServiceStatusEnum ServiceStatus { get; set; }
 
 ### Zie ook
 
-* enum [ServiceStatusEnum](../../servicestatusenum/)
-* class [CreditCardAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* enum [ServiceStatusEnum](../../servicestatusenum)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

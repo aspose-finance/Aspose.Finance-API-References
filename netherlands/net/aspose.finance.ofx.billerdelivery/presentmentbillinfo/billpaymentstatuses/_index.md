@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.BillPaymentStatuses
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentBillInfo eigendom. Haalt of stelt de collectie vanBillPaymentStatus .
+title: "BillPaymentStatuses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van BillPaymentStatusaspose.finance.ofx.billerdelivery/billpaymentstatus."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/billpaymentstatuses/
 ---
 ## PresentmentBillInfo.BillPaymentStatuses property
 
-Haalt of stelt de collectie van[`BillPaymentStatus`](../../billpaymentstatus/) .
+Geeft of stelt de collectie van [`BillPaymentStatus`](../../billpaymentstatus).
 
 ```csharp
 public List<BillPaymentStatus> BillPaymentStatuses { get; set; }
@@ -16,9 +16,9 @@ public List<BillPaymentStatus> BillPaymentStatuses { get; set; }
 
 ### Zie ook
 
-* class [BillPaymentStatus](../../billpaymentstatus/)
-* class [PresentmentBillInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillPaymentStatus](../../billpaymentstatus)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

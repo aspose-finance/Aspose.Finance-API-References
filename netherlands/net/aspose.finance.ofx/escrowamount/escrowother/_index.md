@@ -1,14 +1,14 @@
 ---
-title: EscrowAmount.EscrowOther
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowAmount eigendom. Krijgt of stelt het bedrag in van een ander bedrag dat opzij is gezet in Escrow.
+title: "EscrowOther"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het bedrag aan andere bedragen in dat in escrow wordt gereserveerd."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/escrowamount/escrowother/
 ---
 ## EscrowAmount.EscrowOther property
 
-Krijgt of stelt het bedrag in van een ander bedrag dat opzij is gezet in Escrow.
+Haalt op of stelt het bedrag aan andere bedragen in dat in escrow wordt gereserveerd.
 
 ```csharp
 public string EscrowOther { get; set; }
@@ -16,8 +16,8 @@ public string EscrowOther { get; set; }
 
 ### Zie ook
 
-* class [EscrowAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../escrowamount/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowAmount](../../escrowamount)
+* namespace [Aspose.Finance.Ofx](../../escrowamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

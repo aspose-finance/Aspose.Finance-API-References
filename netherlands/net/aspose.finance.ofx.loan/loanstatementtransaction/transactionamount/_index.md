@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransaction.TransactionAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementTransaction eigendom. Ontvangt of stelt het transactiebedrag in.
+title: "TransactionAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het transactiebedrag op of stelt dit in."
 type: docs
 weight: 180
 url: /nl/net/aspose.finance.ofx.loan/loanstatementtransaction/transactionamount/
 ---
 ## LoanStatementTransaction.TransactionAmount property
 
-Ontvangt of stelt het transactiebedrag in.
+Haalt het transactiebedrag op of stelt dit in.
 
 ```csharp
 public string TransactionAmount { get; set; }
@@ -16,8 +16,8 @@ public string TransactionAmount { get; set; }
 
 ### Zie ook
 
-* class [LoanStatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

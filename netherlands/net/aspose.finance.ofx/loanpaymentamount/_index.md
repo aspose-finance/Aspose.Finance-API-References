@@ -1,38 +1,38 @@
 ---
-title: Class LoanPaymentAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanPaymentAmount klas. Betalingsbedrag lening klasse.
+title: "LoanPaymentAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leningbetalingsbedrag klasse."
 type: docs
 weight: 4090
 url: /nl/net/aspose.finance.ofx/loanpaymentamount/
 ---
 ## LoanPaymentAmount class
 
-Betalingsbedrag lening klasse.
+Leningbetalingsbedrag klasse.
 
 ```csharp
 public class LoanPaymentAmount
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanPaymentAmount](loanpaymentamount/)() | Initialiseert een nieuw exemplaar van`LoanPaymentAmount` klasse. |
+| [LoanPaymentAmount](loanpaymentamount)() | Initialiseert een nieuw exemplaar van de [`LoanPaymentAmount`](../loanpaymentamount) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount/) { get; set; } | Haalt of stelt de[`EscrowAmount`](./escrowamount/) voor hypotheken. |
-| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount/) { get; set; } | Krijgt of stelt de late vergoedingen in. |
-| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype/) { get; set; } | Ontvangt of stelt het type betaling in. |
-| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount/) { get; set; } | Haalt of stelt het volgende bedrag van de leningbetaling in. |
-| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate/) { get; set; } | Haalt of stelt de volgende betalingsvervaldatum in |
+| [EscrowAmount](../../aspose.finance.ofx/loanpaymentamount/escrowamount) { get; set; } | Haalt of stelt de [`EscrowAmount`](./escrowamount) voor hypotheken in. |
+| [LateFeeAmount](../../aspose.finance.ofx/loanpaymentamount/latefeeamount) { get; set; } | Haalt of stelt de late kosten in. |
+| [LoanPaymentType](../../aspose.finance.ofx/loanpaymentamount/loanpaymenttype) { get; set; } | Haalt of stelt het type betaling in. |
+| [PaymentAmount](../../aspose.finance.ofx/loanpaymentamount/paymentamount) { get; set; } | Haalt of stelt het volgende leningbetalingsbedrag in. |
+| [PaymentDueDate](../../aspose.finance.ofx/loanpaymentamount/paymentduedate) { get; set; } | Haalt of stelt de volgende vervaldatum van de betaling in |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

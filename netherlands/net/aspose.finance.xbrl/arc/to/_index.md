@@ -1,14 +1,14 @@
 ---
-title: Arc.To
-second_title: Aspose.Finance voor .NET API-referentie
-description: Arc eigendom. Haalt of stelt het tolabel van de boog in.
+title: "To"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het to-label van de arc in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.xbrl/arc/to/
 ---
 ## Arc.To property
 
-Haalt of stelt het to-label van de boog in.
+Haalt op of stelt het to-label van de arc in.
 
 ```csharp
 public string To { get; set; }
@@ -16,8 +16,8 @@ public string To { get; set; }
 
 ### Zie ook
 
-* class [Arc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arc/)
-* montage [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

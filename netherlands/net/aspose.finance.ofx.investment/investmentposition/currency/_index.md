@@ -1,14 +1,14 @@
 ---
-title: InvestmentPosition.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentPosition eigendom. Haalt of stelt deCurrency .
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de Currencyaspose.finance.ofx.investment/investmentposition/currency op of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/investmentposition/currency/
 ---
 ## InvestmentPosition.Currency property
 
-Haalt of stelt de`Currency` .
+Geeft of stelt de `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [InvestmentPosition](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentposition/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [InvestmentPosition](../../investmentposition)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentposition)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

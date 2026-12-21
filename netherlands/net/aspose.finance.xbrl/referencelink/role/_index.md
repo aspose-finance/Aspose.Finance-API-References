@@ -1,14 +1,14 @@
 ---
-title: ReferenceLink.Role
-second_title: Aspose.Finance voor .NET API-referentie
-description: ReferenceLink eigendom. Krijgt of stelt de rol in.
+title: "Rol"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de rol in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl/referencelink/role/
 ---
 ## ReferenceLink.Role property
 
-Krijgt of stelt de rol in.
+Haalt op of stelt de rol in.
 
 ```csharp
 public string Role { get; set; }
@@ -16,8 +16,8 @@ public string Role { get; set; }
 
 ### Zie ook
 
-* class [ReferenceLink](../)
-* naamruimte [Aspose.Finance.Xbrl](../../referencelink/)
-* montage [Aspose.Finance](../../../)
+* class [ReferenceLink](../../referencelink)
+* namespace [Aspose.Finance.Xbrl](../../referencelink)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

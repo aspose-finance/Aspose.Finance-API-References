@@ -1,27 +1,27 @@
 ---
-title: XbrlInstanceCollection.Add
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstanceCollection methode. Voeg eenXbrlInstancenaar de collectie.
+title: "Toevoegen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Voeg een XbrlInstanceaspose.finance.xbrl/xbrlinstance toe aan de collectie."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl/xbrlinstancecollection/add/
 ---
 ## XbrlInstanceCollection.Add method
 
-Voeg een[`XbrlInstance`](../../xbrlinstance/)naar de collectie.
+Voeg een [`XbrlInstance`](../../xbrlinstance) toe aan de collectie.
 
 ```csharp
 public int Add()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-[`XbrlInstance`](../../xbrlinstance/) objectindex.
+[`XbrlInstance`](../../xbrlinstance) object index.
 
 ### Zie ook
 
-* class [XbrlInstanceCollection](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

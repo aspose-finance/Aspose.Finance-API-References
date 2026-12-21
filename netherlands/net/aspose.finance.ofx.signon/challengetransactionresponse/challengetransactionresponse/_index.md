@@ -1,14 +1,14 @@
 ---
-title: ChallengeTransactionResponse.ChallengeTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChallengeTransactionResponse constructeur. Initialiseert een nieuw exemplaar vanChallengeTransactionResponse klasse.
+title: "ChallengeTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de ChallengeTransactionResponseaspose.finance.ofx.signon/challengetransactionresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signon/challengetransactionresponse/challengetransactionresponse/
 ---
 ## ChallengeTransactionResponse constructor
 
-Initialiseert een nieuw exemplaar van[`ChallengeTransactionResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`ChallengeTransactionResponse`](../../challengetransactionresponse) klasse.
 
 ```csharp
 public ChallengeTransactionResponse()
@@ -16,8 +16,8 @@ public ChallengeTransactionResponse()
 
 ### Zie ook
 
-* class [ChallengeTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../challengetransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ChallengeTransactionResponse](../../challengetransactionresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../challengetransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

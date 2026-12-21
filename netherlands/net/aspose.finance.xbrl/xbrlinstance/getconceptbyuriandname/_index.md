@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetConceptByUriAndName
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Haalt het concept op met de opgegeven uri en naam.
+title: "GetConceptByUriAndName"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het concept op dat de opgegeven uri en naam heeft."
 type: docs
 weight: 190
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/getconceptbyuriandname/
 ---
 ## XbrlInstance.GetConceptByUriAndName method
 
-Haalt het concept op met de opgegeven uri en naam.
+Haalt het concept op dat de opgegeven uri en naam heeft.
 
 ```csharp
 public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
@@ -16,18 +16,18 @@ public Concept GetConceptByUriAndName(string conceptUri, string conceptName)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| conceptUri | String | Begrip Uri. |
+| conceptUri | String | Concept Uri. |
 | conceptName | String | Conceptnaam. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het concept.
 
 ### Zie ook
 
-* class [Concept](../../concept/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

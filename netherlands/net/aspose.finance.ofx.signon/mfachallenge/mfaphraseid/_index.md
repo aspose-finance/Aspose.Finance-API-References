@@ -1,14 +1,14 @@
 ---
-title: MFAChallenge.MFAPhraseId
-second_title: Aspose.Finance voor .NET API-referentie
-description: MFAChallenge eigendom. Haalt of stelt de identifier voor de uitdagingsvraag in. Het moet uniek zijn voor deze uitdagingsvraag maar niet uniek voor de gebruiker session.
+title: "MFAPhraseId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de identificatie voor de challenge‑vraag in. Deze moet uniek zijn voor deze challenge‑vraag, maar niet uniek voor de gebruikerssessie."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signon/mfachallenge/mfaphraseid/
 ---
 ## MFAChallenge.MFAPhraseId property
 
-Haalt of stelt de identifier voor de uitdagingsvraag in. Het moet uniek zijn voor deze uitdagingsvraag, maar niet uniek voor de gebruiker, session.
+Haalt de identifier voor de uitdagingvraag op of stelt deze in. Deze moet uniek zijn voor deze uitdagingvraag, maar niet uniek voor de gebruiker of sessie.
 
 ```csharp
 public string MFAPhraseId { get; set; }
@@ -16,8 +16,8 @@ public string MFAPhraseId { get; set; }
 
 ### Zie ook
 
-* class [MFAChallenge](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* montage [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

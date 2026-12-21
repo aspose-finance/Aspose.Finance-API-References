@@ -1,7 +1,7 @@
 ---
-title: Enum ImageTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.ImageTypeEnum opsomming. Afbeeldingstype enum.
+title: "ImageTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afbeeldingstype enum."
 type: docs
 weight: 2340
 url: /nl/net/aspose.finance.ofx/imagetypeenum/
@@ -14,17 +14,17 @@ Afbeeldingstype enum.
 public enum ImageTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| STATEMENT | `0` | De afbeelding is een statement image |
-| TRANSACTION | `1` | De afbeelding is een transactieafbeelding (bijvoorbeeld een chequeafbeelding). |
+| STATEMENT | `0` | De afbeelding is een afschriftafbeelding |
+| TRANSACTION | `1` | De afbeelding is een transactieafbeelding (bijv. een cheque-afbeelding). |
 | TAX | `2` | De afbeelding is een belastingafbeelding. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

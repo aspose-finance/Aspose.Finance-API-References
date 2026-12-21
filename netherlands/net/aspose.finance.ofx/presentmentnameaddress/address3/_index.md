@@ -1,14 +1,14 @@
 ---
-title: PresentmentNameAddress.Address3
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentNameAddress eigendom. Haalt adresregel 3 van de klant op of stelt deze in.
+title: "Adres3"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de adresregel 3 van de klant in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx/presentmentnameaddress/address3/
 ---
 ## PresentmentNameAddress.Address3 property
 
-Haalt adresregel 3 van de klant op of stelt deze in.
+Haalt of stelt de adresregel 3 van de klant in.
 
 ```csharp
 public string Address3 { get; set; }
@@ -16,8 +16,8 @@ public string Address3 { get; set; }
 
 ### Zie ook
 
-* class [PresentmentNameAddress](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentnameaddress/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentNameAddress](../../presentmentnameaddress)
+* namespace [Aspose.Finance.Ofx](../../presentmentnameaddress)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

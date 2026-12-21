@@ -1,14 +1,14 @@
 ---
-title: SchemaRef.GetConceptByLoc
-second_title: Aspose.Finance voor .NET API-referentie
-description: SchemaRef methode. Krijgt het concept van de locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het concept op via de locator."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.xbrl/schemaref/getconceptbyloc/
 ---
 ## SchemaRef.GetConceptByLoc method
 
-Krijgt het concept van de locator.
+Haalt het concept op via de locator.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
@@ -16,18 +16,18 @@ public Concept GetConceptByLoc(Loc loc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| loc | Loc | De zoeker |
+| loc | Loc | De locator |
 
-### Winstwaarde
+### Retourwaarde
 
 Het concept.
 
 ### Zie ook
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [SchemaRef](../)
-* naamruimte [Aspose.Finance.Xbrl](../../schemaref/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [SchemaRef](../../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../schemaref)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

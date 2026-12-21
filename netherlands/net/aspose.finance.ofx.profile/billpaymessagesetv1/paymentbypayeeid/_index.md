@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.PaymentByPayeeId
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillPayMessageSetV1 eigendom. Ontvangt of stelt in of betalingen aan begunstigden worden ondersteund die worden geïdentificeerd door een door de server geleverde ID van de begunstigde.
+title: "PaymentByPayeeId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of betalingen aan begunstigden die via een door de server geleverde begunstigde‑ID zijn geïdentificeerd, worden ondersteund."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbypayeeid/
 ---
 ## BillPayMessageSetV1.PaymentByPayeeId property
 
-Ontvangt of stelt in of betalingen aan begunstigden worden ondersteund die worden geïdentificeerd door een door de server geleverde ID van de begunstigde.
+Haalt op of stelt in of betalingen aan begunstigden die via een door de server geleverde begunstigde‑ID zijn geïdentificeerd, worden ondersteund.
 
 ```csharp
 public bool PaymentByPayeeId { get; set; }
@@ -16,8 +16,8 @@ public bool PaymentByPayeeId { get; set; }
 
 ### Zie ook
 
-* class [BillPayMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

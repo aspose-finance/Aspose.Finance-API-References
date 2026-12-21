@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.PostedDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementTransaction eigendom. Ontvangt of stelt de datum in waarop de transactie op de rekening is geboekt.
+title: "PostedDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de datum waarop de transactie op de rekening werd geboekt in."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.ofx/statementtransaction/posteddate/
 ---
 ## StatementTransaction.PostedDate property
 
-Ontvangt of stelt de datum in waarop de transactie op de rekening is geboekt.
+Krijgt of stelt de datum waarop de transactie op de rekening werd geboekt in.
 
 ```csharp
 public string PostedDate { get; set; }
@@ -16,8 +16,8 @@ public string PostedDate { get; set; }
 
 ### Zie ook
 
-* class [StatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../statementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

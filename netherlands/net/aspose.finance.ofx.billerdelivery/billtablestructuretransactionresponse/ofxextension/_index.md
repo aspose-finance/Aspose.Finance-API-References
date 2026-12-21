@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureTransactionResponse.OfxExtension
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillTableStructureTransactionResponse eigendom. Haalt of stelt deOfxExtensionType .
+title: "OfxExtension"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de OfxExtensionTypeaspose.finance.ofx/ofxextensiontype in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/ofxextension/
 ---
 ## BillTableStructureTransactionResponse.OfxExtension property
 
-Haalt of stelt de[`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype/) .
+Haalt op of stelt de [`OfxExtensionType`](../../../aspose.finance.ofx/ofxextensiontype) in.
 
 ```csharp
 public OfxExtensionType OfxExtension { get; set; }
@@ -16,9 +16,9 @@ public OfxExtensionType OfxExtension { get; set; }
 
 ### Zie ook
 
-* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype/)
-* class [BillTableStructureTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [OfxExtensionType](../../../aspose.finance.ofx/ofxextensiontype)
+* class [BillTableStructureTransactionResponse](../../billtablestructuretransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

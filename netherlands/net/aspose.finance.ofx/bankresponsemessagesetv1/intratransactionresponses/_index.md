@@ -1,14 +1,14 @@
 ---
-title: BankResponseMessageSetV1.IntraTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanIntraTransactionResponse .
+title: "IntraTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de collectie van IntraTransactionResponseaspose.finance.ofx.bank/intratransactionresponse."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/bankresponsemessagesetv1/intratransactionresponses/
 ---
 ## BankResponseMessageSetV1.IntraTransactionResponses property
 
-Haalt of stelt de collectie van[`IntraTransactionResponse`](../../../aspose.finance.ofx.bank/intratransactionresponse/) .
+Haalt of stelt de collectie van [`IntraTransactionResponse`](../../../aspose.finance.ofx.bank/intratransactionresponse).
 
 ```csharp
 public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<IntraTransactionResponse> IntraTransactionResponses { get; set; }
 
 ### Zie ook
 
-* class [IntraTransactionResponse](../../../aspose.finance.ofx.bank/intratransactionresponse/)
-* class [BankResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../bankresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [IntraTransactionResponse](../../../aspose.finance.ofx.bank/intratransactionresponse)
+* class [BankResponseMessageSetV1](../../bankresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../bankresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

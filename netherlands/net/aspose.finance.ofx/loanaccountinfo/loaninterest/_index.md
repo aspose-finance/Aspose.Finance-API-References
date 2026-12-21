@@ -1,14 +1,14 @@
 ---
-title: LoanAccountInfo.LoanInterest
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanAccountInfo eigendom. Krijgt of stelt de leningrente in.
+title: "LoanInterest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de leningrente in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx/loanaccountinfo/loaninterest/
 ---
 ## LoanAccountInfo.LoanInterest property
 
-Krijgt of stelt de leningrente in.
+Haalt of stelt de leningrente in.
 
 ```csharp
 public LoanInterestType LoanInterest { get; set; }
@@ -16,9 +16,9 @@ public LoanInterestType LoanInterest { get; set; }
 
 ### Zie ook
 
-* class [LoanInterestType](../../loaninteresttype/)
-* class [LoanAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* class [LoanAccountInfo](../../loanaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../loanaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

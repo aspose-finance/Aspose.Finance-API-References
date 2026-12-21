@@ -1,14 +1,14 @@
 ---
-title: Tax1099R_V100.NetUnrealizedAppreciationEmployer
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099R_V100 eigendom. Krijgt of bepaalt de netto nietgerealiseerde waardestijging van de effecten van de werkgever.
+title: "NetUnrealizedAppreciationEmployer"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de netto niet-gerealiseerde waardestijging in de effecten van de werkgever in."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099r_v100/netunrealizedappreciationemployer/
 ---
 ## Tax1099R_V100.NetUnrealizedAppreciationEmployer property
 
-Krijgt of bepaalt de netto niet-gerealiseerde waardestijging van de effecten van de werkgever.
+Haalt op of stelt de netto niet-gerealiseerde waardestijging in de effecten van de werkgever in.
 
 ```csharp
 public string NetUnrealizedAppreciationEmployer { get; set; }
@@ -16,8 +16,8 @@ public string NetUnrealizedAppreciationEmployer { get; set; }
 
 ### Zie ook
 
-* class [Tax1099R_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099R_V100](../../tax1099r_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099r_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

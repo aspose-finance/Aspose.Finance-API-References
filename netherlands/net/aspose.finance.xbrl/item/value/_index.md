@@ -1,14 +1,14 @@
 ---
-title: Item.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: Item eigendom. Haalt de waarde op of stelt deze in.
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de waarde in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.xbrl/item/value/
 ---
 ## Item.Value property
 
-Haalt de waarde op of stelt deze in.
+Haalt op of stelt de waarde in.
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [Item](../)
-* naamruimte [Aspose.Finance.Xbrl](../../item/)
-* montage [Aspose.Finance](../../../)
+* class [Item](../../item)
+* namespace [Aspose.Finance.Xbrl](../../item)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

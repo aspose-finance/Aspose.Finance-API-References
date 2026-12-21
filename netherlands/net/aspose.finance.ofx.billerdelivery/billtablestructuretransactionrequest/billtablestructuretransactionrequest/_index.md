@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureTransactionRequest.BillTableStructureTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillTableStructureTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanBillTableStructureTransactionRequest klasse.
+title: "BillTableStructureTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van BillTableStructureTransactionRequestaspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionrequest/billtablestructuretransactionrequest/
 ---
 ## BillTableStructureTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`BillTableStructureTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`BillTableStructureTransactionRequest`](../../billtablestructuretransactionrequest) klasse.
 
 ```csharp
 public BillTableStructureTransactionRequest()
@@ -16,8 +16,8 @@ public BillTableStructureTransactionRequest()
 
 ### Zie ook
 
-* class [BillTableStructureTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [BillTableStructureTransactionRequest](../../billtablestructuretransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructuretransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

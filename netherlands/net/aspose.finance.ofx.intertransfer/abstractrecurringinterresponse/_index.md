@@ -1,14 +1,14 @@
 ---
-title: Class AbstractRecurringInterResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InterTransfer.AbstractRecurringInterResponse klas. Abstracte basisklasse voor alle terugkerende interbancaire responsgerelateerde klassen.
+title: "AbstractRecurringInterResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor alle terugkerende interbankresponsgerelateerde klassen."
 type: docs
 weight: 2390
 url: /nl/net/aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/
 ---
 ## AbstractRecurringInterResponse class
 
-Abstracte basisklasse voor alle terugkerende interbancaire responsgerelateerde klassen.
+Abstracte basisklasse voor alle terugkerende interbankresponsgerelateerde klassen.
 
 ```csharp
 public abstract class AbstractRecurringInterResponse
@@ -18,11 +18,11 @@ public abstract class AbstractRecurringInterResponse
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid/) { get; set; } | Haalt de door de server toegewezen ID voor dit model op of stelt deze in. |
+| [RecurringServerId](../../aspose.finance.ofx.intertransfer/abstractrecurringinterresponse/recurringserverid) { get; set; } | Haalt de door de server toegewezen ID voor dit model op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../aspose.finance.ofx.intertransfer)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

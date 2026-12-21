@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailRequest.InvestmentMailRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentMailRequest constructeur. Initialiseert een nieuw exemplaar vanInvestmentMailRequest klasse.
+title: "InvestmentMailRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van InvestmentMailRequestaspose.finance.ofx.investment/investmentmailrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentmailrequest/investmentmailrequest/
 ---
 ## InvestmentMailRequest constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentMailRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InvestmentMailRequest`](../../investmentmailrequest) klasse.
 
 ```csharp
 public InvestmentMailRequest()
@@ -16,8 +16,8 @@ public InvestmentMailRequest()
 
 ### Zie ook
 
-* class [InvestmentMailRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentmailrequest/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentMailRequest](../../investmentmailrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

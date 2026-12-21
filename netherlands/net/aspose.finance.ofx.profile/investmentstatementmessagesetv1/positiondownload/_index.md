@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementMessageSetV1.PositionDownload
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementMessageSetV1 eigendom. Krijgt of stelt in of de FIserver posities van investeringsoverzichten downloadt.
+title: "PositionDownload"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of de FI-server posities in beleggingsafschriften downloadt."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.profile/investmentstatementmessagesetv1/positiondownload/
 ---
 ## InvestmentStatementMessageSetV1.PositionDownload property
 
-Krijgt of stelt in of de FI-server posities van investeringsoverzichten downloadt.
+Haalt op of stelt in of de FI-server posities in beleggingsafschriften downloadt.
 
 ```csharp
 public bool PositionDownload { get; set; }
@@ -16,8 +16,8 @@ public bool PositionDownload { get; set; }
 
 ### Zie ook
 
-* class [InvestmentStatementMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementMessageSetV1](../../investmentstatementmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../investmentstatementmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

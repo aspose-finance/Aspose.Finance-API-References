@@ -1,14 +1,14 @@
 ---
-title: IntraModRequest.ServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraModRequest eigendom. Haalt of stelt de ID in die door de server is toegewezen aan de overdracht die wordt gewijzigd.
+title: "ServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ID in die door de server aan de te wijzigen overdracht is toegewezen."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.bank/intramodrequest/serverid/
 ---
 ## IntraModRequest.ServerId property
 
-Haalt of stelt de ID in die door de server is toegewezen aan de overdracht die wordt gewijzigd.
+Haalt op of stelt de ID in die door de server aan de te wijzigen overdracht is toegewezen.
 
 ```csharp
 public string ServerId { get; set; }
@@ -16,8 +16,8 @@ public string ServerId { get; set; }
 
 ### Zie ook
 
-* class [IntraModRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intramodrequest/)
-* montage [Aspose.Finance](../../../)
+* class [IntraModRequest](../../intramodrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../intramodrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

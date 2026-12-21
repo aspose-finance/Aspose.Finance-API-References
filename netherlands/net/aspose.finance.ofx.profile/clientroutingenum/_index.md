@@ -1,30 +1,30 @@
 ---
-title: Enum ClientRoutingEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.ClientRoutingEnum opsomming. Client routing enum.
+title: "ClientRoutingEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Client‑routerings‑enum."
 type: docs
 weight: 4450
 url: /nl/net/aspose.finance.ofx.profile/clientroutingenum/
 ---
 ## ClientRoutingEnum enumeration
 
-Client routing enum.
+Client‑routerings‑enum.
 
 ```csharp
 public enum ClientRoutingEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| NONE | `0` | Client kan geen routering uitvoeren. Alle URL's moeten hetzelfde zijn. Alle berichtensets delen een single signon realm. |
-| SERVICE | `1` | Client kan beperkte routering uitvoeren. |
-| MSGSET | `2` | Client kan routeren op berichtensetniveau. Elke berichtenset kan een andere URL en/of signon-realm hebben. |
+| NONE | `0` | Client kan geen routing uitvoeren. Alle URL's moeten gelijk zijn. Alle berichtensets delen één enkele aanmeldingsrealm. |
+| SERVICE | `1` | Client kan beperkte routing uitvoeren. |
+| MSGSET | `2` | Client kan routeren op het berichtenset-niveau. Elke berichtenset kan een andere URL en/of aanmeldrealm hebben. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

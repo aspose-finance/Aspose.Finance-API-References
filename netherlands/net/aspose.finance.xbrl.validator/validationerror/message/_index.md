@@ -1,14 +1,14 @@
 ---
-title: ValidationError.Message
-second_title: Aspose.Finance voor .NET API-referentie
-description: ValidationError eigendom. Krijgt de foutmelding.
+title: "Message"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het foutbericht op."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl.validator/validationerror/message/
 ---
 ## ValidationError.Message property
 
-Krijgt de foutmelding.
+Haalt het foutbericht op.
 
 ```csharp
 public string Message { get; }
@@ -16,8 +16,8 @@ public string Message { get; }
 
 ### Zie ook
 
-* class [ValidationError](../)
-* naamruimte [Aspose.Finance.Xbrl.Validator](../../validationerror/)
-* montage [Aspose.Finance](../../../)
+* class [ValidationError](../../validationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../validationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

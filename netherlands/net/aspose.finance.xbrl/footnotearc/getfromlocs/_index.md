@@ -1,28 +1,28 @@
 ---
-title: FootnoteArc.GetFromLocs
-second_title: Aspose.Finance voor .NET API-referentie
-description: FootnoteArc methode. Haalt de verzameling op van vanLoc in deFootnoteArc .
+title: "GetFromLocs"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van van Locaspose.finance.xbrl/loc op in de FootnoteArcaspose.finance.xbrl/footnotearc."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/footnotearc/getfromlocs/
 ---
 ## FootnoteArc.GetFromLocs method
 
-Haalt de verzameling op van van[`Loc`](../../loc/) in de[`FootnoteArc`](../) .
+Haalt de collectie van van [`Loc`](../../loc) op in de [`FootnoteArc`](../../footnotearc).
 
 ```csharp
 public List<Loc> GetFromLocs()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De collectie van[`Loc`](../../loc/).
+De collectie van [`Loc`](../../loc).
 
 ### Zie ook
 
-* class [Loc](../../loc/)
-* class [FootnoteArc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../footnotearc/)
-* montage [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [FootnoteArc](../../footnotearc)
+* namespace [Aspose.Finance.Xbrl](../../footnotearc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

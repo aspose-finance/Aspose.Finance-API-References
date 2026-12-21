@@ -1,14 +1,14 @@
 ---
-title: NamedNodeMap.Item
-second_title: Aspose.Finance voor .NET API-referentie
-description: NamedNodeMap eigendom. Haalt het kenmerk op met de opgegeven naam.
+title: "Item"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het attribuut op met de opgegeven naam."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.dom/namednodemap/item/
 ---
 ## NamedNodeMap indexer (1 of 2)
 
-Haalt het kenmerk op met de opgegeven naam.
+Haalt het attribuut op met de opgegeven naam.
 
 ```csharp
 public Attr this[string name] { get; }
@@ -16,24 +16,24 @@ public Attr this[string name] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| name | De attribuutnaam. |
+| naam | De attribuutnaam. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het kenmerk met de naam.
+Het attribuut met de naam.
 
 ### Zie ook
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* montage [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## NamedNodeMap indexer (2 of 2)
 
-Haalt het attribuut op bij de gespecificeerde index. Als de index groter is dan of gelijk is aan het aantal attributen in deze map, wordt null geretourneerd.
+Haalt het attribuut op op de opgegeven index. Als de index groter dan of gelijk is aan het aantal attributen in deze map, wordt null geretourneerd.
 
 ```csharp
 public Attr this[int index] { get; }
@@ -41,17 +41,17 @@ public Attr this[int index] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| index | De op nul gebaseerde index van het attribuut. |
+| index | De nulgebaseerde index van het attribuut. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het attribuut bij de opgegeven index.
+Het attribuut op de opgegeven index.
 
 ### Zie ook
 
-* class [Attr](../../attr/)
-* class [NamedNodeMap](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../namednodemap/)
-* montage [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* class [NamedNodeMap](../../namednodemap)
+* namespace [Aspose.Finance.Xbrl.Dom](../../namednodemap)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

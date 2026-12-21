@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.EveningPhone
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountHolderType eigendom. Krijgt of stelt het avondtelefoonnummer in.
+title: "Avondtelefoon"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het avonstelefoonnummer op of stelt dit in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/accountholdertype/eveningphone/
 ---
 ## AccountHolderType.EveningPhone property
 
-Krijgt of stelt het avondtelefoonnummer in.
+Haalt het avonstelefoonnummer op of stelt dit in.
 
 ```csharp
 public string EveningPhone { get; set; }
@@ -16,8 +16,8 @@ public string EveningPhone { get; set; }
 
 ### Zie ook
 
-* class [AccountHolderType](../)
-* naamruimte [Aspose.Finance.Ofx](../../accountholdertype/)
-* montage [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

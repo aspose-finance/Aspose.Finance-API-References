@@ -1,14 +1,14 @@
 ---
-title: Discount.DiscountRate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Discount eigendom. Ontvangt of stelt het kortingspercentage in.
+title: "DiscountRate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in het kortingspercentage."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/discount/discountrate/
 ---
 ## Discount.DiscountRate property
 
-Ontvangt of stelt het kortingspercentage in.
+Haalt op of stelt in het kortingspercentage.
 
 ```csharp
 public string DiscountRate { get; set; }
@@ -16,8 +16,8 @@ public string DiscountRate { get; set; }
 
 ### Zie ook
 
-* class [Discount](../)
-* naamruimte [Aspose.Finance.Ofx](../../discount/)
-* montage [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

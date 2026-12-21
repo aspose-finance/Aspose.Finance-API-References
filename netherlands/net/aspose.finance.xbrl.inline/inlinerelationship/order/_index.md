@@ -1,14 +1,14 @@
 ---
-title: InlineRelationship.Order
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineRelationship eigendom. Haalt of stelt de volgorde van deInlineRelationship .
+title: "Order"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de volgorde op of stelt deze in van de InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.xbrl.inline/inlinerelationship/order/
 ---
 ## InlineRelationship.Order property
 
-Haalt of stelt de volgorde van de[`InlineRelationship`](../) .
+Haalt de volgorde op of stelt deze in van de [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public decimal Order { get; set; }
@@ -16,8 +16,8 @@ public decimal Order { get; set; }
 
 ### Zie ook
 
-* class [InlineRelationship](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinerelationship/)
-* montage [Aspose.Finance](../../../)
+* class [InlineRelationship](../../inlinerelationship)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

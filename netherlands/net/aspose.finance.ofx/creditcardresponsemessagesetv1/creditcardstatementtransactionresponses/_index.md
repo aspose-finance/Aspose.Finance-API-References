@@ -1,14 +1,14 @@
 ---
-title: CreditcardResponseMessageSetV1.CreditCardStatementTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditcardResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanCreditCardStatementTransactionResponse .
+title: "CreditCardStatementTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie van CreditCardStatementTransactionResponseaspose.finance.ofx.creditcard/creditcardstatementtransactionresponse op of stelt deze in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/creditcardresponsemessagesetv1/creditcardstatementtransactionresponses/
 ---
 ## CreditcardResponseMessageSetV1.CreditCardStatementTransactionResponses property
 
-Haalt of stelt de collectie van[`CreditCardStatementTransactionResponse`](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/) .
+Haalt de collectie van [`CreditCardStatementTransactionResponse`](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse) op of stelt deze in.
 
 ```csharp
 public List<CreditCardStatementTransactionResponse> 
@@ -17,9 +17,9 @@ public List<CreditCardStatementTransactionResponse>
 
 ### Zie ook
 
-* class [CreditCardStatementTransactionResponse](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse/)
-* class [CreditcardResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardStatementTransactionResponse](../../../aspose.finance.ofx.creditcard/creditcardstatementtransactionresponse)
+* class [CreditcardResponseMessageSetV1](../../creditcardresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../creditcardresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

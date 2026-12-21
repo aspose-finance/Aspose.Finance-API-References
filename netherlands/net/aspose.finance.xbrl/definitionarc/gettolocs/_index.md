@@ -1,28 +1,28 @@
 ---
-title: DefinitionArc.GetToLocs
-second_title: Aspose.Finance voor .NET API-referentie
-description: DefinitionArc methode. Haalt de collectie op van toLoc in deDefinitionArc .
+title: "GetToLocs"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de collectie op naar Locaspose.finance.xbrl/loc in de DefinitionArcaspose.finance.xbrl/definitionarc."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/definitionarc/gettolocs/
 ---
 ## DefinitionArc.GetToLocs method
 
-Haalt de collectie op van to[`Loc`](../../loc/) in de[`DefinitionArc`](../) .
+Haalt de collectie op naar [`Loc`](../../loc) in de [`DefinitionArc`](../../definitionarc).
 
 ```csharp
 public List<Loc> GetToLocs()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De collectie van aan[`Loc`](../../loc/).
+De collectie van naar [`Loc`](../../loc).
 
 ### Zie ook
 
-* class [Loc](../../loc/)
-* class [DefinitionArc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../definitionarc/)
-* montage [Aspose.Finance](../../../)
+* class [Loc](../../loc)
+* class [DefinitionArc](../../definitionarc)
+* namespace [Aspose.Finance.Xbrl](../../definitionarc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

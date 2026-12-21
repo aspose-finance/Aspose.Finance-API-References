@@ -1,14 +1,14 @@
 ---
-title: SignonResponse.ServerDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonResponse eigendom. Ontvangt of stelt de datum en tijd van de serverreactie in.
+title: "ServerDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de datum en tijd van de serverrespons op of stelt deze in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.signon/signonresponse/serverdate/
 ---
 ## SignonResponse.ServerDate property
 
-Ontvangt of stelt de datum en tijd van de serverreactie in.
+Haalt de datum en tijd van de serverrespons op of stelt deze in.
 
 ```csharp
 public string ServerDate { get; set; }
@@ -16,8 +16,8 @@ public string ServerDate { get; set; }
 
 ### Zie ook
 
-* class [SignonResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* montage [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

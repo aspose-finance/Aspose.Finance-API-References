@@ -1,14 +1,14 @@
 ---
-title: Payee.Country
-second_title: Aspose.Finance voor .NET API-referentie
-description: Payee eigendom. Haalt het land van de begunstigde op of stelt deze in een drieletterige landcode uit ISO/DIS3166.
+title: "Land"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de landcode (3-letter) van de begunstigde volgens ISO/DIS-3166 in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/payee/country/
 ---
 ## Payee.Country property
 
-Haalt het land van de begunstigde op of stelt deze in, een drieletterige landcode uit ISO/DIS-3166.
+Haalt het land van de begunstigde op of stelt de 3‑letter landcode volgens ISO/DIS-3166 in.
 
 ```csharp
 public string Country { get; set; }
@@ -16,8 +16,8 @@ public string Country { get; set; }
 
 ### Zie ook
 
-* class [Payee](../)
-* naamruimte [Aspose.Finance.Ofx](../../payee/)
-* montage [Aspose.Finance](../../../)
+* class [Payee](../../payee)
+* namespace [Aspose.Finance.Ofx](../../payee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

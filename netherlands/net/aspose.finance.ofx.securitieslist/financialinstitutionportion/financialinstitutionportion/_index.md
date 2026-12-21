@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitutionPortion.FinancialInstitutionPortion
-second_title: Aspose.Finance voor .NET API-referentie
-description: FinancialInstitutionPortion constructeur. Initialiseert een nieuw exemplaar vanFinancialInstitutionPortion klasse.
+title: "FinancialInstitutionPortion"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van FinancialInstitutionPortionaspose.finance.ofx.securitieslist/financialinstitutionportion klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.securitieslist/financialinstitutionportion/financialinstitutionportion/
 ---
 ## FinancialInstitutionPortion constructor
 
-Initialiseert een nieuw exemplaar van[`FinancialInstitutionPortion`](../) klasse.
+Initialiseert een nieuw exemplaar van [`FinancialInstitutionPortion`](../../financialinstitutionportion) klasse.
 
 ```csharp
 public FinancialInstitutionPortion()
@@ -16,8 +16,8 @@ public FinancialInstitutionPortion()
 
 ### Zie ook
 
-* class [FinancialInstitutionPortion](../)
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion/)
-* montage [Aspose.Finance](../../../)
+* class [FinancialInstitutionPortion](../../financialinstitutionportion)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../financialinstitutionportion)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Concept.GetLabel
-second_title: Aspose.Finance voor .NET API-referentie
-description: Concept methode. Haalt het label van het concept op via de Labellinks.
+title: "GetLabel"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het label van het concept op uit de Label‑links."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.xbrl/concept/getlabel/
 ---
 ## Concept.GetLabel method
 
-Haalt het label van het concept op via de Label-links.
+Haalt het label van het concept op uit de Label‑links.
 
 ```csharp
 public string GetLabel(string preferredLabel)
@@ -18,14 +18,14 @@ public string GetLabel(string preferredLabel)
 | --- | --- | --- |
 | preferredLabel | String | Het voorkeurslabel. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het conceptlabel.
 
 ### Zie ook
 
-* class [Concept](../)
-* naamruimte [Aspose.Finance.Xbrl](../../concept/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* namespace [Aspose.Finance.Xbrl](../../concept)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

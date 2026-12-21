@@ -1,37 +1,37 @@
 ---
-title: Class StateInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.TaxW2.StateInfo klas. Staat informatie klasse.
+title: "StateInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Staatsinformatieklasse."
 type: docs
 weight: 6200
 url: /nl/net/aspose.finance.ofx.taxw2/stateinfo/
 ---
 ## StateInfo class
 
-Staat informatie klasse.
+Staatsinformatieklasse.
 
 ```csharp
 public class StateInfo
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StateInfo](stateinfo/)() | Initialiseert een nieuw exemplaar van`StateInfo` klasse. |
+| [StateInfo](stateinfo)() | Initialiseert een nieuw exemplaar van de [`StateInfo`](../stateinfo) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid/) { get; set; } | Haalt of stelt de werkgeversstatus-ID in. |
-| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode/) { get; set; } | Krijgt of stelt de staatscode in. |
-| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld/) { get; set; } | Ontvangt of stelt de ingehouden staatsbelasting in. |
-| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages/) { get; set; } | Krijgt of bepaalt de staatslonen, fooien, etc. |
+| [EmployerStateId](../../aspose.finance.ofx.taxw2/stateinfo/employerstateid) { get; set; } | Haalt op of stelt de staat-ID van de werkgever in. |
+| [StateCode](../../aspose.finance.ofx.taxw2/stateinfo/statecode) { get; set; } | Haalt op of stelt de staatcode in. |
+| [StateTaxWithheld](../../aspose.finance.ofx.taxw2/stateinfo/statetaxwithheld) { get; set; } | Haalt op of stelt de ingehouden staatsinkomstenbelasting in. |
+| [StateWages](../../aspose.finance.ofx.taxw2/stateinfo/statewages) { get; set; } | Haalt op of stelt de staatslonen, fooien, enz. in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../aspose.finance.ofx.taxw2)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

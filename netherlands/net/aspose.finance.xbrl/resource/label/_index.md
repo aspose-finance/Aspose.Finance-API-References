@@ -1,14 +1,14 @@
 ---
-title: Resource.Label
-second_title: Aspose.Finance voor .NET API-referentie
-description: Resource eigendom. Haalt of stelt het label van de bron in.
+title: "Label"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het label van de resource op of stelt dit in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/resource/label/
 ---
 ## Resource.Label property
 
-Haalt of stelt het label van de bron in.
+Haalt het label van de resource op of stelt dit in.
 
 ```csharp
 public string Label { get; set; }
@@ -16,8 +16,8 @@ public string Label { get; set; }
 
 ### Zie ook
 
-* class [Resource](../)
-* naamruimte [Aspose.Finance.Xbrl](../../resource/)
-* montage [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

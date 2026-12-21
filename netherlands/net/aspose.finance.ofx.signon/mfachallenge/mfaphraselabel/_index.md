@@ -1,14 +1,14 @@
 ---
-title: MFAChallenge.MFAPhraseLabel
-second_title: Aspose.Finance voor .NET API-referentie
-description: MFAChallenge eigendom. Krijgt of stelt de tekstuele uitdagingsvraag in. Dit moet zo geschikt mogelijk zijn voor weergave aan de gebruiker.
+title: "MFAPhraseLabel"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de tekstuele uitdagingvraag in. Deze moet zo geschikt mogelijk zijn voor weergave aan de gebruiker."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.signon/mfachallenge/mfaphraselabel/
 ---
 ## MFAChallenge.MFAPhraseLabel property
 
-Krijgt of stelt de tekstuele uitdagingsvraag in. Dit moet zo geschikt mogelijk zijn voor weergave aan de gebruiker.
+Geeft of stelt de tekstuele uitdagingvraag in. Deze moet zo geschikt mogelijk zijn voor weergave aan de gebruiker.
 
 ```csharp
 public string MFAPhraseLabel { get; set; }
@@ -16,8 +16,8 @@ public string MFAPhraseLabel { get; set; }
 
 ### Zie ook
 
-* class [MFAChallenge](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../mfachallenge/)
-* montage [Aspose.Finance](../../../)
+* class [MFAChallenge](../../mfachallenge)
+* namespace [Aspose.Finance.Ofx.Signon](../../mfachallenge)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

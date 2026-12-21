@@ -1,40 +1,40 @@
 ---
-title: Class BorrowerAddress
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Tax1098.BorrowerAddress klas. Adresklasse lener.
+title: "BorrowerAddress"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Kredietnemer adresklasse."
 type: docs
 weight: 5760
 url: /nl/net/aspose.finance.ofx.tax1098/borroweraddress/
 ---
 ## BorrowerAddress class
 
-Adresklasse lener.
+Kredietnemer adresklasse.
 
 ```csharp
 public class BorrowerAddress
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BorrowerAddress](borroweraddress/)() | Initialiseert een nieuw exemplaar van`BorrowerAddress` klasse. |
+| [BorrowerAddress](borroweraddress)() | Initialiseert een nieuw exemplaar van de [`BorrowerAddress`](../borroweraddress) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1/) { get; set; } | Haalt of stelt het lenersadres in, regel 1. |
-| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2/) { get; set; } | Haalt of stelt het adres van de lener in, regel 2. |
-| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3/) { get; set; } | Haalt of stelt het adres van de lener in, regel 3. |
-| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername/) { get; set; } | Krijgt of stelt de naam van lener in. |
-| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city/) { get; set; } | Haalt of stelt het lenersadres stad in. |
-| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode/) { get; set; } | Haalt of stelt de postcode van het lenersadres in. |
-| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state/) { get; set; } | Haalt of stelt de adresstatus van de lener in. |
+| [Address1](../../aspose.finance.ofx.tax1098/borroweraddress/address1) { get; set; } | Haalt op of stelt het adres van de kredietnemer in, regel 1. |
+| [Address2](../../aspose.finance.ofx.tax1098/borroweraddress/address2) { get; set; } | Haalt op of stelt het adres van de kredietnemer in, regel 2. |
+| [Address3](../../aspose.finance.ofx.tax1098/borroweraddress/address3) { get; set; } | Haalt op of stelt het adres van de kredietnemer in, regel 3. |
+| [BorrowerName](../../aspose.finance.ofx.tax1098/borroweraddress/borrowername) { get; set; } | Haalt op of stelt de naam van de kredietnemer in. |
+| [City](../../aspose.finance.ofx.tax1098/borroweraddress/city) { get; set; } | Haalt op of stelt de stad van het adres van de kredietnemer in. |
+| [PostalCode](../../aspose.finance.ofx.tax1098/borroweraddress/postalcode) { get; set; } | Haalt op of stelt de postcode van het adres van de kredietnemer in. |
+| [State](../../aspose.finance.ofx.tax1098/borroweraddress/state) { get; set; } | Haalt op of stelt de staat van het adres van de kredietnemer in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../aspose.finance.ofx.tax1098)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

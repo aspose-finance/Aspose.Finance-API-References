@@ -1,14 +1,14 @@
 ---
-title: EmailMessageSetV1.GetMimeSupport
-second_title: Aspose.Finance voor .NET API-referentie
-description: EmailMessageSetV1 eigendom. Krijgt of stelt in of ondersteuningGetMimeRequest .
+title: "GetMimeSupport"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of ondersteuning voor GetMimeRequestaspose.finance.ofx.email/getmimerequest."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/emailmessagesetv1/getmimesupport/
 ---
 ## EmailMessageSetV1.GetMimeSupport property
 
-Krijgt of stelt in of ondersteuning[`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest/) .
+Haalt op of stelt in of ondersteuning voor [`GetMimeRequest`](../../../aspose.finance.ofx.email/getmimerequest).
 
 ```csharp
 public bool GetMimeSupport { get; set; }
@@ -16,8 +16,8 @@ public bool GetMimeSupport { get; set; }
 
 ### Zie ook
 
-* class [EmailMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [EmailMessageSetV1](../../emailmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../emailmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailRequest.PresentmentAccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentMailRequest eigendom. Haalt of stelt de from van inPresentmentAccount .
+title: "PresentmentAccountFrom"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de afzender van PresentmentAccountaspose.finance.ofx/presentmentaccount in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentmailrequest/presentmentaccountfrom/
 ---
 ## PresentmentMailRequest.PresentmentAccountFrom property
 
-Haalt of stelt de from van in[`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount/) .
+Haalt op of stelt de from in van [`PresentmentAccount`](../../../aspose.finance.ofx/presentmentaccount).
 
 ```csharp
 public PresentmentAccount PresentmentAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public PresentmentAccount PresentmentAccountFrom { get; set; }
 
 ### Zie ook
 
-* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount/)
-* class [PresentmentMailRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../../aspose.finance.ofx/presentmentaccount)
+* class [PresentmentMailRequest](../../presentmentmailrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

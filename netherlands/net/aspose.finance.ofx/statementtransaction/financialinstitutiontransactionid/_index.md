@@ -1,14 +1,14 @@
 ---
-title: StatementTransaction.FinancialInstitutionTransactionId
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementTransaction eigendom. Haalt of stelt de transactieID in die is uitgegeven door de financiële instelling.
+title: "FinancialInstitutionTransactionId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de transactie‑ID in die door de financiële instelling is uitgegeven."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx/statementtransaction/financialinstitutiontransactionid/
 ---
 ## StatementTransaction.FinancialInstitutionTransactionId property
 
-Haalt of stelt de transactie-ID in die is uitgegeven door de financiële instelling.
+Krijgt of stelt de transactie‑ID in die door de financiële instelling is uitgegeven.
 
 ```csharp
 public string FinancialInstitutionTransactionId { get; set; }
@@ -16,8 +16,8 @@ public string FinancialInstitutionTransactionId { get; set; }
 
 ### Zie ook
 
-* class [StatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../statementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [StatementTransaction](../../statementtransaction)
+* namespace [Aspose.Finance.Ofx](../../statementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

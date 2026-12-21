@@ -1,14 +1,14 @@
 ---
-title: BillTableStructureRequest.BillDetailTableType
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillTableStructureRequest eigendom. Haalt of stelt het tabeltype in waarvoor de structuur wordt aangevraagd.
+title: "BillDetailTableType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het tabeltype in waarvoor de structuur wordt aangevraagd."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructurerequest/billdetailtabletype/
 ---
 ## BillTableStructureRequest.BillDetailTableType property
 
-Haalt of stelt het tabeltype in waarvoor de structuur wordt aangevraagd.
+Haalt op of stelt het tabeltype in waarvoor de structuur wordt aangevraagd.
 
 ```csharp
 public string BillDetailTableType { get; set; }
@@ -16,8 +16,8 @@ public string BillDetailTableType { get; set; }
 
 ### Zie ook
 
-* class [BillTableStructureRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest/)
-* montage [Aspose.Finance](../../../)
+* class [BillTableStructureRequest](../../billtablestructurerequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billtablestructurerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

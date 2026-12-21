@@ -1,14 +1,14 @@
 ---
-title: Arc.Priority
-second_title: Aspose.Finance voor .NET API-referentie
-description: Arc eigendom. Haalt of stelt de prioriteit van de boog in.
+title: "Prioriteit"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de prioriteit van de arc in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl/arc/priority/
 ---
 ## Arc.Priority property
 
-Haalt of stelt de prioriteit van de boog in.
+Haalt op of stelt de prioriteit van de arc in.
 
 ```csharp
 public int Priority { get; set; }
@@ -16,8 +16,8 @@ public int Priority { get; set; }
 
 ### Zie ook
 
-* class [Arc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arc/)
-* montage [Aspose.Finance](../../../)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

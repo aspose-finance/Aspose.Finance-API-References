@@ -1,14 +1,14 @@
 ---
-title: LoanTransactionAmount.PrincipalAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanTransactionAmount eigendom. Hiermee wordt het bedrag van de betaling toegepast op de hoofdsom opgehaald of ingesteld.
+title: "PrincipalAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in het bedrag van de betaling dat op hoofdsom wordt toegepast."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/loantransactionamount/principalamount/
 ---
 ## LoanTransactionAmount.PrincipalAmount property
 
-Hiermee wordt het bedrag van de betaling toegepast op de hoofdsom opgehaald of ingesteld.
+Haalt op of stelt in het bedrag van de betaling dat op hoofdsom wordt toegepast.
 
 ```csharp
 public string PrincipalAmount { get; set; }
@@ -16,8 +16,8 @@ public string PrincipalAmount { get; set; }
 
 ### Zie ook
 
-* class [LoanTransactionAmount](../)
-* naamruimte [Aspose.Finance.Ofx](../../loantransactionamount/)
-* montage [Aspose.Finance](../../../)
+* class [LoanTransactionAmount](../../loantransactionamount)
+* namespace [Aspose.Finance.Ofx](../../loantransactionamount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

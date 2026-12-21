@@ -1,14 +1,14 @@
 ---
-title: SignonRequest.AppKey
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonRequest eigendom. Haalt of stelt de toepassingssleutel/identificatie in gerangschikt buiten de band tussen server en client.
+title: "AppKey"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de applicatiesleutel/-identificatie in die buiten de band tussen server en client is geregeld."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.signon/signonrequest/appkey/
 ---
 ## SignonRequest.AppKey property
 
-Haalt of stelt de toepassingssleutel/identificatie in; gerangschikt buiten de band tussen server en client.
+Haalt op of stelt de applicatiesleutel/identifier in; out-of-band gearrangeerd tussen server en client.
 
 ```csharp
 public string AppKey { get; set; }
@@ -16,8 +16,8 @@ public string AppKey { get; set; }
 
 ### Zie ook
 
-* class [SignonRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonrequest/)
-* montage [Aspose.Finance](../../../)
+* class [SignonRequest](../../signonrequest)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

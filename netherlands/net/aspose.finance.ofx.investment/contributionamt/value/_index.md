@@ -1,14 +1,14 @@
 ---
-title: ContributionAmt.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContributionAmt eigendom. Haalt de waarde op of stelt deze in.
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de waarde in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/contributionamt/value/
 ---
 ## ContributionAmt.Value property
 
-Haalt de waarde op of stelt deze in.
+Haalt op of stelt de waarde in.
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [ContributionAmt](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../contributionamt/)
-* montage [Aspose.Finance](../../../)
+* class [ContributionAmt](../../contributionamt)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionamt)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

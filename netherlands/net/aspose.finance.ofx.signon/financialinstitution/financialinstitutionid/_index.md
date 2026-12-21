@@ -1,14 +1,14 @@
 ---
-title: FinancialInstitution.FinancialInstitutionId
-second_title: Aspose.Finance voor .NET API-referentie
-description: FinancialInstitution eigendom. Haalt of stelt de ID van de financiële instelling in uniek binnen de organisatie
+title: "FinancialInstitutionId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de Financial Institution ID in die uniek is binnen Organization"
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signon/financialinstitution/financialinstitutionid/
 ---
 ## FinancialInstitution.FinancialInstitutionId property
 
-Haalt of stelt de ID van de financiële instelling in (uniek binnen de organisatie)
+Haalt op of stelt de Financial Institution-ID in (uniek binnen de organisatie)
 
 ```csharp
 public string FinancialInstitutionId { get; set; }
@@ -16,8 +16,8 @@ public string FinancialInstitutionId { get; set; }
 
 ### Zie ook
 
-* class [FinancialInstitution](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../financialinstitution/)
-* montage [Aspose.Finance](../../../)
+* class [FinancialInstitution](../../financialinstitution)
+* namespace [Aspose.Finance.Ofx.Signon](../../financialinstitution)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

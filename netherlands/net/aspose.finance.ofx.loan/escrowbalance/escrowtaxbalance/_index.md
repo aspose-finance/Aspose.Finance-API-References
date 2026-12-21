@@ -1,14 +1,14 @@
 ---
-title: EscrowBalance.EscrowTaxBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: EscrowBalance eigendom. Krijgt of bepaalt het saldo van belastingen die in bewaring worden gehouden.
+title: "EscrowTaxBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het saldo van belastingen die in escrow worden gehouden in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.loan/escrowbalance/escrowtaxbalance/
 ---
 ## EscrowBalance.EscrowTaxBalance property
 
-Krijgt of bepaalt het saldo van belastingen die in bewaring worden gehouden.
+Haalt op of stelt het saldo van belastingen die in escrow worden gehouden in.
 
 ```csharp
 public string EscrowTaxBalance { get; set; }
@@ -16,8 +16,8 @@ public string EscrowTaxBalance { get; set; }
 
 ### Zie ook
 
-* class [EscrowBalance](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../escrowbalance/)
-* montage [Aspose.Finance](../../../)
+* class [EscrowBalance](../../escrowbalance)
+* namespace [Aspose.Finance.Ofx.Loan](../../escrowbalance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

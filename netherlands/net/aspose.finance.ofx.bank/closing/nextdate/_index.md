@@ -1,14 +1,14 @@
 ---
-title: Closing.NextDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Haalt de sluitingsdatum van het volgende afschrift op of stelt deze in.
+title: "NextDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de afsluitingsdatum van het volgende afschrift in."
 type: docs
 weight: 150
 url: /nl/net/aspose.finance.ofx.bank/closing/nextdate/
 ---
 ## Closing.NextDate property
 
-Haalt de sluitingsdatum van het volgende afschrift op of stelt deze in.
+Haalt op of stelt de afsluitingsdatum van het volgende afschrift in.
 
 ```csharp
 public string NextDate { get; set; }
@@ -16,8 +16,8 @@ public string NextDate { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

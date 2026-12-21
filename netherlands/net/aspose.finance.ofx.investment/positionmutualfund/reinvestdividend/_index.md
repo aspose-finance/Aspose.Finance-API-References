@@ -1,14 +1,14 @@
 ---
-title: PositionMutualFund.ReinvestDividend
-second_title: Aspose.Finance voor .NET API-referentie
-description: PositionMutualFund eigendom. Ontvangt of stelt in of dividenden worden herinvesteerd.
+title: "ReinvestDividend"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of dividenden opnieuw worden geïnvesteerd."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/positionmutualfund/reinvestdividend/
 ---
 ## PositionMutualFund.ReinvestDividend property
 
-Ontvangt of stelt in of dividenden worden herinvesteerd.
+Haalt op of stelt in of dividenden opnieuw worden geïnvesteerd.
 
 ```csharp
 public bool ReinvestDividend { get; set; }
@@ -16,8 +16,8 @@ public bool ReinvestDividend { get; set; }
 
 ### Zie ook
 
-* class [PositionMutualFund](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../positionmutualfund/)
-* montage [Aspose.Finance](../../../)
+* class [PositionMutualFund](../../positionmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

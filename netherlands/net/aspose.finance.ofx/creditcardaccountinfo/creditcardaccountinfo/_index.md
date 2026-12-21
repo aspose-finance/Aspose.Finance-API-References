@@ -1,14 +1,14 @@
 ---
-title: CreditCardAccountInfo.CreditCardAccountInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardAccountInfo constructeur. Initialiseert een nieuw exemplaar vanCreditCardAccountInfo klasse.
+title: "CreditCardAccountInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse CreditCardAccountInfoaspose.finance.ofx/creditcardaccountinfo."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/creditcardaccountinfo/creditcardaccountinfo/
 ---
 ## CreditCardAccountInfo constructor
 
-Initialiseert een nieuw exemplaar van[`CreditCardAccountInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`CreditCardAccountInfo`](../../creditcardaccountinfo).
 
 ```csharp
 public CreditCardAccountInfo()
@@ -16,8 +16,8 @@ public CreditCardAccountInfo()
 
 ### Zie ook
 
-* class [CreditCardAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../creditcardaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardAccountInfo](../../creditcardaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../creditcardaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

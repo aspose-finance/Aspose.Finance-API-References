@@ -1,30 +1,30 @@
 ---
-title: Enum LongShortEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Tax1099.LongShortEnum opsomming. Lang kort opsomming.
+title: "LongShortEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Lange korte enum."
 type: docs
 weight: 5950
 url: /nl/net/aspose.finance.ofx.tax1099/longshortenum/
 ---
 ## LongShortEnum enumeration
 
-Lang kort opsomming.
+Lange korte enum.
 
 ```csharp
 public enum LongShortEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| LONG | `0` | Lang |
-| SHORT | `1` | Kort |
+| LONG | `0` | Long |
+| SHORT | `1` | Short |
 | QUAL5YEAR | `2` | Qual5Year |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

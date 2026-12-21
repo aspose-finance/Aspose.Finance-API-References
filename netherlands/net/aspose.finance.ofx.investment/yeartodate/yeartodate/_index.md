@@ -1,14 +1,14 @@
 ---
-title: YearToDate.YearToDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: YearToDate constructeur. Initialiseert een nieuw exemplaar vanYearToDate klasse.
+title: "YearToDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van YearToDateaspose.finance.ofx.investment/yeartodate klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/yeartodate/yeartodate/
 ---
 ## YearToDate constructor
 
-Initialiseert een nieuw exemplaar van[`YearToDate`](../) klasse.
+Initialiseert een nieuw exemplaar van [`YearToDate`](../../yeartodate) klasse.
 
 ```csharp
 public YearToDate()
@@ -16,8 +16,8 @@ public YearToDate()
 
 ### Zie ook
 
-* class [YearToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../yeartodate/)
-* montage [Aspose.Finance](../../../)
+* class [YearToDate](../../yeartodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../yeartodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

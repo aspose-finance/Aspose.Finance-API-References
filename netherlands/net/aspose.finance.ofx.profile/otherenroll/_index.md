@@ -1,7 +1,7 @@
 ---
-title: Class OtherEnroll
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.OtherEnroll klas. Een ander inschrijvingsproces
+title: "OtherEnroll"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Een ander inschrijvingsproces"
 type: docs
 weight: 4630
 url: /nl/net/aspose.finance.ofx.profile/otherenroll/
@@ -14,21 +14,21 @@ Een ander inschrijvingsproces
 public class OtherEnroll
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OtherEnroll](otherenroll/)() | Initialiseert een nieuw exemplaar van`OtherEnroll` klasse. |
+| [OtherEnroll](otherenroll)() | Initialiseert een nieuw exemplaar van de klasse [`OtherEnroll`](../otherenroll). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Message](../../aspose.finance.ofx.profile/otherenroll/message/) { get; set; } | Ontvangt of stelt het bericht in voor de consument over wat hij vervolgens moet doen. |
+| [Message](../../aspose.finance.ofx.profile/otherenroll/message) { get; set; } | Haalt op of stelt het bericht aan de consument over wat vervolgens te doen is in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Tax1099MessageSet.Tax1099MessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099MessageSet eigendom. Haalt of stelt deTax1099MessageSetV1 .
+title: "Tax1099MessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de Tax1099MessageSetV1aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1 in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/tax1099messageset/tax1099messagesetv1/
 ---
 ## Tax1099MessageSet.Tax1099MessageSetV1 property
 
-Haalt of stelt de`Tax1099MessageSetV1` .
+Haalt op of stelt de `Tax1099MessageSetV1` in.
 
 ```csharp
 public Tax1099MessageSetV1 Tax1099MessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public Tax1099MessageSetV1 Tax1099MessageSetV1 { get; set; }
 
 ### Zie ook
 
-* class [Tax1099MessageSetV1](../../tax1099messagesetv1/)
-* class [Tax1099MessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../tax1099messageset/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099MessageSetV1](../../tax1099messagesetv1)
+* class [Tax1099MessageSet](../../tax1099messageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../tax1099messageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

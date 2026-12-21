@@ -1,14 +1,14 @@
 ---
-title: FindBillerResponse.BillerInfos
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerResponse eigendom. Haalt of stelt de collectie vanBillerInfo .
+title: "BillerInfos"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van BillerInfoaspose.finance.ofx.billerdirectory/billerinfo in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerresponse/billerinfos/
 ---
 ## FindBillerResponse.BillerInfos property
 
-Haalt of stelt de collectie van[`BillerInfo`](../../billerinfo/) .
+Geeft of stelt de collectie van [`BillerInfo`](../../billerinfo) in.
 
 ```csharp
 public List<BillerInfo> BillerInfos { get; set; }
@@ -16,9 +16,9 @@ public List<BillerInfo> BillerInfos { get; set; }
 
 ### Zie ook
 
-* class [BillerInfo](../../billerinfo/)
-* class [FindBillerResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* class [FindBillerResponse](../../findbillerresponse)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

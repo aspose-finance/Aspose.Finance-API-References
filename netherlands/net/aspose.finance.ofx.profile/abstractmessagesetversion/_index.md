@@ -1,14 +1,14 @@
 ---
-title: Class AbstractMessageSetVersion
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.AbstractMessageSetVersion klas. Abstracte basisklasse van aan de implementatie van berichtenset gerelateerde klassen
+title: "AbstractMessageSetVersion"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse van berichtensetinvoeringsgerelateerde klassen"
 type: docs
 weight: 4380
 url: /nl/net/aspose.finance.ofx.profile/abstractmessagesetversion/
 ---
 ## AbstractMessageSetVersion class
 
-Abstracte basisklasse van aan de implementatie van berichtenset gerelateerde klassen
+Abstracte basisklasse van berichtensetinvoeringsgerelateerde klassen
 
 ```csharp
 public abstract class AbstractMessageSetVersion
@@ -18,11 +18,11 @@ public abstract class AbstractMessageSetVersion
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Haalt of stelt de[`MessageSetCore`](./messagesetcore/) . |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Haalt op of stelt de [`MessageSetCore`](./messagesetcore) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

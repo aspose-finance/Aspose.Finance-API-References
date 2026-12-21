@@ -1,14 +1,14 @@
 ---
-title: ExtendedPayee.PayeeId
-second_title: Aspose.Finance voor .NET API-referentie
-description: ExtendedPayee eigendom. Haalt de door de server toegewezen ID van de begunstigde op of stelt deze in.
+title: "PayeeId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de door de server toegewezen begunstigde‑ID in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billpay/extendedpayee/payeeid/
 ---
 ## ExtendedPayee.PayeeId property
 
-Haalt de door de server toegewezen ID van de begunstigde op of stelt deze in.
+Haalt op of stelt de door de server toegewezen begunstigde‑ID in.
 
 ```csharp
 public string PayeeId { get; set; }
@@ -16,8 +16,8 @@ public string PayeeId { get; set; }
 
 ### Zie ook
 
-* class [ExtendedPayee](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../extendedpayee/)
-* montage [Aspose.Finance](../../../)
+* class [ExtendedPayee](../../extendedpayee)
+* namespace [Aspose.Finance.Ofx.BillPay](../../extendedpayee)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

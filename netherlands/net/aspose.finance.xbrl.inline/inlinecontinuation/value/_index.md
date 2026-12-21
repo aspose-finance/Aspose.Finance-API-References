@@ -1,14 +1,14 @@
 ---
-title: InlineContinuation.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineContinuation eigendom. Haalt of stelt de waarde in van deInlineContinuation .
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de waarde op of stelt deze in van de InlineContinuationaspose.finance.xbrl.inline/inlinecontinuation."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.inline/inlinecontinuation/value/
 ---
 ## InlineContinuation.Value property
 
-Haalt of stelt de waarde in van de[`InlineContinuation`](../) .
+Haalt de waarde op of stelt deze in van de [`InlineContinuation`](../../inlinecontinuation).
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [InlineContinuation](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation/)
-* montage [Aspose.Finance](../../../)
+* class [InlineContinuation](../../inlinecontinuation)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinecontinuation)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

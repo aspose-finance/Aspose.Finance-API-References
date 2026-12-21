@@ -1,14 +1,14 @@
 ---
-title: BankMailSyncResponse.AccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankMailSyncResponse eigendom. Haalt of stelt de from van inBankAccount ofCreditCardAccount .
+title: "AccountVan"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de from van BankAccountaspose.finance.ofx/bankaccount of CreditCardAccountaspose.finance.ofx/creditcardaccount op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.bank/bankmailsyncresponse/accountfrom/
 ---
 ## BankMailSyncResponse.AccountFrom property
 
-Haalt of stelt de from van in[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) of[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) .
+Haalt de from van [`BankAccount`](../../../aspose.finance.ofx/bankaccount) of [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) op of stelt deze in.
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
@@ -16,9 +16,9 @@ public AbstractAccount AccountFrom { get; set; }
 
 ### Zie ook
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [BankMailSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../bankmailsyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [BankMailSyncResponse](../../bankmailsyncresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

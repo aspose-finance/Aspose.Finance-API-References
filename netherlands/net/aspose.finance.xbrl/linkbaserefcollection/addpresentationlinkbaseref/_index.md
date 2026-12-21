@@ -1,14 +1,14 @@
 ---
-title: LinkbaseRefCollection.AddPresentationLinkbaseRef
-second_title: Aspose.Finance voor .NET API-referentie
-description: LinkbaseRefCollection methode. Voeg eenPresentationLinkbaseRefnaar de collectie.
+title: "AddPresentationLinkbaseRef"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Voeg een PresentationLinkbaseRefaspose.finance.xbrl/presentationlinkbaseref toe aan de collectie."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.xbrl/linkbaserefcollection/addpresentationlinkbaseref/
 ---
 ## LinkbaseRefCollection.AddPresentationLinkbaseRef method
 
-Voeg een[`PresentationLinkbaseRef`](../../presentationlinkbaseref/)naar de collectie.
+Voeg een [`PresentationLinkbaseRef`](../../presentationlinkbaseref) toe aan de collectie.
 
 ```csharp
 public void AddPresentationLinkbaseRef(string href)
@@ -16,12 +16,12 @@ public void AddPresentationLinkbaseRef(string href)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| href | String | De presentatie linkbase href. |
+| href | String | De presentatielinkbase href. |
 
 ### Zie ook
 
-* class [LinkbaseRefCollection](../)
-* naamruimte [Aspose.Finance.Xbrl](../../linkbaserefcollection/)
-* montage [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* namespace [Aspose.Finance.Xbrl](../../linkbaserefcollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

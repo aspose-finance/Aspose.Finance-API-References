@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryResponseMessageSetV1.PresentmentListTransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentDeliveryResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanPresentmentListTransactionResponse .
+title: "PresentmentListTransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de collectie van PresentmentListTransactionResponseaspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/presentmentdeliveryresponsemessagesetv1/presentmentlisttransactionresponses/
 ---
 ## PresentmentDeliveryResponseMessageSetV1.PresentmentListTransactionResponses property
 
-Haalt of stelt de collectie van[`PresentmentListTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/) .
+Haalt of stelt de collectie van [`PresentmentListTransactionResponse`](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse).
 
 ```csharp
 public List<PresentmentListTransactionResponse> PresentmentListTransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<PresentmentListTransactionResponse> PresentmentListTransactionRespon
 
 ### Zie ook
 
-* class [PresentmentListTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse/)
-* class [PresentmentDeliveryResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentListTransactionResponse](../../../aspose.finance.ofx.billerdelivery/presentmentlisttransactionresponse)
+* class [PresentmentDeliveryResponseMessageSetV1](../../presentmentdeliveryresponsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../presentmentdeliveryresponsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

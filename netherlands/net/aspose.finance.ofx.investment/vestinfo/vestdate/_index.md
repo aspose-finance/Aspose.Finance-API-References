@@ -1,14 +1,14 @@
 ---
-title: VestInfo.VestDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: VestInfo eigendom. Haalt of stelt de datum in waarop het verwervingspercentage verandert. Standaard is dat het verworven percentage van toepassing is op de huidige datum.
+title: "VestDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de datum in waarop het vestingspercentage verandert. Standaard geldt dat het vestingspercentage van toepassing is op de huidige datum."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/vestinfo/vestdate/
 ---
 ## VestInfo.VestDate property
 
-Haalt of stelt de datum in waarop het verwervingspercentage verandert. Standaard is dat het verworven percentage van toepassing is op de huidige datum.
+Haalt op of stelt de datum in waarop het vestingspercentage verandert. Standaard geldt dat het vestingspercentage van toepassing is op de huidige datum.
 
 ```csharp
 public string VestDate { get; set; }
@@ -16,8 +16,8 @@ public string VestDate { get; set; }
 
 ### Zie ook
 
-* class [VestInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../vestinfo/)
-* montage [Aspose.Finance](../../../)
+* class [VestInfo](../../vestinfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../vestinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

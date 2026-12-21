@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetConceptByLoc
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Krijgt het concept van de locator.
+title: "GetConceptByLoc"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het concept op via de locator."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/getconceptbyloc/
 ---
 ## XbrlInstance.GetConceptByLoc method
 
-Krijgt het concept van de locator.
+Haalt het concept op via de locator.
 
 ```csharp
 public Concept GetConceptByLoc(Loc loc)
@@ -16,18 +16,18 @@ public Concept GetConceptByLoc(Loc loc)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| loc | Loc | De zoeker |
+| loc | Loc | De locator |
 
-### Winstwaarde
+### Retourwaarde
 
 Het concept.
 
 ### Zie ook
 
-* class [Concept](../../concept/)
-* class [Loc](../../loc/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [Concept](../../concept)
+* class [Loc](../../loc)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

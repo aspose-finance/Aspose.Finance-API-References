@@ -1,14 +1,14 @@
 ---
-title: ProceedSummary_V100.SumAdjustmentAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedSummary_V100 eigendom. Hiermee wordt het bedrag van de samenvattingsaanpassing opgehaald of ingesteld. Dit moet alle van toepassing zijnde opgebouwde marktkortingen of niettoegestane wasverkoopverliezen omvatten.
+title: "SomAanpassingsBedrag"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het samenvattingsaanpassingsbedrag in. Dit moet eventuele toepasselijke opgebouwde markt korting of niet-toegestane wash‑sale verlies omvatten."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.tax1099/proceedsummary_v100/sumadjustmentamount/
 ---
 ## ProceedSummary_V100.SumAdjustmentAmount property
 
-Hiermee wordt het bedrag van de samenvattingsaanpassing opgehaald of ingesteld. Dit moet alle van toepassing zijnde opgebouwde marktkortingen of niet-toegestane wasverkoopverliezen omvatten.
+Haalt of stelt het samenvattingsaanpassingsbedrag in. Dit moet eventuele toepasselijke opgebouwde markt korting of niet-toegestane wash‑sale verlies omvatten.
 
 ```csharp
 public string SumAdjustmentAmount { get; set; }
@@ -16,8 +16,8 @@ public string SumAdjustmentAmount { get; set; }
 
 ### Zie ook
 
-* class [ProceedSummary_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedSummary_V100](../../proceedsummary_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

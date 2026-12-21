@@ -1,30 +1,30 @@
 ---
-title: Enum MutualFundTypeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.MutualFundTypeEnum opsomming. Soort beleggingsfonds enum.
+title: "MutualFundTypeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beleggingsfonds type-enum."
 type: docs
 weight: 5110
 url: /nl/net/aspose.finance.ofx.securitieslist/mutualfundtypeenum/
 ---
 ## MutualFundTypeEnum enumeration
 
-Soort beleggingsfonds enum.
+Beleggingsfonds type-enum.
 
 ```csharp
 public enum MutualFundTypeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| OPENEND | `0` | Einde openen |
-| CLOSEEND | `1` | Einde sluiten |
-| OTHER | `2` | Andere |
+| OPENEND | `0` | Open einde |
+| CLOSEEND | `1` | Gesloten einde |
+| OTHER | `2` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,32 +1,32 @@
 ---
-title: Enum TransferStatusEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.TransferStatusEnum opsomming. Verwerkingsstatuswaarden overdragen enum.
+title: "TransferStatusEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Overdrachtsverwerkingsstatuswaarden enum."
 type: docs
 weight: 6320
 url: /nl/net/aspose.finance.ofx/transferstatusenum/
 ---
 ## TransferStatusEnum enumeration
 
-Verwerkingsstatuswaarden overdragen enum.
+Overdrachtsverwerkingsstatuswaarden enum.
 
 ```csharp
 public enum TransferStatusEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | WILLPROCESSON | `0` | Wordt verwerkt |
-| POSTEDON | `1` | geplaatst |
-| NOFUNDSON | `2` | Geld niet beschikbaar om over te maken |
+| POSTEDON | `1` | Geboekt |
+| NOFUNDSON | `2` | Fondsen niet beschikbaar om de overdracht uit te voeren |
 | CANCELEDON | `3` | Gebruiker heeft betaling geannuleerd |
-| FAILEDON | `4` | Kan om onbekende redenen geen overdracht uitvoeren |
+| FAILEDON | `4` | Kan de overdracht niet uitvoeren om ongespecificeerde redenen |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

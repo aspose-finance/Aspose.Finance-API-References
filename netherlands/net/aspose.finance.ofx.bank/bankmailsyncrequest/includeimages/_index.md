@@ -1,14 +1,14 @@
 ---
-title: BankMailSyncRequest.IncludeImages
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankMailSyncRequest eigendom. Waar als de client email accepteert met afbeeldingen in de berichttekst. Onwaar als de client geen email accepteert met afbeeldingen in de berichttekst.
+title: "IncludeImages"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "True als de client e‑mail met afbeeldingen in de berichttekst accepteert. False als de client e‑mail met afbeeldingen in de berichttekst niet accepteert."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.bank/bankmailsyncrequest/includeimages/
 ---
 ## BankMailSyncRequest.IncludeImages property
 
-Waar als de client e-mail accepteert met afbeeldingen in de berichttekst. Onwaar als de client geen e-mail accepteert met afbeeldingen in de berichttekst.
+True als de client e‑mail met afbeeldingen in de berichttekst accepteert. False als de client e‑mail met afbeeldingen in de berichttekst niet accepteert.
 
 ```csharp
 public bool IncludeImages { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeImages { get; set; }
 
 ### Zie ook
 
-* class [BankMailSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [BankMailSyncRequest](../../bankmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../bankmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

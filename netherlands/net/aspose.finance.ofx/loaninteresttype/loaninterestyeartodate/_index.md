@@ -1,14 +1,14 @@
 ---
-title: LoanInterestType.LoanInterestYearToDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInterestType eigendom. Haalt of stelt de totale betaalde rente in het jaar tot heden in.
+title: "LoanInterestYearToDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de totale tot nu toe betaalde rente van het jaar op of stelt deze in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/loaninteresttype/loaninterestyeartodate/
 ---
 ## LoanInterestType.LoanInterestYearToDate property
 
-Haalt of stelt de totale betaalde rente in het jaar tot heden in.
+Haalt de totale tot nu toe betaalde rente van het jaar op of stelt deze in.
 
 ```csharp
 public string LoanInterestYearToDate { get; set; }
@@ -16,8 +16,8 @@ public string LoanInterestYearToDate { get; set; }
 
 ### Zie ook
 
-* class [LoanInterestType](../)
-* naamruimte [Aspose.Finance.Ofx](../../loaninteresttype/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

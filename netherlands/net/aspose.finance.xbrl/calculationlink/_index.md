@@ -1,14 +1,14 @@
 ---
-title: Class CalculationLink
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.CalculationLink klas. Deze klasse beschrijft rekenrelaties tussen Concepten in taxonomieën.
+title: "CalculationLink"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse beschrijft berekeningsrelaties tussen Concepten in taxonomieën."
 type: docs
 weight: 6540
 url: /nl/net/aspose.finance.xbrl/calculationlink/
 ---
 ## CalculationLink class
 
-Deze klasse beschrijft rekenrelaties tussen Concepten in taxonomieën.
+Deze klasse beschrijft berekeningsrelaties tussen Concepten in taxonomieën.
 
 ```csharp
 public class CalculationLink
@@ -18,12 +18,12 @@ public class CalculationLink
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs/) { get; set; } | Haalt de verzameling op van[`CalculationArc`](../calculationarc/) . |
-| [Locators](../../aspose.finance.xbrl/calculationlink/locators/) { get; } | Haalt de verzameling op van[`Loc`](../loc/) . |
+| [CalculationArcs](../../aspose.finance.xbrl/calculationlink/calculationarcs) { get; set; } | Haalt de verzameling van [`CalculationArc`](../calculationarc) op. |
+| [Locators](../../aspose.finance.xbrl/calculationlink/locators) { get; } | Haalt de collectie van [`Loc`](../loc) op. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraSyncRequest.RecurringIntraTransactionRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraSyncRequest eigendom. Haalt of stelt de collectie vanRecurringIntraTransactionRequest .
+title: "RecurringIntraTransactionRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de collectie van RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.bank/recurringintrasyncrequest/recurringintratransactionrequests/
 ---
 ## RecurringIntraSyncRequest.RecurringIntraTransactionRequests property
 
-Haalt of stelt de collectie van[`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest/) .
+Krijgt of stelt de collectie van [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest) in.
 
 ```csharp
 public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<RecurringIntraTransactionRequest> RecurringIntraTransactionRequests 
 
 ### Zie ook
 
-* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest/)
-* class [RecurringIntraSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* class [RecurringIntraSyncRequest](../../recurringintrasyncrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintrasyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

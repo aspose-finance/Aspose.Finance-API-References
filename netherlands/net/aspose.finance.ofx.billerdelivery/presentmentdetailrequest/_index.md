@@ -1,35 +1,35 @@
 ---
-title: Class PresentmentDetailRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentDetailRequest klas. Rekening detail verzoek klasse.
+title: "PresentmentDetailRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurdetailverzoekklasse."
 type: docs
 weight: 1630
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentdetailrequest/
 ---
 ## PresentmentDetailRequest class
 
-Rekening detail verzoek klasse.
+Factuurdetailverzoekklasse.
 
 ```csharp
 public class PresentmentDetailRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentDetailRequest](presentmentdetailrequest/)() | Initialiseert een nieuw exemplaar van`PresentmentDetailRequest` klasse. |
+| [PresentmentDetailRequest](presentmentdetailrequest)() | Initialiseert een nieuw exemplaar van de [`PresentmentDetailRequest`](../presentmentdetailrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype/) { get; set; } | Haalt of stelt het type factuurdetailtabel in. |
-| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid/) { get; set; } | Haalt de instructie-ID op of stelt deze in. |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billdetailtabletype) { get; set; } | Haalt op of stelt het type van de factuurdetailtabel in. |
+| [BillId](../../aspose.finance.ofx.billerdelivery/presentmentdetailrequest/billid) { get; set; } | Haalt op of stelt de identificatie van het afschrift in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

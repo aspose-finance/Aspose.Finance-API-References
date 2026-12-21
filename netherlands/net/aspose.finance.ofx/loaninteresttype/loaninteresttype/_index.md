@@ -1,14 +1,14 @@
 ---
-title: LoanInterestType.LoanInterestType
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInterestType constructeur. Initialiseert een nieuw exemplaar vanLoanInterestType klasse.
+title: "LoanInterestType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de LoanInterestTypeaspose.finance.ofx/loaninteresttype klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/loaninteresttype/loaninteresttype/
 ---
 ## LoanInterestType constructor
 
-Initialiseert een nieuw exemplaar van[`LoanInterestType`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`LoanInterestType`](../../loaninteresttype) klasse.
 
 ```csharp
 public LoanInterestType()
@@ -16,8 +16,8 @@ public LoanInterestType()
 
 ### Zie ook
 
-* class [LoanInterestType](../)
-* naamruimte [Aspose.Finance.Ofx](../../loaninteresttype/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInterestType](../../loaninteresttype)
+* namespace [Aspose.Finance.Ofx](../../loaninteresttype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: SignonResponse.SessionCookie
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonResponse eigendom. Haalt of stelt de sessiecookie in die de client moet retourneren bij het volgende aanmeldingsverzoek.
+title: "SessionCookie"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de sessiecookie op die de client moet terugsturen in het volgende aanmeldingsverzoek of stelt deze in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.ofx.signon/signonresponse/sessioncookie/
 ---
 ## SignonResponse.SessionCookie property
 
-Haalt of stelt de sessiecookie in die de client moet retourneren bij het volgende aanmeldingsverzoek.
+Haalt de sessiecookie op die de client moet terugsturen in het volgende aanmeldingsverzoek of stelt deze in.
 
 ```csharp
 public string SessionCookie { get; set; }
@@ -16,8 +16,8 @@ public string SessionCookie { get; set; }
 
 ### Zie ook
 
-* class [SignonResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signon](../../signonresponse/)
-* montage [Aspose.Finance](../../../)
+* class [SignonResponse](../../signonresponse)
+* namespace [Aspose.Finance.Ofx.Signon](../../signonresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

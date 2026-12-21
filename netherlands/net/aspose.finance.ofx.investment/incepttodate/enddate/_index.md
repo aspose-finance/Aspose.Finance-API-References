@@ -1,14 +1,14 @@
 ---
-title: InceptToDate.EndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: InceptToDate eigendom. Haalt of stelt de einddatum in voor de aanvangtotdatum informatie.
+title: "EndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de einddatum voor de inception‑to‑date‑informatie."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/incepttodate/enddate/
 ---
 ## InceptToDate.EndDate property
 
-Haalt of stelt de einddatum in voor de aanvang-tot-datum informatie.
+Haalt op of stelt in de einddatum voor de inception‑to‑date‑informatie.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Zie ook
 
-* class [InceptToDate](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../incepttodate/)
-* montage [Aspose.Finance](../../../)
+* class [InceptToDate](../../incepttodate)
+* namespace [Aspose.Finance.Ofx.Investment](../../incepttodate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

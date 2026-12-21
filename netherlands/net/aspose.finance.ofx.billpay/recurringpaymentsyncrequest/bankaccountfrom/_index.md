@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentSyncRequest.BankAccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentSyncRequest eigendom. Haalt of stelt de from van inBankAccount .
+title: "BankAccountFrom"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de van van BankAccountaspose.finance.ofx/bankaccount in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentsyncrequest/bankaccountfrom/
 ---
 ## RecurringPaymentSyncRequest.BankAccountFrom property
 
-Haalt of stelt de from van in[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) .
+Haalt op of stelt de van van [`BankAccount`](../../../aspose.finance.ofx/bankaccount) in.
 
 ```csharp
 public BankAccount BankAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public BankAccount BankAccountFrom { get; set; }
 
 ### Zie ook
 
-* class [BankAccount](../../../aspose.finance.ofx/bankaccount/)
-* class [RecurringPaymentSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [BankAccount](../../../aspose.finance.ofx/bankaccount)
+* class [RecurringPaymentSyncRequest](../../recurringpaymentsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

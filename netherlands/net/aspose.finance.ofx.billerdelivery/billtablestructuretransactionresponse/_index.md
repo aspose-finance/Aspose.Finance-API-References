@@ -1,39 +1,39 @@
 ---
-title: Class BillTableStructureTransactionResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillTableStructureTransactionResponse klas. Factuurtabel structuur transactie responsklasse.
+title: "BillTableStructureTransactionResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Factuurtabelstructuurtransactieresponsklasse."
 type: docs
 weight: 1560
 url: /nl/net/aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/
 ---
 ## BillTableStructureTransactionResponse class
 
-Factuurtabel structuur transactie responsklasse.
+Factuurtabelstructuurtransactieresponsklasse.
 
 ```csharp
 public class BillTableStructureTransactionResponse : AbstractTransactionResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillTableStructureTransactionResponse](billtablestructuretransactionresponse/)() | Initialiseert een nieuw exemplaar van`BillTableStructureTransactionResponse` klasse. |
+| [BillTableStructureTransactionResponse](billtablestructuretransactionresponse)() | Initialiseert een nieuw exemplaar van [`BillTableStructureTransactionResponse`](../billtablestructuretransactionresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillTableStructureResponse](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse/) { get; set; } | Haalt of stelt de[`BillTableStructureResponse`](./billtablestructureresponse/) . |
-| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie/) { get; set; } | Haalt of stelt de gegevens in die moeten worden herhaald in de transactierespons |
-| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/ofxextension/) { get; set; } | Haalt of stelt de[`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype/) . |
-| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status/) { get; set; } | Haalt of stelt de[`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status/) . |
-| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid/) { get; set; } | Haalt de door de klant toegewezen, wereldwijd unieke ID voor deze transactie op of stelt deze in. |
+| [BillTableStructureResponse](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/billtablestructureresponse) { get; set; } | Haalt op of stelt de [`BillTableStructureResponse`](./billtablestructureresponse) in. |
+| [ClientCookie](../../aspose.finance.ofx/abstracttransactionresponse/clientcookie) { get; set; } | Haalt op of stelt de gegevens in die moeten worden teruggekaatst in de transactie-respons |
+| [OfxExtension](../../aspose.finance.ofx.billerdelivery/billtablestructuretransactionresponse/ofxextension) { get; set; } | Haalt op of stelt de [`OfxExtensionType`](../../aspose.finance.ofx/ofxextensiontype) in. |
+| [Status](../../aspose.finance.ofx/abstracttransactionresponse/status) { get; set; } | Haalt op of stelt de [`Status`](../../aspose.finance.ofx/abstracttransactionresponse/status) in. |
+| [TransactionUniqueId](../../aspose.finance.ofx/abstracttransactionresponse/transactionuniqueid) { get; set; } | Haalt op of stelt de door de client toegewezen wereldwijd unieke ID voor deze transactie in. |
 
 ### Zie ook
 
-* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse/)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* class [AbstractTransactionResponse](../../aspose.finance.ofx/abstracttransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

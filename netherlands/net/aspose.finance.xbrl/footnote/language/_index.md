@@ -1,14 +1,14 @@
 ---
-title: Footnote.Language
-second_title: Aspose.Finance voor .NET API-referentie
-description: Footnote eigendom. Haalt de taal van de voetnoot op of stelt deze in.
+title: "Taal"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de taal van de voetnoot in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/footnote/language/
 ---
 ## Footnote.Language property
 
-Haalt de taal van de voetnoot op of stelt deze in.
+Krijgt of stelt de taal van de voetnoot in.
 
 ```csharp
 public string Language { get; set; }
@@ -16,8 +16,8 @@ public string Language { get; set; }
 
 ### Zie ook
 
-* class [Footnote](../)
-* naamruimte [Aspose.Finance.Xbrl](../../footnote/)
-* montage [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

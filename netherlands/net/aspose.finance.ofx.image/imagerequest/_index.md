@@ -1,34 +1,34 @@
 ---
-title: Class ImageRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Image.ImageRequest klas. Afbeeldingsverzoek klasse.
+title: "ImageRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afbeeldingsaanvraagklasse."
 type: docs
 weight: 2290
 url: /nl/net/aspose.finance.ofx.image/imagerequest/
 ---
 ## ImageRequest class
 
-Afbeeldingsverzoek klasse.
+Afbeeldingsaanvraagklasse.
 
 ```csharp
 public class ImageRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageRequest](imagerequest/)() | Initialiseert een nieuw exemplaar van`ImageRequest` klasse. |
+| [ImageRequest](imagerequest)() | Initialiseert een nieuw exemplaar van de [`ImageRequest`](../imagerequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref/) { get; set; } | Haalt de afbeeldingsidentificatie op of stelt deze in. |
+| [ImageRef](../../aspose.finance.ofx.image/imagerequest/imageref) { get; set; } | Haalt op of stelt de afbeelding‑identificatie in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Image](../../aspose.finance.ofx.image)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

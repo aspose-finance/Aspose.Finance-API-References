@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoRequest.ChangeUserInfoRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoRequest constructeur. Initialiseert een nieuw exemplaar vanChangeUserInfoRequest klasse.
+title: "ChangeUserInfoRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van ChangeUserInfoRequestaspose.finance.ofx.signup/changeuserinforequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signup/changeuserinforequest/changeuserinforequest/
 ---
 ## ChangeUserInfoRequest constructor
 
-Initialiseert een nieuw exemplaar van[`ChangeUserInfoRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`ChangeUserInfoRequest`](../../changeuserinforequest) klasse.
 
 ```csharp
 public ChangeUserInfoRequest()
@@ -16,8 +16,8 @@ public ChangeUserInfoRequest()
 
 ### Zie ook
 
-* class [ChangeUserInfoRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

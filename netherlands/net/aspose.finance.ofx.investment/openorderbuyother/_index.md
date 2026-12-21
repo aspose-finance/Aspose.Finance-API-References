@@ -1,7 +1,7 @@
 ---
-title: Class OpenOrderBuyOther
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OpenOrderBuyOther klas. Open order koop andere klasse.
+title: "OpenOrderBuyOther"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open order koop andere klasse."
 type: docs
 weight: 3260
 url: /nl/net/aspose.finance.ofx.investment/openorderbuyother/
@@ -14,23 +14,23 @@ Open order koop andere klasse.
 public class OpenOrderBuyOther : AbstractOpenOrder
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrderBuyOther](openorderbuyother/)() | Initialiseert een nieuw exemplaar van`OpenOrderBuyOther` klasse. |
+| [OpenOrderBuyOther](openorderbuyother)() | Initialiseert een nieuw exemplaar van de [`OpenOrderBuyOther`](../openorderbuyother) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder/) { get; set; } | Haalt of stelt de[`GeneralOpenOrder`](../generalopenorder/) . |
-| [UnitType](../../aspose.finance.ofx.investment/openorderbuyother/unittype/) { get; set; } | Krijgt of stelt in wat de eenheden vertegenwoordigen. |
+| [OpenOrder](../../aspose.finance.ofx.investment/abstractopenorder/openorder) { get; set; } | Haalt op of stelt de [`GeneralOpenOrder`](../generalopenorder) in. |
+| [UnitType](../../aspose.finance.ofx.investment/openorderbuyother/unittype) { get; set; } | Haalt op of stelt wat de eenheden vertegenwoordigen. |
 
 ### Zie ook
 
-* class [AbstractOpenOrder](../abstractopenorder/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractOpenOrder](../abstractopenorder)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

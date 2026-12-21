@@ -1,14 +1,14 @@
 ---
-title: InlineRelationship.LinkRole
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineRelationship eigendom. Haalt of stelt de linkrol in van hetInlineRelationship .
+title: "LinkRole"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de linkrol van de InlineRelationshipaspose.finance.xbrl.inline/inlinerelationship."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.inline/inlinerelationship/linkrole/
 ---
 ## InlineRelationship.LinkRole property
 
-Haalt of stelt de linkrol in van het[`InlineRelationship`](../) .
+Geeft of stelt de linkrol van de [`InlineRelationship`](../../inlinerelationship).
 
 ```csharp
 public string LinkRole { get; set; }
@@ -16,8 +16,8 @@ public string LinkRole { get; set; }
 
 ### Zie ook
 
-* class [InlineRelationship](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinerelationship/)
-* montage [Aspose.Finance](../../../)
+* class [InlineRelationship](../../inlinerelationship)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinerelationship)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

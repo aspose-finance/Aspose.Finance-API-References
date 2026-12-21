@@ -1,14 +1,14 @@
 ---
-title: Footnote.Text
-second_title: Aspose.Finance voor .NET API-referentie
-description: Footnote eigendom. Haalt de tekst van de voetnoot op of stelt deze in.
+title: "Text"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de tekst van de voetnoot in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/footnote/text/
 ---
 ## Footnote.Text property
 
-Haalt de tekst van de voetnoot op of stelt deze in.
+Krijgt of stelt de tekst van de voetnoot in.
 
 ```csharp
 public string Text { get; set; }
@@ -16,8 +16,8 @@ public string Text { get; set; }
 
 ### Zie ook
 
-* class [Footnote](../)
-* naamruimte [Aspose.Finance.Xbrl](../../footnote/)
-* montage [Aspose.Finance](../../../)
+* class [Footnote](../../footnote)
+* namespace [Aspose.Finance.Xbrl](../../footnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

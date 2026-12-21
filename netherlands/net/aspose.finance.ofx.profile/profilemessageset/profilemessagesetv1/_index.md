@@ -1,14 +1,14 @@
 ---
-title: ProfileMessageSet.ProfileMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileMessageSet eigendom. Haalt of stelt de collectie vanProfileMessageSetV1 .
+title: "ProfileMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van ProfileMessageSetV1aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1 in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/profilemessageset/profilemessagesetv1/
 ---
 ## ProfileMessageSet.ProfileMessageSetV1 property
 
-Haalt of stelt de collectie van`ProfileMessageSetV1` .
+Geeft of stelt de collectie van `ProfileMessageSetV1` in.
 
 ```csharp
 public ProfileMessageSetV1 ProfileMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public ProfileMessageSetV1 ProfileMessageSetV1 { get; set; }
 
 ### Zie ook
 
-* class [ProfileMessageSetV1](../../profilemessagesetv1/)
-* class [ProfileMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profilemessageset/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileMessageSetV1](../../profilemessagesetv1)
+* class [ProfileMessageSet](../../profilemessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../profilemessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

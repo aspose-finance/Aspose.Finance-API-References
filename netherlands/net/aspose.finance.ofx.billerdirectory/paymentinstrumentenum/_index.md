@@ -1,31 +1,31 @@
 ---
-title: Enum PaymentInstrumentEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDirectory.PaymentInstrumentEnum opsomming. Type betalingsinstrument enum.
+title: "PaymentInstrumentEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Betaalinstrumenttype enum."
 type: docs
 weight: 1910
 url: /nl/net/aspose.finance.ofx.billerdirectory/paymentinstrumentenum/
 ---
 ## PaymentInstrumentEnum enumeration
 
-Type betalingsinstrument enum.
+Betaalinstrumenttype enum.
 
 ```csharp
 public enum PaymentInstrumentEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| CONCENTRATOR | `0` | Organisatie die een zakelijke overeenkomst heeft met de afzender om de afzender geld en overmakingsadvies te sturen. |
-| CHECKINGACCOUNT | `1` | Opname op een direct opvraagbare depositorekening (VS) |
-| CREDITCARD | `2` | Betaling door Auth/Settle met creditcardnetwerken |
-| ECOIN | `3` | Protocol voor betaling met elektronisch geld |
+| CONCENTRATOR | `0` | Organisatie die een zakelijke overeenkomst heeft met de facturist om fondsen en betalingsadvies naar de facturist te sturen. |
+| CHECKINGACCOUNT | `1` | Concept op een opvraagbare depositorekening (VS) |
+| CREDITCARD | `2` | Betaling via Auth/Settle met creditcardnetwerken |
+| ECOIN | `3` | Protocol voor betaling met elektronische contanten |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../aspose.finance.ofx.billerdirectory)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

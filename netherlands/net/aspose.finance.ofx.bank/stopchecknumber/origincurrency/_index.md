@@ -1,14 +1,14 @@
 ---
-title: StopCheckNumber.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckNumber eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de Origin Currencyaspose.finance.ofx.bank/stopchecknumber/currency op of stelt deze in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.bank/stopchecknumber/origincurrency/
 ---
 ## StopCheckNumber.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt op of stelt de Origin [`Currency`](../currency) in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [StopCheckNumber](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopchecknumber/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [StopCheckNumber](../../stopchecknumber)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopchecknumber)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

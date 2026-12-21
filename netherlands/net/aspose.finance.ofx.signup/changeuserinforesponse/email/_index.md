@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoResponse.Email
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoResponse eigendom. Krijgt of stelt het elektronische emailadres in.
+title: "E‑mail"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het elektronische e-mailadres op of stelt dit in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.signup/changeuserinforesponse/email/
 ---
 ## ChangeUserInfoResponse.Email property
 
-Krijgt of stelt het elektronische e-mailadres in.
+Haalt het elektronische e-mailadres op of stelt dit in.
 
 ```csharp
 public string Email { get; set; }
@@ -16,8 +16,8 @@ public string Email { get; set; }
 
 ### Zie ook
 
-* class [ChangeUserInfoResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoResponse](../../changeuserinforesponse)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforesponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

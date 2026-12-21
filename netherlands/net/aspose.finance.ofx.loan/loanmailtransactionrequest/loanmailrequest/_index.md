@@ -1,14 +1,14 @@
 ---
-title: LoanMailTransactionRequest.LoanMailRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanMailTransactionRequest eigendom. Haalt of stelt deLoanMailRequest .
+title: "LoanMailRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de LoanMailRequestaspose.finance.ofx.loan/loanmailtransactionrequest/loanmailrequest."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/loanmailtransactionrequest/loanmailrequest/
 ---
 ## LoanMailTransactionRequest.LoanMailRequest property
 
-Haalt of stelt de`LoanMailRequest` .
+Haalt op of stelt in de `LoanMailRequest`.
 
 ```csharp
 public LoanMailRequest LoanMailRequest { get; set; }
@@ -16,9 +16,9 @@ public LoanMailRequest LoanMailRequest { get; set; }
 
 ### Zie ook
 
-* class [LoanMailRequest](../../loanmailrequest/)
-* class [LoanMailTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanmailtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [LoanMailRequest](../../loanmailrequest)
+* class [LoanMailTransactionRequest](../../loanmailtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

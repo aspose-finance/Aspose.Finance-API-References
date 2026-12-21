@@ -1,29 +1,29 @@
 ---
-title: Enum DebtEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.DebtEnum opsomming. Soort schuld opsomming.
+title: "DebtEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Schulden type-enum."
 type: docs
 weight: 5060
 url: /nl/net/aspose.finance.ofx.securitieslist/debtenum/
 ---
 ## DebtEnum enumeration
 
-Soort schuld opsomming.
+Schulden type-enum.
 
 ```csharp
 public enum DebtEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| COUPON | `0` | Waardebon |
-| ZERO | `1` | Nul coupon |
+| COUPON | `0` | Coupon |
+| ZERO | `1` | Zero-coupon |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

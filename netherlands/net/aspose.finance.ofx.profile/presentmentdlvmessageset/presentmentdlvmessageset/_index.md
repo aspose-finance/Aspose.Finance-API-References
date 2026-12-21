@@ -1,14 +1,14 @@
 ---
-title: PresentmentDlvMessageSet.PresentmentDlvMessageSet
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentDlvMessageSet constructeur. Initialiseert een nieuw exemplaar vanPresentmentDlvMessageSet klasse.
+title: "PresentmentDlvMessageSet"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PresentmentDlvMessageSetaspose.finance.ofx.profile/presentmentdlvmessageset klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.profile/presentmentdlvmessageset/presentmentdlvmessageset/
 ---
 ## PresentmentDlvMessageSet constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentDlvMessageSet`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentDlvMessageSet`](../../presentmentdlvmessageset) klasse.
 
 ```csharp
 public PresentmentDlvMessageSet()
@@ -16,8 +16,8 @@ public PresentmentDlvMessageSet()
 
 ### Zie ook
 
-* class [PresentmentDlvMessageSet](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDlvMessageSet](../../presentmentdlvmessageset)
+* namespace [Aspose.Finance.Ofx.Profile](../../presentmentdlvmessageset)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

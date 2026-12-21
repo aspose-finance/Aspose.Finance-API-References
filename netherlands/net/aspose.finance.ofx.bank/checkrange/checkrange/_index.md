@@ -1,14 +1,14 @@
 ---
-title: CheckRange.CheckRange
-second_title: Aspose.Finance voor .NET API-referentie
-description: CheckRange constructeur. Initialiseert een nieuw exemplaar vanCheckRange klasse.
+title: "CheckRange"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de CheckRangeaspose.finance.ofx.bank/checkrange klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/checkrange/checkrange/
 ---
 ## CheckRange constructor
 
-Initialiseert een nieuw exemplaar van[`CheckRange`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`CheckRange`](../../checkrange) klasse.
 
 ```csharp
 public CheckRange()
@@ -16,8 +16,8 @@ public CheckRange()
 
 ### Zie ook
 
-* class [CheckRange](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../checkrange/)
-* montage [Aspose.Finance](../../../)
+* class [CheckRange](../../checkrange)
+* namespace [Aspose.Finance.Ofx.Bank](../../checkrange)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,7 +1,7 @@
 ---
-title: Class RoleType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.RoleType klas. Deze klasse wordt gebruikt om een aangepast roltype te definiëren.
+title: "RoleType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse wordt gebruikt om een aangepast roltype te definiëren."
 type: docs
 weight: 8030
 url: /nl/net/aspose.finance.xbrl/roletype/
@@ -18,14 +18,14 @@ public class RoleType
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Definition](../../aspose.finance.xbrl/roletype/definition/) { get; set; } | Haalt de definitie op in de`RoleType` . |
-| [Id](../../aspose.finance.xbrl/roletype/id/) { get; set; } | Haalt de id op in de`RoleType` . |
-| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri/) { get; set; } | Krijgt de rol-URI in de`RoleType` . |
-| [UsedOns](../../aspose.finance.xbrl/roletype/usedons/) { get; set; } | Haalt de verzameling op van gebruikt bij referentie in de`RoleType` . |
+| [Definition](../../aspose.finance.xbrl/roletype/definition) { get; set; } | Haalt de definitie in de [`RoleType`](../roletype) op. |
+| [Id](../../aspose.finance.xbrl/roletype/id) { get; set; } | Haalt de id in de [`RoleType`](../roletype) op. |
+| [RoleUri](../../aspose.finance.xbrl/roletype/roleuri) { get; set; } | Haalt de rol-URI in de [`RoleType`](../roletype) op. |
+| [UsedOns](../../aspose.finance.xbrl/roletype/usedons) { get; set; } | Haalt de collectie van 'from' die wordt gebruikt bij referentie in de [`RoleType`](../roletype) op. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

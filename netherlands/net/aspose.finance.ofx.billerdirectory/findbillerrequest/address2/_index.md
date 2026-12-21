@@ -1,14 +1,14 @@
 ---
-title: FindBillerRequest.Address2
-second_title: Aspose.Finance voor .NET API-referentie
-description: FindBillerRequest eigendom. Ontvangt of stelt adresregel 2 van de afzender in.
+title: "Adres2"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de adresregel 2 van de facturist."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billerdirectory/findbillerrequest/address2/
 ---
 ## FindBillerRequest.Address2 property
 
-Ontvangt of stelt adresregel 2 van de afzender in.
+Haalt de adresregel 2 van de facturist op of stelt deze in.
 
 ```csharp
 public string Address2 { get; set; }
@@ -16,8 +16,8 @@ public string Address2 { get; set; }
 
 ### Zie ook
 
-* class [FindBillerRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest/)
-* montage [Aspose.Finance](../../../)
+* class [FindBillerRequest](../../findbillerrequest)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../findbillerrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

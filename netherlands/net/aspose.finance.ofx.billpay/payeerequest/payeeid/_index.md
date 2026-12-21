@@ -1,14 +1,14 @@
 ---
-title: PayeeRequest.PayeeId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PayeeRequest eigendom. Haalt de door de server toegewezen identifier van de begunstigde op of stelt deze in.
+title: "PayeeId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de door de server toegewezen begunstigde‑identificatie in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billpay/payeerequest/payeeid/
 ---
 ## PayeeRequest.PayeeId property
 
-Haalt de door de server toegewezen identifier van de begunstigde op of stelt deze in.
+Haalt op of stelt de door de server toegewezen begunstigde‑identificatie in.
 
 ```csharp
 public string PayeeId { get; set; }
@@ -16,8 +16,8 @@ public string PayeeId { get; set; }
 
 ### Zie ook
 
-* class [PayeeRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../payeerequest/)
-* montage [Aspose.Finance](../../../)
+* class [PayeeRequest](../../payeerequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeerequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

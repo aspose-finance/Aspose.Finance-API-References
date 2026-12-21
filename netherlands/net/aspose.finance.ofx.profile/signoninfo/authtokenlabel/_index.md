@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.AuthTokenLabel
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo eigendom. Haalt of stelt het tekstlabel in voor de AUTHTOKEN.
+title: "AuthTokenLabel"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt het tekstlabel voor de AUTHTOKEN in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/authtokenlabel/
 ---
 ## SignonInfo.AuthTokenLabel property
 
-Haalt of stelt het tekstlabel in voor de AUTHTOKEN.
+Geeft of stelt het tekstlabel voor de AUTHTOKEN in.
 
 ```csharp
 public string AuthTokenLabel { get; set; }
@@ -16,8 +16,8 @@ public string AuthTokenLabel { get; set; }
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

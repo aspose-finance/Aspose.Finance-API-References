@@ -1,14 +1,14 @@
 ---
-title: PresentmentDeliveryId.BillId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentDeliveryId eigendom. Ontvangt of stelt de rekening in van de gegeven biller
+title: "BillId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de factuur van de opgegeven factuursteller in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentdeliveryid/billid/
 ---
 ## PresentmentDeliveryId.BillId property
 
-Ontvangt of stelt de rekening in van de gegeven biller
+Haalt op of stelt de factuur van de opgegeven factuursteller in.
 
 ```csharp
 public string BillId { get; set; }
@@ -16,8 +16,8 @@ public string BillId { get; set; }
 
 ### Zie ook
 
-* class [PresentmentDeliveryId](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentDeliveryId](../../presentmentdeliveryid)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentdeliveryid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

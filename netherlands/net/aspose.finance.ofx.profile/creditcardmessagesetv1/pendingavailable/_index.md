@@ -1,14 +1,14 @@
 ---
-title: CreditcardMessageSetV1.PendingAvailable
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditcardMessageSetV1 eigendom. Haalt de ondersteunde vlag voor het downloaden van transacties op of stelt deze in standaard ingesteld op false.
+title: "PendingAvailable"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de vlag voor ondersteunde download van in afwachting zijnde transacties in, standaard false."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/creditcardmessagesetv1/pendingavailable/
 ---
 ## CreditcardMessageSetV1.PendingAvailable property
 
-Haalt de ondersteunde vlag voor het downloaden van transacties op of stelt deze in, standaard ingesteld op false.
+Haalt op of stelt de vlag voor ondersteunde download van in afwachting zijnde transacties in, standaard onwaar.
 
 ```csharp
 public bool PendingAvailable { get; set; }
@@ -16,8 +16,8 @@ public bool PendingAvailable { get; set; }
 
 ### Zie ook
 
-* class [CreditcardMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [CreditcardMessageSetV1](../../creditcardmessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../creditcardmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

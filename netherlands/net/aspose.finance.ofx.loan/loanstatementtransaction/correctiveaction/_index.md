@@ -1,7 +1,7 @@
 ---
-title: LoanStatementTransaction.CorrectiveAction
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementTransaction eigendom. Krijgt of stelt de corrigerende actie in.
+title: "CorrectiveAction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de corrigerende actie in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.loan/loanstatementtransaction/correctiveaction/
@@ -16,9 +16,9 @@ public CorrectiveActionEnum CorrectiveAction { get; set; }
 
 ### Zie ook
 
-* enum [CorrectiveActionEnum](../../../aspose.finance.ofx/correctiveactionenum/)
-* class [LoanStatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* montage [Aspose.Finance](../../../)
+* enum [CorrectiveActionEnum](../../../aspose.finance.ofx/correctiveactionenum)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

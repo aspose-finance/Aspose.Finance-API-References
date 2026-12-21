@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementEndTransactionRequest.CreditCardStatementEndTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardStatementEndTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanCreditCardStatementEndTransactionRequest klasse.
+title: "CreditCardStatementEndTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van CreditCardStatementEndTransactionRequestaspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardstatementendtransactionrequest/creditcardstatementendtransactionrequest/
 ---
 ## CreditCardStatementEndTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`CreditCardStatementEndTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`CreditCardStatementEndTransactionRequest`](../../creditcardstatementendtransactionrequest) klasse.
 
 ```csharp
 public CreditCardStatementEndTransactionRequest()
@@ -16,8 +16,8 @@ public CreditCardStatementEndTransactionRequest()
 
 ### Zie ook
 
-* class [CreditCardStatementEndTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardStatementEndTransactionRequest](../../creditcardstatementendtransactionrequest)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementendtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

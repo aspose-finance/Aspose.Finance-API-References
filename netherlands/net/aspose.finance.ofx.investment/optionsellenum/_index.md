@@ -1,29 +1,29 @@
 ---
-title: Enum OptionSellEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OptionSellEnum opsomming. Optie verkoop opsomming.
+title: "OptionSellEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Optieverkoop enum."
 type: docs
 weight: 3360
 url: /nl/net/aspose.finance.ofx.investment/optionsellenum/
 ---
 ## OptionSellEnum enumeration
 
-Optie verkoop opsomming.
+Optieverkoop enum.
 
 ```csharp
 public enum OptionSellEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| SELLTOOPEN | `0` | verkopen om te openen |
+| SELLTOOPEN | `0` | Verkopen om te openen |
 | SELLTOCLOSE | `1` | Verkopen om te sluiten |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

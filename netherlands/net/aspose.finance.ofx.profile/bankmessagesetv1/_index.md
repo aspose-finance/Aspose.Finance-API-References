@@ -1,7 +1,7 @@
 ---
-title: Class BankMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.BankMessageSetV1 klas. Versie 1 van bankberichtenset.
+title: "BankMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Versie 1 van bankberichtenset."
 type: docs
 weight: 4400
 url: /nl/net/aspose.finance.ofx.profile/bankmessagesetv1/
@@ -14,29 +14,29 @@ Versie 1 van bankberichtenset.
 public class BankMessageSetV1 : AbstractMessageSetVersion
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BankMessageSetV1](bankmessagesetv1/)() | Initialiseert een nieuw exemplaar van`BankMessageSetV1` klasse. |
+| [BankMessageSetV1](bankmessagesetv1)() | Initialiseert een nieuw exemplaar van de klasse [`BankMessageSetV1`](../bankmessagesetv1). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable/) { get; set; } | Krijgt of stelt in of informatie over afsluitende verklaring beschikbaar is |
-| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile/) { get; set; } | Haalt of stelt de[`EmailProfile`](./emailprofile/) . |
-| [ImageProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/imageprofile/) { get; set; } | Haalt of stelt de[`ImageProfile`](./imageprofile/) . |
-| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes/) { get; set; } | Haalt of stelt de collectie van accounttype in dat niet wordt ondersteund. |
-| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore/) { get; set; } | Haalt of stelt de[`MessageSetCore`](../abstractmessagesetversion/messagesetcore/) . |
-| [PendingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/pendingavailable/) { get; set; } | Haalt de ondersteunde vlag voor het downloaden van transacties op of stelt deze in, standaard ingesteld op false. |
-| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile/) { get; set; } | Haalt of stelt de[`StopCheckProfile`](./stopcheckprofile/) . |
-| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile/) { get; set; } | Haalt of stelt de[`TransferProfile`](./transferprofile/) . |
+| [ClosingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/closingavailable) { get; set; } | Haalt op of stelt in of afsluitingsverklaringinformatie beschikbaar is |
+| [EmailProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/emailprofile) { get; set; } | Haalt op of stelt de [`EmailProfile`](./emailprofile) in. |
+| [ImageProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/imageprofile) { get; set; } | Haalt op of stelt de [`ImageProfile`](./imageprofile) in. |
+| [InvalidAccountTypes](../../aspose.finance.ofx.profile/bankmessagesetv1/invalidaccounttypes) { get; set; } | Haalt op of stelt de collectie van niet-ondersteunde accounttypen in. |
+| [MessageSetCore](../../aspose.finance.ofx.profile/abstractmessagesetversion/messagesetcore) { get; set; } | Geeft of stelt de [`MessageSetCore`](../abstractmessagesetversion/messagesetcore) in. |
+| [PendingAvailable](../../aspose.finance.ofx.profile/bankmessagesetv1/pendingavailable) { get; set; } | Haalt op of stelt de vlag voor ondersteunde download van in afwachting zijnde transacties in, standaard onwaar. |
+| [StopCheckProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/stopcheckprofile) { get; set; } | Haalt op of stelt de [`StopCheckProfile`](./stopcheckprofile) in. |
+| [TransferProfile](../../aspose.finance.ofx.profile/bankmessagesetv1/transferprofile) { get; set; } | Geeft of stelt de [`TransferProfile`](./transferprofile) in. |
 
 ### Zie ook
 
-* class [AbstractMessageSetVersion](../abstractmessagesetversion/)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* class [AbstractMessageSetVersion](../abstractmessagesetversion)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

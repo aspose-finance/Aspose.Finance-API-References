@@ -1,14 +1,14 @@
 ---
-title: WireTransferMessageSetV1.InternationalTransferFee
-second_title: Aspose.Finance voor .NET API-referentie
-description: WireTransferMessageSetV1 eigendom. Ontvangt of bepaalt het standaardtarief voor een internationale overboeking.
+title: "InternationalTransferFee"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de standaardvergoeding voor een internationale overschrijving in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/wiretransfermessagesetv1/internationaltransferfee/
 ---
 ## WireTransferMessageSetV1.InternationalTransferFee property
 
-Ontvangt of bepaalt het standaardtarief voor een internationale overboeking.
+Haalt op of stelt de standaardvergoeding voor een internationale overschrijving in.
 
 ```csharp
 public string InternationalTransferFee { get; set; }
@@ -16,8 +16,8 @@ public string InternationalTransferFee { get; set; }
 
 ### Zie ook
 
-* class [WireTransferMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [WireTransferMessageSetV1](../../wiretransfermessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../wiretransfermessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

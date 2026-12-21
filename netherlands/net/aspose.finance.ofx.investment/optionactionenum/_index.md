@@ -1,30 +1,30 @@
 ---
-title: Enum OptionActionEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.OptionActionEnum opsomming. Optie actietype opsomming.
+title: "OptionActionEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Optieactietype enum."
 type: docs
 weight: 3340
 url: /nl/net/aspose.finance.ofx.investment/optionactionenum/
 ---
 ## OptionActionEnum enumeration
 
-Optie actietype opsomming.
+Optieactietype enum.
 
 ```csharp
 public enum OptionActionEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| EXERCISE | `0` | Oefening |
-| ASSIGN | `1` | Toewijzen |
-| EXPIRE | `2` | verlopen |
+| EXERCISE | `0` | Exercise |
+| ASSIGN | `1` | Assign |
+| EXPIRE | `2` | Expire |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

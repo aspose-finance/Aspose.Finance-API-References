@@ -1,14 +1,14 @@
 ---
-title: Tax1099MISC_V100.StateIncome
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1099MISC_V100 eigendom. Krijgt of stelt het bedrag van het staatsinkomen in.
+title: "StaatInkomen"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het staatsinkomensbedrag in."
 type: docs
 weight: 240
 url: /nl/net/aspose.finance.ofx.tax1099/tax1099misc_v100/stateincome/
 ---
 ## Tax1099MISC_V100.StateIncome property
 
-Krijgt of stelt het bedrag van het staatsinkomen in.
+Haalt of stelt het staatsinkomensbedrag in.
 
 ```csharp
 public string StateIncome { get; set; }
@@ -16,8 +16,8 @@ public string StateIncome { get; set; }
 
 ### Zie ook
 
-* class [Tax1099MISC_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1099MISC_V100](../../tax1099misc_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../tax1099misc_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

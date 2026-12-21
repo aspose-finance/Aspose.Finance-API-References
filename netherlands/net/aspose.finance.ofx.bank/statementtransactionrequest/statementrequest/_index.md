@@ -1,14 +1,14 @@
 ---
-title: StatementTransactionRequest.StatementRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementTransactionRequest eigendom. Haalt of stelt deStatementRequest .
+title: "StatementRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de StatementRequestaspose.finance.ofx.bank/statementtransactionrequest/statementrequest in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/statementtransactionrequest/statementrequest/
 ---
 ## StatementTransactionRequest.StatementRequest property
 
-Haalt of stelt de`StatementRequest` .
+Krijgt of stelt de `StatementRequest` in.
 
 ```csharp
 public StatementRequest StatementRequest { get; set; }
@@ -16,9 +16,9 @@ public StatementRequest StatementRequest { get; set; }
 
 ### Zie ook
 
-* class [StatementRequest](../../statementrequest/)
-* class [StatementTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../statementtransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [StatementRequest](../../statementrequest)
+* class [StatementTransactionRequest](../../statementtransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementtransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

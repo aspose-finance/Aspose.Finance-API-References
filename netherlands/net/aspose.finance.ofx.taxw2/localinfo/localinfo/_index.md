@@ -1,14 +1,14 @@
 ---
-title: LocalInfo.LocalInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: LocalInfo constructeur. Initialiseert een nieuw exemplaar vanLocalInfo klasse.
+title: "LocalInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van LocalInfoaspose.finance.ofx.taxw2/localinfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.taxw2/localinfo/localinfo/
 ---
 ## LocalInfo constructor
 
-Initialiseert een nieuw exemplaar van[`LocalInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LocalInfo`](../../localinfo) klasse.
 
 ```csharp
 public LocalInfo()
@@ -16,8 +16,8 @@ public LocalInfo()
 
 ### Zie ook
 
-* class [LocalInfo](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

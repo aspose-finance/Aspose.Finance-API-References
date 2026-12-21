@@ -1,7 +1,7 @@
 ---
-title: BillerInfo.Validate
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillerInfo eigendom. Haalt de URL voor validatie op of stelt deze in.
+title: "Valideren"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de URL voor validatie op of stelt deze in."
 type: docs
 weight: 210
 url: /nl/net/aspose.finance.ofx.billerdirectory/billerinfo/validate/
@@ -16,8 +16,8 @@ public string Validate { get; set; }
 
 ### Zie ook
 
-* class [BillerInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

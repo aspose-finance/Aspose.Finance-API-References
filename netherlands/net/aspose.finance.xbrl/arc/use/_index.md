@@ -1,14 +1,14 @@
 ---
-title: Arc.Use
-second_title: Aspose.Finance voor .NET API-referentie
-description: Arc eigendom. Haalt of stelt het booggebruik van de boog in.
+title: "Gebruik"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het arc use van de arc in."
 type: docs
 weight: 100
 url: /nl/net/aspose.finance.xbrl/arc/use/
 ---
 ## Arc.Use property
 
-Haalt of stelt het booggebruik van de boog in.
+Haalt op of stelt het arc use van de arc in.
 
 ```csharp
 public ArcUse Use { get; set; }
@@ -16,9 +16,9 @@ public ArcUse Use { get; set; }
 
 ### Zie ook
 
-* enum [ArcUse](../../arcuse/)
-* class [Arc](../)
-* naamruimte [Aspose.Finance.Xbrl](../../arc/)
-* montage [Aspose.Finance](../../../)
+* enum [ArcUse](../../arcuse)
+* class [Arc](../../arc)
+* namespace [Aspose.Finance.Xbrl](../../arc)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

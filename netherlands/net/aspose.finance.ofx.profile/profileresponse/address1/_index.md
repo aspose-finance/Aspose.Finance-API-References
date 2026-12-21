@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.Address1
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt of stelt het FIadres in regel 1.
+title: "Address1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de FI-adresregel 1 in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/address1/
 ---
 ## ProfileResponse.Address1 property
 
-Haalt of stelt het FI-adres in, regel 1.
+Geeft of stelt het FI-adres, regel 1, in.
 
 ```csharp
 public string Address1 { get; set; }
@@ -16,8 +16,8 @@ public string Address1 { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

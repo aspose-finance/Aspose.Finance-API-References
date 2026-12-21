@@ -1,14 +1,14 @@
 ---
-title: InlineFootnote.ContinuedAt
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineFootnote eigendom. Haalt of stelt de voortzettingsreferentieid van hetInlineFootnote .
+title: "ContinuedAt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de voortzettingsreferentie-id van de InlineFootnoteaspose.finance.xbrl.inline/inlinefootnote."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.inline/inlinefootnote/continuedat/
 ---
 ## InlineFootnote.ContinuedAt property
 
-Haalt of stelt de voortzettingsreferentie-id van het[`InlineFootnote`](../) .
+Geeft of stelt de voortzettingsreferentie-id van de [`InlineFootnote`](../../inlinefootnote).
 
 ```csharp
 public string ContinuedAt { get; set; }
@@ -16,8 +16,8 @@ public string ContinuedAt { get; set; }
 
 ### Zie ook
 
-* class [InlineFootnote](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinefootnote/)
-* montage [Aspose.Finance](../../../)
+* class [InlineFootnote](../../inlinefootnote)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefootnote)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

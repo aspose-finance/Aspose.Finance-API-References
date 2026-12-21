@@ -1,14 +1,14 @@
 ---
-title: StatementEndRequest.EndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: StatementEndRequest eigendom. Haalt de einddatum van informatie over het afsluiten van de afschriften op of stelt deze in.
+title: "EndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de einddatum van de afsluitingsinformatie van het afschrift in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/statementendrequest/enddate/
 ---
 ## StatementEndRequest.EndDate property
 
-Haalt de einddatum van informatie over het afsluiten van de afschriften op of stelt deze in.
+Haalt op of stelt de einddatum van de afsluitingsinformatie van het afschrift in.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Zie ook
 
-* class [StatementEndRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../statementendrequest/)
-* montage [Aspose.Finance](../../../)
+* class [StatementEndRequest](../../statementendrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../statementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

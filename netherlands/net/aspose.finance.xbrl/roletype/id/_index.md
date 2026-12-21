@@ -1,14 +1,14 @@
 ---
-title: RoleType.Id
-second_title: Aspose.Finance voor .NET API-referentie
-description: RoleType eigendom. Haalt de id op in deRoleType .
+title: "Id"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de ID op in de RoleTypeaspose.finance.xbrl/roletype."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/roletype/id/
 ---
 ## RoleType.Id property
 
-Haalt de id op in de[`RoleType`](../) .
+Haalt de ID op in de [`RoleType`](../../roletype).
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Zie ook
 
-* class [RoleType](../)
-* naamruimte [Aspose.Finance.Xbrl](../../roletype/)
-* montage [Aspose.Finance](../../../)
+* class [RoleType](../../roletype)
+* namespace [Aspose.Finance.Xbrl](../../roletype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

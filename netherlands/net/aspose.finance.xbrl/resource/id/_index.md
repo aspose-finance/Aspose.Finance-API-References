@@ -1,14 +1,14 @@
 ---
-title: Resource.Id
-second_title: Aspose.Finance voor .NET API-referentie
-description: Resource eigendom. Haalt of stelt de id van de bron in.
+title: "Id"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de id van de resource op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/resource/id/
 ---
 ## Resource.Id property
 
-Haalt of stelt de id van de bron in.
+Haalt de id van de resource op of stelt deze in.
 
 ```csharp
 public string Id { get; set; }
@@ -16,8 +16,8 @@ public string Id { get; set; }
 
 ### Zie ook
 
-* class [Resource](../)
-* naamruimte [Aspose.Finance.Xbrl](../../resource/)
-* montage [Aspose.Finance](../../../)
+* class [Resource](../../resource)
+* namespace [Aspose.Finance.Xbrl](../../resource)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

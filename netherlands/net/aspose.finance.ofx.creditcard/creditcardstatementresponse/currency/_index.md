@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementResponse.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardStatementResponse eigendom. Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld.
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de standaardvaluta voor het overzicht in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/currency/
 ---
 ## CreditCardStatementResponse.Currency property
 
-Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld.
+Haalt op of stelt de standaardvaluta voor het overzicht in.
 
 ```csharp
 public CurrencyEnum Currency { get; set; }
@@ -16,9 +16,9 @@ public CurrencyEnum Currency { get; set; }
 
 ### Zie ook
 
-* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum/)
-* class [CreditCardStatementResponse](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* montage [Aspose.Finance](../../../)
+* enum [CurrencyEnum](../../../aspose.finance.ofx/currencyenum)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

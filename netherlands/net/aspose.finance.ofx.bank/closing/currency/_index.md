@@ -1,14 +1,14 @@
 ---
-title: Closing.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Haalt of stelt deCurrency .
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de Currencyaspose.finance.ofx.bank/closing/currency."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.bank/closing/currency/
 ---
 ## Closing.Currency property
 
-Haalt of stelt de`Currency` .
+Geeft of stelt de `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

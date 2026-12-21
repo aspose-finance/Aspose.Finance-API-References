@@ -1,14 +1,14 @@
 ---
-title: BillPayRequestMessageSetV1.PaymentMailTransactionRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillPayRequestMessageSetV1 eigendom. Haalt of stelt de collectie vanPaymentMailTransactionRequest .
+title: "PaymentMailTransactionRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van PaymentMailTransactionRequestaspose.finance.ofx.billpay/paymentmailtransactionrequest."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/billpayrequestmessagesetv1/paymentmailtransactionrequests/
 ---
 ## BillPayRequestMessageSetV1.PaymentMailTransactionRequests property
 
-Haalt of stelt de collectie van[`PaymentMailTransactionRequest`](../../../aspose.finance.ofx.billpay/paymentmailtransactionrequest/) .
+Geeft of stelt de collectie van [`PaymentMailTransactionRequest`](../../../aspose.finance.ofx.billpay/paymentmailtransactionrequest).
 
 ```csharp
 public List<PaymentMailTransactionRequest> PaymentMailTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<PaymentMailTransactionRequest> PaymentMailTransactionRequests { get;
 
 ### Zie ook
 
-* class [PaymentMailTransactionRequest](../../../aspose.finance.ofx.billpay/paymentmailtransactionrequest/)
-* class [BillPayRequestMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [PaymentMailTransactionRequest](../../../aspose.finance.ofx.billpay/paymentmailtransactionrequest)
+* class [BillPayRequestMessageSetV1](../../billpayrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../billpayrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

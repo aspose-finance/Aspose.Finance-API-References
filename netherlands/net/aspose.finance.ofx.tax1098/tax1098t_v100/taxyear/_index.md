@@ -1,14 +1,14 @@
 ---
-title: Tax1098T_V100.TaxYear
-second_title: Aspose.Finance voor .NET API-referentie
-description: Tax1098T_V100 eigendom. Hiermee wordt het belastingjaar van dit formulier opgehaald of ingesteld in de indeling JJJJ.
+title: "TaxYear"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het belastingjaar van dit formulier op of stelt het in, in formaat JJJJ."
 type: docs
 weight: 180
 url: /nl/net/aspose.finance.ofx.tax1098/tax1098t_v100/taxyear/
 ---
 ## Tax1098T_V100.TaxYear property
 
-Hiermee wordt het belastingjaar van dit formulier opgehaald of ingesteld, in de indeling "JJJJ".
+Haalt op of stelt het belastingjaar van dit formulier in, in het formaat “YYYY”.
 
 ```csharp
 public string TaxYear { get; set; }
@@ -16,8 +16,8 @@ public string TaxYear { get; set; }
 
 ### Zie ook
 
-* class [Tax1098T_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100/)
-* montage [Aspose.Finance](../../../)
+* class [Tax1098T_V100](../../tax1098t_v100)
+* namespace [Aspose.Finance.Ofx.Tax1098](../../tax1098t_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,34 +1,34 @@
 ---
-title: Class PresentmentNotifyRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.PresentmentNotifyRequest klas. Verzoek om bezorgingsbericht klasse.
+title: "PresentmentNotifyRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Bezorgingsmelding aanvraagklasse."
 type: docs
 weight: 1790
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/
 ---
 ## PresentmentNotifyRequest class
 
-Verzoek om bezorgingsbericht klasse.
+Bezorgingsmelding aanvraagklasse.
 
 ```csharp
 public class PresentmentNotifyRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentNotifyRequest](presentmentnotifyrequest/)() | Initialiseert een nieuw exemplaar van`PresentmentNotifyRequest` klasse. |
+| [PresentmentNotifyRequest](presentmentnotifyrequest)() | Initialiseert een nieuw exemplaar van de klasse [`PresentmentNotifyRequest`](../presentmentnotifyrequest). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid/) { get; set; } | Haalt of stelt de[`PresentmentDeliveryId`](./presentmentdeliveryid/) . |
+| [PresentmentDeliveryId](../../aspose.finance.ofx.billerdelivery/presentmentnotifyrequest/presentmentdeliveryid) { get; set; } | Haalt op of stelt de [`PresentmentDeliveryId`](./presentmentdeliveryid) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

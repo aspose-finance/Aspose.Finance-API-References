@@ -1,14 +1,14 @@
 ---
-title: EnrollTransactionRequest.EnrollRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: EnrollTransactionRequest eigendom. Haalt of stelt deEnrollRequest .
+title: "EnrollRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de EnrollRequestaspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signup/enrolltransactionrequest/enrollrequest/
 ---
 ## EnrollTransactionRequest.EnrollRequest property
 
-Haalt of stelt de`EnrollRequest` .
+Haalt op of stelt de `EnrollRequest` in.
 
 ```csharp
 public EnrollRequest EnrollRequest { get; set; }
@@ -16,9 +16,9 @@ public EnrollRequest EnrollRequest { get; set; }
 
 ### Zie ook
 
-* class [EnrollRequest](../../enrollrequest/)
-* class [EnrollTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [EnrollRequest](../../enrollrequest)
+* class [EnrollTransactionRequest](../../enrolltransactionrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../enrolltransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

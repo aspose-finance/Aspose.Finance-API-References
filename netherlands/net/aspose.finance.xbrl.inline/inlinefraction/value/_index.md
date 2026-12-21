@@ -1,14 +1,14 @@
 ---
-title: InlineFraction.Value
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineFraction eigendom. Haalt of stelt de waarde in van deInlineFraction .
+title: "Value"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Krijgt of stelt de waarde van de InlineFractionaspose.finance.xbrl.inline/inlinefraction in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl.inline/inlinefraction/value/
 ---
 ## InlineFraction.Value property
 
-Haalt of stelt de waarde in van de[`InlineFraction`](../) .
+Krijgt of stelt de waarde van de [`InlineFraction`](../../inlinefraction) in.
 
 ```csharp
 public string Value { get; set; }
@@ -16,8 +16,8 @@ public string Value { get; set; }
 
 ### Zie ook
 
-* class [InlineFraction](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinefraction/)
-* montage [Aspose.Finance](../../../)
+* class [InlineFraction](../../inlinefraction)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinefraction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

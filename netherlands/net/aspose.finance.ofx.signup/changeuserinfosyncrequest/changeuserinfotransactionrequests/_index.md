@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoSyncRequest.ChangeUserInfoTransactionRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoSyncRequest eigendom. Haalt of stelt de collectie vanChangeUserInfoTransactionRequest .
+title: "ChangeUserInfoTransactionRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van ChangeUserInfoTransactionRequestaspose.finance.ofx.signup/changeuserinfotransactionrequest in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.signup/changeuserinfosyncrequest/changeuserinfotransactionrequests/
 ---
 ## ChangeUserInfoSyncRequest.ChangeUserInfoTransactionRequests property
 
-Haalt of stelt de collectie van[`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest/) .
+Haalt op of stelt de collectie van [`ChangeUserInfoTransactionRequest`](../../changeuserinfotransactionrequest) in.
 
 ```csharp
 public List<ChangeUserInfoTransactionRequest> ChangeUserInfoTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<ChangeUserInfoTransactionRequest> ChangeUserInfoTransactionRequests 
 
 ### Zie ook
 
-* class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest/)
-* class [ChangeUserInfoSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoTransactionRequest](../../changeuserinfotransactionrequest)
+* class [ChangeUserInfoSyncRequest](../../changeuserinfosyncrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinfosyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

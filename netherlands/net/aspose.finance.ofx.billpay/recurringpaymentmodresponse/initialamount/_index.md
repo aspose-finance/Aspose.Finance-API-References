@@ -1,14 +1,14 @@
 ---
-title: RecurringPaymentModResponse.InitialAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringPaymentModResponse eigendom. Ontvangt of stelt het bedrag van de eerste betaling in.
+title: "InitialAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het bedrag van de eerste betaling in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billpay/recurringpaymentmodresponse/initialamount/
 ---
 ## RecurringPaymentModResponse.InitialAmount property
 
-Ontvangt of stelt het bedrag van de eerste betaling in.
+Haalt op of stelt het bedrag van de eerste betaling in.
 
 ```csharp
 public string InitialAmount { get; set; }
@@ -16,8 +16,8 @@ public string InitialAmount { get; set; }
 
 ### Zie ook
 
-* class [RecurringPaymentModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringPaymentModResponse](../../recurringpaymentmodresponse)
+* namespace [Aspose.Finance.Ofx.BillPay](../../recurringpaymentmodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

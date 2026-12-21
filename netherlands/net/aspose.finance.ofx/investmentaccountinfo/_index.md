@@ -1,40 +1,40 @@
 ---
-title: Class InvestmentAccountInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.InvestmentAccountInfo klas. Informatie beleggingsrekening class.
+title: "InvestmentAccountInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Investeringsrekening informatie klasse."
 type: docs
 weight: 3660
 url: /nl/net/aspose.finance.ofx/investmentaccountinfo/
 ---
 ## InvestmentAccountInfo class
 
-Informatie beleggingsrekening class.
+Investeringsrekening informatie klasse.
 
 ```csharp
 public class InvestmentAccountInfo : AbstractAccountInfo
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentAccountInfo](investmentaccountinfo/)() | Initialiseert een nieuw exemplaar van`InvestmentAccountInfo` klasse. |
+| [InvestmentAccountInfo](investmentaccountinfo)() | Initialiseert een nieuw exemplaar van [`InvestmentAccountInfo`](../investmentaccountinfo) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Checking](../../aspose.finance.ofx/investmentaccountinfo/checking/) { get; set; } | Krijgt of stelt in of het account rechten heeft om cheques te schrijven. |
-| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom/) { get; set; } | Haalt of stelt de from van in[`InvestmentAccount`](../investmentaccount/) . |
-| [InvestmentAccountType](../../aspose.finance.ofx/investmentaccountinfo/investmentaccounttype/) { get; set; } | Haalt het type account op of stelt het in. |
-| [OptionLevel](../../aspose.finance.ofx/investmentaccountinfo/optionlevel/) { get; set; } | Krijgt of stelt de tekstbeschrijving van optiehandelprivileges in. |
-| [ServiceStatus](../../aspose.finance.ofx/investmentaccountinfo/servicestatus/) { get; set; } | Haalt of stelt de activeringsstatus in voor het downloaden van investeringsafschriften voor de rekening. |
-| [UsProductType](../../aspose.finance.ofx/investmentaccountinfo/usproducttype/) { get; set; } | Krijgt of stelt de classificatie van account in. |
+| [Checking](../../aspose.finance.ofx/investmentaccountinfo/checking) { get; set; } | Haalt op of stelt in of de rekening cheque-uitgifterecht heeft. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx/investmentaccountinfo/investmentaccountfrom) { get; set; } | Haalt op of stelt de vorm van [`InvestmentAccount`](../investmentaccount) in. |
+| [InvestmentAccountType](../../aspose.finance.ofx/investmentaccountinfo/investmentaccounttype) { get; set; } | Haalt op of stelt het type van de rekening in. |
+| [OptionLevel](../../aspose.finance.ofx/investmentaccountinfo/optionlevel) { get; set; } | Haalt op of stelt de tekstbeschrijving van de optiehandelsrechten in. |
+| [ServiceStatus](../../aspose.finance.ofx/investmentaccountinfo/servicestatus) { get; set; } | Haalt op of stelt de activeringsstatus voor het downloaden van investeringsverklaringen voor de rekening in. |
+| [UsProductType](../../aspose.finance.ofx/investmentaccountinfo/usproducttype) { get; set; } | Haalt de classificatie van de rekening op of stelt deze in. |
 
 ### Zie ook
 
-* class [AbstractAccountInfo](../abstractaccountinfo/)
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* class [AbstractAccountInfo](../abstractaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

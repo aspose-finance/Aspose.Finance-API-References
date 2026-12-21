@@ -1,14 +1,14 @@
 ---
-title: InlineXbrlDocument.GetArcroleTypeByURI
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineXbrlDocument methode. Haalt het ArcroleType op met de opgegeven uri.
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het ArcroleType op dat de opgegeven uri heeft."
 type: docs
 weight: 170
 url: /nl/net/aspose.finance.xbrl.inline/inlinexbrldocument/getarcroletypebyuri/
 ---
 ## InlineXbrlDocument.GetArcroleTypeByURI method
 
-Haalt het ArcroleType op met de opgegeven uri.
+Haalt het ArcroleType op dat de opgegeven uri heeft.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
@@ -16,17 +16,17 @@ public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| arcroleTypeUri | String | Het type boogrol uri. |
+| arcroleTypeUri | String | De arc role type uri. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het ArcroleType.
+De ArcroleType.
 
 ### Zie ook
 
-* class [ArcroleType](../../../aspose.finance.xbrl/arcroletype/)
-* class [InlineXbrlDocument](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument/)
-* montage [Aspose.Finance](../../../)
+* class [ArcroleType](../../../aspose.finance.xbrl/arcroletype)
+* class [InlineXbrlDocument](../../inlinexbrldocument)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinexbrldocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

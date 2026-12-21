@@ -1,14 +1,14 @@
 ---
-title: PresentmentListTransactionRequest.UserId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentListTransactionRequest eigendom. Krijgt of stelt de gebruikersID in.
+title: "UserId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de gebruikers‑ID in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentlisttransactionrequest/userid/
 ---
 ## PresentmentListTransactionRequest.UserId property
 
-Krijgt of stelt de gebruikers-ID in.
+Haalt op of stelt de gebruikers‑ID in.
 
 ```csharp
 public string UserId { get; set; }
@@ -16,8 +16,8 @@ public string UserId { get; set; }
 
 ### Zie ook
 
-* class [PresentmentListTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentListTransactionRequest](../../presentmentlisttransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlisttransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

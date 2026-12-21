@@ -1,14 +1,14 @@
 ---
-title: PrincipalBalanceType.PrincipalYearToDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: PrincipalBalanceType eigendom. Haalt of stelt de totale hoofdsom betaald jaar tot nu toe.
+title: "PrincipalYearToDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het totale betaalde hoofdsaldo tot nu toe dit jaar op of stelt dit in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/principalbalancetype/principalyeartodate/
 ---
 ## PrincipalBalanceType.PrincipalYearToDate property
 
-Haalt of stelt de totale hoofdsom betaald jaar tot nu toe.
+Haalt het totale betaalde hoofdsaldo tot nu toe dit jaar op of stelt dit in.
 
 ```csharp
 public string PrincipalYearToDate { get; set; }
@@ -16,8 +16,8 @@ public string PrincipalYearToDate { get; set; }
 
 ### Zie ook
 
-* class [PrincipalBalanceType](../)
-* naamruimte [Aspose.Finance.Ofx](../../principalbalancetype/)
-* montage [Aspose.Finance](../../../)
+* class [PrincipalBalanceType](../../principalbalancetype)
+* namespace [Aspose.Finance.Ofx](../../principalbalancetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

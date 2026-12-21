@@ -1,14 +1,14 @@
 ---
-title: LocalInfo.LocalityState
-second_title: Aspose.Finance voor .NET API-referentie
-description: LocalInfo eigendom. Haalt of stelt de status van twee tekens in die aan deze plaats is gekoppeld.
+title: "LocalityState"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de tweeletterige staat die bij deze plaats hoort in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.taxw2/localinfo/localitystate/
 ---
 ## LocalInfo.LocalityState property
 
-Haalt of stelt de status van twee tekens in die aan deze plaats is gekoppeld.
+Haalt op of stelt de tweeletterige staat die bij deze plaats hoort in.
 
 ```csharp
 public string LocalityState { get; set; }
@@ -16,8 +16,8 @@ public string LocalityState { get; set; }
 
 ### Zie ook
 
-* class [LocalInfo](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../localinfo/)
-* montage [Aspose.Finance](../../../)
+* class [LocalInfo](../../localinfo)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../localinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

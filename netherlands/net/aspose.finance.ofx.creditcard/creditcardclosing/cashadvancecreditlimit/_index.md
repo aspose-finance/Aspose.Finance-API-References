@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.CashAdvanceCreditLimit
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardClosing eigendom. Krijgt of stelt de huidige kredietlimiet voor contant voorschot in.
+title: "CashAdvanceCreditLimit"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de huidige kredietlimiet voor contant voorschot in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardclosing/cashadvancecreditlimit/
 ---
 ## CreditCardClosing.CashAdvanceCreditLimit property
 
-Krijgt of stelt de huidige kredietlimiet voor contant voorschot in.
+Haalt op of stelt de huidige kredietlimiet voor contant voorschot in.
 
 ```csharp
 public string CashAdvanceCreditLimit { get; set; }
@@ -16,8 +16,8 @@ public string CashAdvanceCreditLimit { get; set; }
 
 ### Zie ook
 
-* class [CreditCardClosing](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

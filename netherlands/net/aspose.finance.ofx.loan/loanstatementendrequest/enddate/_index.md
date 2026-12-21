@@ -1,14 +1,14 @@
 ---
-title: LoanStatementEndRequest.EndDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementEndRequest eigendom. Haalt de einddatum van informatie over het afsluiten van de afschriften op of stelt deze in.
+title: "EndDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de einddatum van de afsluitingsinformatie van het afschrift in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/loanstatementendrequest/enddate/
 ---
 ## LoanStatementEndRequest.EndDate property
 
-Haalt de einddatum van informatie over het afsluiten van de afschriften op of stelt deze in.
+Haalt op of stelt de einddatum van de afsluitingsinformatie van het afschrift in.
 
 ```csharp
 public string EndDate { get; set; }
@@ -16,8 +16,8 @@ public string EndDate { get; set; }
 
 ### Zie ook
 
-* class [LoanStatementEndRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementEndRequest](../../loanstatementendrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementendrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

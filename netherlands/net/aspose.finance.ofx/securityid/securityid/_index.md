@@ -1,14 +1,14 @@
 ---
-title: SecurityId.SecurityId
-second_title: Aspose.Finance voor .NET API-referentie
-description: SecurityId constructeur. Initialiseert een nieuw exemplaar vanSecurityId klasse.
+title: "SecurityId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van SecurityIdaspose.finance.ofx/securityid klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/securityid/securityid/
 ---
 ## SecurityId constructor
 
-Initialiseert een nieuw exemplaar van[`SecurityId`](../) klasse.
+Initialiseert een nieuw exemplaar van [`SecurityId`](../../securityid) klasse.
 
 ```csharp
 public SecurityId()
@@ -16,8 +16,8 @@ public SecurityId()
 
 ### Zie ook
 
-* class [SecurityId](../)
-* naamruimte [Aspose.Finance.Ofx](../../securityid/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityId](../../securityid)
+* namespace [Aspose.Finance.Ofx](../../securityid)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

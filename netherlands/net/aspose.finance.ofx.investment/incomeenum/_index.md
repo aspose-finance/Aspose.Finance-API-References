@@ -1,32 +1,32 @@
 ---
-title: Enum IncomeEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.IncomeEnum opsomming. Type investeringsinkomsten enum.
+title: "IncomeEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Investeringinkomsten type enum."
 type: docs
 weight: 2890
 url: /nl/net/aspose.finance.ofx.investment/incomeenum/
 ---
 ## IncomeEnum enumeration
 
-Type investeringsinkomsten enum.
+Investeringinkomsten type enum.
 
 ```csharp
 public enum IncomeEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| CGLONG | `0` | Meerwaarden op lange termijn |
-| CGSHORT | `1` | Meerwaarden op korte termijn |
-| DIV | `2` | Dividend |
+| CGLONG | `0` | Kapitaalwinsten-lange termijn |
+| CGSHORT | `1` | Kapitaalwinsten-korte termijn |
+| DIV | `2` | Dividende |
 | INTEREST | `3` | Rente |
 | MISC | `4` | Diversen |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

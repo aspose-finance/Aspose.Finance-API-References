@@ -1,14 +1,14 @@
 ---
-title: InterSyncResponse.AccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: InterSyncResponse eigendom. Haalt of stelt de from van inBankAccount ofCreditCardAccount ofLoanAccount .
+title: "AccountVan"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de 'from' in van BankAccountaspose.finance.ofx/bankaccount of CreditCardAccountaspose.finance.ofx/creditcardaccount of LoanAccountaspose.finance.ofx/loanaccount."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.intertransfer/intersyncresponse/accountfrom/
 ---
 ## InterSyncResponse.AccountFrom property
 
-Haalt of stelt de from van in[`BankAccount`](../../../aspose.finance.ofx/bankaccount/) of[`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount/) of[`LoanAccount`](../../../aspose.finance.ofx/loanaccount/) .
+Haalt op of stelt in de afzender van [`BankAccount`](../../../aspose.finance.ofx/bankaccount) of [`CreditCardAccount`](../../../aspose.finance.ofx/creditcardaccount) of [`LoanAccount`](../../../aspose.finance.ofx/loanaccount).
 
 ```csharp
 public AbstractAccount AccountFrom { get; set; }
@@ -16,9 +16,9 @@ public AbstractAccount AccountFrom { get; set; }
 
 ### Zie ook
 
-* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount/)
-* class [InterSyncResponse](../)
-* naamruimte [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractAccount](../../../aspose.finance.ofx/abstractaccount)
+* class [InterSyncResponse](../../intersyncresponse)
+* namespace [Aspose.Finance.Ofx.InterTransfer](../../intersyncresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

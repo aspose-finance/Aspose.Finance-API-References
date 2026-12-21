@@ -1,34 +1,34 @@
 ---
-title: Enum DaysEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Profile.DaysEnum opsomming. Dag van de week opsomming.
+title: "DaysEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Dag‑van‑de‑week‑enum."
 type: docs
 weight: 4480
 url: /nl/net/aspose.finance.ofx.profile/daysenum/
 ---
 ## DaysEnum enumeration
 
-Dag van de week opsomming.
+Dag‑van‑de‑week‑enum.
 
 ```csharp
 public enum DaysEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| MONDAY | `0` | maandag |
-| TUESDAY | `1` | dinsdag |
-| WEDNESDAY | `2` | woensdag |
-| THURSDAY | `3` | donderdag |
-| FRIDAY | `4` | vrijdag |
-| SATURDAY | `5` | zaterdag |
-| SUNDAY | `6` | zondag |
+| MONDAY | `0` | Maandag |
+| TUESDAY | `1` | Dinsdag |
+| WEDNESDAY | `2` | Woensdag |
+| THURSDAY | `3` | Donderdag |
+| FRIDAY | `4` | Vrijdag |
+| SATURDAY | `5` | Zaterdag |
+| SUNDAY | `6` | Zondag |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Profile](../../aspose.finance.ofx.profile)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

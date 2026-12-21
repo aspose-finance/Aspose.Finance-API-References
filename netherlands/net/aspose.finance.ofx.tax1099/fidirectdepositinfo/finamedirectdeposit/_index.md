@@ -1,14 +1,14 @@
 ---
-title: FIDirectDepositInfo.FINameDirectDeposit
-second_title: Aspose.Finance voor .NET API-referentie
-description: FIDirectDepositInfo eigendom. Haalt de naam van de financiële instelling op of stelt deze in.
+title: "FINameDirectDeposit"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de naam van de financiële instelling in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/finamedirectdeposit/
 ---
 ## FIDirectDepositInfo.FINameDirectDeposit property
 
-Haalt de naam van de financiële instelling op of stelt deze in.
+Haalt of stelt de naam van de financiële instelling in.
 
 ```csharp
 public string FINameDirectDeposit { get; set; }
@@ -16,8 +16,8 @@ public string FINameDirectDeposit { get; set; }
 
 ### Zie ook
 
-* class [FIDirectDepositInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* montage [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Class InlineNonnumeric
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.Inline.InlineNonnumeric klas. Deze klasse is voor XBRL nietnumeriek item in inline XBRLdocument.
+title: "InlineNonnumeric"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Deze klasse is voor een XBRL niet-numeriek item in een inline XBRL-document."
 type: docs
 weight: 7750
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonnumeric/
 ---
 ## InlineNonnumeric class
 
-Deze klasse is voor XBRL niet-numeriek item in inline XBRL-document.
+Deze klasse is voor een XBRL niet-numeriek item in een inline XBRL-document.
 
 ```csharp
 public class InlineNonnumeric : InlineFact
@@ -18,24 +18,24 @@ public class InlineNonnumeric : InlineFact
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref/) { get; set; } | Haalt of stelt de verwijzing naar het[`Context`](../../aspose.finance.xbrl/context/) van de`InlineNonnumeric` . |
-| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat/) { get; set; } | Haalt of stelt de voortzettingsreferentie-id van het`InlineNonnumeric` . |
-| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape/) { get; set; } | Krijgt of stelt in of het is ontsnapt. |
-| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format/) { get; set; } | Hiermee wordt het formaat van het`InlineNonnumeric` . |
-| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden/) { get; set; } | Krijgt of stelt in of dit feit verborgen is. |
-| [Id](../../aspose.finance.xbrl.inline/inlinefact/id/) { get; set; } | Haalt of stelt de id van het inline feit in. |
-| [Name](../../aspose.finance.xbrl.inline/inlinefact/name/) { get; set; } | Haalt de gekwalificeerde naam van het inline-feit op of stelt deze in. |
-| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order/) { get; set; } | Haalt of stelt de volgorde van de`InlineNonnumeric` . |
-| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept/) { get; } | Krijgt het concept van de`InlineNonnumeric` . |
-| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement/) { get; } | Krijgt het concept van de`InlineNonnumeric` . |
-| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid/) { get; set; } | Haalt of stelt de doel-ID van de`InlineNonnumeric` . |
-| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/) { get; set; } | Haalt of stelt de tuple-referentie-id van de`InlineNonnumeric` . |
-| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value/) { get; set; } | Haalt of stelt de waarde in van de`InlineNonnumeric` . |
+| [ContextRef](../../aspose.finance.xbrl.inline/inlinenonnumeric/contextref) { get; set; } | Haalt op of stelt in de referentie naar de [`Context`](../../aspose.finance.xbrl/context) van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [ContinuedAt](../../aspose.finance.xbrl.inline/inlinenonnumeric/continuedat) { get; set; } | Haalt op of stelt in de voortzettingsreferentie-id van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Escape](../../aspose.finance.xbrl.inline/inlinenonnumeric/escape) { get; set; } | Haalt op of stelt in of het escaped is. |
+| [Format](../../aspose.finance.xbrl.inline/inlinenonnumeric/format) { get; set; } | Haalt op of stelt in het formaat van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Hidden](../../aspose.finance.xbrl.inline/inlinefact/hidden) { get; set; } | Haalt op of stelt in of dit fact verborgen is. |
+| [Id](../../aspose.finance.xbrl.inline/inlinefact/id) { get; set; } | Haalt op of stelt in de id van het inline fact. |
+| [Name](../../aspose.finance.xbrl.inline/inlinefact/name) { get; set; } | Haalt op of stelt in de gekwalificeerde naam van het inline fact. |
+| [Order](../../aspose.finance.xbrl.inline/inlinenonnumeric/order) { get; set; } | Haalt op of stelt in de volgorde van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaConcept](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaconcept) { get; } | Haalt het concept op van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [SchemaElement](../../aspose.finance.xbrl.inline/inlinenonnumeric/schemaelement) { get; } | Haalt het concept op van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TargetId](../../aspose.finance.xbrl.inline/inlinenonnumeric/targetid) { get; set; } | Haalt op of stelt in de doel-id van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [TupleRefId](../../aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid) { get; set; } | Haalt op of stelt in de tuple-referentie-id van de [`InlineNonnumeric`](../inlinenonnumeric). |
+| [Value](../../aspose.finance.xbrl.inline/inlinenonnumeric/value) { get; set; } | Haalt de waarde op of stelt deze in van de [`InlineNonnumeric`](../inlinenonnumeric). |
 
 ### Zie ook
 
-* class [InlineFact](../inlinefact/)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline/)
-* montage [Aspose.Finance](../../)
+* class [InlineFact](../inlinefact)
+* namespace [Aspose.Finance.Xbrl.Inline](../../aspose.finance.xbrl.inline)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

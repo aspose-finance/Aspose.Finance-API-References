@@ -1,14 +1,14 @@
 ---
-title: InvestmentStatementRequestMessageSetV1.InvestmentStatementTransactionRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentStatementRequestMessageSetV1 eigendom. Haalt of stelt de collectie vanInvestmentStatementTransactionRequest .
+title: "InvestmentStatementTransactionRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van InvestmentStatementTransactionRequestaspose.finance.ofx.investment/investmentstatementtransactionrequest in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx/investmentstatementrequestmessagesetv1/investmentstatementtransactionrequests/
 ---
 ## InvestmentStatementRequestMessageSetV1.InvestmentStatementTransactionRequests property
 
-Haalt of stelt de collectie van[`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/) .
+Haalt op of stelt de collectie van [`InvestmentStatementTransactionRequest`](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest) in.
 
 ```csharp
 public List<InvestmentStatementTransactionRequest> 
@@ -17,9 +17,9 @@ public List<InvestmentStatementTransactionRequest>
 
 ### Zie ook
 
-* class [InvestmentStatementTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest/)
-* class [InvestmentStatementRequestMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementTransactionRequest](../../../aspose.finance.ofx.investment/investmentstatementtransactionrequest)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../investmentstatementrequestmessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

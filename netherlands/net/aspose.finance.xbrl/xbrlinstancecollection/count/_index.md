@@ -1,7 +1,7 @@
 ---
-title: XbrlInstanceCollection.Count
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstanceCollection eigendom. Het aantal XBRLinstanties in deze collectie.
+title: "Aantal"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Het aantal XBRL-instanties in deze collectie."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/xbrlinstancecollection/count/
@@ -16,8 +16,8 @@ public int Count { get; }
 
 ### Zie ook
 
-* class [XbrlInstanceCollection](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstancecollection/)
-* montage [Aspose.Finance](../../../)
+* class [XbrlInstanceCollection](../../xbrlinstancecollection)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstancecollection)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.OfxRequestDocument
-second_title: Aspose.Finance voor .NET API-referentie
-description: OfxRequestDocument constructeur. Initialiseert een nieuw exemplaar vanOfxRequestDocument klasse.
+title: "OfxRequestDocument"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van OfxRequestDocumentaspose.finance.ofx/ofxrequestdocument class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/ofxrequestdocument/ofxrequestdocument/
 ---
 ## OfxRequestDocument() {#constructor}
 
-Initialiseert een nieuw exemplaar van[`OfxRequestDocument`](../) klasse.
+Initialiseert een nieuw exemplaar van [`OfxRequestDocument`](../../ofxrequestdocument) class.
 
 ```csharp
 public OfxRequestDocument()
@@ -16,15 +16,15 @@ public OfxRequestDocument()
 
 ### Zie ook
 
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(string) {#constructor_3}
+## OfxRequestDocument(string) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van[`OfxRequestDocument`](../) klasse.
+Initialiseert een nieuw exemplaar van [`OfxRequestDocument`](../../ofxrequestdocument) class.
 
 ```csharp
 public OfxRequestDocument(string fileName)
@@ -36,35 +36,15 @@ public OfxRequestDocument(string fileName)
 
 ### Zie ook
 
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
-## OfxRequestDocument(Stream) {#constructor_1}
+## OfxRequestDocument(string, LoadOptions) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van[`OfxRequestDocument`](../) klasse.
-
-```csharp
-public OfxRequestDocument(Stream stream)
-```
-
-| Parameter | Type | Beschrijving |
-| --- | --- | --- |
-| stream | Stream | De ofx-bestandsstroom. |
-
-### Zie ook
-
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
-
----
-
-## OfxRequestDocument(string, LoadOptions) {#constructor_4}
-
-Initialiseert een nieuw exemplaar van[`OfxRequestDocument`](../) klasse.
+Initialiseert een nieuw exemplaar van [`OfxRequestDocument`](../../ofxrequestdocument) class.
 
 ```csharp
 public OfxRequestDocument(string fileName, LoadOptions options)
@@ -77,31 +57,9 @@ public OfxRequestDocument(string fileName, LoadOptions options)
 
 ### Zie ook
 
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
+* class [LoadOptions](../../loadoptions)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
----
-
-## OfxRequestDocument(Stream, LoadOptions) {#constructor_2}
-
-Initialiseert een nieuw exemplaar van[`OfxRequestDocument`](../) klasse.
-
-```csharp
-public OfxRequestDocument(Stream stream, LoadOptions options)
-```
-
-| Parameter | Type | Beschrijving |
-| --- | --- | --- |
-| stream | Stream | De bestandsstroom. |
-| options | LoadOptions | De laadopties. |
-
-### Zie ook
-
-* class [LoadOptions](../../loadoptions/)
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
-
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

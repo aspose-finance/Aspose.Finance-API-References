@@ -1,35 +1,35 @@
 ---
-title: Class LoanMailResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.LoanMailResponse klas. Leen email antwoordklasse.
+title: "LoanMailResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Lening-e-mail responsklasse."
 type: docs
 weight: 3870
 url: /nl/net/aspose.finance.ofx.loan/loanmailresponse/
 ---
 ## LoanMailResponse class
 
-Leen e-mail antwoordklasse.
+Lening-e-mail responsklasse.
 
 ```csharp
 public class LoanMailResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanMailResponse](loanmailresponse/)() | Initialiseert een nieuw exemplaar van`LoanMailResponse` klasse. |
+| [LoanMailResponse](loanmailresponse)() | Initialiseert een nieuw exemplaar van de [`LoanMailResponse`](../loanmailresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailresponse/loanaccountfrom/) { get; set; } | Haalt of stelt de from van in[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [Mail](../../aspose.finance.ofx.loan/loanmailresponse/mail/) { get; set; } | Haalt of stelt de[`Mail`](./mail/) . |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/loanmailresponse/loanaccountfrom) { get; set; } | Krijgt of stelt de from van [`LoanAccount`](../../aspose.finance.ofx/loanaccount) in. |
+| [Mail](../../aspose.finance.ofx.loan/loanmailresponse/mail) { get; set; } | Haalt of stelt de [`Mail`](./mail) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: LoanRateType.LoanInterestRate
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanRateType eigendom. Haalt of stelt de huidige rentevoet van de lening in.
+title: "LoanInterestRate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de huidige leningrente in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/loanratetype/loaninterestrate/
 ---
 ## LoanRateType.LoanInterestRate property
 
-Haalt of stelt de huidige rentevoet van de lening in.
+Haalt op of stelt de huidige leningrente in.
 
 ```csharp
 public string LoanInterestRate { get; set; }
@@ -16,8 +16,8 @@ public string LoanInterestRate { get; set; }
 
 ### Zie ook
 
-* class [LoanRateType](../)
-* naamruimte [Aspose.Finance.Ofx](../../loanratetype/)
-* montage [Aspose.Finance](../../../)
+* class [LoanRateType](../../loanratetype)
+* namespace [Aspose.Finance.Ofx](../../loanratetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

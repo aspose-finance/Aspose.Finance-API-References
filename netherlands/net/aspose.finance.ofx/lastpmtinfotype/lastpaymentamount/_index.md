@@ -1,14 +1,14 @@
 ---
-title: LastPmtInfoType.LastPaymentAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: LastPmtInfoType eigendom. Ontvangt of stelt het bedrag in van de ontvangen betaling voor de rekening.
+title: "LastPaymentAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het ontvangen betalingsbedrag voor de rekening in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/lastpmtinfotype/lastpaymentamount/
 ---
 ## LastPmtInfoType.LastPaymentAmount property
 
-Ontvangt of stelt het bedrag in van de ontvangen betaling voor de rekening.
+Haalt of stelt het ontvangen betalingsbedrag voor de rekening in.
 
 ```csharp
 public string LastPaymentAmount { get; set; }
@@ -16,8 +16,8 @@ public string LastPaymentAmount { get; set; }
 
 ### Zie ook
 
-* class [LastPmtInfoType](../)
-* naamruimte [Aspose.Finance.Ofx](../../lastpmtinfotype/)
-* montage [Aspose.Finance](../../../)
+* class [LastPmtInfoType](../../lastpmtinfotype)
+* namespace [Aspose.Finance.Ofx](../../lastpmtinfotype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,36 +1,36 @@
 ---
-title: Class PaymentInquiryResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillPay.PaymentInquiryResponse klas. Reactieklasse betalingsstatusverzoek.
+title: "PaymentInquiryResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Betalingsstatusresponsklasse."
 type: docs
 weight: 1090
 url: /nl/net/aspose.finance.ofx.billpay/paymentinquiryresponse/
 ---
 ## PaymentInquiryResponse class
 
-Reactieklasse betalingsstatusverzoek.
+Betalingsstatusresponsklasse.
 
 ```csharp
 public class PaymentInquiryResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [PaymentInquiryResponse](paymentinquiryresponse/)() | Initialiseert een nieuw exemplaar van`PaymentInquiryResponse` klasse. |
+| [PaymentInquiryResponse](paymentinquiryresponse)() | Initialiseert een nieuw exemplaar van de klasse [`PaymentInquiryResponse`](../paymentinquiryresponse). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber/) { get; set; } | Ontvangt of stelt het chequenummer in dat door de server aan deze betaling is toegewezen. |
-| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus/) { get; set; } | Haalt of stelt de[`PaymentProcessingStatus`](./paymentprocessingstatus/) . |
-| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid/) { get; set; } | Haalt of stelt de ID in die door de server is toegewezen aan de betaling die wordt opgevraagd. |
+| [CheckNumber](../../aspose.finance.ofx.billpay/paymentinquiryresponse/checknumber) { get; set; } | Haalt het door de server aan deze betaling toegewezen chequenummer op of stelt dit in. |
+| [PaymentProcessingStatus](../../aspose.finance.ofx.billpay/paymentinquiryresponse/paymentprocessingstatus) { get; set; } | Haalt op of stelt de [`PaymentProcessingStatus`](./paymentprocessingstatus) in. |
+| [ServerId](../../aspose.finance.ofx.billpay/paymentinquiryresponse/serverid) { get; set; } | Haalt de door de server toegewezen ID voor de opgevraagde betaling op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillPay](../../aspose.finance.ofx.billpay)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

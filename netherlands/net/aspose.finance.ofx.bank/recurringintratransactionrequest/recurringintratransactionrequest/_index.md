@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraTransactionRequest.RecurringIntraTransactionRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraTransactionRequest constructeur. Initialiseert een nieuw exemplaar vanRecurringIntraTransactionRequest klasse.
+title: "RecurringIntraTransactionRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van RecurringIntraTransactionRequestaspose.finance.ofx.bank/recurringintratransactionrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/recurringintratransactionrequest/recurringintratransactionrequest/
 ---
 ## RecurringIntraTransactionRequest constructor
 
-Initialiseert een nieuw exemplaar van[`RecurringIntraTransactionRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`RecurringIntraTransactionRequest`](../../recurringintratransactionrequest) klasse.
 
 ```csharp
 public RecurringIntraTransactionRequest()
@@ -16,8 +16,8 @@ public RecurringIntraTransactionRequest()
 
 ### Zie ook
 
-* class [RecurringIntraTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintratransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraTransactionRequest](../../recurringintratransactionrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintratransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

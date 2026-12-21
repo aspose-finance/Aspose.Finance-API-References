@@ -1,14 +1,14 @@
 ---
-title: XbrlInstance.GetArcroleTypeByURI
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Haalt het ArcroleType op met de opgegeven uri.
+title: "GetArcroleTypeByURI"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het ArcroleType op dat de opgegeven uri heeft."
 type: docs
 weight: 150
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/getarcroletypebyuri/
 ---
 ## XbrlInstance.GetArcroleTypeByURI method
 
-Haalt het ArcroleType op met de opgegeven uri.
+Haalt het ArcroleType op dat de opgegeven uri heeft.
 
 ```csharp
 public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
@@ -16,17 +16,17 @@ public ArcroleType GetArcroleTypeByURI(string arcroleTypeUri)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| arcroleTypeUri | String | Het type boogrol uri. |
+| arcroleTypeUri | String | De arc role type uri. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het ArcroleType.
+De ArcroleType.
 
 ### Zie ook
 
-* class [ArcroleType](../../arcroletype/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [ArcroleType](../../arcroletype)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

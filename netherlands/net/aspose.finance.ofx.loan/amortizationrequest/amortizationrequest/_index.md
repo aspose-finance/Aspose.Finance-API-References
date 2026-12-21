@@ -1,14 +1,14 @@
 ---
-title: AmortizationRequest.AmortizationRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: AmortizationRequest constructeur. Initialiseert een nieuw exemplaar vanAmortizationRequest klasse.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van AmortizationRequestaspose.finance.ofx.loan/amortizationrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/amortizationrequest/amortizationrequest/
 ---
 ## AmortizationRequest constructor
 
-Initialiseert een nieuw exemplaar van[`AmortizationRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`AmortizationRequest`](../../amortizationrequest) klasse.
 
 ```csharp
 public AmortizationRequest()
@@ -16,8 +16,8 @@ public AmortizationRequest()
 
 ### Zie ook
 
-* class [AmortizationRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../amortizationrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AmortizationRequest](../../amortizationrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

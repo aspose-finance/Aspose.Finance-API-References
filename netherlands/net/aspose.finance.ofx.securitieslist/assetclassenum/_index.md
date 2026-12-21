@@ -1,34 +1,34 @@
 ---
-title: Enum AssetClassEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.AssetClassEnum opsomming. Opsomming activaklasse.
+title: "AssetClassEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Activaklasse-enum."
 type: docs
 weight: 5020
 url: /nl/net/aspose.finance.ofx.securitieslist/assetclassenum/
 ---
 ## AssetClassEnum enumeration
 
-Opsomming activaklasse.
+Activaklasse-enum.
 
 ```csharp
 public enum AssetClassEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| DOMESTICBOND | `0` | De activaklasse Domestic Bonds bestaat uit staats- of bedrijfsobligaties uitgegeven in de Verenigde Staten |
-| INTLBOND | `1` | De activaklasse International Bonds bestaat uit staats- of bedrijfsobligaties uitgegeven in het buitenland of de Verenigde Staten. |
-| LARGESTOCK | `2` | De activaklasse Large Cap Stocks bestaat uit aandelen van Amerikaanse bedrijven met een marktkapitalisatie van $2 miljard of meer. |
-| SMALLSTOCK | `3` | De activaklasse Small Cap Stocks bestaat uit aandelen van Amerikaanse bedrijven met marktkapitalisaties van ongeveer $100 miljoen tot $2 miljard. |
-| INTLSTOCK | `4` | De activaklasse International Stocks bestaat uit beursgenoteerde aandelen van bedrijven in het buitenland. |
-| MONEYMRKT | `5` | De geldmarktactivaklasse bestaat uit stabiele kortetermijnbeleggingen die inkomsten opleveren die stijgen en dalen met de kortetermijnrente. |
-| OTHER | `6` | De categorie Overige activa bestaat uit beleggingen die niet passen in een van de andere activaklassen. |
+| DOMESTICBOND | `0` | De activaklasse Domestic Bonds bestaat uit overheid- of bedrijfsobligaties uitgegeven in de Verenigde Staten |
+| INTLBOND | `1` | De activaklasse International Bonds bestaat uit overheid- of bedrijfsobligaties uitgegeven in buitenlandse landen of de Verenigde Staten. |
+| LARGESTOCK | `2` | The Large Cap Stocks activaklasse bestaat uit aandelen van VS-bedrijven met een marktkapitalisatie van $2 miljard of meer. |
+| SMALLSTOCK | `3` | The Small Cap Stocks activaklasse bestaat uit aandelen van VS-bedrijven met een marktkapitalisatie van ongeveer $100 miljoen tot $2 miljard. |
+| INTLSTOCK | `4` | The International Stocks activaklasse bestaat uit beursgenoteerde aandelen van bedrijven die gevestigd zijn in buitenlandse landen. |
+| MONEYMRKT | `5` | De Money Market activaklasse bestaat uit stabiele, kortetermijninvesteringen die inkomen bieden dat stijgt en daalt met de kortetermijnrente. |
+| OTHER | `6` | De Other activaklasse bestaat uit investeringen die niet passen in een van de andere activaklassen. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

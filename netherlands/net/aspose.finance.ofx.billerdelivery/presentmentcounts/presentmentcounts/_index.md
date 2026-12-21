@@ -1,14 +1,14 @@
 ---
-title: PresentmentCounts.PresentmentCounts
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentCounts constructeur. Initialiseert een nieuw exemplaar vanPresentmentCounts klasse.
+title: "PresentmentCounts"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PresentmentCountsaspose.finance.ofx.billerdelivery/presentmentcounts klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentcounts/presentmentcounts/
 ---
 ## PresentmentCounts constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentCounts`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentCounts`](../../presentmentcounts) klasse.
 
 ```csharp
 public PresentmentCounts()
@@ -16,8 +16,8 @@ public PresentmentCounts()
 
 ### Zie ook
 
-* class [PresentmentCounts](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentCounts](../../presentmentcounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentcounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

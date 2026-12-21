@@ -1,14 +1,14 @@
 ---
-title: FIDirectDepositInfo.FIRoutingNumber
-second_title: Aspose.Finance voor .NET API-referentie
-description: FIDirectDepositInfo eigendom. Haalt of stelt het routeringsnummer in.
+title: "FIRoutingNumber"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt het routingsnummer in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.tax1099/fidirectdepositinfo/firoutingnumber/
 ---
 ## FIDirectDepositInfo.FIRoutingNumber property
 
-Haalt of stelt het routeringsnummer in.
+Haalt of stelt het routingsnummer in.
 
 ```csharp
 public string FIRoutingNumber { get; set; }
@@ -16,8 +16,8 @@ public string FIRoutingNumber { get; set; }
 
 ### Zie ook
 
-* class [FIDirectDepositInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo/)
-* montage [Aspose.Finance](../../../)
+* class [FIDirectDepositInfo](../../fidirectdepositinfo)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../fidirectdepositinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: StopCheckRequest.StopCheckRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: StopCheckRequest constructeur. Initialiseert een nieuw exemplaar vanStopCheckRequest klasse.
+title: "StopCheckRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van StopCheckRequestaspose.finance.ofx.bank/stopcheckrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.bank/stopcheckrequest/stopcheckrequest/
 ---
 ## StopCheckRequest constructor
 
-Initialiseert een nieuw exemplaar van[`StopCheckRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`StopCheckRequest`](../../stopcheckrequest) klasse.
 
 ```csharp
 public StopCheckRequest()
@@ -16,8 +16,8 @@ public StopCheckRequest()
 
 ### Zie ook
 
-* class [StopCheckRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../stopcheckrequest/)
-* montage [Aspose.Finance](../../../)
+* class [StopCheckRequest](../../stopcheckrequest)
+* namespace [Aspose.Finance.Ofx.Bank](../../stopcheckrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

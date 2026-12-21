@@ -1,14 +1,14 @@
 ---
-title: MessageType.MessageType
-second_title: Aspose.Finance voor .NET API-referentie
-description: MessageType constructeur. Initialiseert een nieuw exemplaar vanMessageType klasse.
+title: "MessageType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van MessageTypeaspose.finance.ofx/messagetype class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/messagetype/messagetype/
 ---
 ## MessageType constructor
 
-Initialiseert een nieuw exemplaar van[`MessageType`](../) klasse.
+Initialiseert een nieuw exemplaar van [`MessageType`](../../messagetype) class.
 
 ```csharp
 public MessageType()
@@ -16,8 +16,8 @@ public MessageType()
 
 ### Zie ook
 
-* class [MessageType](../)
-* naamruimte [Aspose.Finance.Ofx](../../messagetype/)
-* montage [Aspose.Finance](../../../)
+* class [MessageType](../../messagetype)
+* namespace [Aspose.Finance.Ofx](../../messagetype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

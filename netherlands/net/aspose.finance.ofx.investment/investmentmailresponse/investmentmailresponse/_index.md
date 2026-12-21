@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailResponse.InvestmentMailResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentMailResponse constructeur. Initialiseert een nieuw exemplaar vanInvestmentMailResponse klasse.
+title: "InvestmentMailResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van InvestmentMailResponseaspose.finance.ofx.investment/investmentmailresponse klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentmailresponse/investmentmailresponse/
 ---
 ## InvestmentMailResponse constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentMailResponse`](../) klasse.
+Initialiseert een nieuw exemplaar van [`InvestmentMailResponse`](../../investmentmailresponse) klasse.
 
 ```csharp
 public InvestmentMailResponse()
@@ -16,8 +16,8 @@ public InvestmentMailResponse()
 
 ### Zie ook
 
-* class [InvestmentMailResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentmailresponse/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentMailResponse](../../investmentmailresponse)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

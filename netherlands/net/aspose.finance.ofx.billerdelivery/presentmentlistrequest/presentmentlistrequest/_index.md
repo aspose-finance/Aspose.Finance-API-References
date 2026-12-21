@@ -1,14 +1,14 @@
 ---
-title: PresentmentListRequest.PresentmentListRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentListRequest constructeur. Initialiseert een nieuw exemplaar vanPresentmentListRequest klasse.
+title: "PresentmentListRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van PresentmentListRequestaspose.finance.ofx.billerdelivery/presentmentlistrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentlistrequest/presentmentlistrequest/
 ---
 ## PresentmentListRequest constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentListRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentListRequest`](../../presentmentlistrequest) klasse.
 
 ```csharp
 public PresentmentListRequest()
@@ -16,8 +16,8 @@ public PresentmentListRequest()
 
 ### Zie ook
 
-* class [PresentmentListRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentListRequest](../../presentmentlistrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentlistrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

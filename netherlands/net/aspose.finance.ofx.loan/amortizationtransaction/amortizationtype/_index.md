@@ -1,14 +1,14 @@
 ---
-title: AmortizationTransaction.AmortizationType
-second_title: Aspose.Finance voor .NET API-referentie
-description: AmortizationTransaction eigendom. Ontvangt of stelt het afschrijvingstype in.
+title: "AmortizationType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het amortisatietype in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/amortizationtransaction/amortizationtype/
 ---
 ## AmortizationTransaction.AmortizationType property
 
-Ontvangt of stelt het afschrijvingstype in.
+Haalt op of stelt het amortisatietype in.
 
 ```csharp
 public AmortizationType AmortizationType { get; set; }
@@ -16,9 +16,9 @@ public AmortizationType AmortizationType { get; set; }
 
 ### Zie ook
 
-* enum [AmortizationType](../../amortizationtype/)
-* class [AmortizationTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../amortizationtransaction/)
-* montage [Aspose.Finance](../../../)
+* enum [AmortizationType](../../amortizationtype)
+* class [AmortizationTransaction](../../amortizationtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../amortizationtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

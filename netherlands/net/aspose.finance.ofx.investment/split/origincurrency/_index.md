@@ -1,14 +1,14 @@
 ---
-title: Split.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: Split eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de oorspronkelijke Currencyaspose.finance.ofx.investment/split/currency in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.investment/split/origincurrency/
 ---
 ## Split.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt de oorspronkelijke [`Currency`](../currency) op of stelt deze in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [Split](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../split/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [Split](../../split)
+* namespace [Aspose.Finance.Ofx.Investment](../../split)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

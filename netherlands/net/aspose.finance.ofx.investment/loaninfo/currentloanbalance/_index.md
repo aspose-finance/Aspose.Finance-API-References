@@ -1,14 +1,14 @@
 ---
-title: LoanInfo.CurrentLoanBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanInfo eigendom. Haalt het huidige saldo van de hoofdsom van de lening op of stelt het in.
+title: "CurrentLoanBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het huidige hoofdsaldo van de lening terug of stelt dit in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/loaninfo/currentloanbalance/
 ---
 ## LoanInfo.CurrentLoanBalance property
 
-Haalt het huidige saldo van de hoofdsom van de lening op of stelt het in.
+Geeft het huidige hoofdsaldo van de lening terug of stelt dit in.
 
 ```csharp
 public string CurrentLoanBalance { get; set; }
@@ -16,8 +16,8 @@ public string CurrentLoanBalance { get; set; }
 
 ### Zie ook
 
-* class [LoanInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../loaninfo/)
-* montage [Aspose.Finance](../../../)
+* class [LoanInfo](../../loaninfo)
+* namespace [Aspose.Finance.Ofx.Investment](../../loaninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

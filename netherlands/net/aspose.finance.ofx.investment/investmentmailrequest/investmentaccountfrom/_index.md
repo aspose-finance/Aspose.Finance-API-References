@@ -1,14 +1,14 @@
 ---
-title: InvestmentMailRequest.InvestmentAccountFrom
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentMailRequest eigendom. Haalt of stelt de from van inInvestmentAccount .
+title: "InvestmentAccountFrom"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de from van InvestmentAccountaspose.finance.ofx/investmentaccount in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/investmentmailrequest/investmentaccountfrom/
 ---
 ## InvestmentMailRequest.InvestmentAccountFrom property
 
-Haalt of stelt de from van in[`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount/) .
+Haalt de afzender van [`InvestmentAccount`](../../../aspose.finance.ofx/investmentaccount) op of stelt deze in.
 
 ```csharp
 public InvestmentAccount InvestmentAccountFrom { get; set; }
@@ -16,9 +16,9 @@ public InvestmentAccount InvestmentAccountFrom { get; set; }
 
 ### Zie ook
 
-* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount/)
-* class [InvestmentMailRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentmailrequest/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentAccount](../../../aspose.finance.ofx/investmentaccount)
+* class [InvestmentMailRequest](../../investmentmailrequest)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

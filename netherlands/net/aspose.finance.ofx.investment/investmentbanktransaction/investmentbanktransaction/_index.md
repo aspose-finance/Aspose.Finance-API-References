@@ -1,14 +1,14 @@
 ---
-title: InvestmentBankTransaction.InvestmentBankTransaction
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentBankTransaction constructeur. Initialiseert een nieuw exemplaar vanInvestmentBankTransaction klasse.
+title: "InvestmentBankTransaction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InvestmentBankTransactionaspose.finance.ofx.investment/investmentbanktransaction klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentbanktransaction/investmentbanktransaction/
 ---
 ## InvestmentBankTransaction constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentBankTransaction`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InvestmentBankTransaction`](../../investmentbanktransaction) klasse.
 
 ```csharp
 public InvestmentBankTransaction()
@@ -16,8 +16,8 @@ public InvestmentBankTransaction()
 
 ### Zie ook
 
-* class [InvestmentBankTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentBankTransaction](../../investmentbanktransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentbanktransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

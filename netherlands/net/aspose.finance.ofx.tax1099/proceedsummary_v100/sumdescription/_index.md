@@ -1,14 +1,14 @@
 ---
-title: ProceedSummary_V100.SumDescription
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProceedSummary_V100 eigendom. Haalt of stelt de beschrijving van gerapporteerde overzichtstransacties in.
+title: "SomBeschrijving"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de beschrijving van gerapporteerde samenvattings‑transacties in."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx.tax1099/proceedsummary_v100/sumdescription/
 ---
 ## ProceedSummary_V100.SumDescription property
 
-Haalt of stelt de beschrijving van gerapporteerde overzichtstransacties in.
+Haalt of stelt de beschrijving van gerapporteerde samenvattings‑transacties in.
 
 ```csharp
 public string SumDescription { get; set; }
@@ -16,8 +16,8 @@ public string SumDescription { get; set; }
 
 ### Zie ook
 
-* class [ProceedSummary_V100](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100/)
-* montage [Aspose.Finance](../../../)
+* class [ProceedSummary_V100](../../proceedsummary_v100)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../proceedsummary_v100)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

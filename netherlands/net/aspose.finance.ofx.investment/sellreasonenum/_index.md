@@ -1,30 +1,30 @@
 ---
-title: Enum SellReasonEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.SellReasonEnum opsomming. Verkoop reden opsomming.
+title: "SellReasonEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Verkoopreden enum."
 type: docs
 weight: 3530
 url: /nl/net/aspose.finance.ofx.investment/sellreasonenum/
 ---
 ## SellReasonEnum enumeration
 
-Verkoop reden opsomming.
+Verkoopreden enum.
 
 ```csharp
 public enum SellReasonEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| CALL | `0` | De schuld is opgevraagd. |
-| MATURITY | `1` | De schuld is op vervaldag gekomen. |
-| SELL | `2` | De schuld is verkocht. |
+| CALL | `0` | De schuld werd afgelost. |
+| MATURITY | `1` | De schuld bereikte de vervaldatum. |
+| SELL | `2` | De schuld werd verkocht. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

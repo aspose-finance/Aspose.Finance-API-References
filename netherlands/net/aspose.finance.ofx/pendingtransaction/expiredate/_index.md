@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.ExpireDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransaction eigendom. Haalt of stelt de datum in waarop de inhouding op deze transactie vervalt. Alleen geldig voor TransactionType is HOLD.
+title: "ExpireDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft de datum terug waarop de hold op deze transactie verloopt of stelt deze in. Alleen geldig wanneer TransactionType HOLD is."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx/pendingtransaction/expiredate/
 ---
 ## PendingTransaction.ExpireDate property
 
-Haalt of stelt de datum in waarop de inhouding op deze transactie vervalt. Alleen geldig voor TransactionType is HOLD.
+Geeft de datum terug waarop de hold op deze transactie verloopt of stelt deze in. Alleen geldig wanneer TransactionType HOLD is.
 
 ```csharp
 public string ExpireDate { get; set; }
@@ -16,8 +16,8 @@ public string ExpireDate { get; set; }
 
 ### Zie ook
 
-* class [PendingTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: AccountRequest.AccountRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountRequest constructeur. Initialiseert een nieuw exemplaar vanAccountRequest klasse.
+title: "AccountRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de AccountRequestaspose.finance.ofx.signup/accountrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.signup/accountrequest/accountrequest/
 ---
 ## AccountRequest constructor
 
-Initialiseert een nieuw exemplaar van[`AccountRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`AccountRequest`](../../accountrequest) klasse.
 
 ```csharp
 public AccountRequest()
@@ -16,8 +16,8 @@ public AccountRequest()
 
 ### Zie ook
 
-* class [AccountRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../accountrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AccountRequest](../../accountrequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../accountrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: ContextEntity.DimensionMemberList
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContextEntity eigendom. Haalt de lijst met dimensieleden op die is gedefinieerd in segment.
+title: "DimensionMemberList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de dimensielidlijst op die gedefinieerd is in segment."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.xbrl/contextentity/dimensionmemberlist/
 ---
 ## ContextEntity.DimensionMemberList property
 
-Haalt de lijst met dimensieleden op die is gedefinieerd in segment.
+Haalt de dimensielidlijst op die gedefinieerd is in segment.
 
 ```csharp
 public List<DimensionMember> DimensionMemberList { get; }
@@ -16,9 +16,9 @@ public List<DimensionMember> DimensionMemberList { get; }
 
 ### Zie ook
 
-* class [DimensionMember](../../dimensionmember/)
-* class [ContextEntity](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextentity/)
-* montage [Aspose.Finance](../../../)
+* class [DimensionMember](../../dimensionmember)
+* class [ContextEntity](../../contextentity)
+* namespace [Aspose.Finance.Xbrl](../../contextentity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,6 +1,6 @@
 ---
-title: Aspose.Finance.Ofx.BillerDelivery
-second_title: Aspose.Finance voor .NET API-referentie
+title: "Aspose.Finance.Ofx.BillerDelivery"
+second_title: "Aspose.Finance voor .NET API-referentie"
 description: 
 type: docs
 weight: 40
@@ -10,55 +10,55 @@ url: /nl/net/aspose.finance.ofx.billerdelivery/
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [BillDetailRow](./billdetailrow/) | Rekening detail rijklasse. |
-| [BillDetailTable](./billdetailtable/) | Met de factuurdetailtabel kunnen factuurafzenders op een flexibele manier tabelgegevens naar de klant sturen. De tabel kan telefoongesprekken van een telefoonrekening bevatten, of elektriciteitsmeterstanden voor een energierekening. |
-| [BillPaymentStatus](./billpaymentstatus/) | Factuurstatusklasse. |
-| [BillPaymentStatusCounts](./billpaymentstatuscounts/) | Bill Payment Status Counts class. |
-| [BillStatus](./billstatus/) | Factuurstatusklasse. |
-| [BillStatusCounts](./billstatuscounts/) | Factuurstatus telt klasse. |
-| [BillStatusModRequest](./billstatusmodrequest/) | Wijzigingsverzoek klasse factuurstatus. |
-| [BillStatusModResponse](./billstatusmodresponse/) | Antwoordklasse wijziging factuurstatus. |
-| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest/) | Factuurstatus wijziging transactie aanvraag klasse. |
-| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse/) | Factuurstatus wijziging transactie responsklasse. |
-| [BillTableStructureRequest](./billtablestructurerequest/) | Aanvraag klasse tabelstructuur. |
-| [BillTableStructureResponse](./billtablestructureresponse/) | Antwoordklasse tabelstructuur. |
-| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest/) | Factuurtabelstructuur transactieaanvraag klasse. |
-| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse/) | Factuurtabel structuur transactie responsklasse. |
-| [ColumnDefinition](./columndefinition/) | Kolomdefinitie klasse. |
-| [PresentmentBillInfo](./presentmentbillinfo/) | Factuurinformatie klasse. |
-| [PresentmentCounts](./presentmentcounts/) | Bill Counts-klasse. |
-| [PresentmentDeliveryId](./presentmentdeliveryid/) | Deze klasse identificeert een rekeningafleveringsinstantie en geeft aan wanneer de rekening is gezien. |
-| [PresentmentDetail](./presentmentdetail/) | Presentatie detailklasse. |
-| [PresentmentDetailRequest](./presentmentdetailrequest/) | Rekening detail verzoek klasse. |
-| [PresentmentDetailResponse](./presentmentdetailresponse/) | Antwoordklasse factuurdetails. |
-| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest/) | Rekening detail transactie verzoek klasse. |
-| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse/) | Factuur detail transactie antwoordklasse. |
-| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest/) | Transactieaanvraagklasse groepsrekeninginformatie. Deze klasse geeft aan of de client accountgegevens opvraagt voor een enkele gebruiker of een groep gebruikers. |
-| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse/) | Groepsaccountinformatie transactieresponsklasse. |
-| [PresentmentListRequest](./presentmentlistrequest/) | Factuurlijst verzoekklasse. De klant vraagt rekeningen op bij een rekeninguitgever op datumbereik. |
-| [PresentmentListResponse](./presentmentlistresponse/) | Factuurlijst antwoordklasse. |
-| [PresentmentListTransactionRequest](./presentmentlisttransactionrequest/) | Factuurlijst transactieaanvraagklasse. |
-| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse/) | Factuurlijst transactie responsklasse. |
-| [PresentmentMailRequest](./presentmentmailrequest/) | Bill presenting mail verzoek klasse. |
-| [PresentmentMailResponse](./presentmentmailresponse/) | Bill presentatie mail antwoordklasse. |
-| [PresentmentMailSyncRequest](./presentmentmailsyncrequest/) | Bill presentatie e-mailsynchronisatie aanvraag klasse. |
-| [PresentmentMailSyncResponse](./presentmentmailsyncresponse/) | Bill presentment mail synchronisatie antwoordklasse. |
-| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest/) | Rekening presentatie mail transactie verzoek class. |
-| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse/) | Factuurpresentatie mailtransactie responsklasse. |
-| [PresentmentNotifyRequest](./presentmentnotifyrequest/) | Verzoek om bezorgingsbericht klasse. |
-| [PresentmentNotifyResponse](./presentmentnotifyresponse/) | Reactieklasse bezorgingsmelding. |
-| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest/) | Transactieverzoek klasse leveringsmelding. |
-| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse/) | Transactie responsklasse bezorgingsmelding. |
-| [StatementImage](./statementimage/) | De klasse biedt een of meer URL's die verwijzen naar een volledig gerenderde afbeelding van de rekening, in HTML. |
-## Opsomming
+| [BillDetailRow](./billdetailrow) | Factuurdetailrij klasse. |
+| [BillDetailTable](./billdetailtable) | De factuurdetailtabel stelt facturatoren in staat om tabelgegevens naar de klant te sturen op een flexibele manier. De tabel kan telefoongesprekken van een telefoonrekening bevatten, of elektriciteitsmeterstanden voor een nutsrekening. |
+| [BillPaymentStatus](./billpaymentstatus) | Factuurbetalingsstatusklasse. |
+| [BillPaymentStatusCounts](./billpaymentstatuscounts) | Factuurbetalingsstatusaantallenklasse. |
+| [BillStatus](./billstatus) | Factuurstatusklasse. |
+| [BillStatusCounts](./billstatuscounts) | Factuurstatusaantallenklasse. |
+| [BillStatusModRequest](./billstatusmodrequest) | Factuurstatuswijzigingsverzoekklasse. |
+| [BillStatusModResponse](./billstatusmodresponse) | Factuurstatuswijzigingsresponsklasse. |
+| [BillStatusModTransactionRequest](./billstatusmodtransactionrequest) | Factuurstatuswijzigingstransactieverzoekklasse. |
+| [BillStatusModTransactionResponse](./billstatusmodtransactionresponse) | Factuurstatuswijzigingstransactieresponsklasse. |
+| [BillTableStructureRequest](./billtablestructurerequest) | Tabelstructuurverzoekklasse. |
+| [BillTableStructureResponse](./billtablestructureresponse) | Tabelstructuurresponsklasse. |
+| [BillTableStructureTransactionRequest](./billtablestructuretransactionrequest) | Factuurtabelstructuurtransactieverzoekklasse. |
+| [BillTableStructureTransactionResponse](./billtablestructuretransactionresponse) | Factuurtabelstructuurtransactieresponsklasse. |
+| [ColumnDefinition](./columndefinition) | Kolomdefinitieklasse. |
+| [PresentmentBillInfo](./presentmentbillinfo) | Factuurinformatieklasse. |
+| [PresentmentCounts](./presentmentcounts) | Factuuraantallenklasse. |
+| [PresentmentDeliveryId](./presentmentdeliveryid) | Deze klasse identificeert een factuurleveringsinstantie en suggereert wanneer de factuur werd gezien. |
+| [PresentmentDetail](./presentmentdetail) | Presentatiedetailklasse. |
+| [PresentmentDetailRequest](./presentmentdetailrequest) | Factuurdetailverzoekklasse. |
+| [PresentmentDetailResponse](./presentmentdetailresponse) | Factuurdetailresponsklasse. |
+| [PresentmentDetailTransactionRequest](./presentmentdetailtransactionrequest) | Factuurdetailtransactieverzoekklasse. |
+| [PresentmentDetailTransactionResponse](./presentmentdetailtransactionresponse) | Factuurdetailtransactieresponsklasse. |
+| [PresentmentGroupAccountInfoTransactionRequest](./presentmentgroupaccountinfotransactionrequest) | Groepsaccountinformatie-transactieverzoekklasse. Deze klasse specificeert of de client accountinformatie aanvraagt voor een enkele gebruiker of een groep gebruikers. |
+| [PresentmentGroupAccountInfoTransactionResponse](./presentmentgroupaccountinfotransactionresponse) | Groepsaccountinformatie-transactieresponsklasse. |
+| [PresentmentListRequest](./presentmentlistrequest) | Factuurlijstverzoekklasse. De client vraagt facturen op bij een factuuruitgever op basis van een datumbereik. |
+| [PresentmentListResponse](./presentmentlistresponse) | Factuurlijst responsklasse. |
+| [PresentmentListTransactionRequest](./presentmentlisttransactionrequest) | Factuurlijst transactieaanvraagklasse. |
+| [PresentmentListTransactionResponse](./presentmentlisttransactionresponse) | Factuurlijst transactie responsklasse. |
+| [PresentmentMailRequest](./presentmentmailrequest) | Factuurpresentatie e-mail aanvraagklasse. |
+| [PresentmentMailResponse](./presentmentmailresponse) | Factuurpresentatie e-mail responsklasse. |
+| [PresentmentMailSyncRequest](./presentmentmailsyncrequest) | Factuurpresentatie e-mail synchronisatie aanvraagklasse. |
+| [PresentmentMailSyncResponse](./presentmentmailsyncresponse) | Factuurpresentatie e-mail synchronisatie responsklasse. |
+| [PresentmentMailTransactionRequest](./presentmentmailtransactionrequest) | Factuurpresentatie e-mail transactieaanvraagklasse. |
+| [PresentmentMailTransactionResponse](./presentmentmailtransactionresponse) | Factuurpresentatie e-mail transactie responsklasse. |
+| [PresentmentNotifyRequest](./presentmentnotifyrequest) | Bezorgingsmelding aanvraagklasse. |
+| [PresentmentNotifyResponse](./presentmentnotifyresponse) | Bezorgingsmelding responsklasse. |
+| [PresentmentNotifyTransactionRequest](./presentmentnotifytransactionrequest) | Bezorgingsmelding transactieaanvraagklasse. |
+| [PresentmentNotifyTransactionResponse](./presentmentnotifytransactionresponse) | Bezorgingsmelding transactie responsklasse. |
+| [StatementImage](./statementimage) | De klasse biedt één of meer URL's die verwijzen naar een volledig gerenderde afbeelding van de factuur, in HTML. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum/) | Factuurstatuscode enum. |
-| [BillStatusCodeEnum](./billstatuscodeenum/) | Factuurstatuscode opsomming. |
-| [BillTypeEnum](./billtypeenum/) | Bill type opsomming. |
-| [StatusModByEnum](./statusmodbyenum/) | Status gewijzigd door enum. |
+| [BillPaymentStatusCodeEnum](./billpaymentstatuscodeenum) | Factuurbetalingsstatuscode enum. |
+| [BillStatusCodeEnum](./billstatuscodeenum) | Factuurstatuscode enum. |
+| [BillTypeEnum](./billtypeenum) | Factuurtype enum. |
+| [StatusModByEnum](./statusmodbyenum) | Status gewijzigd door enum. |
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

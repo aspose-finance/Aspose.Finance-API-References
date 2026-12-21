@@ -1,14 +1,14 @@
 ---
-title: PresentmentAccount.PayeeId
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentAccount eigendom. Haalt de identificatie van de begunstigde op of stelt deze in. Identificeert deze Biller bij de Payment provider van de gebruiker.
+title: "PayeeId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de identificatie van de begunstigde in. Identificeert deze Biller bij de Payment provider van de gebruiker."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/presentmentaccount/payeeid/
 ---
 ## PresentmentAccount.PayeeId property
 
-Haalt de identificatie van de begunstigde op of stelt deze in. Identificeert deze Biller bij de Payment provider van de gebruiker.
+Haalt de begunstigde‑identificatie op of stelt deze in. Identificeert deze facturist bij de betalingsprovider van de gebruiker.
 
 ```csharp
 public string PayeeId { get; set; }
@@ -16,8 +16,8 @@ public string PayeeId { get; set; }
 
 ### Zie ook
 
-* class [PresentmentAccount](../)
-* naamruimte [Aspose.Finance.Ofx](../../presentmentaccount/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentAccount](../../presentmentaccount)
+* namespace [Aspose.Finance.Ofx](../../presentmentaccount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

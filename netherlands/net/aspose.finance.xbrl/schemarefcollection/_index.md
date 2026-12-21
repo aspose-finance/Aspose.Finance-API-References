@@ -1,14 +1,14 @@
 ---
-title: Class SchemaRefCollection
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.SchemaRefCollection klas. Verzameling van schemareferenties.
+title: "SchemaRefCollection"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Collectie van schemareferenties."
 type: docs
 weight: 8070
 url: /nl/net/aspose.finance.xbrl/schemarefcollection/
 ---
 ## SchemaRefCollection class
 
-Verzameling van schemareferenties.
+Collectie van schemareferenties.
 
 ```csharp
 public class SchemaRefCollection : IEnumerable<SchemaRef>
@@ -18,21 +18,21 @@ public class SchemaRefCollection : IEnumerable<SchemaRef>
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Count](../../aspose.finance.xbrl/schemarefcollection/count/) { get; } | Het aantal schemareferenties in deze verzameling. |
-| [Item](../../aspose.finance.xbrl/schemarefcollection/item/) { get; } | Krijgt de[`SchemaRef`](../schemaref/) item op de opgegeven index in de collectie. |
+| [Count](../../aspose.finance.xbrl/schemarefcollection/count) { get; } | Het aantal schemareferenties in deze collectie. |
+| [Item](../../aspose.finance.xbrl/schemarefcollection/item) { get; } | Verkrijgt het [`SchemaRef`](../schemaref)-item op de opgegeven index in de collectie. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add)(string, string) | Voeg een[`SchemaRef`](../schemaref/)naar de collectie. |
-| [Add](../../aspose.finance.xbrl/schemarefcollection/add/#add_1)(string, string, string) | Voeg een[`SchemaRef`](../schemaref/)naar de collectie. |
-| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator/)() | Retourneert een enumerator die de verzameling herhaalt. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add)(string, string) | Voeg een [`SchemaRef`](../schemaref) toe aan de collectie. |
+| [Add](../../aspose.finance.xbrl/schemarefcollection/add#add_1)(string, string, string) | Voeg een [`SchemaRef`](../schemaref) toe aan de collectie. |
+| [GetEnumerator](../../aspose.finance.xbrl/schemarefcollection/getenumerator)() | Retourneert een enumerator die door de collectie iterereert. |
 
 ### Zie ook
 
-* class [SchemaRef](../schemaref/)
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* class [SchemaRef](../schemaref)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

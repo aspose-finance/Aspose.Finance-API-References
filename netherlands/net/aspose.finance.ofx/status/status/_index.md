@@ -1,14 +1,14 @@
 ---
-title: Status.Status
-second_title: Aspose.Finance voor .NET API-referentie
-description: Status constructeur. Initialiseert een nieuw exemplaar vanStatus klasse.
+title: "Status"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Statusaspose.finance.ofx/status class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/status/status/
 ---
 ## Status constructor
 
-Initialiseert een nieuw exemplaar van[`Status`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Status`](../../status) class.
 
 ```csharp
 public Status()
@@ -16,8 +16,8 @@ public Status()
 
 ### Zie ook
 
-* class [Status](../)
-* naamruimte [Aspose.Finance.Ofx](../../status/)
-* montage [Aspose.Finance](../../../)
+* class [Status](../../status)
+* namespace [Aspose.Finance.Ofx](../../status)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

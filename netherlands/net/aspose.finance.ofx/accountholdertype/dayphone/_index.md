@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.DayPhone
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountHolderType eigendom. Krijgt of stelt het telefoonnummer overdag in.
+title: "Dagtelefoon"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het dagtelefoonnummer op of stelt dit in."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.ofx/accountholdertype/dayphone/
 ---
 ## AccountHolderType.DayPhone property
 
-Krijgt of stelt het telefoonnummer overdag in.
+Haalt het dagtelefoonnummer op of stelt dit in.
 
 ```csharp
 public string DayPhone { get; set; }
@@ -16,8 +16,8 @@ public string DayPhone { get; set; }
 
 ### Zie ook
 
-* class [AccountHolderType](../)
-* naamruimte [Aspose.Finance.Ofx](../../accountholdertype/)
-* montage [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

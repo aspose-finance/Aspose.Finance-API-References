@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.PresentmentBillInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentBillInfo constructeur. Initialiseert een nieuw exemplaar vanPresentmentBillInfo klasse.
+title: "PresentmentBillInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PresentmentBillInfoaspose.finance.ofx.billerdelivery/presentmentbillinfo klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/presentmentbillinfo/
 ---
 ## PresentmentBillInfo constructor
 
-Initialiseert een nieuw exemplaar van[`PresentmentBillInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`PresentmentBillInfo`](../../presentmentbillinfo) klasse.
 
 ```csharp
 public PresentmentBillInfo()
@@ -16,8 +16,8 @@ public PresentmentBillInfo()
 
 ### Zie ook
 
-* class [PresentmentBillInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

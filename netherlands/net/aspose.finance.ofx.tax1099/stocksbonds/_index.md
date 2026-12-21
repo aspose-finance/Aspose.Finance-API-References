@@ -1,36 +1,36 @@
 ---
-title: Class StocksBonds
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Tax1099.StocksBonds klas. Aandelen obligaties etc.
+title: "StocksBonds"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Aandelen obligaties enz."
 type: docs
 weight: 6010
 url: /nl/net/aspose.finance.ofx.tax1099/stocksbonds/
 ---
 ## StocksBonds class
 
-Aandelen, obligaties, etc.
+Aandelen, obligaties, enz.
 
 ```csharp
 public class StocksBonds
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StocksBonds](stocksbonds/)() | Initialiseert een nieuw exemplaar van`StocksBonds` klasse. |
+| [StocksBonds](stocksbonds)() | Initialiseert een nieuw exemplaar van de [`StocksBonds`](../stocksbonds) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount/) { get; set; } | Krijgt of stelt het aantal aandelen, obligaties, enz. in. |
-| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross/) { get; set; } | Krijgt of bepaalt de bruto-opbrengst. |
-| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/) { get; set; } | Krijgt of bepaalt de bruto-opbrengst verminderd met commissies en optiepremies. |
+| [StockBondAmount](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondamount) { get; set; } | Haalt op of stelt de hoeveelheid aandelen, obligaties, enz. in. |
+| [StockBondGross](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgross) { get; set; } | Haalt op of stelt de bruto-opbrengst in. |
+| [StockBondGrossLess](../../aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless) { get; set; } | Haalt op of stelt de bruto-opbrengst minus commissies en optiepremies in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../aspose.finance.ofx.tax1099)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,36 +1,36 @@
 ---
-title: Class LoanAccount
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanAccount klas. Open Financial Exchange gebruikt de leningsrekening om een leningsrekening bij een financiële instelling te identificeren. De klasse bevat voldoende informatie om een rekening op unieke wijze te identificeren met het oog op het downloaden van verklaringen en het overmaken van geld.
+title: "LoanAccount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Open Financial Exchange gebruikt de Leningrekening om een leningrekening te identificeren bij een financiële instelling. De klasse bevat voldoende informatie om een rekening uniek te identificeren voor het doel van afschriftdownload en geldoverdracht."
 type: docs
 weight: 4030
 url: /nl/net/aspose.finance.ofx/loanaccount/
 ---
 ## LoanAccount class
 
-Open Financial Exchange gebruikt de leningsrekening om een leningsrekening bij een financiële instelling te identificeren. De klasse bevat voldoende informatie om een rekening op unieke wijze te identificeren met het oog op het downloaden van verklaringen en het overmaken van geld.
+Open Financial Exchange gebruikt de Leningrekening om een leningrekening te identificeren bij een financiële instelling. De klasse bevat voldoende informatie om een rekening uniek te identificeren voor het doel van afschriftdownload en geldoverdracht.
 
 ```csharp
 public class LoanAccount : AbstractAccount
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanAccount](loanaccount/)() | Initialiseert een nieuw exemplaar van`LoanAccount` klasse. |
+| [LoanAccount](loanaccount)() | Initialiseert een nieuw exemplaar van de [`LoanAccount`](../loanaccount) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanAccountId](../../aspose.finance.ofx/loanaccount/loanaccountid/) { get; set; } | Krijgt of stelt de account-ID in. |
-| [LoanAccountType](../../aspose.finance.ofx/loanaccount/loanaccounttype/) { get; set; } | Haalt het accounttype op of stelt het in. |
+| [LoanAccountId](../../aspose.finance.ofx/loanaccount/loanaccountid) { get; set; } | Haalt of stelt de account-id in. |
+| [LoanAccountType](../../aspose.finance.ofx/loanaccount/loanaccounttype) { get; set; } | Haalt of stelt het accounttype in. |
 
 ### Zie ook
 
-* class [AbstractAccount](../abstractaccount/)
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* class [AbstractAccount](../abstractaccount)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

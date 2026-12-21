@@ -1,14 +1,14 @@
 ---
-title: BankAccountInfo.MaturityDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: BankAccountInfo eigendom. Haalt of stelt de vervaldatum voor de CD in is alleen van toepassing op CDaccounts.
+title: "MaturityDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de vervaldatum in voor de CD, alleen van toepassing op CD-rekeningen."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/bankaccountinfo/maturitydate/
 ---
 ## BankAccountInfo.MaturityDate property
 
-Haalt of stelt de vervaldatum voor de CD in, is alleen van toepassing op CD-accounts.
+Haalt de vervaldatum voor de CD in, alleen van toepassing op CD-rekeningen.
 
 ```csharp
 public string MaturityDate { get; set; }
@@ -16,8 +16,8 @@ public string MaturityDate { get; set; }
 
 ### Zie ook
 
-* class [BankAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../bankaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BankAccountInfo](../../bankaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../bankaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

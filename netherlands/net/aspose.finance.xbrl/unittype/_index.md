@@ -1,29 +1,29 @@
 ---
-title: Enum UnitType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Xbrl.UnitType opsomming. Het eenheidstype enum.
+title: "UnitType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De eenheid‑type‑enum."
 type: docs
 weight: 8120
 url: /nl/net/aspose.finance.xbrl/unittype/
 ---
 ## UnitType enumeration
 
-Het eenheidstype enum.
+De eenheid‑type‑enum.
 
 ```csharp
 public enum UnitType
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
-| Measure | `0` | Type maatregel. |
-| Divide | `1` | Deeltype. |
+| Measure | `0` | Meettype. |
+| Divide | `1` | Verdelings-type. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Xbrl](../../aspose.finance.xbrl/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Xbrl](../../aspose.finance.xbrl)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

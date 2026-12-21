@@ -1,14 +1,14 @@
 ---
-title: SignonInfo.AuthTokenInfoUrl
-second_title: Aspose.Finance voor .NET API-referentie
-description: SignonInfo eigendom. Haalt of stelt de URL in waar AUTHTOKENinformatie wordt verstrekt door de instelling die de OFXserver beheert.
+title: "AuthTokenInfoUrl"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de URL in waar AUTHTOKEN-informatie wordt verstrekt door de instelling die de OFX-server beheert."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/signoninfo/authtokeninfourl/
 ---
 ## SignonInfo.AuthTokenInfoUrl property
 
-Haalt of stelt de URL in waar AUTHTOKEN-informatie wordt verstrekt door de instelling die de OFX-server beheert.
+Geeft of stelt de URL in waar AUTHTOKEN-informatie wordt verstrekt door de instelling die de OFX-server beheert.
 
 ```csharp
 public string AuthTokenInfoUrl { get; set; }
@@ -16,8 +16,8 @@ public string AuthTokenInfoUrl { get; set; }
 
 ### Zie ook
 
-* class [SignonInfo](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../signoninfo/)
-* montage [Aspose.Finance](../../../)
+* class [SignonInfo](../../signoninfo)
+* namespace [Aspose.Finance.Ofx.Profile](../../signoninfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

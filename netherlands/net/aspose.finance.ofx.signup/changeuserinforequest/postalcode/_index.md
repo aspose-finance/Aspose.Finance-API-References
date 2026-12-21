@@ -1,14 +1,14 @@
 ---
-title: ChangeUserInfoRequest.PostalCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: ChangeUserInfoRequest eigendom. Krijgt of stelt de postcode in.
+title: "Postcode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de postcode op of stelt deze in."
 type: docs
 weight: 130
 url: /nl/net/aspose.finance.ofx.signup/changeuserinforequest/postalcode/
 ---
 ## ChangeUserInfoRequest.PostalCode property
 
-Krijgt of stelt de postcode in.
+Haalt de postcode op of stelt deze in.
 
 ```csharp
 public string PostalCode { get; set; }
@@ -16,8 +16,8 @@ public string PostalCode { get; set; }
 
 ### Zie ook
 
-* class [ChangeUserInfoRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Signup](../../changeuserinforequest/)
-* montage [Aspose.Finance](../../../)
+* class [ChangeUserInfoRequest](../../changeuserinforequest)
+* namespace [Aspose.Finance.Ofx.Signup](../../changeuserinforequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

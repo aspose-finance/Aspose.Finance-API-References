@@ -1,14 +1,14 @@
 ---
-title: Unit.Unit
-second_title: Aspose.Finance voor .NET API-referentie
-description: Unit constructeur. Initialiseert een nieuw exemplaar van hetUnit klasse.
+title: "Unit"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de Unitaspose.finance.xbrl/unit klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/unit/unit/
 ---
 ## Unit constructor
 
-Initialiseert een nieuw exemplaar van het[`Unit`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Unit`](../../unit) klasse.
 
 ```csharp
 public Unit(UnitType type)
@@ -20,9 +20,9 @@ public Unit(UnitType type)
 
 ### Zie ook
 
-* enum [UnitType](../../unittype/)
-* class [Unit](../)
-* naamruimte [Aspose.Finance.Xbrl](../../unit/)
-* montage [Aspose.Finance](../../../)
+* enum [UnitType](../../unittype)
+* class [Unit](../../unit)
+* namespace [Aspose.Finance.Xbrl](../../unit)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

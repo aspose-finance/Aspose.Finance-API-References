@@ -1,31 +1,31 @@
 ---
-title: Enum SubAccountEnum
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.SubAccountEnum opsomming. Type subaccount enum.
+title: "SubAccountEnum"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Subaccounttype enum."
 type: docs
 weight: 3570
 url: /nl/net/aspose.finance.ofx.investment/subaccountenum/
 ---
 ## SubAccountEnum enumeration
 
-Type subaccount enum.
+Subaccounttype enum.
 
 ```csharp
 public enum SubAccountEnum
 ```
 
-### Waarden
+### Values
 
-| Naam | Waarde | Beschrijving |
+| Naam | Value | Beschrijving |
 | --- | --- | --- |
 | CASH | `0` | Contant |
 | MARGIN | `1` | Marge |
-| SHORT | `2` | Kort |
-| OTHER | `3` | Andere |
+| SHORT | `2` | Short |
+| OTHER | `3` | Overig |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

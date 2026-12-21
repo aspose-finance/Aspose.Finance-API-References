@@ -1,7 +1,7 @@
 ---
-title: QualifiedName.ToString
-second_title: Aspose.Finance voor .NET API-referentie
-description: QualifiedName methode. Haal het object op als string.
+title: "ToString"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haal het object op als string."
 type: docs
 weight: 70
 url: /nl/net/aspose.finance.xbrl/qualifiedname/tostring/
@@ -14,14 +14,14 @@ Haal het object op als string.
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De tekenreeks als namespace:localname.
+De string als namespace:localname.
 
 ### Zie ook
 
-* class [QualifiedName](../)
-* naamruimte [Aspose.Finance.Xbrl](../../qualifiedname/)
-* montage [Aspose.Finance](../../../)
+* class [QualifiedName](../../qualifiedname)
+* namespace [Aspose.Finance.Xbrl](../../qualifiedname)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

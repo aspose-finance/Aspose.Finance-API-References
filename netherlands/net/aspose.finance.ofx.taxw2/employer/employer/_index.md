@@ -1,14 +1,14 @@
 ---
-title: Employer.Employer
-second_title: Aspose.Finance voor .NET API-referentie
-description: Employer constructeur. Initialiseert een nieuw exemplaar vanEmployer klasse.
+title: "Werkgever"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de klasse Employeraspose.finance.ofx.taxw2/employer."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.taxw2/employer/employer/
 ---
 ## Employer constructor
 
-Initialiseert een nieuw exemplaar van[`Employer`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`Employer`](../../employer).
 
 ```csharp
 public Employer()
@@ -16,8 +16,8 @@ public Employer()
 
 ### Zie ook
 
-* class [Employer](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../employer/)
-* montage [Aspose.Finance](../../../)
+* class [Employer](../../employer)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../employer)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

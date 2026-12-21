@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.NextDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardClosing eigendom. Haalt de sluitingsdatum van het volgende afschrift op of stelt deze in.
+title: "NextDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de afsluitingsdatum van het volgende afschrift in."
 type: docs
 weight: 210
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardclosing/nextdate/
 ---
 ## CreditCardClosing.NextDate property
 
-Haalt de sluitingsdatum van het volgende afschrift op of stelt deze in.
+Haalt op of stelt de afsluitingsdatum van het volgende afschrift in.
 
 ```csharp
 public string NextDate { get; set; }
@@ -16,8 +16,8 @@ public string NextDate { get; set; }
 
 ### Zie ook
 
-* class [CreditCardClosing](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

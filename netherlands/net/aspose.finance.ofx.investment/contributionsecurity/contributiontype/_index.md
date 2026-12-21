@@ -1,14 +1,14 @@
 ---
-title: ContributionSecurity.ContributionType
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContributionSecurity eigendom. Krijgt of stelt de huidige contributietoewijzing in op Percentage of Bedrag.
+title: "ContributionType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de huidige bijdrage‑toewijzing in als Percentage of Bedrag."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.investment/contributionsecurity/contributiontype/
 ---
 ## ContributionSecurity.ContributionType property
 
-Krijgt of stelt de huidige contributietoewijzing in op Percentage of Bedrag.
+Haalt op of stelt de huidige bijdrage‑toewijzing in als Percentage of Bedrag.
 
 ```csharp
 public ContributionTypeEnum ContributionType { get; set; }
@@ -16,9 +16,9 @@ public ContributionTypeEnum ContributionType { get; set; }
 
 ### Zie ook
 
-* enum [ContributionTypeEnum](../../contributiontypeenum/)
-* class [ContributionSecurity](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../contributionsecurity/)
-* montage [Aspose.Finance](../../../)
+* enum [ContributionTypeEnum](../../contributiontypeenum)
+* class [ContributionSecurity](../../contributionsecurity)
+* namespace [Aspose.Finance.Ofx.Investment](../../contributionsecurity)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: Reinvest.SecurityId
-second_title: Aspose.Finance voor .NET API-referentie
-description: Reinvest eigendom. Haalt of stelt deSecurityId .
+title: "SecurityId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de SecurityIdaspose.finance.ofx.investment/reinvest/securityid op of stelt deze in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.investment/reinvest/securityid/
 ---
 ## Reinvest.SecurityId property
 
-Haalt of stelt de`SecurityId` .
+Haalt de `SecurityId` op of stelt deze in.
 
 ```csharp
 public SecurityId SecurityId { get; set; }
@@ -16,9 +16,9 @@ public SecurityId SecurityId { get; set; }
 
 ### Zie ook
 
-* class [SecurityId](../../../aspose.finance.ofx/securityid/)
-* class [Reinvest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../reinvest/)
-* montage [Aspose.Finance](../../../)
+* class [SecurityId](../../../aspose.finance.ofx/securityid)
+* class [Reinvest](../../reinvest)
+* namespace [Aspose.Finance.Ofx.Investment](../../reinvest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

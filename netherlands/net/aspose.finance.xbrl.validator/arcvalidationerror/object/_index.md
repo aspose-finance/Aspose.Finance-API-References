@@ -1,14 +1,14 @@
 ---
-title: ArcValidationError.Object
-second_title: Aspose.Finance voor .NET API-referentie
-description: ArcValidationError eigendom. Krijgt deArcobject met validatiefout.
+title: "Object"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het Arcaspose.finance.xbrl/arc‑object terug dat een validatiefout heeft."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.validator/arcvalidationerror/object/
 ---
 ## ArcValidationError.Object property
 
-Krijgt de[`Arc`](../../../aspose.finance.xbrl/arc/)object met validatiefout.
+Geeft het [`Arc`](../../../aspose.finance.xbrl/arc)‑object terug dat een validatiefout heeft.
 
 ```csharp
 public Arc Object { get; }
@@ -16,9 +16,9 @@ public Arc Object { get; }
 
 ### Zie ook
 
-* class [Arc](../../../aspose.finance.xbrl/arc/)
-* class [ArcValidationError](../)
-* naamruimte [Aspose.Finance.Xbrl.Validator](../../arcvalidationerror/)
-* montage [Aspose.Finance](../../../)
+* class [Arc](../../../aspose.finance.xbrl/arc)
+* class [ArcValidationError](../../arcvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../arcvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

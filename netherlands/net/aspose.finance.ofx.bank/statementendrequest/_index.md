@@ -1,37 +1,37 @@
 ---
-title: Class StatementEndRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.StatementEndRequest klas. Aanvraag eindafschrift class.
+title: "StatementEndRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afsluitende afschrift aanvraagklasse."
 type: docs
 weight: 630
 url: /nl/net/aspose.finance.ofx.bank/statementendrequest/
 ---
 ## StatementEndRequest class
 
-Aanvraag eindafschrift class.
+Afsluitende afschrift aanvraagklasse.
 
 ```csharp
 public class StatementEndRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [StatementEndRequest](statementendrequest/)() | Initialiseert een nieuw exemplaar van`StatementEndRequest` klasse. |
+| [StatementEndRequest](statementendrequest)() | Initialiseert een nieuw exemplaar van de klasse [`StatementEndRequest`](../statementendrequest) class. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom/) { get; set; } | Haalt of stelt de from van in[`BankAccount`](../../aspose.finance.ofx/bankaccount/) . |
-| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate/) { get; set; } | Haalt de einddatum van informatie over het afsluiten van de afschriften op of stelt deze in. |
-| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage/) { get; set; } | Haalt op of stelt in of gegevens voor afsluitende verklaringsafbeeldingen moeten worden opgenomen. |
-| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate/) { get; set; } | Haalt de startdatum op voor het afsluiten van de afschriften of stelt deze in. |
+| [BankAccountFrom](../../aspose.finance.ofx.bank/statementendrequest/bankaccountfrom) { get; set; } | Haalt op of stelt de afzender van [`BankAccount`](../../aspose.finance.ofx/bankaccount) in. |
+| [EndDate](../../aspose.finance.ofx.bank/statementendrequest/enddate) { get; set; } | Haalt op of stelt de einddatum van de afsluitingsinformatie van het afschrift in. |
+| [IncludeStatementImage](../../aspose.finance.ofx.bank/statementendrequest/includestatementimage) { get; set; } | Haalt op of stelt in of gegevens voor afsluitende afschriftafbeeldingen moeten worden opgenomen. |
+| [StartDate](../../aspose.finance.ofx.bank/statementendrequest/startdate) { get; set; } | Haalt op of stelt de startdatum voor de afsluitingsinformatie van het afschrift in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

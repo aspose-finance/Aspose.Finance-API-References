@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.State
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt de FIadresstatus op of stelt deze in.
+title: "State"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de FI-adresstatus in."
 type: docs
 weight: 150
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/state/
 ---
 ## ProfileResponse.State property
 
-Haalt de FI-adresstatus op of stelt deze in.
+Haalt op of stelt de FI-adresstatus in.
 
 ```csharp
 public string State { get; set; }
@@ -16,8 +16,8 @@ public string State { get; set; }
 
 ### Zie ook
 
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

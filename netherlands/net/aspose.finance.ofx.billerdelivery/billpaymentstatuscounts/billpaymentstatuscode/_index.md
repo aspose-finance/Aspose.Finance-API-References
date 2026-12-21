@@ -1,14 +1,14 @@
 ---
-title: BillPaymentStatusCounts.BillPaymentStatusCode
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillPaymentStatusCounts eigendom. Ontvangt of stelt de statuscode van de factuurbetaling in.
+title: "BillPaymentStatusCode"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de betalingsstatuscode van de factuur in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/billpaymentstatuscounts/billpaymentstatuscode/
 ---
 ## BillPaymentStatusCounts.BillPaymentStatusCode property
 
-Ontvangt of stelt de statuscode van de factuurbetaling in.
+Haalt op of stelt de betalingsstatuscode van de factuur in.
 
 ```csharp
 public BillPaymentStatusCodeEnum BillPaymentStatusCode { get; set; }
@@ -16,9 +16,9 @@ public BillPaymentStatusCodeEnum BillPaymentStatusCode { get; set; }
 
 ### Zie ook
 
-* enum [BillPaymentStatusCodeEnum](../../billpaymentstatuscodeenum/)
-* class [BillPaymentStatusCounts](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatuscounts/)
-* montage [Aspose.Finance](../../../)
+* enum [BillPaymentStatusCodeEnum](../../billpaymentstatuscodeenum)
+* class [BillPaymentStatusCounts](../../billpaymentstatuscounts)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billpaymentstatuscounts)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

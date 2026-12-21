@@ -1,14 +1,14 @@
 ---
-title: LoanMailRequest.LoanMailRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanMailRequest constructeur. Initialiseert een nieuw exemplaar vanLoanMailRequest klasse.
+title: "LoanMailRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van LoanMailRequestaspose.finance.ofx.loan/loanmailrequest klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.loan/loanmailrequest/loanmailrequest/
 ---
 ## LoanMailRequest constructor
 
-Initialiseert een nieuw exemplaar van[`LoanMailRequest`](../) klasse.
+Initialiseert een nieuw exemplaar van [`LoanMailRequest`](../../loanmailrequest) klasse.
 
 ```csharp
 public LoanMailRequest()
@@ -16,8 +16,8 @@ public LoanMailRequest()
 
 ### Zie ook
 
-* class [LoanMailRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanmailrequest/)
-* montage [Aspose.Finance](../../../)
+* class [LoanMailRequest](../../loanmailrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanmailrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

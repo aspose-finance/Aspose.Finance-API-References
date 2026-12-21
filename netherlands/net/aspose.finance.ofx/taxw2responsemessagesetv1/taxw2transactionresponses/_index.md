@@ -1,14 +1,14 @@
 ---
-title: TaxW2ResponseMessageSetV1.TaxW2TransactionResponses
-second_title: Aspose.Finance voor .NET API-referentie
-description: TaxW2ResponseMessageSetV1 eigendom. Haalt of stelt de collectie vanTaxW2TransactionResponse .
+title: "TaxW2TransactionResponses"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de collectie van TaxW2TransactionResponseaspose.finance.ofx.taxw2/taxw2transactionresponse."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/taxw2responsemessagesetv1/taxw2transactionresponses/
 ---
 ## TaxW2ResponseMessageSetV1.TaxW2TransactionResponses property
 
-Haalt of stelt de collectie van[`TaxW2TransactionResponse`](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse/) .
+Haalt op of stelt de collectie van [`TaxW2TransactionResponse`](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse).
 
 ```csharp
 public List<TaxW2TransactionResponse> TaxW2TransactionResponses { get; set; }
@@ -16,9 +16,9 @@ public List<TaxW2TransactionResponse> TaxW2TransactionResponses { get; set; }
 
 ### Zie ook
 
-* class [TaxW2TransactionResponse](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse/)
-* class [TaxW2ResponseMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [TaxW2TransactionResponse](../../../aspose.finance.ofx.taxw2/taxw2transactionresponse)
+* class [TaxW2ResponseMessageSetV1](../../taxw2responsemessagesetv1)
+* namespace [Aspose.Finance.Ofx](../../taxw2responsemessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

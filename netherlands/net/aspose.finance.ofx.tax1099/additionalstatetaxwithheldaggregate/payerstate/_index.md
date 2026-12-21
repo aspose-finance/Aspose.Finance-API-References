@@ -1,14 +1,14 @@
 ---
-title: AdditionalStateTaxWithheldAggregate.PayerState
-second_title: Aspose.Finance voor .NET API-referentie
-description: AdditionalStateTaxWithheldAggregate eigendom. Krijgt of stelt de staatscode van de betaler in.
+title: "BetalerStaat"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de staatcode van de betaler op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.tax1099/additionalstatetaxwithheldaggregate/payerstate/
 ---
 ## AdditionalStateTaxWithheldAggregate.PayerState property
 
-Krijgt of stelt de staatscode van de betaler in.
+Haalt of stelt de staatcode van de betaler in.
 
 ```csharp
 public string PayerState { get; set; }
@@ -16,8 +16,8 @@ public string PayerState { get; set; }
 
 ### Zie ook
 
-* class [AdditionalStateTaxWithheldAggregate](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate/)
-* montage [Aspose.Finance](../../../)
+* class [AdditionalStateTaxWithheldAggregate](../../additionalstatetaxwithheldaggregate)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../additionalstatetaxwithheldaggregate)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

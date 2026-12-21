@@ -1,36 +1,36 @@
 ---
-title: Class LoanRateType
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.LoanRateType klas. Leningtariefklasse.
+title: "LoanRateType"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Leningtarief klasse."
 type: docs
 weight: 4120
 url: /nl/net/aspose.finance.ofx/loanratetype/
 ---
 ## LoanRateType class
 
-Leningtariefklasse.
+Leningtarief klasse.
 
 ```csharp
 public class LoanRateType
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoanRateType](loanratetype/)() | Initialiseert een nieuw exemplaar van`LoanRateType` klasse. |
+| [LoanRateType](loanratetype)() | Initialiseert een nieuw exemplaar van de [`LoanRateType`](../loanratetype) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof/) { get; set; } | Haalt of stelt de datum en tijd van de huidige rentevoet in. |
-| [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate/) { get; set; } | Haalt of stelt de huidige rentevoet van de lening in. |
-| [RateType](../../aspose.finance.ofx/loanratetype/ratetype/) { get; set; } | Krijgt of stelt het type tarief in. |
+| [DateAsOf](../../aspose.finance.ofx/loanratetype/dateasof) { get; set; } | Haalt op of stelt de datum en tijd van de huidige rente in. |
+| [LoanInterestRate](../../aspose.finance.ofx/loanratetype/loaninterestrate) { get; set; } | Haalt op of stelt de huidige leningrente in. |
+| [RateType](../../aspose.finance.ofx/loanratetype/ratetype) { get; set; } | Haalt op of stelt het type rente in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx](../../aspose.finance.ofx/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx](../../aspose.finance.ofx)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: IntraResponse.PostedDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: IntraResponse eigendom. Haalt de werkelijke datum van de overdracht op of stelt deze in.
+title: "PostedDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de werkelijke datum van de overdracht in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/intraresponse/posteddate/
 ---
 ## IntraResponse.PostedDate property
 
-Haalt de werkelijke datum van de overdracht op of stelt deze in.
+Haalt op of stelt de werkelijke datum van de overdracht in.
 
 ```csharp
 public string PostedDate { get; set; }
@@ -16,8 +16,8 @@ public string PostedDate { get; set; }
 
 ### Zie ook
 
-* class [IntraResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../intraresponse/)
-* montage [Aspose.Finance](../../../)
+* class [IntraResponse](../../intraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../intraresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

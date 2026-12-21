@@ -1,14 +1,14 @@
 ---
-title: PayeeTransactionRequest.Request
-second_title: Aspose.Finance voor .NET API-referentie
-description: PayeeTransactionRequest eigendom. Haalt of stelt dePayeeRequest ofPayeeModRequest ofPayeeDeleteRequest .
+title: "Verzoek"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de PayeeRequestaspose.finance.ofx.billpay/payeerequest of PayeeModRequestaspose.finance.ofx.billpay/payeemodrequest of PayeeDeleteRequestaspose.finance.ofx.billpay/payeedeleterequest in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.billpay/payeetransactionrequest/request/
 ---
 ## PayeeTransactionRequest.Request property
 
-Haalt of stelt de[`PayeeRequest`](../../payeerequest/) of[`PayeeModRequest`](../../payeemodrequest/) of[`PayeeDeleteRequest`](../../payeedeleterequest/) .
+Geeft of stelt de [`PayeeRequest`](../../payeerequest) of [`PayeeModRequest`](../../payeemodrequest) of [`PayeeDeleteRequest`](../../payeedeleterequest) in.
 
 ```csharp
 public AbstractPayeeRequest Request { get; set; }
@@ -16,9 +16,9 @@ public AbstractPayeeRequest Request { get; set; }
 
 ### Zie ook
 
-* class [AbstractPayeeRequest](../../abstractpayeerequest/)
-* class [PayeeTransactionRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest/)
-* montage [Aspose.Finance](../../../)
+* class [AbstractPayeeRequest](../../abstractpayeerequest)
+* class [PayeeTransactionRequest](../../payeetransactionrequest)
+* namespace [Aspose.Finance.Ofx.BillPay](../../payeetransactionrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

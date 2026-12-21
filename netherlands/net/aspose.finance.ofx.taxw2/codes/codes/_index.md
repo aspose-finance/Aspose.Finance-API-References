@@ -1,14 +1,14 @@
 ---
-title: Codes.Codes
-second_title: Aspose.Finance voor .NET API-referentie
-description: Codes constructeur. Initialiseert een nieuw exemplaar vanCodes klasse.
+title: "Codes"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Codesaspose.finance.ofx.taxw2/codes klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.taxw2/codes/codes/
 ---
 ## Codes constructor
 
-Initialiseert een nieuw exemplaar van[`Codes`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Codes`](../../codes) klasse.
 
 ```csharp
 public Codes()
@@ -16,8 +16,8 @@ public Codes()
 
 ### Zie ook
 
-* class [Codes](../)
-* naamruimte [Aspose.Finance.Ofx.TaxW2](../../codes/)
-* montage [Aspose.Finance](../../../)
+* class [Codes](../../codes)
+* namespace [Aspose.Finance.Ofx.TaxW2](../../codes)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

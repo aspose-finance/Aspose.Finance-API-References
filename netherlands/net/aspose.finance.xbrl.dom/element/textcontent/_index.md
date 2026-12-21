@@ -1,7 +1,7 @@
 ---
-title: Element.TextContent
-second_title: Aspose.Finance voor .NET API-referentie
-description: Element eigendom. Haalt de tekstinhoud van het element op.
+title: "TextContent"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de tekstinhoud van het element op."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.xbrl.dom/element/textcontent/
@@ -16,8 +16,8 @@ public override string TextContent { get; set; }
 
 ### Zie ook
 
-* class [Element](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../element/)
-* montage [Aspose.Finance](../../../)
+* class [Element](../../element)
+* namespace [Aspose.Finance.Xbrl.Dom](../../element)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

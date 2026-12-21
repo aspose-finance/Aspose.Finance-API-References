@@ -1,14 +1,14 @@
 ---
-title: OpenOrderSellMutualFund.OpenOrderSellMutualFund
-second_title: Aspose.Finance voor .NET API-referentie
-description: OpenOrderSellMutualFund constructeur. Initialiseert een nieuw exemplaar vanOpenOrderSellMutualFund klasse.
+title: "OpenOrderSellMutualFund"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de OpenOrderSellMutualFundaspose.finance.ofx.investment/openordersellmutualfund klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/openordersellmutualfund/openordersellmutualfund/
 ---
 ## OpenOrderSellMutualFund constructor
 
-Initialiseert een nieuw exemplaar van[`OpenOrderSellMutualFund`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`OpenOrderSellMutualFund`](../../openordersellmutualfund) klasse.
 
 ```csharp
 public OpenOrderSellMutualFund()
@@ -16,8 +16,8 @@ public OpenOrderSellMutualFund()
 
 ### Zie ook
 
-* class [OpenOrderSellMutualFund](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund/)
-* montage [Aspose.Finance](../../../)
+* class [OpenOrderSellMutualFund](../../openordersellmutualfund)
+* namespace [Aspose.Finance.Ofx.Investment](../../openordersellmutualfund)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

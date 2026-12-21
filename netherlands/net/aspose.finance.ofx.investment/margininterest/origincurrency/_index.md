@@ -1,14 +1,14 @@
 ---
-title: MarginInterest.OriginCurrency
-second_title: Aspose.Finance voor .NET API-referentie
-description: MarginInterest eigendom. Haalt of stelt de oorsprong inCurrency .
+title: "OriginCurrency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de oorsprong Currencyaspose.finance.ofx.investment/margininterest/currency."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.investment/margininterest/origincurrency/
 ---
 ## MarginInterest.OriginCurrency property
 
-Haalt of stelt de oorsprong in[`Currency`](../currency/) .
+Haalt de oorspronkelijke [`Currency`](../currency) op of stelt deze in.
 
 ```csharp
 public Currency OriginCurrency { get; set; }
@@ -16,9 +16,9 @@ public Currency OriginCurrency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [MarginInterest](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../margininterest/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [MarginInterest](../../margininterest)
+* namespace [Aspose.Finance.Ofx.Investment](../../margininterest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

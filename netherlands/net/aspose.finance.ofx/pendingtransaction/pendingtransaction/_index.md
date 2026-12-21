@@ -1,14 +1,14 @@
 ---
-title: PendingTransaction.PendingTransaction
-second_title: Aspose.Finance voor .NET API-referentie
-description: PendingTransaction constructeur. Initialiseert een nieuw exemplaar vanPendingTransaction klasse.
+title: "PendingTransaction"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de PendingTransactionaspose.finance.ofx/pendingtransaction klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/pendingtransaction/pendingtransaction/
 ---
 ## PendingTransaction constructor
 
-Initialiseert een nieuw exemplaar van[`PendingTransaction`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`PendingTransaction`](../../pendingtransaction) klasse.
 
 ```csharp
 public PendingTransaction()
@@ -16,8 +16,8 @@ public PendingTransaction()
 
 ### Zie ook
 
-* class [PendingTransaction](../)
-* naamruimte [Aspose.Finance.Ofx](../../pendingtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [PendingTransaction](../../pendingtransaction)
+* namespace [Aspose.Finance.Ofx](../../pendingtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

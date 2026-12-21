@@ -1,14 +1,14 @@
 ---
-title: ContextPeriod.ContextPeriod
-second_title: Aspose.Finance voor .NET API-referentie
-description: ContextPeriod constructeur. Initialiseert een nieuw exemplaar vanContextPeriod klasse met duurtype.
+title: "ContextPeriod"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de ContextPeriodaspose.finance.xbrl/contextperiod-klasse met het type Duur."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl/contextperiod/contextperiod/
 ---
 ## ContextPeriod(DateTime, DateTime) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van[`ContextPeriod`](../) klasse met duurtype.
+Initialiseert een nieuw exemplaar van de [`ContextPeriod`](../../contextperiod)-klasse met het type Duur.
 
 ```csharp
 public ContextPeriod(DateTime startDate, DateTime endDate)
@@ -21,15 +21,15 @@ public ContextPeriod(DateTime startDate, DateTime endDate)
 
 ### Zie ook
 
-* class [ContextPeriod](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextperiod/)
-* montage [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(DateTime) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van[`ContextPeriod`](../) klasse met Instant type.
+Initialiseert een nieuw exemplaar van de [`ContextPeriod`](../../contextperiod)-klasse met het type Instant.
 
 ```csharp
 public ContextPeriod(DateTime instantDate)
@@ -37,19 +37,19 @@ public ContextPeriod(DateTime instantDate)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| instantDate | DateTime | De onmiddellijke datum. |
+| instantDate | DateTime | De instantiedatum. |
 
 ### Zie ook
 
-* class [ContextPeriod](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextperiod/)
-* montage [Aspose.Finance](../../../)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
 ---
 
 ## ContextPeriod(ContextPeriodType) {#constructor}
 
-Initialiseert een nieuw exemplaar van[`ContextPeriod`](../) klasse.
+Initialiseert een nieuw exemplaar van de klasse [`ContextPeriod`](../../contextperiod).
 
 ```csharp
 public ContextPeriod(ContextPeriodType peroidType)
@@ -61,9 +61,9 @@ public ContextPeriod(ContextPeriodType peroidType)
 
 ### Zie ook
 
-* enum [ContextPeriodType](../../contextperiodtype/)
-* class [ContextPeriod](../)
-* naamruimte [Aspose.Finance.Xbrl](../../contextperiod/)
-* montage [Aspose.Finance](../../../)
+* enum [ContextPeriodType](../../contextperiodtype)
+* class [ContextPeriod](../../contextperiod)
+* namespace [Aspose.Finance.Xbrl](../../contextperiod)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

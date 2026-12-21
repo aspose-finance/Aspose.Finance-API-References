@@ -1,14 +1,14 @@
 ---
-title: PositionStock.ReinvestDividend
-second_title: Aspose.Finance voor .NET API-referentie
-description: PositionStock eigendom. Ontvangt of stelt in of dividenden worden herinvesteerd.
+title: "ReinvestDividend"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of dividenden opnieuw worden geïnvesteerd."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.investment/positionstock/reinvestdividend/
 ---
 ## PositionStock.ReinvestDividend property
 
-Ontvangt of stelt in of dividenden worden herinvesteerd.
+Haalt op of stelt in of dividenden opnieuw worden geïnvesteerd.
 
 ```csharp
 public bool ReinvestDividend { get; set; }
@@ -16,8 +16,8 @@ public bool ReinvestDividend { get; set; }
 
 ### Zie ook
 
-* class [PositionStock](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../positionstock/)
-* montage [Aspose.Finance](../../../)
+* class [PositionStock](../../positionstock)
+* namespace [Aspose.Finance.Ofx.Investment](../../positionstock)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

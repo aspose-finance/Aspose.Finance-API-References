@@ -1,37 +1,37 @@
 ---
-title: Class IntraModResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Bank.IntraModResponse klas. Reactieklasse wijziging intrabankoverboeking.
+title: "IntraModResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Intrabankoverdracht wijzigingsresponsklasse."
 type: docs
 weight: 460
 url: /nl/net/aspose.finance.ofx.bank/intramodresponse/
 ---
 ## IntraModResponse class
 
-Reactieklasse wijziging intrabankoverboeking.
+Intrabankoverdracht wijzigingsresponsklasse.
 
 ```csharp
 public class IntraModResponse : AbstractIntraResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IntraModResponse](intramodresponse/)() | Initialiseert een nieuw exemplaar van`IntraModResponse` klasse. |
+| [IntraModResponse](intramodresponse)() | Initialiseert een nieuw exemplaar van [`IntraModResponse`](../intramodresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid/) { get; set; } | Haalt of stelt de ID in die door de server is toegewezen aan de overdracht die wordt gewijzigd. |
-| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo/) { get; set; } | Haalt of stelt de[`TransferInfo`](./transferinfo/) . |
-| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus/) { get; set; } | Haalt of stelt de[`TransferProcessingStatus`](./transferprocessingstatus/) . |
+| [ServerId](../../aspose.finance.ofx.bank/intramodresponse/serverid) { get; set; } | Haalt op of stelt de ID in die door de server aan de te wijzigen overdracht is toegewezen. |
+| [TransferInfo](../../aspose.finance.ofx.bank/intramodresponse/transferinfo) { get; set; } | Haalt op of stelt de [`TransferInfo`](./transferinfo) in. |
+| [TransferProcessingStatus](../../aspose.finance.ofx.bank/intramodresponse/transferprocessingstatus) { get; set; } | Haalt op of stelt de [`TransferProcessingStatus`](./transferprocessingstatus) in. |
 
 ### Zie ook
 
-* class [AbstractIntraResponse](../abstractintraresponse/)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank/)
-* montage [Aspose.Finance](../../)
+* class [AbstractIntraResponse](../abstractintraresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../aspose.finance.ofx.bank)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

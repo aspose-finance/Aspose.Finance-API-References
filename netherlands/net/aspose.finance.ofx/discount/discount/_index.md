@@ -1,14 +1,14 @@
 ---
-title: Discount.Discount
-second_title: Aspose.Finance voor .NET API-referentie
-description: Discount constructeur. Initialiseert een nieuw exemplaar vanDiscount klasse.
+title: "Discount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van Discountaspose.finance.ofx/discount klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/discount/discount/
 ---
 ## Discount constructor
 
-Initialiseert een nieuw exemplaar van[`Discount`](../) klasse.
+Initialiseert een nieuw exemplaar van [`Discount`](../../discount) klasse.
 
 ```csharp
 public Discount()
@@ -16,8 +16,8 @@ public Discount()
 
 ### Zie ook
 
-* class [Discount](../)
-* naamruimte [Aspose.Finance.Ofx](../../discount/)
-* montage [Aspose.Finance](../../../)
+* class [Discount](../../discount)
+* namespace [Aspose.Finance.Ofx](../../discount)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

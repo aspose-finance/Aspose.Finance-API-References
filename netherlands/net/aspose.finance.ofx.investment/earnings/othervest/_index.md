@@ -1,14 +1,14 @@
 ---
-title: Earnings.OtherVest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Earnings eigendom. Krijgt of stelt de andere verwervingsinkomsten in.
+title: "OtherVest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de andere toekennende inkomsten in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.investment/earnings/othervest/
 ---
 ## Earnings.OtherVest property
 
-Krijgt of stelt de andere verwervingsinkomsten in.
+Geeft of stelt de andere toekennende inkomsten in.
 
 ```csharp
 public string OtherVest { get; set; }
@@ -16,8 +16,8 @@ public string OtherVest { get; set; }
 
 ### Zie ook
 
-* class [Earnings](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../earnings/)
-* montage [Aspose.Finance](../../../)
+* class [Earnings](../../earnings)
+* namespace [Aspose.Finance.Ofx.Investment](../../earnings)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

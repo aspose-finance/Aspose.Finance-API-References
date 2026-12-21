@@ -1,14 +1,14 @@
 ---
-title: RecurringIntraModResponse.RecurringServerId
-second_title: Aspose.Finance voor .NET API-referentie
-description: RecurringIntraModResponse eigendom. Haalt of stelt de ID in die door de server is toegewezen aan het model dat wordt gewijzigd.
+title: "RecurringServerId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de ID in die door de server aan het te wijzigen model is toegewezen."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.bank/recurringintramodresponse/recurringserverid/
 ---
 ## RecurringIntraModResponse.RecurringServerId property
 
-Haalt of stelt de ID in die door de server is toegewezen aan het model dat wordt gewijzigd.
+Haalt op of stelt de ID in die door de server aan het te wijzigen model is toegewezen.
 
 ```csharp
 public string RecurringServerId { get; set; }
@@ -16,8 +16,8 @@ public string RecurringServerId { get; set; }
 
 ### Zie ook
 
-* class [RecurringIntraModResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse/)
-* montage [Aspose.Finance](../../../)
+* class [RecurringIntraModResponse](../../recurringintramodresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../recurringintramodresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

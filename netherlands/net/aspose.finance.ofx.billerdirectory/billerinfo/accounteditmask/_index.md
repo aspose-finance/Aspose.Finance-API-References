@@ -1,14 +1,14 @@
 ---
-title: BillerInfo.AccountEditMask
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillerInfo eigendom. Haalt of stelt de alternatieve tekenreeks in die het formaat van het rekeningnummer beschrijft.
+title: "AccountEditMask"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de alternatieve tekenreeks die het rekeningnummerformaat beschrijft op of stelt deze in."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdirectory/billerinfo/accounteditmask/
 ---
 ## BillerInfo.AccountEditMask property
 
-Haalt of stelt de alternatieve tekenreeks in die het formaat van het rekeningnummer beschrijft.
+Haalt de alternatieve tekenreeks die het rekeningnummerformaat beschrijft op of stelt deze in.
 
 ```csharp
 public string AccountEditMask { get; set; }
@@ -16,8 +16,8 @@ public string AccountEditMask { get; set; }
 
 ### Zie ook
 
-* class [BillerInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo/)
-* montage [Aspose.Finance](../../../)
+* class [BillerInfo](../../billerinfo)
+* namespace [Aspose.Finance.Ofx.BillerDirectory](../../billerinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

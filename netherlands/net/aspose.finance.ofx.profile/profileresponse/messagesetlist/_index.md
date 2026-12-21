@@ -1,14 +1,14 @@
 ---
-title: ProfileResponse.MessageSetList
-second_title: Aspose.Finance voor .NET API-referentie
-description: ProfileResponse eigendom. Haalt of stelt deMessageSetList .
+title: "MessageSetList"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de MessageSetListaspose.finance.ofx.profile/profileresponse/messagesetlist in."
 type: docs
 weight: 110
 url: /nl/net/aspose.finance.ofx.profile/profileresponse/messagesetlist/
 ---
 ## ProfileResponse.MessageSetList property
 
-Haalt of stelt de`MessageSetList` .
+Haalt op of stelt de `MessageSetList` in.
 
 ```csharp
 public MessageSetList MessageSetList { get; set; }
@@ -16,9 +16,9 @@ public MessageSetList MessageSetList { get; set; }
 
 ### Zie ook
 
-* class [MessageSetList](../../messagesetlist/)
-* class [ProfileResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../profileresponse/)
-* montage [Aspose.Finance](../../../)
+* class [MessageSetList](../../messagesetlist)
+* class [ProfileResponse](../../profileresponse)
+* namespace [Aspose.Finance.Ofx.Profile](../../profileresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

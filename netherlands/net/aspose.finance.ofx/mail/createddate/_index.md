@@ -1,14 +1,14 @@
 ---
-title: Mail.CreatedDate
-second_title: Aspose.Finance voor .NET API-referentie
-description: Mail eigendom. Wordt opgehaald of ingesteld wanneer het bericht is gemaakt.
+title: "CreatedDate"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in wanneer het bericht is gemaakt."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx/mail/createddate/
 ---
 ## Mail.CreatedDate property
 
-Wordt opgehaald of ingesteld wanneer het bericht is gemaakt.
+Haalt op of stelt in wanneer het bericht is gemaakt.
 
 ```csharp
 public string CreatedDate { get; set; }
@@ -16,8 +16,8 @@ public string CreatedDate { get; set; }
 
 ### Zie ook
 
-* class [Mail](../)
-* naamruimte [Aspose.Finance.Ofx](../../mail/)
-* montage [Aspose.Finance](../../../)
+* class [Mail](../../mail)
+* namespace [Aspose.Finance.Ofx](../../mail)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: BillPayMessageSetV1.PaymentByTransfer
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillPayMessageSetV1 eigendom. Ontvangt of stelt in of betalingen aan begunstigden geïdentificeerd door bestemmingsrekening
+title: "PaymentByTransfer"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of betalingen aan begunstigden die via een bestemmingsrekening zijn geïdentificeerd."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.profile/billpaymessagesetv1/paymentbytransfer/
 ---
 ## BillPayMessageSetV1.PaymentByTransfer property
 
-Ontvangt of stelt in of betalingen aan begunstigden geïdentificeerd door bestemmingsrekening
+Haalt op of stelt in of betalingen aan begunstigden die via een bestemmingsrekening zijn geïdentificeerd.
 
 ```csharp
 public bool PaymentByTransfer { get; set; }
@@ -16,8 +16,8 @@ public bool PaymentByTransfer { get; set; }
 
 ### Zie ook
 
-* class [BillPayMessageSetV1](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1/)
-* montage [Aspose.Finance](../../../)
+* class [BillPayMessageSetV1](../../billpaymessagesetv1)
+* namespace [Aspose.Finance.Ofx.Profile](../../billpaymessagesetv1)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

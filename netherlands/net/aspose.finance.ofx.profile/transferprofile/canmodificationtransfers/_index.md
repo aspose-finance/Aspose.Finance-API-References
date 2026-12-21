@@ -1,14 +1,14 @@
 ---
-title: TransferProfile.CanModificationTransfers
-second_title: Aspose.Finance voor .NET API-referentie
-description: TransferProfile eigendom. Krijgt of stelt in of wijzigingen aan overdrachten zijn toegestaan.
+title: "CanModificationTransfers"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of wijzigingen aan overdrachten zijn toegestaan."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.profile/transferprofile/canmodificationtransfers/
 ---
 ## TransferProfile.CanModificationTransfers property
 
-Krijgt of stelt in of wijzigingen aan overdrachten zijn toegestaan.
+Haalt op of stelt in of wijzigingen aan overdrachten zijn toegestaan.
 
 ```csharp
 public bool CanModificationTransfers { get; set; }
@@ -16,8 +16,8 @@ public bool CanModificationTransfers { get; set; }
 
 ### Zie ook
 
-* class [TransferProfile](../)
-* naamruimte [Aspose.Finance.Ofx.Profile](../../transferprofile/)
-* montage [Aspose.Finance](../../../)
+* class [TransferProfile](../../transferprofile)
+* namespace [Aspose.Finance.Ofx.Profile](../../transferprofile)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

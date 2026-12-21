@@ -1,43 +1,43 @@
 ---
-title: Class InvestmentStatementResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.InvestmentStatementResponse klas. Antwoordklasse investeringsoverzicht.
+title: "InvestmentStatementResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Klasse voor beleggingsafschriftrespons."
 type: docs
 weight: 3130
 url: /nl/net/aspose.finance.ofx.investment/investmentstatementresponse/
 ---
 ## InvestmentStatementResponse class
 
-Antwoordklasse investeringsoverzicht.
+Klasse voor beleggingsafschriftrespons.
 
 ```csharp
 public class InvestmentStatementResponse
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [InvestmentStatementResponse](investmentstatementresponse/)() | Initialiseert een nieuw exemplaar van`InvestmentStatementResponse` klasse. |
+| [InvestmentStatementResponse](investmentstatementresponse)() | Initialiseert een nieuw exemplaar van de [`InvestmentStatementResponse`](../investmentstatementresponse) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency/) { get; set; } | Hiermee wordt de standaardvaluta voor het afschrift opgehaald of ingesteld. |
-| [DateAsOf](../../aspose.finance.ofx.investment/investmentstatementresponse/dateasof/) { get; set; } |  |
-| [Investment401k](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401k/) { get; set; } | Haalt of stelt de[`Investment401k`](./investment401k/) . |
-| [Investment401kBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance/) { get; set; } | Haalt of stelt de[`Investment401kBalance`](./investment401kbalance/) . |
-| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom/) { get; set; } | Haalt of stelt de from van in[`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount/) . |
-| [InvestmentBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance/) { get; set; } | Haalt of stelt de[`InvestmentBalance`](./investmentbalance/) . |
-| [InvestmentOpenOrderList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist/) { get; set; } | Haalt of stelt de[`InvestmentOpenOrderList`](./investmentopenorderlist/) . |
-| [InvestmentPositionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist/) { get; set; } | Haalt of stelt de[`InvestmentPositionList`](./investmentpositionlist/) . |
-| [InvestmentTransactionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist/) { get; set; } | Haalt of stelt de[`InvestmentTransactionList`](./investmenttransactionlist/) . |
-| [MarketingInformation](../../aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation/) { get; set; } | Ontvangt of stelt de marketinginformatie in, |
+| [Currency](../../aspose.finance.ofx.investment/investmentstatementresponse/currency) { get; set; } | Haalt op of stelt de standaardvaluta voor het overzicht in. |
+| [DateAsOf](../../aspose.finance.ofx.investment/investmentstatementresponse/dateasof) { get; set; } |  |
+| [Investment401k](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401k) { get; set; } | Haalt op of stelt de [`Investment401k`](./investment401k) in. |
+| [Investment401kBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investment401kbalance) { get; set; } | Haalt op of stelt de [`Investment401kBalance`](./investment401kbalance) in. |
+| [InvestmentAccountFrom](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentaccountfrom) { get; set; } | Haalt op of stelt de from van [`InvestmentAccount`](../../aspose.finance.ofx/investmentaccount) in. |
+| [InvestmentBalance](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentbalance) { get; set; } | Haalt op of stelt de [`InvestmentBalance`](./investmentbalance) in. |
+| [InvestmentOpenOrderList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentopenorderlist) { get; set; } | Haalt op of stelt de [`InvestmentOpenOrderList`](./investmentopenorderlist) in. |
+| [InvestmentPositionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmentpositionlist) { get; set; } | Haalt op of stelt de [`InvestmentPositionList`](./investmentpositionlist) in. |
+| [InvestmentTransactionList](../../aspose.finance.ofx.investment/investmentstatementresponse/investmenttransactionlist) { get; set; } | Haalt op of stelt de [`InvestmentTransactionList`](./investmenttransactionlist) in. |
+| [MarketingInformation](../../aspose.finance.ofx.investment/investmentstatementresponse/marketinginformation) { get; set; } | Haalt op of stelt de marketinginformatie in, |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

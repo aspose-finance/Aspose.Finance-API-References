@@ -1,14 +1,14 @@
 ---
-title: Class AbstractSecurityInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.SecuritiesList.AbstractSecurityInfo klas. Abstracte basisklasse voor aan beveiligingsinformatie gerelateerde klassen.
+title: "AbstractSecurityInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Abstracte basisklasse voor beveiligingsinformatie-gerelateerde klassen."
 type: docs
 weight: 5010
 url: /nl/net/aspose.finance.ofx.securitieslist/abstractsecurityinfo/
 ---
 ## AbstractSecurityInfo class
 
-Abstracte basisklasse voor aan beveiligingsinformatie gerelateerde klassen.
+Abstracte basisklasse voor beveiligingsinformatie-gerelateerde klassen.
 
 ```csharp
 public abstract class AbstractSecurityInfo
@@ -18,11 +18,11 @@ public abstract class AbstractSecurityInfo
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo/) { get; set; } | Haalt of stelt de[`GeneralSecurityInfo`](../generalsecurityinfo/) . |
+| [SecurityInfo](../../aspose.finance.ofx.securitieslist/abstractsecurityinfo/securityinfo) { get; set; } | Haalt of stelt de [`GeneralSecurityInfo`](../generalsecurityinfo) in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.SecuritiesList](../../aspose.finance.ofx.securitieslist)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

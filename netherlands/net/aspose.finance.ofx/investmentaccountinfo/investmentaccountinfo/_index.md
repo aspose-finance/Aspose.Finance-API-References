@@ -1,14 +1,14 @@
 ---
-title: InvestmentAccountInfo.InvestmentAccountInfo
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentAccountInfo constructeur. Initialiseert een nieuw exemplaar vanInvestmentAccountInfo klasse.
+title: "InvestmentAccountInfo"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van InvestmentAccountInfoaspose.finance.ofx/investmentaccountinfo class."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx/investmentaccountinfo/investmentaccountinfo/
 ---
 ## InvestmentAccountInfo constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentAccountInfo`](../) klasse.
+Initialiseert een nieuw exemplaar van [`InvestmentAccountInfo`](../../investmentaccountinfo) class.
 
 ```csharp
 public InvestmentAccountInfo()
@@ -16,8 +16,8 @@ public InvestmentAccountInfo()
 
 ### Zie ook
 
-* class [InvestmentAccountInfo](../)
-* naamruimte [Aspose.Finance.Ofx](../../investmentaccountinfo/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentAccountInfo](../../investmentaccountinfo)
+* namespace [Aspose.Finance.Ofx](../../investmentaccountinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

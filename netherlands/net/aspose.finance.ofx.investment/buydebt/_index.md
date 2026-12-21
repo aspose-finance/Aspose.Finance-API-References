@@ -1,36 +1,36 @@
 ---
-title: Class BuyDebt
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Investment.BuyDebt klas. Beleggingsaankoop schuldtransactie klasse.
+title: "BuyDebt"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Beleggingsaankoop schuldtransactieklasse."
 type: docs
 weight: 2680
 url: /nl/net/aspose.finance.ofx.investment/buydebt/
 ---
 ## BuyDebt class
 
-Beleggingsaankoop schuldtransactie klasse.
+Beleggingsaankoop schuldtransactieklasse.
 
 ```csharp
 public class BuyDebt : AbstractInvestmentBuyTransaction
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BuyDebt](buydebt/)() | Initialiseert een nieuw exemplaar van`BuyDebt` klasse. |
+| [BuyDebt](buydebt)() | Initialiseert een nieuw exemplaar van de [`BuyDebt`](../buydebt) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest/) { get; set; } | Krijgt of stelt de opgebouwde rente in. |
-| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy/) { get; set; } | Haalt of stelt de[`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy/) . |
+| [AccruedInterest](../../aspose.finance.ofx.investment/buydebt/accruedinterest) { get; set; } | Haalt of stelt de opgebouwde rente in. |
+| [InvestmentBuy](../../aspose.finance.ofx.investment/abstractinvestmentbuytransaction/investmentbuy) { get; set; } | Haalt of stelt de [`InvestmentBuy`](../abstractinvestmentbuytransaction/investmentbuy) in. |
 
 ### Zie ook
 
-* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction/)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment/)
-* montage [Aspose.Finance](../../)
+* class [AbstractInvestmentBuyTransaction](../abstractinvestmentbuytransaction)
+* namespace [Aspose.Finance.Ofx.Investment](../../aspose.finance.ofx.investment)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

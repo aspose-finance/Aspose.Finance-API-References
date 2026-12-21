@@ -1,28 +1,28 @@
 ---
-title: XbrlInstance.GetAllLinkbaseRefCollections
-second_title: Aspose.Finance voor .NET API-referentie
-description: XbrlInstance methode. Haal alle linkbasereferentiecollecties op in xbrlinstantie en schemareferenties.
+title: "GetAllLinkbaseRefCollections"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt alle linkbase‑referentiecollecties in de XBRL‑instantie en schemareferenties op."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.xbrl/xbrlinstance/getalllinkbaserefcollections/
 ---
 ## XbrlInstance.GetAllLinkbaseRefCollections method
 
-Haal alle linkbase-referentiecollecties op in xbrl-instantie en schemareferenties.
+Haalt alle linkbase‑referentiecollecties in de XBRL‑instantie en schemareferenties op.
 
 ```csharp
 public List<LinkbaseRefCollection> GetAllLinkbaseRefCollections()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Alle linkbase-referentiecollecties in xbrl-instantie en schemareferenties.
+Alle linkbase-referentiecollecties in xbrl-instantie en schema-referenties.
 
 ### Zie ook
 
-* class [LinkbaseRefCollection](../../linkbaserefcollection/)
-* class [XbrlInstance](../)
-* naamruimte [Aspose.Finance.Xbrl](../../xbrlinstance/)
-* montage [Aspose.Finance](../../../)
+* class [LinkbaseRefCollection](../../linkbaserefcollection)
+* class [XbrlInstance](../../xbrlinstance)
+* namespace [Aspose.Finance.Xbrl](../../xbrlinstance)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

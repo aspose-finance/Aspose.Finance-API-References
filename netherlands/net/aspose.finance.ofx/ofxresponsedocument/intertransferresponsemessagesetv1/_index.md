@@ -1,14 +1,14 @@
 ---
-title: OfxResponseDocument.InterTransferResponseMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: OfxResponseDocument eigendom. Haalt of stelt deInterTransferResponseMessageSetV1 .
+title: "InterTransferResponseMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de InterTransferResponseMessageSetV1aspose.finance.ofx/ofxresponsedocument/intertransferresponsemessagesetv1."
 type: docs
 weight: 60
 url: /nl/net/aspose.finance.ofx/ofxresponsedocument/intertransferresponsemessagesetv1/
 ---
 ## OfxResponseDocument.InterTransferResponseMessageSetV1 property
 
-Haalt of stelt de`InterTransferResponseMessageSetV1` .
+Haalt op of stelt in de `InterTransferResponseMessageSetV1`.
 
 ```csharp
 public InterTransferResponseMessageSetV1 InterTransferResponseMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public InterTransferResponseMessageSetV1 InterTransferResponseMessageSetV1 { get
 
 ### Zie ook
 
-* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1/)
-* class [OfxResponseDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxresponsedocument/)
-* montage [Aspose.Finance](../../../)
+* class [InterTransferResponseMessageSetV1](../../intertransferresponsemessagesetv1)
+* class [OfxResponseDocument](../../ofxresponsedocument)
+* namespace [Aspose.Finance.Ofx](../../ofxresponsedocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

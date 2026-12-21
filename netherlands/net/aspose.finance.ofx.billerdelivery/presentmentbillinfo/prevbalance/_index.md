@@ -1,14 +1,14 @@
 ---
-title: PresentmentBillInfo.PrevBalance
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentBillInfo eigendom. Haalt of stelt het saldo van de rekening in vanaf de vorige periode.
+title: "PrevBalance"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt het saldo van de rekening per de vorige periode in."
 type: docs
 weight: 210
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentbillinfo/prevbalance/
 ---
 ## PresentmentBillInfo.PrevBalance property
 
-Haalt of stelt het saldo van de rekening in vanaf de vorige periode.
+Geeft of stelt het saldo van de rekening per de vorige periode in.
 
 ```csharp
 public string PrevBalance { get; set; }
@@ -16,8 +16,8 @@ public string PrevBalance { get; set; }
 
 ### Zie ook
 
-* class [PresentmentBillInfo](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentBillInfo](../../presentmentbillinfo)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentbillinfo)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

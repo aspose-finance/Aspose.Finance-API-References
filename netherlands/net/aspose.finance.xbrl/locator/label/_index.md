@@ -1,14 +1,14 @@
 ---
-title: Locator.Label
-second_title: Aspose.Finance voor .NET API-referentie
-description: Locator eigendom. Haalt of stelt het label van de zoeker in.
+title: "Label"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het label van de locator in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl/locator/label/
 ---
 ## Locator.Label property
 
-Haalt of stelt het label van de zoeker in.
+Haalt op of stelt het label van de locator in.
 
 ```csharp
 public string Label { get; set; }
@@ -16,8 +16,8 @@ public string Label { get; set; }
 
 ### Zie ook
 
-* class [Locator](../)
-* naamruimte [Aspose.Finance.Xbrl](../../locator/)
-* montage [Aspose.Finance](../../../)
+* class [Locator](../../locator)
+* namespace [Aspose.Finance.Xbrl](../../locator)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

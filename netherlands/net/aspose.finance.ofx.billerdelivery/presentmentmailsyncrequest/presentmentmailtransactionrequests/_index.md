@@ -1,14 +1,14 @@
 ---
-title: PresentmentMailSyncRequest.PresentmentMailTransactionRequests
-second_title: Aspose.Finance voor .NET API-referentie
-description: PresentmentMailSyncRequest eigendom. Haalt of stelt de collectie vanPresentmentMailTransactionRequest .
+title: "PresentmentMailTransactionRequests"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt of stelt de collectie van PresentmentMailTransactionRequestaspose.finance.ofx.billerdelivery/presentmentmailtransactionrequest."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.billerdelivery/presentmentmailsyncrequest/presentmentmailtransactionrequests/
 ---
 ## PresentmentMailSyncRequest.PresentmentMailTransactionRequests property
 
-Haalt of stelt de collectie van[`PresentmentMailTransactionRequest`](../../presentmentmailtransactionrequest/) .
+Krijgt of stelt de collectie van [`PresentmentMailTransactionRequest`](../../presentmentmailtransactionrequest) in.
 
 ```csharp
 public List<PresentmentMailTransactionRequest> PresentmentMailTransactionRequests { get; set; }
@@ -16,9 +16,9 @@ public List<PresentmentMailTransactionRequest> PresentmentMailTransactionRequest
 
 ### Zie ook
 
-* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest/)
-* class [PresentmentMailSyncRequest](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncrequest/)
-* montage [Aspose.Finance](../../../)
+* class [PresentmentMailTransactionRequest](../../presentmentmailtransactionrequest)
+* class [PresentmentMailSyncRequest](../../presentmentmailsyncrequest)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../presentmentmailsyncrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

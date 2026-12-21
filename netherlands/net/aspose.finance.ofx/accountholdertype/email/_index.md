@@ -1,14 +1,14 @@
 ---
-title: AccountHolderType.Email
-second_title: Aspose.Finance voor .NET API-referentie
-description: AccountHolderType eigendom. Krijgt of stelt het emailadres in.
+title: "E‑mail"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt het e-mailadres op of stelt dit in."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx/accountholdertype/email/
 ---
 ## AccountHolderType.Email property
 
-Krijgt of stelt het e-mailadres in.
+Haalt het e-mailadres op of stelt dit in.
 
 ```csharp
 public string Email { get; set; }
@@ -16,8 +16,8 @@ public string Email { get; set; }
 
 ### Zie ook
 
-* class [AccountHolderType](../)
-* naamruimte [Aspose.Finance.Ofx](../../accountholdertype/)
-* montage [Aspose.Finance](../../../)
+* class [AccountHolderType](../../accountholdertype)
+* namespace [Aspose.Finance.Ofx](../../accountholdertype)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

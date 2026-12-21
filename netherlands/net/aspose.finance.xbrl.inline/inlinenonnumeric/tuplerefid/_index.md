@@ -1,14 +1,14 @@
 ---
-title: InlineNonnumeric.TupleRefId
-second_title: Aspose.Finance voor .NET API-referentie
-description: InlineNonnumeric eigendom. Haalt of stelt de tuplereferentieid van deInlineNonnumeric .
+title: "TupleRefId"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de tuple-referentie-id op of stelt deze in van de InlineNonnumericaspose.finance.xbrl.inline/inlinenonnumeric."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.xbrl.inline/inlinenonnumeric/tuplerefid/
 ---
 ## InlineNonnumeric.TupleRefId property
 
-Haalt of stelt de tuple-referentie-id van de[`InlineNonnumeric`](../) .
+Haalt de tuple-referentie-id op of stelt deze in van de [`InlineNonnumeric`](../../inlinenonnumeric).
 
 ```csharp
 public string TupleRefId { get; set; }
@@ -16,8 +16,8 @@ public string TupleRefId { get; set; }
 
 ### Zie ook
 
-* class [InlineNonnumeric](../)
-* naamruimte [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric/)
-* montage [Aspose.Finance](../../../)
+* class [InlineNonnumeric](../../inlinenonnumeric)
+* namespace [Aspose.Finance.Xbrl.Inline](../../inlinenonnumeric)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

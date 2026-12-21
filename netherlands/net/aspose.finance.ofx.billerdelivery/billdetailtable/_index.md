@@ -1,36 +1,36 @@
 ---
-title: Class BillDetailTable
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.BillerDelivery.BillDetailTable klas. Met de factuurdetailtabel kunnen factuurafzenders op een flexibele manier tabelgegevens naar de klant sturen. De tabel kan telefoongesprekken van een telefoonrekening bevatten of elektriciteitsmeterstanden voor een energierekening.
+title: "BillDetailTable"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "De factuurdetailtabel stelt facturisten in staat om tabulaire gegevens op een flexibele manier naar de klant te sturen. De tabel kan telefoongesprekken van een telefoonrekening of elektriciteitsmeterstanden van een nutsrekening bevatten."
 type: docs
 weight: 1420
 url: /nl/net/aspose.finance.ofx.billerdelivery/billdetailtable/
 ---
 ## BillDetailTable class
 
-Met de factuurdetailtabel kunnen factuurafzenders op een flexibele manier tabelgegevens naar de klant sturen. De tabel kan telefoongesprekken van een telefoonrekening bevatten, of elektriciteitsmeterstanden voor een energierekening.
+De factuurdetailtabel stelt facturatoren in staat om tabelgegevens naar de klant te sturen op een flexibele manier. De tabel kan telefoongesprekken van een telefoonrekening bevatten, of elektriciteitsmeterstanden voor een nutsrekening.
 
 ```csharp
 public class BillDetailTable
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillDetailTable](billdetailtable/)() | Initialiseert een nieuw exemplaar van`BillDetailTable` klasse. |
+| [BillDetailTable](billdetailtable)() | Initialiseert een nieuw exemplaar van de klasse [`BillDetailTable`](../billdetailtable). |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BillDetailRows](../../aspose.finance.ofx.billerdelivery/billdetailtable/billdetailrows/) { get; set; } | Haalt of stelt de collectie van[`BillDetailRow`](../billdetailrow/) . |
-| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtabletype/) { get; set; } | Haalt of stelt het type factuurdetailtabel in. |
-| [TableName](../../aspose.finance.ofx.billerdelivery/billdetailtable/tablename/) { get; set; } | Haalt of stelt de naam van de factuurdetailtabel in. |
+| [BillDetailRows](../../aspose.finance.ofx.billerdelivery/billdetailtable/billdetailrows) { get; set; } | Haalt de collectie van [`BillDetailRow`](../billdetailrow) op of stelt deze in. |
+| [BillDetailTableType](../../aspose.finance.ofx.billerdelivery/billdetailtable/billdetailtabletype) { get; set; } | Haalt op of stelt het type van de factuurdetailtabel in. |
+| [TableName](../../aspose.finance.ofx.billerdelivery/billdetailtable/tablename) { get; set; } | Haalt de naam van de factuurdetailtabel op of stelt deze in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../aspose.finance.ofx.billerdelivery)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

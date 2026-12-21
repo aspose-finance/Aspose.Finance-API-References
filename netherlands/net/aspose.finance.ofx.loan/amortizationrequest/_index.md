@@ -1,36 +1,36 @@
 ---
-title: Class AmortizationRequest
-second_title: Aspose.Finance voor .NET API-referentie
-description: Aspose.Finance.Ofx.Loan.AmortizationRequest klas. Aanvraag klasse afschrijvingsoverzicht.
+title: "AmortizationRequest"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Afschrijvingsverklaring aanvraagklasse."
 type: docs
 weight: 3760
 url: /nl/net/aspose.finance.ofx.loan/amortizationrequest/
 ---
 ## AmortizationRequest class
 
-Aanvraag klasse afschrijvingsoverzicht.
+Afschrijvingsverklaring aanvraagklasse.
 
 ```csharp
 public class AmortizationRequest
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AmortizationRequest](amortizationrequest/)() | Initialiseert een nieuw exemplaar van`AmortizationRequest` klasse. |
+| [AmortizationRequest](amortizationrequest)() | Initialiseert een nieuw exemplaar van de [`AmortizationRequest`](../amortizationrequest) klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate/) { get; set; } | Haalt de einddatum voor transactiegegevens op of stelt deze in. |
-| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom/) { get; set; } | Haalt of stelt de from van in[`LoanAccount`](../../aspose.finance.ofx/loanaccount/) . |
-| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate/) { get; set; } | Haalt de startdatum voor transactiegegevens op of stelt deze in. |
+| [EndDate](../../aspose.finance.ofx.loan/amortizationrequest/enddate) { get; set; } | Haalt op of stelt de einddatum voor transactiedata in. |
+| [LoanAccountFrom](../../aspose.finance.ofx.loan/amortizationrequest/loanaccountfrom) { get; set; } | Krijgt of stelt de from van [`LoanAccount`](../../aspose.finance.ofx/loanaccount) in. |
+| [StartDate](../../aspose.finance.ofx.loan/amortizationrequest/startdate) { get; set; } | Haalt op of stelt de startdatum voor transactiedata in. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan/)
-* montage [Aspose.Finance](../../)
+* namespace [Aspose.Finance.Ofx.Loan](../../aspose.finance.ofx.loan)
+* assembly [Aspose.Finance](../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

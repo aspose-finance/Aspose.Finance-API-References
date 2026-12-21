@@ -1,14 +1,14 @@
 ---
-title: BillStatusModTransactionResponse.BillStatusModResponse
-second_title: Aspose.Finance voor .NET API-referentie
-description: BillStatusModTransactionResponse eigendom. Haalt of stelt deBillStatusModResponse .
+title: "BillStatusModResponse"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de BillStatusModResponseaspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse."
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.billerdelivery/billstatusmodtransactionresponse/billstatusmodresponse/
 ---
 ## BillStatusModTransactionResponse.BillStatusModResponse property
 
-Haalt of stelt de`BillStatusModResponse` .
+Haalt op of stelt in de `BillStatusModResponse`.
 
 ```csharp
 public BillStatusModResponse BillStatusModResponse { get; set; }
@@ -16,9 +16,9 @@ public BillStatusModResponse BillStatusModResponse { get; set; }
 
 ### Zie ook
 
-* class [BillStatusModResponse](../../billstatusmodresponse/)
-* class [BillStatusModTransactionResponse](../)
-* naamruimte [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse/)
-* montage [Aspose.Finance](../../../)
+* class [BillStatusModResponse](../../billstatusmodresponse)
+* class [BillStatusModTransactionResponse](../../billstatusmodtransactionresponse)
+* namespace [Aspose.Finance.Ofx.BillerDelivery](../../billstatusmodtransactionresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

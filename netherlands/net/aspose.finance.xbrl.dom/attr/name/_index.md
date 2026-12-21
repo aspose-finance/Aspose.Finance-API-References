@@ -1,14 +1,14 @@
 ---
-title: Attr.Name
-second_title: Aspose.Finance voor .NET API-referentie
-description: Attr eigendom. Krijgt de naam van dit attribuut.
+title: "Naam"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt de naam van dit attribuut op."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.xbrl.dom/attr/name/
 ---
 ## Attr.Name property
 
-Krijgt de naam van dit attribuut.
+Haalt de naam van dit attribuut op.
 
 ```csharp
 public string Name { get; }
@@ -16,8 +16,8 @@ public string Name { get; }
 
 ### Zie ook
 
-* class [Attr](../)
-* naamruimte [Aspose.Finance.Xbrl.Dom](../../attr/)
-* montage [Aspose.Finance](../../../)
+* class [Attr](../../attr)
+* namespace [Aspose.Finance.Xbrl.Dom](../../attr)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

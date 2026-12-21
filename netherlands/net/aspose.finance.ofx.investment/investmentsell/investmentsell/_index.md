@@ -1,14 +1,14 @@
 ---
-title: InvestmentSell.InvestmentSell
-second_title: Aspose.Finance voor .NET API-referentie
-description: InvestmentSell constructeur. Initialiseert een nieuw exemplaar vanInvestmentSell klasse.
+title: "InvestmentSell"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Initialiseert een nieuw exemplaar van de InvestmentSellaspose.finance.ofx.investment/investmentsell klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.ofx.investment/investmentsell/investmentsell/
 ---
 ## InvestmentSell constructor
 
-Initialiseert een nieuw exemplaar van[`InvestmentSell`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`InvestmentSell`](../../investmentsell) klasse.
 
 ```csharp
 public InvestmentSell()
@@ -16,8 +16,8 @@ public InvestmentSell()
 
 ### Zie ook
 
-* class [InvestmentSell](../)
-* naamruimte [Aspose.Finance.Ofx.Investment](../../investmentsell/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentSell](../../investmentsell)
+* namespace [Aspose.Finance.Ofx.Investment](../../investmentsell)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

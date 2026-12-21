@@ -1,14 +1,14 @@
 ---
-title: LoanStatementRequest.IncludeTransactionImage
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementRequest eigendom. Krijgt of stelt in of gegevens voor transactieafbeeldingen zijn opgenomen
+title: "IncludeTransactionImage"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in of gegevens voor transactie‑afbeeldingen moeten worden opgenomen"
 type: docs
 weight: 20
 url: /nl/net/aspose.finance.ofx.loan/loanstatementrequest/includetransactionimage/
 ---
 ## LoanStatementRequest.IncludeTransactionImage property
 
-Krijgt of stelt in of gegevens voor transactieafbeeldingen zijn opgenomen
+Haalt op of stelt in of gegevens voor transactie‑afbeeldingen moeten worden opgenomen
 
 ```csharp
 public bool IncludeTransactionImage { get; set; }
@@ -16,8 +16,8 @@ public bool IncludeTransactionImage { get; set; }
 
 ### Zie ook
 
-* class [LoanStatementRequest](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementrequest/)
-* montage [Aspose.Finance](../../../)
+* class [LoanStatementRequest](../../loanstatementrequest)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementrequest)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

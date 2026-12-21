@@ -1,14 +1,14 @@
 ---
-title: LoanStatementTransaction.ImageDatas
-second_title: Aspose.Finance voor .NET API-referentie
-description: LoanStatementTransaction eigendom. Haalt of stelt de collectie vanImageData .
+title: "ImageDatas"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de collectie van ImageDataaspose.finance.ofx/imagedata in."
 type: docs
 weight: 90
 url: /nl/net/aspose.finance.ofx.loan/loanstatementtransaction/imagedatas/
 ---
 ## LoanStatementTransaction.ImageDatas property
 
-Haalt of stelt de collectie van[`ImageData`](../../../aspose.finance.ofx/imagedata/) .
+Geeft of stelt de collectie van [`ImageData`](../../../aspose.finance.ofx/imagedata) in.
 
 ```csharp
 public List<ImageData> ImageDatas { get; set; }
@@ -16,9 +16,9 @@ public List<ImageData> ImageDatas { get; set; }
 
 ### Zie ook
 
-* class [ImageData](../../../aspose.finance.ofx/imagedata/)
-* class [LoanStatementTransaction](../)
-* naamruimte [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction/)
-* montage [Aspose.Finance](../../../)
+* class [ImageData](../../../aspose.finance.ofx/imagedata)
+* class [LoanStatementTransaction](../../loanstatementtransaction)
+* namespace [Aspose.Finance.Ofx.Loan](../../loanstatementtransaction)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

@@ -1,14 +1,14 @@
 ---
-title: StocksBonds.StockBondGrossLess
-second_title: Aspose.Finance voor .NET API-referentie
-description: StocksBonds eigendom. Krijgt of bepaalt de brutoopbrengst verminderd met commissies en optiepremies.
+title: "StockBondGrossLess"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de bruto-opbrengst minus commissies en optiepremies in."
 type: docs
 weight: 40
 url: /nl/net/aspose.finance.ofx.tax1099/stocksbonds/stockbondgrossless/
 ---
 ## StocksBonds.StockBondGrossLess property
 
-Krijgt of bepaalt de bruto-opbrengst verminderd met commissies en optiepremies.
+Haalt op of stelt de bruto-opbrengst minus commissies en optiepremies in.
 
 ```csharp
 public bool StockBondGrossLess { get; set; }
@@ -16,8 +16,8 @@ public bool StockBondGrossLess { get; set; }
 
 ### Zie ook
 
-* class [StocksBonds](../)
-* naamruimte [Aspose.Finance.Ofx.Tax1099](../../stocksbonds/)
-* montage [Aspose.Finance](../../../)
+* class [StocksBonds](../../stocksbonds)
+* namespace [Aspose.Finance.Ofx.Tax1099](../../stocksbonds)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

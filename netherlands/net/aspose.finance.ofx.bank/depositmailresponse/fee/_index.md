@@ -1,14 +1,14 @@
 ---
-title: DepositMailResponse.Fee
-second_title: Aspose.Finance voor .NET API-referentie
-description: DepositMailResponse eigendom. Krijgt of bepaalt de vergoeding voor NSF.
+title: "Kosten"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de voor NSF berekende vergoeding in."
 type: docs
 weight: 30
 url: /nl/net/aspose.finance.ofx.bank/depositmailresponse/fee/
 ---
 ## DepositMailResponse.Fee property
 
-Krijgt of bepaalt de vergoeding voor NSF.
+Haalt op of stelt de voor NSF berekende vergoeding in.
 
 ```csharp
 public string Fee { get; set; }
@@ -16,8 +16,8 @@ public string Fee { get; set; }
 
 ### Zie ook
 
-* class [DepositMailResponse](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../depositmailresponse/)
-* montage [Aspose.Finance](../../../)
+* class [DepositMailResponse](../../depositmailresponse)
+* namespace [Aspose.Finance.Ofx.Bank](../../depositmailresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

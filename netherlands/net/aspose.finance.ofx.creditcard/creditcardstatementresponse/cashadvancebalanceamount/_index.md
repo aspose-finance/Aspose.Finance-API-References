@@ -1,14 +1,14 @@
 ---
-title: CreditCardStatementResponse.CashAdvanceBalanceAmount
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardStatementResponse eigendom. Krijgt of stelt het huidige saldo voor contante voorschotten op het moment van downloaden in.
+title: "CashAdvanceBalanceAmount"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt het huidige saldo voor contante voorschotten op het moment van de download in."
 type: docs
 weight: 50
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardstatementresponse/cashadvancebalanceamount/
 ---
 ## CreditCardStatementResponse.CashAdvanceBalanceAmount property
 
-Krijgt of stelt het huidige saldo voor contante voorschotten op het moment van downloaden in.
+Haalt op of stelt het huidige saldo voor contante voorschotten op het moment van de download in.
 
 ```csharp
 public string CashAdvanceBalanceAmount { get; set; }
@@ -16,8 +16,8 @@ public string CashAdvanceBalanceAmount { get; set; }
 
 ### Zie ook
 
-* class [CreditCardStatementResponse](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse/)
-* montage [Aspose.Finance](../../../)
+* class [CreditCardStatementResponse](../../creditcardstatementresponse)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardstatementresponse)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

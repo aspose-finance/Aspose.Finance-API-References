@@ -1,14 +1,14 @@
 ---
-title: FactValidationError.Object
-second_title: Aspose.Finance voor .NET API-referentie
-description: FactValidationError eigendom. Krijgt deFactobject met validatiefout.
+title: "Object"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft het Factaspose.finance.xbrl/fact‑object terug dat een validatiefout heeft."
 type: docs
 weight: 10
 url: /nl/net/aspose.finance.xbrl.validator/factvalidationerror/object/
 ---
 ## FactValidationError.Object property
 
-Krijgt de[`Fact`](../../../aspose.finance.xbrl/fact/)object met validatiefout.
+Geeft het [`Fact`](../../../aspose.finance.xbrl/fact)‑object terug dat een validatiefout heeft.
 
 ```csharp
 public Fact Object { get; }
@@ -16,9 +16,9 @@ public Fact Object { get; }
 
 ### Zie ook
 
-* class [Fact](../../../aspose.finance.xbrl/fact/)
-* class [FactValidationError](../)
-* naamruimte [Aspose.Finance.Xbrl.Validator](../../factvalidationerror/)
-* montage [Aspose.Finance](../../../)
+* class [Fact](../../../aspose.finance.xbrl/fact)
+* class [FactValidationError](../../factvalidationerror)
+* namespace [Aspose.Finance.Xbrl.Validator](../../factvalidationerror)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

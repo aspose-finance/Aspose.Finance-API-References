@@ -1,14 +1,14 @@
 ---
-title: OfxRequestDocument.InvestmentStatementRequestMessageSetV1
-second_title: Aspose.Finance voor .NET API-referentie
-description: OfxRequestDocument eigendom. Haalt of stelt deInvestmentStatementRequestMessageSetV1 .
+title: "InvestmentStatementRequestMessageSetV1"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt in de InvestmentStatementRequestMessageSetV1aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx/ofxrequestdocument/investmentstatementrequestmessagesetv1/
 ---
 ## OfxRequestDocument.InvestmentStatementRequestMessageSetV1 property
 
-Haalt of stelt de`InvestmentStatementRequestMessageSetV1` .
+Haalt op of stelt in de `InvestmentStatementRequestMessageSetV1`.
 
 ```csharp
 public InvestmentStatementRequestMessageSetV1 InvestmentStatementRequestMessageSetV1 { get; set; }
@@ -16,9 +16,9 @@ public InvestmentStatementRequestMessageSetV1 InvestmentStatementRequestMessageS
 
 ### Zie ook
 
-* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1/)
-* class [OfxRequestDocument](../)
-* naamruimte [Aspose.Finance.Ofx](../../ofxrequestdocument/)
-* montage [Aspose.Finance](../../../)
+* class [InvestmentStatementRequestMessageSetV1](../../investmentstatementrequestmessagesetv1)
+* class [OfxRequestDocument](../../ofxrequestdocument)
+* namespace [Aspose.Finance.Ofx](../../ofxrequestdocument)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

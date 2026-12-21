@@ -1,14 +1,14 @@
 ---
-title: CreditCardClosing.Currency
-second_title: Aspose.Finance voor .NET API-referentie
-description: CreditCardClosing eigendom. Haalt of stelt deCurrency .
+title: "Currency"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Geeft of stelt de Currencyaspose.finance.ofx.creditcard/creditcardclosing/currency."
 type: docs
 weight: 80
 url: /nl/net/aspose.finance.ofx.creditcard/creditcardclosing/currency/
 ---
 ## CreditCardClosing.Currency property
 
-Haalt of stelt de`Currency` .
+Geeft of stelt de `Currency`.
 
 ```csharp
 public Currency Currency { get; set; }
@@ -16,9 +16,9 @@ public Currency Currency { get; set; }
 
 ### Zie ook
 
-* class [Currency](../../../aspose.finance.ofx/currency/)
-* class [CreditCardClosing](../)
-* naamruimte [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing/)
-* montage [Aspose.Finance](../../../)
+* class [Currency](../../../aspose.finance.ofx/currency)
+* class [CreditCardClosing](../../creditcardclosing)
+* namespace [Aspose.Finance.Ofx.CreditCard](../../creditcardclosing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->

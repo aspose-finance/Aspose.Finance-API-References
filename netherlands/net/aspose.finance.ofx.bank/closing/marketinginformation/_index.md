@@ -1,14 +1,14 @@
 ---
-title: Closing.MarketingInformation
-second_title: Aspose.Finance voor .NET API-referentie
-description: Closing eigendom. Ontvangt of stelt de marketinginformatie in.
+title: "MarketingInformation"
+second_title: "Aspose.Finance voor .NET API-referentie"
+description: "Haalt op of stelt de marketinginformatie in."
 type: docs
 weight: 140
 url: /nl/net/aspose.finance.ofx.bank/closing/marketinginformation/
 ---
 ## Closing.MarketingInformation property
 
-Ontvangt of stelt de marketinginformatie in.
+Haalt op of stelt de marketinginformatie in.
 
 ```csharp
 public string MarketingInformation { get; set; }
@@ -16,8 +16,8 @@ public string MarketingInformation { get; set; }
 
 ### Zie ook
 
-* class [Closing](../)
-* naamruimte [Aspose.Finance.Ofx.Bank](../../closing/)
-* montage [Aspose.Finance](../../../)
+* class [Closing](../../closing)
+* namespace [Aspose.Finance.Ofx.Bank](../../closing)
+* assembly [Aspose.Finance](../../../)
 
-
+<!-- NIET BEWERKEN: gegenereerd door xmldocmd voor Aspose.Finance.dll -->
